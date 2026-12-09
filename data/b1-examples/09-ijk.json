@@ -1,0 +1,1997 @@
+{
+  "B1-0959": {
+    "ex": "Ice hockey is one of the fastest team sports played on an indoor rink.",
+    "ext": "Buz hokeyi kapalı buz pistinde oynanan en hızlı takım sporlarından biridir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have you ever watched a live ice hockey match in Canada or Finland?",
+        "tr": "Kanada'da veya Finlandiya'da hiç canlı bir buz hokeyi maçı izledin mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Players wear thick padded gloves and helmets throughout every ice hockey game.",
+        "tr": "Oyuncular her buz hokeyi maçı boyunca kalın dolgulu eldivenler ve kasklar takar."
+      }
+    ]
+  },
+  "B1-0960": {
+    "ex": "Every December, the municipal square sets up an open-air rink for ice skating.",
+    "ext": "Her aralık ayında belediye meydanı buz pateni için açık hava pisti kuruyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you fall over many times the very first afternoon you tried ice skating?",
+        "tr": "Buz patenini ilk denediğin öğleden sonra çok kez düştün mü?"
+      },
+      {
+        "k": "ex",
+        "en": "Warm wool socks and tight laces make ice skating much easier on your ankles.",
+        "tr": "Kalın yün çoraplar ve sıkı bağcıklar buz patenini ayak bileklerin için çok daha rahat kılar."
+      }
+    ]
+  },
+  "B1-0961": {
+    "ex": "Language, music, and local cuisine all help shape a community's cultural identity.",
+    "ext": "Dil, müzik ve yerel mutfak bir topluluğun kültürel kimliğini şekillendirmeye yardımcı olur.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How does the bank verify your identity when you reset your mobile password?",
+        "tr": "Mobil şifreni sıfırladığında banka kimliğini nasıl doğruluyor?"
+      },
+      {
+        "k": "ex",
+        "en": "The journalist protected the witness's identity by using a different name in the article.",
+        "tr": "Gazeteci makalede farklı bir isim kullanarak tanığın kimliğini korudu."
+      }
+    ]
+  },
+  "B1-0962": {
+    "ex": "Please bring a valid identity card when you come to collect your registered parcel.",
+    "ext": "Taahhütlü paketinizi teslim almaya gelirken lütfen geçerli bir kimlik kartı getirin.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can European residents cross that border using just an identity card instead of a passport?",
+        "tr": "Avrupa sakinleri o sınırdan pasaport yerine yalnızca kimlik kartıyla geçebilir mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Students must show their university identity card to enter the science library after eight.",
+        "tr": "Öğrenciler saat sekizden sonra fen kütüphanesine girmek için üniversite kimlik kartlarını göstermelidir."
+      }
+    ]
+  },
+  "B1-0963": {
+    "ex": "The English idiom break a leg actually means wishing a performer good luck.",
+    "ext": "İngilizce bacağını kır deyimi aslında bir sahne sanatçısına iyi şans dilemek anlamına gelir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which funny Turkish idiom is almost impossible to translate literally into English?",
+        "tr": "Hangi komik Türkçe deyimi İngilizceye kelimesi kelimesine çevirmek neredeyse imkansız?"
+      },
+      {
+        "k": "ex",
+        "en": "Learning idioms in short dialogues helps you remember when they sound natural.",
+        "tr": "Deyimleri kısa diyaloglar içinde öğrenmek ne zaman doğal tınladıklarını hatırlamana yardım eder."
+      }
+    ]
+  },
+  "B1-0964": {
+    "ex": "The young midfielder finally met his childhood football idol after the charity match.",
+    "ext": "Genç orta saha oyuncusu yardım maçının ardından sonunda çocukluk futbol idolüyle tanıştı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Who was your biggest musical idol when you were fifteen?",
+        "tr": "On beş yaşındayken en büyük müzik idolün kimdi?"
+      },
+      {
+        "k": "sense",
+        "l": "tarihi heykelcik / put",
+        "en": "Archaeologists found small clay idols buried beneath the ancient temple floor.",
+        "tr": "Arkeologlar antik tapınak zemininin altına gömülmüş küçük kil heykelcikler buldu."
+      }
+    ]
+  },
+  "B1-0965": {
+    "ex": "You shouldn't ignore a persistent dashboard warning light before a long road trip.",
+    "ext": "Uzun bir yolculuktan önce sönmeyen gösterge uyarı ışığını görmezden gelmemelisin.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How do you manage to ignore background chatter while studying in a busy café?",
+        "tr": "Kalabalık bir kafede ders çalışırken arka plandaki uğultuyu nasıl görmezden gelebiliyorsun?"
+      },
+      {
+        "k": "warn",
+        "n": "Sahte dost (false friend) tuzağı! 'ignore' bilmemek değil, bildiği halde 'kasten görmezden gelmek / aldırmamak' demektir ('bilgisiz' = 'ignorant').",
+        "en": "He politely ignored the rude remark and steered the meeting back on topic.",
+        "tr": "Kaba sözü kibarca duymazdan geldi ve toplantıyı yeniden konuya döndürdü."
+      }
+    ]
+  },
+  "B1-0966": {
+    "ex": "A tow truck removed three cars that were parked illegally outside the hospital entrance.",
+    "ext": "Bir çekici hastane girişinin önüne yasa dışı olarak park edilmiş üç arabayı kaldırdı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do customs officers inspect luggage for rare shells taken illegally from protected beaches?",
+        "tr": "Gümrük memurları koruma altındaki plajlardan yasa dışı alınan nadir deniz kabukları için bagajları kontrol ediyor mu?"
+      },
+      {
+        "k": "ex",
+        "en": "Fines were doubled for boats fishing illegally inside the marine reserve.",
+        "tr": "Deniz koruma alanında kaçak avlanan teknelere verilen cezalar iki katına çıkarıldı."
+      }
+    ]
+  },
+  "B1-0967": {
+    "ex": "She returned to work feeling refreshed after recovering from a brief winter illness.",
+    "ext": "Kısa bir kış rahatsızlığını atlattıktan sonra işe yenilenmiş hissederek döndü.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did any serious illness ever force you to postpone a planned trip?",
+        "tr": "Herhangi bir ciddi hastalık planladığın bir yolculuğu ertelemene hiç sebep oldu mu?"
+      },
+      {
+        "k": "ex",
+        "en": "Regular handwashing remains one of the simplest shields against seasonal illness.",
+        "tr": "Düzenli el yıkamak mevsimsel hastalıklara karşı en basit kalkanlardan biri olmayı sürdürüyor."
+      }
+    ]
+  },
+  "B1-0968": {
+    "ex": "Warm golden spotlights illuminate the medieval castle walls every evening at dusk.",
+    "ext": "Sıcak altın rengi projektörler her akşam alacakaranlıkta Orta Çağ kale surlarını aydınlatıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did those newly discovered letters illuminate why the painter moved to southern France?",
+        "tr": "Yeni keşfedilen o mektuplar ressamın neden Güney Fransa'ya taşındığına ışık tuttu mu?"
+      },
+      {
+        "k": "sense",
+        "l": "mecazi: açıklığa kavuşturmak",
+        "en": "Her clear diagrams illuminated a physics concept that had puzzled the class for weeks.",
+        "tr": "Net şemaları sınıfın haftalardır kafasını karıştıran bir fizik kavramını aydınlattı."
+      }
+    ]
+  },
+  "B1-0969": {
+    "ex": "As a child, my brother drew elaborate maps of imaginary islands in his notebook.",
+    "ext": "Çocukken kardeşim defterine hayali adaların ayrıntılı haritalarını çizerdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you ever have an imaginary friend when you were growing up?",
+        "tr": "Büyürken hiç hayali bir arkadaşın oldu mu?"
+      },
+      {
+        "k": "warn",
+        "n": "Karışan üçlü: 'imaginary' = hayali, gerçekte var olmayan ('an imaginary line'); 'imaginative' = hayal gücü zengin ('an imaginative artist'); 'imaginable' = akla gelebilecek.",
+        "en": "The equator is an imaginary circle dividing Earth into northern and southern halves.",
+        "tr": "Ekvator, Dünya'yı kuzey ve güney yarım kürelere bölen hayali bir çemberdir."
+      }
+    ]
+  },
+  "B1-0970": {
+    "ex": "Young parrots can imitate ringing doorbells and human phrases with uncanny accuracy.",
+    "ext": "Genç papağanlar kapı zillerini ve insan sözlerini şaşırtıcı bir doğrulukla taklit edebilir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does imitating native speakers in podcasts help improve your natural intonation?",
+        "tr": "Podcast'lerdeki ana dili İngilizce olan konuşmacıları taklit etmek doğal tonlamanı geliştirmeye yardımcı oluyor mu?"
+      },
+      {
+        "k": "ex",
+        "en": "Modern synthetic fabrics can closely imitate the soft drape of pure silk.",
+        "tr": "Modern sentetik kumaşlar saf ipeğin yumuşak dökümünü yakından taklit edebiliyor."
+      }
+    ]
+  },
+  "B1-0971": {
+    "ex": "A leaking roof above the library archives required immediate repair.",
+    "ext": "Kütüphane arşivlerinin üzerindeki akan çatı acil onarım gerektirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the new bus lane have an immediate effect on morning travel times?",
+        "tr": "Yeni otobüs şeridi sabah yolculuk süreleri üzerinde anında bir etki yarattı mı?"
+      },
+      {
+        "k": "sense",
+        "l": "en yakın (aile, çevre)",
+        "en": "Only their immediate family attended the quiet civil ceremony at town hall.",
+        "tr": "Belediyedeki sade nikah törenine yalnızca en yakın aile bireyleri katıldı."
+      }
+    ]
+  },
+  "B1-0972": {
+    "ex": "As soon as she spotted the mistake on the invoice, she telephoned the supplier immediately.",
+    "ext": "Faturadaki hatayı fark eder etmez hemen tedarikçiyi aradı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Should I rinse a coffee stain with cold water immediately before it sets?",
+        "tr": "Kahve lekesi oturmadan hemen soğuk suyla durulamalı mıyım?"
+      },
+      {
+        "k": "ex",
+        "en": "Our train departed immediately after the final whistle echoed down the platform.",
+        "tr": "Son düdük peronda yankılandıktan hemen sonra trenimiz hareket etti."
+      }
+    ]
+  },
+  "B1-0973": {
+    "ex": "Her great-grandparents immigrated to Canada in 1924 seeking steady farm work.",
+    "ext": "Büyük büyükanneleri ve babaları düzenli çiftlik işi arayışıyla 1924'te Kanada'ya göç etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "In which decade did large numbers of engineers immigrate to Australia?",
+        "tr": "Çok sayıda mühendis hangi on yılda Avustralya'ya göç etti?"
+      },
+      {
+        "k": "warn",
+        "n": "Kritik fark: 'immigrate TO a country' (bir ülkeye yerleşmek için içeri göçmek); 'emigrate FROM a country' (kendi ülkesinden dışarı göçmek). 'im- = içeri, e- = dışarı' diye hatırla!",
+        "en": "His cousin immigrated to Germany five years ago after accepting a hospital post.",
+        "tr": "Kuzeni bir hastane görevini kabul ettikten sonra beş yıl önce Almanya'ya göç etti."
+      }
+    ]
+  },
+  "B1-0974": {
+    "ex": "Passengers arriving from outside the region queued politely at immigration control.",
+    "ext": "Bölge dışından gelen yolcular pasaport ve göç kontrolünde nazikçe sıraya girdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How long did it take you to clear immigration at Heathrow this morning?",
+        "tr": "Bu sabah Heathrow'da pasaport ve göç kontrolünden geçmen ne kadar sürdü?"
+      },
+      {
+        "k": "ex",
+        "en": "A century of immigration has given the harbour city an extraordinary food scene.",
+        "tr": "Bir asırlık göç, liman kentine olağanüstü bir mutfak kültürü kazandırdı."
+      }
+    ]
+  },
+  "B1-0975": {
+    "ex": "Even a mild lack of sleep can seriously impair a driver's reaction speed.",
+    "ext": "Hafif bir uykusuzluk bile bir sürücünün tepki hızını ciddi biçimde zayıflatabilir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can prolonged exposure to loud machinery permanently impair a worker's hearing?",
+        "tr": "Yüksek sesli makinelere uzun süre maruz kalmak bir işçinin işitmesini kalıcı olarak bozabilir mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Dense smoke from the brush fire temporarily impaired visibility along the highway.",
+        "tr": "Çalı yangınından yükselen yoğun duman otoyol boyunca görüşü geçici olarak bozdu."
+      }
+    ]
+  },
+  "B1-0976": {
+    "ex": "Arriving well prepared made a lasting impression on the scholarship committee.",
+    "ext": "İyi hazırlanmış olarak gelmek burs komitesi üzerinde kalıcı bir izlenim bıraktı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What was your first impression of the city when you stepped off the train?",
+        "tr": "Trenden indiğinde şehirle ilgili ilk izlenimin ne oldu?"
+      },
+      {
+        "k": "warn",
+        "n": "Kalıplar: 'make a good impression on someone' (biri üzerinde iyi izlenim bırakmak), 'be under the impression that...' (bir şeyin öyle olduğunu sanmak).",
+        "en": "I was under the impression that the museum stayed open until seven on Thursdays.",
+        "tr": "Müzenin perşembeleri saat yediye kadar açık kaldığını sanıyordum."
+      }
+    ]
+  },
+  "B1-0977": {
+    "ex": "The young architect presented an impressive scale model of the solar-powered library.",
+    "ext": "Genç mimar güneş enerjili kütüphanenin etkileyici bir ölçekli maketini sundu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which bridge did you find more impressive—the ancient aqueduct or the suspension span?",
+        "tr": "Hangi köprüyü daha etkileyici buldun; antik su kemerini mi yoksa asma köprüyü mü?"
+      },
+      {
+        "k": "ex",
+        "en": "Learning to read sheet music in just six months is an impressive achievement.",
+        "tr": "Yalnızca altı ayda nota okumayı öğrenmek etkileyici bir başarıdır."
+      }
+    ]
+  },
+  "B1-0978": {
+    "ex": "Improper disposal of old batteries can leak heavy metals into groundwater.",
+    "ext": "Eski pillerin uygunsuz biçimde atılması yer altı sularına ağır metal sızdırabilir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the referee penalise the player for improper conduct near the touchline?",
+        "tr": "Hakem taç çizgisi yakınındaki yakışıksız davranışı nedeniyle oyuncuya ceza verdi mi?"
+      },
+      {
+        "k": "ex",
+        "en": "The inspector flagged improper wiring inside the basement storeroom.",
+        "tr": "Müfettiş bodrum deposundaki hatalı ve uygunsuz kablolamayı işaretledi."
+      }
+    ]
+  },
+  "B1-0979": {
+    "ex": "After two months of daily practice, her spoken pronunciation showed a dramatic improvement.",
+    "ext": "İki aylık günlük pratiğin ardından konuşma telaffuzu çarpıcı bir gelişme gösterdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have commuters noticed any improvement since the new express buses launched?",
+        "tr": "Yeni ekspres otobüsler başladığından beri yolcular herhangi bir iyileşme fark etti mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Your revised draft is a huge improvement on the earlier version.",
+        "tr": "Gözden geçirilmiş taslağın önceki sürüme kıyasla dev bir ilerleme."
+      }
+    ]
+  },
+  "B1-0980": {
+    "ex": "Luckily, the entire ferry crossing went smoothly without a single incident.",
+    "ext": "Neyse ki tüm feribot geçişi tek bir aksilik yaşanmadan sorunsuz geçti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did anyone witness the minor traffic incident outside the bakery this morning?",
+        "tr": "Bu sabah fırının önündeki küçük trafik olayına tanık olan oldu mu?"
+      },
+      {
+        "k": "ex",
+        "en": "The station manager filed a brief report after the luggage belt incident.",
+        "tr": "İstasyon müdürü bagaj bandı olayından sonra kısa bir rapor düzenledi."
+      }
+    ]
+  },
+  "B1-0981": {
+    "ex": "The ticket price covers six museum venues, including the historic clock tower.",
+    "ext": "Bilet fiyatı tarihi saat kulesi dahil altı müze mekanını kapsıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How many guests are coming to Saturday's dinner, including the children?",
+        "tr": "Çocuklar dahil cumartesi akşam yemeğine kaç konuk geliyor?"
+      },
+      {
+        "k": "sense",
+        "l": "insanlar / kategoriler dahil",
+        "en": "Everyone on the street, including our shy elderly neighbour, joined the garden party.",
+        "tr": "Çekingen yaşlı komşumuz dahil sokaktaki herkes bahçe partisine katıldı."
+      },
+      {
+        "k": "warn",
+        "n": "Edat kullanımı: 'including' çoğunlukla virgülden sonra gelerek örnek veya kapsam ekler; 'including of' diye KULLANILMAZ.",
+        "en": "She speaks four languages fluently, including Arabic and Italian.",
+        "tr": "Arapça ve İtalyanca dahil dört dili akıcı biçimde konuşuyor."
+      }
+    ]
+  },
+  "B1-0982": {
+    "ex": "Many freelance designers keep a separate savings account because their monthly income varies.",
+    "ext": "Birçok serbest tasarımcı aylık geliri değişken olduğu için ayrı bir birikim hesabı tutar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What percentage of your annual income goes toward rent and utility bills?",
+        "tr": "Yıllık gelirinin yüzde kaçı kiraya ve faturalara gidiyor?"
+      },
+      {
+        "k": "ex",
+        "en": "Selling handmade ceramics at weekend fairs provides a modest extra income.",
+        "tr": "Hafta sonu panayırlarında el yapımı seramik satmak mütevazı bir ek gelir sağlıyor."
+      }
+    ]
+  },
+  "B1-0983": {
+    "ex": "I'm sorry to call at such an inconvenient hour, yet the courier needs a door code.",
+    "ext": "Böyle uygunsuz bir saatte aradığım için üzgünüm ama kuryenin kapı şifresine ihtiyacı var.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Would it be inconvenient if we moved Thursday's study session to Friday morning?",
+        "tr": "Perşembe günkü çalışma oturumunu cuma sabahına alsak senin için zahmetli olur mu?"
+      },
+      {
+        "k": "ex",
+        "en": "The station closure proved deeply inconvenient for early-morning commuters.",
+        "tr": "İstasyonun kapanması sabah erken işe gidenler için son derece elverişsiz oldu."
+      }
+    ]
+  },
+  "B1-0984": {
+    "ex": "Entering an incorrect postal code delayed the book shipment by four days.",
+    "ext": "Yanlış bir posta kodu girmek kitap gönderisini dört gün geciktirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Could you check whether any of these historical dates on the timeline are incorrect?",
+        "tr": "Zaman çizelgesindeki bu tarihi tarihlerden herhangi birinin hatalı olup olmadığını kontrol edebilir misin?"
+      },
+      {
+        "k": "ex",
+        "en": "The app gently explains why an answer is incorrect instead of just marking it red.",
+        "tr": "Uygulama bir yanıtı sadece kırmızıya boyamak yerine neden yanlış olduğunu nazikçe açıklıyor."
+      }
+    ]
+  },
+  "B1-0985": {
+    "ex": "Finding affordable flats near the city centre has grown increasingly difficult.",
+    "ext": "Şehir merkezine yakın uygun fiyatlı daire bulmak giderek daha zor hale geldi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Are electric bicycles becoming increasingly popular among daily commuters here?",
+        "tr": "Elektrikli bisikletler burada her gün işe gidip gelenler arasında gittikçe daha mı popüler oluyor?"
+      },
+      {
+        "k": "ex",
+        "en": "Modern hospitals rely increasingly on digital scans to spot issues early.",
+        "tr": "Modern hastaneler sorunları erken fark etmek için giderek artan ölçüde dijital taramalara dayanıyor."
+      }
+    ]
+  },
+  "B1-0986": {
+    "ex": "From the hot-air balloon, the sunrise over the carved stone valleys looked incredible.",
+    "ext": "Sıcak hava balonundan, oyma taş vadilerin üzerindeki gün doğumu inanılmaz görünüyordu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Isn't it incredible how migratory birds navigate thousands of miles without a map?",
+        "tr": "Göçmen kuşların haritasız binlerce mil yön bulması inanılmaz değil mi?"
+      },
+      {
+        "k": "warn",
+        "n": "Güçlü sıfat: 'incredible' hem 'akıl almaz' hem günlük dilde 'harika/muhteşem' demektir; 'very incredible' yerine 'truly / absolutely incredible' kullanılır.",
+        "en": "The bakery makes the most incredible warm pistachio buns every Sunday.",
+        "tr": "Fırın her pazar gerçekten inanılmaz sıcak fıstıklı çörekler yapıyor."
+      }
+    ]
+  },
+  "B1-0987": {
+    "ex": "Our tour guide was incredibly patient even when the bus broke down in the rain.",
+    "ext": "Otobüs yağmurda bozulduğunda bile tur rehberimiz inanılmaz derecede sabırlıydı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Were you surprised by how incredibly quiet the island becomes after sunset?",
+        "tr": "Gün batımından sonra adanın ne kadar inanılmaz derecede sessizleştiğine şaşırdın mı?"
+      },
+      {
+        "k": "ex",
+        "en": "We were incredibly lucky to spot a pod of whales right from the lighthouse.",
+        "tr": "Doğrudan deniz fenerinden bir balina sürüsü gördüğümüz için inanılmaz şanslıydık."
+      }
+    ]
+  },
+  "B1-0988": {
+    "ex": "In English grammar, a and an are the two forms of the indefinite article.",
+    "ext": "İngilizce dilbilgisinde a ve an, belirsiz tanımlığın iki biçimidir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why do we use the indefinite article an before hour even though it starts with an h?",
+        "tr": "H harfiyle başlamasına rağmen hour kelimesinden önce neden an belirsiz tanımlığını kullanırız?"
+      },
+      {
+        "k": "warn",
+        "n": "Dilbilgisi kuralı: Belirsiz tanımlık ('a/an') harfe değil OKUNUŞA (sesli/sessiz ses) göre seçilir: 'an honest person', 'a university' (/juː/ sesiyle başlar!).",
+        "en": "Use an indefinite article when introducing a singular countable noun for the first time.",
+        "tr": "Tekil ve sayılabilen bir ismi ilk kez tanıtırken belirsiz tanımlık kullan."
+      }
+    ]
+  },
+  "B1-0989": {
+    "ex": "Moving into her own studio flat made her feel truly independent for the first time.",
+    "ext": "Kendi stüdyo dairesine taşınmak ona ilk kez gerçekten bağımsız hissettirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you prefer browsing large chain bookstores or small independent shops?",
+        "tr": "Büyük zincir kitabevlerinde mi yoksa küçük bağımsız dükkanlarda mı gezinmeyi seversin?"
+      },
+      {
+        "k": "warn",
+        "n": "Edat tuzağı: Resmi İngilizcede 'independent of something/someone' kullanılır ('independent from' yerine 'of' daha standarttır).",
+        "en": "The safety audit was conducted by an independent team of engineers.",
+        "tr": "Güvenlik denetimi bağımsız bir mühendis ekibi tarafından yürütüldü."
+      }
+    ]
+  },
+  "B1-0990": {
+    "ex": "We booked an indirect flight through Vienna because direct tickets had already sold out.",
+    "ext": "Doğrudan biletler çoktan tükendiği için Viyana aktarmalı dolaylı bir uçuş ayırttık.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you find indirect questions like Could you tell me where the station is more polite?",
+        "tr": "İstasyonun nerede olduğunu söyler misiniz gibi dolaylı soruları daha nazik buluyor musun?"
+      },
+      {
+        "k": "sense",
+        "l": "dolaylı ışık / etki",
+        "en": "Houseplants like ferns prefer bright, indirect sunlight near a north window.",
+        "tr": "Eğrelti otu gibi ev bitkileri kuzey penceresi yakınında parlak, dolaylı gün ışığını sever."
+      }
+    ]
+  },
+  "B1-0991": {
+    "ex": "Higher shipping costs indirectly raised the retail price of imported coffee beans.",
+    "ext": "Artan nakliye maliyetleri ithal kahve çekirdeklerinin perakende fiyatını dolaylı olarak yükseltti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How does preserving city parks indirectly reduce summer cooling bills?",
+        "tr": "Şehir parklarını korumak yazın soğutma faturalarını dolaylı yoldan nasıl düşürür?"
+      },
+      {
+        "k": "ex",
+        "en": "She hinted indirectly that she might apply for the fellowship in Edinburgh.",
+        "tr": "Edinburgh'daki araştırma bursuna başvurabileceğini dolaylı olarak ima etti."
+      }
+    ]
+  },
+  "B1-0992": {
+    "ex": "Good coaches tailor training drills to match each player's individual strengths.",
+    "ext": "İyi antrenörler egzersizleri her oyuncunun bireysel güçlü yönlerine uyacak şekilde uyarlar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Would you rather compete in team sports or individual events like swimming?",
+        "tr": "Takım sporlarında mı yoksa yüzme gibi bireysel branşlarda mı yarışmayı tercih edersin?"
+      },
+      {
+        "k": "ex",
+        "en": "The baker packed each pastry into an individual paper sleeve.",
+        "tr": "Fırıncı her hamur işini ayrı bir kağıt kese içine yerleştirdi."
+      }
+    ]
+  },
+  "B1-0993": {
+    "ex": "Heavy hail forced the wedding guests indoors just as the speeches began.",
+    "ext": "Şiddetli dolu tam konuşmalar başlarken düğün konuklarını içeri girmeye zorladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you stay indoors reading all Sunday while the storm raged outside?",
+        "tr": "Dışarıda fırtına koparken bütün pazar içeride kalıp kitap mı okudun?"
+      },
+      {
+        "k": "warn",
+        "n": "Fark: 'indoors' (-s ile) ZARFTIR ve fiilden sonra gelir ('stay indoors'); 'indoor' (-s olmadan) SIFATTIR ve isimden önce gelir ('an indoor pool').",
+        "en": "Bring the potted lemon tree indoors before the first November frost hits.",
+        "tr": "İlk kasım donu bastırmadan saksıdaki limon ağacını içeri al."
+      }
+    ]
+  },
+  "B1-0994": {
+    "ex": "Former industrial warehouses along the canal have been turned into art studios.",
+    "ext": "Kanal boyunca uzanan eski sanayi depoları sanat atölyelerine dönüştürüldü.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did the Industrial Revolution transform railway travel across nineteenth-century Britain?",
+        "tr": "Sanayi Devrimi on dokuzuncu yüzyıl Britanya'sında demir yolu yolculuğunu nasıl dönüştürdü?"
+      },
+      {
+        "k": "ex",
+        "en": "She studied industrial design to create durable, repairable household appliances.",
+        "tr": "Dayanıklı ve onarılabilir ev aletleri tasarlamak için endüstriyel tasarım okudu."
+      }
+    ]
+  },
+  "B1-0995": {
+    "ex": "Renewable energy is one of the fastest-growing industries in the world today.",
+    "ext": "Yenilenebilir enerji bugün dünyada en hızlı büyüyen sektörlerden biridir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How has digital streaming reshaped the independent music industry?",
+        "tr": "Dijital yayın platformları bağımsız müzik sektörünü nasıl yeniden şekillendirdi?"
+      },
+      {
+        "k": "ex",
+        "en": "The coastal town relies heavily on both fishing and the summer tourism industry.",
+        "tr": "Sahil kasabası büyük ölçüde hem balıkçılığa hem de yaz turizmi sektörüne dayanıyor."
+      }
+    ]
+  },
+  "B1-0996": {
+    "ex": "When you start learning a brand-new language, early mistakes are completely inevitable.",
+    "ext": "Yepyeni bir dil öğrenmeye başladığında ilk başlarda hata yapmak tamamen kaçınılmazdır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Was a short delay inevitable once snow began falling on the runway?",
+        "tr": "Piste kar yağmaya başladığında kısa bir gecikme kaçınılmaz mıydı?"
+      },
+      {
+        "k": "ex",
+        "en": "With three bridges closed for repairs, heavy evening traffic seemed inevitable.",
+        "tr": "Üç köprü onarım için kapalı olunca yoğun akşam trafiği kaçınılmaz görünüyordu."
+      }
+    ]
+  },
+  "B1-0997": {
+    "ex": "Clean the scrape thoroughly with mild soap to prevent any skin infection.",
+    "ext": "Herhangi bir cilt enfeksiyonunu önlemek için sıyrığı yumuşak sabunla iyice temizle.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the doctor prescribe eye drops to clear up your ear or eye infection?",
+        "tr": "Doktor göz veya kulak enfeksiyonunu gidermek için damla reçete etti mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Antibiotics treat bacterial infections, yet they do not work against common viruses.",
+        "tr": "Antibiyotikler bakteriyel enfeksiyonları tedavi eder ama sıradan virüslere karşı işe yaramaz."
+      }
+    ]
+  },
+  "B1-0998": {
+    "ex": "After verbs like decide, hope, and promise, English uses the to-infinitive.",
+    "ext": "Decide, hope ve promise gibi fiillerden sonra İngilizcede to ile mastar kullanılır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which modal verbs are followed by a bare infinitive without to?",
+        "tr": "Hangi kip fiillerinden sonra to olmadan yalın mastar gelir?"
+      },
+      {
+        "k": "warn",
+        "n": "Dilbilgisi ipucu: 'to go' = to-infinitive; 'can go / let him go / make her laugh' örneklerindeki 'to'suz biçim = bare infinitive (yalın mastar).",
+        "en": "In dictionaries, verbs are listed in their base infinitive form.",
+        "tr": "Sözlüklerde fiiller temel mastar biçimleriyle listelenir."
+      }
+    ]
+  },
+  "B1-0999": {
+    "ex": "Please inform the reception desk immediately if your room key stops working.",
+    "ext": "Oda kartınız çalışmayı durdurursa lütfen hemen resepsiyonu bilgilendirin.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the airline inform passengers of the gate change by text message?",
+        "tr": "Hava yolu yolculara kapı değişikliğini kısa mesajla bildirdi mi?"
+      },
+      {
+        "k": "warn",
+        "n": "Kalıp: 'inform someone of/about something' veya 'inform someone that...'. Nesne (kime bildirildiği) mutlaka belirtilir; 'inform that...' tek başına kullanılmaz!",
+        "en": "The librarian informed us that the rare books wing would reopen on Tuesday.",
+        "tr": "Kütüphaneci nadir eserler bölümünün salı günü yeniden açılacağını bize bildirdi."
+      }
+    ]
+  },
+  "B1-1000": {
+    "ex": "The museum audio guide was concise, engaging, and wonderfully informative.",
+    "ext": "Müzenin sesli rehberi özlü, sürükleyici ve harika derecede bilgilendiriciydi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you find yesterday's solar-panel workshop informative enough for beginners?",
+        "tr": "Dünkü güneş paneli atölyesini yeni başlayanlar için yeterince bilgilendirici buldun mu?"
+      },
+      {
+        "k": "ex",
+        "en": "She writes an informative weekly newsletter explaining complex science clearly.",
+        "tr": "Karmaşık bilimi açıkça anlatan öğretici bir haftalık bülten yazıyor."
+      }
+    ]
+  },
+  "B1-1001": {
+    "ex": "Fresh local ingredients are the secret behind every unforgettable Mediterranean dish.",
+    "ext": "Taze yerel malzemeler her unutulmaz Akdeniz yemeğinin ardındaki sırdır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you check the list of ingredients on food labels for hidden sugar?",
+        "tr": "Gizli şeker var mı diye gıda etiketlerindeki içindekiler listesini kontrol eder misin?"
+      },
+      {
+        "k": "sense",
+        "l": "mecazi: temel unsur / bileşen",
+        "en": "Curiosity and steady patience are the essential ingredients of scientific discovery.",
+        "tr": "Merak ve istikrarlı sabır bilimsel keşfin temel bileşenleridir."
+      }
+    ]
+  },
+  "B1-1002": {
+    "ex": "The island's three thousand inhabitants rely on a daily ferry for mail and supplies.",
+    "ext": "Adanın üç bin sakini posta ve erzak için günlük feribota güveniyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did the ancient inhabitants of this canyon store rainwater during dry summers?",
+        "tr": "Bu kanyonun eski sakinleri kurak yazlarda yağmur suyunu nasıl depoluyordu?"
+      },
+      {
+        "k": "ex",
+        "en": "Most local inhabitants speak both the regional dialect and standard Turkish.",
+        "tr": "Yerel sakinlerin çoğu hem yöresel ağızla hem de standart Türkçeyle konuşuyor."
+      }
+    ]
+  },
+  "B1-1003": {
+    "ex": "Close your eyes, inhale slowly through your nose for four counts, and relax your shoulders.",
+    "ext": "Gözlerini kapat, burnundan dört sayı boyunca yavaşça nefes al ve omuzlarını gevşet.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Should woodworkers wear a dust mask so they don't inhale fine sawdust?",
+        "tr": "Marangozlar ince talaş solumamak için toz maskesi takmalı mı?"
+      },
+      {
+        "k": "ex",
+        "en": "Stepping onto the pine terrace, she stopped to inhale the crisp mountain air.",
+        "tr": "Çam terasına çıkınca serin dağ havasını içine çekmek için durdu."
+      }
+    ]
+  },
+  "B1-1004": {
+    "ex": "The craftsman stamped my initials onto the corner of the leather notebook.",
+    "ext": "Zanaatkar deri defterin köşesine adımın ve soyadımın baş harflerini bastı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Could you write your initials beside each corrected line on the contract?",
+        "tr": "Sözleşmede düzeltilen her satırın yanına baş harflerini paraflayabilir misin?"
+      },
+      {
+        "k": "ex",
+        "en": "Look for the blue suitcase with red cloth initials tied to the handle.",
+        "tr": "Sapına kırmızı kumaştan baş harfler bağlanmış mavi valize bak."
+      }
+    ]
+  },
+  "B1-1005": {
+    "ex": "Initially I felt nervous speaking in seminars, yet regular practice quickly built my confidence.",
+    "ext": "Başlangıçta seminerlerde konuşurken gergin hissediyordum ama düzenli pratik hızla özgüvenimi oluşturdu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How much did the theatre renovation initially cost before they added the acoustic ceiling?",
+        "tr": "Akustik tavan eklenmeden önce tiyatro yenilemesi ilk başta ne kadara mal olmuştu?"
+      },
+      {
+        "k": "ex",
+        "en": "The bridge was initially designed only for trains before a footpath was added.",
+        "tr": "Köprü bir yürüyüş yolu eklenmeden önce başlangıçta yalnızca trenler için tasarlanmıştı."
+      }
+    ]
+  },
+  "B1-1006": {
+    "ex": "The nurse gently injected the vaccine into my upper arm so it barely stung.",
+    "ext": "Hemşire aşıyı üst koluma o kadar nazikçe enjekte etti ki neredeyse hiç acımadı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How can a new conductor inject fresh energy into a classic symphony?",
+        "tr": "Yeni bir orkestra şefi klasik bir senfoniye nasıl taze bir enerji katabilir?"
+      },
+      {
+        "k": "sense",
+        "l": "mecazi: yeni canlılık/sermaye katmak",
+        "en": "Two lively guest speakers injected real warmth and humour into the debate.",
+        "tr": "İki enerjik konuk konuşmacı tartışmaya gerçek bir sıcaklık ve mizah kattı."
+      }
+    ]
+  },
+  "B1-1007": {
+    "ex": "A minor knee injury kept the striker out of training for three weeks.",
+    "ext": "Hafif bir diz sakatlığı forveti üç hafta boyunca antrenmanlardan uzak tuttu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did anyone suffer a serious injury when the coach braked suddenly?",
+        "tr": "Otobüs aniden fren yaptığında ciddi bir yaralanma yaşayan oldu mu?"
+      },
+      {
+        "k": "warn",
+        "n": "Fark: 'injury' kaza/spor sonucu oluşan fiziksel hasardır ('knee injury'); bıçak/mermi kesisi için 'wound', genel ağrı/acı için 'pain' kullanılır.",
+        "en": "Warming up for ten minutes dramatically lowers the risk of muscle injury.",
+        "tr": "On dakika ısınmak kas sakatlığı riskini büyük ölçüde azaltır."
+      }
+    ]
+  },
+  "B1-1008": {
+    "ex": "Our office printer ran out of black ink right before I printed my boarding pass.",
+    "ext": "Tam biniş kartımı yazdıracakken ofis yazıcımızın siyah mürekkebi bitti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Please fill out the official visa application in dark blue or black ink, okay?",
+        "tr": "Resmi vize başvurusunu koyu mavi veya siyah mürekkeple doldurur musun, olur mu?"
+      },
+      {
+        "k": "ex",
+        "en": "Calligraphers still grind traditional pine-soot ink by hand with water.",
+        "tr": "Hattatlar geleneksel çam isi mürekkebini hala elle suyla ezip hazırlıyor."
+      }
+    ]
+  },
+  "B1-1009": {
+    "ex": "She rarely shared her innermost doubts with anyone except her older sister.",
+    "ext": "En derin kuşkularını ablası dışında neredeyse kimseyle paylaşmazdı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you write your innermost thoughts in a private notebook before bed?",
+        "tr": "Uyumadan önce en gizli düşüncelerini kişisel bir deftere yazar mısın?"
+      },
+      {
+        "k": "ex",
+        "en": "The archaeological team reached the innermost stone chamber of the fortress.",
+        "tr": "Arkeoloji ekibi kalenin en içteki taş odasına ulaştı."
+      }
+    ]
+  },
+  "B1-1010": {
+    "ex": "New camera footage proved the accused shopkeeper was completely innocent.",
+    "ext": "Yeni kamera görüntüleri suçlanan dükkan sahibinin tamamen masum olduğunu kanıtladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did such an innocent question about the schedule suddenly make him blush?",
+        "tr": "Programla ilgili bu kadar masum bir soru neden aniden yüzünü kızarttı?"
+      },
+      {
+        "k": "warn",
+        "n": "Edat: 'innocent of a crime' (bir suçtan masum). Hukuk ilkesi: 'innocent until proven guilty' (suçu kanıtlanana kadar masum).",
+        "en": "Every defendant is presumed innocent until proven guilty in court.",
+        "tr": "Mahkemede suçu kanıtlanana dek her sanık masum kabul edilir."
+      }
+    ]
+  },
+  "B1-1011": {
+    "ex": "She was celebrated as a fearless innovator in low-cost water filtration.",
+    "ext": "Düşük maliyetli su arıtma alanında korkusuz bir yenilikçi olarak takdir edildi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which historical innovator changed everyday life more than most people realise?",
+        "tr": "Hangi tarihi yenilikçi gündelik hayatı çoğu insanın fark ettiğinden daha fazla değiştirdi?"
+      },
+      {
+        "k": "ex",
+        "en": "The conference brings together young innovators from universities across the region.",
+        "tr": "Konferans bölge genelindeki üniversitelerden genç yenilikçileri bir araya getiriyor."
+      }
+    ]
+  },
+  "B1-1012": {
+    "ex": "The rail authority opened an official inquiry into the signal malfunction.",
+    "ext": "Demir yolu idaresi sinyal arızasıyla ilgili resmi bir soruşturma başlattı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Where should international applicants send a general enquiry about tuition fees?",
+        "tr": "Uluslararası adaylar öğrenim ücretleriyle ilgili genel bilgi talebini nereye göndermeli?"
+      },
+      {
+        "k": "warn",
+        "n": "Yazım farkı: İngiliz İngilizcesinde günlük bilgi talebi için 'enquiry', resmi soruşturma için 'inquiry' sık kullanılır; ABD'de her ikisi için de 'inquiry' tercih edilir.",
+        "en": "Our customer desk answers every email inquiry within one working day.",
+        "tr": "Müşteri masamız her e-posta bilgi talebini bir iş günü içinde yanıtlıyor."
+      }
+    ]
+  },
+  "B1-1013": {
+    "ex": "Trying to drive across town during the marathon was an insane idea.",
+    "ext": "Maraton sırasında şehrin öbür ucuna arabayla gitmeye çalışmak çılgınca bir fikirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Isn't the pace of modern phone notifications driving everyone slightly insane?",
+        "tr": "Modern telefon bildirimlerinin temposu herkesi biraz delirtmiyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "günlük: müthiş / akıl almaz",
+        "en": "The crowd erupted after she pulled off an insane last-second save.",
+        "tr": "Son saniyede akıl almaz bir kurtarış yapınca tribünler ayağa kalktı."
+      }
+    ]
+  },
+  "B1-1014": {
+    "ex": "They asked the jeweller to inscribe their wedding date inside both gold rings.",
+    "ext": "Kuyumcudan her iki altın yüzüğün içine düğün tarihlerini kazımasını istediler.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What short line did the author inscribe on the title page of your book?",
+        "tr": "Yazar kitabının ilk sayfasına hangi kısa satırı ithaf edip yazdı?"
+      },
+      {
+        "k": "ex",
+        "en": "The names of all forty founders are inscribed in bronze beside the main hall.",
+        "tr": "Kırk kurucunun tamamının isimleri ana salonun yanındaki bronza kazınmış durumda."
+      }
+    ]
+  },
+  "B1-1015": {
+    "ex": "Rain and wind had worn away half of the Latin inscription on the marble arch.",
+    "ext": "Yağmur ve rüzgar mermer kemer üzerindeki Latince yazıtın yarısını aşındırmıştı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Could the museum guide translate the weathered inscription above the stone fountain?",
+        "tr": "Müze rehberi taş çeşmenin üzerindeki aşınmış kitabeyi çevirebildi mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Inside the vintage pocket watch, we discovered a tender inscription from 1938.",
+        "tr": "Antika cep saatinin içinde 1938'den kalma zarif bir kazınmış yazı keşfettik."
+      }
+    ]
+  },
+  "B1-1016": {
+    "ex": "Living with a host family gave her real insight into everyday rural customs.",
+    "ext": "Bir aileyle birlikte yaşamak ona gündelik kırsal gelenekler hakkında gerçek bir içgörü kazandırdı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which biography offered the sharpest insight into how great inventors think?",
+        "tr": "Büyük mucitlerin nasıl düşündüğüne dair en keskin kavrayışı hangi biyografi sundu?"
+      },
+      {
+        "k": "warn",
+        "n": "Edat: 'insight into something' (bir konuya derin kavrayış / ışık tutan bakış).",
+        "en": "Her patient interviews provided valuable insights into commuter habits.",
+        "tr": "Sabırlı görüşmeleri yolcu alışkanlıkları konusunda değerli içgörüler sundu."
+      }
+    ]
+  },
+  "B1-1017": {
+    "ex": "My aunt insisted on packing a whole box of homemade pastries for our train ride.",
+    "ext": "Teyzem tren yolculuğumuz için koca bir kutu ev yapımı börek koymakta ısrar etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did the landlord insist on meeting every tenant in person before signing?",
+        "tr": "Ev sahibi imzalamadan önce her kiracıyla bizzat görüşmekte neden ısrar etti?"
+      },
+      {
+        "k": "warn",
+        "n": "Kalıp tuzağı! 'insist to do' YANLIŞTIR! 'insist on + isim / -ing' ('insisted on paying') veya 'insist that + cümle' ('insisted that we stay') kullanılır.",
+        "en": "The safety officer insisted that every climber check their knot twice.",
+        "tr": "Güvenlik görevlisi her tırmanıcının düğümünü iki kez kontrol etmesinde diretti."
+      }
+    ]
+  },
+  "B1-1018": {
+    "ex": "Every bridge on the mountain line undergoes a strict structural inspection each spring.",
+    "ext": "Dağ hattındaki her köprü her bahar sıkı bir yapısal denetimden geçer.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the historic timber ferry pass its annual safety inspection without any repairs?",
+        "tr": "Tarihi ahşap feribot yıllık güvenlik muayenesinden hiç onarım gerekmeden geçti mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Upon closer inspection, the dark mark on the coin turned out to be a date.",
+        "tr": "Daha yakından incelendiğinde madeni paradaki koyu izin bir tarih olduğu anlaşıldı."
+      }
+    ]
+  },
+  "B1-1019": {
+    "ex": "A single enthusiastic chemistry teacher inspired her to pursue environmental science.",
+    "ext": "Tek bir hevesli kimya öğretmeni ona çevre biliminin peşinden gitmesi için ilham verdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What natural landscapes inspired the bright blue tiles in that courtyard?",
+        "tr": "O avludaki parlak mavi çinilere hangi doğal manzaralar ilham verdi?"
+      },
+      {
+        "k": "ex",
+        "en": "The captain's calm leadership inspired genuine confidence across the whole squad.",
+        "tr": "Kaptanın sakin liderliği tüm takımda gerçek bir güven duygusu uyandırdı."
+      }
+    ]
+  },
+  "B1-1020": {
+    "ex": "Technicians will install rooftop solar water heaters across the entire dormitory block.",
+    "ext": "Teknisyenler tüm yurt bloğunun çatısına güneş enerjili su ısıtıcıları kuracak.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have you installed the latest security update on your laptop yet?",
+        "tr": "Dizüstü bilgisayarına en son güvenlik güncellemesini henüz yükledin mi?"
+      },
+      {
+        "k": "warn",
+        "n": "Yazım: Hem ABD hem İngiltere'de 'install' çok yaygındır (nadir eski İngiliz yazımı 'instal'); geçmiş zaman ve -ing biçimleri daima çift 'l' iledir: 'installed, installing'.",
+        "en": "We hired a local carpenter to install custom oak shelves along the study wall.",
+        "tr": "Çalışma odası duvarı boyunca özel meşe raflar monte etmesi için yerel bir marangoz tuttuk."
+      }
+    ]
+  },
+  "B1-1021": {
+    "ex": "Several small habits, for instance drinking water before coffee, can lift morning focus.",
+    "ext": "Örneğin kahveden önce su içmek gibi birkaç küçük alışkanlık sabah odaklanmasını artırabilir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can you recall a single instance where rushing actually saved you time?",
+        "tr": "Acele etmenin sana gerçekten zaman kazandırdığı tek bir durum hatırlıyor musun?"
+      },
+      {
+        "k": "warn",
+        "n": "Çok yaygın kalıp: 'for instance' = 'for example' (örneğin). İkisini yazı ve konuşmada dönüşümlü kullanmak dilini zenginleştirir.",
+        "en": "In this particular instance, waiting an extra week turned out to be wise.",
+        "tr": "Bu özel durumda bir hafta daha beklemek akıllıca çıktı."
+      }
+    ]
+  },
+  "B1-1022": {
+    "ex": "We walked along the sunlit riverfront instead of taking the crowded subway.",
+    "ext": "Kalabalık metroya binmek yerine güneşli nehir kıyısı boyunca yürüdük.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Would you like herbal tea instead of espresso this late in the evening?",
+        "tr": "Akşamın bu geç saatinde espresso yerine bitki çayı ister misin?"
+      },
+      {
+        "k": "sense",
+        "l": "fiil ile (-ing): ... yapmak yerine",
+        "en": "Instead of buying a brand-new bike, he restored his uncle's vintage steel frame.",
+        "tr": "Yepyeni bir bisiklet almak yerine amcasının eski çelik kadrosunu yeniledi."
+      },
+      {
+        "k": "warn",
+        "n": "Dilbilgisi tuzağı! 'instead of' edattır, bu yüzden ardından İSİM veya '-ing' gelir ('instead of driving'); 'instead of to drive' YANLIŞTIR! Cümle sonunda tek başına ise 'instead' kullanılır.",
+        "en": "Try baking the sliced sweet potatoes instead of frying them in deep oil.",
+        "tr": "Dilimlenmiş tatlı patatesleri bol yağda kızartmak yerine fırınlamayı dene."
+      }
+    ]
+  },
+  "B1-1023": {
+    "ex": "She spent two summers conducting marine acoustic studies at an ocean research institute.",
+    "ext": "İki yazı bir okyanus araştırma enstitüsünde deniz akustiği çalışmaları yaparak geçirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does the cultural institute downtown offer evening classes in Italian?",
+        "tr": "Şehir merkezindeki kültür enstitüsü akşamları İtalyanca dersleri veriyor mu?"
+      },
+      {
+        "k": "ex",
+        "en": "Graduates from that technical institute are in high demand across Europe.",
+        "tr": "O teknik enstitüden mezun olanlara Avrupa genelinde yoğun talep var."
+      }
+    ]
+  },
+  "B1-1024": {
+    "ex": "Read the assembly instructions from start to finish before picking up the screwdriver.",
+    "ext": "Tornavidayı eline almadan önce montaj talimatlarını baştan sona oku.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the pharmacist give you clear instructions on whether to take the tablets with food?",
+        "tr": "Eczacı tabletleri yemekle alıp almayacağın konusunda net yönergeler verdi mi?"
+      },
+      {
+        "k": "sense",
+        "l": "eğitim / öğretim (sayılamaz)",
+        "en": "Small-group driving instruction helps nervous learners build steady road sense.",
+        "tr": "Küçük grup sürüş eğitimi gergin adayların sağlam yol hakimiyeti kazanmasına yardımcı olur."
+      }
+    ]
+  },
+  "B1-1025": {
+    "ex": "My driving instructor stayed remarkably calm even when I stalled at a busy junction.",
+    "ext": "Yoğun bir kavşakta arabayı stop ettirdiğimde bile sürüş eğitmenim olağanüstü sakin kaldı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How long did it take your skiing instructor to teach you how to turn safely?",
+        "tr": "Kayak eğitmenin sana güvenle nasıl döneceğini öğretmek için ne kadar zaman harcadı?"
+      },
+      {
+        "k": "ex",
+        "en": "Our certified swimming instructor teaches both toddlers and cautious adults.",
+        "tr": "Sertifikalı yüzme eğitmenimiz hem küçük çocuklara hem de temkinli yetişkinlere ders veriyor."
+      }
+    ]
+  },
+  "B1-1026": {
+    "ex": "Never board an international flight without double-checking your travel medical insurance.",
+    "ext": "Seyahat sağlık sigortanı iki kez kontrol etmeden asla uluslararası bir uçuşa binme.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does your household insurance cover accidental water damage from a burst pipe?",
+        "tr": "Konut sigortan patlayan bir borudan kaynaklanan kazara su hasarını kapsıyor mu?"
+      },
+      {
+        "k": "warn",
+        "n": "'insurance' sayılamayan isimdir ('buy insurance', 'health insurance'); 'an insurance' yerine 'an insurance policy' (sigorta poliçesi) kullanılır.",
+        "en": "Comparing three insurance quotes saved us nearly twenty percent on our car policy.",
+        "tr": "Üç sigorta teklifini karşılaştırmak araç poliçemizde bize neredeyse yüzde yirmi tasarruf sağladı."
+      }
+    ]
+  },
+  "B1-1027": {
+    "ex": "We intend to cycle all the way along the Loire Valley next September.",
+    "ext": "Gelecek eylül ayında Loire Vadisi boyunca baştan sona bisiklet sürmeyi planlıyoruz.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How long do you intend to stay in Ankara once the summer project wraps up?",
+        "tr": "Yaz projesi bittikten sonra Ankara'da ne kadar süre kalmaya niyetlisin?"
+      },
+      {
+        "k": "warn",
+        "n": "Kalıp: 'intend to do something' (yapmaya niyet etmek) ve edilgen 'be intended for/to' (amaçlanmak, yönelik olmak).",
+        "en": "These quiet study booths are intended for individual reading, not phone calls.",
+        "tr": "Bu sessiz çalışma kabinleri telefon görüşmeleri için değil bireysel okuma için tasarlanmıştır."
+      }
+    ]
+  },
+  "B1-1028": {
+    "ex": "The midday sun grew so intense that even the street cats retreated under shaded steps.",
+    "ext": "Öğle güneşi o kadar yakıcı ve yoğun hale geldi ki sokak kedileri bile gölge basamakların altına çekildi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did the final match stay so intense right up to the final second?",
+        "tr": "Final maçı son saniyeye kadar nasıl bu kadar yüksek gerilimli ve yoğun kaldı?"
+      },
+      {
+        "k": "warn",
+        "n": "Önemli fark: 'intense' = güçlü/yoğun duygu, sıcaklık, ışık, baskı ('intense heat, intense focus'); 'intensive' = kısa sürede çok çaba/kaynak yoğunlaştıran ('intensive course, intensive care').",
+        "en": "She felt a sudden, intense relief when her missing passport turned up in her coat.",
+        "tr": "Kayıp pasaportu montundan çıkınca ani ve derin bir rahatlama hissetti."
+      }
+    ]
+  },
+  "B1-1029": {
+    "ex": "He enrolled in a four-week intensive German course before starting work in Munich.",
+    "ext": "Münih'te işe başlamadan önce dört haftalık yoğunlaştırılmış bir Almanca kursuna kaydoldu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did your uncle move out of the intensive care unit into a regular ward today?",
+        "tr": "Amcan bugün yoğun bakım ünitesinden normal odaya geçti mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Hand-woven silk carpets require months of labour-intensive artistry.",
+        "tr": "El dokuması ipek halılar aylarca süren emek yoğun bir zanaatkarlık gerektirir."
+      }
+    ]
+  },
+  "B1-1030": {
+    "ex": "I had every intention of baking bread tonight, yet I got home far too tired.",
+    "ext": "Bu akşam ekmek pişirmeye tam niyetim vardı ama eve fazlasıyla yorgun döndüm.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you have any intention of selling the vintage motorcycle before that collector called?",
+        "tr": "O koleksiyoncu aramadan önce antika motosikleti satmaya herhangi bir niyetin var mıydı?"
+      },
+      {
+        "k": "warn",
+        "n": "Kalıp: 'have no intention of + -ing' (hiç niyeti olmamak) — 'of' edatından sonra fiile '-ing' gelir!",
+        "en": "She has no intention of leaving her hometown after launching her studio.",
+        "tr": "Stüdyosunu açtıktan sonra memleketinden ayrılmaya hiç niyeti yok."
+      }
+    ]
+  },
+  "B1-1031": {
+    "ex": "He reassured me that nobody had intentionally left my name off the invitation list.",
+    "ext": "Kimsenin adımı davet listesinden kasten çıkarmadığı konusunda bana güvence verdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the architect leave those rough brick arches intentionally unpainted?",
+        "tr": "Mimar o kaba tuğla kemerleri bilerek mi boyasız bıraktı?"
+      },
+      {
+        "k": "ex",
+        "en": "The novel ends ambiguously so readers intentionally draw their own conclusions.",
+        "tr": "Roman, okurların kendi sonuçlarını çıkarması için bilinçli olarak açık uçlu bitiyor."
+      }
+    ]
+  },
+  "B1-1032": {
+    "ex": "Small seminar groups let students interact directly with visiting researchers.",
+    "ext": "Küçük seminer grupları öğrencilerin konuk araştırmacılarla doğrudan etkileşime girmesini sağlar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How do these two medications interact if taken on the same day?",
+        "tr": "Bu iki ilaç aynı gün alınırsa birbiriyle nasıl etkileşime girer?"
+      },
+      {
+        "k": "warn",
+        "n": "Edat: 'interact with someone/something' (biriyle/bir şeyle etkileşime girmek).",
+        "en": "Watching how smoothly the two stray puppies interacted warmed everyone's heart.",
+        "tr": "İki sokak yavrusunun ne kadar uyumlu etkileşim kurduğunu izlemek herkesin içini ısıttı."
+      }
+    ]
+  },
+  "B1-1033": {
+    "ex": "Even in remote jobs, occasional face-to-face interaction keeps team spirit strong.",
+    "ext": "Uzaktan çalışılan işlerde bile ara sıra yüz yüze etkileşim ekip ruhunu güçlü tutar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does the science exhibit encourage hands-on interaction for curious children?",
+        "tr": "Bilim sergisi meraklı çocuklar için dokunarak uygulamalı etkileşimi teşvik ediyor mu?"
+      },
+      {
+        "k": "ex",
+        "en": "Warm daily interaction with customers turned the bookshop into a neighbourhood hub.",
+        "tr": "Müşterilerle sıcak günlük iletişim kitabevini bir mahalle buluşma noktasına dönüştürdü."
+      }
+    ]
+  },
+  "B1-1034": {
+    "ex": "B1 marks the intermediate stage where learners handle most everyday travel and work topics.",
+    "ext": "B1, öğrencilerin günlük seyahat ve iş konularının çoğunu yönetebildiği orta düzeyi gösterir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Should I sign up for the beginner pottery workshop or the intermediate class?",
+        "tr": "Başlangıç seviyesi seramik atölyesine mi yoksa orta düzey sınıfa mı kaydolmalıyım?"
+      },
+      {
+        "k": "ex",
+        "en": "The ferry makes two intermediate stops at small fishing islands before reaching the mainland.",
+        "tr": "Feribot anakaraya ulaşmadan önce küçük balıkçı adalarında iki ara durak yapıyor."
+      }
+    ]
+  },
+  "B1-1035": {
+    "ex": "During the twenty-minute intermission, audience members strolled out onto the marble terrace.",
+    "ext": "Yirmi dakikalık perde arasında izleyiciler mermer terasa çıkıp dolaştı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can we order coffee at the theatre bar before the show so it's ready at intermission?",
+        "tr": "Perde arasında hazır olması için oyundan önce tiyatro barında kahve sipariş edebilir miyiz?"
+      },
+      {
+        "k": "warn",
+        "n": "US / UK farkı: Tiyatro veya konser arası için ABD'de 'intermission', İngiltere'de ise daha çok 'interval' kullanılır.",
+        "en": "The orchestra returned promptly after the intermission for the final movement.",
+        "tr": "Orkestra son bölüm için aranın ardından tam vaktinde geri döndü."
+      }
+    ]
+  },
+  "B1-1036": {
+    "ex": "Our company prefers promoting staff through internal job postings whenever possible.",
+    "ext": "Şirketimiz mümkün olduğunda çalışanları kurum içi iş ilanlarıyla terfi ettirmeyi tercih ediyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the clinic check for any internal bruising after his cycling fall?",
+        "tr": "Bisikletten düştükten sonra klinik herhangi bir iç zedelenme olup olmadığını kontrol etti mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Regional airlines run frequent internal flights linking coastal towns with Ankara.",
+        "tr": "Bölgesel hava yolları sahil kasabalarını Ankara'ya bağlayan sık iç hat uçuşları düzenliyor."
+      }
+    ]
+  },
+  "B1-1037": {
+    "ex": "Her animated short film won praise internationally after premiering in Annecy.",
+    "ext": "Kısa animasyon filmi Annecy'deki ilk gösteriminin ardından uluslararası düzeyde övgü topladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does this artisan olive oil cooperative ship its glass bottles internationally?",
+        "tr": "Bu zanaat zeytinyağı kooperatifi cam şişelerini yurt dışına gönderiyor mu?"
+      },
+      {
+        "k": "ex",
+        "en": "The university is internationally recognised for its earthquake engineering research.",
+        "tr": "Üniversite deprem mühendisliği araştırmalarıyla dünya çapında tanınıyor."
+      }
+    ]
+  },
+  "B1-1038": {
+    "ex": "Excuse me, I hate to interrupt, yet you left your train ticket on the counter.",
+    "ext": "Affedersiniz, sözünüzü bölmek istemem ama tren biletinizi tezgahın üstünde unuttunuz.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did a sudden hailstorm interrupt the open-air violin recital last night?",
+        "tr": "Dün geceki açık hava keman resitalini ani bir dolu fırtınası mı yarıda kesti?"
+      },
+      {
+        "k": "ex",
+        "en": "Good listeners let others finish a complete thought before speaking rather than interrupting.",
+        "tr": "İyi dinleyiciler sözünü kesmek yerine karşısındakinin düşüncesini tamamlamasına izin verir."
+      }
+    ]
+  },
+  "B1-1039": {
+    "ex": "Express coaches leave the terminal at regular fifteen-minute intervals all day.",
+    "ext": "Ekspres otobüsler gün boyu düzenli on beş dakikalık aralıklarla terminalden kalkıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Shall we meet in the foyer during the concert interval to stretch our legs?",
+        "tr": "Konser arasında biraz bacaklarımızı açmak için fuayede buluşalım mı?"
+      },
+      {
+        "k": "sense",
+        "l": "ara / fasıla (İng. tiyatro, hava durumu)",
+        "en": "Forecasters expect light showers with bright sunny intervals this afternoon.",
+        "tr": "Meteoroloji uzmanları bu öğleden sonra güneşli aralıklarla hafif sağanaklar bekliyor."
+      }
+    ]
+  },
+  "B1-1040": {
+    "ex": "A thoughtful journalist always gives the interviewee enough quiet time to reflect.",
+    "ext": "Özenli bir gazeteci röportaj yaptığı kişiye düşünmesi için her zaman yeterli sessiz süre tanır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Should an interviewee bring two printed copies of their portfolio to the meeting?",
+        "tr": "Mülakata giren bir aday görüşmeye portfolyosunun iki basılı kopyasını getirmeli mi?"
+      },
+      {
+        "k": "warn",
+        "n": "Ek farkı: '-er' işi yapan kişi ('interviewer' = mülakatı yapan), '-ee' ise işten etkilenen kişi ('interviewee' = mülakata giren aday).",
+        "en": "Offering a glass of water right away puts any nervous interviewee at ease.",
+        "tr": "Hemen bir bardak su ikram etmek gergin herhangi bir mülakat adayını rahatlatır."
+      }
+    ]
+  },
+  "B1-1041": {
+    "ex": "The author's brief introduction explains how she gathered folk recipes across twelve villages.",
+    "ext": "Yazarın kısa giriş bölümü on iki köyden halk tariflerini nasıl derlediğini açıklıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Has the introduction of contactless cards sped up boarding on city buses?",
+        "tr": "Temassız kartların devreye girmesi şehir içi otobüslere binişi hızlandırdı mı?"
+      },
+      {
+        "k": "sense",
+        "l": "tanıştırma / ilk karşılaşma",
+        "en": "After quick introductions around the table, we jumped straight into the design review.",
+        "tr": "Masa etrafında hızlı tanışmaların ardından doğrudan tasarım incelemesine geçtik."
+      }
+    ]
+  },
+  "B1-1042": {
+    "ex": "The museum gallery traces how coastal forts defended the bay against sea invasions.",
+    "ext": "Müze galerisi kıyı kalelerinin koyu deniz istilalarına karşı nasıl savunduğunu anlatıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you consider tracking apps without clear consent an invasion of personal privacy?",
+        "tr": "Açık rıza olmadan çalışan izleme uygulamalarını özel hayatın gizliliğine bir müdahale sayar mısın?"
+      },
+      {
+        "k": "sense",
+        "l": "özel hayata müdahale (invasion of privacy)",
+        "en": "Every July, the quiet fishing harbour prepares for the cheerful invasion of holidaymakers.",
+        "tr": "Her temmuz sakin balıkçı limanı tatilcilerin neşeli akınına hazırlanır."
+      }
+    ]
+  },
+  "B1-1043": {
+    "ex": "The city plans to invest heavily in shaded walkways and reliable electric trams.",
+    "ext": "Şehir gölgeli yürüyüş yollarına ve güvenilir elektrikli tramvaylara büyük yatırım yapmayı planlıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is it smarter to invest in a durable pair of hiking boots rather than replacing cheap ones?",
+        "tr": "Ucuzlarını sürekli yenilemek yerine dayanıklı bir çift yürüyüş botuna yatırım yapmak daha akıllıca değil mi?"
+      },
+      {
+        "k": "warn",
+        "n": "Edat: 'invest money/time/energy IN something' ('invest in education').",
+        "en": "Investing twenty focused minutes a day in vocabulary pays off remarkably fast.",
+        "tr": "Günde odaklanmış yirmi dakikayı kelime çalışmasına yatırmak şaşırtıcı hızda karşılığını verir."
+      }
+    ]
+  },
+  "B1-1044": {
+    "ex": "Fire inspectors launched a careful investigation to find what sparked the warehouse blaze.",
+    "ext": "İtfaiye müfettişleri depo yangınını neyin başlattığını bulmak için titiz bir soruşturma başlattı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How long will the independent investigation into the bridge cracks take?",
+        "tr": "Köprüdeki çatlaklarla ilgili bağımsız inceleme ne kadar sürecek?"
+      },
+      {
+        "k": "ex",
+        "en": "The matter is still under investigation, so officials have not released details yet.",
+        "tr": "Konu hala soruşturma aşamasında olduğu için yetkililer henüz ayrıntı paylaşmadı."
+      }
+    ]
+  },
+  "B1-1045": {
+    "ex": "Thank you so much for your kind invitation to the opening night of your photo show.",
+    "ext": "Fotoğraf serginin açılış gecesine nazik davetin için çok teşekkür ederim.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have you sent out the wedding invitations to your relatives abroad yet?",
+        "tr": "Yurt dışındaki akrabalarına düğün davetiyelerini henüz gönderdin mi?"
+      },
+      {
+        "k": "warn",
+        "n": "Edat: 'an invitation TO an event' ('invitation to dinner / to the wedding'); 'invitation for' değil!",
+        "en": "She gladly accepted the invitation to speak at the regional design summit.",
+        "tr": "Bölgesel tasarım zirvesinde konuşma davetini memnuniyetle kabul etti."
+      }
+    ]
+  },
+  "B1-1046": {
+    "ex": "He jumped involuntarily when a seagull swooped right past his coffee cup.",
+    "ext": "Bir martı tam kahve fincanının yanından dalış yapınca istemsizce sıçradı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you shiver involuntarily the moment we stepped out of the warm train?",
+        "tr": "Sıcak trenden adımımızı attığımız an elinde olmadan titredin mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Her eyelids blinked involuntarily as the camera flash went off in the dim room.",
+        "tr": "Loş odada kamera flaşı patlayınca göz kapakları istemsizce kırpıldı."
+      }
+    ]
+  },
+  "B1-1047": {
+    "ex": "Being a museum curator involves far more archival research than most visitors realise.",
+    "ext": "Müze küratörü olmak çoğu ziyaretçinin sandığından çok daha fazla arşiv araştırması içerir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does your new engineering role involve travelling to construction sites every week?",
+        "tr": "Yeni mühendislik görevin her hafta şantiyelere seyahat etmeyi kapsıyor mu?"
+      },
+      {
+        "k": "warn",
+        "n": "Dilbilgisi kuralı: 'involve' fiilinden sonra başka bir fiil gelirse daima '-ing' alır ('involve working late'); 'involve to work' YANLIŞTIR!",
+        "en": "Our school loves to involve local grandparents in the annual harvest fair.",
+        "tr": "Okulumuz yıllık hasat şenliğine mahallenin büyükanne ve büyükbabalarını dahil etmeyi çok seviyor."
+      }
+    ]
+  },
+  "B1-1048": {
+    "ex": "Getting involved in a campus theatre club helped him make lifelong friends.",
+    "ext": "Kampüs tiyatro kulübüne dahil olmak ömür boyu sürecek dostluklar kurmasına yardım etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How many coastal municipalities were involved in cleaning up the bay?",
+        "tr": "Koyun temizlenmesine kaç kıyı belediyesi dahil oldu?"
+      },
+      {
+        "k": "warn",
+        "n": "Edat: 'be/get involved IN an activity or project' ('involved in community work').",
+        "en": "Restoring a century-old stone house turned out to be far more involved than we expected.",
+        "tr": "Yüzyıllık bir taş evi restore etmek beklediğimizden çok daha karmaşık çıktı."
+      }
+    ]
+  },
+  "B1-1049": {
+    "ex": "Linen shirts look crispest if you iron them while they are still slightly damp.",
+    "ext": "Keten gömlekler hala hafif nemliyken ütülersen en düzgün görünümünü alır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you remember to unplug the steam iron before we left the flat?",
+        "tr": "Daireden çıkmadan önce buharlı ütünün fişini çekmeyi hatırladın mı?"
+      },
+      {
+        "k": "sense",
+        "l": "isim: demir (metal / mineral)",
+        "en": "Spinach, lentils, and dried apricots are all rich plant sources of iron.",
+        "tr": "Ispanak, mercimek ve kuru kayısı hepsi zengin bitkisel demir kaynaklarıdır."
+      },
+      {
+        "k": "warn",
+        "n": "Telaffuz tuzağı! 'iron' kelimesindeki 'r' neredeyse hiç duyulmaz: İngiliz İngilizcesinde /ˈaɪən/, ABD'de /ˈaɪərn/ diye okunur ('ay-ron' DEĞİL!).",
+        "en": "An ornate wrought-iron gate opens onto the quiet botanical courtyard.",
+        "tr": "Süslü bir ferforje demir kapı sakin botanik avlusuna açılıyor."
+      }
+    ]
+  },
+  "B1-1050": {
+    "ex": "I listen to a history podcast on Sunday evenings while doing the ironing.",
+    "ext": "Pazar akşamları ütü yaparken bir tarih podcast'i dinliyorum.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Where did you fold the ironing board after finishing your work shirts?",
+        "tr": "İş gömleklerini bitirdikten sonra ütü masasını nereye katlayıp koydun?"
+      },
+      {
+        "k": "warn",
+        "n": "Fiil eşleşmesi ve sayılamazlık: 'do the ironing' (ütü yapmak — 'make the ironing' değil) ve 'ironing' sayılamaz.",
+        "en": "Hanging shirts neatly on hangers straight from the washer cuts my ironing in half.",
+        "tr": "Gömlekleri makineden çıkar çıkmaz askılara düzgünce asmak ütü işimi yarıya indiriyor."
+      }
+    ]
+  },
+  "B1-1051": {
+    "ex": "Practising English irregular verbs in short sentences makes forms like went and brought stick.",
+    "ext": "İngilizce düzensiz fiilleri kısa cümleler içinde çalışmak went ve brought gibi biçimlerin akılda kalmasını sağlar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do doctors worry about an irregular heartbeat even when someone feels fine?",
+        "tr": "Bir kişi kendini iyi hissetse bile doktorlar düzensiz kalp atışından endişelenir mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Working irregular night shifts made it difficult for him to keep a steady sleep routine.",
+        "tr": "Düzensiz gece vardiyalarında çalışmak onun sabit bir uyku düzeni tutturmasını zorlaştırdı."
+      }
+    ]
+  },
+  "B1-1052": {
+    "ex": "Harsh scented laundry detergents can easily irritate sensitive winter skin.",
+    "ext": "Sert kokulu çamaşır deterjanları hassas kış cildini kolayca tahriş edebilir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does loud chewing in a quiet library irritate you as much as it irritates me?",
+        "tr": "Sessiz bir kütüphanede yüksek sesle bir şey çiğnemek seni de benim kadar sinirlendiriyor mu?"
+      },
+      {
+        "k": "ex",
+        "en": "It really irritated commuters when the ticket machines stopped taking coins.",
+        "tr": "Bilet makinelerinin bozuk para kabul etmeyi bırakması yolcuları gerçekten sinirlendirdi."
+      }
+    ]
+  },
+  "B1-1053": {
+    "ex": "We spent a breezy week cycling across the Scottish Isle of Skye.",
+    "ext": "İskoçya'nın Skye Adası boyunca bisiklet sürerek rüzgarlı bir hafta geçirdik.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the ferry pass that rocky emerald isle right outside the harbour?",
+        "tr": "Feribot limanın hemen dışındaki o kayalık zümrüt adacığın yanından geçti mi?"
+      },
+      {
+        "k": "warn",
+        "n": "Telaffuz: 'isle' kelimesindeki 's' harfi OKUNMAZ (/aɪl/); koridor anlamındaki 'aisle' ile birebir eşseslidir.",
+        "en": "Poets often call Ireland the Emerald Isle because of its lush green hills.",
+        "tr": "Şairler yemyeşil tepeleri yüzünden İrlanda'ya sık sık Zümrüt Ada der."
+      }
+    ]
+  },
+  "B1-1054": {
+    "ex": "Patients with highly contagious fevers were cared for in quiet isolation rooms.",
+    "ext": "Yüksek bulaşıcılığa sahip ateşli hastalara sessiz izolasyon odalarında bakım verildi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How do winter lighthouse keepers cope with weeks of geographical isolation?",
+        "tr": "Kışın deniz feneri bekçileri haftalarca süren coğrafi yalnızlıkla nasıl baş ediyor?"
+      },
+      {
+        "k": "sense",
+        "l": "tek başına / bağlamdan kopuk (in isolation)",
+        "en": "Never judge a single sentence in isolation without reading the whole paragraph.",
+        "tr": "Tüm paragrafı okumadan tek bir cümleyi tek başına yargılama."
+      }
+    ]
+  },
+  "B1-1055": {
+    "ex": "International bans on the ivory trade are vital to protecting wild elephants.",
+    "ext": "Fildişi ticaretine yönelik uluslararası yasaklar vahşi filleri korumak için hayati önem taşıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did she choose pure white or warm ivory silk for her wedding scarf?",
+        "tr": "Düğün şalı için saf beyaz mı yoksa sıcak fildişi rengi ipek mi seçti?"
+      },
+      {
+        "k": "ex",
+        "en": "Older pianos from a century ago often had keys topped with antique ivory.",
+        "tr": "Bir asır önceki eski piyanoların tuşları çoğunlukla antika fildişiyle kaplıydı."
+      }
+    ]
+  },
+  "B1-1056": {
+    "ex": "The museum case displays a delicately carved green jade pendant from the Ming era.",
+    "ext": "Müze vitrini Ming döneminden kalma ince işlenmiş yeşil yeşim taşı bir kolye ucu sergiliyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is that smooth jade bracelet a family heirloom from your grandmother?",
+        "tr": "O pürüzsüz yeşim bilezik büyükannenden kalma bir aile yadigarı mı?"
+      },
+      {
+        "k": "ex",
+        "en": "Clear glacial meltwater turned the mountain lagoon a stunning shade of jade.",
+        "tr": "Berrak buzul eriyik suyu dağ lagününü büyüleyici bir yeşim yeşili tonuna boyadı."
+      }
+    ]
+  },
+  "B1-1057": {
+    "ex": "The judge sentenced the repeat offender to six months in county jail.",
+    "ext": "Hakim suçu tekrarlayan sanığa ilçe hapishanesinde altı ay hapis cezası verdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the historical walking tour visit the nineteenth-century stone gaol by the river?",
+        "tr": "Tarihi yürüyüş turu nehir kenarındaki on dokuzuncu yüzyıl taş hapishanesine uğradı mı?"
+      },
+      {
+        "k": "warn",
+        "n": "Yazım ve telaffuz: 'gaol' eski İngiliz/Avustralya yazımıdır ama 'jail' ile birebir aynı okunur (/dʒeɪl/). Ayrıca 'in jail' kalıbında 'the' kullanılmaz.",
+        "en": "After two nights in jail, the mistaken suspect was released with an apology.",
+        "tr": "Hapiste geçen iki gecenin ardından yanlışlıkla tutulan şüpheli özür dilenerek serbest bırakıldı."
+      }
+    ]
+  },
+  "B1-1058": {
+    "ex": "Could you help me twist open this tight jar of homemade fig jam?",
+    "ext": "Bu sıkı ev yapımı incir reçeli kavanozunu çevirip açmama yardım edebilir misin?",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you wash and reuse glass honey jars to store dry spices and lentils?",
+        "tr": "Cam bal kavanozlarını yıkayıp kuru baharat ve mercimek saklamak için yeniden kullanır mısın?"
+      },
+      {
+        "k": "ex",
+        "en": "My mother lined up twelve sealed jars of pickled peppers along the pantry shelf.",
+        "tr": "Annem kiler rafı boyunca on iki kapalı kavanoz biber turşusu dizdi."
+      }
+    ]
+  },
+  "B1-1059": {
+    "ex": "A small quartet played smooth acoustic jazz on the courtyard stage every Friday.",
+    "ext": "Küçük bir dörtlü her cuma avlu sahnesinde yumuşak akustik caz çalıyordu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you enjoy listening to instrumental jazz while reading on rainy evenings?",
+        "tr": "Yağmurlu akşamlarda kitap okurken enstrümantal caz dinlemekten hoşlanır mısın?"
+      },
+      {
+        "k": "ex",
+        "en": "The city's annual summer jazz festival attracts saxophonists from all over Europe.",
+        "tr": "Şehrin yıllık yaz caz festivali Avrupa'nın dört bir yanından saksafoncuları çekiyor."
+      }
+    ]
+  },
+  "B1-1060": {
+    "ex": "I have to admit I felt slightly jealous when she showed me photos of Kyoto in blossom.",
+    "ext": "Bana çiçek açmış Kyoto fotoğraflarını gösterdiğinde biraz kıskandığımı itiraf etmeliyim.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why does your older cat get jealous whenever the new kitten sits on your lap?",
+        "tr": "Yeni yavru kedi kucağına oturduğunda büyük kedin neden kıskanıyor?"
+      },
+      {
+        "k": "warn",
+        "n": "Edat tuzağı! 'jealous OF someone/something' kullanılır ('jealous from' veya 'jealous about' değil).",
+        "en": "True friends celebrate your success instead of feeling jealous of it.",
+        "tr": "Gerçek dostlar başarını kıskanmak yerine seninle birlikte kutlar."
+      }
+    ]
+  },
+  "B1-1061": {
+    "ex": "Visitors queued for half an hour to view the royal crown jewels behind thick glass.",
+    "ext": "Ziyaretçiler kalın camın arkasındaki kraliyet taç mücevherlerini görmek için yarım saat sıraya girdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Isn't that restored Ottoman library the true architectural jewel of the whole town?",
+        "tr": "O restore edilmiş Osmanlı kütüphanesi tüm kasabanın gerçek mimari mücevheri değil mi?"
+      },
+      {
+        "k": "sense",
+        "l": "mecazi: inci / en değerli parça",
+        "en": "The quiet botanical garden is a hidden jewel right in the middle of the bustling city.",
+        "tr": "Sakin botanik bahçesi hareketli şehrin tam ortasında saklı bir mücevherdir."
+      }
+    ]
+  },
+  "B1-1062": {
+    "ex": "I like to jog slowly along the waterfront path before breakfast clears the mist.",
+    "ext": "Kahvaltıdan önce sis dağılmadan sahil yolu boyunca hafif tempoda koşmayı seviyorum.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does that old photograph jog your memory about the name of our guide?",
+        "tr": "O eski fotoğraf rehberimizin adını hatırlaman için hafızanı tazeledi mi?"
+      },
+      {
+        "k": "sense",
+        "l": "hafızayı canlandırmak (jog one's memory)",
+        "en": "He jogged three laps around the park and finished with gentle calf stretches.",
+        "tr": "Parkın etrafında üç tur hafif koşu yaptı ve yumuşak baldır esnetmeleriyle bitirdi."
+      }
+    ]
+  },
+  "B1-1063": {
+    "ex": "Early morning jogging gave her the energy to handle long hospital shifts.",
+    "ext": "Sabah erken yapılan hafif tempolu koşu ona uzun hastane nöbetlerini kaldıracak enerjiyi verdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you go jogging alone with headphones or with a neighbourhood running group?",
+        "tr": "Hafif koşuya kulaklıkla tek başına mı çıkıyorsun yoksa mahalle koşu grubuyla mı?"
+      },
+      {
+        "k": "ex",
+        "en": "Invest in cushioned trainers before taking up regular jogging on paved roads.",
+        "tr": "Asfalt yollarda düzenli koşuya başlamadan önce yastıklamalı spor ayakkabı al."
+      }
+    ]
+  },
+  "B1-1064": {
+    "ex": "The clean-river project was a joint effort between local schools and marine scientists.",
+    "ext": "Temiz nehir projesi yerel okullar ile deniz bilimcileri arasındaki ortak bir çalışmaydı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you and your partner open a joint bank account to pay household bills?",
+        "tr": "Ev faturalarını ödemek için eşinle ortak bir banka hesabı açtınız mı?"
+      },
+      {
+        "k": "ex",
+        "en": "Both universities issued a joint statement welcoming the new student exchange grant.",
+        "tr": "Her iki üniversite de yeni öğrenci değişim hibesini memnuniyetle karşılayan ortak bir açıklama yayımladı."
+      }
+    ]
+  },
+  "B1-1065": {
+    "ex": "Her study on urban pollinators was accepted by a leading international biology journal.",
+    "ext": "Kent tozlayıcıları üzerine çalışması önde gelen uluslararası bir biyoloji dergisi tarafından kabul edildi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you keep a travel journal with ticket stubs and sketches whenever you go abroad?",
+        "tr": "Yurt dışına her çıktığında bilet koçanları ve çizimlerle bir gezi günlüğü tutar mısın?"
+      },
+      {
+        "k": "warn",
+        "n": "Fark: Günlük gazete = 'newspaper', magazin/haftalık dergi = 'magazine', akademik/bilimsel dergi veya kişisel günlük = 'journal'!",
+        "en": "Writing three lines in a daily journal helped him clear his head before sleep.",
+        "tr": "Günlüğüne her gün üç satır yazmak uyumadan önce zihnini boşaltmasına yardımcı oldu."
+      }
+    ]
+  },
+  "B1-1066": {
+    "ex": "An investigative journalist spent six months interviewing fishermen along the coast.",
+    "ext": "Araştırmacı bir gazeteci altı ay boyunca kıyıdaki balıkçılarla röportajlar yaptı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What qualities distinguish a truly fair journalist from someone chasing quick clicks?",
+        "tr": "Gerçekten adil bir gazeteciyi sadece hızlı tıklanma peşinde koşandan ayıran özellikler nelerdir?"
+      },
+      {
+        "k": "ex",
+        "en": "A crowd of journalists waited outside the summit hall for the final briefing.",
+        "tr": "Bir grup gazeteci son bilgilendirme için zirve salonunun dışında bekledi."
+      }
+    ]
+  },
+  "B1-1067": {
+    "ex": "We decided to trust the mountain guide's judgment and turn back before the fog thickened.",
+    "ext": "Dağ rehberinin muhakemesine güvenmeye ve sis yoğunlaşmadan geri dönmeye karar verdik.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Shouldn't we reserve judgement until we have heard both sides of the story?",
+        "tr": "Hikayenin her iki tarafını da dinleyene kadar yargıda bulunmaktan kaçınmamız gerekmez mi?"
+      },
+      {
+        "k": "warn",
+        "n": "Yazım: ABD ve hukuk metinlerinde 'judgment' ('e'siz), genel İngiliz İngilizcesinde ise 'judgement' ('e'li) yaygındır; ikisi de doğrudur.",
+        "en": "Calling off the sailing lesson in rising wind showed sound judgment.",
+        "tr": "Şiddetlenen rüzgarda yelken dersini iptal etmek yerinde bir muhakeme göstergesiydi."
+      }
+    ]
+  },
+  "B1-1068": {
+    "ex": "The waiter brought a chilled glass jug of water with fresh mint leaves to our table.",
+    "ext": "Garson masamıza taze nane yapraklı soğutulmuş cam bir sürahi su getirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Could you pass the little ceramic milk jug for my black tea, please?",
+        "tr": "Siyah çayım için küçük seramik süt sürahisini uzatabilir misin lütfen?"
+      },
+      {
+        "k": "ex",
+        "en": "Use a measuring jug to add exactly two hundred millilitres of warm broth.",
+        "tr": "Tam iki yüz mililitre ılık et suyu eklemek için bir ölçü sürahisi kullan."
+      }
+    ]
+  },
+  "B1-1069": {
+    "ex": "Nothing beats biting into a ripe, juicy Bursa peach on a warm August afternoon.",
+    "ext": "Sıcak bir ağustos öğleden sonrasında olgun ve sulu bir Bursa şeftalisini ısırmanın yerini hiçbir şey tutmaz.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Are these blood oranges sweet and juicy enough for fresh breakfast juice?",
+        "tr": "Bu kan portakalları taze kahvaltı suyu için yeterince tatlı ve sulu mu?"
+      },
+      {
+        "k": "sense",
+        "l": "günlük: merak uyandıran / sansasyonel",
+        "en": "The memoir left out juicy rumours and focused instead on the artist's craft.",
+        "tr": "Anı kitabı merak uyandıran dedikoduları dışarıda bırakıp sanatçının zanaatına odaklandı."
+      }
+    ]
+  },
+  "B1-1070": {
+    "ex": "Take a thick wool jumper—the ferry deck gets chilly once the sun dips.",
+    "ext": "Kalın bir yün kazak al; güneş batınca feribot güvertesi serinliyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did your grandmother knit that forest-green cable jumper by hand?",
+        "tr": "O orman yeşili saç örgülü kazağı büyükannen elle mi ördü?"
+      },
+      {
+        "k": "warn",
+        "n": "UK / US farkı! İngiliz İngilizcesinde 'jumper' = kazak (ABD'de 'sweater'); ABD'de 'jumper' ise kolsuz salopet elbise anlamına gelir.",
+        "en": "The young high jumper cleared two metres on his very first attempt.",
+        "tr": "Genç yüksek atlamacı daha ilk denemesinde iki metreyi geçti."
+      }
+    ]
+  },
+  "B1-1071": {
+    "ex": "Bright parrots called from the canopy as our boat drifted deeper into the jungle.",
+    "ext": "Teknemiz balta girmemiş ormanın derinliklerine süzülürken parlak papağanlar ağaç tepelerinden sesleniyordu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did the botanist keep her field notes dry during weeks of jungle rain?",
+        "tr": "Botanikçi haftalarca süren cangıl yağmurlarında saha notlarını nasıl kuru tuttu?"
+      },
+      {
+        "k": "sense",
+        "l": "beton yığını (concrete jungle)",
+        "en": "Planting pocket parks softens the harsh feel of a dense concrete jungle.",
+        "tr": "Cep parkları dikmek yoğun bir beton ormanının sert havasını yumuşatır."
+      }
+    ]
+  },
+  "B1-1072": {
+    "ex": "Families gathered calmly outside the courthouse calling for fair and timely justice.",
+    "ext": "Aileler adil ve zamanında adalet çağrısı yaparak adliye binasının önünde sakin biçimde toplandı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did my quick phone snapshot really do justice to that dramatic purple sunset?",
+        "tr": "Hızlı telefon çekimim o çarpıcı mor gün batımının hakkını gerçekten verdi mi?"
+      },
+      {
+        "k": "sense",
+        "l": "hakkını vermek (do justice to)",
+        "en": "No postcard can truly do justice to the silence of the morning valley.",
+        "tr": "Hiçbir kartpostal sabah vadisinin sessizliğinin hakkını gerçekten veremez."
+      }
+    ]
+  },
+  "B1-1073": {
+    "ex": "Sit down and rest—I'll put the kettle on and make us a pot of Earl Grey.",
+    "ext": "Oturup dinlen; ben su ısıtıcısını açıp ikimize bir demlik Earl Grey demleyeyim.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can we descale the electric kettle with a little vinegar and warm water?",
+        "tr": "Elektrikli su ısıtıcısının kirecini biraz sirke ve ılık suyla temizleyebilir miyiz?"
+      },
+      {
+        "k": "ex",
+        "en": "The whistling stovetop kettle signalled from the kitchen that the water had boiled.",
+        "tr": "Düdüklü ocak çaydanlığı mutfaktan suyun kaynadığını haber verdi."
+      }
+    ]
+  },
+  "B1-1074": {
+    "ex": "Using keyboard shortcuts for copying and switching tabs saves hours every week.",
+    "ext": "Kopyalama ve sekme değiştirme için klavye kısayolları kullanmak her hafta saatler kazandırır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does your sister play the portable electric keyboard in her university indie band?",
+        "tr": "Kız kardeşin üniversitedeki indie grubunda taşınabilir org mu çalıyor?"
+      },
+      {
+        "k": "ex",
+        "en": "Never balance a full cup of tea right beside your laptop keyboard.",
+        "tr": "Dolu bir çay fincanını asla dizüstü bilgisayar klavyenin hemen yanına koyma."
+      }
+    ]
+  },
+  "B1-1075": {
+    "ex": "Strict international laws ban the unlawful killing of endangered sea mammals.",
+    "ext": "Katı uluslararası yasalar nesli tükenmekte olan deniz memelilerinin yasa dışı öldürülmesini yasaklıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the crime novel open with detectives investigating a mysterious killing in a snowy village?",
+        "tr": "Polisiye roman dedektiflerin karlı bir köydeki gizemli bir cinayeti araştırmasıyla mı açılıyordu?"
+      },
+      {
+        "k": "sense",
+        "l": "deyim: büyük kar etmek (make a killing)",
+        "en": "Early investors made a killing when the tiny battery startup went public.",
+        "tr": "Minik pil girişimi halka açıldığında ilk yatırımcılar büyük bir servet kazandı."
+      }
+    ]
+  },
+  "B1-1076": {
+    "ex": "A small act of everyday kindness can completely turn around a stranger's rough day.",
+    "ext": "Gündelik küçük bir nezaket davranışı bir yabancının zor gününü tamamen tersine çevirebilir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have you ever experienced unexpected kindness from a local while lost abroad?",
+        "tr": "Yurt dışında kaybolduğunda bir yerliden beklenmedik bir iyilik gördüğün oldu mu?"
+      },
+      {
+        "k": "ex",
+        "en": "I will never forget the kindness of the shopkeeper who lent me his own umbrella.",
+        "tr": "Bana kendi şemsiyesini ödünç veren esnafın iyiliğini asla unutmayacağım."
+      }
+    ]
+  },
+  "B1-1077": {
+    "ex": "A ginger kitten curled up fast asleep inside the warm laundry basket.",
+    "ext": "Sarman bir kedi yavrusu sıcak çamaşır sepetinin içinde kıvrılıp mışıl mışıl uyudu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How old should a rescue kitten be before it can safely leave its mother?",
+        "tr": "Kurtarılan bir yavru kedi annesinden güvenle ayrılmadan önce kaç haftalık olmalıdır?"
+      },
+      {
+        "k": "ex",
+        "en": "The playful kitten chased a stray sunbeam all across the wooden hallway.",
+        "tr": "Oyuncu kedi yavrusu ahşap koridor boyunca bir güneş ışığı lekesinin peşinden koştu."
+      }
+    ]
+  },
+  "B1-1078": {
+    "ex": "My mother taught me how to knit a simple striped scarf during a snowy winter break.",
+    "ext": "Annem karlı bir kış tatilinde bana basit çizgili bir atkı örmeyi öğretti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How many balls of merino wool does it take to knit a cosy winter hat?",
+        "tr": "Sıcak tutan bir kış beresi örmek için kaç yumak merinos yünü gerekir?"
+      },
+      {
+        "k": "warn",
+        "n": "Telaffuz ve çekim: Başındaki 'k' OKUNMAZ (/nɪt/). Geçmiş zaman biçimi genellikle 'knitted' (bazen bileşiklerde 'knit': 'a hand-knit sweater') olur.",
+        "en": "She knitted tiny yellow wool socks for her best friend's newborn baby.",
+        "tr": "En yakın arkadaşının yeni doğan bebeği için minik sarı yün çoraplar ördü."
+      }
+    ]
+  }
+}

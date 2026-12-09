@@ -1,0 +1,1588 @@
+{
+  "B2-0777": {
+    "ex": "This breathable cotton fabric keeps you cool during humid summer afternoons.",
+    "ext": "Bu nefes alan pamuklu kumaş, nemli yaz öğleden sonralarında sizi serin tutar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Should we wash this delicate fabric by hand instead of using the machine?",
+        "tr": "Bu hassas kumaşı makine yerine elde mi yıkamalıyız?"
+      },
+      {
+        "k": "sense",
+        "l": "toplumsal doku / temel yapı",
+        "en": "Long-term unemployment can slowly weaken the social fabric of a small town.",
+        "tr": "Uzun süreli işsizlik, küçük bir kasabanın toplumsal dokusunu yavaş yavaş zayıflatabilir."
+      },
+      {
+        "k": "warn",
+        "n": "Sahte arkadaş (false friend): 'fabric' Türkçe 'fabrika' demek değildir; kumaş veya doku anlamına gelir. 'Fabrika' için 'factory' kullanılır.",
+        "en": "The local textile factory weaves silk fabric for international fashion houses.",
+        "tr": "Yerel tekstil fabrikası, uluslararası moda evleri için ipek kumaş dokuyor."
+      }
+    ]
+  },
+  "B2-0778": {
+    "ex": "We had a fabulous dinner overlooking the harbor on our last night in Crete.",
+    "ext": "Girit'teki son gecemizde limana bakan harika bir akşam yemeği yedik.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Didn't the orchestra do a fabulous job with the film's final score?",
+        "tr": "Orkestra filmin final müziğinde muhteşem bir iş çıkarmadı mı?"
+      },
+      {
+        "k": "warn",
+        "n": "'Fabulous' güçlü (extreme) bir sıfattır; 'very fabulous' yerine 'absolutely fabulous' veya tek başına kullanılır.",
+        "en": "She looked absolutely fabulous in that emerald dress at the awards gala.",
+        "tr": "Ödül galasında o zümrüt yeşili elbiseyle gerçekten göz kamaştırıcı görünüyordu."
+      }
+    ]
+  },
+  "B2-0779": {
+    "ex": "The new online portal will facilitate faster communication between parents and teachers.",
+    "ext": "Yeni çevrimiçi portal, veliler ile öğretmenler arasında daha hızlı iletişimi kolaylaştıracak.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How can a neutral mediator facilitate a fair agreement between the two sides?",
+        "tr": "Tarafsız bir arabulucu iki taraf arasında adil bir anlaşmayı nasıl kolaylaştırabilir?"
+      },
+      {
+        "k": "warn",
+        "n": "'Facilitate' resmî bir geçişli fiildir ve doğrudan nesne alır; ardından 'for' veya 'to' getirilmez.",
+        "en": "Clear signage at the airport helps facilitate smooth transfers for connecting passengers.",
+        "tr": "Havalimanındaki net tabelalar, aktarmalı yolcular için sorunsuz geçişi kolaylaştırmaya yardımcı olur."
+      }
+    ]
+  },
+  "B2-0780": {
+    "ex": "The university invested heavily in modern research facilities and student housing.",
+    "ext": "Üniversite, modern araştırma tesislerine ve öğrenci yurtlarına büyük yatırım yaptı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does the sports center offer childcare facilities for parents during evening classes?",
+        "tr": "Spor merkezi akşam dersleri sırasında ebeveynler için çocuk bakım olanakları sunuyor mu?"
+      },
+      {
+        "k": "warn",
+        "n": "Tesisler/olanaklar anlamında neredeyse her zaman çoğul 'facilities' kullanılır ve çoğul fiil alır.",
+        "en": "Medical facilities in remote mountain villages have improved significantly over the decade.",
+        "tr": "Uzak dağ köylerindeki sağlık olanakları son on yılda önemli ölçüde gelişti."
+      }
+    ]
+  },
+  "B2-0781": {
+    "ex": "Price was not the only factor in our decision to switch suppliers.",
+    "ext": "Tedarikçi değiştirme kararımızda tek etken fiyat değildi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What factor played the biggest role in the team's sudden turnaround?",
+        "tr": "Takımın ani toparlanmasında en büyük rolü hangi etken oynadı?"
+      },
+      {
+        "k": "sense",
+        "l": "çarpan (matematik)",
+        "en": "Students learned how to find every prime factor of a three-digit number.",
+        "tr": "Öğrenciler üç basamaklı bir sayının tüm asal çarpanlarını bulmayı öğrendi."
+      },
+      {
+        "k": "ex",
+        "en": "Lack of sleep is a major contributing factor to workplace accidents.",
+        "tr": "Uykusuzluk, iş kazalarına yol açan başlıca etkenlerden biridir."
+      }
+    ]
+  },
+  "B2-0782": {
+    "ex": "She was appointed dean of the Faculty of Architecture after twenty years of teaching.",
+    "ext": "Yirmi yıllık öğretmenliğin ardından Mimarlık Fakültesi dekanlığına atandı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How many full-time professors currently serve on the engineering faculty?",
+        "tr": "Mühendislik öğretim kadrosunda şu anda kaç tam zamanlı profesör görev yapıyor?"
+      },
+      {
+        "k": "sense",
+        "l": "yeti / zihinsel veya fiziksel meleke",
+        "en": "Even at ninety, my grandfather retained every mental faculty and an extraordinary memory.",
+        "tr": "Doksan yaşında bile dedem tüm zihinsel yetilerini ve olağanüstü hafızasını koruyordu."
+      },
+      {
+        "k": "warn",
+        "n": "İngiltere'de 'faculty' üniversite fakültesini, ABD'de ise genellikle tüm öğretim üyeleri kadrosunu ifade eder.",
+        "en": "The college invited both faculty and graduate students to the annual symposium.",
+        "tr": "Yüksekokul, yıllık sempozyuma hem öğretim kadrosunu hem de lisansüstü öğrencileri davet etti."
+      }
+    ]
+  },
+  "B2-0783": {
+    "ex": "Despite several early setbacks, investors never lost faith in the founder's vision.",
+    "ext": "Başlangıçtaki birkaç aksiliğe rağmen yatırımcılar kurucunun vizyonuna olan güvenini hiç kaybetmedi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you still have faith that the committee will reach an honest verdict?",
+        "tr": "Komitenin dürüst bir karara varacağına hâlâ güveniyor musun?"
+      },
+      {
+        "k": "sense",
+        "l": "din / iman",
+        "en": "Neighbors of different faiths gathered in the square to mark the holiday together.",
+        "tr": "Farklı inançlardan komşular bayramı birlikte kutlamak için meydanda toplandı."
+      },
+      {
+        "k": "warn",
+        "n": "'Have faith in someone/something' kalıbı 'in' edatıyla kurulur; 'in good faith' ise 'iyi niyetle' demektir.",
+        "en": "Both parties signed the temporary truce in good faith while talks continued.",
+        "tr": "Görüşmeler sürerken her iki taraf da geçici ateşkesi iyi niyetle imzaladı."
+      }
+    ]
+  },
+  "B2-0784": {
+    "ex": "The economy began to falter after months of rising energy costs.",
+    "ext": "Aylarca süren artan enerji maliyetlerinin ardından ekonomi sendelemeye başladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did the runner suddenly falter just two hundred meters from the finish line?",
+        "tr": "Koşucu bitiş çizgisine yalnızca iki yüz metre kala neden aniden sendeledi?"
+      },
+      {
+        "k": "sense",
+        "l": "sesi titremek / konuşurken duraksamak",
+        "en": "Her voice faltered slightly when she thanked her late mentor during the speech.",
+        "tr": "Konuşması sırasında merhum akıl hocasına teşekkür ederken sesi hafifçe titredi."
+      }
+    ]
+  },
+  "B2-0785": {
+    "ex": "Overnight fame brought endless interviews, but it also cost the young singer her privacy.",
+    "ext": "Bir gecede gelen şöhret bitmeyen röportajlar getirdi ama genç şarkıcının mahremiyetine de mal oldu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the novelist achieve international fame before or after that film adaptation?",
+        "tr": "Romancı uluslararası üne o film uyarlamasından önce mi yoksa sonra mı kavuştu?"
+      },
+      {
+        "k": "ex",
+        "en": "The seaside town's main claim to fame is its centuries-old wooden lighthouse.",
+        "tr": "Sahil kasabasının başlıca ün kaynağı, yüzyıllık ahşap deniz feneridir."
+      }
+    ]
+  },
+  "B2-0786": {
+    "ex": "New hires spend their first week familiarizing themselves with our safety protocols.",
+    "ext": "Yeni işe alınanlar ilk haftalarını güvenlik protokollerimize aşina olarak geçiriyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have you had time to familiarize yourself with the updated tax regulations?",
+        "tr": "Güncellenen vergi düzenlemelerine aşina olmak için vaktin oldu mu?"
+      },
+      {
+        "k": "warn",
+        "n": "'Familiarize someone/yourself with something' yapısında mutlaka nesne (çoğunlukla dönüşlü zamir) ve 'with' edatı kullanılır; 'familiarize' Amerikan, 'familiarise' İngiliz yazımıdır.",
+        "en": "Before the audit, the accountant tried to familiarise the whole team with the new ledger.",
+        "tr": "Denetimden önce muhasebeci, tüm ekibi yeni muhasebe defterine alıştırmaya çalıştı."
+      }
+    ]
+  },
+  "B2-0787": {
+    "ex": "The restored theater turned out to be fantastically acoustic for solo violin recitals.",
+    "ext": "Restore edilen tiyatro, solo keman resitalleri için olağanüstü bir akustiğe sahip çıktı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did such a small bakery become fantastically popular in only three months?",
+        "tr": "Bu kadar küçük bir fırın yalnızca üç ayda nasıl müthiş derecede popüler oldu?"
+      },
+      {
+        "k": "ex",
+        "en": "She handled the chaotic live broadcast fantastically well under intense pressure.",
+        "tr": "Yoğun baskı altındaki karmaşık canlı yayını harika bir biçimde yönetti."
+      }
+    ]
+  },
+  "B2-0788": {
+    "ex": "Children stood fascinated by the glassblower shaping molten glass into delicate swans.",
+    "ext": "Çocuklar, erimiş camı zarif kuğulara dönüştüren cam ustasına hayran kalmış biçimde izledi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Were you always fascinated by marine biology, or did that interest start later?",
+        "tr": "Deniz biyolojisine her zaman hayran mıydın, yoksa bu ilgi sonradan mı başladı?"
+      },
+      {
+        "k": "warn",
+        "n": "Kişinin hissettiği hayranlık için 'fascinated by', hayranlık uyandıran şey için 'fascinating' kullanılır.",
+        "en": "I was fascinated by the documentary because the deep-sea footage was truly fascinating.",
+        "tr": "Derin deniz görüntüleri gerçekten büyüleyici olduğu için belgeselden çok etkilendim."
+      }
+    ]
+  },
+  "B2-0789": {
+    "ex": "Humanity's fascination with the red planet has inspired generations of astronomers.",
+    "ext": "İnsanlığın kızıl gezegene duyduğu hayranlık, kuşaklar boyu gökbilimcilere ilham verdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What explains the public's enduring fascination with unsolved maritime mysteries?",
+        "tr": "Halkın çözülmemiş denizcilik gizemlerine duyduğu bitmeyen ilgiyi ne açıklıyor?"
+      },
+      {
+        "k": "ex",
+        "en": "He watched in silent fascination as the antique clockwork began to chime.",
+        "tr": "Antika saat mekanizması çalmaya başlarken sessiz bir büyülenme içinde izledi."
+      }
+    ]
+  },
+  "B2-0790": {
+    "ex": "Prompt vaccination has made a once fatal childhood infection largely preventable.",
+    "ext": "Zamanında aşılama, bir zamanlar ölümcül olan bir çocukluk enfeksiyonunu büyük ölçüde önlenebilir kıldı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Was the highway collision fatal, or did all passengers survive with minor injuries?",
+        "tr": "Otoyoldaki çarpışma ölümcül müydü, yoksa tüm yolcular hafif yaralarla mı kurtuldu?"
+      },
+      {
+        "k": "sense",
+        "l": "yıkıcı / telafisi imkânsız (hata)",
+        "en": "Ignoring customer complaints proved to be a fatal error for the startup.",
+        "tr": "Müşteri şikâyetlerini görmezden gelmek, girişim için yıkıcı bir hata oldu."
+      }
+    ]
+  },
+  "B2-0791": {
+    "ex": "Hundreds of residents waited anxiously to hear the fate of the historic library.",
+    "ext": "Yüzlerce mahalle sakini, tarihi kütüphanenin akıbetini öğrenmek için endişeyle bekledi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you believe our choices shape our lives, or is everything decided by fate?",
+        "tr": "Hayatımızı seçimlerimizin şekillendirdiğine mi inanıyorsun, yoksa her şeye kader mi karar veriyor?"
+      },
+      {
+        "k": "ex",
+        "en": "By a strange twist of fate, the two lost brothers boarded the exact same train.",
+        "tr": "Kaderin garip bir cilvesiyle kayıp iki kardeş tam olarak aynı trene bindi."
+      }
+    ]
+  },
+  "B2-0792": {
+    "ex": "My father-in-law taught me how to prune olive trees during our first autumn visit.",
+    "ext": "Kayınpederim, ilk sonbahar ziyaretimizde bana zeytin ağaçlarını nasıl budayacağımı öğretti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does your father-in-law still run the carpentry workshop near the harbor?",
+        "tr": "Kayınpederin hâlâ liman yakınındaki marangoz atölyesini mi işletiyor?"
+      },
+      {
+        "k": "warn",
+        "n": "Çoğul yaparken '-s' eki sona değil 'father' kelimesine gelir: 'fathers-in-law'.",
+        "en": "Both fathers-in-law gave warm, humorous toasts at the wedding reception.",
+        "tr": "Her iki kayınpeder de düğün yemeğinde sıcak ve esprili konuşmalar yaptı."
+      }
+    ]
+  },
+  "B2-0793": {
+    "ex": "The electrician traced the power outage to a faulty switch in the basement.",
+    "ext": "Elektrikçi, elektrik kesintisinin bodrumdaki arızalı bir anahtardan kaynaklandığını tespit etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Will the manufacturer replace the faulty battery free of charge under warranty?",
+        "tr": "Üretici arızalı pili garanti kapsamında ücretsiz olarak değiştirecek mi?"
+      },
+      {
+        "k": "sense",
+        "l": "kusurlu / hatalı (mantık veya veri)",
+        "en": "The entire forecast collapsed because it relied on faulty census data.",
+        "tr": "Hatalı nüfus sayımı verilerine dayandığı için tüm tahmin çöktü."
+      }
+    ]
+  },
+  "B2-0794": {
+    "ex": "The striker earned a fearsome reputation for scoring from seemingly impossible angles.",
+    "ext": "Forvet, imkânsız görünen açılardan gol atmasıyla korkutucu bir ün kazandı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the explorers encounter any fearsome storms while crossing the southern strait?",
+        "tr": "Kâşifler güney boğazını geçerken korkutucu fırtınalarla karşılaştı mı?"
+      },
+      {
+        "k": "ex",
+        "en": "Despite its fearsome appearance, the giant lizard feeds almost entirely on fruit.",
+        "tr": "Ürkütücü görünümüne rağmen dev kertenkele neredeyse tamamen meyveyle beslenir."
+      }
+    ]
+  },
+  "B2-0795": {
+    "ex": "Completing the solo voyage across the Pacific in a wooden boat was an astonishing feat.",
+    "ext": "Pasifik'i ahşap bir tekneyle tek başına geçmek şaşırtıcı bir büyük başarıydı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which architectural feat of the ancient world impresses engineers the most today?",
+        "tr": "Antik dünyanın hangi mimari başarısı günümüz mühendislerini en çok etkiliyor?"
+      },
+      {
+        "k": "warn",
+        "n": "'Feat' (büyük başarı) ile 'feet' (ayaklar) aynı okunur ama yazılışları ve anlamları tamamen farklıdır; 'no mean feat' ise 'azımsanmayacak başarı' demektir.",
+        "en": "Restoring a crumbling bridge without halting rail traffic was no mean feat.",
+        "tr": "Tren trafiğini durdurmadan yıkılmak üzere olan bir köprüyü onarmak küçümsenecek bir marifet değildi."
+      }
+    ]
+  },
+  "B2-0796": {
+    "ex": "Commuters are completely fed up with constant signal failures on the morning line.",
+    "ext": "İşe gidip gelenler sabah hattındaki sürekli sinyal arızalarından tamamen bıktı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Aren't you fed up with chasing late invoices every single Friday?",
+        "tr": "Her cuma gecikmiş faturaların peşinden koşmaktan bıkmadın mı?"
+      },
+      {
+        "k": "warn",
+        "n": "'Fed up' daima 'with' edatıyla (fed up with + isim / -ing) kullanılır; 'of' ile karıştırmayın.",
+        "en": "She got fed up with waiting for a reply and called the director directly.",
+        "tr": "Yanıt beklemekten gına gelince doğrudan müdürü aradı."
+      }
+    ]
+  },
+  "B2-0797": {
+    "ex": "Under a federal system, power is shared between the national government and regional states.",
+    "ext": "Federal bir sistemde yetki, ulusal hükümet ile bölgesel eyaletler arasında paylaşılır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does this environmental law apply nationwide under federal rules, or only locally?",
+        "tr": "Bu çevre yasası federal kurallar gereği ülke genelinde mi, yoksa yalnızca yerel düzeyde mi geçerli?"
+      },
+      {
+        "k": "ex",
+        "en": "Federal grants helped coastal towns rebuild their flood barriers after the hurricane.",
+        "tr": "Federal hibeler, kıyı kasabalarının kasırga sonrası sel bariyerlerini yeniden inşa etmesine yardımcı oldu."
+      }
+    ]
+  },
+  "B2-0798": {
+    "ex": "Constructive feedback from beta testers helped us simplify the checkout screen.",
+    "ext": "Beta test kullanıcılarından gelen yapıcı geri bildirimler, ödeme ekranını basitleştirmemize yardımcı oldu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Could you give me honest feedback on the opening chapter before Monday?",
+        "tr": "Pazartesiden önce açılış bölümü hakkında bana dürüst geri bildirim verebilir misin?"
+      },
+      {
+        "k": "warn",
+        "n": "'Feedback' sayılamayan (uncountable) bir isimdir; 'a feedback' veya 'feedbacks' denmez, 'some feedback' veya 'a piece of feedback' kullanılır.",
+        "en": "We received overwhelmingly positive feedback after launching the night shuttle service.",
+        "tr": "Gece servisini başlattıktan sonra ezici çoğunlukla olumlu geri bildirim aldık."
+      }
+    ]
+  },
+  "B2-0799": {
+    "ex": "The morning ferryboat carries commuters and delivery vans across the misty strait.",
+    "ext": "Sabah feribotu, sisli boğaz boyunca işe gidenleri ve dağıtım kamyonetlerini taşıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What time does the final ferryboat depart from the island pier tonight?",
+        "tr": "Son feribot bu akşam ada iskelesinden saat kaçta kalkıyor?"
+      },
+      {
+        "k": "ex",
+        "en": "Passengers crowded the upper deck of the ferryboat to photograph the dolphins.",
+        "tr": "Yolcular yunusları fotoğraflamak için feribotun üst güvertesine doluştu."
+      }
+    ]
+  },
+  "B2-0800": {
+    "ex": "Nutritionists recommend eating oats and legumes to increase your daily fiber intake.",
+    "ext": "Beslenme uzmanları, günlük lif alımınızı artırmak için yulaf ve baklagil tüketmenizi öneriyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which natural fiber resists stretching better when exposed to moisture?",
+        "tr": "Hangi doğal lif neme maruz kaldığında esnemeye karşı daha iyi direnç gösterir?"
+      },
+      {
+        "k": "sense",
+        "l": "fiber optik / ince tel",
+        "en": "Engineers laid underground optical fibre cables to bring high-speed internet to the valley.",
+        "tr": "Mühendisler vadiye yüksek hızlı internet getirmek için yer altına fiber optik kablolar döşedi."
+      },
+      {
+        "k": "warn",
+        "n": "'Fiber' Amerikan, 'fibre' İngiliz yazımıdır; besin posası anlamında sayılamaz, tek tek iplikçikler anlamında sayılabilir.",
+        "en": "Microscopic plastic fibres were discovered inside snow samples from the Arctic.",
+        "tr": "Kuzey Kutbu'ndan alınan kar örneklerinin içinde mikroskobik plastik lifler keşfedildi."
+      }
+    ]
+  },
+  "B2-0801": {
+    "ex": "Although the harbor feels real, every street and character in the novel is purely fictional.",
+    "ext": "Liman gerçek gibi hissettirse de romandaki her sokak ve karakter tamamen kurgusaldır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is the detective in this series based on a real officer or entirely fictional?",
+        "tr": "Bu dizideki dedektif gerçek bir polisten mi esinlendi yoksa tamamen kurgusal mı?"
+      },
+      {
+        "k": "ex",
+        "en": "The screenplay blends documented history with a fictional romance between two journalists.",
+        "tr": "Senaryo, belgelenmiş tarihi iki gazeteci arasındaki kurgusal bir aşkla harmanlıyor."
+      }
+    ]
+  },
+  "B2-0802": {
+    "ex": "Fierce competition among budget airlines pushed summer ticket prices down sharply.",
+    "ext": "Ekonomik havayolları arasındaki şiddetli rekabet, yaz bilet fiyatlarını keskin biçimde düşürdü.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did the climbers shelter themselves from such fierce winds on the ridge?",
+        "tr": "Dağcılar sırtta böylesine şiddetli rüzgârlardan kendilerini nasıl korudu?"
+      },
+      {
+        "k": "sense",
+        "l": "vahşi / azılı (hayvan veya tutum)",
+        "en": "The mother bear became fiercely protective, giving a fierce growl whenever hikers approached.",
+        "tr": "Anne ayı aşırı derecede korumacı kesildi ve yürüyüşçüler yaklaştığında vahşi bir hırıltı çıkardı."
+      }
+    ]
+  },
+  "B2-0803": {
+    "ex": "Heavy fighting near the border forced thousands of families to leave their homes.",
+    "ext": "Sınır yakınlarındaki yoğun çatışmalar binlerce aileyi evlerini terk etmeye zorladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Has the ceasefire brought a complete halt to the fighting in the northern valley?",
+        "tr": "Ateşkes kuzey vadisindeki çatışmaları tamamen durdurdu mu?"
+      },
+      {
+        "k": "sense",
+        "l": "kavga / dövüş",
+        "en": "The referee ended the match early after fighting broke out near the sidelines.",
+        "tr": "Taç çizgisi yakınında kavga çıkınca hakem maçı erken bitirdi."
+      }
+    ]
+  },
+  "B2-0804": {
+    "ex": "In English, 'breaking the ice' is a figurative phrase rather than a literal action.",
+    "ext": "İngilizcede 'buzu kırmak', gerçek bir eylemden ziyade mecazi bir ifadedir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the poet use 'winter' in a figurative sense to represent grief?",
+        "tr": "Şair 'kış' kelimesini kederi temsil etmek için mecazi anlamda mı kullandı?"
+      },
+      {
+        "k": "warn",
+        "n": "'Figurative' (mecazi), 'literal' (gerçek/sözlük anlamlı) sıfatının tam zıddıdır.",
+        "en": "Good translators know when to keep a figurative image and when to adapt it.",
+        "tr": "İyi çevirmenler mecazi bir imgeyi ne zaman koruyup ne zaman uyarlayacaklarını bilir."
+      }
+    ]
+  },
+  "B2-0805": {
+    "ex": "Out of filial devotion, he moved back home to care for his aging parents.",
+    "ext": "Evlada özgü bağlılık duygusuyla yaşlanan anne babasına bakmak için eve geri döndü.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How do traditional proverbs in East Asia describe filial duty and respect?",
+        "tr": "Doğu Asya'daki geleneksel atasözleri evlatlık görevini ve saygıyı nasıl tanımlar?"
+      },
+      {
+        "k": "ex",
+        "en": "The essay examines how filial expectations shift across immigrant generations.",
+        "tr": "Deneme, evlatlara yönelik beklentilerin göçmen kuşaklar boyunca nasıl değiştiğini inceliyor."
+      }
+    ]
+  },
+  "B2-0806": {
+    "ex": "She worked two part-time jobs so she could remain financially independent at college.",
+    "ext": "Üniversitede mali açıdan bağımsız kalabilmek için iki yarı zamanlı işte çalıştı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is the regional rail upgrade financially viable without private investment?",
+        "tr": "Bölgesel demiryolu yenilemesi özel yatırım olmadan finansal olarak sürdürülebilir mi?"
+      },
+      {
+        "k": "ex",
+        "en": "The sudden drop in tourism hit small island hotels financially hardest.",
+        "tr": "Turizmdeki ani düşüş, maddi yönden en sert biçimde küçük ada otellerini vurdu."
+      }
+    ]
+  },
+  "B2-0807": {
+    "ex": "Stir the finely chopped parsley into the soup just before turning off the heat.",
+    "ext": "Ocağı kapatmadan hemen önce ince ince doğranmış maydanozu çorbaya karıştırın.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How finely should I grind the espresso beans for a stovetop moka pot?",
+        "tr": "Ocak üstü moka pot için espresso çekirdeklerini ne kadar ince çekmeliyim?"
+      },
+      {
+        "k": "sense",
+        "l": "ustaca / ince ayarlı biçimde",
+        "en": "The orchestra is a finely tuned ensemble that responds to the conductor's slightest gesture.",
+        "tr": "Orkestra, şefin en ufak hareketine tepki veren ince ayarlı bir topluluktur."
+      }
+    ]
+  },
+  "B2-0808": {
+    "ex": "She chipped a fingernail while trying to pry open the rusted paint tin.",
+    "ext": "Paslanmış boya kutusunu zorlayarak açmaya çalışırken bir tırnağını kırdı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why do doctors sometimes inspect a patient's fingernails for signs of anemia?",
+        "tr": "Doktorlar kansızlık belirtileri için bazen neden hastanın el tırnaklarını inceler?"
+      },
+      {
+        "k": "ex",
+        "en": "Classical guitarists often file their right-hand fingernails to produce a clearer tone.",
+        "tr": "Klasik gitaristler daha berrak bir ton elde etmek için sağ el tırnaklarını sıkça törpüler."
+      }
+    ]
+  },
+  "B2-0809": {
+    "ex": "The fire brigade arrived within four minutes and kept the blaze from spreading.",
+    "ext": "İtfaiye dört dakika içinde ulaştı ve alevlerin yayılmasını engelledi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Who called the fire brigade when smoke first poured out of the bakery chimney?",
+        "tr": "Fırın bacasından ilk duman yükseldiğinde itfaiyeyi kim aradı?"
+      },
+      {
+        "k": "warn",
+        "n": "'Fire brigade' daha çok İngiliz İngilizcesinde yaygındır; Amerikan İngilizcesinde genellikle 'fire department' kullanılır.",
+        "en": "Volunteers from the local fire brigade regularly inspect hydrants before the dry season.",
+        "tr": "Yerel itfaiye teşkilatındaki gönüllüler, kurak mevsim öncesinde yangın musluklarını düzenli olarak denetler."
+      }
+    ]
+  },
+  "B2-0810": {
+    "ex": "Strict background checks are required before anyone can legally purchase a firearm.",
+    "ext": "Bir kişinin yasal olarak ateşli silah satın alabilmesi için sıkı sabıka taramaları gerekir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do customs officers inspect every vehicle for undeclared firearms at this crossing?",
+        "tr": "Gümrük memurları bu sınır kapısında her aracı beyan edilmemiş ateşli silahlar için inceliyor mu?"
+      },
+      {
+        "k": "ex",
+        "en": "Museum curators preserved several nineteenth-century firearms behind reinforced glass.",
+        "tr": "Müze küratörleri on dokuzuncu yüzyıldan kalma birkaç ateşli silahı güçlendirilmiş cam ardında korudu."
+      }
+    ]
+  },
+  "B2-0811": {
+    "ex": "After skiing all afternoon, we dried our woolen socks in front of the fireplace.",
+    "ext": "Tüm öğleden sonra kayak yaptıktan sonra yün çoraplarımızı şöminenin önünde kuruttuk.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have you had the chimney swept before lighting the fireplace this winter?",
+        "tr": "Bu kış şömineyi yakmadan önce bacayı temizlettin mi?"
+      },
+      {
+        "k": "ex",
+        "en": "An ornate marble fireplace forms the centerpiece of the Victorian parlor.",
+        "tr": "Süslü bir mermer şömine, Viktorya dönemi salonunun odak noktasını oluşturuyor."
+      }
+    ]
+  },
+  "B2-0812": {
+    "ex": "The chef gently pressed the peaches to check their firmness before slicing them.",
+    "ext": "Şef, şeftalileri dilimlemeden önce sertliklerini kontrol etmek için nazikçe bastırdı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How do you balance kindness with firmness when managing a large classroom?",
+        "tr": "Büyük bir sınıfı yönetirken nezaket ile kararlılık arasındaki dengeyi nasıl kuruyorsunuz?"
+      },
+      {
+        "k": "sense",
+        "l": "kararlılık / net duruş",
+        "en": "She spoke with quiet firmness, making it clear that the deadline would not move.",
+        "tr": "Sakin bir kararlılıkla konuşarak teslim tarihinin değişmeyeceğini netleştirdi."
+      }
+    ]
+  },
+  "B2-0813": {
+    "ex": "Students who read widely in their first language often acquire a second language faster.",
+    "ext": "Ana dillerinde bolca okuyan öğrenciler, ikinci bir dili genellikle daha hızlı edinir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How many participants in the international workshop speak English as their first language?",
+        "tr": "Uluslararası atölyedeki katılımcıların kaçı İngilizceyi ana dili olarak konuşuyor?"
+      },
+      {
+        "k": "ex",
+        "en": "Preserving a child's first language strengthens family ties across generations.",
+        "tr": "Bir çocuğun ana dilini korumak, kuşaklar arasındaki aile bağlarını güçlendirir."
+      }
+    ]
+  },
+  "B2-0814": {
+    "ex": "The memoir is narrated in the first person, giving readers direct access to her doubts.",
+    "ext": "Anı kitabı birinci şahıs ağzından anlatılıyor ve okurlara yazarın kuşkularına doğrudan erişim sunuyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did the novelist switch from third person to first person in the final chapter?",
+        "tr": "Romancı son bölümde neden üçüncü şahıstan birinci şahsa geçti?"
+      },
+      {
+        "k": "warn",
+        "n": "Dilbilgisinde 'in the first person' (birinci şahısla) kalıbı 'the' ile kullanılır; İngilizcede birinci tekil özne 'I', çoğul özne 'we'dir.",
+        "en": "Academic lab reports rarely use the first person when describing routine measurements.",
+        "tr": "Akademik laboratuvar raporları, rutin ölçümleri anlatırken nadiren birinci şahıs kullanır."
+      }
+    ]
+  },
+  "B2-0815": {
+    "ex": "Firstly, we need to verify the lab results before publishing any press release.",
+    "ext": "İlk olarak, herhangi bir basın açıklaması yayımlamadan önce laboratuvar sonuçlarını doğrulamalıyız.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Should we address the budget shortfall firstly, or review the staffing plan?",
+        "tr": "Öncelikle bütçe açığını mı ele almalıyız, yoksa personel planını mı gözden geçirmeliyiz?"
+      },
+      {
+        "k": "warn",
+        "n": "Resmî yazıda sıralama yaparken 'Firstly, ... Secondly, ... Finally, ...' yapısı kullanılır ve cümle başında ardından virgül gelir.",
+        "en": "There are two obstacles: firstly, the permit has expired, and secondly, winter is approaching.",
+        "tr": "İki engel var: ilk olarak iznin süresi doldu, ikinci olarak da kış yaklaşıyor."
+      }
+    ]
+  },
+  "B2-0816": {
+    "ex": "The finance minister unveiled a strict fiscal package to curb public debt.",
+    "ext": "Maliye bakanı, kamu borcunu dizginlemek için sıkı bir mali paket açıkladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "When does the company's fiscal year close for annual tax reporting?",
+        "tr": "Şirketin yıllık vergi raporlaması için mali yılı ne zaman kapanıyor?"
+      },
+      {
+        "k": "warn",
+        "n": "Ekonomide 'fiscal policy' (maliye politikası: vergi ve kamu harcamaları), merkez bankasının yürüttüğü 'monetary policy' (para politikası) ile karıştırılmamalıdır.",
+        "en": "Strong fiscal discipline helped the municipality maintain its top credit rating.",
+        "tr": "Güçlü mali disiplin, belediyenin en yüksek kredi notunu korumasına yardımcı oldu."
+      }
+    ]
+  },
+  "B2-0817": {
+    "ex": "We chose a fixed interest rate so our monthly mortgage payment would never jump.",
+    "ext": "Aylık konut kredisi ödememizin asla fırlamaması için sabit faiz oranını seçtik.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is the museum admission a fixed fee, or do students get a reduced ticket?",
+        "tr": "Müze girişi sabit bir ücret mi, yoksa öğrenciler indirimli bilet alabiliyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "kalıplaşmış / sabit (ifade veya bakış)",
+        "en": "He stared ahead with a fixed gaze, barely noticing the rain outside.",
+        "tr": "Dışarıdaki yağmuru zar zor fark ederek sabit bir bakışla ileriye baktı."
+      },
+      {
+        "k": "sense",
+        "l": "onarımı yapılmış / tamir edilmiş",
+        "en": "Once the boiler was finally fixed, the whole apartment warmed up in minutes.",
+        "tr": "Kombi sonunda tamir edilince tüm daire dakikalar içinde ısındı."
+      }
+    ]
+  },
+  "B2-0818": {
+    "ex": "Lower the stove to a gentle flame so the caramel melts without burning.",
+    "ext": "Karamelin yanmadan erimesi için ocağı kısık bir aleve alın.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the candle flame flicker because someone left the balcony door ajar?",
+        "tr": "Mum alevi biri balkon kapısını aralık bıraktığı için mi titredi?"
+      },
+      {
+        "k": "ex",
+        "en": "Within seconds, the dry pine needles burst into bright orange flames.",
+        "tr": "Saniyeler içinde kuru çam iğneleri parlak turuncu alevlere büründü."
+      }
+    ]
+  },
+  "B2-0819": {
+    "ex": "A flock of pelicans flapped their wide wings heavily as they lifted off the lagoon.",
+    "ext": "Bir pelikan sürüsü lagünden havalanırken geniş kanatlarını ağır ağır çırptı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can you fasten that loose tent cord before the canvas flaps loudly all night?",
+        "tr": "Branda bütün gece gürültüyle dalgalanmadan şu gevşek çadır ipini bağlayabilir misin?"
+      },
+      {
+        "k": "sense",
+        "l": "rüzgârda çarpıp dalgalanmak",
+        "en": "Wet bedsheets flapped briskly on the rooftop clothesline in the sea breeze.",
+        "tr": "Islak çarşaflar deniz melteminde çatıdaki çamaşır ipinde hızla dalgalandı."
+      }
+    ]
+  },
+  "B2-0820": {
+    "ex": "An independent auditor spotted a serious flaw in the software's encryption logic.",
+    "ext": "Bağımsız bir denetçi, yazılımın şifreleme mantığında ciddi bir kusur tespit etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Was that tiny flaw in the porcelain glaze visible before you bought the vase?",
+        "tr": "Porselen sırdaki o küçük defo vazoyu almadan önce görünüyor muydu?"
+      },
+      {
+        "k": "ex",
+        "en": "The main flaw in his argument is that it ignores seasonal demand.",
+        "tr": "Argümanındaki temel kusur, mevsimsel talebi göz ardı etmesidir."
+      }
+    ]
+  },
+  "B2-0821": {
+    "ex": "The gymnast delivered a flawless routine on the balance beam to clinch the gold medal.",
+    "ext": "Jimnastikçi altın madalyayı garantilemek için denge aletinde kusursuz bir seri sundu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did she maintain such flawless timing throughout a two-hour live concerto?",
+        "tr": "İki saatlik canlı bir konçerto boyunca böylesine kusursuz bir zamanlamayı nasıl korudu?"
+      },
+      {
+        "k": "ex",
+        "en": "Even under close inspection, the restored fresco looked virtually flawless.",
+        "tr": "Yakından incelendiğinde bile restore edilmiş fresk neredeyse eksiksiz görünüyordu."
+      }
+    ]
+  },
+  "B2-0822": {
+    "ex": "Farmers in the northern plain have grown blue-flowering flax for linen weaving for centuries.",
+    "ext": "Kuzey ovasındaki çiftçiler, keten dokumacılığı için yüzyıllardır mavi çiçekli keten yetiştiriyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you sprinkle ground flax seeds over your morning yogurt for extra omega-three?",
+        "tr": "Ekstra omega-3 için sabah yoğurdunun üzerine öğütülmüş keten tohumu serpiyor musun?"
+      },
+      {
+        "k": "ex",
+        "en": "Linen cloth spun from raw flax grows softer after every wash.",
+        "tr": "Ham ketenden eğrilen keten kumaş her yıkamadan sonra daha da yumuşar."
+      }
+    ]
+  },
+  "B2-0823": {
+    "ex": "Thousands of coastal residents had to flee inland before the typhoon made landfall.",
+    "ext": "Binlerce kıyı sakini, tayfun karaya vurmadan önce iç kesimlere kaçmak zorunda kaldı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the burglars flee the scene on foot before police patrol cars arrived?",
+        "tr": "Hırsızlar polis devriye araçları gelmeden olay yerinden yaya olarak mı kaçtı?"
+      },
+      {
+        "k": "warn",
+        "n": "'Flee' düzensiz bir fiildir: flee – fled – fled. Doğrudan nesne alabilir ('flee the country', 'from' gerekmez).",
+        "en": "During the civil unrest, several journalists fled the capital with only a backpack.",
+        "tr": "Sivil kargaşa sırasında birkaç gazeteci yalnızca bir sırt çantasıyla başkentten kaçtı."
+      }
+    ]
+  },
+  "B2-0824": {
+    "ex": "The logistics firm plans to replace its entire delivery fleet with electric vans by 2028.",
+    "ext": "Lojistik şirketi, tüm teslimat filosunu 2028'e kadar elektrikli minibüslerle değiştirmeyi planlıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How many fishing boats belong to the village's cooperative fleet?",
+        "tr": "Köyün kooperatif filosunda kaç balıkçı teknesi bulunuyor?"
+      },
+      {
+        "k": "sense",
+        "l": "donanma (askeri deniz gücü)",
+        "en": "In the sixteenth century, the royal fleet guarded vital spice trade routes.",
+        "tr": "On altıncı yüzyılda kraliyet donanması hayati baharat ticareti yollarını koruyordu."
+      }
+    ]
+  },
+  "B2-0825": {
+    "ex": "Slice the avocado in half and scoop out the pale green flesh with a spoon.",
+    "ext": "Avokadoyu ortadan ikiye kesin ve soluk yeşil etli kısmını bir kaşıkla çıkarın.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have you ever met your favorite author in the flesh at a book signing?",
+        "tr": "En sevdiğin yazarla bir imza gününde hiç kanlı canlı tanıştın mı?"
+      },
+      {
+        "k": "sense",
+        "l": "et / ten (insan veya hayvan bedeni)",
+        "en": "The thorn scratched his flesh lightly, leaving only a thin red mark.",
+        "tr": "Diken tenini hafifçe çizdi ve yalnızca ince kırmızı bir iz bıraktı."
+      },
+      {
+        "k": "warn",
+        "n": "Gündelik yemekteki et için 'meat', canlı beden dokusu veya meyvenin etli kısmı için 'flesh' kullanılır; 'in the flesh' ise 'bizzat, kanlı canlı' demektir.",
+        "en": "Seeing the ancient sculpture in the flesh felt far more moving than viewing photos.",
+        "tr": "Antik heykeli bizzat karşısında görmek, fotoğraflarına bakmaktan çok daha etkileyici hissettirdi."
+      }
+    ]
+  },
+  "B2-0826": {
+    "ex": "Remote work gave working parents greater flexibility to manage school pick-ups.",
+    "ext": "Uzaktan çalışma, çalışan ebeveynlere okul çıkışlarını yönetmek için daha fazla esneklik sağladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does this train pass offer enough flexibility to change departure dates at short notice?",
+        "tr": "Bu tren kartı, son dakikada kalkış tarihlerini değiştirmek için yeterli esneklik sunuyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "fiziksel esneklik",
+        "en": "Daily stretching noticeably improved her shoulder flexibility after the injury.",
+        "tr": "Günlük esneme egzersizleri, sakatlıktan sonra omuz esnekliğini belirgin biçimde artırdı."
+      }
+    ]
+  },
+  "B2-0827": {
+    "ex": "Our studio keeps flexible hours as long as everyone joins the noon stand-up.",
+    "ext": "Herkes öğle toplantısına katıldığı sürece stüdyomuz esnek çalışma saatleri uyguluyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Are you flexible about moving Friday's workshop to Thursday afternoon?",
+        "tr": "Cuma günkü atölyeyi perşembe öğleden sonraya alma konusunda esnek misin?"
+      },
+      {
+        "k": "sense",
+        "l": "bükülebilen / fiziksel olarak esnek",
+        "en": "The plumber fed a flexible hose through the narrow pipe to clear the blockage.",
+        "tr": "Tesisatçı tıkanıklığı açmak için dar borudan esnek bir hortum geçirdi."
+      }
+    ]
+  },
+  "B2-0828": {
+    "ex": "Small manufacturers must respond flexibly when raw material prices swing overnight.",
+    "ext": "Küçük üreticiler, ham madde fiyatları bir gecede dalgalandığında esnek bir şekilde yanıt vermelidir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can the hospital allocate nursing staff more flexibly during winter flu peaks?",
+        "tr": "Hastane, kış gribinin zirve yaptığı dönemlerde hemşire kadrosunu daha esnek biçimde yönlendirebilir mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Experienced teachers adapt lesson plans flexibly to match each group's pace.",
+        "tr": "Deneyimli öğretmenler, ders planlarını her grubun hızına uyacak biçimde esneklikle uyarlar."
+      }
+    ]
+  },
+  "B2-0829": {
+    "ex": "Flip the pancake as soon as tiny bubbles appear across the surface.",
+    "ext": "Yüzeyde minik kabarcıklar belirir belirmez krebi ters çevirin.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Shall we flip a coin to decide who drives the first leg of the trip?",
+        "tr": "Yolculuğun ilk etabını kimin süreceğine karar vermek için yazı tura atalım mı?"
+      },
+      {
+        "k": "sense",
+        "l": "sayfaları hızlıca karıştırmak (flip through)",
+        "en": "She flipped through the magazine in the waiting room until the dentist called her name.",
+        "tr": "Diş hekimi adını çağırana kadar bekleme odasında derginin sayfalarını hızlıca karıştırdı."
+      },
+      {
+        "k": "sense",
+        "l": "anahtarı açıp kapatmak",
+        "en": "He flipped the wall switch, but the hallway stayed completely dark.",
+        "tr": "Duvar anahtarını çevirdi ama koridor tamamen karanlık kaldı."
+      }
+    ]
+  },
+  "B2-0830": {
+    "ex": "Living in Lisbon for a year dramatically boosted her fluency in spoken Portuguese.",
+    "ext": "Bir yıl Lizbon'da yaşamak, konuşma Portekizcesindeki akıcılığını olağanüstü artırdı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does the diplomatic role require near-native fluency in two foreign languages?",
+        "tr": "Diplomatik görev, iki yabancı dilde ana dil düzeyine yakın akıcılık gerektiriyor mu?"
+      },
+      {
+        "k": "ex",
+        "en": "Reading aloud every evening builds both pronunciation accuracy and natural fluency.",
+        "tr": "Her akşam yüksek sesle okumak hem telaffuz doğruluğunu hem de doğal akıcılığı geliştirir."
+      }
+    ]
+  },
+  "B2-0831": {
+    "ex": "The dancer's fluid movements made the difficult choreography look effortless.",
+    "ext": "Dansçının akıcı hareketleri, zor koreografiyi zahmetsiz gösterdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Are travel restrictions still fluid, or have border agencies published final rules?",
+        "tr": "Seyahat kısıtlamaları hâlâ değişken mi, yoksa sınır kurumları nihai kuralları yayımladı mı?"
+      },
+      {
+        "k": "sense",
+        "l": "değişken / henüz netleşmemiş (durum)",
+        "en": "Because the diplomatic situation remained fluid, reporters stayed on standby overnight.",
+        "tr": "Diplomatik durum değişkenliğini koruduğu için muhabirler gece boyunca hazır bekledi."
+      },
+      {
+        "k": "warn",
+        "n": "'Fluid' sıfat olarak 'akıcı/değişken' demektir; isim olarak ise 'sıvı/akışkan' (brake fluid, drink plenty of fluids) anlamında da sık kullanılır.",
+        "en": "A fluid conversation flows naturally without awkward pauses or scripted answers.",
+        "tr": "Akıcı bir sohbet, garip duraksamalar veya ezberlenmiş yanıtlar olmadan doğal biçimde akar."
+      }
+    ]
+  },
+  "B2-0832": {
+    "ex": "A sudden flutter of wings startled us as a pigeon rose from the ivy.",
+    "ext": "Sarmaşıktan bir güvercin havalanırken ani bir kanat çırpışı bizi ürküttü.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you feel a brief flutter of nerves right before stepping onto the stage?",
+        "tr": "Sahneye çıkmadan hemen önce kısa bir heyecan çarpıntısı hissettin mi?"
+      },
+      {
+        "k": "sense",
+        "l": "hafif heyecan / yürek çarpıntısı",
+        "en": "Her heart gave a joyful flutter when she recognized his handwriting on the envelope.",
+        "tr": "Zarfın üzerindeki el yazısını tanıyınca yüreğinde sevinçli bir çarpıntı oldu."
+      }
+    ]
+  },
+  "B2-0833": {
+    "ex": "Her cooking channel gained fifty thousand new followers after the sourdough series.",
+    "ext": "Yemek kanalı, ekşi maya serisinden sonra elli bin yeni takipçi kazandı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did the philosopher attract so many devoted followers across Europe?",
+        "tr": "Filozof Avrupa genelinde neden bu kadar çok sadık takipçi çekti?"
+      },
+      {
+        "k": "ex",
+        "en": "He has been a loyal follower of the neighborhood jazz quartet since college.",
+        "tr": "Üniversiteden beri mahallenin caz dörtlüsünün sadık bir dinleyicisi ve takipçisi."
+      }
+    ]
+  },
+  "B2-0834": {
+    "ex": "Building houses directly on an active floodplain turned out to be sheer folly.",
+    "ext": "Doğrudan aktif bir taşkın yatağına ev inşa etmek tam bir akılsızlık çıktı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Isn't it pure folly to set sail without checking the gale warning?",
+        "tr": "Fırtına uyarısını kontrol etmeden denize açılmak katıksız akılsızlık değil mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Looking back, he laughed gently at the folly of his twenties.",
+        "tr": "Geriye dönüp baktığında yirmili yaşlarındaki düşüncesiz davranışlara hafifçe güldü."
+      }
+    ]
+  },
+  "B2-0835": {
+    "ex": "Years later, graduates still speak fondly of their strict yet generous history teacher.",
+    "ext": "Yıllar sonra bile mezunlar, disiplinli ama cömert tarih öğretmenlerinden sevgiyle söz ediyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you remember those long train rides to your grandparents' village fondly?",
+        "tr": "Büyükannenin köyüne yapılan o uzun tren yolculuklarını sevgiyle hatırlıyor musun?"
+      },
+      {
+        "k": "ex",
+        "en": "She smiled fondly as the puppy tumbled clumsily over its own paws.",
+        "tr": "Yavru köpek kendi patilerine takılıp sakarca yuvarlanınca şefkatle gülümsedi."
+      }
+    ]
+  },
+  "B2-0836": {
+    "ex": "I foolishly left my passport in the hotel safe and only noticed at the gate.",
+    "ext": "Aptalca bir şekilde pasaportumu otel kasasında bıraktım ve ancak kapıda fark ettim.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did we foolishly assume the mountain road would stay clear in late November?",
+        "tr": "Kasım sonunda dağ yolunun açık kalacağını neden düşüncesizce varsaydık?"
+      },
+      {
+        "k": "ex",
+        "en": "He foolishly clicked the suspicious link without checking the sender's domain.",
+        "tr": "Gönderenin alan adını kontrol etmeden akılsızca şüpheli bağlantıya tıkladı."
+      }
+    ]
+  },
+  "B2-0837": {
+    "ex": "Check the footnote at the bottom of page twelve for the original archive reference.",
+    "ext": "Orijinal arşiv kaynağı için on ikinci sayfanın altındaki dipnota bakın.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Should we place that translation note in a footnote or inside the bibliography?",
+        "tr": "O çeviri notunu bir dipnota mı yoksa kaynakçanın içine mi koymalıyız?"
+      },
+      {
+        "k": "sense",
+        "l": "mecazi: tarihte küçük bir ayrıntı",
+        "en": "The brief border dispute eventually became little more than a footnote in regional history.",
+        "tr": "Kısa süren sınır anlaşmazlığı sonunda bölge tarihinde küçük bir dipnottan ibaret kaldı."
+      }
+    ]
+  },
+  "B2-0838": {
+    "ex": "She argued forcefully that rural clinics needed permanent doctors, not rotating temps.",
+    "ext": "Kırsal kliniklerin dönüşümlü geçici personel değil kalıcı doktorlar gerektiğini kararlılıkla savundu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the union representative speak forcefully enough during the wage hearing?",
+        "tr": "Sendika temsilcisi ücret oturumu sırasında yeterince güçlü bir şekilde konuştu mu?"
+      },
+      {
+        "k": "sense",
+        "l": "fiziksel güç kullanarak / zorla",
+        "en": "Security guards had to remove the unruly spectator forcefully from the arena.",
+        "tr": "Güvenlik görevlileri taşkınlık yapan seyirciyi salondan zor kullanarak çıkarmak zorunda kaldı."
+      }
+    ]
+  },
+  "B2-0839": {
+    "ex": "The site foreman inspected the scaffolding every morning before crews began welding.",
+    "ext": "Şantiye ustabaşısı, ekipler kaynağa başlamadan önce her sabah iskeleyi kontrol ediyordu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Who notified the foreman about the cracked beam on the second floor?",
+        "tr": "İkinci kattaki çatlak kirişi ustabaşına kim bildirdi?"
+      },
+      {
+        "k": "sense",
+        "l": "jüri sözcüsü",
+        "en": "The foreman of the jury rose quietly to read the unanimous verdict aloud.",
+        "tr": "Jüri sözcüsü, oy birliğiyle alınan kararı yüksek sesle okumak için sessizce ayağa kalktı."
+      },
+      {
+        "k": "warn",
+        "n": "Çoğul biçimi düzensizdir: 'foremen'. Günümüzde cinsiyetsiz olarak 'supervisor' veya 'foreperson' da tercih edilir.",
+        "en": "Three senior foremen coordinated the night shift across the shipyard.",
+        "tr": "Üç kıdemli ustabaşı tersane genelinde gece vardiyasını koordine etti."
+      }
+    ]
+  },
+  "B2-0840": {
+    "ex": "Nobody could foresee how quickly remote collaboration tools would transform office culture.",
+    "ext": "Uzaktan iş birliği araçlarının ofis kültürünü ne kadar hızlı dönüştüreceğini kimse öngöremedi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you foresee any supply delays before the holiday shipping peak?",
+        "tr": "Bayram kargo yoğunluğu öncesinde herhangi bir tedarik gecikmesi öngörüyor musunuz?"
+      },
+      {
+        "k": "warn",
+        "n": "'Foresee' tıpkı 'see' gibi düzensiz çekimlenir: foresee – foresaw – foreseen.",
+        "en": "The architects foresaw rising sea levels and elevated the museum's ground floor.",
+        "tr": "Mimarlar deniz seviyesinin yükseleceğini önceden öngördü ve müzenin zemin katını yükseltti."
+      }
+    ]
+  },
+  "B2-0841": {
+    "ex": "Sustainable forestry balances timber harvesting with long-term wildlife conservation.",
+    "ext": "Sürdürülebilir ormancılık, kereste üretimini uzun vadeli yaban hayatı korumasıyla dengeler.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did your cousin study forestry at university before joining the national park service?",
+        "tr": "Kuzenin milli parklar idaresine katılmadan önce üniversitede ormancılık mı okudu?"
+      },
+      {
+        "k": "ex",
+        "en": "Modern forestry programs use satellite imagery to track wildfire recovery.",
+        "tr": "Modern ormancılık programları, orman yangını sonrası toparlanmayı izlemek için uydu görüntülerinden yararlanır."
+      }
+    ]
+  },
+  "B2-0842": {
+    "ex": "Centuries of wind erosion sculpted the dramatic sandstone formations in the canyon.",
+    "ext": "Yüzyıllar süren rüzgâr aşındırması, kanyondaki çarpıcı kumtaşı oluşumlarını şekillendirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How long did the formation of the coalition government take after the election?",
+        "tr": "Seçimden sonra koalisyon hükümetinin kurulması ne kadar sürdü?"
+      },
+      {
+        "k": "sense",
+        "l": "diziliş / taktik düzen",
+        "en": "The geese flew southward in a neat V-shaped formation above the lake.",
+        "tr": "Kazlar gölün üzerinde düzgün bir V düzeninde güneye doğru uçtu."
+      }
+    ]
+  },
+  "B2-0843": {
+    "ex": "The boutique hotel occupies a warehouse that was formerly a nineteenth-century flour mill.",
+    "ext": "Butik otel, eskiden on dokuzuncu yüzyıldan kalma bir un değirmeni olan depoda yer alıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Was this coastal promenade formerly closed to cyclists during summer months?",
+        "tr": "Bu sahil yürüyüş yolu eskiden yaz aylarında bisikletlilere kapalı mıydı?"
+      },
+      {
+        "k": "warn",
+        "n": "'Formerly' (eskiden, önceden) ile 'formally' (resmî olarak) sık karıştırılır; yazılışa ve anlama dikkat edin.",
+        "en": "She is formerly of the national symphony and now teaches chamber music privately.",
+        "tr": "Eskiden ulusal senfoni orkestrasındaydı ve şimdi özel oda müziği dersleri veriyor."
+      }
+    ]
+  },
+  "B2-0844": {
+    "ex": "Restoring the sunken ship without damaging its timber hull is a formidable engineering task.",
+    "ext": "Batık gemiyi ahşap gövdesine zarar vermeden restore etmek çetin bir mühendislik görevidir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did the underdog club defeat such a formidable opponent away from home?",
+        "tr": "Favori gösterilmeyen kulüp, deplasmanda böylesine göz korkutucu bir rakibi nasıl yendi?"
+      },
+      {
+        "k": "warn",
+        "n": "Sahte arkadaş uyarısı: Fransızcadaki gibi 'muhteşem' değil, İngilizcede 'çetin, zorlu, saygı ve ürküntü uyandıran' anlamındadır.",
+        "en": "The defense attorney has a formidable grasp of constitutional case law.",
+        "tr": "Savunma avukatı anayasa içtihat hukukuna göz korkutacak ölçüde hâkim."
+      }
+    ]
+  },
+  "B2-0845": {
+    "ex": "Details of the forthcoming exhibition will be announced on the gallery's website next week.",
+    "ext": "Yaklaşan serginin ayrıntıları gelecek hafta galerinin web sitesinde duyurulacak.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have tickets for the forthcoming autumn jazz festival gone on sale yet?",
+        "tr": "Yakında başlayacak sonbahar caz festivalinin biletleri satışa çıktı mı?"
+      },
+      {
+        "k": "sense",
+        "l": "bilgi paylaşmaya istekli / açık sözlü",
+        "en": "The spokesperson was not very forthcoming about why the merger talks stalled.",
+        "tr": "Sözcü, birleşme görüşmelerinin neden tıkandığı konusunda pek bilgi paylaşmaya istekli değildi."
+      }
+    ]
+  },
+  "B2-0846": {
+    "ex": "A foul smell drifted up from the blocked drain after the heavy downpour.",
+    "ext": "Şiddetli sağanaktan sonra tıkanan giderden pis bir koku yükseldi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did the referee issue a yellow card for foul language so early in the match?",
+        "tr": "Hakem maçın bu kadar başında kaba söz nedeniyle neden sarı kart çıkardı?"
+      },
+      {
+        "k": "sense",
+        "l": "berbat / elverişsiz (hava veya ruh hali)",
+        "en": "Foul weather forced all ferries to remain docked until Tuesday afternoon.",
+        "tr": "Kötü hava koşulları, tüm feribotların salı öğleden sonraya kadar limanda kalmasına yol açtı."
+      },
+      {
+        "k": "warn",
+        "n": "Spor terimi olarak 'foul' (faul) isim/fiil de olur; ayrıca 'fowl' (kümes hayvanı) ile aynı telaffuz edilir.",
+        "en": "He has been in a foul mood ever since his morning flight was canceled.",
+        "tr": "Sabah uçağı iptal olduğundan beri berbat bir ruh halinde."
+      }
+    ]
+  },
+  "B2-0847": {
+    "ex": "Two retired botanists founded the community seed library in 2012.",
+    "ext": "İki emekli botanikçi, topluluk tohum kütüphanesini 2012 yılında kurdu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "In which century was the oldest medical school in Europe founded?",
+        "tr": "Avrupa'daki en eski tıp fakültesi hangi yüzyılda kuruldu?"
+      },
+      {
+        "k": "warn",
+        "n": "Çok sık yapılan hata: 'found' (kurmak) DÜZENLİ fiildir (found – founded – founded). 'Find' (bulmak) fiilinin geçmiş zamanı olan 'found' ile karıştırmayın!",
+        "en": "She hopes to found a nonprofit clinic serving low-income musicians.",
+        "tr": "Düşük gelirli müzisyenlere hizmet veren kâr amacı gütmeyen bir klinik kurmayı umuyor."
+      }
+    ]
+  },
+  "B2-0848": {
+    "ex": "A red fox trotted silently across the snow-covered orchard at dawn.",
+    "ext": "Kızıl bir tilki şafak vakti karla kaplı meyve bahçesinden sessizce geçti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have urban foxes ever wandered into your backyard looking for food?",
+        "tr": "Şehir tilkileri yiyecek aramak için hiç arka bahçene girdi mi?"
+      },
+      {
+        "k": "sense",
+        "l": "kurnaz kimse (mecazi)",
+        "en": "The veteran negotiator is a sly old fox who never reveals his ceiling price early.",
+        "tr": "Kıdemli müzakereci, tavan fiyatını asla erken açıklamayan kurnaz bir kurttur."
+      }
+    ]
+  },
+  "B2-0849": {
+    "ex": "The sweet fragrance of blooming jasmine filled the courtyard after sunset.",
+    "ext": "Gün batımından sonra açan yaseminlerin tatlı kokusu avluyu doldurdu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you prefer citrus notes or woody scents when choosing a summer fragrance?",
+        "tr": "Yaz parfümü seçerken narenciye notalarını mı yoksa odunsu kokuları mı tercih edersin?"
+      },
+      {
+        "k": "ex",
+        "en": "Dermatologists often advise people with sensitive skin to pick fragrance-free soaps.",
+        "tr": "Dermatologlar hassas cilde sahip kişilere genellikle kokusuz sabun seçmelerini önerir."
+      }
+    ]
+  },
+  "B2-0850": {
+    "ex": "Frankly, I don't think the revised timeline leaves enough room for safety testing.",
+    "ext": "Açıkçası, güncellenen takvimin güvenlik testleri için yeterli alan bıraktığını düşünmüyorum.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "May I speak frankly about what went wrong during yesterday's client demo?",
+        "tr": "Dünkü müşteri sunumunda neyin ters gittiği hakkında dürüstçe konuşabilir miyim?"
+      },
+      {
+        "k": "ex",
+        "en": "To put it frankly, the restaurant charges luxury prices for ordinary food.",
+        "tr": "Açık konuşmak gerekirse, restoran sıradan yemekler için lüks fiyatlar istiyor."
+      }
+    ]
+  },
+  "B2-0851": {
+    "ex": "She searched frantically through every coat pocket when she couldn't find her boarding pass.",
+    "ext": "Biniş kartını bulamayınca telaş içinde her palto cebini çılgınca aradı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why was the stage manager waving frantically from the wings during the encore?",
+        "tr": "Sahne amiri bis sırasında kulisten neden panik içinde el sallıyordu?"
+      },
+      {
+        "k": "ex",
+        "en": "Volunteers worked frantically to stack sandbags before the river crested.",
+        "tr": "Gönüllüler nehir taşmadan önce kum torbalarını dizmek için çılgınca çalıştı."
+      }
+    ]
+  },
+  "B2-0852": {
+    "ex": "The bank froze the account immediately after detecting suspected credit card fraud.",
+    "ext": "Banka, şüpheli kredi kartı dolandırıcılığı tespit ettikten hemen sonra hesabı dondurdu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How can small online shops protect themselves against invoice fraud?",
+        "tr": "Küçük çevrimiçi mağazalar kendilerini fatura dolandırıcılığına karşı nasıl koruyabilir?"
+      },
+      {
+        "k": "sense",
+        "l": "sahtekâr / düzenbaz kimse",
+        "en": "The self-proclaimed art expert was exposed as a fraud when the paintings proved fake.",
+        "tr": "Tabloların sahte olduğu ortaya çıkınca kendini sanat uzmanı ilan eden kişi sahtekâr olarak ifşa oldu."
+      }
+    ]
+  },
+  "B2-0853": {
+    "ex": "Try not to freak out if the power blinks during the storm; the backup generator kicks in fast.",
+    "ext": "Fırtınada elektrik gidip gelirse paniklememeye çalış; yedek jeneratör hızla devreye girer.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did your parents freak out when you told them you were moving abroad?",
+        "tr": "Yurt dışına taşındığını söylediğinde anne baban aşırı tepki verdi mi?"
+      },
+      {
+        "k": "warn",
+        "n": "Fiil olarak neredeyse her zaman 'freak out' (paniklemek / aşırı tepki vermek) veya 'freak someone out' (birini ürkütmek) şeklinde gündelik dilde kullanılır.",
+        "en": "Sudden turbulence always freaks me out, even though I know planes are safe.",
+        "tr": "Uçakların güvenli olduğunu bilsem de ani türbülans beni her zaman tedirgin eder."
+      }
+    ]
+  },
+  "B2-0854": {
+    "ex": "The shopkeeper greeted every customer with a friendly nod and remembered their usual orders.",
+    "ext": "Dükkân sahibi her müşteriyi samimi bir baş selamıyla karşılar ve her zamanki siparişlerini hatırlardı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is the trail friendly enough for beginners, or does it involve steep climbs?",
+        "tr": "Parkur yeni başlayanlar için yeterince uygun mu, yoksa dik tırmanışlar mı içeriyor?"
+      },
+      {
+        "k": "warn",
+        "n": "Dikkat: '-ly' ile bitmesine rağmen 'friendly' bir ZARF değil, SIFATTIR! 'He spoke friendly' yanlıştır; 'He spoke in a friendly way' denir.",
+        "en": "The border officer answered all our questions in a friendly, reassuring tone.",
+        "tr": "Sınır görevlisi tüm sorularımızı dostane ve güven verici bir tonda yanıtladı."
+      }
+    ]
+  },
+  "B2-0855": {
+    "ex": "A naval frigate escorted the research vessel safely through the busy shipping lane.",
+    "ext": "Bir askeri fırkateyn, araştırma gemisine yoğun deniz ticareti hattında güvenle eşlik etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "When was the wooden eighteenth-century frigate converted into a floating museum?",
+        "tr": "On sekizinci yüzyıldan kalma ahşap fırkateyn ne zaman yüzen müzeye dönüştürüldü?"
+      },
+      {
+        "k": "ex",
+        "en": "Modern frigates carry advanced radar systems to monitor coastal waters.",
+        "tr": "Modern fırkateynler kıyı sularını izlemek için gelişmiş radar sistemleri taşır."
+      }
+    ]
+  },
+  "B2-0856": {
+    "ex": "Merchants once waited hours at the mountain frontier to clear their timber wagons.",
+    "ext": "Tüccarlar bir zamanlar kereste arabalarını geçirmek için dağ sınırında saatlerce beklerdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which branch of quantum computing do you see as the next scientific frontier?",
+        "tr": "Kuantum bilişimin hangi dalını bir sonraki bilimsel keşif sınırı olarak görüyorsun?"
+      },
+      {
+        "k": "sense",
+        "l": "bilgi veya keşif sınırı (mecazi)",
+        "en": "Deep-ocean robotics is pushing back the frontiers of marine archaeology.",
+        "tr": "Derin okyanus robotiği, deniz arkeolojisinin sınırlarını ileri taşıyor."
+      }
+    ]
+  },
+  "B2-0857": {
+    "ex": "Living a frugal lifestyle for five years allowed them to buy a small cottage debt-free.",
+    "ext": "Beş yıl boyunca tutumlu bir yaşam sürmek, borçsuz küçük bir kır evi almalarını sağladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Were your grandparents naturally frugal, or did wartime shortages teach them to save?",
+        "tr": "Büyükannen ve büyükbaban doğuştan mı tutumluydu, yoksa savaş kıtlıkları mı onlara tasarrufu öğretti?"
+      },
+      {
+        "k": "warn",
+        "n": "'Frugal' (tutumlu, bilinçli harcayan) olumlu veya nötr bir sıfattır; cimrilik eleştirisi için 'stingy' veya 'mean' kullanılır.",
+        "en": "Even after the promotion, she remained frugal and packed homemade lunches.",
+        "tr": "Terfiden sonra bile idareli kalmaya devam etti ve ev yapımı öğle yemekleri hazırladı."
+      }
+    ]
+  },
+  "B2-0858": {
+    "ex": "She finally fulfilled her lifelong dream of opening a neighborhood bookshop.",
+    "ext": "Sonunda mahalle kitapçısı açma konusundaki ömür boyu süren hayalini gerçekleştirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does this bilingual course fulfill the university's foreign language requirement?",
+        "tr": "Bu iki dilli ders, üniversitenin yabancı dil koşulunu yerine getiriyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "sipariş veya yükümlülüğü karşılamak",
+        "en": "The warehouse hired seasonal staff to fulfill holiday orders on time.",
+        "tr": "Depo, bayram siparişlerini zamanında karşılamak için mevsimlik personel aldı."
+      },
+      {
+        "k": "warn",
+        "n": "Yalın halde ABD'de 'fulfill', İngiltere'de 'fulfil' yazılır; fakat geçmiş zaman ve sıfat-fiil biçimleri her iki lehçede de çift 'l' ile yazılır: 'fulfilled', 'fulfilling'.",
+        "en": "Helping young athletes recover from injuries fulfils her far more than office work ever did.",
+        "tr": "Genç sporcuların sakatlıklardan iyileşmesine yardım etmek onu ofis işinin hiç yapmadığı kadar tatmin ediyor."
+      }
+    ]
+  },
+  "B2-0859": {
+    "ex": "Open all the windows before painting so the chemical fumes can clear quickly.",
+    "ext": "Kimyasal buharların hızla dağılabilmesi için boyamadan önce tüm pencereleri açın.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have stricter emission rules reduced diesel exhaust fumes in the city center?",
+        "tr": "Daha sıkı emisyon kuralları şehir merkezindeki dizel egzoz dumanlarını azalttı mı?"
+      },
+      {
+        "k": "warn",
+        "n": "Zararlı gaz, buhar veya egzoz dumanı anlamında neredeyse her zaman çoğul 'fumes' kullanılır ('toxic fumes', 'exhaust fumes').",
+        "en": "Workers in the metal shop wore respirators to avoid inhaling welding fumes.",
+        "tr": "Metal atölyesindeki işçiler kaynak dumanını solumamak için maske taktı."
+      }
+    ]
+  },
+  "B2-0860": {
+    "ex": "The cabin kitchen is tiny, yet every drawer and shelf is remarkably functional.",
+    "ext": "Kulübenin mutfağı küçücük ama her çekmece ve raf şaşırtıcı derecede işlevsel.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Will the elevator be fully functional again before the residents move back in?",
+        "tr": "Sakinler geri taşınmadan önce asansör yeniden tamamen çalışır durumda olacak mı?"
+      },
+      {
+        "k": "ex",
+        "en": "Scandinavian furniture often favors clean, functional shapes over heavy ornament.",
+        "tr": "İskandinav mobilyaları genellikle ağır süslemeler yerine sade ve kullanışlı biçimleri tercih eder."
+      }
+    ]
+  },
+  "B2-0861": {
+    "ex": "The latest update improved the app's offline functionality for rural travelers.",
+    "ext": "Son güncelleme, kırsalda seyahat edenler için uygulamanın çevrimdışı işlevselliğini geliştirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did stripping away extra menus affect the device's core functionality?",
+        "tr": "Fazladan menüleri kaldırmak cihazın temel işlevselliğini etkiledi mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Good industrial design blends visual appeal with intuitive daily functionality.",
+        "tr": "İyi endüstriyel tasarım, görsel çekiciliği sezgisel günlük işlevsellikle birleştirir."
+      }
+    ]
+  },
+  "B2-0862": {
+    "ex": "Clean drinking water is a fundamental human need, not a commercial luxury.",
+    "ext": "Temiz içme suyu ticari bir lüks değil, temel bir insan ihtiyacıdır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What fundamental flaw caused the bridge's suspension cables to corrode early?",
+        "tr": "Köprünün askı halatlarının erken paslanmasına hangi temel kusur yol açtı?"
+      },
+      {
+        "k": "warn",
+        "n": "Edat kullanımı: 'fundamental to something' ('bir şey için hayati/temel önemde').",
+        "en": "Mutual trust is fundamental to any long-lasting business partnership.",
+        "tr": "Karşılıklı güven, uzun ömürlü her iş ortaklığı için temel önemdedir."
+      }
+    ]
+  },
+  "B2-0863": {
+    "ex": "A lively funk band kept the whole festival crowd dancing until midnight.",
+    "ext": "Canlı bir funk grubu, tüm festival kalabalığını gece yarısına kadar dans ettirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which classic bassline first got you hooked on seventies funk?",
+        "tr": "Yetmişlerin funk müziğine seni ilk hangi klasik bas melodisi bağladı?"
+      },
+      {
+        "k": "sense",
+        "l": "moralsizlik / keyifsiz ruh hali (in a funk)",
+        "en": "After losing three matches in a row, the whole locker room fell into a deep funk.",
+        "tr": "Üst üste üç maç kaybettikten sonra tüm soyunma odası derin bir moralsizliğe kapıldı."
+      }
+    ]
+  },
+  "B2-0864": {
+    "ex": "The boutique café is famous for its funky mismatched chairs and bright ceramic mugs.",
+    "ext": "Butik kafe, sıra dışı uyumsuz sandalyeleri ve parlak seramik kupalarıyla ünlü.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Where did you find those funky patterned socks with tiny guitars on them?",
+        "tr": "Üzerinde minik gitarlar olan o havalı desenli çorapları nereden buldun?"
+      },
+      {
+        "k": "sense",
+        "l": "tuhaf / bayat (koku veya tat - gündelik)",
+        "en": "Check the expiration date on the milk because it smells slightly funky.",
+        "tr": "Sütün son kullanma tarihini kontrol et çünkü biraz tuhaf kokuyor."
+      }
+    ]
+  },
+  "B2-0865": {
+    "ex": "Residents were furious when the council cut down the park's century-old oaks without notice.",
+    "ext": "Belediye parktaki asırlık meşeleri haber vermeden kesince mahalle sakinleri küplere bindi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why was the coach so furious with the referee after the final whistle?",
+        "tr": "Teknik direktör son düdükten sonra hakeme neden o kadar öfkeliydi?"
+      },
+      {
+        "k": "warn",
+        "n": "Edat kullanımı: bir kişiye öfkeli olmak 'furious with/at someone', bir duruma öfkeli olmak 'furious about something'dir. Güçlü sıfat olduğu için 'very furious' yerine 'absolutely furious' denir.",
+        "en": "Passengers grew absolutely furious about the airline's refusal to provide overnight vouchers.",
+        "tr": "Yolcular, havayolunun konaklama kuponu vermeyi reddetmesine son derece öfkelendi."
+      }
+    ]
+  },
+  "B2-0866": {
+    "ex": "Reporters typed furiously on their laptops as the prime minister delivered the resignation speech.",
+    "ext": "Başbakan istifa konuşmasını yaparken muhabirler dizüstü bilgisayarlarında çılgınca yazı yazdı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did she slam the folder shut and march furiously down the corridor?",
+        "tr": "Dosyayı neden hızla kapatıp koridorda öfkeyle yürüdü?"
+      },
+      {
+        "k": "ex",
+        "en": "The two rival captains argued furiously until teammates stepped between them.",
+        "tr": "İki rakip kaptan, takım arkadaşları aralarına girene kadar hiddetle tartıştı."
+      }
+    ]
+  },
+  "B2-0867": {
+    "ex": "The leaked memo sparked a nationwide furor over secret hospital closures.",
+    "ext": "Sızdırılan gizli not, hastane kapanışları konusunda ülke çapında büyük bir infiale yol açtı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the mayor's remarks cause a lasting furor, or did the controversy fade within days?",
+        "tr": "Belediye başkanının sözleri kalıcı bir öfkeye mi yol açtı, yoksa tartışma birkaç günde yatıştı mı?"
+      },
+      {
+        "k": "warn",
+        "n": "'Furor' Amerikan, 'furore' İngiliz yazımıdır; genellikle 'cause/spark/create a furor over something' kalıbıyla kullanılır.",
+        "en": "The museum's decision to sell a donated painting created a media furore.",
+        "tr": "Müzenin bağışlanan bir tabloyu satma kararı medyada büyük bir tepki yarattı."
+      }
+    ]
+  }
+}

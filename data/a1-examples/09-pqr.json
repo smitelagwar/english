@@ -1,0 +1,909 @@
+{
+  "A1-0725": {
+    "ex": "The neighborhood market closes at 7 p.m. on weekdays.",
+    "ext": "Semt pazarı hafta içi akşam 7'de kapanıyor.",
+    "exs": [
+      { "k": "q", "en": "Can we schedule our call for 3:30 p.m. tomorrow?", "tr": "Görüşmemizi yarın öğleden sonra 15.30'a planlayabilir miyiz?" },
+      { "k": "warn", "en": "Our flight lands at 9 p.m.", "tr": "Uçağımız akşam 9'da iniyor.", "n": "'9 p.m. in the evening' denmez; 'p.m.' zaten öğleden sonra/akşamı belirtir." }
+    ]
+  },
+  "A1-0726": {
+    "ex": "Please turn to page twenty-four for the grammar chart.",
+    "ext": "Dil bilgisi tablosu için lütfen yirmi dördüncü sayfayı açın.",
+    "exs": [
+      { "k": "q", "en": "How many pages of English do you read each night?", "tr": "Her gece kaç sayfa İngilizce okuyorsun?" },
+      { "k": "ex", "l": "web", "en": "Refresh the page if the audio takes too long to load.", "tr": "Sesin yüklenmesi uzun sürerse sayfayı yenile." }
+    ]
+  },
+  "A1-0727": {
+    "ex": "Watch out—the paint on that park bench is still wet.",
+    "ext": "Dikkat et, o park bankındaki boya hâlâ ıslak.",
+    "exs": [
+      { "k": "q", "en": "How many cans of white paint do we need for the hallway?", "tr": "Koridor için kaç kutu beyaz boyaya ihtiyacımız var?" },
+      { "k": "ex", "l": "sanat", "en": "She bought a fresh set of watercolor paints.", "tr": "Yeni bir sulu boya takımı aldı." }
+    ]
+  },
+  "A1-0728": {
+    "ex": "We spent Saturday painting the bedroom walls warm ivory.",
+    "ext": "Cumartesi gününü yatak odası duvarlarını sıcak fildişi rengine boyayarak geçirdik.",
+    "exs": [
+      { "k": "q", "en": "Did your sister paint that harbor landscape herself?", "tr": "O liman manzarasını kız kardeşin kendi mi resmetti?" },
+      { "k": "ex", "l": "hobi", "en": "He likes to paint coastal boats in his free time.", "tr": "Boş zamanlarında kıyı teknelerinin resmini yapmayı seviyor." }
+    ]
+  },
+  "A1-0729": {
+    "ex": "A colorful oil painting hung above the fireplace.",
+    "ext": "Şöminenin üstünde renkli bir yağlı boya tablo asılıydı.",
+    "exs": [
+      { "k": "q", "en": "Which painting in the gallery caught your eye most?", "tr": "Galerideki hangi tablo en çok dikkatini çekti?" },
+      { "k": "ex", "l": "etkinlik", "en": "She took up watercolor painting to unwind after work.", "tr": "İşten sonra dinlenmek için sulu boya resme başladı." }
+    ]
+  },
+  "A1-0730": {
+    "ex": "I bought a sturdy pair of hiking boots for our autumn trip.",
+    "ext": "Sonbahar gezimiz için sağlam bir çift yürüyüş botu aldım.",
+    "exs": [
+      { "k": "q", "en": "Where did you find such a comfortable pair of jeans?", "tr": "Bu kadar rahat bir kot pantolonu nereden buldun?" },
+      { "k": "warn", "en": "A pair of scissors is sitting on the desk.", "tr": "Masanın üzerinde bir makas duruyor.", "n": "'jeans / glasses / scissors / shoes' saymak için 'a pair of ...' kullanılır." }
+    ]
+  },
+  "A1-0731": {
+    "ex": "Topkapi Palace overlooks the meeting point of the Bosphorus and the Golden Horn.",
+    "ext": "Topkapı Sarayı, Boğaz ile Haliç'in birleştiği noktaya bakar.",
+    "exs": [
+      { "k": "q", "en": "How long should we plan to tour the palace gardens?", "tr": "Saray bahçelerini gezmek için ne kadar süre ayırmalıyız?" },
+      { "k": "ex", "l": "tarih", "en": "The historic palace attracts visitors from all over the world.", "tr": "Tarihî saray dünyanın dört bir yanından ziyaretçi çekiyor." }
+    ]
+  },
+  "A1-0732": {
+    "ex": "Pack one pair of dark pants for the conference dinner.",
+    "ext": "Konferans yemeği için bir tane koyu renk pantolon al.",
+    "exs": [
+      { "k": "q", "en": "Are these linen pants cool enough for summer?", "tr": "Bu keten pantolon yaz için yeterince serin tutuyor mu?" },
+      { "k": "warn", "en": "My gray pants are at the dry cleaner's.", "tr": "Gri pantolonum kuru temizlemede.", "n": "DİKKAT! ABD'de 'pants' = pantolon, ama İngiltere'de 'pants' = iç çamaşırı demektir (BK'de pantolon = 'trousers')! Her zaman çoğul kullanılır." }
+    ]
+  },
+  "A1-0733": {
+    "ex": "Please recycle scrap paper instead of throwing it away.",
+    "ext": "Müsvedde kâğıtları çöpe atmak yerine lütfen geri dönüştür.",
+    "exs": [
+      { "k": "q", "en": "Could you hand me a blank sheet of paper?", "tr": "Bana boş bir kâğıt uzatabilir misin?" },
+      { "k": "warn", "en": "Write your answer on a piece of paper.", "tr": "Cevabını bir parça kâğıda yaz.", "n": "Malzeme olarak 'paper' sayılamaz ('a paper' = gazete veya akademik makale; yaprak için 'a piece/sheet of paper' denir)." }
+    ]
+  },
+  "A1-0734": {
+    "ex": "Read the opening paragraph carefully to find the main idea.",
+    "ext": "Ana fikri bulmak için ilk paragrafı dikkatlice oku.",
+    "exs": [
+      { "k": "q", "en": "Could you shorten the second paragraph a little?", "tr": "İkinci paragrafı biraz kısaltabilir misin?" },
+      { "k": "ex", "l": "yazma", "en": "Try writing one short paragraph in English every evening.", "tr": "Her akşam İngilizce kısa bir paragraf yazmayı dene." }
+    ]
+  },
+  "A1-0735": {
+    "ex": "I beg your pardon—I didn't quite catch your last name.",
+    "ext": "Affedersiniz, soyadınızı tam anlayamadım.",
+    "exs": [
+      { "k": "q", "en": "Pardon? Could you speak up a bit?", "tr": "Efendim? Biraz daha yüksek sesle konuşabilir misiniz?" },
+      { "k": "ex", "l": "nezaket", "en": "Pardon me, may I slip past to the window seat?", "tr": "Affedersiniz, pencere kenarındaki koltuğa geçebilir miyim?" }
+    ]
+  },
+  "A1-0736": {
+    "ex": "My parents live two hours away, so we visit most weekends.",
+    "ext": "Anne babam iki saat uzakta yaşıyor, bu yüzden çoğu hafta sonu gideriz.",
+    "exs": [
+      { "k": "q", "en": "Do your parents enjoy traveling by train?", "tr": "Anne baban trenle seyahat etmeyi sever mi?" },
+      { "k": "warn", "en": "Every parent wants their child to feel safe.", "tr": "Her ebeveyn çocuğunun güvende hissetmesini ister.", "n": "Tekil 'parent' = anne VEYA baba; 'parents' = anne ve baba." }
+    ]
+  },
+  "A1-0737": {
+    "ex": "We walked through the shady park to cool down.",
+    "ext": "Serinlemek için gölgeli parkın içinden yürüdük.",
+    "exs": [
+      { "k": "q", "en": "Where can we park the car near the museum?", "tr": "Müzenin yakınında arabayı nereye park edebiliriz?" },
+      { "k": "sense", "l": "park etmek (fiil)", "en": "You can't park directly in front of the entrance.", "tr": "Doğrudan girişin önüne park edemezsin." }
+    ]
+  },
+  "A1-0738": {
+    "ex": "Practice these short dialogues with a speaking partner.",
+    "ext": "Bu kısa diyalogları bir konuşma partneriyle pratik yap.",
+    "exs": [
+      { "k": "q", "en": "Who is your lab partner for this semester?", "tr": "Bu dönem laboratuvar ortağın kim?" },
+      { "k": "sense", "l": "hayat arkadaşı / iş ortağı", "en": "She opened a small bakery with her business partner.", "tr": "İş ortağıyla birlikte küçük bir fırın açtı." }
+    ]
+  },
+  "A1-0739": {
+    "ex": "We threw a small surprise party for Kerem's thirtieth birthday.",
+    "ext": "Kerem'in otuzuncu doğum günü için küçük bir sürpriz parti verdik.",
+    "exs": [
+      { "k": "q", "en": "Are you going to Selin's housewarming party on Saturday?", "tr": "Cumartesi Selin'in yeni ev kutlamasına gidiyor musun?" },
+      { "k": "warn", "en": "They held two farewell parties at the office.", "tr": "Ofiste iki veda partisi düzenlediler.", "n": "Parti vermek için 'have / throw a party'; çoğulu 'parties'tir." }
+    ]
+  },
+  "A1-0740": {
+    "ex": "I walk past that flower shop on my way to the metro.",
+    "ext": "Metroya giderken o çiçekçinin önünden yürüyüp geçerim.",
+    "exs": [
+      { "k": "q", "en": "Did the red bus just drive past without stopping?", "tr": "Kırmızı otobüs az önce durmadan geçip gitti mi?" },
+      { "k": "ex", "l": "zaman", "en": "Ten years have gone past since we graduated.", "tr": "Mezun olduğumuzdan beri on yıl gelip geçti." }
+    ]
+  },
+  "A1-0741": {
+    "ex": "The café is fifty meters past the post office.",
+    "ext": "Kafe postaneyi elli metre geçince.",
+    "exs": [
+      { "k": "q", "en": "Is it already half past eight?", "tr": "Saat şimdiden sekiz buçuk oldu mu?" },
+      { "k": "sense", "l": "saat (geçe)", "en": "The ferry leaves at twenty past nine.", "tr": "Vapur dokuzu yirmi geçe kalkıyor." }
+    ]
+  },
+  "A1-0742": {
+    "ex": "Good working hours mattered to her even more than higher pay.",
+    "ext": "İyi çalışma saatleri onun için daha yüksek maaştan bile önemliydi.",
+    "exs": [
+      { "k": "q", "en": "Does the internship offer fair pay?", "tr": "Staj adil bir ücret sunuyor mu?" },
+      { "k": "ex", "l": "iş", "en": "He got a small pay raise after his first year.", "tr": "İlk yılının ardından küçük bir maaş zammı aldı." }
+    ]
+  },
+  "A1-0743": {
+    "ex": "Let me pay for the coffee this time; you paid last week.",
+    "ext": "Bu sefer kahveleri ben ödeyeyim; geçen hafta sen ödedin.",
+    "exs": [
+      { "k": "q", "en": "How much did you pay for that leather backpack?", "tr": "O deri sırt çantasına ne kadar ödedin?" },
+      { "k": "warn", "en": "She paid for the train tickets online.", "tr": "Tren biletlerini çevrimiçi ödedi.", "n": "Bir şeyin ücretini ödemek 'pay for' alır ('pay the coffee' değil, 'pay for the coffee')! Geçmişi 'paid'dir ('payed' değil)." }
+    ]
+  },
+  "A1-0744": {
+    "ex": "Sitting by the quiet lake brought me real peace of mind.",
+    "ext": "Sakin göl kenarında oturmak bana gerçek bir iç huzuru verdi.",
+    "exs": [
+      { "k": "q", "en": "Can I have ten minutes of peace and quiet to finish this?", "tr": "Bunu bitirmek için on dakika sessizlik ve huzur alabilir miyim?" },
+      { "k": "warn", "en": "Everyone around the world hopes for lasting peace.", "tr": "Dünyanın her yerindeki insanlar kalıcı barış umuyor.", "n": "'peace' (barış/huzur) ile 'piece' (parça) aynı okunur (/piːs/) — yazılışına dikkat!" }
+    ]
+  },
+  "A1-0745": {
+    "ex": "I prefer writing with a smooth black gel pen.",
+    "ext": "Akıcı siyah bir jel kalemle yazmayı tercih ederim.",
+    "exs": [
+      { "k": "q", "en": "Could I borrow your pen to sign this delivery slip?", "tr": "Bu teslimat fişini imzalamak için kalemini ödünç alabilir miyim?" },
+      { "k": "ex", "l": "ofis", "en": "Keep a spare pen inside your everyday backpack.", "tr": "Günlük sırt çantanda yedek bir tükenmez kalem bulundur." }
+    ]
+  },
+  "A1-0746": {
+    "ex": "Use a pencil for the crossword so you can erase mistakes.",
+    "ext": "Hataları silebilmek için bulmacada kurşun kalem kullan.",
+    "exs": [
+      { "k": "q", "en": "Do you have a sharpener for this pencil?", "tr": "Bu kurşun kalem için kalemtıraşın var mı?" },
+      { "k": "ex", "l": "çizim", "en": "She sketched the old bridge lightly in pencil.", "tr": "Eski köprüyü kurşun kalemle hafifçe çizdi." }
+    ]
+  },
+  "A1-0747": {
+    "ex": "Local people were so helpful when we got lost.",
+    "ext": "Kaybolduğumuzda yerel halk o kadar yardımseverdi ki.",
+    "exs": [
+      { "k": "q", "en": "How many people are coming to the Sunday brunch?", "tr": "Pazar kahvaltısına kaç kişi geliyor?" },
+      { "k": "warn", "en": "Many people are jogging along the shore this morning.", "tr": "Bu sabah sahil boyunca birçok insan koşu yapıyor.", "n": "'people' zaten çoğuldur! 'peoples' denmez ve her zaman çoğul fiil alır: 'People are...' ('People is...' yanlıştır!)." }
+    ]
+  },
+  "A1-0748": {
+    "ex": "That rainy period in autumn lasted almost two weeks.",
+    "ext": "Sonbahardaki o yağmurlu dönem neredeyse iki hafta sürdü.",
+    "exs": [
+      { "k": "q", "en": "Which historical period interests you most?", "tr": "En çok hangi tarihî dönem ilgini çekiyor?" },
+      { "k": "sense", "l": "nokta (ABD)", "en": "Don't forget to put a period at the end of the sentence.", "tr": "Cümlenin sonuna nokta koymayı unutma." }
+    ]
+  },
+  "A1-0749": {
+    "ex": "She is the kindest and most reliable person I know.",
+    "ext": "Tanıdığım en nazik ve en güvenilir kişidir.",
+    "exs": [
+      { "k": "q", "en": "Who is the right person to ask about the schedule?", "tr": "Program hakkında soru sormak için doğru kişi kim?" },
+      { "k": "warn", "en": "One person waited inside while five people waited outside.", "tr": "Bir kişi içeride beklerken beş kişi dışarıda bekledi.", "n": "'person' kelimesinin doğal çoğulu 'people'dır ('five people', 'five persons' değil)." }
+    ]
+  },
+  "A1-0750": {
+    "ex": "Never share personal banking codes over text messages.",
+    "ext": "Kişisel bankacılık şifrelerini asla mesajla paylaşma.",
+    "exs": [
+      { "k": "q", "en": "Is it okay if I ask a personal question?", "tr": "Kişisel bir soru sormamın sakıncası var mı?" },
+      { "k": "ex", "l": "tercih", "en": "Choosing morning or evening study is a personal preference.", "tr": "Sabah ya da akşam çalışmayı seçmek kişisel bir tercihtir." }
+    ]
+  },
+  "A1-0751": {
+    "ex": "Taking care of a pet teaches children responsibility.",
+    "ext": "Bir evcil hayvana bakmak çocuklara sorumluluk öğretir.",
+    "exs": [
+      { "k": "q", "en": "Does this apartment building allow pets?", "tr": "Bu apartman evcil hayvanlara izin veriyor mu?" },
+      { "k": "ex", "l": "aile", "en": "Our pet tabby cat loves sleeping on warm laundry.", "tr": "Evcil tekir kedimiz sıcak çamaşırların üstünde uyumaya bayılır." }
+    ]
+  },
+  "A1-0752": {
+    "ex": "I left my phone on silent and missed your call.",
+    "ext": "Telefonumu sessizde bıraktığım için aramanı kaçırdım.",
+    "exs": [
+      { "k": "q", "en": "Could I charge my phone here for ten minutes?", "tr": "Telefonumu burada on dakika şarj edebilir miyim?" },
+      { "k": "warn", "en": "He is talking on the phone right now.", "tr": "Şu an telefonla konuşuyor.", "n": "Telefonda konuşmak için 'in the phone' değil, her zaman 'on the phone' kullanılır!" }
+    ]
+  },
+  "A1-0753": {
+    "ex": "Please phone the clinic if you need to reschedule.",
+    "ext": "Randevuyu değiştirmen gerekirse lütfen kliniği ara.",
+    "exs": [
+      { "k": "q", "en": "Will you phone me as soon as the plane lands?", "tr": "Uçak iner inmez beni arar mısın?" },
+      { "k": "warn", "en": "She phoned her mother every Sunday night.", "tr": "Her pazar gecesi annesini arardı.", "n": "'phone to someone' denmez; doğrudan kişi gelir: 'phone him / call him'." }
+    ]
+  },
+  "A1-0754": {
+    "ex": "Let's take a quick group photo before the sun sets.",
+    "ext": "Güneş batmadan hızlıca bir grup fotoğrafı çekilelim.",
+    "exs": [
+      { "k": "q", "en": "Could you send me the photos from our Izmir trip?", "tr": "İzmir gezimizden fotoğrafları bana gönderebilir misin?" },
+      { "k": "warn", "en": "He took ten great photos of the bridge.", "tr": "Köprünün on harika fotoğrafını çekti.", "n": "Fotoğraf çekmek için 'make a photo' değil 'take a photo'; çoğulu -es değil sadece -s alır: photo → photos!" }
+    ]
+  },
+  "A1-0755": {
+    "ex": "Soft piano melodies drifted out of the open café window.",
+    "ext": "Açık kafe penceresinden yumuşak piyano melodileri süzülüyordu.",
+    "exs": [
+      { "k": "q", "en": "How old were you when you started learning the piano?", "tr": "Piyano öğrenmeye başladığında kaç yaşındaydın?" },
+      { "k": "warn", "en": "She plays the piano every evening after dinner.", "tr": "Her akşam yemekten sonra piyano çalar.", "n": "Müzik aleti olduğu için 'play the piano' ('the' ile) kullanılır; çoğulu 'pianos'tur." }
+    ]
+  },
+  "A1-0756": {
+    "ex": "Pick the ripest peaches from the top basket.",
+    "ext": "Üst sepetteki en olgun şeftalileri seç.",
+    "exs": [
+      { "k": "q", "en": "Can you pick me up from the train station at seven?", "tr": "Saat yedide beni tren istasyonundan alabilir misin?" },
+      { "k": "sense", "l": "toplamak / almak (pick up)", "en": "We picked fresh figs straight from the tree in the village.", "tr": "Köyde doğrudan ağaçtan taze incir topladık." }
+    ]
+  },
+  "A1-0757": {
+    "ex": "We packed cheese, grapes, and olives for a Sunday picnic.",
+    "ext": "Pazar pikniği için peynir, üzüm ve zeytin hazırladık.",
+    "exs": [
+      { "k": "q", "en": "Would you like to have a picnic by the lake tomorrow?", "tr": "Yarın göl kenarında piknik yapmak ister misin?" },
+      { "k": "warn", "en": "Let's go on a picnic while the weather is mild.", "tr": "Hava ılıkken pikniğe gidelim.", "n": "Piknik yapmak için 'do a picnic' değil 'have a picnic / go on a picnic' kullanılır." }
+    ]
+  },
+  "A1-0758": {
+    "ex": "She hung a framed black-and-white picture over her desk.",
+    "ext": "Çalışma masasının üstüne çerçeveli siyah beyaz bir resim astı.",
+    "exs": [
+      { "k": "q", "en": "Excuse me, could you take a picture of us by the tower?", "tr": "Affedersiniz, kulenin yanında bir fotoğrafımızı çekebilir misiniz?" },
+      { "k": "ex", "l": "çizim", "en": "The child drew a bright picture of a yellow sailboat.", "tr": "Çocuk sarı bir yelkenlinin parlak bir resmini çizdi." }
+    ]
+  },
+  "A1-0759": {
+    "ex": "Would you like a small piece of warm apple pie?",
+    "ext": "Küçük bir parça sıcak elmalı turta ister misin?",
+    "exs": [
+      { "k": "q", "en": "Could you give me a piece of advice about learning idioms?", "tr": "Deyimleri öğrenme konusunda bana bir tavsiye verebilir misin?" },
+      { "k": "warn", "en": "She wrote down a useful piece of information.", "tr": "Faydalı bir bilgi not etti.", "n": "'advice, information, furniture, cake' gibi sayılamayanları tek tek saymak için 'a piece of...' kullanılır!" }
+    ]
+  },
+  "A1-0760": {
+    "ex": "Three pink pigs rested in the cool shade on the farm.",
+    "ext": "Çiftlikte üç pembe domuz serin gölgede dinleniyordu.",
+    "exs": [
+      { "k": "q", "en": "Did the children see sheep and pigs at the country farm?", "tr": "Çocuklar köy çiftliğinde koyunları ve domuzları gördü mü?" },
+      { "k": "ex", "l": "masal", "en": "Everyone remembers the classic tale of the three little pigs.", "tr": "Herkes üç küçük domuzcuk klasik masalını hatırlar." }
+    ]
+  },
+  "A1-0761": {
+    "ex": "Soft pink cherry blossoms lined the whole park avenue.",
+    "ext": "Uçuk pembe kiraz çiçekleri bütün park yolunu süslüyordu.",
+    "exs": [
+      { "k": "q", "en": "Does that ceramic teapot come in pale pink or white?", "tr": "O seramik çaydanlığın açık pembe veya beyazı var mı?" },
+      { "k": "ex", "l": "gökyüzü", "en": "The clouds turned soft pink at sunrise.", "tr": "Gün doğumunda bulutlar yumuşak pembeye döndü." }
+    ]
+  },
+  "A1-0762": {
+    "ex": "We baked homemade thin-crust pizza with fresh basil on Friday.",
+    "ext": "Cuma günü taze fesleğenli ev yapımı ince hamur pizza pişirdik.",
+    "exs": [
+      { "k": "q", "en": "Would you like another slice of mushroom pizza?", "tr": "Bir dilim daha mantarlı pizza ister misin?" },
+      { "k": "ex", "l": "sipariş", "en": "Let's share a wood-fired pizza after the movie.", "tr": "Filmden sonra odun fırınından bir pizza paylaşalım." }
+    ]
+  },
+  "A1-0763": {
+    "ex": "This quiet courtyard is my favorite place to read on weekends.",
+    "ext": "Bu sakin avlu hafta sonları kitap okumak için en sevdiğim yer.",
+    "exs": [
+      { "k": "q", "en": "Do you know a good place for lentil soup around here?", "tr": "Buralarda güzel mercimek çorbası yapan bir yer biliyor musun?" },
+      { "k": "sense", "l": "gerçekleşmek (take place)", "en": "The outdoor book fair takes place every October.", "tr": "Açık hava kitap fuarı her ekimde düzenlenir." }
+    ]
+  },
+  "A1-0764": {
+    "ex": "Our original plan was to hike, but heavy rain changed it.",
+    "ext": "Asıl planımız yürüyüş yapmaktı ama şiddetli yağmur bunu değiştirdi.",
+    "exs": [
+      { "k": "q", "en": "Do you have any plans for the long weekend?", "tr": "Uzun hafta sonu için bir planın var mı?" },
+      { "k": "sense", "l": "planlamak (fiil)", "en": "We plan to visit Mardin next spring.", "tr": "Gelecek bahar Mardin'i gezmeyi planlıyoruz." }
+    ]
+  },
+  "A1-0765": {
+    "ex": "Our plane took off smoothly right on schedule.",
+    "ext": "Uçağımız tam zamanında yumuşak bir şekilde havalandı.",
+    "exs": [
+      { "k": "q", "en": "Do you prefer a window or an aisle seat on a plane?", "tr": "Uçakta pencere kenarı mı yoksa koridor koltuğu mu tercih edersin?" },
+      { "k": "warn", "en": "We traveled to Trabzon by plane.", "tr": "Trabzon'a uçakla gittik.", "n": "Ulaşım aracı olarak 'by plane', uçağa binmek ise 'get on the plane'dir." }
+    ]
+  },
+  "A1-0766": {
+    "ex": "We saw a brilliant modern play at the city theater last night.",
+    "ext": "Dün gece şehir tiyatrosunda harika bir modern oyun izledik.",
+    "exs": [
+      { "k": "q", "en": "Who wrote that famous play?", "tr": "O ünlü tiyatro oyununu kim yazdı?" },
+      { "k": "ex", "l": "çocuk", "en": "Outdoor play helps children stay creative and strong.", "tr": "Açık havada oyun çocukların yaratıcı ve güçlü kalmasını sağlar." }
+    ]
+  },
+  "A1-0767": {
+    "ex": "Let's play a quick game of backgammon after tea.",
+    "ext": "Çaydan sonra hızlı bir el tavla oynayalım.",
+    "exs": [
+      { "k": "q", "en": "Do you play any musical instruments?", "tr": "Herhangi bir müzik aleti çalıyor musun?" },
+      { "k": "sense", "l": "çalmak (müzik aleti)", "en": "My brother plays the violin in a youth orchestra.", "tr": "Kardeşim bir gençlik orkestrasında keman çalıyor." },
+      { "k": "warn", "en": "He plays tennis on Saturdays and plays the guitar at home.", "tr": "Cumartesileri tenis oynar ve evde gitar çalar.", "n": "Sporlarda 'the' yok ('play tennis'), müzik aletlerinde 'the' var ('play the guitar')!" }
+    ]
+  },
+  "A1-0768": {
+    "ex": "Every player on the team shook hands after the match.",
+    "ext": "Maçtan sonra takımdaki her oyuncu el sıkıştı.",
+    "exs": [
+      { "k": "q", "en": "Who was the best player on the court tonight?", "tr": "Bu akşam sahadaki en iyi oyuncu kimdi?" },
+      { "k": "ex", "l": "satranç", "en": "She is a patient and clever chess player.", "tr": "Sabırlı ve zeki bir satranç oyuncusu." }
+    ]
+  },
+  "A1-0769": {
+    "ex": "Could I have a glass of water, please?",
+    "ext": "Bir bardak su alabilir miyim lütfen?",
+    "exs": [
+      { "k": "q", "en": "Could you please repeat that phone number slowly?", "tr": "Lütfen o telefon numarasını yavaşça tekrar edebilir misiniz?" },
+      { "k": "ex", "l": "nezaket", "en": "Please take a seat; the doctor will see you shortly.", "tr": "Lütfen oturun; doktor birazdan sizinle görüşecek." }
+    ]
+  },
+  "A1-0770": {
+    "ex": "It was a real pleasure working with you on this project.",
+    "ext": "Bu projede seninle çalışmak gerçekten büyük bir zevkti.",
+    "exs": [
+      { "k": "q", "en": "Are you visiting Rome for business or pleasure?", "tr": "Roma'yı iş için mi yoksa keyif/tatil için mi ziyaret ediyorsun?" },
+      { "k": "ex", "l": "yanıt", "en": "My pleasure—let me know anytime you need help!", "tr": "Rica ederim, ne zaman yardıma ihtiyacın olursa haber ver!" }
+    ]
+  },
+  "A1-0771": {
+    "ex": "Keep your transit card in your front pocket for quick access.",
+    "ext": "Hızlı ulaşım için ulaşım kartını ön cebinde tut.",
+    "exs": [
+      { "k": "q", "en": "Does this lightweight jacket have zippered pockets?", "tr": "Bu hafif ceketin fermuarlı cepleri var mı?" },
+      { "k": "ex", "l": "unutma", "en": "Always check your pockets before putting jeans in the wash.", "tr": "Kotları makineye atmadan önce her zaman ceplerini kontrol et." }
+    ]
+  },
+  "A1-0772": {
+    "ex": "He read a short Turkish poem aloud by the sea.",
+    "ext": "Deniz kenarında kısa bir Türkçe şiiri yüksek sesle okudu.",
+    "exs": [
+      { "k": "q", "en": "Do you have a favorite poem by Orhan Veli?", "tr": "Orhan Veli'nin en sevdiğin bir şiiri var mı?" },
+      { "k": "ex", "l": "okul", "en": "We memorized a five-line poem for literature class.", "tr": "Edebiyat dersi için beş dizelik bir şiir ezberledik." }
+    ]
+  },
+  "A1-0773": {
+    "ex": "That's a very fair point—let's simplify the screen.",
+    "ext": "Bu çok haklı bir nokta, ekranı sadeleştirelim.",
+    "exs": [
+      { "k": "q", "en": "How many points did our team win by?", "tr": "Takımımız kaç sayı farkla kazandı?" },
+      { "k": "sense", "l": "puan / sayı", "en": "She scored twenty-two points in the final quarter.", "tr": "Son çeyrekte yirmi iki sayı attı." }
+    ]
+  },
+  "A1-0774": {
+    "ex": "Taking public transit helps reduce air pollution in big cities.",
+    "ext": "Toplu taşıma kullanmak büyük şehirlerde hava kirliliğini azaltmaya yardım eder.",
+    "exs": [
+      { "k": "q", "en": "How can we cut down on plastic pollution at home?", "tr": "Evde plastik kirliliğini nasıl azaltabiliriz?" },
+      { "k": "ex", "l": "çevre", "en": "Trees absorb dust and lower street noise pollution.", "tr": "Ağaçlar tozu emer ve sokak gürültü kirliliğini düşürür." }
+    ]
+  },
+  "A1-0775": {
+    "ex": "I swim thirty laps at the neighborhood pool twice a week.",
+    "ext": "Haftada iki kez mahalle havuzunda otuz tur yüzerim.",
+    "exs": [
+      { "k": "q", "en": "Does the hotel have an indoor heated pool?", "tr": "Otelin kapalı ısıtmalı havuzu var mı?" },
+      { "k": "ex", "l": "yaz", "en": "The children splashed happily in the shallow pool.", "tr": "Çocuklar sığ havuzda neşeyle su sıçrattı." }
+    ]
+  },
+  "A1-0776": {
+    "ex": "The charity collects warm winter coats for poor families.",
+    "ext": "Yardım kuruluşu yoksul aileler için sıcak kışlık kabanlar topluyor.",
+    "exs": [
+      { "k": "q", "en": "Why is the phone signal so poor in this basement?", "tr": "Bu bodrum katında telefon sinyali neden bu kadar zayıf?" },
+      { "k": "sense", "l": "zayıf / yetersiz", "en": "Poor sleep makes it hard to focus the next day.", "tr": "Yetersiz uyku ertesi gün odaklanmayı zorlaştırır." }
+    ]
+  },
+  "A1-0777": {
+    "ex": "Upbeat pop music makes cleaning the house feel faster.",
+    "ext": "Hareketli pop müzik ev temizliğini daha hızlı geçiyormuş gibi hissettiriyor.",
+    "exs": [
+      { "k": "q", "en": "Do you listen to nineties Turkish pop songs?", "tr": "Doksanlar Türkçe pop şarkılarını dinler misin?" },
+      { "k": "ex", "l": "radyo", "en": "A cheerful pop song came on the car radio.", "tr": "Araba radyosunda neşeli bir pop şarkısı çaldı." }
+    ]
+  },
+  "A1-0778": {
+    "ex": "She shared a helpful blog post about budget rail travel.",
+    "ext": "Ekonomik tren seyahati hakkında faydalı bir blog gönderisi paylaştı.",
+    "exs": [
+      { "k": "q", "en": "Did any letters arrive in the morning post?", "tr": "Sabah postasında hiç mektup geldi mi?" },
+      { "k": "sense", "l": "posta (BK)", "en": "I sent the signed contract by express post.", "tr": "İmzalı sözleşmeyi hızlı postayla gönderdim." }
+    ]
+  },
+  "A1-0779": {
+    "ex": "He framed an old jazz festival poster for his study wall.",
+    "ext": "Çalışma odası duvarı için eski bir caz festivali afişini çerçeveletti.",
+    "exs": [
+      { "k": "q", "en": "Did you see the concert poster near the library entrance?", "tr": "Kütüphane girişinin yanındaki konser afişini gördün mü?" },
+      { "k": "ex", "l": "okul", "en": "The students designed a bright recycling poster.", "tr": "Öğrenciler dikkat çekici bir geri dönüşüm afişi tasarladı." }
+    ]
+  },
+  "A1-0780": {
+    "ex": "Roast the potatoes with olive oil and thyme until crispy.",
+    "ext": "Patatesleri zeytinyağı ve kekikle çıtır olana kadar fırınla.",
+    "exs": [
+      { "k": "q", "en": "Would you like mashed potatoes or rice with the chicken?", "tr": "Tavuğun yanında patates püresi mi yoksa pilav mı istersin?" },
+      { "k": "warn", "en": "We peeled four potatoes for the soup.", "tr": "Çorba için dört patates soyduk.", "n": "Çoğulu -es alır: potato → potatoes (tomato → tomatoes gibi; 'potatos' yanlıştır!)." }
+    ]
+  },
+  "A1-0781": {
+    "ex": "Fifteen minutes of daily speaking practice works wonders.",
+    "ext": "Günde on beş dakikalık konuşma pratiği harikalar yaratır.",
+    "exs": [
+      { "k": "q", "en": "What time does basketball practice finish tonight?", "tr": "Bu akşam basketbol antrenmanı saat kaçta bitiyor?" },
+      { "k": "ex", "l": "atasözü", "en": "Practice makes perfect when learning pronunciation.", "tr": "Telaffuz öğrenirken pratik mükemmelleştirir." }
+    ]
+  },
+  "A1-0782": {
+    "ex": "I practice reading English sentences aloud every morning.",
+    "ext": "Her sabah İngilizce cümleleri sesli okuma pratiği yaparım.",
+    "exs": [
+      { "k": "q", "en": "How do you practice listening when you commute?", "tr": "İşe gidip gelirken dinleme pratiğini nasıl yapıyorsun?" },
+      { "k": "warn", "en": "She practices speaking English with her friend twice a week.", "tr": "Haftada iki kez arkadaşıyla İngilizce konuşma pratiği yapıyor.", "n": "'practice' sonrası fiil -ing alır ('practice speaking', 'practice to speak' değil!). ABD'de isim/fiil ikisi de 'practice', BK'de fiil 'practise'." }
+    ]
+  },
+  "A1-0783": {
+    "ex": "People quietly prayed for health and peace during the holiday.",
+    "ext": "İnsanlar bayramda sessizce sağlık ve huzur için dua etti.",
+    "exs": [
+      { "k": "q", "en": "Did the farmers pray for rain during the dry summer?", "tr": "Kurak yaz boyunca çiftçiler yağmur için dua etti mi?" },
+      { "k": "ex", "l": "umut", "en": "We are praying for clear skies on the wedding day.", "tr": "Düğün gününde açık bir gökyüzü olması için dua ediyoruz." }
+    ]
+  },
+  "A1-0784": {
+    "ex": "She picked out a handmade ceramic mug as a birthday present.",
+    "ext": "Doğum günü hediyesi olarak el yapımı seramik bir kupa seçti.",
+    "exs": [
+      { "k": "q", "en": "What should we buy as a housewarming present for Emre?", "tr": "Emre'ye yeni ev hediyesi olarak ne alalım?" },
+      { "k": "sense", "l": "şimdiki zaman / mevcut", "en": "Focus on the present moment instead of worrying about tomorrow.", "tr": "Yarın için endişelenmek yerine şimdiki ana odaklan." }
+    ]
+  },
+  "A1-0785": {
+    "ex": "That seaside village has pretty white houses with blue doors.",
+    "ext": "O sahil kasabasında mavi kapılı çok hoş beyaz evler var.",
+    "exs": [
+      { "k": "q", "en": "Isn't this new dark theme pretty easy on the eyes?", "tr": "Bu yeni koyu tema gözleri yormayan oldukça rahat bir görünüm değil mi?" },
+      { "k": "sense", "l": "oldukça (zarf)", "en": "The listening exercise was pretty easy today.", "tr": "Bugünkü dinleme alıştırması oldukça kolaydı." }
+    ]
+  },
+  "A1-0786": {
+    "ex": "Always compare the total price before booking a flight.",
+    "ext": "Uçuş ayırtmadan önce her zaman toplam fiyatı karşılaştır.",
+    "exs": [
+      { "k": "q", "en": "Is breakfast included in the room price?", "tr": "Oda fiyatına kahvaltı dâhil mi?" },
+      { "k": "warn", "en": "The prices of fresh fruit dropped in summer.", "tr": "Yazın taze meyve fiyatları düştü.", "n": "'price' = fiyat, 'prize' = ödül! Yazılış ve okunuş farkına dikkat." }
+    ]
+  },
+  "A1-0787": {
+    "ex": "We read 'The Little Prince' in simple English last month.",
+    "ext": "Geçen ay 'Küçük Prens'i sade İngilizceyle okuduk.",
+    "exs": [
+      { "k": "q", "en": "Did the young prince learn wisdom from his travels?", "tr": "Genç prens yolculuklarından bilgelik öğrendi mi?" },
+      { "k": "ex", "l": "tarih", "en": "The museum displays armor worn by an Ottoman prince.", "tr": "Müze bir Osmanlı şehzadesinin giydiği zırhı sergiliyor." }
+    ]
+  },
+  "A1-0788": {
+    "ex": "The children laughed at the clever princess in the fairy tale.",
+    "ext": "Çocuklar masaldaki zeki prensese güldüler.",
+    "exs": [
+      { "k": "q", "en": "Which animated princess story did you enjoy as a kid?", "tr": "Çocukken hangi animasyon prenses hikâyesini severdin?" },
+      { "k": "ex", "l": "tiyatro", "en": "She played the brave princess in the school play.", "tr": "Okul oyununda cesur prensesi canlandırdı." }
+    ]
+  },
+  "A1-0789": {
+    "ex": "Breaking a big problem into tiny steps makes it manageable.",
+    "ext": "Büyük bir sorunu küçük adımlara bölmek onu yönetilebilir kılar.",
+    "exs": [
+      { "k": "q", "en": "Did you have any problem finding our apartment?", "tr": "Dairemizi bulmakta herhangi bir sorun yaşadın mı?" },
+      { "k": "ex", "l": "yanıt", "en": "No problem at all—I'm happy to help!", "tr": "Hiç sorun değil, yardım etmekten mutluluk duyarım!" }
+    ]
+  },
+  "A1-0790": {
+    "ex": "We watched an inspiring science program on television.",
+    "ext": "Televizyonda ilham verici bir bilim programı izledik.",
+    "exs": [
+      { "k": "q", "en": "Which editing program do you use for short videos?", "tr": "Kısa videolar için hangi kurgu programını kullanıyorsun?" },
+      { "k": "warn", "en": "She joined an exchange program in Spain.", "tr": "İspanya'da bir değişim programına katıldı.", "n": "ABD'de her anlamda 'program'; İngiltere'de TV/etkinlik için 'programme', bilgisayar için 'program' yazılır." }
+    ]
+  },
+  "A1-0791": {
+    "ex": "Deep purple lavender fields bloom beautifully near Isparta.",
+    "ext": "Isparta yakınlarında koyu mor lavanta tarlaları harika çiçek açıyor.",
+    "exs": [
+      { "k": "q", "en": "Do you like that soft purple notebook cover?", "tr": "O yumuşak mor defter kapağını beğendin mi?" },
+      { "k": "ex", "l": "renk", "en": "Mixing red and blue creates rich purple.", "tr": "Kırmızı ile maviyi karıştırmak zengin bir mor oluşturur." }
+    ]
+  },
+  "A1-0792": {
+    "ex": "Push the door gently—it opens inward.",
+    "ext": "Kapıyı nazikçe it, içeri doğru açılıyor.",
+    "exs": [
+      { "k": "q", "en": "Does the sign on the café door say push or pull?", "tr": "Kafe kapısındaki tabelada itiniz mi yoksa çekiniz mi yazıyor?" },
+      { "k": "ex", "l": "bisiklet", "en": "He had to push his bicycle up the steep hill.", "tr": "Bisikletini dik yokuş yukarı itmek zorunda kaldı." }
+    ]
+  },
+  "A1-0793": {
+    "ex": "Put the milk back in the fridge so it stays cold.",
+    "ext": "Soğuk kalması için sütü buzdolabına geri koy.",
+    "exs": [
+      { "k": "q", "en": "Where did I put my reading glasses?", "tr": "Okuma gözlüğümü nereye koydum?" },
+      { "k": "warn", "en": "Yesterday I put my keys on the shelf, and I'm putting on my coat now.", "tr": "Dün anahtarlarımı rafa koydum, şimdi de kabanımı giyiyorum.", "n": "Üç hâli de aynıdır: put → put → put ('putted' yok!); -ing ekinde t çiftlenir: putting." }
+    ]
+  },
+  "A1-0794": {
+    "ex": "The express train leaves at a quarter past seven.",
+    "ext": "Ekspres tren yediyi çeyrek geçe kalkıyor.",
+    "exs": [
+      { "k": "q", "en": "Shall we meet at a quarter to six outside the theater?", "tr": "Altıya çeyrek kala tiyatronun dışında buluşalım mı?" },
+      { "k": "sense", "l": "dörtte bir", "en": "Almost a quarter of the class lives near the campus.", "tr": "Sınıfın neredeyse dörtte biri kampüs yakınında yaşıyor." }
+    ]
+  },
+  "A1-0795": {
+    "ex": "Feel free to raise your hand if you have a question.",
+    "ext": "Bir sorun olursa elini kaldırmaktan çekinme.",
+    "exs": [
+      { "k": "q", "en": "May I ask a quick question about the homework?", "tr": "Ödevle ilgili hızlı bir soru sorabilir miyim?" },
+      { "k": "warn", "en": "That is a really good question.", "tr": "Bu gerçekten çok iyi bir soru.", "n": "Soru sormak 'ask a question' ('make a question' değil!)." }
+    ]
+  },
+  "A1-0796": {
+    "ex": "Time passes quickly when you are enjoying a good book.",
+    "ext": "İyi bir kitabın tadını çıkarırken zaman hızla geçiyor.",
+    "exs": [
+      { "k": "q", "en": "How quickly can you get ready if we leave now?", "tr": "Şimdi çıkarsak ne kadar çabuk hazırlanabilirsin?" },
+      { "k": "ex", "l": "hava", "en": "Let's walk quickly before the rain gets heavier.", "tr": "Yağmur şiddetlenmeden hızlıca yürüyelim." }
+    ]
+  },
+  "A1-0797": {
+    "ex": "Our side street stays wonderfully quiet even on weekends.",
+    "ext": "Ara sokağımız hafta sonları bile harika derecede sessiz kalıyor.",
+    "exs": [
+      { "k": "q", "en": "Is there a quiet corner in this library?", "tr": "Bu kütüphanede sessiz bir köşe var mı?" },
+      { "k": "warn", "en": "The café is quiet, and the coffee is quite good.", "tr": "Kafe sessiz ve kahvesi oldukça iyi.", "n": "DİKKAT! 'quiet' (-et) = sessiz; 'quite' (-te) = oldukça! En çok karıştırılan ikilidir." }
+    ]
+  },
+  "A1-0798": {
+    "ex": "A wild brown rabbit hopped across the meadow at dawn.",
+    "ext": "Şafakta çayırın karşısına yabani boz bir tavşan zıplayarak geçti.",
+    "exs": [
+      { "k": "q", "en": "Did your cousin adopt a white pet rabbit?", "tr": "Kuzenin beyaz bir evcil tavşan mı sahiplendi?" },
+      { "k": "ex", "l": "bahçe", "en": "The rabbit nibbled happily on fresh carrot tops.", "tr": "Tavşan taze havuç yapraklarını neşeyle kemirdi." }
+    ]
+  },
+  "A1-0799": {
+    "ex": "My father loves listening to jazz on the car radio.",
+    "ext": "Babam araba radyosunda caz dinlemeye bayılır.",
+    "exs": [
+      { "k": "q", "en": "Did you hear the weather forecast on the radio this morning?", "tr": "Bu sabah radyoda hava durumunu duydun mu?" },
+      { "k": "warn", "en": "I heard that song on the radio yesterday.", "tr": "O şarkıyı dün radyoda duydum.", "n": "'in the radio' değil, her zaman 'on the radio' kullanılır." }
+    ]
+  },
+  "A1-0800": {
+    "ex": "The soft sound of autumn rain on the roof helps me sleep.",
+    "ext": "Çatıdaki sonbahar yağmurunun yumuşak sesi uyumama yardım ediyor.",
+    "exs": [
+      { "k": "q", "en": "Did you get caught in the sudden rain without an umbrella?", "tr": "Şemsiyesiz ani yağmura mı yakalandın?" },
+      { "k": "warn", "en": "Heavy rain flooded a few streets near the shore.", "tr": "Şiddetli yağmur kıyıya yakın birkaç sokağı su bastı.", "n": "'rain' sayılamaz ('a rain' değil 'heavy rain / light rain')." }
+    ]
+  },
+  "A1-0801": {
+    "ex": "Look at those dark clouds—it's going to rain any minute.",
+    "ext": "Şu kara bulutlara bak, her an yağmur yağacak.",
+    "exs": [
+      { "k": "q", "en": "Does it rain often in Izmir in January?", "tr": "Ocak ayında İzmir'de sık yağmur yağar mı?" },
+      { "k": "warn", "en": "It rained all afternoon yesterday.", "tr": "Dün bütün öğleden sonra yağmur yağdı.", "n": "Hava olaylarında özne 'It' zorunludur: 'It is raining' ('Rain is raining' denmez!)." }
+    ]
+  },
+  "A1-0802": {
+    "ex": "A rainy Sunday is the best excuse to stay in and read.",
+    "ext": "Yağmurlu bir pazar evde kalıp kitap okumak için en güzel bahanedir.",
+    "exs": [
+      { "k": "q", "en": "What do you usually wear on cold, rainy mornings?", "tr": "Soğuk ve yağmurlu sabahlarda genellikle ne giyersin?" },
+      { "k": "ex", "l": "mevsim", "en": "November is usually our rainiest month.", "tr": "Kasım genellikle en yağmurlu ayımızdır." }
+    ]
+  },
+  "A1-0803": {
+    "ex": "Keeping food in sealed jars prevents rats in old storehouses.",
+    "ext": "Yiyecekleri kapalı kavanozlarda tutmak eski depolarda sıçanları önler.",
+    "exs": [
+      { "k": "q", "en": "Is a rat much bigger than a small field mouse?", "tr": "Sıçan küçük bir tarla faresinden çok daha büyük müdür?" },
+      { "k": "ex", "l": "bilim", "en": "Scientists study how smart lab rats solve mazes.", "tr": "Bilim insanları akıllı laboratuvar sıçanlarının labirentleri nasıl çözdüğünü inceler." }
+    ]
+  },
+  "A1-0804": {
+    "ex": "We're heading to the ferry pier in ten minutes.",
+    "ext": "On dakika içinde vapur iskelesine doğru çıkıyoruz.",
+    "exs": [
+      { "k": "q", "en": "You're coming to dinner on Friday, right?", "tr": "Cuma günü akşam yemeğine geliyorsun, değil mi?" },
+      { "k": "warn", "en": "They're my neighbors, and their cat sleeps on our porch.", "tr": "Onlar komşularım ve kedileri bizim verandada uyuyor.", "n": "DİKKAT! 'you're' = you are ('your' = senin); 'they're' = they are ('their' = onların)!" }
+    ]
+  },
+  "A1-0805": {
+    "ex": "I try to read at least twenty minutes before going to sleep.",
+    "ext": "Uyumadan önce en az yirmi dakika kitap okumaya çalışırım.",
+    "exs": [
+      { "k": "q", "en": "What book are you reading right now?", "tr": "Şu an hangi kitabı okuyorsun?" },
+      { "k": "warn", "en": "I read every night, and yesterday I read two chapters.", "tr": "Her gece okurum ve dün iki bölüm okudum.", "n": "Yazılışı 3 hâlde de aynıdır (read-read-read), ama geniş zamanda /riːd/, geçmiş zamanda 'red' (kırmızı) gibi /red/ okunur!" }
+    ]
+  },
+  "A1-0806": {
+    "ex": "Graded English readers help beginners build confidence fast.",
+    "ext": "Seviyeli İngilizce okuma kitapları yeni başlayanların hızla özgüven kazanmasına yardım eder.",
+    "exs": [
+      { "k": "q", "en": "Were you a big reader when you were in primary school?", "tr": "İlkokuldayken çok kitap okuyan bir okur muydun?" },
+      { "k": "ex", "l": "yazar", "en": "The author thanked every loyal reader at the book signing.", "tr": "Yazar imza gününde her sadık okura teşekkür etti." }
+    ]
+  },
+  "A1-0807": {
+    "ex": "Daily reading is one of the easiest ways to grow your vocabulary.",
+    "ext": "Günlük okuma kelime dağarcığını büyütmenin en kolay yollarından biridir.",
+    "exs": [
+      { "k": "q", "en": "Do you need a brighter lamp in your reading corner?", "tr": "Okuma köşende daha parlak bir lambaya ihtiyacın var mı?" },
+      { "k": "ex", "l": "sınav", "en": "The reading section of the exam has three short passages.", "tr": "Sınavın okuma bölümünde üç kısa metin var." }
+    ]
+  },
+  "A1-0808": {
+    "ex": "Dinner will be ready in fifteen minutes.",
+    "ext": "Akşam yemeği on beş dakika içinde hazır olacak.",
+    "exs": [
+      { "k": "q", "en": "Are you ready to head to the station?", "tr": "İstasyona gitmeye hazır mısın?" },
+      { "k": "warn", "en": "I'm ready for the trip and ready to learn.", "tr": "Yolculuğa hazırım ve öğrenmeye hazırım.", "n": "İsimden önce 'ready for' ('ready for bed'), fiilden önce 'ready to' ('ready to go') kullanılır." }
+    ]
+  },
+  "A1-0809": {
+    "ex": "This movie is based on a real story from the 1960s.",
+    "ext": "Bu film 1960'lardan gerçek bir hikâyeye dayanıyor.",
+    "exs": [
+      { "k": "q", "en": "Are those flowers on the café table real or plastic?", "tr": "Kafe masasındaki o çiçekler gerçek mi yoksa plastik mi?" },
+      { "k": "ex", "l": "hayat", "en": "Speaking with native speakers is great real-world practice.", "tr": "Ana dili İngilizce olanlarla konuşmak harika bir gerçek hayat pratiğidir." }
+    ]
+  },
+  "A1-0810": {
+    "ex": "That homemade lemonade tasted real good on a hot day.",
+    "ext": "Sıcak bir günde o ev yapımı limonata gerçekten çok iyi gitti.",
+    "exs": [
+      { "k": "q", "en": "Do you need to leave real soon?", "tr": "Çok yakında çıkman gerekiyor mu?" },
+      { "k": "warn", "en": "In formal English, write 'really fast' instead of 'real fast'.", "tr": "Resmî İngilizcede 'real fast' yerine 'really fast' yaz.", "n": "'real' kelimesinin 'çok/gerçekten' anlamında zarf kullanımı yalnızca gündelik ABD konuşma dilindedir." }
+    ]
+  },
+  "A1-0811": {
+    "ex": "I really appreciate how clean and fast this app feels.",
+    "ext": "Bu uygulamanın bu kadar sade ve hızlı hissettirmesini gerçekten çok takdir ediyorum.",
+    "exs": [
+      { "k": "q", "en": "Really? You walked all the way across the bridge?", "tr": "Gerçekten mi? Köprüyü baştan sona yürüdün mü?" },
+      { "k": "ex", "l": "vurgu", "en": "That small seaside town was really peaceful.", "tr": "O küçük sahil kasabası gerçekten çok huzurluydu." }
+    ]
+  },
+  "A1-0812": {
+    "ex": "The main reason I cycle to work is to avoid morning traffic.",
+    "ext": "İşe bisikletle gitmemin ana sebebi sabah trafiğinden kaçınmak.",
+    "exs": [
+      { "k": "q", "en": "Is there a special reason why the shop closed early today?", "tr": "Dükkânın bugün erken kapanmasının özel bir sebebi var mı?" },
+      { "k": "warn", "en": "Tell me the reason for the delay.", "tr": "Gecikmenin sebebini bana söyle.", "n": "'reason' isim olarak 'for' alır: 'the reason for this'." }
+    ]
+  },
+  "A1-0813": {
+    "ex": "Never cross the street while the pedestrian light is red.",
+    "ext": "Yaya ışığı kırmızı yanarken asla karşıya geçme.",
+    "exs": [
+      { "k": "q", "en": "Do you prefer crisp green apples or sweet red ones?", "tr": "Çıtır yeşil elmaları mı yoksa tatlı kırmızıları mı tercih edersin?" },
+      { "k": "ex", "l": "not", "en": "Circle tricky prepositions with a red pen.", "tr": "Zor edatları kırmızı kalemle daire içine al." }
+    ]
+  },
+  "A1-0814": {
+    "ex": "I always remember a word better when I hear it in a sentence.",
+    "ext": "Bir kelimeyi cümle içinde duyduğumda her zaman daha iyi hatırlarım.",
+    "exs": [
+      { "k": "q", "en": "Do you remember the name of that cozy bookshop in Moda?", "tr": "Moda'daki o samimi kitabevinin adını hatırlıyor musun?" },
+      { "k": "warn", "en": "Remember to bring your ID, and remind me to lock the door.", "tr": "Kimliğini getirmeyi unutma ve bana kapıyı kilitlemeyi hatırlat.", "n": "'remember' = kendi kendine hatırlamak; 'remind' = başkasına hatırlatmak! 'Remember me' (beni hatırla) ≠ 'Remind me' (bana hatırlat)!" }
+    ]
+  },
+  "A1-0815": {
+    "ex": "Listen to the audio and repeat each sentence aloud.",
+    "ext": "Sesi dinle ve her cümleyi yüksek sesle tekrarla.",
+    "exs": [
+      { "k": "q", "en": "Sorry, could you repeat that last word more slowly?", "tr": "Affedersiniz, son kelimeyi daha yavaş tekrar edebilir misiniz?" },
+      { "k": "warn", "en": "Please repeat the phrase once more.", "tr": "Lütfen ifadeyi bir kez daha tekrarla.", "n": "'repeat again' anlatım bozukluğudur ('repeat' zaten 'tekrar söylemek' demektir); sadece 'repeat' kullan." }
+    ]
+  },
+  "A1-0816": {
+    "ex": "The local reporter interviewed shopkeepers after the storm.",
+    "ext": "Yerel muhabir fırtınadan sonra esnafla röportaj yaptı.",
+    "exs": [
+      { "k": "q", "en": "Did the TV reporter speak live from the stadium?", "tr": "Televizyon muhabiri stadyumdan canlı mı konuştu?" },
+      { "k": "ex", "l": "gazete", "en": "She works as an investigative reporter for a daily paper.", "tr": "Günlük bir gazete için araştırmacı muhabir olarak çalışıyor." }
+    ]
+  },
+  "A1-0817": {
+    "ex": "We found a tiny family restaurant serving homemade mantı.",
+    "ext": "Ev yapımı mantı yapan küçücük bir aile restoranı bulduk.",
+    "exs": [
+      { "k": "q", "en": "Should we book a table at the seafood restaurant tonight?", "tr": "Bu akşam balık restoranında masa ayırtalım mı?" },
+      { "k": "warn", "en": "Let's meet at the restaurant around seven thirty.", "tr": "Saat yedi buçuk civarında restoranda buluşalım.", "n": "Yazılışına dikkat: r-e-s-t-a-u-r-a-n-t (aradaki 'au' sık unutulur!)." }
+    ]
+  },
+  "A1-0818": {
+    "ex": "We should receive our blood test results by tomorrow noon.",
+    "ext": "Kan tahlili sonuçlarımızı yarın öğlene kadar almalıyız.",
+    "exs": [
+      { "k": "q", "en": "Were you happy with your final exam result?", "tr": "Final sınavı sonucundan memnun kaldın mı?" },
+      { "k": "ex", "l": "sebep", "en": "Daily practice produces visible results within a month.", "tr": "Günlük pratik bir ay içinde gözle görülür sonuçlar verir." }
+    ]
+  },
+  "A1-0819": {
+    "ex": "I always check guest reviews before booking a small hotel.",
+    "ext": "Küçük bir otel ayırtmadan önce her zaman misafir değerlendirmelerine bakarım.",
+    "exs": [
+      { "k": "q", "en": "Have you done your five-minute vocabulary review today?", "tr": "Bugün beş dakikalık kelime tekrarını yaptın mı?" },
+      { "k": "sense", "l": "tekrar / gözden geçirme", "en": "A quick Sunday review helps lock new words into memory.", "tr": "Pazar günü yapılan hızlı bir tekrar yeni kelimeleri hafızaya kazır." }
+    ]
+  },
+  "A1-0820": {
+    "ex": "She tied a dark green satin ribbon around the gift box.",
+    "ext": "Hediye kutusunun etrafına koyu yeşil saten bir kurdele bağladı.",
+    "exs": [
+      { "k": "q", "en": "Did the little girl wear a red ribbon in her hair?", "tr": "Küçük kız saçına kırmızı bir kurdele mi taktı?" },
+      { "k": "ex", "l": "açılış", "en": "The mayor cut the ribbon to open the new public library.", "tr": "Belediye başkanı yeni halk kütüphanesini açmak için kurdeleyi kesti." }
+    ]
+  },
+  "A1-0821": {
+    "ex": "Wash the rice twice so the pilaf turns out light and fluffy.",
+    "ext": "Pilavın tane tane olması için pirinci iki kez yıka.",
+    "exs": [
+      { "k": "q", "en": "Would you like buttered rice or bulgur with your stew?", "tr": "Güvecin yanında tereyağlı pilav mı yoksa bulgur mu istersin?" },
+      { "k": "warn", "en": "We cooked a pot of rice for dinner.", "tr": "Akşam yemeği için bir tencere pilav pişirdik.", "n": "'rice' sayılamaz! 'a rice / rices' denmez; 'some rice' veya 'a bowl of rice' kullanılır." }
+    ]
+  },
+  "A1-0822": {
+    "ex": "Anatolia has a remarkably rich culinary heritage.",
+    "ext": "Anadolu şaşırtıcı derecede zengin bir mutfak mirasına sahiptir.",
+    "exs": [
+      { "k": "q", "en": "Which foods are naturally rich in vitamin C?", "tr": "Hangi yiyecekler doğal olarak C vitamini açısından zengindir?" },
+      { "k": "sense", "l": "maddi olarak zengin", "en": "You don't need to be rich to enjoy good books and good friends.", "tr": "İyi kitapların ve iyi dostların tadını çıkarmak için zengin olman gerekmez." }
+    ]
+  },
+  "A1-0823": {
+    "ex": "The ferry ride across the Bosphorus takes twenty minutes.",
+    "ext": "Boğaz'ı geçen vapur yolculuğu yirmi dakika sürüyor.",
+    "exs": [
+      { "k": "q", "en": "Could you give me a ride to the bus terminal?", "tr": "Beni otogara arabayla bırakabilir misin?" },
+      { "k": "sense", "l": "bırakmak (give a ride)", "en": "My neighbor gave me a ride home in the pouring rain.", "tr": "Sağanak yağmurda komşum beni eve arabayla bıraktı." }
+    ]
+  },
+  "A1-0824": {
+    "ex": "I love to ride my bike along the coastal path at sunrise.",
+    "ext": "Gün doğumunda sahil yolu boyunca bisiklet sürmeye bayılırım.",
+    "exs": [
+      { "k": "q", "en": "Have you ever ridden a horse on a mountain trail?", "tr": "Bir dağ patikasında hiç ata bindin mi?" },
+      { "k": "warn", "en": "She rode her bicycle to school every day.", "tr": "Her gün okula bisikletle giderdi.", "n": "Düzensiz fiildir: ride → rode → ridden. Bisiklet/motosiklet/at için 'ride', araba/otobüs için 'drive' kullanılır!" }
+    ]
+  },
+  "A1-0825": {
+    "ex": "You are completely right—we should leave ten minutes earlier.",
+    "ext": "Tamamen haklısın, on dakika daha erken çıkmalıyız.",
+    "exs": [
+      { "k": "q", "en": "Is the pharmacy on the left or on the right side of the street?", "tr": "Eczane caddenin sol tarafında mı yoksa sağ tarafında mı?" },
+      { "k": "sense", "l": "sağ taraf", "en": "Always keep to the right on the escalator.", "tr": "Yürüyen merdivende her zaman sağ tarafta dur." },
+      { "k": "sense", "l": "hak (isim)", "en": "Every citizen has the right to clean drinking water.", "tr": "Her yurttaşın temiz içme suyuna erişim hakkı vardır." }
+    ]
+  },
+  "A1-0826": {
+    "ex": "Turn right at the traffic light and walk two blocks.",
+    "ext": "Trafik ışığından sağa dön ve iki blok yürü.",
+    "exs": [
+      { "k": "q", "en": "Can you come over right now?", "tr": "Hemen şimdi gelebilir misin?" },
+      { "k": "sense", "l": "hemen / tam", "en": "The café is right across from the ferry pier.", "tr": "Kafe tam vapur iskelesinin karşısında." }
+    ]
+  },
+  "A1-0827": {
+    "ex": "My alarm rings at six thirty on weekday mornings.",
+    "ext": "Hafta içi sabahları alarmım altı buçukta çalar.",
+    "exs": [
+      { "k": "q", "en": "Did the doorbell just ring, or was that on TV?", "tr": "Az önce kapı zili mi çaldı, yoksa televizyondan mı geldi?" },
+      { "k": "warn", "en": "My phone rang right as I stepped into the shower.", "tr": "Tam duşa girdiğim anda telefonum çaldı.", "n": "Düzensiz fiildir: ring → rang → rung ('ringed' değil!). İsim olarak 'yüzük' anlamı da vardır." }
+    ]
+  },
+  "A1-0828": {
+    "ex": "Small wooden boats drifted quietly down the river.",
+    "ext": "Küçük ahşap tekneler nehir boyunca sessizce süzüldü.",
+    "exs": [
+      { "k": "q", "en": "Which is the longest river in Turkey?", "tr": "Türkiye'nin en uzun nehri hangisidir?" },
+      { "k": "ex", "l": "yürüyüş", "en": "A stone path follows the river all the way to the bridge.", "tr": "Taş bir patika köprüye kadar nehri takip ediyor." }
+    ]
+  },
+  "A1-0829": {
+    "ex": "Daily listening plays a huge role in improving pronunciation.",
+    "ext": "Günlük dinleme telaffuzu geliştirmede çok büyük bir rol oynar.",
+    "exs": [
+      { "k": "q", "en": "Who played the lead role in that Turkish classic?", "tr": "O Türk klasiğinde başrolü kim oynadı?" },
+      { "k": "ex", "l": "ekip", "en": "Every team member has a clear role during the launch.", "tr": "Lansman sırasında her ekip üyesinin net bir rolü vardır." }
+    ]
+  },
+  "A1-0830": {
+    "ex": "Our hotel room had a small balcony facing the garden.",
+    "ext": "Otel odamızın bahçeye bakan küçük bir balkonu vardı.",
+    "exs": [
+      { "k": "q", "en": "Is there enough room in the trunk for one more suitcase?", "tr": "Bagajda bir bavul için daha yeterince yer var mı?" },
+      { "k": "sense", "l": "boş yer / alan (sayılamaz)", "en": "Move over slightly to make room on the bench.", "tr": "Bankta yer açmak için biraz yana kay." }
+    ]
+  },
+  "A1-0831": {
+    "ex": "A single red rose bloomed beside the stone wall.",
+    "ext": "Taş duvarın yanında tek bir kırmızı gül açtı.",
+    "exs": [
+      { "k": "q", "en": "Have you ever tried Turkish rose jam for breakfast?", "tr": "Kahvaltıda hiç Türk gül reçeli denedin mi?" },
+      { "k": "ex", "l": "koku", "en": "Isparta is famous for its fragrant pink roses.", "tr": "Isparta mis kokulu pembe gülleriyle ünlüdür." }
+    ]
+  },
+  "A1-0832": {
+    "ex": "We sat in the fourth row so we could see the stage clearly.",
+    "ext": "Sahneyi net görebilmek için dördüncü sırada oturduk.",
+    "exs": [
+      { "k": "q", "en": "Have you studied English for seven days in a row?", "tr": "Üst üste yedi gün İngilizce çalıştın mı?" },
+      { "k": "sense", "l": "üst üste (in a row)", "en": "It rained for four days in a row last November.", "tr": "Geçen kasım üst üste dört gün yağmur yağdı." }
+    ]
+  },
+  "A1-0833": {
+    "ex": "It is rude to play loud videos on public transit without headphones.",
+    "ext": "Toplu taşımada kulaklıksız yüksek sesle video açmak kabadır.",
+    "exs": [
+      { "k": "q", "en": "Did I sound rude when I hung up so quickly?", "tr": "Bu kadar çabuk kapattığımda kaba mı duyuldum?" },
+      { "k": "warn", "en": "Never be rude to waiters or drivers.", "tr": "Garsonlara veya şoförlere karşı asla kaba olma.", "n": "Birine karşı kaba olmak 'rude to someone' kalıbıyla kurulur." }
+    ]
+  },
+  "A1-0834": {
+    "ex": "The golden rule of language learning is small daily steps.",
+    "ext": "Dil öğrenmenin altın kuralı küçük günlük adımlardır.",
+    "exs": [
+      { "k": "q", "en": "Can you explain the rule for using 'a' and 'an'?", "tr": "'a' ve 'an' kullanım kuralını açıklayabilir misin?" },
+      { "k": "ex", "l": "spor", "en": "Every player must follow the basic safety rules.", "tr": "Her oyuncu temel güvenlik kurallarına uymalıdır." }
+    ]
+  },
+  "A1-0835": {
+    "ex": "Use a metal ruler to draw a straight margin line.",
+    "ext": "Düz bir kenar çizgisi çizmek için metal bir cetvel kullan.",
+    "exs": [
+      { "k": "q", "en": "May I borrow your thirty-centimeter ruler for a second?", "tr": "Otuz santimetrelik cetvelini bir saniye ödünç alabilir miyim?" },
+      { "k": "sense", "l": "hükümdar", "en": "The museum tells stories of ancient Anatolian rulers.", "tr": "Müze eski Anadolu hükümdarlarının hikâyelerini anlatıyor." }
+    ]
+  },
+  "A1-0836": {
+    "ex": "I go for a five-kilometer run along the shore every Saturday.",
+    "ext": "Her cumartesi sahil boyunca beş kilometrelik koşuya çıkarım.",
+    "exs": [
+      { "k": "q", "en": "Do you prefer a morning run or an evening walk?", "tr": "Sabah koşusunu mu yoksa akşam yürüyüşünü mü tercih edersin?" },
+      { "k": "ex", "l": "kalıp", "en": "Learning well takes patience, not a quick sprint, in the long run.", "tr": "İyi öğrenmek uzun vadede hızlı bir depar değil sabır gerektirir." }
+    ]
+  },
+  "A1-0837": {
+    "ex": "We had to run to catch the departing ferry.",
+    "ext": "Kalkmak üzere olan vapura yetişmek için koşmak zorunda kaldık.",
+    "exs": [
+      { "k": "q", "en": "How often do ferries run between Kadikoy and Karakoy?", "tr": "Kadıköy ile Karaköy arasında vapurlar ne sıklıkla çalışıyor?" },
+      { "k": "sense", "l": "işletmek / çalışmak", "en": "Her family runs a cozy bakery near the square.", "tr": "Ailesi meydanın yakınında samimi bir fırın işletiyor." },
+      { "k": "warn", "en": "He ran across the park and is running late today.", "tr": "Parkın öbür ucuna koştu ve bugün geç kalıyor.", "n": "Düzensiz fiildir: run → ran → run ('runned' yok!); -ing ekinde n çiftlenir: running." }
+    ]
+  }
+}

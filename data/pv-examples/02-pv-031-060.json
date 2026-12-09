@@ -1,0 +1,1202 @@
+{
+  "PV-031": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Not almak / yazmak",
+        "en": "Hold on, let me grab a pen and take down your new street address.",
+        "tr": "Bir saniye bekle, kalem alayım da yeni sokak adresini not edeyim."
+      },
+      {
+        "k": "sense",
+        "l": "Duvardan, raftan veya internetten indirmek / kaldırmak",
+        "en": "The platform took down the misleading advert within two hours of the complaint.",
+        "tr": "Platform yanıltıcı reklamı şikâyetten iki saat sonra yayından kaldırdı."
+      },
+      {
+        "k": "sense",
+        "l": "Güçlü bir rakibi veya yapıyı alt etmek",
+        "en": "Investigative journalists spent two years gathering evidence to take down the fraud network.",
+        "tr": "Araştırmacı gazeteciler dolandırıcılık ağını çökertmek için iki yıl boyunca kanıt topladı."
+      },
+      {
+        "k": "dial",
+        "l": "Sergi bitiminde",
+        "en": "A: When do we need to take down the gallery prints? / B: Right after Sunday's closing talk, before six o'clock.",
+        "tr": "A: Galeri baskılarını ne zaman indirmemiz gerekiyor? / B: Pazar günkü kapanış konuşmasından hemen sonra, saat altıdan önce."
+      },
+      {
+        "k": "q",
+        "en": "Did anyone take down the plumber's phone number when he stopped by yesterday?",
+        "tr": "Tesisatçı dün uğradığında telefon numarasını not alan oldu mu?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir fiil — zamir ortaya gelir ('take it down')",
+        "bad": "take down it",
+        "good": "take it down",
+        "en": "That poster is peeling off the wall — let's take it down before it rips.",
+        "tr": "O poster duvardan soyuluyor — yırtılmadan önce indirelim.",
+        "n": "Hem not almak ('write down' eş anlamlısı), hem asılı/yayındaki bir şeyi indirmek, hem de bir rakibi alt etmek anlamında zamir araya girer."
+      }
+    ]
+  },
+  "PV-032": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Yeni iş veya sorumluluk üstlenmek",
+        "en": "Be careful not to take on more freelance clients than you can realistically serve.",
+        "tr": "Gerçekçi olarak hizmet verebileceğinden fazla serbest müşteri üstlenmemeye dikkat et."
+      },
+      {
+        "k": "sense",
+        "l": "İşe almak (özellikle Britanya İngilizcesinde)",
+        "en": "The coastal hotel takes on twenty extra seasonal staff every June.",
+        "tr": "Sahil oteli her haziran yirmi ek mevsimlik çalışan işe alır."
+      },
+      {
+        "k": "sense",
+        "l": "Güçlü bir rakiple kapışmak / mücadele etmek",
+        "en": "An independent coffee roaster decided to take on the multinational chain down the block.",
+        "tr": "Bağımsız bir kahve kavurucusu sokağın aşağısındaki çok uluslu zincirle rekabete girmeye karar verdi."
+      },
+      {
+        "k": "sense",
+        "l": "Yeni bir anlam, renk veya görünüm kazanmak ('take on a new meaning')",
+        "en": "After reading his letters, those familiar lyrics took on a completely different meaning.",
+        "tr": "Mektuplarını okuduktan sonra o tanıdık şarkı sözleri bambaşka bir anlam kazandı."
+      },
+      {
+        "k": "dial",
+        "l": "İş yükü sohbeti",
+        "en": "A: You've been working past eight all week. / B: I know — I took on way too many side tasks this month.",
+        "tr": "A: Bütün hafta sekizden sonraya kadar çalışıyorsun. / B: Biliyorum — bu ay gereğinden fazla yan görev üstlendim."
+      },
+      {
+        "k": "q",
+        "en": "Are you ready to take on a leadership role if the studio expands next spring?",
+        "tr": "Stüdyo gelecek bahar büyürse liderlik rolü üstlenmeye hazır mısın?"
+      },
+      {
+        "k": "warn",
+        "l": "Zamir sırası: sorumluluk/rakip/çalışan anlamında ayrılabilir ('take it/them on')",
+        "bad": "take on it",
+        "good": "take it on",
+        "en": "It's a demanding assignment, yet she didn't hesitate to take it on.",
+        "tr": "Zorlu bir görev ama o bunu üstlenmekte bir an bile tereddüt etmedi.",
+        "n": "Ancak 'yeni bir anlam/biçim kazanmak' anlamında ('take on a new tone') ayrılmazdır."
+      }
+    ]
+  },
+  "PV-033": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Planlı etkinlikler",
+        "en": "The annual jazz festival takes place in the old stone amphitheatre every July.",
+        "tr": "Yıllık caz festivali her temmuz eski taş amfitiyatroda gerçekleşir."
+      },
+      {
+        "k": "sense",
+        "l": "Tarihsel veya kurumsal değişimin meydana gelmesi",
+        "en": "Most of the critical negotiations took place behind closed doors over the weekend.",
+        "tr": "Kritik müzakerelerin çoğu hafta sonu kapalı kapılar ardında gerçekleşti."
+      },
+      {
+        "k": "dial",
+        "l": "Etkinlik bilgisi",
+        "en": "A: Where is Saturday's pottery workshop taking place? / B: In the courtyard studio behind the botanical garden.",
+        "tr": "A: Cumartesi günkü seramik atölyesi nerede yapılıyor? / B: Botanik bahçesinin arkasındaki avlulu atölyede."
+      },
+      {
+        "k": "q",
+        "en": "What time does the opening ceremony take place tomorrow evening?",
+        "tr": "Açılış töreni yarın akşam saat kaçta gerçekleşiyor?"
+      },
+      {
+        "k": "warn",
+        "l": "'take place' ASLA edilgen (passive) yapılmaz!",
+        "bad": "The concert was taken place in May",
+        "good": "The concert took place in May",
+        "en": "Because of the storm, the outdoor screening will take place next Friday instead.",
+        "tr": "Fırtına yüzünden açık hava gösterimi bunun yerine gelecek cuma yapılacak.",
+        "n": "Türkçedeki 'yapıldı / gerçekleştirildi' mantığıyla pasif kurma; 'take place' geçişsizdir ve sadece planlı olaylar için kullanılır (kazalar için 'happen' de)."
+      }
+    ]
+  },
+  "PV-034": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir şeyi alıp götürmek / elinden almak",
+        "en": "Nobody can take away the experience you gained during those three years abroad.",
+        "tr": "Yurt dışında geçirdiğin o üç yılda kazandığın deneyimi kimse elinden alamaz."
+      },
+      {
+        "k": "sense",
+        "l": "Bir ders veya deneyimden çıkarım elde etmek ('take away from')",
+        "en": "What I took away from the seminar was how much clear listening matters in sales.",
+        "tr": "Seminerden çıkardığım temel ders, satışta dikkatli dinlemenin ne kadar önemli olduğuydu."
+      },
+      {
+        "k": "sense",
+        "l": "Ağrıyı veya stresi gidermek",
+        "en": "A brisk walk by the river took away my afternoon headache completely.",
+        "tr": "Nehir kenarında tempolu bir yürüyüş öğleden sonraki baş ağrımı tamamen geçirdi."
+      },
+      {
+        "k": "dial",
+        "l": "Kafede (Britanya İngilizcesi)",
+        "en": "A: Would you like your flat white to drink in or take away? / B: To take away, please — my bus is due in four minutes.",
+        "tr": "A: Flat white kahvenizi burada mı içersiniz, paket mi alırsınız? / B: Paket olsun lütfen — otobüsüm dört dakikaya geliyor."
+      },
+      {
+        "k": "q",
+        "en": "What is the biggest lesson you took away from running your own small business?",
+        "tr": "Kendi küçük işletmeni yönetmekten çıkardığın en büyük ders nedir?"
+      },
+      {
+        "k": "warn",
+        "l": "Fiil 'take away' (ayrılabilir) vs isim 'key takeaway' (ana çıkarım) / UK 'takeaway' (paket yemek)",
+        "bad": "take away it from me",
+        "good": "take it away from me",
+        "en": "Even the delayed train couldn't take away from how magical the mountain village felt.",
+        "tr": "Geciken tren bile dağ köyünün ne kadar büyülü hissettirdiğinden bir şey eksiltemedi.",
+        "n": "Zamir araya girer ('take it away'). İş dünyasında 'key takeaways' = 'toplantıdan çıkan temel dersler/sonuçlar' çok sık kullanılır."
+      }
+    ]
+  },
+  "PV-035": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Öfke ve stres yansıtma",
+        "en": "I know you had a rough day at the office, so please don't take it out on the kids.",
+        "tr": "Ofiste zor bir gün geçirdiğini biliyorum, o yüzden lütfen hıncını çocuklardan çıkarma."
+      },
+      {
+        "k": "sense",
+        "l": "Belirli bir duyguyu (frustration/anger) yansıtmak",
+        "en": "He ended up taking his frustration out on the customer service agent who was only trying to help.",
+        "tr": "Sonunda öfkesini yalnızca yardım etmeye çalışan müşteri hizmetleri görevlisinden çıkardı."
+      },
+      {
+        "k": "dial",
+        "l": "Özür dilerken",
+        "en": "A: Hey, I'm really sorry for snapping at you earlier. / B: It's okay — I figured you were stressed about the deadline and just took it out on me.",
+        "tr": "A: Hey, az önce sana çıkıştığım için gerçekten üzgünüm. / B: Sorun değil — teslim tarihi yüzünden stresli olduğunu ve sinirini benden çıkardığını tahmin ettim."
+      },
+      {
+        "k": "q",
+        "en": "Why do people so often take their stress out on the ones closest to them?",
+        "tr": "İnsanlar streslerini neden bu kadar sık kendilerine en yakın olanlardan çıkarır?"
+      },
+      {
+        "k": "warn",
+        "l": "Sabit edat: 'from' değil mutlaka 'on' kullanılır!",
+        "bad": "take it out from me",
+        "good": "take it out on me",
+        "en": "Whenever the team lost, the coach never took it out on the younger players.",
+        "tr": "Takım ne zaman kaybetse antrenör hıncını asla genç oyunculardan çıkarmazdı.",
+        "n": "Türkçedeki '-den çıkarmak' yüzünden 'from' deme; bu deyim her zaman 'take it / your anger out on someone' kalıbıyla kurulur."
+      }
+    ]
+  },
+  "PV-036": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Teklif / davet değerlendirme",
+        "en": "If your offer to help me paint the hallway still stands, I'll happily take you up on it.",
+        "tr": "Koridoru boyamama yardım etme teklifin hâlâ geçerliyse bunu memnuniyetle kabul ederim."
+      },
+      {
+        "k": "sense",
+        "l": "İddia veya meydan okumayı kabul etmek",
+        "en": "Nobody expected Maya to take him up on the marathon challenge, yet she signed up that night.",
+        "tr": "Kimse Maya'nın onun maraton meydan okumasını kabul edeceğini beklemiyordu ama o gece kayıt oldu."
+      },
+      {
+        "k": "dial",
+        "l": "Misafirperverlik",
+        "en": "A: Anytime you're in Ankara, our guest room is yours. / B: Careful what you promise — I might actually take you up on that next month!",
+        "tr": "A: Ne zaman Ankara'ya gelsen misafir odamız senin. / B: Verdiğin söze dikkat et — gelecek ay gerçekten bu teklifini değerlendirebilirim!"
+      },
+      {
+        "k": "q",
+        "en": "Did your cousin ever take you up on your offer to teach her guitar?",
+        "tr": "Kuzenin ona gitar öğretme teklifini hiç değerlendirdi mi?"
+      },
+      {
+        "k": "warn",
+        "l": "Kişi mutlaka 'take' ile 'up' arasına, teklif ise 'on'dan sonra gelir!",
+        "bad": "take up you on the offer",
+        "good": "take you up on the offer",
+        "en": "I should have taken her up on the spare ticket — everyone said the show was unforgettable.",
+        "tr": "Fazla bilet teklifini kabul etmeliydim — herkes gösterinin unutulmaz olduğunu söyledi.",
+        "n": "Kalıp iskeleti sabittir: 'take [kişi] up on [teklif/that/it]'. Kibar ve son derece doğal bir konuşma ifadesidir."
+      }
+    ]
+  },
+  "PV-037": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "İş ve oryantasyon",
+        "en": "Before we sign off, let me take you through the revised budget line by line.",
+        "tr": "Onaylamadan önce revize edilen bütçeyi sana satır satır anlatayım."
+      },
+      {
+        "k": "sense",
+        "l": "Mülakatta veya sunumda adım adım açıklama istemek",
+        "en": "Could you take us through how you solved the database bottleneck on your last project?",
+        "tr": "Son projendeki veritabanı darboğazını nasıl çözdüğünü bize adım adım anlatabilir misin?"
+      },
+      {
+        "k": "dial",
+        "l": "Yeni yazılım tanıtımı",
+        "en": "A: The new scheduling dashboard looks a bit overwhelming. / B: Don't worry, grab your laptop and I'll take you through it in five minutes.",
+        "tr": "A: Yeni planlama paneli biraz göz korkutucu görünüyor. / B: Merak etme, dizüstü bilgisayarını getir de beş dakikada sana adım adım göstereyim."
+      },
+      {
+        "k": "q",
+        "en": "Did the physiotherapist take you through the daily stretching sequence before you left?",
+        "tr": "Fizyoterapist çıkmadan önce günlük esneme sırasını sana adım adım gösterdi mi?"
+      },
+      {
+        "k": "warn",
+        "l": "Kişi mutlaka arada: 'take [kişi] through [süreç]'",
+        "bad": "take through you the steps",
+        "good": "take you through the steps",
+        "en": "The flight instructor calmly took the rookie pilot through every pre-flight check.",
+        "tr": "Uçuş eğitmeni çaylak pilota uçuş öncesi her kontrolü sakince adım adım yaptırdı.",
+        "n": "'walk someone through' ile neredeyse eş anlamlıdır; 'explain step by step' demekten çok daha akıcı ve profesyoneldir."
+      }
+    ]
+  },
+  "PV-038": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir alışkanlığı tamamen bırakmak ('give up + -ing / isim')",
+        "en": "He gave up late-night caffeine and started sleeping through the night within a week.",
+        "tr": "Gece geç saatte kafein almayı bıraktı ve bir hafta içinde deliksiz uyumaya başladı."
+      },
+      {
+        "k": "sense",
+        "l": "Zor bir uğraşta pes etmek (geçişsiz)",
+        "en": "The crossword clue stumped me for twenty minutes, so I finally gave up and checked the answer.",
+        "tr": "Bulmaca ipucu beni yirmi dakika kilitledi, ben de sonunda pes edip cevaba baktım."
+      },
+      {
+        "k": "sense",
+        "l": "Yerini veya hakkını başkasına bırakmak",
+        "en": "A young student immediately gave up his seat on the crowded tram for an elderly passenger.",
+        "tr": "Genç bir öğrenci kalabalık tramvayda yerini hemen yaşlı bir yolcuya verdi."
+      },
+      {
+        "k": "dial",
+        "l": "Gitar öğrenirken",
+        "en": "A: My fingertips hurt so much — I think I'm going to give up. / B: Don't give up yet! After two weeks the soreness vanishes.",
+        "tr": "A: Parmak uçlarım çok acıyor — galiba bırakacağım. / B: Henüz pes etme! İki hafta sonra o acı tamamen geçiyor."
+      },
+      {
+        "k": "q",
+        "en": "What is one daily habit you gave up that immediately improved your energy?",
+        "tr": "Bıraktığın anda enerjini yükselten günlük bir alışkanlık hangisi oldu?"
+      },
+      {
+        "k": "warn",
+        "l": "'give up' sonrasında fiil mutlaka '-ing' alır ('to' değil!)",
+        "bad": "give up to smoke",
+        "good": "give up smoking",
+        "en": "She never gave up trying to restore her grandfather's mechanical watch.",
+        "tr": "Büyükbabasının mekanik saatini onarmaya çalışmaktan hiç vazgeçmedi.",
+        "n": "Alışkanlık bırakırken 'give up + -ing' zorunludur. Nesne zamirse araya girer: 'give it up'."
+      }
+    ]
+  },
+  "PV-039": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Israr karşısında pes edip boyun eğmek",
+        "en": "After twenty minutes of pleading at the toy shop, the exhausted parent finally gave in.",
+        "tr": "Oyuncakçıda yirmi dakika süren yalvarmanın ardından yorgun ebeveyn sonunda pes etti."
+      },
+      {
+        "k": "sense",
+        "l": "Ödev, form veya belgeyi teslim etmek (Britanya İngilizcesi: 'hand in')",
+        "en": "Make sure you give in your lab notebook before the department office closes at five.",
+        "tr": "Bölüm sekreterliği beşte kapanmadan önce laboratuvar defterini teslim ettiğinden emin ol."
+      },
+      {
+        "k": "dial",
+        "l": "Müzakere sonrası",
+        "en": "A: Did the landlord accept our counteroffer on the rent? / B: He held out all week, but this morning he finally gave in.",
+        "tr": "A: Ev sahibi kira için karşı teklifimizi kabul etti mi? / B: Bütün hafta direndi ama bu sabah sonunda razı oldu."
+      },
+      {
+        "k": "q",
+        "en": "Why did the committee give in so quickly instead of defending the original safety rule?",
+        "tr": "Komite özgün güvenlik kuralını savunmak yerine neden bu kadar çabuk boyun eğdi?"
+      },
+      {
+        "k": "warn",
+        "l": "'give up' (kendi çabanı bırakmak) vs 'give in' (başkasının baskısına boyun eğmek)",
+        "bad": "I gave in learning French",
+        "good": "I gave up learning French",
+        "en": "Even when the crowd booed the referee's decision, she refused to give in.",
+        "tr": "Tribünler hakemin kararını yuhalasa bile o geri adım atmayı reddetti.",
+        "n": "Kendi başına bir işi bırakıyorsan 'give up'; birinin ısrarına/baskısına yenilip kabul ediyorsan 'give in' kullanılır."
+      }
+    ]
+  },
+  "PV-040": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Baskıya veya talebe boyun eğmek",
+        "en": "The studio refused to give in to pressure to rush the game out before fixing bugs.",
+        "tr": "Stüdyo, hataları düzeltmeden oyunu aceleyle çıkarma baskısına boyun eğmeyi reddetti."
+      },
+      {
+        "k": "sense",
+        "l": "Bir isteğe, dürtüye veya duyguya yenik düşmek ('give in to temptation / fear')",
+        "en": "I walked past the bakery twice before finally giving in to the smell of warm cinnamon rolls.",
+        "tr": "Sıcak tarçınlı çörek kokusuna sonunda yenik düşmeden önce fırının önünden iki kez geçtim."
+      },
+      {
+        "k": "dial",
+        "l": "Alışveriş sohbeti",
+        "en": "A: I thought you weren't buying any more vinyl records this month! / B: I tried to resist, okay, but I gave in to temptation at the flea market.",
+        "tr": "A: Bu ay başka plak almayacağını sanıyordum! / B: Direnmeye çalıştım tamam mı, ama bitpazarında nefsime yenik düştüm."
+      },
+      {
+        "k": "q",
+        "en": "How do you avoid giving in to panic when your flight connection gets cancelled?",
+        "tr": "Aktarmalı uçuşun iptal olduğunda paniğe kapılmaktan nasıl kaçınıyorsun?"
+      },
+      {
+        "k": "warn",
+        "l": "3 parçalı ayrılmaz kalıp: 'give in to + baskı/dürtü/kişi'",
+        "bad": "give in for his demands",
+        "good": "give in to his demands",
+        "en": "Never give in to self-doubt right before the finish line.",
+        "tr": "Bitiş çizgisinin hemen önünde asla özgüvensizliğe teslim olma.",
+        "n": "Kime veya neye yenik düştüğünü belirtiyorsan 'give in' mutlaka 'to' edatıyla bağlanır."
+      }
+    ]
+  },
+  "PV-041": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bedava dağıtmak / bağışlamak",
+        "en": "The bookstore is giving away tote bags with every purchase over twenty pounds.",
+        "tr": "Kitapçı yirmi sterlin üzeri her alışverişte bez çanta hediye ediyor."
+      },
+      {
+        "k": "sense",
+        "l": "Sırrı, film sonunu veya duygusunu ele vermek / ağzından kaçırmak",
+        "en": "Don't tell me anything about the finale — I don't want you to give away the ending.",
+        "tr": "Finalle ilgili bana hiçbir şey söyleme — sonunu açık etmeni istemiyorum."
+      },
+      {
+        "k": "sense",
+        "l": "Beden dilinin veya sesin gerçek hissi ele vermesi",
+        "en": "He tried to sound calm, but his trembling hands gave him away.",
+        "tr": "Sakin görünmeye çalıştı ama titreyen elleri onu ele verdi."
+      },
+      {
+        "k": "dial",
+        "l": "Sürpriz doğum günü",
+        "en": "A: Does Deniz suspect anything about Friday night? / B: Not yet, as long as nobody accidentally gives it away in the group chat.",
+        "tr": "A: Deniz cuma gecesiyle ilgili bir şeyden şüpheleniyor mu? / B: Henüz değil, yeter ki grup sohbetinde kimse yanlışlıkla ağzından kaçırmasın."
+      },
+      {
+        "k": "q",
+        "en": "Why did the café decide to give away leftover pastries to students every evening?",
+        "tr": "Kafe her akşam artan hamur işlerini öğrencilere bedava dağıtmaya neden karar verdi?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir fiil ('give it away') vs bitişik isim ('a giveaway' = çekiliş / açık ipucu)",
+        "bad": "give away it",
+        "good": "give it away",
+        "en": "That slight smirk gave him away — he couldn't hide the joke even if he tried.",
+        "tr": "O hafif sırıtış onu ele verdi — denese bile şakayı gizleyemedi.",
+        "n": "Fiilde zamir mutlaka arada: 'give it away', 'give yourself away'. Bitişik 'a dead giveaway' ise 'apaçık ele veren belirti' demektir."
+      }
+    ]
+  },
+  "PV-042": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Ödünç alınan bir şeyi geri vermek",
+        "en": "I forgot to give back your power bank before you left — I'll bring it tomorrow.",
+        "tr": "Sen gitmeden taşınabilir şarjını geri vermeyi unuttum — yarın getiririm."
+      },
+      {
+        "k": "sense",
+        "l": "Topluma / memlekete fayda sağlayarak borcunu ödemek ('give back to the community')",
+        "en": "After building a successful clinic, she mentors young nurses to give back to her hometown.",
+        "tr": "Başarılı bir klinik kurduktan sonra memleketine vefa borcunu ödemek için genç hemşirelere mentorluk yapıyor."
+      },
+      {
+        "k": "dial",
+        "l": "Kütüphane dönüşü",
+        "en": "A: Hey, did you finish that biography I lent you? / B: Just last night! Remind me to give it back to you at lunch.",
+        "tr": "A: Hey, sana ödünç verdiğim biyografiyi bitirdin mi? / B: Tam dün gece! Öğle yemeğinde geri vermemi hatırlat."
+      },
+      {
+        "k": "q",
+        "en": "Did the landlord give back your full key deposit when you moved out?",
+        "tr": "Taşındığında ev sahibi anahtar depozitonu eksiksiz geri verdi mi?"
+      },
+      {
+        "k": "warn",
+        "l": "Zamir mutlaka araya girer: 'give it back (to me)'",
+        "bad": "give back me my pen",
+        "good": "give me back my pen",
+        "en": "Stop teasing your sister and give her notebook back right now.",
+        "tr": "Kız kardeşine takılmayı bırak ve defterini hemen geri ver.",
+        "n": "Türkçedeki sırayla 'give back it' ❌ deme; zamir daima 'give' ile 'back' arasına yerleşir."
+      }
+    ]
+  },
+  "PV-043": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Koku / ısı / ışık yaymak",
+        "en": "Freshly brewed cardamom coffee gave off a warm, spicy aroma across the whole flat.",
+        "tr": "Taze demlenmiş kakuleli kahve tüm daireye sıcak, baharatlı bir koku yaydı."
+      },
+      {
+        "k": "sense",
+        "l": "Bir izlenim veya enerji yaymak ('give off a vibe')",
+        "en": "The quiet lobby with wooden bookshelves gave off a welcoming, lived-in feel.",
+        "tr": "Ahşap kitaplıklı sakin lobi, sıcak ve yaşanmış bir atmosfer yayıyordu."
+      },
+      {
+        "k": "dial",
+        "l": "Mutfakta",
+        "en": "A: What's giving off that weird burnt smell? / B: Oh no, a piece of foil fell onto the bottom of the oven!",
+        "tr": "A: O tuhaf yanık kokusunu ne yayıyor? / B: Eyvah, fırının tabanına bir parça folyo düşmüş!"
+      },
+      {
+        "k": "q",
+        "en": "Does this compact space heater give off enough warmth for a high-ceilinged room?",
+        "tr": "Bu küçük ısıtıcı yüksek tavanlı bir oda için yeterince sıcaklık yayıyor mu?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz fiil — nesne 'off'tan sonra gelir ('give off heat / light / fumes')",
+        "bad": "give heat off",
+        "good": "give off heat",
+        "en": "Even after sunset, the dark volcanic rocks continued to give off gentle warmth.",
+        "tr": "Gün batımından sonra bile koyu volkanik kayalar hafif bir sıcaklık yaymayı sürdürdü.",
+        "n": "Işık, ısı, gaz, koku ve enerji/izlenim yaymak için 'give off' ayrılmaz biçimde kullanılır."
+      }
+    ]
+  },
+  "PV-044": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Güç, bacak, motor veya malzemenin tükenip iflas etmesi (geçişsiz)",
+        "en": "Halfway up the last steep hill, my knees nearly gave out from fatigue.",
+        "tr": "Son dik yokuşun yarısında dizlerim yorgunluktan neredeyse boşalacaktı."
+      },
+      {
+        "k": "sense",
+        "l": "Elden broşür, form veya malzeme dağıtmak (ayrılabilir)",
+        "en": "Volunteers stood by the station entrance giving out free trail maps.",
+        "tr": "Gönüllüler istasyon girişinde durup ücretsiz yürüyüş haritaları dağıtıyordu."
+      },
+      {
+        "k": "sense",
+        "l": "Bilgiyi paylaşmak / vermek ('give out personal details')",
+        "en": "Never give out your banking verification code over an unexpected phone call.",
+        "tr": "Beklenmedik bir telefon görüşmesinde bankacılık doğrulama kodunu asla paylaşma."
+      },
+      {
+        "k": "dial",
+        "l": "Ev aleti arızası",
+        "en": "A: Wait, why did the kitchen lights just flicker? / B: I think the old washing machine finally gave out after twelve years.",
+        "tr": "A: Dur, mutfak ışıkları neden titredi? / B: Sanırım eski çamaşır makinesi on iki yılın ardından sonunda iflas etti."
+      },
+      {
+        "k": "q",
+        "en": "What should hikers do if their drinking water gives out before reaching the ridge?",
+        "tr": "Dağcılar sırta ulaşmadan içme suları biterse ne yapmalıdır?"
+      },
+      {
+        "k": "warn",
+        "l": "Çift davranış: 'dağıtmak' ayrılabilir ('give them out'), 'tükenmek/iflas etmek' geçişsizdir",
+        "bad": "give out them",
+        "good": "give them out",
+        "en": "Print twenty extra handouts and give them out at the door.",
+        "tr": "Yirmi ekstra el broşürü bastır ve kapıda dağıt.",
+        "n": "Aynı fiil bağlama göre 'elden dağıtmak' (geçişli) ya da 'dizlerin/motorun/sabırın/stokun tükenmesi' (geçişsiz) anlamına gelir."
+      }
+    ]
+  },
+  "PV-045": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Birinden veya bir hedeften umudunu kesmek",
+        "en": "Even after three failed prototypes, the engineers refused to give up on the solar pump.",
+        "tr": "Üç başarısız prototipten sonra bile mühendisler güneş enerjili pompadan umudunu kesmedi."
+      },
+      {
+        "k": "sense",
+        "l": "Beklediği birinin gelmeyeceğini düşünüp vazgeçmek",
+        "en": "We waited forty minutes at the pier and had just given up on him when he jogged around the corner.",
+        "tr": "İskelede kırk dakika bekledik ve tam ondan umudumuzu kesmiştik ki köşeden koşarak çıkageldi."
+      },
+      {
+        "k": "dial",
+        "l": "Moral verirken",
+        "en": "A: I feel like I'll never sound natural in English. / B: Hey, don't give up on yourself — you're already way faster than six months ago.",
+        "tr": "A: İngilizcede hiçbir zaman doğal konuşamayacakmışım gibi hissediyorum. / B: Hey, kendinden umudunu kesme — altı ay öncesine göre şimdiden çok daha akıcısın."
+      },
+      {
+        "k": "q",
+        "en": "Have you ever been glad you didn't give up on a difficult book after the slow first chapter?",
+        "tr": "Yavaş ilerleyen ilk bölümden sonra zor bir kitaptan vazgeçmediğine hiç sevindiğin oldu mu?"
+      },
+      {
+        "k": "warn",
+        "l": "'give up' (alışkanlığı bırakmak) vs 'give up on' (umudunu kesmek)",
+        "bad": "never give up your dream",
+        "good": "never give up on your dream",
+        "en": "Great teachers never give up on quiet students who simply need more time.",
+        "tr": "İyi öğretmenler yalnızca daha fazla zamana ihtiyaç duyan sessiz öğrencilerden asla umudunu kesmez.",
+        "n": "Kişiden, ilişkiden veya bir hayalden umudu kesip sırt çevirmeyi anlatırken mutlaka 'on' eklenir: 'give up on someone/something'."
+      }
+    ]
+  },
+  "PV-046": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Eski bir durumun yerini yenisine bırakması",
+        "en": "By late afternoon, the heavy grey clouds gave way to a crisp golden sunset.",
+        "tr": "Öğleden sonra geç saatlerde koyu gri bulutlar yerini berrak altın rengi bir gün batımına bıraktı."
+      },
+      {
+        "k": "sense",
+        "l": "Doğal veya kentsel dönüşümde bir şeyin başka bir şeye yerini bırakması",
+        "en": "The narrow gravel path suddenly gave way to a wide sunlit meadow.",
+        "tr": "Dar çakıl patika aniden güneşli geniş bir çayıra açılıp yerini bıraktı."
+      },
+      {
+        "k": "sense",
+        "l": "Trafikte yol vermek (özellikle Britanya İngilizcesi)",
+        "en": "Remember to give way to traffic already circling inside the roundabout.",
+        "tr": "Dönel kavşağın içinde hâlihazırda dönen trafiğe yol vermeyi unutma."
+      },
+      {
+        "k": "dial",
+        "l": "Şehir değişimi",
+        "en": "A: Didn't there used to be an old cinema on that corner? / B: Yeah, years ago — it eventually gave way to a tram station.",
+        "tr": "A: O köşede eskiden bir sinema yok muydu? / B: Evet, yıllar önce — sonunda yerini bir tramvay durağına bıraktı."
+      },
+      {
+        "k": "q",
+        "en": "Did your initial nervousness give way to excitement once you stepped onto the stage?",
+        "tr": "Sahneye adım attığında başlangıçtaki gerginliğin yerini heyecana bıraktı mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz kalıp: yerini bırakırken 'to' alır, fiziksel çökerken tek başına 'give way'",
+        "bad": "give way for new shops",
+        "good": "give way to new shops",
+        "en": "When the old wooden bridge gave way to the floodwaters, crews evacuated three riverside streets.",
+        "tr": "Eski ahşap köprü sel sularına yenik düşünce ekipler nehir kıyısındaki üç sokağı tahliye etti.",
+        "n": "'yerini şuna bırakmak' anlamında mutlaka 'to' edatıyla kurulur ('give way to'); fiziksel çökmede nesne almaz ('the floor gave way')."
+      }
+    ]
+  },
+  "PV-047": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Resmî / edebi: bir alanı veya zamanı belirli bir amaca ayırmak ('be given over to')",
+        "en": "The entire top floor of the museum is given over to maritime maps and brass instruments.",
+        "tr": "Müzenin tüm üst katı deniz haritalarına ve pirinç seyir aletlerine ayrılmıştır."
+      },
+      {
+        "k": "sense",
+        "l": "Kişisel zamanı bir şeye adamak",
+        "en": "Sunday afternoons in our house are completely given over to baking and board games.",
+        "tr": "Evimizde pazar öğleden sonraları tamamen hamur işi yapmaya ve kutu oyunlarına ayrılır."
+      },
+      {
+        "k": "dial",
+        "l": "Günlük Britanya İngilizcesi ('Give over!' = Bırak Allah aşkına! / Kes artık!)",
+        "en": "A: I swear I saw a dolphin right by the ferry pier! / B: Oh, give over — you're making that up!",
+        "tr": "A: Yemin ederim feribot iskelesinin tam yanında bir yunus gördüm! / B: Hadi bırak Allah aşkına — uyduruyorsun!"
+      },
+      {
+        "k": "q",
+        "en": "Why was almost half the park given over to temporary car parking during the fair?",
+        "tr": "Fuar sırasında parkın neredeyse yarısı neden geçici otoparka ayrıldı?"
+      },
+      {
+        "k": "warn",
+        "l": "İki bambaşka kayıt: resmî 'be given over to' vs Britanya sokak dili 'Give over!'",
+        "bad": "given over for exhibitions",
+        "good": "given over to exhibitions",
+        "en": "A large section of the report was given over to rural broadband access.",
+        "tr": "Raporun geniş bir bölümü kırsal geniş bant erişimine ayrılmıştı.",
+        "n": "Akademik ve haber dilinde neredeyse daima edilgen 'be given over to + isim/-ing' biçiminde çıkar; Britanya günlük konuşmasında ise 'Give over!' = 'Kes şunu / Hadi canım!' demektir."
+      }
+    ]
+  },
+  "PV-048": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Polisiye / hukuk: yetkililere teslim olmak",
+        "en": "Realising the harbour was sealed off, the fugitive walked into the station and gave himself up.",
+        "tr": "Limanın kapatıldığını anlayan kaçak karakola yürüyüp teslim oldu."
+      },
+      {
+        "k": "sense",
+        "l": "Bir duyguya veya akışa kendini tamamen bırakmak ('give oneself up to')",
+        "en": "She closed her laptop and gave herself up to the quiet rhythm of the train.",
+        "tr": "Dizüstü bilgisayarını kapattı ve kendini trenin sakin ritmine tamamen bıraktı."
+      },
+      {
+        "k": "dial",
+        "l": "Suç dizisi sahnesi",
+        "en": "A: Did they catch him at the border? / B: No, his lawyer convinced him to give himself up peacefully this morning.",
+        "tr": "A: Onu sınırda mı yakaladılar? / B: Hayır, avukatı bu sabah olaysız biçimde teslim olması için ikna etti."
+      },
+      {
+        "k": "q",
+        "en": "Why did the suspect decide to give himself up after hiding for three weeks?",
+        "tr": "Şüpheli üç hafta saklandıktan sonra neden teslim olmaya karar verdi?"
+      },
+      {
+        "k": "warn",
+        "l": "Dönüşlü zamir (myself/himself/herself/themselves) mutlaka araya girer!",
+        "bad": "he gave up himself",
+        "good": "he gave himself up",
+        "en": "After negotiating with detectives by phone, both men gave themselves up at dawn.",
+        "tr": "Dedektiflerle telefonda görüştükten sonra iki adam da şafakta teslim oldu.",
+        "n": "Polise teslim olmak için 'turn yourself in' ve 'give yourself up' dönüşlü zamiri her zaman fiille edat arasında taşır."
+      }
+    ]
+  },
+  "PV-049": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir işi veya randevuyu ertelemek",
+        "en": "Don't put off booking your dental check-up until something actually hurts.",
+        "tr": "Diş kontrolü randevunu gerçekten bir yerin ağrıyana kadar erteleme."
+      },
+      {
+        "k": "sense",
+        "l": "Birini soğutmak, hevesini kaçırmak ('put someone off')",
+        "en": "The long queue outside nearly put us off, but the soup was worth every minute.",
+        "tr": "Dışarıdaki uzun kuyruk neredeyse bizi vazgeçiriyordu ama çorba her dakikasına değdi."
+      },
+      {
+        "k": "sense",
+        "l": "Dikkatini dağıtmak (özellikle Britanya İngilizcesi)",
+        "en": "Could you lower your phone? The clicking noise is putting me off my reading.",
+        "tr": "Telefonunun sesini kısabilir misin? Tıklama sesi okumamı dağıtıyor."
+      },
+      {
+        "k": "dial",
+        "l": "Ev işleri",
+        "en": "A: Have you filed your tax paperwork yet? / B: Stop reminding me — I've been putting it off all week!",
+        "tr": "A: Vergi evraklarını verdin mi? / B: Hatırlatıp durma — bütün haftadır erteliyorum!"
+      },
+      {
+        "k": "q",
+        "en": "What kind of customer service instantly puts you off going back to a restaurant?",
+        "tr": "Nasıl bir müşteri hizmeti seni bir restorana bir daha gitmekten anında soğutur?"
+      },
+      {
+        "k": "warn",
+        "l": "'put off' arkasından '-ing' alır ve zamir mutlaka araya girer!",
+        "bad": "put off to call / put off it",
+        "good": "put off calling / put it off",
+        "en": "Never put off until tomorrow what takes five minutes to finish today.",
+        "tr": "Bugün beş dakikada bitecek bir işi asla yarına erteleme.",
+        "n": "Ertelemek anlamında 'postpone' yerine günlük konuşmada hep 'put off + isim/-ing' kullanılır. 'put someone off + -ing' ise birini bir şeyden soğutmak demektir."
+      }
+    ]
+  },
+  "PV-050": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Gürültüye veya rahatsızlığa katlanmak",
+        "en": "We had to put up with jackhammer noise outside our window for three whole weeks.",
+        "tr": "Üç hafta boyunca penceremizin dışındaki matkap gürültüsüne katlanmak zorunda kaldık."
+      },
+      {
+        "k": "sense",
+        "l": "Olumsuz kullanım: artık tahammül etmemek ('won't put up with')",
+        "en": "A healthy workplace should never ask staff to put up with disrespectful remarks.",
+        "tr": "Sağlıklı bir iş yeri çalışanlarından saygısız sözlere katlanmasını asla beklememelidir."
+      },
+      {
+        "k": "dial",
+        "l": "Komşu sohbeti",
+        "en": "A: How do you put up with that freezing hallway all winter? / B: Thick wool socks and a good draft stopper under the door.",
+        "tr": "A: Bütün kış o buz gibi koridora nasıl dayanıyorsun? / B: Kalın yün çoraplar ve kapı altına iyi bir rüzgâr önleyiciyle."
+      },
+      {
+        "k": "q",
+        "en": "Why did you put up with such slow internet for a whole year before switching providers?",
+        "tr": "Sağlayıcı değiştirmeden önce bütün bir yıl boyunca o kadar yavaş internete neden katlandın?"
+      },
+      {
+        "k": "warn",
+        "l": "3 parçalı ayrılmaz yapı: 'tolerate' yerine en doğal konuşma kalıbı",
+        "bad": "put up it with",
+        "good": "put up with it",
+        "en": "Thanks for putting up with my endless violin practice before the recital.",
+        "tr": "Resital öncesi bitmeyen keman provalarıma katlandığın için teşekkürler.",
+        "n": "Asla ayrılmaz; ardından isim veya '-ing' alır. Özellikle 'I'm not going to put up with this!' ('Buna katlanacak değilim!') filmlerde çok sık geçer."
+      }
+    ]
+  },
+  "PV-051": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Kıyafet, ayakkabı veya krem sürmek / giymek",
+        "en": "Put on a windbreaker before heading down to the pier — it's breezy out there.",
+        "tr": "İskeleye inmeden önce rüzgârlık giy — dışarısı epey esintili."
+      },
+      {
+        "k": "sense",
+        "l": "Müzik, çaydanlık veya ışık açmak",
+        "en": "Let me put the kettle on while you unpack your bag.",
+        "tr": "Sen çantanı boşaltırken ben de su ısıtıcısını koyayım."
+      },
+      {
+        "k": "sense",
+        "l": "Kilo almak ('put on weight')",
+        "en": "He put on five kilos during the winter holidays and signed up for swimming in January.",
+        "tr": "Kış tatilinde beş kilo aldı ve ocak ayında yüzmeye yazıldı."
+      },
+      {
+        "k": "sense",
+        "l": "Gösteri düzenlemek veya numara yapmak ('put on a show / an act')",
+        "en": "The local theatre troupe put on a brilliant open-air comedy in the castle courtyard.",
+        "tr": "Yerel tiyatro topluluğu kale avlusunda harika bir açık hava komedisi sahneledi."
+      },
+      {
+        "k": "dial",
+        "l": "Arabada",
+        "en": "A: Want me to put on some mellow jazz for the drive? / B: Yes please — my favourite playlist is right on the dashboard.",
+        "tr": "A: Yolculuk için hafif bir caz açayım mı? / B: Evet lütfen — favori listem tam ekranda."
+      },
+      {
+        "k": "q",
+        "en": "Did you remember to put on sunscreen before sitting out on the ferry deck?",
+        "tr": "Feribot güvertesinde oturmadan önce güneş kremi sürmeyi hatırladın mı?"
+      },
+      {
+        "k": "warn",
+        "l": "'put on' (giyme eylemi) vs 'wear' (üzerinde taşıma hâli) + zamir sırası",
+        "bad": "put on it / I am putting on a red coat today",
+        "good": "put it on / I'm wearing a red coat today",
+        "en": "Here's your scarf — put it on before you step into the snow.",
+        "tr": "Atkın burada — kara adım atmadan önce tak.",
+        "n": "Kıyafeti giyme anı 'put on', üzerinde taşıma durumu 'wear'dır. Zamir mutlaka araya girer: 'put it on', 'put them on'."
+      }
+    ]
+  },
+  "PV-052": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Ateş, mum veya yangın söndürmek",
+        "en": "Campers must pour water over the embers to put out the campfire completely.",
+        "tr": "Kampçılar kamp ateşini tamamen söndürmek için közlerin üzerine su dökmelidir."
+      },
+      {
+        "k": "sense",
+        "l": "Albüm, ürün veya resmî açıklama yayımlamak",
+        "en": "The quartet just put out their first live album recorded in Istanbul.",
+        "tr": "Dörtlü, İstanbul'da kaydedilen ilk canlı albümünü yeni yayımladı."
+      },
+      {
+        "k": "sense",
+        "l": "Birine zahmet vermek / rahatsızlık vermek ('put someone out')",
+        "en": "I hope dropping by unannounced didn't put you out at all.",
+        "tr": "Umarım habersiz uğramam sana hiç zahmet vermemiştir."
+      },
+      {
+        "k": "dial",
+        "l": "Misafirlikte",
+        "en": "A: Please don't go to any trouble cooking for me — I hate putting you out. / B: You're not putting me out at all, I love having company for dinner!",
+        "tr": "A: Lütfen benim için yemek yapma zahmetine girme — seni yormaktan hiç hoşlanmam. / B: Beni hiç yormuyorsun, akşam yemeğinde misafir ağırlamaya bayılırım!"
+      },
+      {
+        "k": "q",
+        "en": "How long did it take firefighters to put out the brush fire near the highway?",
+        "tr": "İtfaiyecilerin otoyol yakınındaki çalı yangınını söndürmesi ne kadar sürdü?"
+      },
+      {
+        "k": "warn",
+        "l": "Zamir araya girer: 'put it out' (ateşi söndür) / 'put me out' (bana zahmet ver)",
+        "bad": "put out it",
+        "good": "put it out",
+        "en": "Before leaving the studio, blow out the candle and make sure you really put it out.",
+        "tr": "Stüdyodan çıkmadan önce mumu üfle ve gerçekten söndürdüğünden emin ol.",
+        "n": "Ayrıca pasif 'feel put out' = 'alınmak / canı sıkılmak' anlamında da Britanya İngilizcesinde sık kullanılır."
+      }
+    ]
+  },
+  "PV-053": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Eşyayı kullandıktan sonra yerine kaldırmak",
+        "en": "Could you put away the groceries while I rinse the vegetables?",
+        "tr": "Ben sebzeleri yıkarken sen de market poşetlerini yerlerine kaldırabilir misin?"
+      },
+      {
+        "k": "sense",
+        "l": "İlerisi için para biriktirip kenara koymak",
+        "en": "She puts away a fixed portion of every freelance invoice for her studio fund.",
+        "tr": "Stüdyo fonu için her serbest iş faturasının sabit bir kısmını kenara koyuyor."
+      },
+      {
+        "k": "sense",
+        "l": "Suçluyu hapse attırmak / kapatmak",
+        "en": "The jury's verdict put the embezzler away for seven years.",
+        "tr": "Jürinin kararı zimmet suçlusunu yedi yıllığına hapse gönderdi."
+      },
+      {
+        "k": "dial",
+        "l": "Ders çalışırken",
+        "en": "A: I keep checking my phone every three minutes. / B: Put it away in another room until you finish this chapter.",
+        "tr": "A: Üç dakikada bir telefonuma bakıp duruyorum. / B: Bu bölümü bitirene kadar onu başka bir odaya kaldır."
+      },
+      {
+        "k": "q",
+        "en": "Did you put the winter blankets away in the top cupboard yet?",
+        "tr": "Kışlık battaniyeleri üst dolaba kaldırdın mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir fiil — zamir mutlaka araya girer ('put them away')",
+        "bad": "put away them",
+        "good": "put them away",
+        "en": "Once the paint dries on the brushes, wash them and put them away neatly.",
+        "tr": "Fırçalardaki boya kuruyunca onları yıka ve düzenli biçimde yerlerine kaldır.",
+        "n": "Günlük konuşmada 'iştahla çok yemek yemek' anlamında da ('He can put away three bowls of pasta!') esprili biçimde kullanılır."
+      }
+    ]
+  },
+  "PV-054": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Elindeki şeyi yere veya masaya bırakmak",
+        "en": "The mystery novel was so gripping that I couldn't put it down until two in the morning.",
+        "tr": "Polisiye roman o kadar sürükleyiciydi ki sabah ikiye kadar elimden bırakamadım."
+      },
+      {
+        "k": "sense",
+        "l": "Birini küçümseyip ezmek ('put someone down')",
+        "en": "A supportive mentor corrects mistakes privately instead of putting people down in meetings.",
+        "tr": "Destekleyici bir mentor toplantılarda insanları ezmek yerine hataları baş başa düzeltir."
+      },
+      {
+        "k": "sense",
+        "l": "Listeye adını yazdırmak / kapora ödemek / not düşmek",
+        "en": "We put down a small deposit to reserve the seaside cottage for August.",
+        "tr": "Ağustos ayı için sahil kulübesini ayırtmak üzere küçük bir kapora ödedik."
+      },
+      {
+        "k": "sense",
+        "l": "Bir sebebi şuna bağlamak ('put X down to Y')",
+        "en": "She put her sudden fatigue down to working two weekend shifts in a row.",
+        "tr": "Ani yorgunluğunu üst üste iki hafta sonu vardiyasında çalışmasına bağladı."
+      },
+      {
+        "k": "dial",
+        "l": "Kitap önerisi",
+        "en": "A: Is that thriller really worth reading? / B: Totally — once you get past chapter two, you won't be able to put it down.",
+        "tr": "A: O gerilim romanı gerçekten okumaya değer mi? / B: Kesinlikle — ikinci bölümü geçince elinden bırakamayacaksın."
+      },
+      {
+        "k": "q",
+        "en": "Can you put my name down for the Saturday morning kayak session too?",
+        "tr": "Cumartesi sabahı kano seansına benim adımı da yazabilir misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Çok anlamlılık + ayrılabilirlik ('put it down' vs 'put someone down')",
+        "bad": "put down him in front of everyone",
+        "good": "put him down in front of everyone",
+        "en": "Please put your bag down by the bench and catch your breath for a minute.",
+        "tr": "Lütfen çantanı bankın yanına bırak ve bir dakika nefeslen.",
+        "n": "Ayrıca veterinerlikte ağır hasta bir hayvanı acısız uyutmak ('have a pet put down') anlamında da kullanılır; bağlama dikkat!"
+      }
+    ]
+  },
+  "PV-055": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Parçaları birleştirip monte etmek",
+        "en": "It took both of us an hour and two mugs of tea to put the new bookcase together.",
+        "tr": "Yeni kitaplığı monte etmemiz ikimizin bir saatini ve iki kupa çayını aldı."
+      },
+      {
+        "k": "sense",
+        "l": "Plan, ekip, sunum veya yemek hazırlamak",
+        "en": "She put together a clear two-page proposal overnight for the local grant.",
+        "tr": "Yerel hibe için bir gecede iki sayfalık net bir teklif hazırladı."
+      },
+      {
+        "k": "sense",
+        "l": "İpuçlarını birleştirip gerçeği çözmek ('put two and two together')",
+        "en": "Looking at the flight receipts and the sudden silence, he quickly put the clues together.",
+        "tr": "Uçuş fişlerine ve ani sessizliğe bakarak ipuçlarını çabucak birleştirdi."
+      },
+      {
+        "k": "dial",
+        "l": "Akşam yemeği",
+        "en": "A: I didn't have time to shop — what's for dinner? / B: Don't worry, I can put together a quick pasta with roasted tomatoes and garlic.",
+        "tr": "A: Alışverişe vaktim olmadı — akşam yemeğinde ne var? / B: Merak etme, fırınlanmış domates ve sarımsakla hızlı bir makarna hazırlayabilirim."
+      },
+      {
+        "k": "q",
+        "en": "Who helped you put together such a cohesive portfolio in just three weeks?",
+        "tr": "Sadece üç haftada bu kadar tutarlı bir portfolyo hazırlamana kim yardım etti?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — zamir mutlaka araya girer ('put it together')",
+        "bad": "put together it",
+        "good": "put it together",
+        "en": "All the parts are in the box — let's put it together before dinner.",
+        "tr": "Tüm parçalar kutuda — akşam yemeğinden önce onu birleştirelim.",
+        "n": "'assemble / prepare / organize' gibi resmî fiillerin yerine günlük İngilizcede her zaman 'put together' parlar."
+      }
+    ]
+  },
+  "PV-056": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Fikir, öneri veya aday öne sürmek",
+        "en": "Three residents put forward a practical plan for shared bicycle lockers on the street.",
+        "tr": "Üç mahalle sakini sokakta ortak bisiklet dolapları için pratik bir plan öne sürdü."
+      },
+      {
+        "k": "sense",
+        "l": "Saati ileri almak veya toplantıyı daha erken bir saate çekmek",
+        "en": "Don't forget to put the kitchen clock forward one hour before going to sleep tonight.",
+        "tr": "Bu gece uyumadan önce mutfak saatini bir saat ileri almayı unutma."
+      },
+      {
+        "k": "dial",
+        "l": "Komite toplantısı",
+        "en": "A: Did anyone put forward a candidate for treasurer yet? / B: Yes, Selin put herself forward and everyone backed her.",
+        "tr": "A: Saymanlık için henüz bir aday gösteren oldu mu? / B: Evet, Selin kendini aday gösterdi ve herkes onu destekledi."
+      },
+      {
+        "k": "q",
+        "en": "Which of the solutions put forward at the workshop seemed most realistic to you?",
+        "tr": "Atölyede öne sürülen çözümlerden hangisi sana en gerçekçi göründü?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı ('put it forward') — özellikle iş ve akademik İngilizcede altın değerinde",
+        "bad": "put forward it",
+        "good": "put it forward",
+        "en": "That's a thoughtful suggestion — you should definitely put it forward at tomorrow's briefing.",
+        "tr": "Bu ince düşünülmüş bir öneri — yarınki toplantıda bunu mutlaka öne sürmelisin.",
+        "n": "'suggest' veya 'propose' yerine C1/C2 toplantı ve sunumlarında 'put forward a proposal / theory / name' çok güçlü durur."
+      }
+    ]
+  },
+  "PV-057": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Telefonda başka birine veya birime bağlamak",
+        "en": "Hold the line please — I'll put you through to the accounts department right away.",
+        "tr": "Hatta kalın lütfen — sizi hemen muhasebe departmanına bağlıyorum."
+      },
+      {
+        "k": "sense",
+        "l": "Birine zor, yorucu veya acı verici bir süreç yaşatmak ('put someone through X')",
+        "en": "The coach put the squad through an intense fitness drill before the tournament.",
+        "tr": "Antrenör turnuva öncesinde kadroyu yoğun bir kondisyon idmanından geçirdi."
+      },
+      {
+        "k": "sense",
+        "l": "Eğitim masraflarını karşılayıp okutmak ('put someone through college')",
+        "en": "She worked two jobs to put her younger brother through medical school.",
+        "tr": "Küçük kardeşini tıp fakültesinde okutmak için iki işte birden çalıştı."
+      },
+      {
+        "k": "dial",
+        "l": "Santral görüşmesi",
+        "en": "A: Good morning, could I speak to Dr. Kaya, please? / B: Of course, one moment while I put you through to her office.",
+        "tr": "A: Günaydın, Dr. Kaya ile görüşebilir miyim lütfen? / B: Tabii, sizi ofisine bağlarken bir saniye bekleyin."
+      },
+      {
+        "k": "q",
+        "en": "Did the bank put your international transfer through before the afternoon cutoff?",
+        "tr": "Banka uluslararası havaleni öğleden sonra kapanış saatinden önce işleme aldı mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Kişi veya işlem nesnesi mutlaka araya girer!",
+        "bad": "put through me to sales",
+        "good": "put me through to sales",
+        "en": "I'm so sorry for everything that unexpected delay put you through.",
+        "tr": "O beklenmedik gecikmenin sana yaşattığı her şey için çok üzgünüm.",
+        "n": "'connect you' yerine telefonda en doğal İngilizce 'put you through (to ...)' kalıbıdır."
+      }
+    ]
+  },
+  "PV-058": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Para veya zamanı belirli bir amaç için kenara ayırmak",
+        "en": "Try to put aside twenty minutes each evening purely for uninterrupted reading.",
+        "tr": "Her akşam yalnızca kesintisiz okuma için yirmi dakika ayırmaya çalış."
+      },
+      {
+        "k": "sense",
+        "l": "Anlaşmazlığı, gururu veya kırgınlığı bir kenara bırakmak ('put aside differences')",
+        "en": "Both neighbourhoods put aside old rivalries to restore the shared park.",
+        "tr": "İki mahalle de ortak parkı yenilemek için eski çekişmeleri bir kenara bıraktı."
+      },
+      {
+        "k": "dial",
+        "l": "Tatil birikimi",
+        "en": "A: How did you afford a month in Japan so soon? / B: I started putting aside a little money every Friday two years ago.",
+        "tr": "A: Japonya'da bir aylık tatili bu kadar çabuk nasıl karşıladın? / B: İki yıl önce her cuma az bir miktar parayı kenara ayırmaya başladım."
+      },
+      {
+        "k": "q",
+        "en": "Could you put aside two loaves of sourdough for me to pick up at five?",
+        "tr": "Saat beşte almam için bana iki somun ekşi mayalı ekmek ayırabilir misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir fiil — zamir ortaya gelir ('put it aside')",
+        "bad": "put aside it for later",
+        "good": "put it aside for later",
+        "en": "We don't have to solve that today — let's put it aside until Monday's review.",
+        "tr": "Bunu bugün çözmemiz gerekmiyor — pazartesi değerlendirmesine kadar kenara koyalım.",
+        "n": "'set aside' ile neredeyse birebir eş anlamlıdır; hem bütçe/zaman ayırmada hem de 'put aside your pride/differences' deyiminde çok etkilidir."
+      }
+    ]
+  },
+  "PV-059": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir eşyayı aldığı yere geri koymak",
+        "en": "Please put the scissors back in the top drawer once you finish wrapping the gift.",
+        "tr": "Hediyeyi paketlemeyi bitirince makası lütfen üst çekmeceye geri koy."
+      },
+      {
+        "k": "sense",
+        "l": "Toplantıyı veya tarihi daha ileri bir zamana ertelemek",
+        "en": "The board put the product launch back by two weeks to finish field testing.",
+        "tr": "Yönetim kurulu saha testlerini bitirmek için ürün lansmanını iki hafta erteledi."
+      },
+      {
+        "k": "sense",
+        "l": "Saatleri geri almak",
+        "en": "In late autumn, we put the clocks back an hour and enjoy an extra hour of sleep.",
+        "tr": "Sonbahar sonunda saatleri bir saat geri alır ve fazladan bir saat uykunun tadını çıkarırız."
+      },
+      {
+        "k": "dial",
+        "l": "Mutfakta",
+        "en": "A: Where did the olive oil bottle go? / B: Oops, I forgot to put it back in the pantry after making salad.",
+        "tr": "A: Zeytinyağı şişesi nereye gitti? / B: Eyvah, salata yaptıktan sonra kilere geri koymayı unutmuşum."
+      },
+      {
+        "k": "q",
+        "en": "Did the sudden rainstorm put the roof repair back by another whole week?",
+        "tr": "Ani yağmur fırtınası çatı onarımını bir hafta daha mı erteledi?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — zamir araya girer ('put it back')",
+        "bad": "put back it on the shelf",
+        "good": "put it back on the shelf",
+        "en": "If you decide not to buy the frozen peas, please put them back in the freezer.",
+        "tr": "Dondurulmuş bezelyeyi almamaya karar verirsen lütfen dondurucuya geri koy.",
+        "n": "Eşyayı yerine koymak için 'put it back' (asla 'put back it' değil). 'put forward' (ileri almak) ile zıt çalışır."
+      }
+    ]
+  },
+  "PV-060": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Duvarda raf, afiş, tablo veya çadır kurmak / asmak",
+        "en": "We spent Sunday afternoon putting up floating shelves in the study.",
+        "tr": "Pazar öğleden sonrasını çalışma odasına gizli bağlantılı raflar takarak geçirdik."
+      },
+      {
+        "k": "sense",
+        "l": "Fiyat, kira veya vergi artırmak",
+        "en": "The ferry operator put fares up by ten percent at the start of the summer season.",
+        "tr": "Feribot işletmecisi yaz sezonunun başında bilet fiyatlarını yüzde on artırdı."
+      },
+      {
+        "k": "sense",
+        "l": "Direniş / mücadele göstermek ('put up a fight')",
+        "en": "Even down to ten players, the underdogs put up a remarkably brave fight.",
+        "tr": "On kişi kalmalarına rağmen zayıf görülen ekip son derece cesur bir mücadele ortaya koydu."
+      },
+      {
+        "k": "sense",
+        "l": "El kaldırmak ('put your hand up')",
+        "en": "Put your hand up if you need a printed copy of the workshop handout.",
+        "tr": "Atölye notlarının basılı kopyasına ihtiyacı olanlar el kaldırsın."
+      },
+      {
+        "k": "dial",
+        "l": "Kamp alanında",
+        "en": "A: Should we eat first or put up the tent? / B: Let's put it up right now while we still have daylight.",
+        "tr": "A: Önce yemek mi yiyelim yoksa çadırı mı kuralım? / B: Hâlâ gün ışığı varken hemen şimdi kuralım."
+      },
+      {
+        "k": "q",
+        "en": "How long did it take the crew to put up the festival stage in the town square?",
+        "tr": "Ekibin kent meydanındaki festival sahnesini kurması ne kadar sürdü?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı ('put it up') — 'put up with' (katlanmak) ile karıştırma!",
+        "bad": "put up it before dark",
+        "good": "put it up before dark",
+        "en": "Our neighbours put up string lights along their balcony for the summer nights.",
+        "tr": "Komşularımız yaz geceleri için balkonları boyunca ışık zinciri astı.",
+        "n": "'put up' tek başına asmak/kurmak/fiyat artırmak/mücadele vermek demektir; 'with' eklenince ('put up with') bambaşka bir anlama ('katlanmak') geçer."
+      }
+    ]
+  }
+}

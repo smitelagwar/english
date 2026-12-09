@@ -1,0 +1,718 @@
+{
+  "C1-0001": {
+    "ex": "Speculation abounds over who will lead the central bank next year.",
+    "ext": "Gelecek yıl merkez bankasını kimin yöneteceğine dair spekülasyonlar bolca dolaşıyor.",
+    "exs": [
+      { "k": "q", "en": "Why do rumors still abound after the committee released its full report?", "tr": "Komite tam raporunu yayımladıktan sonra söylentiler neden hâlâ bolca dolaşıyor?" },
+      { "k": "sense", "l": "ile dolu olmak (abound in/with)", "en": "The alpine valley abounds in rare orchids during late spring.", "tr": "Alp vadisi ilkbahar sonlarında nadir orkidelerle dolup taşar." },
+      { "k": "warn", "l": "abound in / with edatı", "en": "This medieval chronicle abounds with vivid eyewitness accounts.", "tr": "Bu Orta Çağ kroniği canlı görgü tanığı anlatımlarıyla doludur.", "n": "'Abound' fiili iki yapıda kullanılır: tek başına özneyle (Rumors abound = Söylentiler bolca var) ya da bir yerin bir şeyle dolu olduğunu anlatırken 'abound in / abound with + isim' şeklinde." }
+    ]
+  },
+  "C1-0002": {
+    "ex": "Software engineers rely on abstraction to hide low-level hardware complexity.",
+    "ext": "Yazılım mühendisleri alt düzey donanım karmaşıklığını gizlemek için soyutlamaya güvenir.",
+    "exs": [
+      { "k": "q", "en": "Does too much abstraction make this philosophical essay harder to follow?", "tr": "Fazla soyutlama bu felsefe denemesini takip etmeyi zorlaştırıyor mu?" },
+      { "k": "sense", "l": "soyut kavram (sayılabilir)", "en": "Justice should never remain a distant abstraction divorced from daily life.", "tr": "Adalet hiçbir zaman günlük yaşamdan kopuk uzak bir soyut kavram olarak kalmamalıdır." },
+      { "k": "sense", "l": "dalgınlık, zihin dağınıklığı", "en": "She stared past the window in brief abstraction before answering the judge.", "tr": "Yargıca yanıt vermeden önce kısa bir dalgınlık içinde pencereden dışarı baktı." }
+    ]
+  },
+  "C1-0003": {
+    "ex": "Frequent flyers quickly grow accustomed to changing time zones every week.",
+    "ext": "Sık uçan yolcular her hafta saat dilimi değiştirmeye çabucak alışır.",
+    "exs": [
+      { "k": "q", "en": "Are the new interns accustomed to working under tight newsroom deadlines?", "tr": "Yeni stajyerler sıkı haber merkezi teslim tarihleri altında çalışmaya alışkın mı?" },
+      { "k": "sense", "l": "alışılmış, her zamanki", "en": "He delivered his keynote speech with his accustomed poise and dry wit.", "tr": "Açılış konuşmasını her zamanki soğukkanlılığı ve ince mizahıyla yaptı." },
+      { "k": "warn", "l": "accustomed to + V-ing tuzağı", "en": "Surgeons become accustomed to standing for hours without losing focus.", "tr": "Cerrahlar odaklarını kaybetmeden saatlerce ayakta durmaya alışır.", "n": "'Accustomed to' kalıbındaki 'to' bir edattır; bu yüzden ardından fiil yalın (V1) değil, isim ya da '-ing' (gerund) gelir: 'accustomed to standing' (yanlış: accustomed to stand)." }
+    ]
+  },
+  "C1-0004": {
+    "ex": "Blueberries thrive in slightly acidic soil that drains well after heavy rain.",
+    "ext": "Yaban mersini şiddetli yağmurdan sonra suyu iyi süzen hafif asidik toprakta gelişir.",
+    "exs": [
+      { "k": "q", "en": "How can farmers neutralize overly acidic groundwater in dry regions?", "tr": "Çiftçiler kurak bölgelerde aşırı asidik yeraltı suyunu nasıl nötrleştirebilir?" },
+      { "k": "sense", "l": "ekşi / keskin (tat)", "en": "A squeeze of lime gives the soup a bright, pleasantly acidic finish.", "tr": "Biraz misket limonu suyu çorbaya ferah ve hoş bir ekşilik katar." },
+      { "k": "ex", "en": "Industrial emissions made the mountain rainfall dangerously acidic.", "tr": "Sanayi emisyonları dağ yağışlarını tehlikeli ölçüde asidik hâle getirdi." }
+    ]
+  },
+  "C1-0005": {
+    "ex": "The guitarist switched from an electric model to a warm acoustic instrument for the encore.",
+    "ext": "Gitarist bis parçası için elektro gitardan sıcak tınılı akustik bir enstrümana geçti.",
+    "exs": [
+      { "k": "q", "en": "Did the architect install acoustic panels along the ceiling of the lecture hall?", "tr": "Mimar amfinin tavanına akustik paneller yerleştirdi mi?" },
+      { "k": "sense", "l": "ses bilimi / ses algısıyla ilgili", "en": "Marine biologists track migrating whales with underwater acoustic sensors.", "tr": "Deniz biyologları göç eden balinaları su altı akustik sensörleriyle izler." }
+    ]
+  },
+  "C1-0006": {
+    "ex": "The renovated theater is acoustically balanced from the front row to the upper balcony.",
+    "ext": "Yenilenen tiyatro ön sıradan üst balkona kadar akustik açıdan dengelidir.",
+    "exs": [
+      { "k": "q", "en": "How did the engineers make such a vast glass atrium acoustically clear?", "tr": "Mühendisler böylesine geniş bir cam atriyumu akustik olarak nasıl net hâle getirdi?" },
+      { "k": "ex", "en": "Two studio booths were acoustically isolated to prevent microphone bleed.", "tr": "Mikrofon sızmasını önlemek için iki stüdyo kabini akustik olarak yalıtıldı." }
+    ]
+  },
+  "C1-0007": {
+    "ex": "The acoustics of the ancient amphitheater allow a whisper on stage to reach the top seats.",
+    "ext": "Antik amfitiyatronun akustiği sahnedeki bir fısıltının en üst koltuklara ulaşmasını sağlar.",
+    "exs": [
+      { "k": "q", "en": "Have the acoustics in the new recording room improved since the carpets were laid?", "tr": "Halılar serildikten sonra yeni kayıt odasının akustiği iyileşti mi?" },
+      { "k": "warn", "l": "Tekil / çoğul fiil ayrımı", "en": "Acoustics is an essential field for designing quiet electric vehicles.", "tr": "Akustik, sessiz elektrikli araçların tasarımında temel bir bilim dalıdır.", "n": "'Acoustics' bilim dalı anlamındayken tekil fiil alır (Acoustics is...), ancak bir salonun veya odanın ses özelliklerinden söz ederken çoğul fiil alır (The acoustics in this hall are superb)." }
+    ]
+  },
+  "C1-0008": {
+    "ex": "The conservation trust purchased four hundred acres of wetland to protect nesting birds.",
+    "ext": "Doğa koruma vakfı yuva yapan kuşları korumak için dört yüz akre sulak alan satın aldı.",
+    "exs": [
+      { "k": "q", "en": "Roughly how many acres of solar panels does the desert plant cover?", "tr": "Çöldeki santral yaklaşık kaç akre güneş panelini kaplıyor?" },
+      { "k": "ex", "en": "Every acre of the family orchard is now irrigated by underground drip lines.", "tr": "Aile meyve bahçesinin her bir akresi artık yeraltı damla sulama hatlarıyla sulanıyor." }
+    ]
+  },
+  "C1-0009": {
+    "ex": "Rural clinics felt the shortage of pediatric nurses most acutely during winter.",
+    "ext": "Kırsal klinikler çocuk hemşiresi eksikliğini kış aylarında en şiddetli biçimde hissetti.",
+    "exs": [
+      { "k": "q", "en": "Were the negotiators acutely aware of the political risk behind the treaty?", "tr": "Müzakereciler anlaşmanın ardındaki siyasi riskin derinden farkında mıydı?" },
+      { "k": "ex", "en": "She remains acutely sensitive to subtle shifts in her team's morale.", "tr": "Ekibinin moralindeki ince değişimlere karşı son derece duyarlı olmayı sürdürüyor." }
+    ]
+  },
+  "C1-0010": {
+    "ex": "Our botanical archive adjoins the main university library on the east wing.",
+    "ext": "Botanik arşivimiz doğu kanadında ana üniversite kütüphanesine bitişiktir.",
+    "exs": [
+      { "k": "q", "en": "Does the new pediatric ward adjoin the emergency entrance directly?", "tr": "Yeni çocuk servisi doğrudan acil girişine mi bitişik?" },
+      { "k": "warn", "l": "Edatsız geçişli kullanım", "en": "The private courtyard adjoins the museum gallery.", "tr": "Özel avlu müze galerisine bitişiktir.", "n": "'Adjoin' geçişli bir fiildir ve doğrudan nesne alır; ardından 'to' veya 'with' getirilmez (doğru: adjoins the gallery; yanlış: adjoins to the gallery)." }
+    ]
+  },
+  "C1-0011": {
+    "ex": "We booked two adjoining hotel rooms so the children could stay right next door.",
+    "ext": "Çocukların hemen yan kapıda kalabilmesi için iki bitişik otel odası ayırttık.",
+    "exs": [
+      { "k": "q", "en": "Can the conference organizers open the adjoining hall if attendance exceeds expectations?", "tr": "Katılım beklentileri aşarsa konferans düzenleyicileri bitişik salonu açabilir mi?" },
+      { "k": "ex", "en": "Sound leaked into the adjoining studio whenever the brass section rehearsed.", "tr": "Üflemeli bölümü prova yaptığında ses bitişik stüdyoya sızıyordu." }
+    ]
+  },
+  "C1-0012": {
+    "ex": "An ergonomically adjustable desk lets you alternate between sitting and standing.",
+    "ext": "Ergonomik olarak ayarlanabilir bir masa oturmakla ayakta durmak arasında geçiş yapmanıza olanak tanır.",
+    "exs": [
+      { "k": "q", "en": "Are the shoulder straps on this hiking pack fully adjustable for taller frames?", "tr": "Bu yürüyüş sırt çantasının omuz askıları daha uzun bedenler için tamamen ayarlanabilir mi?" },
+      { "k": "ex", "en": "The lamp features an adjustable dimmer designed for late-night reading.", "tr": "Lamba gece geç saatlerde okumak için tasarlanmış ayarlanabilir bir ışık kısıcıya sahip." }
+    ]
+  },
+  "C1-0013": {
+    "ex": "A sudden surge of adrenaline kept the rescue divers alert in freezing water.",
+    "ext": "Ani bir adrenalin yükselişi kurtarma dalgıçlarını dondurucu suda uyanık tuttu.",
+    "exs": [
+      { "k": "q", "en": "Do you still get an adrenaline rush right before stepping onto a live broadcast?", "tr": "Canlı yayına çıkmadan hemen önce hâlâ adrenalin patlaması yaşıyor musun?" },
+      { "k": "ex", "en": "Once the adrenaline faded, the marathon runner noticed a sharp ache in her ankle.", "tr": "Adrenalin etkisi geçince maraton koşucusu bileğinde keskin bir ağrı fark etti." }
+    ]
+  },
+  "C1-0014": {
+    "ex": "Securing a fixed-rate loan proved financially advantageous when inflation rose.",
+    "ext": "Enflasyon yükseldiğinde sabit faizli kredi almak mali açıdan avantajlı çıktı.",
+    "exs": [
+      { "k": "q", "en": "Would a joint licensing agreement be mutually advantageous for both publishers?", "tr": "Ortak lisans anlaşması her iki yayıncı için de karşılıklı olarak elverişli olur mu?" },
+      { "k": "warn", "l": "advantageous to / for edatı", "en": "Early bilingual exposure is widely regarded as advantageous to cognitive flexibility.", "tr": "Erken yaşta iki dilliliğe maruz kalmak bilişsel esneklik açısından yaygın biçimde yararlı görülür.", "n": "'Advantageous' çoğunlukla 'to' veya 'for' edatıyla kullanılır (advantageous to/for someone or something). 'Beneficial' ile benzer resmî tondadır." }
+    ]
+  },
+  "C1-0015": {
+    "ex": "The defense attorney respected the prosecutor as a sharp and principled adversary.",
+    "ext": "Savunma avukatı savcıya keskin zekâlı ve ilkeli bir rakip olarak saygı duyuyordu.",
+    "exs": [
+      { "k": "q", "en": "How did the chess champion prepare for an adversary known for unpredictable openings?", "tr": "Satranç şampiyonu öngörülemez açılışlarıyla tanınan bir rakibe nasıl hazırlandı?" },
+      { "k": "ex", "en": "Cybersecurity analysts constantly adapt to outsmart a well-funded adversary.", "tr": "Siber güvenlik uzmanları iyi finanse edilen bir hasmı alt etmek için sürekli uyum sağlar." }
+    ]
+  },
+  "C1-0016": {
+    "ex": "The ethics panel serves in an advisory capacity and cannot veto clinical trials.",
+    "ext": "Etik kurulu danışma niteliğinde görev yapar ve klinik deneyleri veto edemez.",
+    "exs": [
+      { "k": "q", "en": "Did the meteorological office issue a travel advisory ahead of the blizzard?", "tr": "Meteoroloji kurumu tipi öncesinde bir seyahat uyarısı yayımladı mı?" },
+      { "k": "sense", "l": "resmî uyarı bildirimi (isim kullanımı)", "en": "Airlines updated their passenger advisory after volcanic ash closed northern airspace.", "tr": "Volkanik kül kuzey hava sahasını kapattıktan sonra havayolları yolcu uyarı bildirimini güncelledi." }
+    ]
+  },
+  "C1-0017": {
+    "ex": "The bridge balances structural safety with a clean, minimalist aesthetic appeal.",
+    "ext": "Köprü yapısal güvenliği sade, minimalist bir estetik çekicilikle dengeliyor.",
+    "exs": [
+      { "k": "q", "en": "Should public housing prioritize energy efficiency over purely aesthetic details?", "tr": "Sosyal konutlar yalnızca estetik ayrıntılar yerine enerji verimliliğine mi öncelik vermeli?" },
+      { "k": "sense", "l": "estetik anlayış / üslup (isim)", "en": "Scandinavian furniture is famous for its understated functional aesthetic.", "tr": "İskandinav mobilyası abartısız ve işlevsel estetik anlayışıyla ünlüdür." }
+    ]
+  },
+  "C1-0018": {
+    "ex": "The new rail station is both aesthetically pleasing and easy for commuters to navigate.",
+    "ext": "Yeni tren istasyonu hem estetik açıdan göze hoş geliyor hem de yolcular için kolay yön bulunuyor.",
+    "exs": [
+      { "k": "q", "en": "Can a utilitarian warehouse be redesigned to look aesthetically cohesive with historic neighbors?", "tr": "İşlevsel bir depo tarihi komşu yapılarla estetik olarak uyumlu görünecek biçimde yeniden tasarlanabilir mi?" },
+      { "k": "ex", "en": "Critics praised the documentary as aesthetically bold yet emotionally restrained.", "tr": "Eleştirmenler belgeseli estetik açıdan cesur ama duygusal olarak ölçülü diye övdü." }
+    ]
+  },
+  "C1-0019": {
+    "ex": "We spent an agreeable afternoon discussing poetry under the shaded courtyard arches.",
+    "ext": "Gölgeli avlu kemerlerinin altında şiir üzerine konuşarak hoş bir öğleden sonra geçirdik.",
+    "exs": [
+      { "k": "q", "en": "Are both unions agreeable to postponing the vote until next Thursday?", "tr": "Her iki sendika da oylamayı gelecek perşembeye ertelemeyi kabul etmeye yanaşıyor mu?" },
+      { "k": "warn", "l": "be agreeable to + isim/V-ing", "en": "Management seems agreeable to expanding remote-work days in the winter.", "tr": "Yönetim kışın uzaktan çalışma günlerini artırmaya olumlu bakıyor gibi görünüyor.", "n": "'Agreeable' sadece 'hoş' demek değildir; 'be agreeable to + isim/V-ing' yapısında 'bir öneriye razı / olumlu bakan' anlamına gelir ve 'to' edatından sonra fiil '-ing' alır." }
+    ]
+  },
+  "C1-0020": {
+    "ex": "Without clear milestones, the research seminar soon drifted into aimless debate.",
+    "ext": "Net dönüm noktaları olmayınca araştırma semineri kısa sürede amaçsız bir tartışmaya sürüklendi.",
+    "exs": [
+      { "k": "q", "en": "Do you ever feel that endless scrolling turns a relaxing break into an aimless habit?", "tr": "Bitmeyen ekran kaydırmanın dinlendirici bir molayı amaçsız bir alışkanlığa dönüştürdüğünü hiç hissediyor musun?" },
+      { "k": "ex", "en": "The novel traces a young graduate's aimless summer before he finds his vocation.", "tr": "Roman genç bir mezunun mesleğini bulmadan önceki amaçsız yazını izliyor." }
+    ]
+  },
+  "C1-0021": {
+    "ex": "Lost in thought, he wandered aimlessly through the bookshop aisles for an hour.",
+    "ext": "Düşüncelere dalmış hâlde bir saat boyunca kitapçının koridorlarında amaçsızca dolaştı.",
+    "exs": [
+      { "k": "q", "en": "Why were the tourists drifting aimlessly around the square instead of checking the map?", "tr": "Turistler haritaya bakmak yerine neden meydanda amaçsızca dolaşıyordu?" },
+      { "k": "ex", "en": "A plastic bag floated aimlessly across the empty runway in the evening breeze.", "tr": "Akşam esintisinde boş pistin üzerinde bir plastik poşet başıboşça süzülüyordu." }
+    ]
+  },
+  "C1-0022": {
+    "ex": "Abrupt policy reversals risk alienating the platform's most loyal contributors.",
+    "ext": "Ani politika değişiklikleri platformun en sadık katkı sunanlarını yabancılaştırma riski taşır.",
+    "exs": [
+      { "k": "q", "en": "Could raising subscription fees overnight alienate students on tight budgets?", "tr": "Abonelik ücretlerini bir gecede artırmak kısıtlı bütçeli öğrencileri soğutabilir mi?" },
+      { "k": "warn", "l": "alienate someone from", "en": "Harsh bureaucracy can alienate citizens from local democratic institutions.", "tr": "Katı bürokrasi yurttaşları yerel demokratik kurumlardan uzaklaştırabilir.", "n": "'Alienate' fiili 'birini birinden/bir şeyden soğutmak' anlamında 'alienate someone from something' kalıbıyla kullanılır; 'alienated' sıfat olarak da çok yaygındır (feel alienated from society)." }
+    ]
+  },
+  "C1-0023": {
+    "ex": "The engineering director worked to align quarterly targets with long-term safety standards.",
+    "ext": "Mühendislik direktörü üç aylık hedefleri uzun vadeli güvenlik standartlarıyla uyumlu hâle getirmek için çalıştı.",
+    "exs": [
+      { "k": "q", "en": "Did the technician align the telescope mirrors before the lunar eclipse began?", "tr": "Teknisyen ay tutulması başlamadan önce teleskop aynalarını hizaladı mı?" },
+      { "k": "sense", "l": "saf tutmak / taraf olmak (align with)", "en": "Smaller regional parties chose to align with the coalition on environmental reform.", "tr": "Küçük bölgesel partiler çevre reformu konusunda koalisyonla aynı çizgide durmayı seçti." },
+      { "k": "ex", "en": "When everyone's incentives align, cross-departmental projects finish far ahead of schedule.", "tr": "Herkesin teşvikleri örtüştüğünde departmanlar arası projeler takvimin çok önünde biter." }
+    ]
+  },
+  "C1-0024": {
+    "ex": "Checking wheel alignment regularly prevents uneven tire wear on highway drives.",
+    "ext": "Tekerlek hizalamasını düzenli kontrol etmek otoyol sürüşlerinde lastiklerin dengesiz aşınmasını önler.",
+    "exs": [
+      { "k": "q", "en": "Is our pricing strategy in full alignment with the company's sustainability pledge?", "tr": "Fiyatlandırma stratejimiz şirketin sürdürülebilirlik taahhüdüyle tam bir uyum içinde mi?" },
+      { "k": "sense", "l": "siyasi/stratejik ittifak veya uyum", "en": "Recent trade summits have reshaped geopolitical alignment across the Pacific.", "tr": "Son ticaret zirveleri Pasifik genelindeki jeopolitik hizalanmayı yeniden şekillendirdi." }
+    ]
+  },
+  "C1-0025": {
+    "ex": "The plaintiffs allege that the manufacturer concealed battery defects for two years.",
+    "ext": "Davacılar üreticinin pil kusurlarını iki yıl boyunca gizlediğini iddia ediyor.",
+    "exs": [
+      { "k": "q", "en": "What evidence did the whistleblowers present to support what they allege?", "tr": "İhbarcılar iddia ettiklerini desteklemek için hangi kanıtları sundu?" },
+      { "k": "warn", "l": "Hukuki / haber dili + edilgen yapı", "en": "The former treasurer is alleged to have diverted public funds into shell accounts.", "tr": "Eski saymanın kamu fonlarını paravan hesaplara aktardığı iddia ediliyor.", "n": "'Allege' kanıtlanmamış bir iddiayı tarafsızca aktarmak için kullanılır. Haber ve hukuk İngilizcesinde özellikle edilgen 'be alleged to + V1 / have V3' yapısı çok yaygındır." }
+    ]
+  },
+  "C1-0026": {
+    "ex": "Dedicated bus lanes were introduced to alleviate chronic downtown traffic congestion.",
+    "ext": "Kronik şehir merkezi trafik sıkışıklığını hafifletmek için özel otobüs şeritleri getirildi.",
+    "exs": [
+      { "k": "q", "en": "Which physical therapies best alleviate lower-back strain in office workers?", "tr": "Hangi fizik tedaviler ofis çalışanlarında bel zorlanmasını en iyi şekilde hafifletir?" },
+      { "k": "warn", "l": "alleviate = hafifletmek, tamamen yok etmek değil", "en": "Emergency cash transfers helped alleviate immediate hunger without solving structural poverty.", "tr": "Acil nakit destekleri yapısal yoksulluğu çözmeden acil açlığı hafifletmeye yardımcı oldu.", "n": "'Alleviate' bir acıyı, sorunu veya yükü 'hafifletmek / azaltmak' demektir; tamamen ortadan kaldırmak anlamındaki 'eliminate' veya 'eradicate' ile karıştırılmamalıdır." }
+    ]
+  },
+  "C1-0027": {
+    "ex": "Evolutionary biologists have long debated how pure altruism emerges in social species.",
+    "ext": "Evrimsel biyologlar sosyal türlerde saf özgeciliğin nasıl ortaya çıktığını uzun süredir tartışıyor.",
+    "exs": [
+      { "k": "q", "en": "Was the anonymous scholarship fund driven by genuine altruism or quiet tax planning?", "tr": "İsimsiz burs fonu gerçek bir diğerkâmlıktan mı yoksa sessiz bir vergi planlamasından mı kaynaklanıyordu?" },
+      { "k": "ex", "en": "Community blood drives depend on everyday altruism rather than financial rewards.", "tr": "Topluluk kan bağışı kampanyaları maddi ödüllerden ziyade gündelik fedakârlığa dayanır." }
+    ]
+  },
+  "C1-0028": {
+    "ex": "She spent her sabbatical building free health clinics out of purely altruistic motives.",
+    "ext": "Akademik izin yılını tamamen özgeci güdülerle ücretsiz sağlık klinikleri kurarak geçirdi.",
+    "exs": [
+      { "k": "q", "en": "Do you think corporate philanthropy can ever be truly altruistic?", "tr": "Kurumsal hayırseverliğin gerçekten çıkarsız olabileceğini düşünüyor musun?" },
+      { "k": "ex", "en": "Even small altruistic gestures measurably boost trust within a neighborhood.", "tr": "Küçük özgeci jestler bile bir mahalledeki güveni ölçülebilir biçimde artırır." }
+    ]
+  },
+  "C1-0029": {
+    "ex": "An amateur astronomer in Chile spotted the faint comet before major observatories did.",
+    "ext": "Şili'deki amatör bir gökbilimci soluk kuyrukluyıldızı büyük gözlemevlerinden önce fark etti.",
+    "exs": [
+      { "k": "q", "en": "Can an amateur enter the national marathon alongside seeded professionals?", "tr": "Bir amatör ulusal maratona seri başı profesyonellerle birlikte katılabilir mi?" },
+      { "k": "sense", "l": "isim: amatör, bu işin meraklısı", "en": "Although he works as a cardiologist, he is a gifted amateur at chamber music.", "tr": "Kardiyolog olarak çalışsa da oda müziğinde yetenekli bir amatördür." },
+      { "k": "warn", "l": "amateur vs amateurish farkı", "en": "The podcast is hosted by amateurs, yet its investigative editing is anything but careless.", "tr": "Podcast amatörler tarafından sunuluyor ama araştırmacı kurgusu hiç de özensiz değil.", "n": "'Amateur' nötrdür (meslek olarak değil hobi/tutkuyla yapan). 'Acemi / kalitesiz / amatörce' gibi olumsuz eleştiri için 'amateurish' sıfatı kullanılır." }
+    ]
+  },
+  "C1-0030": {
+    "ex": "The finance minister resigned amid mounting criticism over the emergency budget.",
+    "ext": "Maliye bakanı acil durum bütçesine yönelik artan eleştirilerin ortasında istifa etti.",
+    "exs": [
+      { "k": "q", "en": "How did the orchestra maintain focus amid loud construction noise outside?", "tr": "Orkestra dışarıdaki yüksek inşaat gürültüsünün ortasında odağını nasıl korudu?" },
+      { "k": "warn", "l": "amid + sayılamayan / çoğul isim (resmî)", "en": "A quiet courtyard garden survives amid the glass skyscrapers of the business district.", "tr": "İş merkezinin cam gökdelenlerinin arasında sakin bir avlu bahçesi varlığını sürdürüyor.", "n": "'Amid' (ve daha edebi biçimi 'amidst') özellikle haber ve akademik dilde soyut veya toplu ortamları anlatır (amid chaos, amid fears, amid cheers). İki şeyin ortası için değil, kuşatıcı bir ortam için kullanılır." }
+    ]
+  },
+  "C1-0031": {
+    "ex": "Even subtle amplification of the acoustic violin filled the courtyard without distortion.",
+    "ext": "Akustik kemanın hafif bir ses güçlendirmesi bile bozulma olmadan avluyu doldurdu.",
+    "exs": [
+      { "k": "q", "en": "How does algorithmic amplification turn fringe posts into viral headlines?", "tr": "Algoritmik yükseltme marjinal paylaşımları nasıl viral manşetlere dönüştürüyor?" },
+      { "k": "sense", "l": "ayrıntılandırma / genişletme (metin, argüman)", "en": "Several footnotes in the treaty require further amplification before ratification.", "tr": "Anlaşmadaki birkaç dipnot onaylanmadan önce daha fazla ayrıntılandırma gerektiriyor." }
+    ]
+  },
+  "C1-0032": {
+    "ex": "The witness's diary amply corroborated the timeline presented by the defense.",
+    "ext": "Tanığın günlüğü savunmanın sunduğu zaman çizelgesini fazlasıyla doğruladı.",
+    "exs": [
+      { "k": "q", "en": "Were the emergency shelters amply stocked with medical supplies before the storm hit?", "tr": "Fırtına vurmadan önce acil barınaklara tıbbi malzeme bolca stoklanmış mıydı?" },
+      { "k": "ex", "en": "Her years of archival research were amply rewarded when the biography won the prize.", "tr": "Yıllarca süren arşiv araştırması biyografi ödülü kazandığında fazlasıyla karşılığını buldu." }
+    ]
+  },
+  "C1-0033": {
+    "ex": "A dozen sailboats lay quietly anchored in the sheltered cove after sunset.",
+    "ext": "Gün batımından sonra bir düzine yelkenli korunaklı koyda sessizce demirlemiş duruyordu.",
+    "exs": [
+      { "k": "q", "en": "Is the steel pergola firmly anchored to the concrete foundation?", "tr": "Çelik pergola beton temele sağlam biçimde sabitlenmiş mi?" },
+      { "k": "sense", "l": "sağlam temelli / bir değere dayalı (mecazi)", "en": "Her economic model is anchored in thirty years of household survey data.", "tr": "Onun ekonomik modeli otuz yıllık hane halkı anket verilerine dayanıyor." }
+    ]
+  },
+  "C1-0034": {
+    "ex": "The two filmmakers gestured animatedly as they debated the opening sequence over espresso.",
+    "ext": "İki sinemacı espresso eşliğinde açılış sahnesini tartışırken heyecanla el kol hareketleri yapıyordu.",
+    "exs": [
+      { "k": "q", "en": "What were the jurors discussing so animatedly during the coffee break?", "tr": "Jüri üyeleri kahve molasında böylesine coşkuyla neyi tartışıyordu?" },
+      { "k": "ex", "en": "Children chatted animatedly on the bus ride back from the planetarium.", "tr": "Çocuklar planetaryumdan dönüş otobüsünde canlı bir şekilde sohbet etti." }
+    ]
+  },
+  "C1-0035": {
+    "ex": "The anthropologist lived with nomadic herders for two winters to document oral history.",
+    "ext": "Antropolog sözlü tarihi belgelemek için iki kış boyunca göçebe çobanlarla yaşadı.",
+    "exs": [
+      { "k": "q", "en": "What fieldwork methods does a linguistic anthropologist rely on today?", "tr": "Bir dil antropoloğu günümüzde hangi saha çalışması yöntemlerine dayanır?" },
+      { "k": "ex", "en": "Tech firms increasingly hire anthropologists to study how families use smart devices.", "tr": "Teknoloji şirketleri ailelerin akıllı cihazları nasıl kullandığını incelemek için giderek daha fazla antropolog işe alıyor." }
+    ]
+  },
+  "C1-0036": {
+    "ex": "Cultural anthropology examines how rituals, kinship, and language shape human communities.",
+    "ext": "Kültürel antropoloji ritüellerin, akrabalığın ve dilin insan topluluklarını nasıl şekillendirdiğini inceler.",
+    "exs": [
+      { "k": "q", "en": "How does social anthropology differ from classical archaeology in its research scope?", "tr": "Sosyal antropoloji araştırma kapsamı bakımından klasik arkeolojiden nasıl ayrılır?" },
+      { "k": "ex", "en": "She switched from economics to anthropology after an inspiring seminar on urban life.", "tr": "Kent yaşamı üzerine ilham verici bir seminerin ardından iktisattan antropolojiye geçti." }
+    ]
+  },
+  "C1-0037": {
+    "ex": "After months of intense hype, the sudden goalless draw felt painfully anticlimactic.",
+    "ext": "Aylarca süren yoğun heyecanın ardından golsüz beraberlik fazlasıyla sönük geldi.",
+    "exs": [
+      { "k": "q", "en": "Did readers find the final chapter of the trilogy surprisingly anticlimactic?", "tr": "Okurlar üçlemenin son bölümünü şaşırtıcı biçimde beklentiyi boşa çıkaran nitelikte mi buldu?" },
+      { "k": "ex", "en": "Signing the merger digitally from separate offices was an anticlimactic end to a year of talks.", "tr": "Birleşmeyi ayrı ofislerden dijital olarak imzalamak bir yıllık görüşmeler için sönük bir son oldu." }
+    ]
+  },
+  "C1-0038": {
+    "ex": "The comedian's backstage antics kept the tired crew laughing past midnight.",
+    "ext": "Komedyenin kulis arkası muziplikleri yorgun ekibi gece yarısından sonra da güldürdü.",
+    "exs": [
+      { "k": "q", "en": "Are voters finally growing weary of the candidate's theatrical antics?", "tr": "Seçmenler adayın tiyatral maskaralıklarından nihayet bıkmaya mı başladı?" },
+      { "k": "warn", "l": "Her zaman çoğul kullanılır (antics)", "en": "The puppy's playful antics drew a small crowd near the park fountain.", "tr": "Yavru köpeğin oyuncu maskaralıkları park çeşmesinin yakınında küçük bir kalabalık topladı.", "n": "'Antics' kelimesi çağdaş İngilizcede neredeyse her zaman çoğul biçimde ve çoğul fiille kullanılır (His antics were exhausting)." }
+    ]
+  },
+  "C1-0039": {
+    "ex": "Replacing antiquated paper ledgers with encrypted databases cut processing errors in half.",
+    "ext": "Modası geçmiş kâğıt defterleri şifreli veri tabanlarıyla değiştirmek işlem hatalarını yarıya indirdi.",
+    "exs": [
+      { "k": "q", "en": "Why does the regional railway still rely on antiquated signaling equipment?", "tr": "Bölgesel demiryolu neden hâlâ çağ dışı sinyalizasyon ekipmanlarına dayanıyor?" },
+      { "k": "ex", "en": "Critics dismissed the dress code as an antiquated relic of the nineteenth century.", "tr": "Eleştirmenler kıyafet kuralını on dokuzuncu yüzyıldan kalma eskimiş bir kalıntı diye reddetti." }
+    ]
+  },
+  "C1-0040": {
+    "ex": "In classical antiquity, Mediterranean ports traded spices, papyrus, and glassware.",
+    "ext": "Klasik antik çağda Akdeniz limanları baharat, papirüs ve cam eşya ticareti yapardı.",
+    "exs": [
+      { "k": "q", "en": "How do museums verify the legal provenance of each newly acquired antiquity?", "tr": "Müzeler yeni edinilen her bir eski eserin yasal kökenini nasıl doğruluyor?" },
+      { "k": "sense", "l": "eski eser / tarihî obje (sayılabilir)", "en": "Customs officers intercepted a crate of looted antiquities bound for an overseas auction.", "tr": "Gümrük memurları yurt dışındaki bir müzayedeye giden yağmalanmış eski eserlerle dolu bir sandığı yakaladı." }
+    ]
+  },
+  "C1-0041": {
+    "ex": "The scale of illegal dumping in the river appalled local biologists.",
+    "ext": "Nehre yapılan yasa dışı atık boşaltımının boyutu yerel biyologları dehşete düşürdü.",
+    "exs": [
+      { "k": "q", "en": "Does the lack of basic safety training in that factory not appall the inspectors?", "tr": "O fabrikadaki temel güvenlik eğitimi eksikliği müfettişleri dehşete düşürmüyor mu?" },
+      { "k": "warn", "l": "Amerikan (appall) / İngiliz (appal) yazımı", "en": "Even veteran journalists were appalled by the conditions inside the detention wing.", "tr": "Deneyimli gazeteciler bile gözaltı kanadındaki koşullar karşısında dehşete kapıldı.", "n": "Yalın hâl ABD'de 'appall', Birleşik Krallık'ta 'appal' olarak yazılır; ancak geçmiş zaman/sıfat çekimi her iki lehçede de çift 'l' ile 'appalled' ve 'appalling' şeklindedir." }
+    ]
+  },
+  "C1-0042": {
+    "ex": "Commuters endured appalling delays after freezing rain snapped overhead power lines.",
+    "ext": "Dondurucu yağmur havai enerji hatlarını koparınca yolcular berbat gecikmelere katlandı.",
+    "exs": [
+      { "k": "q", "en": "How did the restaurant pass inspection with such appalling hygiene standards?", "tr": "Restoran böylesine korkunç hijyen standartlarıyla denetimden nasıl geçti?" },
+      { "k": "ex", "en": "It was an appalling waste of public money to abandon the hospital half-built.", "tr": "Hastaneyi yarı inşa edilmiş hâlde terk etmek kamu parasının dehşet verici bir israfıydı." }
+    ]
+  },
+  "C1-0043": {
+    "ex": "The temporary dormitory was appallingly overcrowded during the peak harvest season.",
+    "ext": "Geçici yatakhane yoğun hasat mevsiminde korkunç derecede aşırı kalabalıktı.",
+    "exs": [
+      { "k": "q", "en": "Why were the emergency exit signs so appallingly maintained in a public venue?", "tr": "Kamuya açık bir mekânda acil çıkış levhaları neden bu kadar berbat durumda bırakılmıştı?" },
+      { "k": "ex", "en": "He behaved appallingly toward the junior staff when the presentation glitched.", "tr": "Sunum aksayınca kıdemsiz personele karşı korkunç biçimde davrandı." }
+    ]
+  },
+  "C1-0044": {
+    "ex": "Switching to an energy-efficient kitchen appliance can noticeably lower monthly utility bills.",
+    "ext": "Enerji verimli bir mutfak aletine geçmek aylık faturaları belirgin biçimde düşürebilir.",
+    "exs": [
+      { "k": "q", "en": "Does this home warranty cover every major appliance, including the heat pump?", "tr": "Bu ev garantisi ısı pompası dâhil her büyük ev aletini kapsıyor mu?" },
+      { "k": "ex", "en": "Unplugging any idle appliance prevents unnecessary standby power consumption.", "tr": "Boşta duran herhangi bir cihazın fişini çekmek gereksiz bekleme enerjisi tüketimini önler." }
+    ]
+  },
+  "C1-0045": {
+    "ex": "Many first-time founders feel apprehensive before pitching to institutional investors.",
+    "ext": "İlk kez girişim kuran birçok kişi kurumsal yatırımcılara sunum yapmadan önce tedirgin hisseder.",
+    "exs": [
+      { "k": "q", "en": "Why are residents so apprehensive about the proposed highway expansion?", "tr": "Mahalle sakinleri önerilen otoyol genişletmesi konusunda neden bu kadar endişeli?" },
+      { "k": "warn", "l": "apprehensive about / of", "en": "Small shopkeepers remain apprehensive about how rising rents will affect foot traffic.", "tr": "Küçük esnaf artan kiraların müşteri trafiğini nasıl etkileyeceği konusunda kaygılı olmayı sürdürüyor.", "n": "'Apprehensive' geleceğe dönük huzursuzluk ve tedirginlik ifade eder; genellikle 'apprehensive about + isim/V-ing' ya da daha resmî olarak 'apprehensive of' ile kullanılır." }
+    ]
+  },
+  "C1-0046": {
+    "ex": "She began her culinary career as an apprentice under a renowned pastry chef in Lyon.",
+    "ext": "Mutfak kariyerine Lyon'da ünlü bir pasta şefinin yanında çırak olarak başladı.",
+    "exs": [
+      { "k": "q", "en": "How long does an electrical apprentice train before taking the licensing exam?", "tr": "Bir elektrik çırağı ruhsat sınavına girmeden önce ne kadar süre eğitim alır?" },
+      { "k": "sense", "l": "fiil: çırak olarak vermek / çıraklık yapmak", "en": "At sixteen, the young violin maker was apprenticed to a master workshop in Cremona.", "tr": "On altı yaşındayken genç keman yapımcısı Cremona'daki bir usta atölyesine çırak olarak verildi." }
+    ]
+  },
+  "C1-0047": {
+    "ex": "A paid apprenticeship lets young technicians earn an income while mastering a skilled trade.",
+    "ext": "Ücretli bir çıraklık programı genç teknisyenlerin nitelikli bir meslekte ustalaşırken gelir elde etmesini sağlar.",
+    "exs": [
+      { "k": "q", "en": "Does the aerospace plant offer a three-year apprenticeship for high school graduates?", "tr": "Havacılık tesisi lise mezunları için üç yıllık bir çıraklık programı sunuyor mu?" },
+      { "k": "ex", "en": "He served a demanding apprenticeship in regional newspapers before joining a national daily.", "tr": "Ulusal bir gazeteye geçmeden önce yerel gazetelerde zorlu bir çıraklık dönemi geçirdi." }
+    ]
+  },
+  "C1-0048": {
+    "ex": "The poet found an apt metaphor for memory in a tide erasing footprints on wet sand.",
+    "ext": "Şair ıslak kumdaki ayak izlerini silen bir gelgitte bellek için yerinde bir metafor buldu.",
+    "exs": [
+      { "k": "q", "en": "Isn't 'silent epidemic' a remarkably apt description of chronic sleep deprivation?", "tr": "'Sessiz salgın' kronik uyku yoksunluğu için son derece yerinde bir tanımlama değil mi?" },
+      { "k": "sense", "l": "çabuk kavrayan, yetenekli", "en": "Even as a beginner, he proved an apt pupil who picked up violin intonation rapidly.", "tr": "Başlangıç seviyesinde bile keman entonasyonunu hızla kapan yetenekli bir öğrenci olduğunu kanıtladı." }
+    ]
+  },
+  "C1-0049": {
+    "ex": "Lithium batteries are apt to lose charge rapidly in sub-zero alpine temperatures.",
+    "ext": "Lityum piller sıfırın altındaki dağ sıcaklıklarında hızla şarj kaybetmeye eğilimlidir.",
+    "exs": [
+      { "k": "q", "en": "Are hasty translations apt to miss subtle cultural irony in classical novels?", "tr": "Aceleyle yapılan çeviriler klasik romanlardaki ince kültürel ironiyi kaçırmaya yatkın mıdır?" },
+      { "k": "warn", "l": "be apt to + V1 = tend to (resmî)", "en": "When stressed, even experienced speakers are apt to rush through complex statistics.", "tr": "Stres altındayken deneyimli konuşmacılar bile karmaşık istatistikleri aceleyle geçmeye eğilimlidir.", "n": "'Be apt to + fiil (V1)' bir şeyin olağan/doğal bir eğilimle gerçekleştiğini anlatır ('tend to' veya 'be likely to' ile yakın anlamlıdır). Olumsuz veya istenmeyen eğilimlerde özellikle sık görülür." }
+    ]
+  },
+  "C1-0050": {
+    "ex": "The ceramicist glazed the bowls in a soft aqua shade reminiscent of shallow lagoons.",
+    "ext": "Seramik sanatçısı kâseleri sığ lagünleri andıran yumuşak bir su yeşili tonda sırladı.",
+    "exs": [
+      { "k": "q", "en": "Do you prefer the aqua linen curtains or the muted gray ones for the sunroom?", "tr": "Güneş odası için turkuaz keten perdeleri mi yoksa mat gri olanları mı tercih edersin?" },
+      { "k": "ex", "en": "Sunlight turned the glacial lake a luminous aqua against the dark granite cliffs.", "tr": "Güneş ışığı koyu granit kayalıkların önünde buzul gölünü parlak bir deniz mavisine dönüştürdü." }
+    ]
+  },
+  "C1-0051": {
+    "ex": "The public aquarium rebuilt its coral reef exhibit using sustainably propagated specimens.",
+    "ext": "Halk akvaryumu mercan resifi sergisini sürdürülebilir biçimde çoğaltılmış türlerle yeniden kurdu.",
+    "exs": [
+      { "k": "q", "en": "How often do marine keepers test the salinity levels inside the main aquarium?", "tr": "Deniz bakıcıları ana akvaryumun içindeki tuzluluk düzeylerini ne sıklıkla test ediyor?" },
+      { "k": "ex", "en": "A gently lit home aquarium requires careful filtration to keep tropical fish healthy.", "tr": "Yumuşak aydınlatılmış bir ev akvaryumu tropikal balıkları sağlıklı tutmak için dikkatli filtrasyon gerektirir." }
+    ]
+  },
+  "C1-0052": {
+    "ex": "The indie studio remained artistically independent despite offers from major conglomerates.",
+    "ext": "Bağımsız stüdyo büyük şirket gruplarının tekliflerine rağmen sanatsal olarak bağımsız kaldı.",
+    "exs": [
+      { "k": "q", "en": "Can a commercial video game be both artistically ambitious and widely accessible?", "tr": "Ticari bir video oyunu hem sanatsal açıdan iddialı hem de geniş kitlelere erişilebilir olabilir mi?" },
+      { "k": "ex", "en": "Few directors have taken risks as artistically daring as her latest monochrome feature.", "tr": "Çok az yönetmen onun son siyah-beyaz uzun metrajı kadar sanatsal açıdan cesur riskler almıştır." }
+    ]
+  },
+  "C1-0053": {
+    "ex": "Her bold assertion that print books are dying was immediately challenged by rising sales data.",
+    "ext": "Basılı kitapların öldüğüne dair iddialı savı artan satış verileriyle anında çürütüldü.",
+    "exs": [
+      { "k": "q", "en": "What peer-reviewed studies back up the report's central assertion?", "tr": "Hangi hakemli çalışmalar raporun temel savını destekliyor?" },
+      { "k": "sense", "l": "hak/otorite savunması, ortaya koyma", "en": "The court ruling was viewed as a firm assertion of judicial independence.", "tr": "Mahkeme kararı yargı bağımsızlığının kararlı bir teyidi olarak görüldü." }
+    ]
+  },
+  "C1-0054": {
+    "ex": "A single misread compass bearing led the expedition miles astray in the fog.",
+    "ext": "Yanlış okunan tek bir pusula açısı keşif ekibini sis içinde millerce yoldan çıkardı.",
+    "exs": [
+      { "k": "q", "en": "How did an otherwise rigorous audit go so badly astray?", "tr": "Normalde titiz olan bir denetim nasıl bu kadar yanlış yola saptı?" },
+      { "k": "warn", "l": "lead astray / go astray kalıpları", "en": "Sensational social media clips can easily lead unsuspecting investors astray.", "tr": "Sansasyonel sosyal medya klipleri şüphelenmeyen yatırımcıları kolayca yanlış yola sürükleyebilir.", "n": "'Astray' tek başına değil neredeyse hep sabit fiil kalıplarıyla kullanılır: 'go astray' (yoldan sapmak / kaybolmak) ve 'lead someone astray' (birini yanlış yola sürüklemek)." }
+    ]
+  },
+  "C1-0055": {
+    "ex": "Atmospheric pressure drops noticeably several hours before a major cyclone arrives.",
+    "ext": "Büyük bir kasırga gelmeden birkaç saat önce atmosferik basınç belirgin biçimde düşer.",
+    "exs": [
+      { "k": "q", "en": "Which atmospheric gases trap the largest share of outgoing infrared radiation?", "tr": "Hangi atmosferik gazlar dışarı giden kızılötesi radyasyonun en büyük payını tutar?" },
+      { "k": "sense", "l": "büyüleyici atmosfere sahip (film, müzik, mekân)", "en": "The detective series earned praise for its moody, atmospheric cinematography.", "tr": "Polisiye dizi puslu ve büyüleyici atmosfer yaratan sinematografisiyle övgü topladı." }
+    ]
+  },
+  "C1-0056": {
+    "ex": "An avid collector of vintage maps, he spends weekends browsing estate auctions.",
+    "ext": "Eski haritaların tutkulu bir koleksiyoneri olarak hafta sonlarını tereke müzayedelerini gezerek geçirir.",
+    "exs": [
+      { "k": "q", "en": "Have you always been an avid reader of historical biographies?", "tr": "Her zaman tarihî biyografilerin hevesli bir okuru muydun?" },
+      { "k": "ex", "en": "Avid birdwatchers gathered before dawn with spotting scopes along the marsh.", "tr": "Meraklı kuş gözlemcileri şafaktan önce bataklık boyunca dürbünleriyle toplandı." }
+    ]
+  },
+  "C1-0057": {
+    "ex": "To state the issue baldly, the municipality cannot afford to keep the line open.",
+    "ext": "Sorunu açıkça söylemek gerekirse belediye hattı açık tutmaya güç yetiremiyor.",
+    "exs": [
+      { "k": "q", "en": "Was it wise to put the budget deficit so baldly during the opening minutes?", "tr": "Bütçe açığını ilk dakikalarda bu kadar süslemeden doğrudan ortaya koymak akıllıca mıydı?" },
+      { "k": "warn", "l": "Saçsızlıkla değil 'açıkça / süslemeden' demek", "en": "The memo baldly rejected all three compromise proposals without offering an alternative.", "tr": "Bilgi notu alternatif sunmadan üç uzlaşma önerisinin tamamını patavatsızca reddetti.", "n": "'Baldly' kelimesi 'kel' anlamından değil, mecazi olarak 'süslemeden, doğrudan, çıplak biçimde' anlamından gelir; özellikle 'put it baldly / state baldly' kalıplarında görülür." }
+    ]
+  },
+  "C1-0058": {
+    "ex": "Gale-force waves battered the concrete seawall throughout the night.",
+    "ext": "Fırtına şiddetindeki dalgalar gece boyunca beton dalgakıranı dövüp hırpaladı.",
+    "exs": [
+      { "k": "q", "en": "Did you whisk the pancake batter long enough to remove all the flour lumps?", "tr": "Krep hamurunu tüm un topaklarını giderecek kadar çırptın mı?" },
+      { "k": "sense", "l": "isim: krep / kızartma hamuru (akışkan)", "en": "Dip the zucchini blossoms lightly into chilled sparkling-water batter before frying.", "tr": "Kabak çiçeklerini kızartmadan önce soğuk maden sulu akışkan hamura hafifçe batırın." },
+      { "k": "sense", "l": "isim: vurucu (beyzbol, kriket)", "en": "The left-handed batter waited patiently for a fastball down the center.", "tr": "Solak vurucu tam ortaya gelen hızlı bir top için sabırla bekledi." }
+    ]
+  },
+  "C1-0059": {
+    "ex": "He pulled a battered leather notebook from his coat pocket and checked an old address.",
+    "ext": "Palto cebinden hırpalanmış deri bir defter çıkarıp eski bir adresi kontrol etti.",
+    "exs": [
+      { "k": "q", "en": "Would you prefer grilled cod or crispy battered fish with roasted potatoes?", "tr": "Fırınlanmış patatesle ızgara morina mı yoksa çıtır hamura bulanmış kızarmış balık mı tercih edersin?" },
+      { "k": "sense", "l": "kızartma hamuruna bulanmış (mutfak)", "en": "The pub serves freshly battered haddock alongside crushed peas and lemon.", "tr": "Pub taze hamura bulanıp kızartılmış mezgiti ezilmiş bezelye ve limonla servis ediyor." }
+    ]
+  },
+  "C1-0060": {
+    "ex": "A tall, bearded cellist stepped forward to tune the ensemble before the overture.",
+    "ext": "Uzun boylu, sakallı bir çellist uvertürden önce topluluğu akort etmek için öne çıktı.",
+    "exs": [
+      { "k": "q", "en": "Was the bearded portrait in the north wing painted by a Flemish master?", "tr": "Kuzey kanadındaki sakallı portre Flaman bir usta tarafından mı yapılmıştı?" },
+      { "k": "ex", "en": "In ancient Greek sculpture, deities were frequently depicted as serene, bearded elders.", "tr": "Antik Yunan heykelinde tanrılar sık sık dingin, sakallı büyükler olarak betimlenirdi." }
+    ]
+  },
+  "C1-0061": {
+    "ex": "Please submit all lab safety forms beforehand so the session can start on time.",
+    "ext": "Oturumun zamanında başlayabilmesi için lütfen tüm laboratuvar güvenlik formlarını önceden teslim edin.",
+    "exs": [
+      { "k": "q", "en": "Did anyone warn the flight crew beforehand about the sudden runway closure?", "tr": "Ani pist kapanması hakkında uçuş ekibini önceden uyaran oldu mu?" },
+      { "k": "warn", "l": "Cümle sonu zarfı (edat değildir)", "en": "We should compare currency exchange fees beforehand rather than at the airport kiosk.", "tr": "Döviz bozdurma ücretlerini havalimanı gişesi yerine önceden karşılaştırmalıyız.", "n": "'Beforehand' bir zarftır, ardından isim almaz (yanlış: beforehand the meeting; doğru: before the meeting / beforehand). Genellikle cümle veya yan cümle sonunda yer alır." }
+    ]
+  },
+  "C1-0062": {
+    "ex": "The brochure painted a beguiling vision of effortless wealth through automated trading.",
+    "ext": "Broşür otomatik alım satımla zahmetsiz zenginlik vadeden baştan çıkarıcı bir tablo çiziyordu.",
+    "exs": [
+      { "k": "q", "en": "What makes the singer's minimalist folk melodies so deeply beguiling?", "tr": "Şarkıcının minimalist halk ezgilerini bu kadar büyüleyici kılan şey nedir?" },
+      { "k": "sense", "l": "aldatıcı biçimde çekici", "en": "Simple political slogans can be beguiling precisely because they ignore hard trade-offs.", "tr": "Basit siyasi sloganlar tam da zor ödünleşimleri görmezden geldikleri için aldatıcı biçimde çekici olabilir." }
+    ]
+  },
+  "C1-0063": {
+    "ex": "The novel opens with a beguilingly simple premise that gradually turns unsettling.",
+    "ext": "Roman giderek huzursuz edici hâle gelen büyüleyici derecede sade bir önermeyle açılıyor.",
+    "exs": [
+      { "k": "q", "en": "How did the pianist play such a demanding prelude so beguilingly?", "tr": "Piyanist böylesine zorlu bir prelüdü nasıl bu kadar büyüleyici biçimde çaldı?" },
+      { "k": "ex", "en": "The café's quiet garden looks beguilingly peaceful from the noisy boulevard outside.", "tr": "Kafenin sessiz bahçesi dışarıdaki gürültülü bulvardan bakınca çekici derecede huzurlu görünüyor." }
+    ]
+  },
+  "C1-0064": {
+    "ex": "Even the minor characters in the historical drama are believably written and cast.",
+    "ext": "Tarihî dramadaki yan karakterler bile inandırıcı biçimde yazılmış ve seçilmiş.",
+    "exs": [
+      { "k": "q", "en": "Can the startup believably promise carbon neutrality within eighteen months?", "tr": "Girişim on sekiz ay içinde karbon nötrlüğünü inandırıcı bir şekilde vadedebilir mi?" },
+      { "k": "ex", "en": "The actor conveyed decades of quiet regret so believably that the audience fell silent.", "tr": "Oyuncu onlarca yıllık sessiz pişmanlığı o kadar inandırıcı aktardı ki salon sessizliğe büründü." }
+    ]
+  },
+  "C1-0065": {
+    "ex": "The biopsy confirmed that the thyroid nodule was completely benign.",
+    "ext": "Biyopsi tiroit nodülünün tamamen iyi huylu olduğunu doğruladı.",
+    "exs": [
+      { "k": "q", "en": "Are those browser extensions genuinely benign, or do they harvest location data?", "tr": "Bu tarayıcı eklentileri gerçekten zararsız mı, yoksa konum verisi mi topluyor?" },
+      { "k": "sense", "l": "yumuşak başlı, lütufkâr / ılıman", "en": "An unusually benign autumn allowed grape growers to delay harvest by three weeks.", "tr": "Alışılmadık derecede ılıman bir sonbahar üzüm yetiştiricilerinin hasadı üç hafta ertelemesine imkân tanıdı." },
+      { "k": "warn", "l": "Zıt anlamlısı: malignant (kötü huylu)", "en": "Her grandfather watched the noisy chess game with a benign smile.", "tr": "Büyükbabası gürültülü satranç oyununu şefkatli bir gülümsemeyle izledi.", "n": "Tıpta 'benign' (iyi huylu) kelimesinin tam zıddı 'malignant' (kötü huylu) sıfatıdır. 'g' harfi okunmaz (/bɪˈnaɪn/)." }
+    ]
+  },
+  "C1-0066": {
+    "ex": "The senior librarian smiled benignly as the undergraduates whispered over rare manuscripts.",
+    "ext": "Kıdemli kütüphaneci lisans öğrencileri nadir el yazmaları üzerinde fısıldaşırken şefkatle gülümsedi.",
+    "exs": [
+      { "k": "q", "en": "Will regulators continue to view rapid fintech consolidation so benignly?", "tr": "Düzenleyici kurumlar hızlı fintek birleşmelerine bu kadar hoşgörülü bakmayı sürdürecek mi?" },
+      { "k": "ex", "en": "Even the harshest critic nodded benignly during the youth orchestra's finale.", "tr": "En sert eleştirmen bile gençlik orkestrasının finalinde iyi niyetle başını salladı." }
+    ]
+  },
+  "C1-0067": {
+    "ex": "The retired botanist decided to bequeath her rare seed collection to the national herbarium.",
+    "ext": "Emekli botanikçi nadir tohum koleksiyonunu ulusal herbaryuma miras bırakmaya karar verdi.",
+    "exs": [
+      { "k": "q", "en": "What ecological legacy will our generation bequeath to future coastal cities?", "tr": "Bizim kuşağımız gelecekteki kıyı kentlerine nasıl bir ekolojik miras bırakacak?" },
+      { "k": "warn", "l": "bequeath something to someone", "en": "He bequeathed his entire library of architectural drawings to his former students.", "tr": "Mimari çizimlerden oluşan tüm kütüphanesini eski öğrencilerine vasiyetle devretti.", "n": "'Bequeath' resmî ve hukuki bir fiildir; vasiyet yoluyla mülk bırakmak ya da mecazi olarak gelecek nesillere bir miras aktarmak için 'bequeath sth to sb' yapısıyla kullanılır." }
+    ]
+  },
+  "C1-0068": {
+    "ex": "Billiards demands precise angle calculation and steady cue control.",
+    "ext": "Bilardo hassas açı hesaplaması ve dengeli ıstaka kontrolü gerektirir.",
+    "exs": [
+      { "k": "q", "en": "Is billiards still played in the wood-paneled parlor upstairs?", "tr": "Yukarıdaki ahşap kaplı salonda hâlâ bilardo oynanıyor mu?" },
+      { "k": "warn", "l": "'-s' ile biter ama tekil fiil alır", "en": "Billiards was already a popular indoor pastime in European courts by the seventeenth century.", "tr": "Bilardo on yedinci yüzyılda Avrupa saraylarında zaten popüler bir salon oyunuydu.", "n": "'Billiards', 'darts' ve 'gymnastics' gibi sonu '-s' ile biten oyun/spor adları tekil sayılır ve tekil fiil alır (Billiards is / was...)." }
+    ]
+  },
+  "C1-0069": {
+    "ex": "A sudden blankness crossed his face when asked for his childhood postal code.",
+    "ext": "Çocukluğunun posta kodu sorulduğunda yüzünden ani bir boşluk ifadesi geçti.",
+    "exs": [
+      { "k": "q", "en": "How do minimalist painters create emotional tension out of sheer blankness?", "tr": "Minimalist ressamlar salt boşluktan nasıl duygusal bir gerilim yaratıyor?" },
+      { "k": "ex", "en": "Exhausted by back-to-back flights, she stared at the spreadsheet in utter blankness.", "tr": "Peş peşe uçuşlardan bitkin düşmüş hâlde tabloya tamamen ifadesiz bir bakışla baktı." }
+    ]
+  },
+  "C1-0070": {
+    "ex": "Stepping into a cool, quiet courtyard after a six-hour train delay felt like pure bliss.",
+    "ext": "Altı saatlik tren gecikmesinin ardından serin, sessiz bir avluya adım atmak saf mutluluk gibi geldi.",
+    "exs": [
+      { "k": "q", "en": "Isn't an unscheduled Sunday morning with freshly brewed coffee absolute bliss?", "tr": "Taze demlenmiş kahveyle plansız bir pazar sabahı tam bir saadet değil mi?" },
+      { "k": "ex", "en": "The proverb warns that ignorance may bring temporary bliss, yet truth prevents lasting harm.", "tr": "Atasözü cehaletin geçici huzur getirebileceğini, ancak gerçeğin kalıcı zararı önlediğini hatırlatır." }
+    ]
+  },
+  "C1-0071": {
+    "ex": "Breaking in stiff hiking boots without wool socks left a painful blister on his heel.",
+    "ext": "Sert yürüyüş botlarını yün çorapsız giymeye alışmak topuğunda acılı bir su toplamasına yol açtı.",
+    "exs": [
+      { "k": "q", "en": "Why did the exterior paint blister so quickly after the summer heatwave?", "tr": "Yaz sıcak hava dalgasından sonra dış cephe boyası neden bu kadar çabuk kabardı?" },
+      { "k": "sense", "l": "fiil: su toplamak / kabarmak", "en": "Her palms began to blister after an afternoon of rowing against the current.", "tr": "Akıntıya karşı kürek çektiği bir öğleden sonranın ardından avuç içleri su toplamaya başladı." }
+    ]
+  },
+  "C1-0072": {
+    "ex": "The spokesperson blithely dismissed safety engineers' warnings as routine pessimism.",
+    "ext": "Sözcü güvenlik mühendislerinin uyarılarını kaygısızca sıradan karamsarlık diye geçiştirdi.",
+    "exs": [
+      { "k": "q", "en": "How could anyone blithely sign a ten-year lease without reading the penalty clause?", "tr": "Bir insan ceza maddesini okumadan on yıllık kira sözleşmesini nasıl umursamazca imzalayabilir?" },
+      { "k": "warn", "l": "Çoğunlukla eleştirel ton taşır", "en": "Drivers blithely ignored the detour signs and turned straight into the flooded underpass.", "tr": "Sürücüler tali yol levhalarını umursamazca görmezden gelip doğrudan su basmış alt geçide girdi.", "n": "'Blithely' eski dilde 'neşeyle' anlamına gelse de modern C1 İngilizcesinde çoğunlukla 'sorumsuzca / ciddiyetin farkında olmadan kaygısızca' anlamında eleştirel kullanılır." }
+    ]
+  },
+  "C1-0073": {
+    "ex": "The summer science-fiction blockbuster revived ticket sales across independent cinemas.",
+    "ext": "Yazın gişe rekorları kıran bilim kurgu filmi bağımsız sinemalarda bilet satışlarını canlandırdı.",
+    "exs": [
+      { "k": "q", "en": "Can a thoughtful historical drama still become a global box-office blockbuster?", "tr": "Düşündürücü bir tarihî drama hâlâ küresel bir gişe rekorları kıran yapım olabilir mi?" },
+      { "k": "sense", "l": "çok satan kitap / büyük ticari başarı", "en": "Her debut legal thriller turned into an overnight publishing blockbuster.", "tr": "İlk hukuk gerilim romanı bir gecede yayıncılık dünyasında çok satan bir esere dönüştü." }
+    ]
+  },
+  "C1-0074": {
+    "ex": "The violinist accepted a vibrant bouquet of wild freesias at the end of her recital.",
+    "ext": "Kemancı resitalinin sonunda canlı bir kır frezyası buketini kabul etti.",
+    "exs": [
+      { "k": "q", "en": "Did the florist wrap the anniversary bouquet in recycled kraft paper?", "tr": "Çiçekçi yıl dönümü buketini geri dönüştürülmüş kraft kâğıda mı sardı?" },
+      { "k": "sense", "l": "şarap aroması / koku", "en": "Sommeliers praised the aged pinot noir for its complex floral bouquet.", "tr": "Şarap uzmanları yıllandırılmış pinot noir şarabını karmaşık çiçeksi kokusuyla övdü." },
+      { "k": "warn", "l": "Okunuş tuzağı: son 't' okunmaz", "en": "He placed a small bouquet of dried lavender beside the guestroom mirror.", "tr": "Misafir odasındaki aynanın yanına küçük bir kuru lavanta demeti koydu.", "n": "Fransızcadan geçen 'bouquet' kelimesinde sondaki 't' okunmaz: /buˈkeɪ/ veya /boʊˈkeɪ/." }
+    ]
+  },
+  "C1-0075": {
+    "ex": "The documentary investigates how charismatic cult leaders gradually brainwash isolated recruits.",
+    "ext": "Belgesel karizmatik tarikat liderlerinin izole edilmiş yeni üyelerin beynini nasıl yavaş yavaş yıkadığını araştırıyor.",
+    "exs": [
+      { "k": "q", "en": "Do relentless advertising campaigns subtly brainwash consumers into buying upgrades they never need?", "tr": "Aralıksız reklam kampanyaları tüketicilerin ihtiyaç duymadıkları yükseltmeleri alması için fark ettirmeden beyinlerini mi yıkıyor?" },
+      { "k": "ex", "en": "Critics argued that state-run textbooks attempted to brainwash an entire generation.", "tr": "Eleştirmenler devlet kontrolündeki ders kitaplarının koca bir kuşağın beynini yıkamaya çalıştığını savundu." }
+    ]
+  },
+  "C1-0076": {
+    "ex": "Psychologists distinguish ordinary persuasion from coercive brainwashing techniques.",
+    "ext": "Psikologlar sıradan ikna yöntemlerini zorlayıcı beyin yıkama tekniklerinden ayırır.",
+    "exs": [
+      { "k": "q", "en": "Why did the term brainwashing enter mainstream political discourse during the 1950s?", "tr": "Beyin yıkama terimi neden 1950'lerde ana akım siyasi söyleme girdi?" },
+      { "k": "ex", "en": "Former members described months of sleep deprivation and systematic brainwashing.", "tr": "Eski üyeler aylarca süren uyku yoksunluğunu ve sistematik beyin yıkamayı anlattı." }
+    ]
+  },
+  "C1-0077": {
+    "ex": "Prosecutors charged the contractor with attempting to bribe a senior customs inspector.",
+    "ext": "Savcılar müteahhidi kıdemli bir gümrük müfettişine rüşvet vermeye teşebbüsle suçladı.",
+    "exs": [
+      { "k": "q", "en": "Would any ethical official accept a bribe disguised as a consulting fee?", "tr": "Etik ilkeleri olan herhangi bir görevli danışmanlık ücreti kılığına sokulmuş bir rüşveti kabul eder mi?" },
+      { "k": "sense", "l": "isim: rüşvet (sayılabilir)", "en": "The whistleblower recorded the exact moment the envelope containing the bribe changed hands.", "tr": "İhbarcı rüşvet içeren zarfın el değiştirdiği tam anı kaydetti." },
+      { "k": "sense", "l": "gündelik şakacı kullanım: ödülle kandırmak", "en": "We had to bribe the toddler with fresh strawberries just to put on his raincoat.", "tr": "Küçük çocuğa yağmurluğunu giydirmek için taze çilekle rüşvet vermek zorunda kaldık." }
+    ]
+  },
+  "C1-0078": {
+    "ex": "Strict procurement audits have dramatically curbed bribery in public infrastructure bids.",
+    "ext": "Sıkı ihale denetimleri kamu altyapı ihalelerindeki rüşvetçiliği çarpıcı biçimde azalttı.",
+    "exs": [
+      { "k": "q", "en": "How do international anti-bribery laws penalize companies that operate abroad?", "tr": "Uluslararası rüşvet karşıtı yasalar yurt dışında faaliyet gösteren şirketleri nasıl cezalandırıyor?" },
+      { "k": "ex", "en": "The former commissioner was convicted of bribery and barred from holding public office.", "tr": "Eski komiser rüşvetçilikten mahkûm edildi ve kamu görevinde bulunmaktan men edildi." }
+    ]
+  },
+  "C1-0079": {
+    "ex": "Her bubbly enthusiasm immediately put the nervous workshop participants at ease.",
+    "ext": "Onun cıvıl cıvıl coşkusu gergin atölye katılımcılarını anında rahatlattı.",
+    "exs": [
+      { "k": "q", "en": "Should we chill a bottle of sparkling cider or something bubbly for the toast?", "tr": "Kadeh kaldırmak için bir şişe gazlı elma şırası mı yoksa köpüklü başka bir şey mi soğutalım?" },
+      { "k": "sense", "l": "köpüklü / gazlı (içecek, sıvı)", "en": "The sourdough starter looked lively and bubbly after six hours on the warm counter.", "tr": "Ekşi maya başlangıcı sıcak tezgahta altı saat bekledikten sonra canlı ve köpüklü görünüyordu." }
+    ]
+  },
+  "C1-0080": {
+    "ex": "Holding six months of savings acts as a financial buffer against unexpected layoffs.",
+    "ext": "Altı aylık tasarruf tutmak beklenmedik işten çıkarmalara karşı mali bir tampon görevi görür.",
+    "exs": [
+      { "k": "q", "en": "Why does the streaming video keep pausing to buffer on a fiber connection?", "tr": "Fiber bağlantıda akış videosu neden sürekli ara belleğe almak için duraklıyor?" },
+      { "k": "sense", "l": "fiil: etkisini hafifletmek / tampon görevi görmek", "en": "Wetland marshes naturally buffer inland towns against severe storm surges.", "tr": "Sulak bataklıklar iç kesimlerdeki kasabaları şiddetli fırtına kabarmalarına karşı doğal olarak korur." },
+      { "k": "sense", "l": "bilişim: ara bellek / önbelleğe almak", "en": "Increasing the audio buffer eliminated crackling during live studio mixing.", "tr": "Ses ara belleğini artırmak canlı stüdyo miksajı sırasındaki cızırtıyı ortadan kaldırdı." }
+    ]
+  },
+  "C1-0081": {
+    "ex": "The satirical play turns the arrogant minister into a pompous buffoon who misunderstands every report.",
+    "ext": "Hiciv oyunu kibirli bakanı her raporu yanlış anlayan kendini beğenmiş bir soytarıya dönüştürüyor.",
+    "exs": [
+      { "k": "q", "en": "Why do voters sometimes mistake a loud buffoon for an authentic outsider?", "tr": "Seçmenler neden bazen yüksek sesli bir şaklabanı samimi bir sistem dışı figür sanıyor?" },
+      { "k": "ex", "en": "He deliberately played the harmless buffoon so rivals would underestimate his strategy.", "tr": "Rakipleri stratejisini küçümsesin diye kasten zararsız şaklaban rolünü oynadı." }
+    ]
+  },
+  "C1-0082": {
+    "ex": "The bulk of the museum's funding still comes from municipal grants and annual memberships.",
+    "ext": "Müzenin finansmanının büyük kısmı hâlâ yerel yönetim hibelerinden ve yıllık üyeliklerden geliyor.",
+    "exs": [
+      { "k": "q", "en": "Is it cheaper for small bakeries to purchase organic flour in bulk?", "tr": "Küçük fırınlar için organik unu toptan satın almak daha ucuz mu?" },
+      { "k": "sense", "l": "in bulk: toptan / büyük miktarda", "en": "Ordering lab reagents in bulk cut shipping packaging by nearly forty percent.", "tr": "Laboratuvar ayıraçlarını toptan sipariş etmek kargo ambalajını neredeyse yüzde kırk azalttı." },
+      { "k": "sense", "l": "iri gövde / hacim", "en": "The cargo ship shifted its massive bulk slowly away from the dry dock.", "tr": "Yük gemisi devasa gövdesini kuru havuzdan yavaşça uzaklaştırdı." }
+    ]
+  },
+  "C1-0083": {
+    "ex": "The rower followed a high-protein diet to bulk up before the heavyweight trials.",
+    "ext": "Kürekçi ağır sıklet seçmelerinden önce kas kütlesi kazanmak için yüksek proteinli bir beslenme uyguladı.",
+    "exs": [
+      { "k": "q", "en": "How many months did the actor spend training to bulk up for the boxing role?", "tr": "Oyuncu boks rolü için irileşmek amacıyla kaç ay antrenman yaptı?" },
+      { "k": "sense", "l": "hacmini artırmak (yemek, metin)", "en": "Adding roasted lentils is an inexpensive way to bulk up winter vegetable soups.", "tr": "Kavrulmuş mercimek eklemek kış sebze çorbalarını daha doyurucu hâle getirmenin ekonomik bir yoludur." }
+    ]
+  },
+  "C1-0084": {
+    "ex": "Modern laptops have replaced the bulky desktop towers that once crowded office desks.",
+    "ext": "Modern dizüstü bilgisayarlar bir zamanlar ofis masalarını dolduran hantal masaüstü kasaların yerini aldı.",
+    "exs": [
+      { "k": "q", "en": "Does this waterproof shell fold small enough to avoid feeling bulky in a backpack?", "tr": "Bu su geçirmez mont sırt çantasında hantal hissettirmeyecek kadar küçük katlanıyor mu?" },
+      { "k": "ex", "en": "Freight carriers charge extra surcharges for bulky parcels with irregular shapes.", "tr": "Nakliye firmaları düzensiz şekilli, yer kaplayan koliler için ek ücret talep eder." }
+    ]
+  },
+  "C1-0085": {
+    "ex": "Entrepreneurs complained that bureaucratic hurdles delayed clinic permits by over a year.",
+    "ext": "Girişimciler bürokratik engellerin klinik izinlerini bir yıldan fazla geciktirdiğinden yakındı.",
+    "exs": [
+      { "k": "q", "en": "How can public universities streamline bureaucratic approval processes for research grants?", "tr": "Devlet üniversiteleri araştırma hibeleri için bürokratik onay süreçlerini nasıl sadeleştirebilir?" },
+      { "k": "ex", "en": "A rigid, overly bureaucratic culture often stifles frontline problem-solving.", "tr": "Katı ve aşırı kırtasiyeci bir kültür çoğu zaman sahadaki sorun çözme becerisini boğar." }
+    ]
+  },
+  "C1-0086": {
+    "ex": "The relief agency responded bureaucratically while flooded towns needed immediate generators.",
+    "ext": "Su basmış kasabalar acil jeneratörlere ihtiyaç duyarken yardım kurumu bürokratik biçimde tepki verdi.",
+    "exs": [
+      { "k": "q", "en": "Why is the scholarship portal structured so bureaucratically for first-generation applicants?", "tr": "Burs portalı ilk kuşak başvurucular için neden bu kadar bürokratik biçimde yapılandırılmış?" },
+      { "k": "ex", "en": "Rather than acting bureaucratically, the dean resolved the credit transfer in one meeting.", "tr": "Dekan bürokratik davranmak yerine kredi transferini tek bir toplantıda çözdü." }
+    ]
+  },
+  "C1-0087": {
+    "ex": "The quiz contestant hit her buzzer a split second before the timer expired.",
+    "ext": "Bilgi yarışmacısı süre dolmadan saniyenin kesri kadar önce ziline bastı.",
+    "exs": [
+      { "k": "q", "en": "Could you press the apartment buzzer twice so I know the delivery has arrived?", "tr": "Teslimatın geldiğini anlayabilmem için apartman ziline iki kez basabilir misin?" },
+      { "k": "ex", "en": "A loud warning buzzer sounds whenever the laboratory freezer door stays ajar.", "tr": "Laboratuvar dondurucu kapısı aralık kaldığında yüksek sesli bir uyarı düdüğü çalar." }
+    ]
+  },
+  "C1-0088": {
+    "ex": "The new ring road allows heavy freight trucks to bypass the historic town center.",
+    "ext": "Yeni çevre yolu ağır yük kamyonlarının tarihi şehir merkezini dolanıp geçmesini sağlıyor.",
+    "exs": [
+      { "k": "q", "en": "Why did the project lead bypass the legal review team before launching the feature?", "tr": "Proje lideri özelliği yayına almadan önce hukuk inceleme ekibini neden devre dışı bıraktı?" },
+      { "k": "sense", "l": "prosedürü / birini atlamak (mecazi)", "en": "Direct-to-reader newsletters let journalists bypass traditional print distributors.", "tr": "Doğrudan okura ulaşan bültenler gazetecilerin geleneksel basılı dağıtımcıları baypas etmesini sağlıyor." }
+    ]
+  }
+}

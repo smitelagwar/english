@@ -1,0 +1,852 @@
+{
+  "C1-0089": {
+    "ex": "Nutritionists emphasize that food quality matters just as much as total calorie intake.",
+    "ext": "Beslenme uzmanları gıda kalitesinin en az toplam kalori alımı kadar önemli olduğunu vurgular.",
+    "exs": [
+      { "k": "q", "en": "Should chain restaurants display an exact calorie count next to every menu item?", "tr": "Zincir restoranlar menüdeki her ürünün yanında kesin kalori miktarını göstermeli mi?" },
+      { "k": "ex", "en": "Endurance cyclists burn thousands of calories during a single alpine mountain stage.", "tr": "Dayanıklılık bisikletçileri tek bir Alp dağ etabında binlerce kalori yakar." }
+    ]
+  },
+  "C1-0090": {
+    "ex": "In a remarkably candid interview, the CEO admitted that the merger had been rushed.",
+    "ext": "Son derece açık sözlü bir röportajda CEO, birleşmenin aceleye getirildiğini itiraf etti.",
+    "exs": [
+      { "k": "q", "en": "Can we have a candid conversation about why staff turnover rose last quarter?", "tr": "Geçen çeyrekte personel devrinin neden yükseldiği konusunda samimi bir konuşma yapabilir miyiz?" },
+      { "k": "sense", "l": "habersiz / doğal çekilmiş (fotoğraf)", "en": "She prefers candid street portraits to stiff, studio-lit poses.", "tr": "Katı stüdyo pozları yerine doğal, habersiz sokak portrelerini tercih ediyor." }
+    ]
+  },
+  "C1-0091": {
+    "ex": "The engineer spoke candidly about the software flaws that delayed the satellite launch.",
+    "ext": "Mühendis uydu fırlatışını geciktiren yazılım kusurları hakkında açık sözlülükle konuştu.",
+    "exs": [
+      { "k": "q", "en": "Do junior employees feel safe enough to raise concerns candidly during retrospectives?", "tr": "Kıdemsiz çalışanlar değerlendirme toplantılarında endişelerini dürüstçe dile getirecek kadar güvende hissediyor mu?" },
+      { "k": "ex", "en": "Candidly, our current prototype is not durable enough for field conditions.", "tr": "Açıkçası mevcut prototipimiz saha koşulları için yeterince dayanıklı değil." }
+    ]
+  },
+  "C1-0092": {
+    "ex": "They glided across the mirror-still fjord in a hand-built cedar canoe at sunrise.",
+    "ext": "Gün doğumunda el yapımı sedir bir kanoyla ayna gibi durgun fiyortta süzüldüler.",
+    "exs": [
+      { "k": "q", "en": "How much camping gear can a two-person canoe safely carry across calm rapids?", "tr": "İki kişilik bir kano sakin akıntılarda ne kadar kamp ekipmanını güvenle taşıyabilir?" },
+      { "k": "ex", "en": "A lightweight canoe makes portaging between northern forest lakes far easier.", "tr": "Hafif bir kano kuzey orman gölleri arasında karadan taşımayı çok daha kolaylaştırır." }
+    ]
+  },
+  "C1-0093": {
+    "ex": "A master carpenter restored the warped library doors using traditional mortise-and-tenon joints.",
+    "ext": "Usta bir marangoz eğilmiş kütüphane kapılarını geleneksel zıvana geçmeleriyle onardı.",
+    "exs": [
+      { "k": "q", "en": "Did the carpenter measure the alcove before cutting the custom bookshelves?", "tr": "Marangoz özel kitaplıkları kesmeden önce nişi ölçtü mü?" },
+      { "k": "ex", "en": "Every theater production relies on skilled carpenters to build sturdy, movable sets.", "tr": "Her tiyatro yapımı sağlam ve taşınabilir dekorlar kurmak için yetenekli marangozlara dayanır." }
+    ]
+  },
+  "C1-0094": {
+    "ex": "Fine carpentry requires patience, razor-sharp chisels, and an eye for wood grain.",
+    "ext": "İnce marangozluk sabır, jilet keskinliğinde keskiler ve ahşap dokusunu görebilen bir göz gerektirir.",
+    "exs": [
+      { "k": "q", "en": "Where did she learn Japanese joinery and traditional carpentry?", "tr": "Japon geçme sanatını ve geleneksel marangozluğu nerede öğrendi?" },
+      { "k": "ex", "en": "Vocational colleges report renewed youth interest in carpentry and sustainable timber framing.", "tr": "Meslek yüksekokulları gençlerin marangozluğa ve sürdürülebilir ahşap yapı ustalığına ilgisinin yeniden arttığını bildiriyor." }
+    ]
+  },
+  "C1-0095": {
+    "ex": "Epidemiologists traced the outbreak to an asymptomatic carrier who had traveled between conferences.",
+    "ext": "Epidemiyologlar salgının izini konferanslar arasında seyahat eden belirtisiz bir taşıyıcıya kadar sürdü.",
+    "exs": [
+      { "k": "q", "en": "Which mobile carrier offers the most reliable rural coverage in this province?", "tr": "Bu ilde en güvenilir kırsal kapsama alanını hangi mobil operatör sunuyor?" },
+      { "k": "sense", "l": "havayolu / kargo taşıma şirketi", "en": "The budget carrier expanded its autumn schedule with six new European routes.", "tr": "Ekonomik havayolu şirketi sonbahar tarifesini altı yeni Avrupa rotasıyla genişletti." },
+      { "k": "sense", "l": "uçak gemisi (aircraft carrier)", "en": "The naval carrier remained stationed offshore to coordinate humanitarian helicopter flights.", "tr": "Uçak gemisi insani yardım helikopteri uçuşlarını koordine etmek için açıkta konuşlandı." }
+    ]
+  },
+  "C1-0096": {
+    "ex": "Regular fluoride brushing prevented a single cavity throughout his teenage years.",
+    "ext": "Düzenli florürlü fırçalama gençlik yılları boyunca tek bir diş çürüğünün bile oluşmasını önledi.",
+    "exs": [
+      { "k": "q", "en": "Did the surgeon detect any fluid buildup inside the abdominal cavity?", "tr": "Cerrah karın boşluğunun içinde herhangi bir sıvı birikimi tespit etti mi?" },
+      { "k": "sense", "l": "anatomik / yapısal oyuk ve boşluk", "en": "Insulating the wall cavity dramatically lowered winter heating loss in the old townhouse.", "tr": "Duvar boşluğunu yalıtmak eski şehir evindeki kış ısı kaybını çarpıcı biçimde düşürdü." }
+    ]
+  },
+  "C1-0097": {
+    "ex": "Residents near the freight corridor struggled to sleep through the ceaseless rumble of trains.",
+    "ext": "Yük koridoruna yakın oturanlar trenlerin aralıksız gürültüsü yüzünden uyumakta zorlandı.",
+    "exs": [
+      { "k": "q", "en": "How do emergency nurses stay focused amid ceaseless pager alerts?", "tr": "Acil servis hemşireleri aralıksız çağrı uyarılarının ortasında nasıl odaklı kalıyor?" },
+      { "k": "ex", "en": "Her ceaseless curiosity drove the lab to rethink how desert plants conserve moisture.", "tr": "Bitmek bilmeyen merakı laboratuvarı çöl bitkilerinin nemi nasıl koruduğunu yeniden düşünmeye itti." }
+    ]
+  },
+  "C1-0098": {
+    "ex": "The investigative team worked ceaselessly for seventy-two hours to verify leaked bank records.",
+    "ext": "Araştırmacı ekip sızdırılan banka kayıtlarını doğrulamak için yetmiş iki saat boyunca durmaksızın çalıştı.",
+    "exs": [
+      { "k": "q", "en": "Why did the glacier meltwater stream ceaselessly even after sunset?", "tr": "Buzul erime suyu gün batımından sonra bile neden aralıksız akmaya devam etti?" },
+      { "k": "ex", "en": "Advocates campaigned ceaselessly until accessible ramps were installed at every metro stop.", "tr": "Hak savunucuları her metro durağına erişilebilir rampalar yapılana kadar durmaksızın kampanya yürüttü." }
+    ]
+  },
+  "C1-0099": {
+    "ex": "Mediators negotiated an immediate cessation of hostilities to allow medical convoys through.",
+    "ext": "Arabulucular tıbbi konvoyların geçişine izin vermek için çatışmaların derhâl durdurulmasını müzakere etti.",
+    "exs": [
+      { "k": "q", "en": "Which counseling programs show the highest long-term smoking cessation rates?", "tr": "Hangi danışmanlık programları uzun vadede en yüksek sigara bırakma oranlarını gösteriyor?" },
+      { "k": "ex", "en": "The abrupt cessation of winter rains threatened reservoir levels across the basin.", "tr": "Kış yağmurlarının aniden kesilmesi havza genelindeki baraj seviyelerini tehdit etti." }
+    ]
+  },
+  "C1-0100": {
+    "ex": "Passengers scrambled chaotically across terminals when the display boards went blank.",
+    "ext": "Bilgi ekranları kararınca yolcular terminaller arasında karmakarışık biçimde koşuşturdu.",
+    "exs": [
+      { "k": "q", "en": "Why did the warehouse inventory grow so chaotically over the holiday rush?", "tr": "Depo envanteri tatil yoğunluğunda neden bu kadar kaotik bir şekilde büyüdü?" },
+      { "k": "ex", "en": "Snowflakes swirled chaotically around the streetlamps as wind gusts shifted direction.", "tr": "Rüzgâr hamleleri yön değiştirdikçe kar taneleri sokak lambalarının etrafında kaotik biçimde savruldu." }
+    ]
+  },
+  "C1-0101": {
+    "ex": "The director's nuanced characterization turns a minor historical figure into a deeply human protagonist.",
+    "ext": "Yönetmenin incelikli karakterizasyonu küçük bir tarihî figürü derinden insani bir başkahramana dönüştürüyor.",
+    "exs": [
+      { "k": "q", "en": "Did the spokesperson object to the press's characterization of the policy as hasty?", "tr": "Sözcü basının politikayı aceleci olarak nitelendirmesine itiraz etti mi?" },
+      { "k": "sense", "l": "nitelendirme / tanımlama biçimi", "en": "The scientist disputed that simplistic characterization of complex climate feedback loops.", "tr": "Bilim insanı karmaşık iklim geri bildirim döngülerinin bu basit nitelendirmesine karşı çıktı." },
+      { "k": "warn", "l": "ABD (-ization) / BK (-isation) yazımı", "en": "Strong characterisation kept readers invested even during the novel's quietest chapters.", "tr": "Güçlü karakter yaratımı romanın en dingin bölümlerinde bile okurları hikâyeye bağlı tuttu.", "n": "'Characterization' (ABD/Oxford) ve 'characterisation' (Birleşik Krallık) aynı kelimenin iki geçerli yazımıdır; tek bir metin içinde tutarlı biçimde biri seçilmelidir." }
+    ]
+  },
+  "C1-0102": {
+    "ex": "The university's founding charter guarantees academic freedom across every faculty.",
+    "ext": "Üniversitenin kuruluş tüzüğü tüm fakültelerde akademik özgürlüğü güvence altına alır.",
+    "exs": [
+      { "k": "q", "en": "Did the relief organization charter a cargo plane to fly generators into the island?", "tr": "Yardım kuruluşu adaya jeneratör uçurmak için özel bir kargo uçağı kiraladı mı?" },
+      { "k": "sense", "l": "fiil: özel uçak / gemi kiralamak", "en": "Marine geologists chartered a research vessel equipped with sonar mapping tools.", "tr": "Deniz jeologları sonar haritalama araçlarıyla donatılmış bir araştırma gemisi kiraladı." },
+      { "k": "sense", "l": "isim: özel kiralama (charter flight)", "en": "Seasonal charter flights connect northern capitals directly to Mediterranean resorts.", "tr": "Sezonluk özel kiralama uçuşları kuzey başkentlerini doğrudan Akdeniz tatil beldelerine bağlıyor." }
+    ]
+  },
+  "C1-0103": {
+    "ex": "The diplomat's chauffer waited outside the embassy gates with the engine idling softly.",
+    "ext": "Diplomatın makam şoförü motoru sessizce rölantide çalışırken elçilik kapısının dışında bekledi.",
+    "exs": [
+      { "k": "q", "en": "Did you spend the entire weekend chauffering visiting relatives across town?", "tr": "Tüm hafta sonunu misafir akrabaların şoförlüğünü yaparak şehrin bir ucundan diğerine mi taşıdın?" },
+      { "k": "sense", "l": "fiil: şoförlüğünü yapmak, arabayla götürmek", "en": "Parents joke that they chauffer teenagers between sports practice and music lessons all week.", "tr": "Ebeveynler hafta boyunca ergenleri spor antrenmanı ile müzik dersleri arasında şoför gibi taşıdıklarıyla şakalaşır." },
+      { "k": "warn", "l": "Yazım ve telaffuz notu", "en": "A uniformed chauffer opened the sedan door as the laureate arrived.", "tr": "Üniformalı bir özel şoför ödül sahibi geldiğinde aracın kapısını açtı.", "n": "Yaygın standart yazımı Fransızca kökenli 'chauffeur' (/ˈʃoʊfər/ veya /ʃoʊˈfɜːr/) şeklindedir; 'chauffer' biçimine daha nadir rastlanır. Fiil olarak 'birini özel şoför gibi arabayla götürmek' anlamında gündelik dilde sık kullanılır." }
+    ]
+  },
+  "C1-0104": {
+    "ex": "An autumn chill settled over the valley as soon as the sun dipped behind the ridge.",
+    "ext": "Güneş sırtın arkasına iner inmez vadinin üzerine bir sonbahar serinliği çöktü.",
+    "exs": [
+      { "k": "q", "en": "How long should we chill the pastry dough before rolling it out?", "tr": "Hamuru açmadan önce ne kadar süre soğutmalıyız?" },
+      { "k": "sense", "l": "fiil: soğutmak / buz gibi yapmak", "en": "Chill the glass carafe for twenty minutes so the iced tea stays crisp.", "tr": "Buzlu çayın ferah kalması için cam sürahiyi yirmi dakika soğutun." },
+      { "k": "sense", "l": "günlük: rahatlamak / kafa dinlemek", "en": "After submitting the thesis, we just wanted to chill on the balcony with music.", "tr": "Tezi teslim ettikten sonra sadece balkonda müzik eşliğinde rahatlamak istedik." },
+      { "k": "sense", "l": "mecazi: ürperti vermek / dondurmak", "en": "The chilling news sent a quiet chill through the packed newsroom.", "tr": "Ürpertici haber tıklım tıklım dolu haber merkezine sessiz bir ürperti saldı." }
+    ]
+  },
+  "C1-0105": {
+    "ex": "Morning commuters buttoned their wool coats against the chilly April breeze.",
+    "ext": "Sabah işe gidenler serin Nisan esintisine karşı yün paltolarının düğmelerini ilikledi.",
+    "exs": [
+      { "k": "q", "en": "Is it too chilly to dine outdoors without patio heaters tonight?", "tr": "Bu akşam dış mekân ısıtıcıları olmadan açık havada yemek yemek için hava fazla mı serin?" },
+      { "k": "sense", "l": "soğuk, mesafeli (davranış / karşılama)", "en": "The merger proposal met a noticeably chilly reception from minority shareholders.", "tr": "Birleşme önerisi azınlık hissedarlar tarafından belirgin biçimde soğuk bir karşılama gördü." }
+    ]
+  },
+  "C1-0106": {
+    "ex": "Stonecutters carefully chisel Latin inscriptions into the granite memorial slab.",
+    "ext": "Taş ustaları Latince yazıtları granit anıt levhaya özenle yontarak işliyor.",
+    "exs": [
+      { "k": "q", "en": "How long did it take the sculptor to chisel such delicate folds in marble?", "tr": "Heykeltıraşın mermerde böylesine zarif kıvrımları yontması ne kadar sürdü?" },
+      { "k": "ex", "en": "Over centuries, windblown sand can chisel intricate arches out of soft sandstone.", "tr": "Yüzyıllar içinde rüzgârın savurduğu kum, yumuşak kumtaşından karmaşık kemerler oyabilir." }
+    ]
+  },
+  "C1-0107": {
+    "ex": "Portrait photographers admired the actor's sharp, chiselled cheekbones under side lighting.",
+    "ext": "Portre fotoğrafçıları oyuncunun yan ışık altındaki keskin, yontulmuş elmacık kemiklerine hayran kaldı.",
+    "exs": [
+      { "k": "q", "en": "Are those chiselled reliefs above the cathedral portal original medieval stonework?", "tr": "Katedral girişinin üzerindeki o yontulmuş kabartmalar özgün Orta Çağ taş işçiliği mi?" },
+      { "k": "ex", "en": "Years of gymnastics had given the athlete a lean, chiselled physique.", "tr": "Yıllar süren jimnastik sporcuya ince ve keskin hatlı bir fizik kazandırmıştı." }
+    ]
+  },
+  "C1-0108": {
+    "ex": "The ferry's twin propellers churned the harbor water into white foam.",
+    "ext": "Geminin çift pervanesi liman suyunu bembeyaz köpüğe çevirerek çalkaladı.",
+    "exs": [
+      { "k": "q", "en": "Did your stomach start to churn right before your first televised debate?", "tr": "İlk televizyon tartışmandan hemen önce miden bulanmaya başladı mı?" },
+      { "k": "sense", "l": "yayıkta tereyağı dövmek", "en": "Small mountain dairies still churn cultured cream in wooden barrels.", "tr": "Küçük dağ mandıraları hâlâ mayalanmış kremayı ahşap fıçılarda yayıkla döver." },
+      { "k": "sense", "l": "churn out: seri ve özensiz üretmek", "en": "Automated content farms churn out thousands of shallow articles every hour.", "tr": "Otomatik içerik çiftlikleri her saat binlerce yüzeysel makale seri biçimde üretiyor." }
+    ]
+  },
+  "C1-0109": {
+    "ex": "Ceiling fans circulate warm air evenly throughout the high-ceilinged greenhouse.",
+    "ext": "Tavan vantilatörleri yüksek tavanlı seranın her yerine sıcak havayı eşit biçimde dolaştırır.",
+    "exs": [
+      { "k": "q", "en": "Could you circulate the revised agenda to all board members before Friday?", "tr": "Gözden geçirilmiş gündemi cumadan önce tüm yönetim kurulu üyelerine dağıtabilir misin?" },
+      { "k": "sense", "l": "söylenti / bilginin dolaşması", "en": "Unverified rumors began to circulate online hours before the official recall.", "tr": "Resmî geri çağırma duyurusundan saatler önce doğrulanmamış söylentiler internette dolaşmaya başladı." },
+      { "k": "sense", "l": "davette konuklar arasında dolaşmak", "en": "A thoughtful host makes sure to circulate among guests rather than staying at one table.", "tr": "Düşünceli bir ev sahibi tek bir masada kalmak yerine konuklar arasında dolaşmaya özen gösterir." }
+    ]
+  },
+  "C1-0110": {
+    "ex": "Brisk daily walking improves blood circulation and lowers resting heart rate.",
+    "ext": "Günlük tempolu yürüyüş kan dolaşımını iyileştirir ve dinlenme nabzını düşürür.",
+    "exs": [
+      { "k": "q", "en": "When will the central bank withdraw damaged paper notes from circulation?", "tr": "Merkez bankası hasarlı kâğıt banknotları ne zaman tedavülden çekecek?" },
+      { "k": "sense", "l": "gazete / dergi tirajı", "en": "Despite rising digital subscriptions, the weekend edition kept a healthy print circulation.", "tr": "Artan dijital aboneliklere rağmen hafta sonu baskısı sağlıklı bir basılı tirajı korudu." }
+    ]
+  },
+  "C1-0111": {
+    "ex": "Every empirical claim in the dissertation must be backed by an accurate citation.",
+    "ext": "Doktora tezindeki her ampirik iddia doğru bir kaynak atfıyla desteklenmelidir.",
+    "exs": [
+      { "k": "q", "en": "How many academic citations has her 2021 genetics paper accumulated so far?", "tr": "Onun 2021 tarihli genetik makalesi şimdiye kadar kaç akademik atıf topladı?" },
+      { "k": "sense", "l": "resmî takdir belgesi / övgü (veya ABD: trafik cezası)", "en": "The firefighter received a civic citation for rescuing three residents from the basement.", "tr": "İtfaiyeci üç sakini bodrumdan kurtardığı için belediye takdir belgesi aldı." }
+    ]
+  },
+  "C1-0112": {
+    "ex": "Economists frequently cite rising childcare costs as a key barrier to labor participation.",
+    "ext": "İktisatçılar artan çocuk bakım maliyetlerini iş gücüne katılımın temel engeli olarak sık sık örnek gösterir.",
+    "exs": [
+      { "k": "q", "en": "Which primary sources did the historian cite in her chapter on maritime law?", "tr": "Tarihçi deniz hukuku bölümünde hangi birincil kaynakları alıntıladı?" },
+      { "k": "warn", "l": "cite / site / sight eşsesli tuzağı", "en": "Judges routinely cite earlier constitutional rulings to justify their reasoning.", "tr": "Yargıçlar gerekçelerini temellendirmek için rutin olarak önceki anayasa kararlarına atıfta bulunur.", "n": "'Cite' (kaynak göstermek/alıntılamak), 'site' (alan/web sitesi) ve 'sight' (görüş/manzara) aynı şekilde okunur (/saɪt/) ama yazım ve anlamları tamamen farklıdır." }
+    ]
+  },
+  "C1-0113": {
+    "ex": "Stage fright left his palms cold and clammy right before the orchestral cue.",
+    "ext": "Sahne heyecanı orkestra girişinden hemen önce avuçlarını soğuk ve nemli bıraktı.",
+    "exs": [
+      { "k": "q", "en": "Why does the basement air feel so clammy even when the dehumidifier runs?", "tr": "Nem alma cihazı çalışırken bile bodrum havası neden bu kadar soğuk ve yapış yapış hissediliyor?" },
+      { "k": "ex", "en": "Pale, clammy skin can be an early warning sign of sudden low blood pressure.", "tr": "Soluk, soğuk ve terli ten ani tansiyon düşüklüğünün erken bir uyarı işareti olabilir." }
+    ]
+  },
+  "C1-0114": {
+    "ex": "Each Scottish clan historically maintained its own tartan pattern and highland territory.",
+    "ext": "Her İskoç klanı tarihsel olarak kendi ekose desenini ve yayla bölgesini korudu.",
+    "exs": [
+      { "k": "q", "en": "How many generations of the extended clan gather for the annual harvest reunion?", "tr": "Geniş ailenin kaç kuşağı yıllık hasat buluşmasında bir araya geliyor?" },
+      { "k": "sense", "l": "geniş aile / sıkı bağlı topluluk", "en": "The entire Murphy clan flew in from four continents for their grandmother's ninetieth birthday.", "tr": "Tüm Murphy sülalesi büyükannelerinin doksanıncı yaş günü için dört kıtadan uçup geldi." }
+    ]
+  },
+  "C1-0115": {
+    "ex": "The boutique hotel combines minimalist lighting with a classy, understated lobby.",
+    "ext": "Butik otel minimalist aydınlatmayı şık ve abartısız bir lobiyle birleştiriyor.",
+    "exs": [
+      { "k": "q", "en": "Wasn't it remarkably classy of the losing finalist to praise her rival's sportsmanship?", "tr": "Kaybeden finalistin rakibinin sportmenliğini övmesi son derece klas bir davranış değil miydi?" },
+      { "k": "ex", "en": "A simple tailored blazer turns casual trousers into a classy evening outfit.", "tr": "Sade, iyi kesimli bir ceket günlük pantolonu şık bir akşam kıyafetine dönüştürür." }
+    ]
+  },
+  "C1-0116": {
+    "ex": "Mild claustrophobia made the narrow MRI scanner feel daunting at first.",
+    "ext": "Hafif klostrofobi dar MR cihazının başlangıçta göz korkutucu gelmesine yol açtı.",
+    "exs": [
+      { "k": "q", "en": "Which breathing techniques help commuters manage claustrophobia inside crowded tunnels?", "tr": "Hangi nefes teknikleri yolcuların kalabalık tünellerde klostrofobiyle başa çıkmasına yardımcı olur?" },
+      { "k": "ex", "en": "Submarine crews undergo psychological screening to ensure they are free from claustrophobia.", "tr": "Denizaltı mürettebatı kapalı alan korkusu taşımadığından emin olmak için psikolojik taramadan geçer." }
+    ]
+  },
+  "C1-0117": {
+    "ex": "Low ceilings and windowless corridors gave the old archive a claustrophobic atmosphere.",
+    "ext": "Alçak tavanlar ve penceresiz koridorlar eski arşive boğucu, klostrofobik bir atmosfer veriyordu.",
+    "exs": [
+      { "k": "q", "en": "Do you ever feel claustrophobic sitting in a windowless middle seat on long-haul flights?", "tr": "Uzun mesafeli uçuşlarda penceresiz orta koltukta otururken hiç klostrofobik hissediyor musun?" },
+      { "k": "sense", "l": "mecazi: kısıtlayıcı, bunaltıcı (ortam/ilişki)", "en": "The screenplay captures the claustrophobic gossip of an isolated snowbound village.", "tr": "Senaryo karla çevrili izole bir köyün bunaltıcı dedikodu ortamını yakalıyor." }
+    ]
+  },
+  "C1-0118": {
+    "ex": "A freshly sharpened Japanese saw slices cleanly through seasoned maple without splintering.",
+    "ext": "Yeni bilenmiş bir Japon testeresi kurutulmuş akçaağacı kıymık bırakmadan pürüzsüzce keser.",
+    "exs": [
+      { "k": "q", "en": "Did the striker hit the volley cleanly into the far corner of the net?", "tr": "Forvet voleyi topu temiz bir şekilde ağların uzak köşesine mi gönderdi?" },
+      { "k": "ex", "en": "The software update migrates legacy project files cleanly without corrupting timestamps.", "tr": "Yazılım güncellemesi eski proje dosyalarını zaman damgalarını bozmadan pürüzsüz biçimde taşıyor." }
+    ]
+  },
+  "C1-0119": {
+    "ex": "She had to consciously unclench her jaw after realizing she clenches her teeth when stressed.",
+    "ext": "Stresliyken dişlerini sıktığını fark edince çenesini bilinçli olarak gevşetmek zorunda kaldı.",
+    "exs": [
+      { "k": "q", "en": "Why did he clench his fists during the otherwise polite contract negotiation?", "tr": "Normalde kibar geçen sözleşme görüşmesi sırasında neden yumruklarını sıktı?" },
+      { "k": "ex", "en": "The nervous passenger clenched the armrests tightly as turbulence shook the cabin.", "tr": "Gergin yolcu türbülans kabini sallarken kolçakları sıkıca kavradı." }
+    ]
+  },
+  "C1-0120": {
+    "ex": "The puzzle's true cleverness lies in how a single clue solves three chapters at once.",
+    "ext": "Bulmacanın gerçek zekâsı tek bir ipucunun üç bölümü birden çözmesinde yatıyor.",
+    "exs": [
+      { "k": "q", "en": "Did the audience appreciate the cleverness of the stage illusion, or did it feel gimmicky?", "tr": "İzleyiciler sahne illüzyonunun incelikli zekâsını takdir mi etti, yoksa numara gibi mi buldu?" },
+      { "k": "ex", "en": "Cleverness without empathy rarely builds lasting trust in leadership.", "tr": "Empatiden yoksun kurnazlık liderlikte nadiren kalıcı güven inşa eder." }
+    ]
+  },
+  "C1-0121": {
+    "ex": "The symphony builds through three restrained movements toward a thunderous, climactic finale.",
+    "ext": "Senfoni ölçülü üç bölüm boyunca gök gürültüsünü andıran, doruk noktasına ulaşan bir finale doğru yükselir.",
+    "exs": [
+      { "k": "q", "en": "Which scene did you find the most gripping in the film's climactic courtroom showdown?", "tr": "Filmin en heyecanlı mahkeme yüzleşmesinde hangi sahneyi en sürükleyici buldun?" },
+      { "k": "warn", "l": "climactic (doruk) vs climatic (iklimsel) tuzağı", "en": "Both candidates saved their strongest policy proposals for the climactic final debate.", "tr": "Her iki aday da en güçlü politika önerilerini en kritik son tartışmaya sakladı.", "n": "'Climactic' (c harfi var) 'climax' (doruk noktası) kelimesinden gelir; 'climatic' (c harfi yok) ise 'climate' (iklimle ilgili) demektir. C1 yazım sınavlarında sık karıştırılır." }
+    ]
+  },
+  "C1-0122": {
+    "ex": "The diplomatic crisis reached its climax when all three ambassadors were recalled on the same evening.",
+    "ext": "Üç büyükelçi aynı akşam geri çağrıldığında diplomatik kriz doruk noktasına ulaştı.",
+    "exs": [
+      { "k": "q", "en": "Does the novel delay its dramatic climax a little too late in the final act?", "tr": "Roman dramatik zirvesini son perdede biraz fazla mı geciktiriyor?" },
+      { "k": "ex", "en": "Winning the championship in overtime was the emotional climax of her twenty-year career.", "tr": "Uzatmalarda şampiyonluğu kazanmak yirmi yıllık kariyerinin duygusal zirvesiydi." }
+    ]
+  },
+  "C1-0123": {
+    "ex": "A new vaccine must pass three phases of clinical trials before regulatory approval.",
+    "ext": "Yeni bir aşı düzenleyici onaydan önce üç aşamalı klinik deneylerden geçmelidir.",
+    "exs": [
+      { "k": "q", "en": "How did the striker stay so calm and clinical during the penalty shootout?", "tr": "Forvet penaltı atışları sırasında nasıl bu kadar sakin ve soğukkanlı biçimde isabetli kaldı?" },
+      { "k": "sense", "l": "duygusuz, soğuk, nesnel", "en": "The white fluorescent halls gave the remodeled gallery an uncomfortably clinical feel.", "tr": "Beyaz floresanlı koridorlar yenilenen galeriye rahatsız edici derecede soğuk ve klinik bir hava verdi." },
+      { "k": "sense", "l": "spor / analiz: kusursuz, hatasız", "en": "Her clinical cross-court backhand ended the rally in two strokes.", "tr": "Kusursuz çapraz backhand vuruşu ralliyi iki darbede bitirdi." }
+    ]
+  },
+  "C1-0124": {
+    "ex": "Travelers wrapped themselves in heavy wool cloaks before crossing the windswept mountain pass.",
+    "ext": "Yolcular rüzgârlı dağ geçidini aşmadan önce kalın yün pelerinlere sarındı.",
+    "exs": [
+      { "k": "q", "en": "How did the smuggling ring operate under a cloak of charitable donations?", "tr": "Kaçakçılık şebekesi hayır bağışları perdesi altında nasıl faaliyet gösterdi?" },
+      { "k": "sense", "l": "mecazi: örtü / perde (under a cloak of)", "en": "The researchers tested the prototype under a strict cloak of secrecy.", "tr": "Araştırmacılar prototipi sıkı bir gizlilik perdesi altında test etti." }
+    ]
+  },
+  "C1-0125": {
+    "ex": "Living thousands of miles apart never diminished the closeness between the twin sisters.",
+    "ext": "Binlerce mil uzakta yaşamak ikiz kız kardeşler arasındaki yakınlığı hiç azaltmadı.",
+    "exs": [
+      { "k": "q", "en": "Did the closeness of the election result trigger an automatic recount?", "tr": "Seçim sonucunun başa baş yakınlığı otomatik bir yeniden sayımı tetikledi mi?" },
+      { "k": "sense", "l": "fiziksel mesafe / sonuç yakınlığı", "en": "The closeness of the metro entrance made the neighborhood especially popular with commuters.", "tr": "Metro girişinin yakınlığı mahalleyi işe gidip gelenler arasında özellikle popüler kıldı." }
+    ]
+  },
+  "C1-0126": {
+    "ex": "The terrified child clutched her father's coat sleeve as thunder rattled the shutters.",
+    "ext": "Gök gürültüsü panjurları sarsarken korkmuş çocuk babasının palto kolunu sıkıca kavradı.",
+    "exs": [
+      { "k": "q", "en": "Should the mechanic replace the worn clutch before we drive into the Alps?", "tr": "Alplere doğru yola çıkmadan önce tamirci aşınmış debriyajı değiştirmeli mi?" },
+      { "k": "sense", "l": "isim: otomobil debriyajı", "en": "Learning to balance the clutch on a steep hill takes a few patient lessons.", "tr": "Dik bir yokuşta debriyajı dengelemeyi öğrenmek birkaç sabırlı ders gerektirir." },
+      { "k": "sense", "l": "isim: askısız küçük el çantası", "en": "She carried a velvet emerald clutch that matched her earrings.", "tr": "Küpeleriyle uyumlu zümrüt yeşili kadife bir el çantası taşıyordu." },
+      { "k": "sense", "l": "deyim: in the clutches of (pençesinde)", "en": "Debt counseling helped the small studio escape the clutches of predatory lenders.", "tr": "Borç danışmanlığı küçük stüdyonun tefeci kredi verenlerin pençesinden kurtulmasına yardımcı oldu." }
+    ]
+  },
+  "C1-0127": {
+    "ex": "Clearing visual clutter from the dashboard immediately sped up air-traffic controllers' response times.",
+    "ext": "Gösterge panelindeki görsel karmaşayı temizlemek hava trafik kontrolörlerinin tepki sürelerini anında hızlandırdı.",
+    "exs": [
+      { "k": "q", "en": "Why do old charging cables and receipts always clutter the entryway table?", "tr": "Eski şarj kabloları ve fişler neden her zaman giriş masasını doldurup dağıtıyor?" },
+      { "k": "sense", "l": "fiil: doldurmak, kalabalıklaştırmak", "en": "Avoid cluttering presentation slides with full paragraphs that audiences will not read.", "tr": "Sunum slaytlarını izleyicilerin okumayacağı uzun paragraflarla doldurmaktan kaçının." }
+    ]
+  },
+  "C1-0128": {
+    "ex": "Linguists and acoustic engineers will collaborate to preserve endangered oral dialects.",
+    "ext": "Dilbilimciler ve akustik mühendisleri tehlike altındaki sözlü lehçeleri korumak için iş birliği yapacak.",
+    "exs": [
+      { "k": "q", "en": "Have your Tokyo and Zurich labs ever collaborated on a joint robotics study?", "tr": "Tokyo ve Zürih laboratuvarlarınız hiç ortak bir robotik çalışmasında iş birliği yaptı mı?" },
+      { "k": "warn", "l": "collaborate with someone on something", "en": "Three independent publishers collaborated with local illustrators on a bilingual children's series.", "tr": "Üç bağımsız yayınevi iki dilli bir çocuk serisi üzerinde yerel illüstratörlerle birlikte çalıştı.", "n": "'Collaborate' fiili kişi için 'with', konu/proje için 'on' edatı alır (collaborate with sb on sth). Savaş bağlamında düşmanla iş birliği yapma anlamında da olumsuz çağrışım taşıyabilir." }
+    ]
+  },
+  "C1-0129": {
+    "ex": "The breakthrough battery chemistry grew out of a five-year collaboration between two universities.",
+    "ext": "Çığır açan pil kimyası iki üniversite arasındaki beş yıllık bir iş birliğinden doğdu.",
+    "exs": [
+      { "k": "q", "en": "Which digital tools make real-time design collaboration seamless across continents?", "tr": "Hangi dijital araçlar kıtalar arasında gerçek zamanlı tasarım iş birliğini pürüzsüz kılıyor?" },
+      { "k": "ex", "en": "The exhibition was curated in close collaboration with indigenous weavers.", "tr": "Sergi yerli dokumacılarla yakın iş birliği içinde küratörlüğü yapılarak hazırlandı." }
+    ]
+  },
+  "C1-0130": {
+    "ex": "Open-source software thrives on a collaborative ethos where peers review every line of code.",
+    "ext": "Açık kaynaklı yazılım, akranların her kod satırını incelediği iş birliğine dayalı bir kültürle gelişir.",
+    "exs": [
+      { "k": "q", "en": "How can teachers foster a more collaborative seminar room without losing individual accountability?", "tr": "Öğretmenler bireysel sorumluluğu kaybetmeden daha iş birliğine dayalı bir seminer ortamını nasıl geliştirebilir?" },
+      { "k": "ex", "en": "Urban renewal succeeds best as a collaborative effort involving architects and long-term residents.", "tr": "Kentsel yenileme en iyi mimarları ve uzun süreli sakinleri kapsayan ortaklaşa bir çaba olarak başarılır." }
+    ]
+  },
+  "C1-0131": {
+    "ex": "Her longtime musical collaborator arranged the string harmonies for the acoustic album.",
+    "ext": "Uzun süreli müzik iş birlikçisi akustik albüm için yaylı armonilerini düzenledi.",
+    "exs": [
+      { "k": "q", "en": "How do you choose a reliable collaborator for a multi-year documentary project?", "tr": "Çok yıllı bir belgesel projesi için güvenilir bir ortak çalışanı nasıl seçersin?" },
+      { "k": "sense", "l": "tarih / siyaset: işgalciyle iş birliği yapan (olumsuz)", "en": "After the liberation, wartime collaborators faced trials in newly restored courts.", "tr": "Kurtuluşun ardından savaş dönemi iş birlikçileri yeniden kurulan mahkemelerde yargılandı." }
+    ]
+  },
+  "C1-0132": {
+    "ex": "The panel commended the volunteer medics for their composure during the earthquake.",
+    "ext": "Kurul gönüllü sağlıkçıları deprem sırasındaki soğukkanlılıklarından dolayı övdü.",
+    "exs": [
+      { "k": "q", "en": "Did the head coach commend the rookie goalkeeper for saving two penalties?", "tr": "Başantrenör çaylak kaleciyi iki penaltı kurtardığı için takdir etti mi?" },
+      { "k": "warn", "l": "commend sb for sth (resmî övgü)", "en": "Reviewers commended the manual for explaining complex tax rules in plain language.", "tr": "Eleştirmenler kılavuzu karmaşık vergi kurallarını yalın bir dille açıkladığı için takdir etti.", "n": "'Commend' resmî ve ciddi bir övgü fiilidir; 'commend someone for something' şeklinde kullanılır. 'Recommend' (tavsiye etmek) ile karıştırmayın." }
+    ]
+  },
+  "C1-0133": {
+    "ex": "The transit driver received a formal commendation for spotting a cracked rail tie.",
+    "ext": "Ulaşım sürücüsü çatlak bir ray traversini fark ettiği için resmî bir takdir belgesi aldı.",
+    "exs": [
+      { "k": "q", "en": "How many students earned a dean's commendation for original undergraduate research?", "tr": "Özgün lisans araştırması nedeniyle kaç öğrenci dekanlık takdir belgesi kazandı?" },
+      { "k": "ex", "en": "Her quiet diplomacy earned warm commendation from both delegations.", "tr": "Sessiz diplomasisi her iki heyetten de sıcak övgü topladı." }
+    ]
+  },
+  "C1-0134": {
+    "ex": "Green hydrogen will only scale globally once electrolyzers become commercially viable.",
+    "ext": "Yeşil hidrojen ancak elektrolizörler ticari olarak uygulanabilir hâle geldiğinde küresel ölçekte yaygınlaşacaktır.",
+    "exs": [
+      { "k": "q", "en": "Is this experimental crop variety already commercially available to local farmers?", "tr": "Bu deneysel bitki çeşidi yerel çiftçiler için ticari olarak şimdiden erişilebilir mi?" },
+      { "k": "ex", "en": "Although the indie film succeeded critically, it performed modestly commercially.", "tr": "Bağımsız film eleştirel açıdan başarılı olsa da ticari açıdan mütevazı bir performans gösterdi." }
+    ]
+  },
+  "C1-0135": {
+    "ex": "Rising sea levels may eventually compel low-lying districts to build storm barriers.",
+    "ext": "Yükselen deniz seviyeleri sonunda alçak bölgeleri fırtına bariyerleri inşa etmeye mecbur bırakabilir.",
+    "exs": [
+      { "k": "q", "en": "Can a civil court compel a journalist to disclose confidential news sources?", "tr": "Bir hukuk mahkemesi bir gazeteciyi gizli haber kaynaklarını açıklamaya zorlayabilir mi?" },
+      { "k": "warn", "l": "compel sb to + V1 / feel compelled to", "en": "Conscience compelled him to speak out against the flawed audit report.", "tr": "Vicdanı onu kusurlu denetim raporuna karşı sesini yükseltmeye itti.", "n": "'Compel' resmî dilde 'zorlamak / mecbur bırakmak' demektir ve 'compel someone to + V1' alır. Özellikle 'feel compelled to + V1' (kendini ... yapmaya mecbur hissetmek) kalıbı C1'de çok yaygındır." }
+    ]
+  },
+  "C1-0136": {
+    "ex": "Her sharp analytical rigor and his visual intuition make them complementary co-founders.",
+    "ext": "Onun keskin analitik titizliği ile diğerinin görsel sezgisi onları birbirini tamamlayan kurucu ortaklar yapıyor.",
+    "exs": [
+      { "k": "q", "en": "Do yoga and strength training offer complementary benefits for distance runners?", "tr": "Yoga ve kuvvet antrenmanı uzun mesafe koşucuları için tamamlayıcı faydalar mı sunuyor?" },
+      { "k": "warn", "l": "complementary (tamamlayıcı) vs complimentary (ücretsiz/övgü dolu)", "en": "Cobalt blue and burnt orange sit opposite each other as complementary colors on the color wheel.", "tr": "Kobalt mavisi ve yanık turuncu renk çemberinde tamamlayıcı renkler olarak karşı karşıya durur.", "n": "Ortadaki 'e' harfini 'complete' (tamamlamak) kelimesinden hatırlayın: 'complEmentary' = tamamlayıcı. Ortada 'i' olan 'complImentary' ise ücretsiz ikram veya iltifat edici demektir." }
+    ]
+  },
+  "C1-0137": {
+    "ex": "Independent auditors verify strict compliance with medical data privacy regulations.",
+    "ext": "Bağımsız denetçiler tıbbi veri gizliliği düzenlemelerine sıkı uyumu doğrular.",
+    "exs": [
+      { "k": "q", "en": "Is the new packaging facility in full compliance with European recycling standards?", "tr": "Yeni ambalaj tesisi Avrupa geri dönüşüm standartlarıyla tam uyum içinde mi?" },
+      { "k": "warn", "l": "in compliance with + kural/yasa", "en": "All imported toys must be labeled in compliance with child safety directives.", "tr": "İthal edilen tüm oyuncaklar çocuk güvenliği yönergelerine uygun olarak etiketlenmelidir.", "n": "'Compliance' resmî/hukuki dilde 'in compliance with' (uygun olarak) ve 'compliance with' (...e uyum) yapılarıyla kullanılır." }
+    ]
+  },
+  "C1-0138": {
+    "ex": "Most mid-sized factories became fully compliant well ahead of the emissions deadline.",
+    "ext": "Orta ölçekli fabrikaların çoğu emisyon son tarihinden çok önce tamamen uyumlu hâle geldi.",
+    "exs": [
+      { "k": "q", "en": "How quickly can our payment gateway become compliant with the updated banking rules?", "tr": "Ödeme ağ geçidimiz güncellenen bankacılık kurallarına ne kadar hızlı uyumlu hâle gelebilir?" },
+      { "k": "sense", "l": "uysal, boyun eğen (olumsuz çağrışım)", "en": "An authoritarian leader prefers a compliant press that rarely asks tough questions.", "tr": "Otoriter bir lider nadiren zor sorular soran uysal bir basını tercih eder." }
+    ]
+  },
+  "C1-0139": {
+    "ex": "The dog sat compliantly beside the veterinarian while its injured paw was bandaged.",
+    "ext": "Köpek yaralı patisi sarılırken veterinerin yanında uysalca oturdu.",
+    "exs": [
+      { "k": "q", "en": "Did the committee approve the controversial clause compliantly without a single objection?", "tr": "Komite tartışmalı maddeyi tek bir itiraz olmadan uysalca mı onayladı?" },
+      { "k": "ex", "en": "Small suppliers compliantly adopted the retailer's new barcode tracking format.", "tr": "Küçük tedarikçiler perakendecinin yeni barkod takip biçimini kurallara uyarak benimsedi." }
+    ]
+  },
+  "C1-0140": {
+    "ex": "Hotel guests receive a complimentary breakfast buffet and free bicycle rentals.",
+    "ext": "Otel konukları ücretsiz açık büfe kahvaltı ve bedava bisiklet kiralama imkânı alır.",
+    "exs": [
+      { "k": "q", "en": "Were the theater critics equally complimentary about the second act of the opera?", "tr": "Tiyatro eleştirmenleri operanın ikinci perdesi hakkında da aynı ölçüde övgü dolu muydu?" },
+      { "k": "sense", "l": "övgü dolu / iltifat edici (complimentary about)", "en": "External examiners were highly complimentary about the clarity of her research methodology.", "tr": "Dış jüri üyeleri araştırma yönteminin netliği konusunda son derece övgü doluydu." },
+      { "k": "warn", "l": "complimentary (i) vs complementary (e)", "en": "Passengers in the lounge are offered complimentary sparkling water and espresso.", "tr": "Dinlenme salonundaki yolculara ücretsiz maden suyu ve espresso ikram edilir.", "n": "'ComplImentary' iki anlama gelir: (1) ücretsiz ikram (complimentary ticket/breakfast) ve (2) övgü dolu (be complimentary about sth). 'Tamamlayıcı' anlamındaki 'complEmentary' ile karıştırmayın." }
+    ]
+  },
+  "C1-0141": {
+    "ex": "Every commercial airline must comply with mandatory crew rest limits.",
+    "ext": "Her ticari havayolu zorunlu mürettebat dinlenme sınırlarına uymak zorundadır.",
+    "exs": [
+      { "k": "q", "en": "What penalties apply if a software vendor refuses to comply with a court order?", "tr": "Bir yazılım satıcısı mahkeme kararına uymayı reddederse hangi yaptırımlar uygulanır?" },
+      { "k": "warn", "l": "comply WITH (to değil!)", "en": "Landlords who fail to comply with fire-code inspections face steep fines.", "tr": "Yangın yönetmeliği denetimlerine uymayan mülk sahipleri ağır para cezalarıyla karşılaşır.", "n": "'Comply' fiili her zaman 'with' edatıyla kullanılır ('comply with rules/laws/requests'). 'Conform to' ile edat farkına dikkat edin: conform TO, comply WITH." }
+    ]
+  },
+  "C1-0142": {
+    "ex": "The advisory board comprises nine independent economists and three climate scientists.",
+    "ext": "Danışma kurulu dokuz bağımsız iktisatçı ve üç iklim bilimcisinden oluşuyor.",
+    "exs": [
+      { "k": "q", "en": "Roughly what percentage of the island's electricity supply do wind turbines comprise?", "tr": "Rüzgâr türbinleri adanın elektrik arzının kabaca yüzde kaçını oluşturuyor?" },
+      { "k": "warn", "l": "comprise + nesne (comprises OF denmez!)", "en": "The historic district comprises four cobbled squares linked by stone footbridges.", "tr": "Tarihi bölge taş yaya köprüleriyle birbirine bağlanan dört Arnavut kaldırımlı meydandan oluşur.", "n": "Etken yapıda 'comprise' doğrudan nesne alır, ardından asla 'of' gelmez (doğru: comprises four squares; yanlış: comprises of four squares). 'Of' yalnızca 'consist of' ile kullanılır." }
+    ]
+  },
+  "C1-0143": {
+    "ex": "Patients with compromised immune systems should consult specialists before receiving live vaccines.",
+    "ext": "Bağışıklık sistemi zayıflamış hastalar canlı aşı yaptırmadan önce uzmanlara danışmalıdır.",
+    "exs": [
+      { "k": "q", "en": "How soon did the security team reset passwords after discovering the compromised server?", "tr": "Güvenlik ekibi ele geçirilmiş sunucuyu fark ettikten ne kadar süre sonra parolaları sıfırladı?" },
+      { "k": "sense", "l": "güvenliği ihlal edilmiş / tehlikeye atılmış", "en": "Water engineers closed the municipal well after runoff left the reservoir compromised.", "tr": "Yüzey akışı rezervuarın güvenliğini tehlikeye attıktan sonra su mühendisleri belediye kuyusunu kapattı." }
+    ]
+  },
+  "C1-0144": {
+    "ex": "He fought a constant compulsion to check work emails every ten minutes on vacation.",
+    "ext": "Tatilde her on dakikada bir iş e-postalarını kontrol etme yönündeki sürekli dürtüyle mücadele etti.",
+    "exs": [
+      { "k": "q", "en": "Did the witnesses sign the statement freely or under legal compulsion?", "tr": "Tanıklar ifadeyi özgürce mi yoksa yasal zorlama altında mı imzaladı?" },
+      { "k": "sense", "l": "zorlama / mecburiyet (under compulsion)", "en": "Participation in the clinical survey is voluntary and involves no compulsion whatsoever.", "tr": "Klinik ankete katılım gönüllüdür ve hiçbir zorlama içermez." }
+    ]
+  },
+  "C1-0145": {
+    "ex": "Fake tech-support callers tried to con elderly homeowners out of their retirement savings.",
+    "ext": "Sahte teknik destek arayanlar yaşlı ev sahiplerini emeklilik birikimlerinden dolandırmaya çalıştı.",
+    "exs": [
+      { "k": "q", "en": "Have you weighed every pro and con before accepting the overseas transfer?", "tr": "Yurt dışı görevlendirmesini kabul etmeden önce her artıyı ve eksiyi tarttın mı?" },
+      { "k": "sense", "l": "isim: dolandırıcılık / sahtekârlık", "en": "The rare-coin investment turned out to be an elaborate financial con.", "tr": "Nadir sikke yatırımı ince düşünülmüş bir mali dolandırıcılık çıktı." },
+      { "k": "sense", "l": "isim: dezavantaj, eksi yön (pros and cons)", "en": "One major con of living on a top floor without an elevator is carrying groceries upstairs.", "tr": "Asansörsüz en üst katta yaşamanın büyük bir dezavantajı market poşetlerini yukarı taşımaktır." }
+    ]
+  },
+  "C1-0146": {
+    "ex": "The young soloist performed Rachmaninoff's second piano concerto to a standing ovation.",
+    "ext": "Genç solist Rahmaninov'un ikinci piyano konçertosunu ayakta alkışlar eşliğinde icra etti.",
+    "exs": [
+      { "k": "q", "en": "Which violin concerto will open the symphony's autumn subscription series?", "tr": "Senfoninin sonbahar abonelik serisini hangi keman konçertosu açacak?" },
+      { "k": "ex", "en": "A classical concerto showcases an expressive dialogue between a solo instrument and the full orchestra.", "tr": "Klasik bir konçerto solo bir enstrüman ile tüm orkestra arasındaki etkileyici diyaloğu sergiler." }
+    ]
+  },
+  "C1-0147": {
+    "ex": "Three independent appellate judges concurred with the lower court's constitutional reading.",
+    "ext": "Üç bağımsız temyiz yargıcı alt mahkemenin anayasal yorumuna katıldı.",
+    "exs": [
+      { "k": "q", "en": "Do leading marine biologists concur that the reef can recover within a decade?", "tr": "Önde gelen deniz biyologları resifin on yıl içinde toparlanabileceği konusunda hemfikir mi?" },
+      { "k": "warn", "l": "concur with (kişi/görüş) / in (karar)", "en": "Both pediatricians concurred in recommending physical therapy before considering surgery.", "tr": "Her iki çocuk doktoru da ameliyatı düşünmeden önce fizik tedaviyi önerme konusunda aynı görüşte birleşti.", "n": "'Concur' resmî dilde 'agree' fiilinin güçlü eşdeğeridir: bir kişi veya görüşle hemfikir olmak için 'concur with', bir kararda birleşmek için 'concur in / on' kullanılır. Geçmiş çekimi çift 'r' iledir: concurred." }
+    ]
+  },
+  "C1-0148": {
+    "ex": "The university issued a conditional offer that depends on her final mathematics exam.",
+    "ext": "Üniversite son matematik sınavına bağlı koşullu bir kabul teklifi verdi.",
+    "exs": [
+      { "k": "q", "en": "Is the bank's loan approval still conditional on an independent property appraisal?", "tr": "Bankanın kredi onayı hâlâ bağımsız bir gayrimenkul değerlemesine mi bağlı?" },
+      { "k": "sense", "l": "dil bilgisi: koşul cümlesi / kipi", "en": "In English grammar, a third conditional describes an unreal situation in the past.", "tr": "İngilizce dil bilgisinde üçüncü tip koşul cümlesi geçmişteki gerçek dışı bir durumu anlatır." }
+    ]
+  },
+  "C1-0149": {
+    "ex": "Regulators conditionally approved the airline merger pending the sale of twelve airport slots.",
+    "ext": "Düzenleyici kurumlar on iki havalimanı slotunun satılması şartıyla havayolu birleşmesini koşullu olarak onayladı.",
+    "exs": [
+      { "k": "q", "en": "Can a graduate applicant be conditionally admitted while awaiting an official transcript?", "tr": "Bir yüksek lisans adayı resmî transkriptini beklerken koşullu olarak kabul edilebilir mi?" },
+      { "k": "ex", "en": "The emergency grant was conditionally released only after local audits passed inspection.", "tr": "Acil hibe yalnızca yerel denetimler incelemeden geçtikten sonra şarta bağlı olarak serbest bırakıldı." }
+    ]
+  },
+  "C1-0150": {
+    "ex": "She rarely confides in colleagues, yet she trusted her mentor with her doubts.",
+    "ext": "Meslektaşlarına nadiren sırrını açar ama şüphelerini akıl hocasına güvenip anlattı.",
+    "exs": [
+      { "k": "q", "en": "Who do you feel comfortable enough to confide in when facing a tough personal choice?", "tr": "Zor bir kişisel seçimle karşı karşıyayken kime içini dökecek kadar rahat hissediyorsun?" },
+      { "k": "warn", "l": "confide IN someone vs confide sth TO someone", "en": "He confided to his sister that he planned to leave corporate law for teaching.", "tr": "Kız kardeşine şirket hukukunu bırakıp öğretmenliğe geçmeyi planladığını gizlice açtı.", "n": "'Confide' iki kalıpla kullanılır: 'confide in someone' (birine güvenip içini dökmek) ve 'confide something / that-clause to someone' (bir sırrı birine açmak). 'Confide someone' şeklinde edatsız kullanılmaz." }
+    ]
+  },
+  "C1-0151": {
+    "ex": "Human rights lawyers challenged the prolonged solitary confinement of juvenile detainees.",
+    "ext": "İnsan hakları avukatları çocuk tutukluların uzun süreli hücre hapsine itiraz etti.",
+    "exs": [
+      { "k": "q", "en": "How do astronauts cope mentally with months of confinement inside an orbital module?", "tr": "Astronotlar bir yörünge modülünün içinde aylarca kapalı kalmayla zihinsel olarak nasıl başa çıkıyor?" },
+      { "k": "ex", "en": "Wildlife sanctuaries replace tight cages with open habitats free from stressful confinement.", "tr": "Yaban hayatı koruma alanları dar kafeslerin yerine stresli kapatılmadan uzak açık yaşam alanları koyuyor." }
+    ]
+  },
+  "C1-0152": {
+    "ex": "All exported medical devices must conform to international sterilization guidelines.",
+    "ext": "İhraç edilen tüm tıbbi cihazlar uluslararası sterilizasyon yönergelerine uymalıdır.",
+    "exs": [
+      { "k": "q", "en": "Do adolescents feel pressured to conform to online trends just to fit in?", "tr": "Ergenler sırf uyum sağlamak için çevrim içi trendlere ayak uydurma baskısı hissediyor mu?" },
+      { "k": "warn", "l": "conform TO (comply WITH ile karıştırma)", "en": "Her unconventional paintings refused to conform to the academy's rigid style.", "tr": "Alışılmadık tabloları akademinin katı üslubuna uymayı reddetti.", "n": "'Conform' fiili neredeyse her zaman 'to' edatı alır (conform to standards/norms/expectations). 'Comply with' ile edat farkını akılda tutun." }
+    ]
+  },
+  "C1-0153": {
+    "ex": "Excessive conformity inside a design studio can stifle the original ideas clients need most.",
+    "ext": "Bir tasarım stüdyosundaki aşırı tekdüze uyum, müşterilerin en çok ihtiyaç duyduğu özgün fikirleri boğabilir.",
+    "exs": [
+      { "k": "q", "en": "How can schools balance social cohesion with respect for non-conformity?", "tr": "Okullar toplumsal uyumu farklılıklara saygıyla nasıl dengeleyebilir?" },
+      { "k": "sense", "l": "teknik uygunluk (in conformity with)", "en": "The bridge girders were fabricated in strict conformity with seismic building codes.", "tr": "Köprü kirişleri deprem yapı yönetmeliklerine sıkı uygunluk içinde üretildi." }
+    ]
+  },
+  "C1-0154": {
+    "ex": "Commuters began to congregate beneath the station awning as a sudden cloudburst soaked the plaza.",
+    "ext": "Ani sağanak meydanı ıslatınca yolcular istasyon tentelerinin altında toplanmaya başladı.",
+    "exs": [
+      { "k": "q", "en": "Why do migratory pelicans congregate along this specific estuary every October?", "tr": "Göçmen pelikanlar her Ekim ayında neden özellikle bu haliç boyunca bir araya geliyor?" },
+      { "k": "ex", "en": "Local chess players congregate around the shaded stone tables every Saturday afternoon.", "tr": "Yerel satranç oyuncuları her cumartesi öğleden sonra gölgeli taş masaların etrafında toplanır." }
+    ]
+  },
+  "C1-0155": {
+    "ex": "The scent of roasted chestnuts can instantly conjure up memories of winter walks.",
+    "ext": "Közlenmiş kestane kokusu anında kış yürüyüşlerinin anılarını gözünde canlandırabilir.",
+    "exs": [
+      { "k": "q", "en": "How did the chef conjure a three-course feast out of five pantry staples?", "tr": "Şef beş temel kiler malzemesinden üç çeşitlik bir ziyafeti nasıl yoktan var etti?" },
+      { "k": "sense", "l": "conjure up: zihinde canlandırmak / çağrıştırmak", "en": "For many readers, the word 'archipelago' conjures up sunlit volcanic islands.", "tr": "Birçok okur için 'takımada' kelimesi güneşli volkanik adaları çağrıştırır." },
+      { "k": "sense", "l": "sihirbazlık / yoktan çıkarır gibi üretmek", "en": "Even the cleverest accountant cannot conjure extra revenue out of thin air.", "tr": "En zeki muhasebeci bile yoktan ek gelir yaratamaz." }
+    ]
+  },
+  "C1-0156": {
+    "ex": "A true connoisseur of single-origin coffee can distinguish Ethiopian beans by aroma alone.",
+    "ext": "Tek kökenli kahvenin gerçek bir erbabı Etiyopya çekirdeklerini yalnızca kokusundan ayırt edebilir.",
+    "exs": [
+      { "k": "q", "en": "Do you need to be a jazz connoisseur to enjoy the midnight quartet at this club?", "tr": "Bu kulüpteki gece yarısı dörtlüsünden keyif almak için caz uzmanı olman gerekiyor mu?" },
+      { "k": "ex", "en": "She is a quiet connoisseur of mid-century typography and rare bookbindings.", "tr": "Yüzyıl ortası tipografi ve nadir kitap ciltlerinin inceliklerinden anlayan sessiz bir uzmandır." }
+    ]
+  },
+  "C1-0157": {
+    "ex": "Conscientious editors double-check every quotation against primary archival transcripts.",
+    "ext": "Özenli editörler her alıntıyı birincil arşiv dökümleriyle iki kez kontrol eder.",
+    "exs": [
+      { "k": "q", "en": "What habits distinguish a conscientious lab technician from a merely fast one?", "tr": "Titiz ve vicdanlı bir laboratuvar teknisyenini yalnızca hızlı olandan hangi alışkanlıklar ayırır?" },
+      { "k": "warn", "l": "conscientious vs conscious tuzağı", "en": "He has always been a conscientious tenant who reports even minor plumbing leaks promptly.", "tr": "Küçük tesisat sızıntılarını bile gecikmeden bildiren her zaman özenli bir kiracı olmuştur.", "n": "'Conscientious' (vicdanlı, işini özenle yapan — /ˌkɒnʃiˈenʃəs/) kelimesini 'conscious' (bilinçli, farkında — /ˈkɒnʃəs/) ile karıştırmayın." }
+    ]
+  },
+  "C1-0158": {
+    "ex": "She conscientiously logged every temperature reading throughout the ten-day fermentation trial.",
+    "ext": "On günlük fermantasyon deneyi boyunca her sıcaklık ölçümünü titizlikle kaydetti.",
+    "exs": [
+      { "k": "q", "en": "Did the contractors inspect every fire damper conscientiously before signing off?", "tr": "Yükleniciler onay vermeden önce her yangın damperini özenle inceledi mi?" },
+      { "k": "ex", "en": "Volunteers conscientiously sorted donated coats by size so families could find them quickly.", "tr": "Gönüllüler aileler hızlıca bulabilsin diye bağışlanan montları özenle bedene göre ayırdı." }
+    ]
+  },
+  "C1-0159": {
+    "ex": "She earned a full scholarship to study cello at the Vienna conservatory.",
+    "ext": "Viyana konservatuvarında çello eğitimi almak için tam burs kazandı.",
+    "exs": [
+      { "k": "q", "en": "Did the Victorian house include a sunlit glass conservatory facing the rose garden?", "tr": "Viktorya dönemi evinde gül bahçesine bakan güneşli bir kış bahçesi de var mıydı?" },
+      { "k": "sense", "l": "camekânlı kış bahçesi / botanik serası", "en": "Citrus trees spend the winter thriving inside the botanical garden's heated conservatory.", "tr": "Narenciye ağaçları kışı botanik bahçesinin ısıtmalı kış bahçesinde gelişerek geçirir." }
+    ]
+  },
+  "C1-0160": {
+    "ex": "Smart drip irrigation helps arid vineyards conserve nearly half their seasonal water use.",
+    "ext": "Akıllı damla sulama kurak bağların mevsimlik su kullanımının neredeyse yarısından tasarruf etmesine yardımcı olur.",
+    "exs": [
+      { "k": "q", "en": "How should alpine climbers conserve energy during a steep high-altitude ascent?", "tr": "Dağcılar dik bir yüksek irtifa tırmanışında enerjilerini nasıl korumalıdır?" },
+      { "k": "ex", "en": "Curators keep humidity constant to conserve fragile medieval tapestries.", "tr": "Küratörler kırılgan Orta Çağ duvar halılarını muhafaza etmek için nemi sabit tutar." }
+    ]
+  },
+  "C1-0161": {
+    "ex": "Tight budgetary constraints forced the museum to postpone its east-wing expansion.",
+    "ext": "Sıkı bütçe kısıtlamaları müzeyi doğu kanadı genişlemesini ertelemeye zorladı.",
+    "exs": [
+      { "k": "q", "en": "Which engineering constraint poses the biggest challenge for long-range electric aircraft?", "tr": "Uzun menzilli elektrikli uçaklar için en büyük zorluğu hangi mühendislik kısıtlaması oluşturuyor?" },
+      { "k": "ex", "en": "Sometimes a strict time constraint sparks more inventive solutions than an open deadline.", "tr": "Bazen sıkı bir zaman kısıtlaması ucu açık bir teslim tarihinden daha yaratıcı çözümler doğurur." }
+    ]
+  },
+  "C1-0162": {
+    "ex": "After fifteen years in hospital administration, she founded her own healthcare consultancy.",
+    "ext": "Hastane yönetiminde geçen on beş yılın ardından kendi sağlık danışmanlık şirketini kurdu.",
+    "exs": [
+      { "k": "q", "en": "Did the city hire an external acoustics consultancy to redesign the subway announcements?", "tr": "Şehir yönetimi metro anonslarını yeniden tasarlamak için dışarıdan bir akustik danışmanlık firması mı tuttu?" },
+      { "k": "sense", "l": "danışmanlık hizmeti (sayılamayan)", "en": "He offers independent sustainability consultancy to mid-sized European manufacturers.", "tr": "Orta ölçekli Avrupalı üreticilere bağımsız sürdürülebilirlik danışmanlığı sunuyor." }
+    ]
+  },
+  "C1-0163": {
+    "ex": "The ministry pledged to revise the forestry bill in close consultation with local villages.",
+    "ext": "Bakanlık orman yasası tasarısını yerel köylerle yakın istişare içinde gözden geçirme sözü verdi.",
+    "exs": [
+      { "k": "q", "en": "How long is an initial orthodontic consultation before treatment begins?", "tr": "Tedavi başlamadan önce ilk ortodonti muayenesi ne kadar sürer?" },
+      { "k": "sense", "l": "tıbbi / hukuki danışma, muayene", "en": "The clinic offers a thirty-minute video consultation for patients living in remote towns.", "tr": "Klinik uzak kasabalarda yaşayan hastalar için otuz dakikalık görüntülü muayene sunuyor." }
+    ]
+  },
+  "C1-0164": {
+    "ex": "Zoning changes along the riverfront remain a fiercely contested issue ahead of local elections.",
+    "ext": "Nehir kıyısındaki imar değişiklikleri yerel seçimler öncesinde kıyasıya tartışmalı bir konu olmayı sürdürüyor.",
+    "exs": [
+      { "k": "q", "en": "Why is the authorship of that seventeenth-century etching still so hotly contested?", "tr": "On yedinci yüzyıldan kalma o gravürün kime ait olduğu neden hâlâ bu kadar hararetli biçimde tartışılıyor?" },
+      { "k": "ex", "en": "Both clubs fought hard in a closely contested championship final.", "tr": "Her iki kulüp de çekişmeli geçen şampiyonluk finalinde sonuna kadar mücadele etti." }
+    ]
+  },
+  "C1-0165": {
+    "ex": "Translating humor accurately demands deep contextual knowledge of regional idioms.",
+    "ext": "Mizahı doğru çevirmek bölgesel deyimler hakkında derin bir bağlamsal bilgi gerektirir.",
+    "exs": [
+      { "k": "q", "en": "Can learners infer unfamiliar vocabulary using contextual clues inside a paragraph?", "tr": "Öğrenciler bir paragraf içindeki bağlamsal ipuçlarını kullanarak bilmedikleri kelimeleri çıkarabilir mi?" },
+      { "k": "ex", "en": "Curators added contextual timelines so visitors could understand each painting's political backdrop.", "tr": "Küratörler ziyaretçilerin her tablonun siyasi arka planını anlayabilmesi için bağlamsal zaman çizelgeleri ekledi." }
+    ]
+  },
+  "C1-0166": {
+    "ex": "A gesture that seems polite in one city may be read differently contextually elsewhere.",
+    "ext": "Bir şehirde kibar görünen bir jest başka bir yerde bağlamsal olarak farklı yorumlanabilir.",
+    "exs": [
+      { "k": "q", "en": "Do modern search engines rank documents contextually rather than by exact keyword counts?", "tr": "Modern arama motorları belgeleri tam anahtar kelime sayısı yerine bağlamsal olarak mı sıralıyor?" },
+      { "k": "ex", "en": "The editorial note placed the nineteenth-century letters contextually within their era's trade debates.", "tr": "Editör notu on dokuzuncu yüzyıl mektuplarını dönemlerinin ticaret tartışmaları içine bağlamsal olarak yerleştirdi." }
+    ]
+  },
+  "C1-0167": {
+    "ex": "Retaining experienced nurses ensures vital continuity of care for chronic patients.",
+    "ext": "Deneyimli hemşireleri elde tutmak kronik hastalar için hayati bir bakım sürekliliği sağlar.",
+    "exs": [
+      { "k": "q", "en": "Did the film's script supervisor catch that small wardrobe continuity error?", "tr": "Filmin devamlılık sorumlusu o küçük kostüm devamlılığı hatasını fark etti mi?" },
+      { "k": "sense", "l": "sinema / TV: sahne devamlılığı", "en": "Shooting scenes out of order requires meticulous continuity notes on props and lighting.", "tr": "Sahneleri sırasız çekmek aksesuar ve ışık konusunda titiz devamlılık notları gerektirir." }
+    ]
+  },
+  "C1-0168": {
+    "ex": "The general contractor coordinates electricians, plumbers, and structural inspections on site.",
+    "ext": "Ana müteahhit şantiyede elektrikçileri, tesisatçıları ve yapısal denetimleri koordine eder.",
+    "exs": [
+      { "k": "q", "en": "Are freelance software engineers legally classified as independent contractors under this treaty?", "tr": "Serbest yazılım mühendisleri bu anlaşma kapsamında yasal olarak bağımsız yüklenici mi sayılıyor?" },
+      { "k": "ex", "en": "The municipality fined the road contractor for missing three consecutive paving milestones.", "tr": "Belediye üst üste üç asfaltlama dönüm noktasını kaçırdığı için yol yüklenicisine ceza kesti." }
+    ]
+  },
+  "C1-0169": {
+    "ex": "A unanimous jury voted to convict the broker of securities fraud.",
+    "ext": "Oy birliğiyle karar alan jüri aracıyı menkul kıymet dolandırıcılığından suçlu buldu.",
+    "exs": [
+      { "k": "q", "en": "Did the prosecution present enough forensic evidence to convict the suspect?", "tr": "Savcılık şüpheliyi mahkûm etmeye yetecek adli kanıt sundu mu?" },
+      { "k": "sense", "l": "isim: hükümlü, mahkûm (vurgu ilk hecede)", "en": "The historical novel traces the escape of a wrongly accused convict from a remote island.", "tr": "Tarihî roman haksız yere suçlanmış bir mahkûmun uzak bir adadan kaçışını izliyor." },
+      { "k": "warn", "l": "Vurgu kayması + 'convict sb OF' edatı", "en": "He was convicted of tax evasion after investigators uncovered offshore invoices.", "tr": "Müfettişler yurt dışı faturaları ortaya çıkardıktan sonra vergi kaçırmaktan mahkûm edildi.", "n": "Fiil 'conVICT' (/kənˈvɪkt/, son hece vurgulu) ve 'convict someone OF a crime' alır; isim 'CONvict' (/ˈkɒnvɪkt/, ilk hece vurgulu) ise 'mahkûm/hükümlü' demektir." }
+    ]
+  },
+  "C1-0170": {
+    "ex": "She argued for universal preschool with quiet, unmistakable moral conviction.",
+    "ext": "Herkes için okul öncesi eğitimi sakin ama tartışmasız bir ahlaki inançla savundu.",
+    "exs": [
+      { "k": "q", "en": "Did the appellate court overturn his wrongful conviction after DNA testing cleared him?", "tr": "DNA testi onu akladıktan sonra temyiz mahkemesi haksız mahkûmiyetini bozdu mu?" },
+      { "k": "sense", "l": "hukuk: mahkûmiyet kararı", "en": "A prior drunk-driving conviction automatically disqualifies applicants from driving school buses.", "tr": "Önceki bir alkollü araç kullanma mahkûmiyeti adayları okul servisi sürmekten otomatik olarak men eder." }
+    ]
+  },
+  "C1-0171": {
+    "ex": "Taxpayers grew frustrated by the convoluted rebate form, which ran to fourteen pages.",
+    "ext": "Vergi mükellefleri on dört sayfayı bulan dolambaçlı iade formundan bunaldı.",
+    "exs": [
+      { "k": "q", "en": "Could you simplify this convoluted explanation into three clear steps?", "tr": "Bu karmaşık ve dolambaçlı açıklamayı üç net adıma sadeleştirebilir misin?" },
+      { "k": "ex", "en": "The detective thriller lost viewers halfway through its overly convoluted subplot.", "tr": "Polisiye gerilim aşırı karmaşık yan hikâyesinin ortasında izleyicileri kaybetti." }
+    ]
+  },
+  "C1-0172": {
+    "ex": "Members of the diplomatic corps attended the memorial concert at the national conservatory.",
+    "ext": "Diplomatik topluluk üyeleri ulusal konservatuvardaki anma konserine katıldı.",
+    "exs": [
+      { "k": "q", "en": "How rapidly can the army engineering corps erect a temporary pontoon bridge after floods?", "tr": "Ordu istihkâm birlikleri sellerin ardından geçici bir duba köprüyü ne kadar hızlı kurabilir?" },
+      { "k": "warn", "l": "Okunuş tuzağı: 'p' ve 's' okunmaz (/kɔːr/)", "en": "The press corps waited outside the courthouse steps for the chief prosecutor's briefing.", "tr": "Basın topluluğu başsavcının açıklaması için adliye merdivenlerinin dışında bekledi.", "n": "'Corps' (birlik / meslek topluluğu) tekilde /kɔːr/, çoğulda /kɔːrz/ diye okunur; yazılımı her iki durumda da 'corps' şeklindedir. 'Corpse' (ceset — /kɔːrps/) ile asla karıştırmayın!" }
+    ]
+  },
+  "C1-0173": {
+    "ex": "Upgrading attic insulation is one of the most cost-effective ways to cut winter heating bills.",
+    "ext": "Çatı katı yalıtımını yenilemek kış ısınma faturalarını düşürmenin en maliyet etkin yollarından biridir.",
+    "exs": [
+      { "k": "q", "en": "Is rail freight more cost-effective than air cargo for non-perishable machinery?", "tr": "Bozulmayan makineler için demiryolu taşımacılığı hava kargosundan daha ekonomik mi?" },
+      { "k": "ex", "en": "Preventive dental checkups are far more cost-effective than emergency restorative surgery.", "tr": "Koruyucu diş kontrolleri acil onarım cerrahisinden çok daha maliyet etkindir." }
+    ]
+  },
+  "C1-0174": {
+    "ex": "Rising fuel prices, coupled with port delays, drove up imported grain costs.",
+    "ext": "Liman gecikmeleriyle birleşen artan yakıt fiyatları ithal tahıl maliyetlerini yükseltti.",
+    "exs": [
+      { "k": "q", "en": "How closely are local housing prices coupled to regional mortgage interest rates?", "tr": "Yerel konut fiyatları bölgesel konut kredisi faiz oranlarına ne kadar sıkı bağlantılı?" },
+      { "k": "warn", "l": "coupled with = ... ile birleşince", "en": "Her technical fluency, coupled with calm diplomacy, made her the ideal project lead.", "tr": "Sakin diplomasisiyle birleşen teknik yetkinliği onu ideal proje lideri yaptı.", "n": "C1 akademik ve iş yazısında 'coupled with' (... ile birleştiğinde / buna ek olarak) çok şık bir bağlayıcı ifadedir: 'X, coupled with Y, led to Z'." }
+    ]
+  },
+  "C1-0175": {
+    "ex": "Live television coverage of the solar eclipse drew record daytime viewership.",
+    "ext": "Güneş tutulmasının canlı televizyon haber kapsamı gündüz kuşağında rekor izlenme çekti.",
+    "exs": [
+      { "k": "q", "en": "Does your travel insurance include full medical coverage for high-altitude trekking?", "tr": "Seyahat sigortan yüksek irtifa yürüyüşleri için tam tıbbi teminat içeriyor mu?" },
+      { "k": "sense", "l": "sigorta teminatı / kapsamı", "en": "Homeowners near floodplains should review whether their policy offers water-damage coverage.", "tr": "Taşkın yataklarına yakın ev sahipleri poliçelerinin su hasarı teminatı sunup sunmadığını gözden geçirmelidir." },
+      { "k": "sense", "l": "telekomünikasyon kapsama alanı", "en": "Cellular coverage drops completely once the hiking trail enters the narrow granite canyon.", "tr": "Yürüyüş parkuru dar granit kanyona girer girmez cep telefonu kapsama alanı tamamen kesiliyor." }
+    ]
+  },
+  "C1-0176": {
+    "ex": "After three weeks of crowded city life, she craved the quiet expanse of an empty trail.",
+    "ext": "Üç haftalık kalabalık şehir hayatından sonra ıssız bir patikanın sessiz genişliğini şiddetle arzuladı.",
+    "exs": [
+      { "k": "q", "en": "Why do people often crave salty snacks after an exhausting workout?", "tr": "İnsanların yorucu bir antrenmandan sonra canı neden sık sık tuzlu atıştırmalık çeker?" },
+      { "k": "ex", "en": "Children who grow up in chaotic households often crave predictable daily routines.", "tr": "Kaotik evlerde büyüyen çocuklar çoğunlukla öngörülebilir günlük rutinlere özlem duyar." }
+    ]
+  },
+  "C1-0177": {
+    "ex": "Drinking a glass of cold water often eases a sudden afternoon craving for sweets.",
+    "ext": "Bir bardak soğuk su içmek çoğu zaman öğleden sonra gelen ani tatlı isteğini yatıştırır.",
+    "exs": [
+      { "k": "q", "en": "Did you ever wake up at midnight with an unstoppable craving for warm soup?", "tr": "Hiç gece yarısı durdurulamaz bir sıcak çorba isteğiyle uyandığın oldu mu?" },
+      { "k": "ex", "en": "His lifelong craving for public approval made accepting honest criticism difficult.", "tr": "Kamuoyu onayına duyduğu ömür boyu süren şiddetli arzu dürüst eleştiriyi kabul etmesini zorlaştırdı." }
+    ]
+  },
+  "C1-0178": {
+    "ex": "Slowly stirring warm broth into arborio rice produces a naturally creamy risotto.",
+    "ext": "Sıcak et suyunu arborio pirincine yavaşça karıştırmak doğal olarak kremsi bir risotto ortaya çıkarır.",
+    "exs": [
+      { "k": "q", "en": "Would you rather order the spicy tomato soup or the creamy roasted-mushroom one?", "tr": "Baharatlı domates çorbasını mı yoksa kremalı közlenmiş mantar çorbasını mı sipariş etmek istersin?" },
+      { "k": "ex", "en": "The skincare balm has a light, creamy texture that absorbs without leaving oil.", "tr": "Cilt bakım kremi yağ bırakmadan emilen hafif, kremsi bir dokuya sahip." }
+    ]
+  },
+  "C1-0179": {
+    "ex": "Hospital boards verify every visiting surgeon's medical credentials before granting operating privileges.",
+    "ext": "Hastane kurulları ameliyat yetkisi vermeden önce her misafir cerrahın tıbbi yeterlilik belgelerini doğrular.",
+    "exs": [
+      { "k": "q", "en": "Did the reporter remember to bring her press credentials for the summit checkpoint?", "tr": "Muhabir zirve kontrol noktası için basın kimlik belgelerini getirmeyi hatırladı mı?" },
+      { "k": "sense", "l": "dijital giriş bilgisi (login credentials)", "en": "Never enter banking credentials on a public terminal without two-factor authentication.", "tr": "İki faktörlü doğrulama olmadan halka açık bir bilgisayarda asla bankacılık giriş bilgilerinizi girmeyin." },
+      { "k": "warn", "l": "Genellikle çoğul kullanılır (credentials)", "en": "Her environmental credentials earned immediate trust among coastal conservation groups.", "tr": "Çevre alanındaki yetkinliği ve geçmişi kıyı koruma grupları arasında anında güven kazandı.", "n": "'Credential' kelimesi İngilizcede büyük çoğunlukla çoğul biçimde 'credentials' (yeterlilik belgeleri, itibar, giriş bilgileri) olarak kullanılır." }
+    ]
+  },
+  "C1-0180": {
+    "ex": "Publishing unverified quotes can destroy a newspaper's hard-won credibility overnight.",
+    "ext": "Doğrulanmamış alıntılar yayımlamak bir gazetenin zor kazanılmış güvenilirliğini bir gecede yok edebilir.",
+    "exs": [
+      { "k": "q", "en": "How can central banks restore policy credibility after missing inflation forecasts?", "tr": "Merkez bankaları enflasyon tahminlerini kaçırdıktan sonra politika güvenilirliğini nasıl yeniden tesis edebilir?" },
+      { "k": "ex", "en": "Independent clinical replication lent strong credibility to the lab's early findings.", "tr": "Bağımsız klinik tekrar çalışmaları laboratuvarın ilk bulgularına güçlü bir inandırıcılık kazandırdı." }
+    ]
+  },
+  "C1-0181": {
+    "ex": "The committee will not revise the timetable without a credible alternative funding plan.",
+    "ext": "Komite inandırıcı bir alternatif finansman planı olmadan takvimi gözden geçirmeyecek.",
+    "exs": [
+      { "k": "q", "en": "Did the investigators find the anonymous tip sufficiently credible to open a file?", "tr": "Müfettişler isimsiz ihbarı dosya açacak kadar güvenilir buldu mu?" },
+      { "k": "warn", "l": "credible (inandırıcı) vs credulous (saf, hemen inanan)", "en": "Eyewitnesses offered a consistent and credible account of the intersection collision.", "tr": "Görgü tanıkları kavşaktaki çarpışmaya dair tutarlı ve inandırıcı bir anlatım sundu.", "n": "'Credible' = güvenilir/inandırıcı (a credible source). 'Credulous' = saf, her şeye çabuk inanan. 'Creditable' ise = takdire şayan, yüz ağartıcı demektir." }
+    ]
+  },
+  "C1-0182": {
+    "ex": "No manufacturer can credibly claim zero emissions without auditing its supply chain.",
+    "ext": "Hiçbir üretici tedarik zincirini denetlemeden sıfır emisyon iddiasını inandırıcı bir şekilde öne süremez.",
+    "exs": [
+      { "k": "q", "en": "Can the candidate credibly argue for tax cuts while promising higher pension spending?", "tr": "Aday daha yüksek emekli maaşı harcaması vadederken vergi indirimlerini güvenilir biçimde savunabilir mi?" },
+      { "k": "ex", "en": "The historian credibly reconstructed trade routes using only customs ledgers and shipwrecks.", "tr": "Tarihçi yalnızca gümrük defterleri ve gemi batıklarını kullanarak ticaret yollarını inandırıcı biçimde yeniden kurguladı." }
+    ]
+  },
+  "C1-0183": {
+    "ex": "Scholarship applicants are evaluated against three transparent criteria: academic rigor, initiative, and impact.",
+    "ext": "Burs başvurucuları üç şeffaf ölçüte göre değerlendirilir: akademik titizlik, inisiyatif ve etki.",
+    "exs": [
+      { "k": "q", "en": "Which environmental criteria must a building meet to earn platinum certification?", "tr": "Bir binanın platin sertifika alması için hangi çevresel kriterleri karşılaması gerekiyor?" },
+      { "k": "warn", "l": "ÇOĞUL isimdir (tekili: criterion)", "en": "These strict safety criteria are reviewed annually by independent aerospace engineers.", "tr": "Bu sıkı güvenlik ölçütleri bağımsız havacılık mühendisleri tarafından her yıl gözden geçirilir.", "n": "'Criteria' Yunanca kökenli ÇOĞUL biçimdir (tekili 'criterion'). Asla 'a criteria' veya 'this criteria is' denmez; doğru kullanım 'a criterion is' ve 'these criteria are' şeklindedir." }
+    ]
+  },
+  "C1-0184": {
+    "ex": "Refineries process crude oil into aviation fuel, plastics, and industrial lubricants.",
+    "ext": "Rafineriler ham petrolü havacılık yakıtına, plastiğe ve endüstriyel yağlayıcılara dönüştürür.",
+    "exs": [
+      { "k": "q", "en": "Isn't body-mass index a somewhat crude measure of an athlete's overall health?", "tr": "Vücut kitle indeksi bir sporcunun genel sağlığı için biraz kaba bir ölçüm değil mi?" },
+      { "k": "sense", "l": "ilkel / basit / kabaca yapılmış", "en": "Early navigators relied on crude wooden quadrants long before precision sextants existed.", "tr": "İlk denizciler hassas sekstantlardan çok önce ilkel ahşap kadranlara güveniyordu." },
+      { "k": "sense", "l": "kaba, bayağı (söz / şaka)", "en": "Several sponsors withdrew after the host made a series of crude remarks on air.", "tr": "Sunucu yayında bir dizi kaba söz sarf edince birkaç sponsor desteğini çekti." }
+    ]
+  },
+  "C1-0185": {
+    "ex": "A crudely forged signature immediately alerted the archival appraiser to the hoax.",
+    "ext": "Kabaca taklit edilmiş bir imza arşiv uzmanını aldatmacaya karşı anında uyardı.",
+    "exs": [
+      { "k": "q", "en": "Why were the trail markers painted so crudely along the eastern ridge?", "tr": "Doğu sırtı boyunca parkur işaretleri neden bu kadar özensizce boyanmıştı?" },
+      { "k": "ex", "en": "Put crudely, the prototype works on paper but melts under real engine heat.", "tr": "Kaba bir ifadeyle prototip kâğıt üzerinde çalışıyor ama gerçek motor sıcaklığında eriyor." }
+    ]
+  },
+  "C1-0186": {
+    "ex": "Sparrows hopped eagerly across the café flagstones to peck up every stray breadcrumb and crumb.",
+    "ext": "Serçeler yere düşen her bir kırıntıyı gagalamak için kafe taşlarının üzerinde hevesle zıpladı.",
+    "exs": [
+      { "k": "q", "en": "Did the detective find even a single crumb of fresh evidence in the attic?", "tr": "Dedektif çatı katında taze kanıta dair tek bir kırıntı bile bulabildi mi?" },
+      { "k": "sense", "l": "mecazi: azıcık kırıntı (a crumb of comfort)", "en": "Knowing the manuscript survived the fire offered a small crumb of comfort.", "tr": "El yazmasının yangından kurtulduğunu bilmek küçük bir teselli kırıntısı sundu." }
+    ]
+  },
+  "C1-0187": {
+    "ex": "Centuries of winter frost caused the unprotected limestone parapet to crumble.",
+    "ext": "Yüzyıllar süren kış donları korumasız kireçtaşı korkuluğun ufalanıp dökülmesine yol açtı.",
+    "exs": [
+      { "k": "q", "en": "Should we crumble toasted walnuts over the roasted squash right before serving?", "tr": "Kavrulmuş cevizleri servis etmeden hemen önce fırınlanmış balkabağının üzerine ufalayalım mı?" },
+      { "k": "sense", "l": "mecazi: çökmek, dağılmak (imparatorluk, savunma, özgüven)", "en": "Their legal defense began to crumble once the missing email logs surfaced.", "tr": "Kayıp e-posta kayıtları ortaya çıkınca hukuki savunmaları çökmeye başladı." }
+    ]
+  },
+  "C1-0188": {
+    "ex": "In many Japanese inns, it is customary to remove outdoor shoes before entering the hallway.",
+    "ext": "Birçok Japon hanında koridora girmeden önce dışarı ayakkabılarını çıkarmak âdettendir.",
+    "exs": [
+      { "k": "q", "en": "What percentage tip is customary for restaurant servers in this region?", "tr": "Bu bölgede restoran garsonları için yüzde kaç bahşiş bırakmak alışılmıştır?" },
+      { "k": "ex", "en": "She greeted every morning shift with her customary warm nod and fresh filter coffee.", "tr": "Her sabah vardiyasını her zamanki sıcak baş selamı ve taze filtre kahvesiyle karşılardı." }
+    ]
+  },
+  "C1-0189": {
+    "ex": "Even a hardened political cynic had to admire the volunteers' tireless disaster relief work.",
+    "ext": "Katılaşmış bir siyasi kuşkucu bile gönüllülerin yorulmak bilmeyen afet yardım çalışmalarını takdir etmek zorunda kaldı.",
+    "exs": [
+      { "k": "q", "en": "What turns an idealistic young journalist into a jaded cynic?", "tr": "İdealist genç bir gazeteciyi bıkkın bir alaycıya ne dönüştürür?" },
+      { "k": "ex", "en": "Cynics predicted the bike-sharing scheme would vanish within months, yet ridership tripled.", "tr": "Kuşkucular bisiklet paylaşım sisteminin aylar içinde yok olacağını öngördü ama kullanım üç katına çıktı." }
+    ]
+  },
+  "C1-0190": {
+    "ex": "Voters grew increasingly cynical about campaign pledges that evaporated right after election day.",
+    "ext": "Seçmenler seçim gününün hemen ardından buharlaşan kampanya vaatlerine karşı giderek daha kuşkucu oldu.",
+    "exs": [
+      { "k": "q", "en": "Do you think the luxury brand's sudden eco-campaign is sincere or merely cynical marketing?", "tr": "Lüks markanın ani çevre kampanyasının samimi mi yoksa yalnızca çıkarcı bir pazarlama mı olduğunu düşünüyorsun?" },
+      { "k": "warn", "l": "cynical vs skeptical farkı", "en": "She offered a cynical shrug when management promised fewer weekend meetings.", "tr": "Yönetim daha az hafta sonu toplantısı sözü verdiğinde alaycı bir biçimde omuz silkti.", "n": "'Skeptical' (şüpheci) kanıt arayan sağlıklı bir sorgulamayı anlatır; 'cynical' ise insanların temelde bencil ve samimiyetsiz olduğuna inanan daha karamsar, alaycı bir kuşkuculuktur." }
+    ]
+  },
+  "C1-0191": {
+    "ex": "Tabloid editors cynically exploited public anxiety to boost clicks during the flu season.",
+    "ext": "Magazin editörleri grip mevsiminde tıklanmaları artırmak için kamuoyu kaygısını alaycı bir çıkarcılıkla sömürdü.",
+    "exs": [
+      { "k": "q", "en": "Why do some commentators respond so cynically to every grassroots civic initiative?", "tr": "Bazı yorumcular neden her taban yurttaş girişimine bu kadar kuşkucu biçimde tepki veriyor?" },
+      { "k": "ex", "en": "He smiled cynically as the developer promised the new mall would reduce traffic.", "tr": "Müteahhit yeni alışveriş merkezinin trafiği azaltacağını vadederken o alaycı biçimde gülümsedi." }
+    ]
+  },
+  "C1-0192": {
+    "ex": "Years of unfulfilled infrastructure promises bred deep cynicism across the rural electorate.",
+    "ext": "Yıllarca yerine getirilmeyen altyapı vaatleri kırsal seçmenler arasında derin bir güvensizlik doğurdu.",
+    "exs": [
+      { "k": "q", "en": "How can transparent local budgeting counteract growing public cynicism?", "tr": "Şeffaf yerel bütçeleme artan toplumsal kuşkuculuğa karşı nasıl denge oluşturabilir?" },
+      { "k": "ex", "en": "Beneath his dry cynicism lay a genuine fondness for classic detective fiction.", "tr": "Kuru alaycılığının altında klasik polisiye edebiyatına karşı gerçek bir sevgi yatıyordu." }
+    ]
+  }
+}

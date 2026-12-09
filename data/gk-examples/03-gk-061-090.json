@@ -1,0 +1,1064 @@
+{
+  "GK-061": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Ayrılırken sıcak vedalaşma ('Kendine iyi bak!')",
+        "en": "A: Thanks for dinner tonight, I had such a great time! / B: Anytime — take it easy on the drive home!",
+        "tr": "A: Bu akşamki yemek için teşekkürler, harika vakit geçirdim! / B: Ne demek — eve dönerken dikkatli ol, kendine iyi bak!"
+      },
+      {
+        "k": "dial",
+        "l": "Fazla yüklenen birini yavaşlatırken",
+        "en": "A: I'm going to finish all three essays tonight even if it takes till four a.m. / B: Hey, take it easy — get some sleep and finish the third one tomorrow.",
+        "tr": "A: Sabah dörde kadar sürse bile üç makalenin hepsini bu gece bitireceğim. / B: Hey, sakin ol, kendini yorma — biraz uyu, üçüncüyü yarın bitir."
+      },
+      {
+        "k": "sense",
+        "l": "Öfkeyi veya paniği yatıştırmak ('Sakin ol!')",
+        "en": "Take it easy, nobody is blaming you for the printer jam.",
+        "tr": "Sakin ol, yazıcı sıkıştığı için kimse seni suçlamıyor."
+      },
+      {
+        "k": "q",
+        "en": "Are you planning to take it easy over the long holiday weekend or travel somewhere?",
+        "tr": "Uzun bayram hafta sonunda dinlenip kafanı mı dinleyeceksin yoksa bir yere mi gideceksin?"
+      },
+      {
+        "k": "warn",
+        "l": "Bir şeyin ölçüsünü kaçırmamak için 'go easy on' kullanılır; 'take it easy' ise genel sakinleşme/dinlenmedir",
+        "bad": "Take easy yourself after surgery.",
+        "good": "Take it easy after surgery.",
+        "en": "The doctor told him to take it easy for a full week before returning to basketball.",
+        "tr": "Doktor basketbola dönmeden önce tam bir hafta kendini yormamasını söyledi.",
+        "n": "'it' zamiri asla düşmez; bağlama göre 'Sakin ol', 'Kendini yorma' veya vedalaşırken 'Görüşürüz, kendine iyi bak' anlamı taşır."
+      }
+    ]
+  },
+  "GK-062": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Zor bir haftadan geçen arkadaşa moral verirken",
+        "en": "A: Two more night shifts and my brain feels like mush. / B: Hang in there — Friday morning is almost here, and brunch is on me!",
+        "tr": "A: İki gece vardiyası daha var ve beynim resmen pelte gibi oldu. / B: Dayan, az kaldı — cuma sabahı neredeyse geldi, kahvaltı benden!"
+      },
+      {
+        "k": "dial",
+        "l": "Yeni bir beceride zorlanan birini desteklerken",
+        "en": "A: My fingers still ache every time I try bar chords on the guitar. / B: Hang in there for two more weeks — suddenly it just clicks.",
+        "tr": "A: Gitarda bare akorlara her bastığımda parmaklarım hâlâ sızlıyor. / B: İki hafta daha sık dişini — bir anda oturuyor."
+      },
+      {
+        "k": "ex",
+        "en": "Small local shops had to hang in there through months of street construction before foot traffic returned.",
+        "tr": "Küçük yerel dükkânlar yaya trafiği geri dönene kadar aylarca süren sokak çalışmasına dişini sıkıp dayanmak zorunda kaldı."
+      },
+      {
+        "k": "q",
+        "en": "How did you manage to hang in there during those freezing winter morning runs?",
+        "tr": "O dondurucu kış sabahı koşularında pes etmeden nasıl dayanmayı başardın?"
+      },
+      {
+        "k": "warn",
+        "l": "'Hang on!' (Bir saniye bekle) ile 'Hang in there!' (Pes etme, dayan!) farkına dikkat et",
+        "bad": "Hang on there, exams end on Thursday!",
+        "good": "Hang in there, exams end on Thursday!",
+        "en": "Whenever the hill climb gets brutal, I just tell myself to hang in there until the next bend.",
+        "tr": "Yokuş tırmanışı acımasızlaştığında kendime sadece bir sonraki viraja kadar dayan diyorum.",
+        "n": "Edat her zaman 'in there'dir; sıcaklık ve destek taşıyan en sevilen teşvik kalıplarından biridir."
+      }
+    ]
+  },
+  "GK-063": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Önemli bir ayrıntıyı nazikçe hatırlatırken",
+        "en": "A: Let's drive into the old town for dinner! / B: Keep in mind that half those lanes are pedestrian-only after six.",
+        "tr": "A: Akşam yemeği için eski şehre arabayla inelim! / B: Saat altıdan sonra o sokakların yarısının sadece yayalara açık olduğunu aklında tut."
+      },
+      {
+        "k": "ex",
+        "en": "Keep in mind that these ticket prices don't include checked baggage yet.",
+        "tr": "Bu bilet fiyatlarına henüz bagaj ücretinin dâhil olmadığını unutma."
+      },
+      {
+        "k": "sense",
+        "l": "Kişiyi veya seçeneği ilerisi için aklında tutmak ('keep someone/something in mind')",
+        "en": "If a remote product-writing role opens up at your company, please keep me in mind.",
+        "tr": "Şirketinizde uzaktan ürün yazarlığı pozisyonu açılırsa lütfen beni aklında tut."
+      },
+      {
+        "k": "q",
+        "en": "What hidden costs should first-time homebuyers keep in mind before making an offer?",
+        "tr": "İlk kez ev alacaklar teklif vermeden önce hangi gizli masrafları hesaba katmalı?"
+      },
+      {
+        "k": "warn",
+        "l": "'in your mind' değil, yalın 'in mind' kullanılır ('keep in mind' / 'bear in mind')",
+        "bad": "Keep in your mind that the store closes at eight.",
+        "good": "Keep in mind that the store closes at eight.",
+        "en": "I'll definitely keep your bakery recommendation in mind the next time we visit Eskişehir.",
+        "tr": "Eskişehir'e bir dahaki gidişimizde fırın önerini kesinlikle aklımda tutacağım.",
+        "n": "İyelik zamiri olmadan kurulur ('keep [something] in mind'); 'don't forget'ten daha nazik ve profesyoneldir."
+      }
+    ]
+  },
+  "GK-064": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Alıştığımız nimetlerin kıymetini fark ederken",
+        "en": "A: I didn't realize how much I love having clean tap water until the main pipe broke today. / B: Right? We take so many everyday comforts for granted.",
+        "tr": "A: Ana boru bugün patlayana kadar musluktan temiz su akmasını ne kadar sevdiğimi fark etmemiştim. / B: Değil mi? O kadar çok günlük konforun kıymetini bilmiyoruz ki."
+      },
+      {
+        "k": "sense",
+        "l": "Bir insanın emeğini/sevgisini çantada keklik görmek",
+        "en": "Never take a loyal friend for granted — make time to call them even when life is busy.",
+        "tr": "Sadık bir dostu asla çantada keklik görme — hayat yoğunken bile aramaya vakit ayır."
+      },
+      {
+        "k": "sense",
+        "l": "Bir durumu sorgulamadan kesin/doğal varsaymak ('take it for granted that')",
+        "en": "We took it for granted that the ferry ran every twenty minutes on holidays too.",
+        "tr": "Bayramlarda da vapurun yirmi dakikada bir çalıştığını zaten öyle sanmıştık."
+      },
+      {
+        "k": "q",
+        "en": "What simple thing from your childhood did you take for granted until you grew up?",
+        "tr": "Çocukluğundan kalma hangi basit şeyin kıymetini büyüyene kadar bilmedin?"
+      },
+      {
+        "k": "warn",
+        "l": "Kıymeti bilinmeyen şey 'take' ile 'for granted' ARASINA girer ('take X for granted')",
+        "bad": "Don't take for granted your health.",
+        "good": "Don't take your health for granted.",
+        "en": "After spraining my ankle, I stopped taking painless morning walks for granted.",
+        "tr": "Bileğimi burktuktan sonra ağrısız sabah yürüyüşlerini sıradan görmeyi bıraktım.",
+        "n": "Cümle ('that...') gelecekse araya mutlaka 'it' girer: 'take it for granted that...'."
+      }
+    ]
+  },
+  "GK-065": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Uzun bir iş tartışmasını net karara bağlarken",
+        "en": "A: We could redesign the logo, add animations, and rewrite the tagline. / B: Look, the bottom line is we have ten days left — let's fix checkout first.",
+        "tr": "A: Logoyu yenileyebilir, animasyon ekleyebilir ve sloganı baştan yazabiliriz. / B: Bak, işin özü on günümüz kaldı — önce ödeme adımını düzeltelim."
+      },
+      {
+        "k": "sense",
+        "l": "Finans/muhasebe anlamı: net kâr / bilanço dip satırı",
+        "en": "Cutting packaging waste wasn't just eco-friendly; it also improved the company's bottom line.",
+        "tr": "Ambalaj atığını azaltmak sadece çevre dostu değil, şirketin net kârını da iyileştirdi."
+      },
+      {
+        "k": "ex",
+        "en": "The bottom line is that consistent fifteen-minute daily practice beats cramming once a month.",
+        "tr": "İşin özü şu ki her gün düzenli on beş dakikalık pratik, ayda bir son gece yüklenmekten kat kat iyidir."
+      },
+      {
+        "k": "q",
+        "en": "After all those vendor meetings, what's the bottom line on shipping costs?",
+        "tr": "Bütün o tedarikçi toplantılarından sonra kargo maliyetlerinde son söz ne?"
+      },
+      {
+        "k": "warn",
+        "l": "Genellikle 'The bottom line is (that)...' kalıbıyla kurulur — 'the' tanımlığı şarttır",
+        "bad": "Bottom line is we need two more chairs.",
+        "good": "The bottom line is we need two more chairs.",
+        "en": "We can argue over details all afternoon, yet the bottom line hasn't changed.",
+        "tr": "Bütün öğleden sonra ayrıntıları tartışabiliriz ama işin özü değişmedi.",
+        "n": "Toplantıda dağınık sohbeti tek cümlede toplamak için B2-C1 seviyesinin en güçlü liderlik ifadesidir."
+      }
+    ]
+  },
+  "GK-066": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Misafirlikten veya kafeden kalkma vaktini söylerken",
+        "en": "A: Want another cup of Turkish tea before you go? / B: I'd love to, yet we should really hit the road before rush hour starts.",
+        "tr": "A: Gitmeden bir bardak daha çay ister misin? / B: Çok isterdim ama yoğun saat başlamadan artık yola koyulsak iyi olur."
+      },
+      {
+        "k": "ex",
+        "en": "We packed the cooler, checked the tire pressure, and hit the road just as the sun came up.",
+        "tr": "Soğutucu çantayı yükledik, lastik basıncını kontrol ettik ve güneş doğarken yola çıktık."
+      },
+      {
+        "k": "sense",
+        "l": "Turneye veya uzun bir geziye çıkmak",
+        "en": "After finishing the studio album, the band couldn't wait to hit the road for twenty summer shows.",
+        "tr": "Stüdyo albümünü bitirdikten sonra grup yirmi yaz konseri için yollara düşmek için sabırsızlandı."
+      },
+      {
+        "k": "q",
+        "en": "What time do we need to hit the road tomorrow to reach Antalya before lunch?",
+        "tr": "Yarın öğleden önce Antalya'ya varmak için saat kaçta yola çıkmamız gerekiyor?"
+      },
+      {
+        "k": "warn",
+        "l": "Geçmiş zamanı da aynıdır ('hit → hit → hit'); 'the' tanımlığı düşmez",
+        "bad": "We hitted the road at six in the morning.",
+        "good": "We hit the road at six in the morning.",
+        "en": "One last check for passports and chargers, then let's hit the road!",
+        "tr": "Pasaportlar ve şarj aletleri için son bir kontrol, sonra yola koyulalım!",
+        "n": "Hem uzun araba yolculuğuna çıkmak hem de akşam oturmasından 'artık kalkalım' demek için çok doğaldır."
+      }
+    ]
+  },
+  "GK-067": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Büyük bir karar için sabaha kadar düşünme süresi isterken",
+        "en": "A: So, are you going to accept the relocation offer to Munich? / B: It's a huge move — I'm going to sleep on it and call them in the morning.",
+        "tr": "A: Eee, Münih'e taşınma teklifini kabul edecek misin? / B: Çok büyük bir adım — üzerine bir uyuyup düşüneyim, sabah arayacağım."
+      },
+      {
+        "k": "ex",
+        "en": "Whenever I'm tempted to make an impulse purchase online, I force myself to sleep on it.",
+        "tr": "İnternetten anlık bir alışveriş yapma dürtüsü geldiğinde kendimi sabaha kadar beklemeye zorluyorum."
+      },
+      {
+        "k": "sense",
+        "l": "Baskı yapmadan karşı tarafa zaman tanımak",
+        "en": "Take the brochure home, sleep on it, and text me tomorrow if you still want the bike.",
+        "tr": "Broşürü eve götür, üzerine bir düşün, bisikleti hâlâ istersen yarın bana mesaj at."
+      },
+      {
+        "k": "q",
+        "en": "Why don't we both sleep on it tonight and look at the contract again with fresh eyes?",
+        "tr": "Neden ikimiz de bu gece üzerine biraz düşünüp yarın sözleşmeye dinç gözle tekrar bakmıyoruz?"
+      },
+      {
+        "k": "warn",
+        "l": "Gerçekten bir nesnenin üstünde uyumak değil, 'bir gece düşünüp sabaha karar vermek' demektir",
+        "bad": "Let me sleep about it until tomorrow.",
+        "good": "Let me sleep on it until tomorrow.",
+        "en": "She slept on it and realized the quieter freelance path suited her far better.",
+        "tr": "Üzerine bir gece düşündü ve daha sakin olan serbest çalışma yolunun kendine çok daha uygun olduğunu fark etti.",
+        "n": "Geçmiş zamanı 'slept on it'tir; 'about' değil daima 'on' edatıyla kurulur."
+      }
+    ]
+  },
+  "GK-068": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Aşırı pahalı bir fiyata tepki verirken",
+        "en": "A: Did you see how much that boutique hotel charges per night in July? / B: Yeah, it costs an arm and a leg — let's look two villages inland.",
+        "tr": "A: O butik otelin temmuzda gecelik ne kadar istediğini gördün mü? / B: Evet, ateş pahası — iki köy içerideki yerlere bakalım."
+      },
+      {
+        "k": "ex",
+        "en": "Replacing a cracked OLED phone screen without insurance can cost an arm and a leg.",
+        "tr": "Sigortasız çatlak bir OLED telefon ekranını değiştirmek servet tutabiliyor."
+      },
+      {
+        "k": "sense",
+        "l": "Geçmiş zamanda da 'cost' değişmez ('cost → cost')",
+        "en": "Shipping three boxes of books internationally cost us an arm and a leg.",
+        "tr": "Yurt dışına üç koli kitap kargolamak bize ateş pahasına patladı."
+      },
+      {
+        "k": "q",
+        "en": "Why does fresh sourdough with avocado cost an arm and a leg at airport cafés?",
+        "tr": "Havaalanı kafelerinde avokadolu ekşi mayalı ekmek neden servet tutuyor?"
+      },
+      {
+        "k": "warn",
+        "l": "Kalıp sabittir: 'an arm and a leg' (her iki uzuv da tekildir ve 'a/an' alır)",
+        "bad": "That repair costed arm and leg.",
+        "good": "That repair cost an arm and a leg.",
+        "en": "Good running shoes aren't cheap, yet they don't have to cost an arm and a leg either.",
+        "tr": "İyi koşu ayakkabıları ucuz değil ama servet tutması da gerekmiyor.",
+        "n": "'cost' fiilinin geçmiş zamanı asla 'costed' olmaz — yine 'cost' olarak kalır!"
+      }
+    ]
+  },
+  "GK-069": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Yeni bir beceriye alışmaya başladığını anlatırken",
+        "en": "A: How's the new video editing software treating you? / B: Confusing on day one, yet after three tutorials I'm finally getting the hang of it!",
+        "tr": "A: Yeni video kurgu programıyla aran nasıl? / B: İlk gün kafa karıştırıcıydı ama üç dersten sonra sonunda elimi alıştırıyorum!"
+      },
+      {
+        "k": "ex",
+        "en": "Steaming velvety milk for latte art takes practice, though you'll get the hang of it quickly.",
+        "tr": "Latte sanatı için kadifemsi süt köpürtmek pratik ister ama işin püf noktasını çabuk kaparsın."
+      },
+      {
+        "k": "sense",
+        "l": "'it' yerine gerçek bir konu da gelebilir ('get the hang of + isim/-ing')",
+        "en": "Once she got the hang of using keyboard shortcuts, her design speed doubled.",
+        "tr": "Klavye kısayollarını kullanmanın püf noktasını kapar kapmaz tasarım hızı ikiye katlandı."
+      },
+      {
+        "k": "q",
+        "en": "How many lessons did it take before you really got the hang of parallel parking?",
+        "tr": "Paralel park etmenin püf noktasını tam olarak kapman kaç ders sürdü?"
+      },
+      {
+        "k": "warn",
+        "l": "'the' tanımlığı zorunludur ('the hang of it'); 'of'tan sonra fiil gelirse '-ing' alır",
+        "bad": "You'll get hang of to drive in snow.",
+        "good": "You'll get the hang of driving in snow.",
+        "en": "Don't judge yourself during the first week — everyone fumbles before getting the hang of it.",
+        "tr": "İlk hafta kendini acımasızca yargılama — elini alıştırmadan önce herkes bocalar.",
+        "n": "Yeni bir dil, spor, yazılım veya alet öğrenirken kullanılabilecek en doğal deyimdir."
+      }
+    ]
+  },
+  "GK-070": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Emeklerin sıfırlanıp en başa dönüldüğünü anlatırken",
+        "en": "A: Wait, did the seller pull the apartment off the market? / B: Yep — after six weeks of paperwork, we're right back to square one.",
+        "tr": "A: Dur, satıcı daireyi ilandan mı çekti? / B: Evet — altı haftalık evrak işinden sonra tam en başa döndük."
+      },
+      {
+        "k": "ex",
+        "en": "The sudden firmware update wiped our test configuration, sending the QA team back to square one.",
+        "tr": "Ani yazılım güncellemesi test yapılandırmamızı silince kalite ekibi sıfırdan başlamak zorunda kaldı."
+      },
+      {
+        "k": "sense",
+        "l": "Tamamen sıfırdan değilse teselli tonu ('not back to square one')",
+        "en": "Even if this pitch gets turned down, we're not back to square one — we learned what investors want.",
+        "tr": "Bu sunum reddedilse bile sıfıra dönmüş sayılmayız — yatırımcıların ne istediğini öğrendik."
+      },
+      {
+        "k": "q",
+        "en": "If the venue cancels two weeks before the festival, does that put us completely back to square one?",
+        "tr": "Mekân festivalden iki hafta önce iptal ederse tamamen en başa mı dönmüş oluruz?"
+      },
+      {
+        "k": "warn",
+        "l": "Sıra sayısı 'first' değil, masa oyunu mantığıyla 'square one' kullanılır!",
+        "bad": "We're back to the first square.",
+        "good": "We're back to square one.",
+        "en": "Without saving a backup branch, one bad merge can send you right back to square one.",
+        "tr": "Yedek bir dal kaydetmezsen tek bir hatalı birleştirme seni doğrudan en başa döndürebilir.",
+        "n": "Genellikle 'be / go / send someone back to square one' fiilleriyle eşdizim oluşturur."
+      }
+    ]
+  },
+  "GK-071": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Gecikmeli gelen bir haberi veya kişiyi neşeyle karşılarken",
+        "en": "A: Sorry I'm sending your birthday gift two weeks after the actual day! / B: Better late than never — thank you so much!",
+        "tr": "A: Doğum günü hediyeni asıl günden iki hafta sonra gönderdiğim için kusura bakma! / B: Geç olsun güç olmasın — çok teşekkürler!"
+      },
+      {
+        "k": "ex",
+        "en": "The municipality finally installed bike racks outside the ferry terminal — better late than never.",
+        "tr": "Belediye sonunda vapur iskelesinin önüne bisiklet park yerleri koydu — geç olsun güç olmasın."
+      },
+      {
+        "k": "sense",
+        "l": "Hayatta bir şeye geç başlamayı kutlarken",
+        "en": "My dad bought his first acoustic guitar at sixty-two and grinned, 'Better late than never!'",
+        "tr": "Babam altmış iki yaşında ilk akustik gitarını aldı ve gülümseyerek 'Geç olsun güç olmasın!' dedi."
+      },
+      {
+        "k": "q",
+        "en": "You only just watched The Godfather for the first time last night — well, better late than never, right?",
+        "tr": "Baba filmini ilk kez dün gece mi izledin — neyse, geç olsun güç olmasın değil mi?"
+      },
+      {
+        "k": "warn",
+        "l": "Sabit atasözü kalıbıdır; ciddi bir özür anında alaycı tınlamaması için sıcak tonla söylenir",
+        "bad": "It is better lately than never.",
+        "good": "Better late than never!",
+        "en": "They finally fixed the broken escalator at the metro station — better late than never.",
+        "tr": "Metro istasyonundaki bozuk yürüyen merdiveni nihayet tamir ettiler — geç oldu ama güç olmadı.",
+        "n": "Türkçedeki 'Geç olsun güç olmasın' atasözünün tam ve birebir İngilizce karşılığıdır."
+      }
+    ]
+  },
+  "GK-072": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Kendi kırmızı çizgisini net ve sakin biçimde koyarken",
+        "en": "A: Can you stay late again tonight and also cover Saturday morning? / B: I'm happy to help tonight, yet I draw the line at giving up my weekend.",
+        "tr": "A: Bu akşam yine mesaiye kalıp cumartesi sabahına da bakabilir misin? / B: Bu akşam memnuniyetle yardım ederim ama hafta sonumdan vazgeçme konusunda sınır çizerim."
+      },
+      {
+        "k": "ex",
+        "en": "I'll eat almost any adventurous street food while traveling, though I draw the line at live insects.",
+        "tr": "Seyahatte neredeyse her maceralı sokak yemeğini denerim ama canlı böcekler benim sınırım."
+      },
+      {
+        "k": "sense",
+        "l": "İki kavram arasındaki net sınırı belirlemek ('draw the line between')",
+        "en": "Sometimes it's hard to draw the line between helpful feedback and micromanagement.",
+        "tr": "Bazen faydalı geri bildirim ile aşırı müdahalecilik arasına çizgi çekmek zor oluyor."
+      },
+      {
+        "k": "q",
+        "en": "When you lend money to friends, where do you personally draw the line?",
+        "tr": "Arkadaşlarına borç verirken kişisel sınırını nereye çiziyorsun?"
+      },
+      {
+        "k": "warn",
+        "l": "Sınır konulan eylem 'at + isim/-ing' ile bağlanır ('draw the line AT doing something')",
+        "bad": "I draw the line on lying to clients.",
+        "good": "I draw the line at lying to clients.",
+        "en": "Our café welcomes laptops on weekdays, yet we draw the line at people taking loud calls inside.",
+        "tr": "Kafemiz hafta içi dizüstü bilgisayarlara açık ama içeride yüksek sesle telefon görüşmesi yapılmasına sınır koyuyoruz.",
+        "n": "Geçmiş zamanı 'drew the line'dır; sınır noktası her zaman 'at' edatıyla belirtilir."
+      }
+    ]
+  },
+  "GK-073": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Esnek hafta sonu planı yaparken",
+        "en": "A: Should we book dinner reservations for all four nights in Lisbon? / B: Let's reserve Friday and just play it by ear the rest of the weekend.",
+        "tr": "A: Lizbon'daki dört akşamın hepsi için restoran ayırtalım mı? / B: Cumayı ayırtalım, hafta sonunun kalanını akışına bırakıp duruma göre bakarız."
+      },
+      {
+        "k": "ex",
+        "en": "With spring weather shifting every hour, our hiking club decided to play it by ear.",
+        "tr": "Bahar havası her saat değiştiği için yürüyüş kulübümüz duruma göre hareket etmeye karar verdi."
+      },
+      {
+        "k": "sense",
+        "l": "Müzik kökeni: notaya bakmadan kulaktan doğaçlama çalmak",
+        "en": "Let's see how tired everyone feels after the museum and play the evening by ear.",
+        "tr": "Müzeden sonra herkes ne kadar yorgun hissediyor bakalım, akşamı duruma göre şekillendiririz."
+      },
+      {
+        "k": "q",
+        "en": "Do you prefer detailed hour-by-hour travel itineraries, or do you like to play it by ear?",
+        "tr": "Saat saat detaylı gezi programlarını mı tercih edersin yoksa akışına bırakıp doğaçlama gitmeyi mi seversin?"
+      },
+      {
+        "k": "warn",
+        "l": "Edat her zaman 'by' ve 'ear' tekildir — 'play with ear' veya 'by ears' denmez",
+        "bad": "We'll see tomorrow and play it with ear.",
+        "good": "We'll see tomorrow and play it by ear.",
+        "en": "Since the client hasn't confirmed the guest count, we'll have to play the seating plan by ear.",
+        "tr": "Müşteri davetli sayısını henüz netleştirmediği için oturma düzenini duruma göre ayarlayacağız.",
+        "n": "Hem seyahatte hem günlük buluşmalarda rahat ve esnek plan yapmanın en doğal İngilizce ifadesidir."
+      }
+    ]
+  },
+  "GK-074": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Kibar ama gizli mesaj taşıyan bir e-postayı yorumlarken",
+        "en": "A: The investor wrote that our deck was 'ambitious' — that's good, right? / B: If you read between the lines, they're politely saying our timeline looks unrealistic.",
+        "tr": "A: Yatırımcı sunumumuz için 'iddialı' yazmış — bu iyi bir şey değil mi? / B: Satır aralarını okursan kibarca takvimimizin gerçekçi görünmediğini söylüyorlar."
+      },
+      {
+        "k": "ex",
+        "en": "She didn't complain directly, yet reading between the lines, you could tell she was exhausted.",
+        "tr": "Doğrudan şikâyet etmedi ama satır aralarını okuyunca tükenmiş olduğu belli oluyordu."
+      },
+      {
+        "k": "sense",
+        "l": "Aşırı anlam yüklememek için uyarı",
+        "en": "Sometimes a short text just means someone is busy — don't read too much between the lines.",
+        "tr": "Bazen kısa bir mesaj sadece kişinin meşgul olduğu anlamına gelir — satır aralarından gereğinden fazla anlam çıkarma."
+      },
+      {
+        "k": "q",
+        "en": "How did you know he was planning to resign — were you just reading between the lines?",
+        "tr": "İstifa etmeyi planladığını nereden anladın — sadece satır aralarını mı okuyordun?"
+      },
+      {
+        "k": "warn",
+        "l": "'lines' daima çoğuldur ve edat 'between'dir — 'in the lines' denmez",
+        "bad": "Try to read inside the lines of that email.",
+        "good": "Try to read between the lines of that email.",
+        "en": "Good diplomats learn to read between the lines during every brief press statement.",
+        "tr": "İyi diplomatlar her kısa basın açıklamasında satır aralarını okumayı öğrenir.",
+        "n": "Türkçedeki 'satır aralarını okumak' deyimiyle anlam ve imge olarak birebir örtüşür."
+      }
+    ]
+  },
+  "GK-075": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Erken yargıya varan arkadaşını frenlerken",
+        "en": "A: He didn't reply to my message for six hours — he must be mad at me! / B: Don't jump to conclusions; he told us he had back-to-back workshops today.",
+        "tr": "A: Mesajıma altı saattir dönmedi — kesin bana kızgın! / B: Hemen peşin hüküm verme; bugün arka arkaya atölyeleri olduğunu söylemişti."
+      },
+      {
+        "k": "ex",
+        "en": "Good scientists test every variable carefully instead of jumping to conclusions from one chart.",
+        "tr": "İyi bilim insanları tek bir grafikten sonuca atlamak yerine her değişkeni dikkatle test eder."
+      },
+      {
+        "k": "sense",
+        "l": "Haber ve söylentilerde sağduyu çağrısı",
+        "en": "Let's wait for the full audit report before jumping to conclusions about what went wrong.",
+        "tr": "Neyin ters gittiği hakkında peşin hüküm vermeden önce tam denetim raporunu bekleyelim."
+      },
+      {
+        "k": "q",
+        "en": "Why do we all tend to jump to conclusions so fast whenever a text sounds slightly dry?",
+        "tr": "Bir mesaj azıcık kuru tınladığında hepimiz neden bu kadar hızlı sonuca atlama eğilimindeyiz?"
+      },
+      {
+        "k": "warn",
+        "l": "'conclusions' her zaman çoğul ve 'jump TO' edatıyla kurulur ('jump into' değil!)",
+        "bad": "Let's not jump into a conclusion yet.",
+        "good": "Let's not jump to conclusions yet.",
+        "en": "I know the numbers dipped this week, though let's not jump to conclusions until Monday's data arrives.",
+        "tr": "Bu hafta rakamların düştüğünü biliyorum ama pazartesi verileri gelene kadar hemen hüküm vermeyelim.",
+        "n": "Neredeyse her zaman 'Don't jump to conclusions' (Hemen yargıya varma) uyarısı olarak duyulur."
+      }
+    ]
+  },
+  "GK-076": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Uzun süredir beklenen bir gelişmeyi karşılarken",
+        "en": "A: Did you hear they're finally adding night metro service on weekends? / B: It's about time! Getting home after concerts used to be a nightmare.",
+        "tr": "A: Hafta sonları sonunda gece metrosu seferleri koyacaklarını duydun mu? / B: Vakti gelmişti de geçiyordu bile! Konserlerden sonra eve dönmek kâbustu."
+      },
+      {
+        "k": "ex",
+        "en": "It's about time you took a real vacation — you haven't used a single leave day all year.",
+        "tr": "Artık gerçek bir tatil yapmanın vakti geldi de geçiyor — bütün yıl tek bir izin günü bile kullanmadın."
+      },
+      {
+        "k": "sense",
+        "l": "Tek başına sitemli/rahatlamış tepki ('About time!')",
+        "en": "After forty minutes waiting in the drizzle, the airport shuttle rolled up and everyone sighed, 'It's about time!'",
+        "tr": "Yağmur altında kırk dakika bekledikten sonra havaalanı servisi gelince herkes 'Nihayet!' diye iç geçirdi."
+      },
+      {
+        "k": "q",
+        "en": "Don't you think it's about time we replaced these squeaky office chairs?",
+        "tr": "Sence de bu gıcırdayan ofis sandalyelerini değiştirmenin vakti çoktan gelmedi mi?"
+      },
+      {
+        "k": "warn",
+        "l": "KRİTİK B2-C1 GRAMER KURALI: 'It's about time + ÖZNE' ardından şimdiki/geniş zaman DEĞİL, GEÇMİŞ ZAMAN (V2) gelir!",
+        "bad": "It's about time we leave the office.",
+        "good": "It's about time we left the office.",
+        "en": "It's about time he learned how to cook something besides instant noodles.",
+        "tr": "Hazır erişte dışında bir şey pişirmeyi öğrenmesinin vakti çoktan geldi.",
+        "n": "Buradaki V2 ('left / learned / fixed') geçmişi değil, 'şimdiye çoktan olmalıydı' anlamındaki dilek kipini verir!"
+      }
+    ]
+  },
+  "GK-077": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Hazır fırsat doğmuşken bir işi aradan çıkarırken",
+        "en": "A: The ferry doesn't leave for another thirty-five minutes. / B: Well, we might as well grab warm simit and tea by the pier.",
+        "tr": "A: Vapurun kalkmasına daha otuz beş dakika var. / B: Eee hazır beklerken bari iskelede sıcak simit ve çay alalım."
+      },
+      {
+        "k": "dial",
+        "l": "Başka çare kalmayınca rahat bir kabullenişle",
+        "en": "A: My shoes are already completely soaked from that puddle. / B: Then you might as well enjoy the walk — you can't get any wetter!",
+        "tr": "A: O su birikintisinden ayakkabılarım zaten tamamen ıslandı. / B: O zaman bari yürüyüşün tadını çıkar — bundan daha fazla ıslanamazsın!"
+      },
+      {
+        "k": "ex",
+        "en": "Since you're driving past the post office anyway, I might as well ride along and mail these letters.",
+        "tr": "Zaten postanenin önünden geçiyorsun, ben de seninle gelip bari şu mektupları postalayayım."
+      },
+      {
+        "k": "q",
+        "en": "Now that we're already halfway up the hill, don't you think we might as well walk to the lookout?",
+        "tr": "Yokuşun zaten yarısına çıkmışken bari seyir terasına kadar yürüyelim demez misin?"
+      },
+      {
+        "k": "warn",
+        "l": "'might as well' ardından HER ZAMAN yalın fiil gelir ('to' eklenmez!)",
+        "bad": "We might as well to stay another hour.",
+        "good": "We might as well stay another hour.",
+        "en": "If nobody is watching the late movie, we might as well turn off the projector and turn in.",
+        "tr": "Gece filmini kimse izlemiyorsa bari projektörü kapatıp yatalım.",
+        "n": "'may as well' ile birebir eş anlamlıdır; 'hazır böyleyken bari...' hissi veren çok doğal bir İngilizce yapıdır."
+      }
+    ]
+  },
+  "GK-078": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Acil ve pratik uyarı verirken",
+        "en": "A: Is the neighborhood pharmacy still open? / B: They lock up at seven — you'd better head out right now!",
+        "tr": "A: Mahalle eczanesi hâlâ açık mı? / B: Yedide kapatıyorlar — hemen şimdi çıksan iyi olur!"
+      },
+      {
+        "k": "sense",
+        "l": "Olumsuz biçimi: 'had better not + yalın fiil'",
+        "en": "You'd better not forget your passport on the kitchen counter again.",
+        "tr": "Pasaportunu yine mutfak tezgâhında unutmasan iyi olur."
+      },
+      {
+        "k": "ex",
+        "en": "Those storm clouds are moving in fast — we had better bring the patio cushions inside.",
+        "tr": "O fırtına bulutları hızla yaklaşıyor — teras minderlerini içeri alsak iyi olur."
+      },
+      {
+        "k": "q",
+        "en": "Hadn't we better double-check the ferry dock before we walk all the way down the pier?",
+        "tr": "İskeleye kadar yürümmeden önce vapur kapısını bir kez daha kontrol etsek iyi olmaz mı?"
+      },
+      {
+        "k": "warn",
+        "l": "EN SIK İKİ TUZAK: 'had better' geçmiş zaman DEĞİLDİR (şimdi/gelecek) ve asla 'to' ALMAZ!",
+        "bad": "You had better to call the dentist today.",
+        "good": "You had better call the dentist today.",
+        "en": "I'd better wrap up this report before my battery drops to two percent.",
+        "tr": "Şarjım yüzde ikiye düşmeden bu raporu toparlasam iyi olur.",
+        "n": "Konuşmada neredeyse her zaman kısaltılır ('You'd better / I'd better'); 'should'dan daha acil, 'yoksa kötü olur' tonu taşır."
+      }
+    ]
+  },
+  "GK-079": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Elinde olmadan tepki verdiğini anlatırken",
+        "en": "A: Why are you smiling at your phone in the middle of the subway? / B: Sorry, I can't help grinning every time my niece sends me a voice note.",
+        "tr": "A: Metronun ortasında telefonuna bakıp neden gülümsüyorsun? / B: Kusura bakma, yeğenim ne zaman sesli mesaj atsa kendimi sırıtmaktan alamıyorum."
+      },
+      {
+        "k": "sense",
+        "l": "Geçmiş zamanda: 'couldn't help + -ing'",
+        "en": "I couldn't help noticing that you upgraded to a vintage film camera.",
+        "tr": "Eski bir film kamerasına geçtiğini fark etmeden edemedim."
+      },
+      {
+        "k": "ex",
+        "en": "Whenever I smell warm cinnamon rolls at the train station, I can't help buying at least one.",
+        "tr": "Tren istasyonunda ne zaman sıcak tarçınlı çörek kokusu alsam en az bir tane almadan edemiyorum."
+      },
+      {
+        "k": "q",
+        "en": "What catchy pop song can you never help humming along to when it plays in a café?",
+        "tr": "Bir kafede çaldığında kendini mırıldanmaktan asla alamadığın o akılda kalıcı şarkı hangisi?"
+      },
+      {
+        "k": "warn",
+        "l": "'can't help' ardından HER ZAMAN '-ing' gelir — 'to + fiil' veya 'but' olmadan yalın fiil konmaz!",
+        "bad": "I can't help to smile when I see puppies.",
+        "good": "I can't help smiling when I see puppies.",
+        "en": "She couldn't help wondering what her life would look like if she had moved to Tokyo.",
+        "tr": "Tokyo'ya taşınmış olsaydı hayatının nasıl görüneceğini merak etmekten kendini alamadı.",
+        "n": "'I couldn't help noticing...' (Fark etmeden edemedim...) kibar bir sohbet açma kalıbıdır."
+      }
+    ]
+  },
+  "GK-080": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Beklenti ile gerçek arasındaki farkı ('Güya / Normalde ... olacaktı') anlatırken",
+        "en": "A: Why is it pouring? The forecast was supposed to be clear all weekend! / B: Welcome to spring by the sea — never trust a five-day forecast.",
+        "tr": "A: Neden bardaktan boşanırcasına yağıyor? Hava tahmini bütün hafta sonu açık olacaktı güya! / B: Deniz kenarında bahara hoş geldin — beş günlük tahmine asla güvenme."
+      },
+      {
+        "k": "sense",
+        "l": "Kural veya yasak ('not supposed to' = yasak / yapılmaması gerek)",
+        "en": "Visitors aren't supposed to use flash photography inside the manuscript hall.",
+        "tr": "Ziyaretçilerin el yazmaları salonunda flaşlı fotoğraf çekmemesi gerekiyor."
+      },
+      {
+        "k": "sense",
+        "l": "Söylenti / genel kanaat ('be supposed to be' = çok iyiymiş / öyle deniyor)",
+        "en": "That new Georgian bakery down by the harbor is supposed to have incredible khachapuri.",
+        "tr": "Liman tarafındaki o yeni Gürcü fırınının haçapurisi efsaneymiş diyorlar."
+      },
+      {
+        "k": "q",
+        "en": "Wait, aren't we supposed to check in our backpacks before entering the gallery?",
+        "tr": "Dur, galeriye girmeden önce sırt çantalarımızı vestiyere bırakmamız gerekmiyor mu?"
+      },
+      {
+        "k": "warn",
+        "l": "Sondaki '-d' yazılışta ZORUNLUDUR ('supposed to'), telaffuzda hızlıca 'supposta' gibi erir!",
+        "bad": "What time am I suppose to arrive?",
+        "good": "What time am I supposed to arrive?",
+        "en": "You're supposed to let the dough rest for an hour before rolling it out.",
+        "tr": "Hamuru açmadan önce bir saat dinlendirmen gerekiyor.",
+        "n": "'am/is/are/was/were supposed to + yalın fiil' İngilizcede kural, beklenti, hayal kırıklığı ve söylenti anlatan en kritik kalıplardan biridir."
+      }
+    ]
+  },
+  "GK-081": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Eski alışkanlık ('used to') ile şimdiki alışkınlık ('be used to') karşılaştırması",
+        "en": "A: Didn't you used to live right next to the ferry pier? / B: Yeah, I used to wake up to seagulls every morning — now I'm used to quiet suburban streets.",
+        "tr": "A: Eskiden tam vapur iskelesinin yanında yaşamıyor muydun? / B: Evet, her sabah martı sesleriyle uyanırdım — şimdi sakin banliyö sokaklarına alışkınım."
+      },
+      {
+        "k": "sense",
+        "l": "'used to + yalın fiil' — sadece geçmişte kalmış alışkanlık veya durum",
+        "en": "That glass coffee shop on the corner used to be a family-run watch repair store.",
+        "tr": "Köşedeki o cam kafe eskiden bir ailenin işlettiği saat tamircisiydi."
+      },
+      {
+        "k": "sense",
+        "l": "'be used to + isim/-ing' — bir duruma alışkın olmak",
+        "en": "After three winters in Montreal, she is completely used to walking in minus-ten weather.",
+        "tr": "Montreal'de üç kış geçirdikten sonra eksi on derecede yürümeye tamamen alışkın."
+      },
+      {
+        "k": "q",
+        "en": "How long did it take before you were finally used to driving on the left side of the road?",
+        "tr": "Yolun sol şeridinden araba sürmeye sonunda alışman ne kadar sürdü?"
+      },
+      {
+        "k": "warn",
+        "l": "EN BÜYÜK GRAMER FARKI: 'used to + V1' (eskiden yapardım) vs. 'be used to + V-ing/isim' (alışkınım)!",
+        "bad": "I am used to wake up at six every day.",
+        "good": "I am used to waking up at six every day.",
+        "en": "He used to dread public speaking, yet now he is totally used to presenting on live streams.",
+        "tr": "Eskiden topluluk önünde konuşmaktan ödü kopardı ama artık canlı yayınlarda sunum yapmaya tamamen alışkın.",
+        "n": "İpucu: Önde 'am/is/are/get' varsa sondaki 'to' edattır → mutlaka '-ing' veya isim gelir! Önde 'be' yoksa sadece eski alışkanlıktır → yalın fiil gelir."
+      }
+    ]
+  },
+  "GK-082": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Gereksiz stres veya masrafı vazgeçirirken",
+        "en": "A: Should we drive forty minutes across town just to save two euros on coffee beans? / B: Honestly, it's not worth sitting in evening traffic for that.",
+        "tr": "A: Kahve çekirdeğinde iki euro tasarruf etmek için şehrin öbür ucuna kırk dakika araba mı sürelim? / B: Açıkçası onun için akşam trafiğinde oturmaya hiç değmez."
+      },
+      {
+        "k": "ex",
+        "en": "It's not worth losing a night's sleep over one grumpy comment from a stranger online.",
+        "tr": "İnternetteki huysuz bir yabancının tek bir yorumu yüzünden bir gecelik uykunu kaybetmeye değmez."
+      },
+      {
+        "k": "sense",
+        "l": "Olumlu biçimi: 'It's well worth + -ing' (kesinlikle değer)",
+        "en": "That little museum is slightly out of the way, though it's not worth skipping if you love ceramics — actually it's totally worth visiting.",
+        "tr": "O küçük müze biraz sapa ama seramik seviyorsan atlamaya değmez, kesinlikle görmeye değer."
+      },
+      {
+        "k": "q",
+        "en": "Don't you think it's not worth repairing a ten-year-old printer when parts cost more than a new one?",
+        "tr": "Parçaları yenisinden pahalı tutarken on yıllık bir yazıcıyı tamir ettirmeye değmez demez misin?"
+      },
+      {
+        "k": "warn",
+        "l": "'worth' ardından ASLA 'to + fiil' gelmez — her zaman '-ing' veya isim alır!",
+        "bad": "It's not worth to argue about that.",
+        "good": "It's not worth arguing about that.",
+        "en": "If the rain turns to sleet, it's not worth risking a slippery mountain drive.",
+        "tr": "Yağmur sulu kara dönerse kaygan dağ yolunda riske girmeye değmez.",
+        "n": "'It's not worth it.' (Hiç değmez.) kısa kalıbı da günlük konuşmada harika iş görür."
+      }
+    ]
+  },
+  "GK-083": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Yaratıcı alternatif öneri sunarken ('Peki ya ... yapsak?')",
+        "en": "A: Hotels in July are completely booked out near the bay. / B: What if we rent a stone cottage in the hills fifteen minutes away instead?",
+        "tr": "A: Temmuzda koyun yakınındaki oteller tamamen dolmuş. / B: Peki ya onun yerine on beş dakika içeride tepelerde taş bir ev kiralasak?"
+      },
+      {
+        "k": "dial",
+        "l": "Endişe ve ihtimal sorgularken ('Ya ... olursa?')",
+        "en": "A: I want to pitch my own podcast to the network, yet what if they turn it down? / B: And what if they love it and greenlight twelve episodes?",
+        "tr": "A: Kendi podcastimi kanala sunmak istiyorum ama ya reddederlerse? / B: Peki ya bayılıp on iki bölüme onay verirlerse?"
+      },
+      {
+        "k": "ex",
+        "en": "What if we start the workshop ten minutes early so nobody misses the last metro?",
+        "tr": "Kimse son metroyu kaçırmasın diye atölyeyi on dakika erken başlatsak nasıl olur?"
+      },
+      {
+        "k": "q",
+        "en": "What if the afternoon ferry gets canceled because of high winds — do we have a bus backup?",
+        "tr": "Ya öğleden sonra vapuru şiddetli rüzgâr yüzünden iptal olursa — yedek otobüs planımız var mı?"
+      },
+      {
+        "k": "warn",
+        "l": "'What if' ardından soru sırası DEĞİL, düz özne + fiil sırası gelir!",
+        "bad": "What if does the train arrive late?",
+        "good": "What if the train arrives late?",
+        "en": "What if I told you we can cut our monthly cloud bill in half without losing speed?",
+        "tr": "Hız kaybetmeden aylık bulut faturamızı yarıya indirebileceğimizi söylesem ne dersin?",
+        "n": "Gerçekçi öneri için geniş zaman ('What if we leave now?'), hayali senaryo için geçmiş zaman ('What if we lived by the sea?') kullanılır."
+      }
+    ]
+  },
+  "GK-084": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Meraklı ve şaşkın bir 'Nasıl oluyor da / Hayırdır niye?' sorusu sorarken",
+        "en": "A: I decided to sell my car last week. / B: Wait, how come? You just bought new winter tires in November!",
+        "tr": "A: Geçen hafta arabamı satmaya karar verdim. / B: Dur, hayırdır niye? Kasımda yeni kış lastikleri almıştın!"
+      },
+      {
+        "k": "dial",
+        "l": "Gözlemlediği bir tuhaflığı samimice sorarken",
+        "en": "A: How come the bakery is already dark at four o'clock? / B: They sold out of every single loaf before three today!",
+        "tr": "A: Nasıl oluyor da fırının ışıkları saat dörtte sönmüş bile? / B: Bugün üçten önce tek bir ekmek bile kalmadan hepsini satmışlar!"
+      },
+      {
+        "k": "ex",
+        "en": "How come nobody told me the studio moved to the fourth floor?",
+        "tr": "Stüdyonun dördüncü kata taşındığını nasıl oluyor da bana kimse söylemedi?"
+      },
+      {
+        "k": "q",
+        "en": "How come you speak French with such a natural Lyon accent when you grew up in Ankara?",
+        "tr": "Ankara'da büyüdüğün halde nasıl oluyor da bu kadar doğal bir Lyon aksanıyla Fransızca konuşuyorsun?"
+      },
+      {
+        "k": "warn",
+        "l": "EN ÖNEMLİ GRAMER KURALI: 'Why' soru sırası ister ('Why did you...?'), 'How come' DÜZ cümle ister ('How come you...?')!",
+        "bad": "How come did you skip breakfast?",
+        "good": "How come you skipped breakfast?",
+        "en": "How come this tiny island café serves better espresso than half of Rome?",
+        "tr": "Bu küçücük ada kafesi nasıl oluyor da Roma'nın yarısından daha iyi espresso yapıyor?",
+        "n": "Konuşma İngilizcesinde 'Why?' bazen sorgulayıcı tınlayabilir; 'How come...?' çok daha samimi, meraklı ve doğaldır — ve asla 'do/does/did' devriği almaz."
+      }
+    ]
+  },
+  "GK-085": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Kesin söz ve kararlılık verirken",
+        "en": "A: Are you sure you can make it to my art opening even if it rains? / B: I'll be in the front row no matter what.",
+        "tr": "A: Yağmur yağsa bile sergi açılışıma gelebileceğinden emin misin? / B: Ne olursa olsun en ön sırada olacağım."
+      },
+      {
+        "k": "sense",
+        "l": "'no matter what + cümle' ('her ne olursa olsun')",
+        "en": "No matter what critics write, that indie movie still feels magical to me.",
+        "tr": "Eleştirmenler ne yazarsa yazsın o bağımsız film bana hâlâ büyülü geliyor."
+      },
+      {
+        "k": "ex",
+        "en": "No matter what time my flight lands, my dad still insists on picking me up at the airport.",
+        "tr": "Uçağım saat kaçta inerse insin babam beni havaalanından almaya gelmekte ısrar eder."
+      },
+      {
+        "k": "q",
+        "en": "Is there a family tradition you're determined to keep alive no matter what?",
+        "tr": "Ne olursa olsun yaşatmaya kararlı olduğun bir aile geleneği var mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Aynı kalıp 'who / where / when / how' ile de çoğalır ('no matter how hard it gets')",
+        "bad": "No matter what will happen, stay calm.",
+        "good": "No matter what happens, stay calm.",
+        "en": "We promised to stick to our fifteen-minute daily study habit no matter what.",
+        "tr": "Ne olursa olsun günde on beş dakikalık çalışma alışkanlığımıza sadık kalmaya söz verdik.",
+        "n": "'no matter what' içinde gelecek anlamı olsa bile 'will' kullanılmaz — geniş zaman ('happens') kullanılır!"
+      }
+    ]
+  },
+  "GK-086": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Tek ve net bir şart koşarken ('Yeter ki ... olsun')",
+        "en": "A: Can I borrow your mirrorless camera for my niece's recital? / B: Of course — as long as you keep the lens cap on inside your bag.",
+        "tr": "A: Yeğenimin resitali için aynasız kameranı ödünç alabilir miyim? / B: Tabii ki — yeter ki çantandayken lens kapağını takılı tut."
+      },
+      {
+        "k": "ex",
+        "en": "I don't care where we eat tonight as long as there's a quiet outdoor table.",
+        "tr": "Sessiz bir dış mekân masası olduğu sürece bu akşam nerede yediğimiz hiç fark etmez."
+      },
+      {
+        "k": "sense",
+        "l": "Olumlu kabulleniş ('yeter ki mutlu ol / sağlıklı ol')",
+        "en": "As long as everyone arrives home safely before the storm hits, the delayed luggage can wait.",
+        "tr": "Fırtına vurmadan herkes eve sağ salim ulaştığı sürece geciken bavul bekleyebilir."
+      },
+      {
+        "k": "q",
+        "en": "Can we stay in the studio past eight as long as we lock the main corridor door?",
+        "tr": "Ana koridor kapısını kilitlediğimiz sürece sekizden sonra stüdyoda kalabilir miyiz?"
+      },
+      {
+        "k": "warn",
+        "l": "Şart cümleciğinde gelecek zaman için 'will' DEĞİL, geniş zaman kullanılır!",
+        "bad": "As long as you will practice daily, you'll improve.",
+        "good": "As long as you practice daily, you'll improve.",
+        "en": "Small imperfections don't bother me as long as the tool feels fast and reliable.",
+        "tr": "Araç hızlı ve güvenilir hissettirdiği sürece küçük kusurlar beni hiç rahatsız etmez.",
+        "n": "'provided that' resmiyetinin yerine konuşmada 'as long as' (veya 'so long as') son derece akıcıdır."
+      }
+    ]
+  },
+  "GK-087": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Hızlı haberleşme sözü verirken",
+        "en": "A: Let me know if the embassy emails your visa approval today! / B: Promise — I'll call you as soon as I see it pop up.",
+        "tr": "A: Büyükelçilik vize onayını bugün e-postayla atarsa mutlaka haber ver! / B: Söz — ekranda görür görmez seni arayacağım."
+      },
+      {
+        "k": "ex",
+        "en": "As soon as the autumn breeze kicks in, every street corner smells of roasted chestnuts.",
+        "tr": "Sonbahar esintisi başlar başlamaz her köşe başı közlenmiş kestane kokar."
+      },
+      {
+        "k": "sense",
+        "l": "Geçmiş zamanda ardışık iki ani olay",
+        "en": "As soon as she closed her laptop, the cat jumped directly onto the warm keyboard.",
+        "tr": "Dizüstü bilgisayarını kapatır kapatmaz kedi doğrudan sıcak klavyenin üstüne atladı."
+      },
+      {
+        "k": "q",
+        "en": "Could you forward the signed PDF as soon as the director finishes reviewing it?",
+        "tr": "Direktör incelemeyi bitirir bitirmez imzalı PDF'i iletebilir misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Zaman bağlacı kuralı: 'as soon as' ardından gelecek zaman için ASLA 'will' gelmez!",
+        "bad": "I'll text you as soon as I will land.",
+        "good": "I'll text you as soon as I land.",
+        "en": "We'll head straight to the beach as soon as we drop our bags at the guesthouse.",
+        "tr": "Çantalarımızı pansiyona bırakır bırakmaz doğruca plaja ineceğiz.",
+        "n": "İş yazışmalarındaki 'ASAP' kısaltması 'As Soon As Possible' (Mümkün olan en kısa sürede) ifadesinden gelir."
+      }
+    ]
+  },
+  "GK-088": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Bir noktaya varıldığında bir şeyin çoktan bitmiş olacağını anlatırken",
+        "en": "A: Should we rush over to catch the farmers' market at two? / B: By the time we get across the bridge, most stalls will have packed up.",
+        "tr": "A: Saat ikide semt pazarına yetişmek için koşalım mı? / B: Biz köprüyü geçene kadar tezgâhların çoğu çoktan toplanmış olur."
+      },
+      {
+        "k": "sense",
+        "l": "Geçmişte ('by the time + V2, had + V3')",
+        "en": "By the time I reached the kitchen with a towel, my toddler had already painted the chair with yogurt.",
+        "tr": "Havluyla mutfağa varana kadar ufaklık sandalyeyi çoktan yoğurtla boyamıştı."
+      },
+      {
+        "k": "sense",
+        "l": "Gelecekte ('by the time + V1, will have + V3')",
+        "en": "By the time December arrives, we will have reviewed every single card in this deck twice.",
+        "tr": "Aralık geldiğinde bu destedeki her bir kartı iki kez gözden geçirmiş olacağız."
+      },
+      {
+        "k": "q",
+        "en": "Will the homemade bread have cooled down enough to slice by the time our guests arrive?",
+        "tr": "Misafirlerimiz gelene kadar ev yapımı ekmek dilimlenecek kadar soğumuş olur mu?"
+      },
+      {
+        "k": "warn",
+        "l": "'by the time' içinde 'will' kullanılmaz — ana cümlede 'had + V3' veya 'will have + V3' parlar!",
+        "bad": "By the time we will arrive, the movie starts.",
+        "good": "By the time we arrive, the movie will have started.",
+        "en": "By the time the repair van showed up, the neighbor had already jump-started our battery.",
+        "tr": "Tamir aracı gelene kadar komşumuz akümüze takviye yapmıştı bile.",
+        "n": "Öncelik-sonralık hissini en şık veren bağlaçtır: '... olana kadar öbür iş çoktan bitmişti / bitmiş olacak'."
+      }
+    ]
+  },
+  "GK-089": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Pişmanlık ('should have') ve geçmiş ihtimal ('might have') bir arada",
+        "en": "A: I can't find my reading glasses anywhere in the café! / B: You might have left them on the ferry — I should have reminded you to check the seat.",
+        "tr": "A: Kafede okuma gözlüğümü hiçbir yerde bulamıyorum! / B: Vapurda bırakmış olabilirsin — koltuğu kontrol etmeni hatırlatmalıydım."
+      },
+      {
+        "k": "sense",
+        "l": "'should have + V3' — yapmalıydım / yapmalıydın ama yapılmadı (pişmanlık)",
+        "en": "We should have booked the sleeper train last month when cabins were half the price.",
+        "tr": "Kabinler yarı fiyatınayken geçen ay yataklı treni ayırtmalıydık."
+      },
+      {
+        "k": "sense",
+        "l": "'could have + V3' — yapabilirdim ama yapmadım / az kalsın oluyordu",
+        "en": "Slow down near that school zone — you could have hit a cyclist!",
+        "tr": "O okul bölgesinin yanında yavaşla — az kalsın bir bisikletliye çarpabilirdin!"
+      },
+      {
+        "k": "sense",
+        "l": "'might have + V3' — geçmiş hakkında tahmin (yapmış olabilir)",
+        "en": "She hasn't answered her phone since noon; she might have fallen asleep after her night shift.",
+        "tr": "Öğlenden beri telefonunu açmadı; gece nöbetinden sonra uyuyakalmış olabilir."
+      },
+      {
+        "k": "q",
+        "en": "Wait, could we have taken the wrong exit right after the toll plaza?",
+        "tr": "Dur, gişelerden hemen sonra yanlış çıkışa girmiş olabilir miyiz?"
+      },
+      {
+        "k": "warn",
+        "l": "Üçü de HER ZAMAN 'have + V3' alır — hızlı konuşmada 'have' zayıflayıp 'of' gibi duyulsa da ASLA 'should of' yazılmaz!",
+        "bad": "I should of packed a warmer jacket.",
+        "good": "I should have packed a warmer jacket.",
+        "en": "They might have already sold out, so we should have ordered earlier when we could have picked any seat.",
+        "tr": "Çoktan tükenmiş olabilirler, istediğimiz koltuğu seçebilecekken daha erken sipariş vermeliydik.",
+        "n": "Geçmiş zaman pişmanlık ve tahminlerinin altın üçlüsü: should have (keşke yapsaydın), could have (imkân vardı/az kalsın), might have (belki olmuştur)."
+      }
+    ]
+  },
+  "GK-090": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Kibar bir rica veya izin isterken",
+        "en": "A: Hi Maya, I was wondering if we could push Thursday's call back by thirty minutes. / B: Of course! Three-thirty actually works even better for me.",
+        "tr": "A: Selam Maya, acaba perşembe günkü görüşmeyi otuz dakika ileri alabilir miyiz diye merak ediyordum. / B: Elbette! Üç buçuk aslında bana daha bile iyi uyuyor."
+      },
+      {
+        "k": "ex",
+        "en": "I was wondering if you happen to recommend a trustworthy watchmaker in Kadikoy.",
+        "tr": "Acaba Kadıköy'de güvenilir bir saat ustası önerebilir misiniz diye merak ediyordum."
+      },
+      {
+        "k": "sense",
+        "l": "İş e-postasında en kibar talep girişi",
+        "en": "I was wondering if you might have a moment next week to look over my scholarship essay.",
+        "tr": "Acaba gelecek hafta burs makaleme göz atmak için bir vaktiniz olur mu diye soracaktım."
+      },
+      {
+        "k": "q",
+        "en": "I was wondering if you'd like to join us for dinner on Friday — are you free?",
+        "tr": "Acaba cuma akşamı yemeğe bize katılmak ister misin diye merak ediyordum — müsait misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Buradaki 'was' geçmiş zaman değil, NEZAKET yumuşatmasıdır — devamı düz cümle sırasıyla gider!",
+        "bad": "I was wondering if could you send the invoice.",
+        "good": "I was wondering if you could send the invoice.",
+        "en": "I was wondering if the café still serves fresh orange juice after noon.",
+        "tr": "Kafenin öğleden sonra hâlâ taze portakal suyu verip vermediğini merak ediyordum.",
+        "n": "'if'ten sonra soru devriği yapılmaz ('if you could...', 'if there is...'); en nazik İngilizce ricadır."
+      }
+    ]
+  }
+}

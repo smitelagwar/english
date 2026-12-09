@@ -1,0 +1,1057 @@
+{
+  "GK-001": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Plan iptalini anlayışla karşılarken",
+        "en": "A: I have to skip brunch because my sister's flight lands at noon. / B: Fair enough — family comes first, we'll catch up next week.",
+        "tr": "A: Kız kardeşimin uçağı öğlen indiği için kahvaltıyı pas geçmem gerekiyor. / B: Haklısın, aile önce gelir, gelecek hafta görüşürüz."
+      },
+      {
+        "k": "dial",
+        "l": "Tartışmada karşı tarafın mantığını kabul ederken",
+        "en": "A: I don't want to buy the cheaper printer if the ink costs twice as much. / B: Fair enough, I hadn't factored in the cartridge prices.",
+        "tr": "A: Mürekkebi iki katına geliyorsa ucuz yazıcıyı almak istemiyorum. / B: Mantıklı, kartuş fiyatlarını hesaba katmamıştım."
+      },
+      {
+        "k": "ex",
+        "en": "She said she'd rather wait for the paperback edition, which seemed fair enough to me.",
+        "tr": "Karton kapaklı baskıyı beklemeyi tercih ettiğini söyledi, bu bana gayet makul geldi."
+      },
+      {
+        "k": "q",
+        "en": "If I handle the groceries and you cook dinner, does that sound fair enough to you?",
+        "tr": "Market alışverişini ben halletsem, yemeği sen pişirsen sana yeterince adil geliyor mu?"
+      },
+      {
+        "k": "warn",
+        "l": "Ton uyarısı: 'You are right'tan daha rahat; soğuk söylenirse 'tamam neyse' havası verebilir",
+        "bad": "Fair enoughly, let's postpone it.",
+        "good": "Fair enough, let's postpone it.",
+        "en": "He didn't want to share his raw draft before editing it — fair enough, nobody likes showing half-finished work.",
+        "tr": "Düzenlemeden ham taslağını paylaşmak istemedi — haklı, kimse yarım kalmış işini göstermeyi sevmez.",
+        "n": "İki kelimelik sabit kalıptır, sonuna ek almaz; sıcak bir ses tonuyla söylendiğinde karşı tarafın gerekçesine saygı duyduğunu gösterir."
+      }
+    ]
+  },
+  "GK-002": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Açıklamayı dinleyip onaylarken",
+        "en": "A: We switched to a smaller font on mobile so the whole table fits without scrolling. / B: Makes sense — that was way easier to read.",
+        "tr": "A: Tablonun tamamı kaydırmadan sığsın diye mobilde biraz daha küçük yazı tipine geçtik. / B: Mantıklı — okuması çok daha kolay olmuş."
+      },
+      {
+        "k": "dial",
+        "l": "Bir gizem çözülünce",
+        "en": "A: The café was closed because the whole street had a scheduled power outage. / B: Oh, that makes sense now!",
+        "tr": "A: Kafe kapalıydı çünkü bütün sokakta planlı elektrik kesintisi varmış. / B: Ha, şimdi mantıklı geldi!"
+      },
+      {
+        "k": "sense",
+        "l": "Olumsuz kullanım ('doesn't make sense' = mantıksız / saçma)",
+        "en": "Honestly, paying for an airport taxi when the express train takes twenty minutes doesn't make sense.",
+        "tr": "Açıkçası ekspres tren yirmi dakika sürerken havaalanı taksisine para ödemek hiç mantıklı değil."
+      },
+      {
+        "k": "q",
+        "en": "Does that step-by-step explanation make sense, or should I sketch it on the whiteboard?",
+        "tr": "Bu adım adım açıklama aklına yattı mı yoksa tahtaya çizeyim mi?"
+      },
+      {
+        "k": "warn",
+        "l": "Türkçedeki 'mantıklı' için 'It is logical' yerine doğal İngilizcede daima 'That makes sense' denir!",
+        "bad": "Your plan is very logical to me.",
+        "good": "Your plan makes total sense to me.",
+        "en": "It makes sense to pack a light sweater even in July because the ferry breeze gets chilly.",
+        "tr": "Vapur rüzgârı serin olduğu için temmuzda bile ince bir kazak almak gayet mantıklı.",
+        "n": "Kısa yanıtta özne düşürülüp tek başına 'Makes sense.' denebilir; soru içinde ise 'Does that make sense?' (Anlaşıldı mı?) çok kibar bir teyittir."
+      }
+    ]
+  },
+  "GK-003": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "İnanılmaz bir habere şaşırırken",
+        "en": "A: Guess what — our indie short film just got selected for the Rotterdam festival! / B: No way! I'm literally jumping out of my chair right now!",
+        "tr": "A: Tahmin et ne oldu — bağımsız kısa filmimiz Rotterdam festivaline seçildi! / B: Yok artık! Şu an resmen sandalyemden zıplıyorum!"
+      },
+      {
+        "k": "dial",
+        "l": "Kesin ret veya imkânsızlık bildirirken",
+        "en": "A: Want to climb that icy ridge without proper crampons? / B: No way — I like my ankles unbroken, thanks.",
+        "tr": "A: Kramponsuz şu buzlu sırta tırmanalım mı? / B: İmkânı yok — bileklerimin sağlam kalmasını tercih ederim, sağ ol."
+      },
+      {
+        "k": "sense",
+        "l": "'There is no way...' (imkânı yok / kesinlikle olamaz)",
+        "en": "There is no way we can finish painting three rooms before sunset with only one roller.",
+        "tr": "Tek bir ruloyla gün batmadan üç odayı boyamayı bitirmemizin imkânı yok."
+      },
+      {
+        "k": "q",
+        "en": "No way — did you seriously bake this sourdough loaf in a regular home oven?",
+        "tr": "Hadi canım — bu ekşi mayalı ekmeği ciddi ciddi normal ev fırınında mı pişirdin?"
+      },
+      {
+        "k": "warn",
+        "l": "Tonlama anlamı ikiye ayırır: heyecanlı yükseliş = 'Yok artık!', düz düşüş = 'Asla olmaz!'",
+        "bad": "There is no way to we catch that flight.",
+        "good": "There is no way we'll catch that flight.",
+        "en": "No way am I driving downtown during the Friday evening downpour.",
+        "tr": "Cuma akşamı sağanağında şehir merkezine araba sürmem mümkün değil.",
+        "n": "Günlük konuşma ve dizilerin en sık duyulan tepkisidir; resmi sunumlarda 'That's unlikely' gibi ifadeler tercih edilir."
+      }
+    ]
+  },
+  "GK-004": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Söyleyeceğinden vazgeçerken veya kendi bulunca",
+        "en": "A: Hey, did you see my blue notebook? Oh, never mind — it was under my laptop! / B: Classic you.",
+        "tr": "A: Hey, mavi defterimi gördün mü? Ah boş ver — bilgisayarımın altındaymış! / B: Klasik sen."
+      },
+      {
+        "k": "dial",
+        "l": "Anlatmaya değmeyecek bir şeyi geçiştirirken",
+        "en": "A: Wait, what did you just mumble about Tuesday's client? / B: Never mind, it's not worth getting worked up over.",
+        "tr": "A: Dur, salı günkü müşteri hakkında az önce ne mırıldandın? / B: Boş ver, üstüne gerilmeye değmez."
+      },
+      {
+        "k": "sense",
+        "l": "'... şöyle dursun' vurgusu (resmi/yazılı kullanım)",
+        "en": "I can barely whistle a tune, never mind sing in front of two hundred people.",
+        "tr": "İki yüz kişinin önünde şarkı söylemek şöyle dursun, bir melodiyi ıslıkla bile zor çalarım."
+      },
+      {
+        "k": "q",
+        "en": "Wait, why did you suddenly say never mind right as I started listening?",
+        "tr": "Dur, tam ben dinlemeye başladığımda neden aniden boş ver dedin?"
+      },
+      {
+        "k": "warn",
+        "l": "'Thank you' cevabı olarak 'Never mind' DENMEZ — onun için 'No worries / You're welcome' kullanılır!",
+        "bad": "A: Thanks for helping! / B: Never mind.",
+        "good": "A: Thanks for helping! / B: No worries at all!",
+        "en": "Sorry I missed your text — never mind, we'll just meet straight at the ferry pier.",
+        "tr": "Mesajını kaçırdığım için kusura bakma — önemli değil, doğrudan vapur iskelesinde buluşuruz.",
+        "n": "Çok sık yapılan bir hata: 'Never mind' özür cevabı veya kendi sözünden vazgeçmek içindir, teşekkür karşılığı değildir."
+      }
+    ]
+  },
+  "GK-005": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Küçük bir aksilikte karşı tarafı rahatlatırken",
+        "en": "A: I'm so sorry I forgot to bring your book back today! / B: Honestly, no big deal — I've already read it twice.",
+        "tr": "A: Bugün kitabını geri getirmeyi unuttuğum için çok üzgünüm! / B: Gerçekten hiç sorun değil — zaten iki kez okudum."
+      },
+      {
+        "k": "dial",
+        "l": "Büyük bir başarıyı mütevazıca küçümserken",
+        "en": "A: You fixed the entire database outage in ten minutes? / B: No big deal, I just spotted a missing semicolon in the config.",
+        "tr": "A: Tüm veritabanı kesintisini on dakikada mı çözdün? / B: Abartılacak bir şey değil, sadece ayar dosyasında eksik bir noktalı virgül gördüm."
+      },
+      {
+        "k": "ex",
+        "en": "Missing one gym session is no big deal as long as you show up again tomorrow.",
+        "tr": "Yarın tekrar gittiğin sürece tek bir spor gününü kaçırmak hiç büyük mesele değil."
+      },
+      {
+        "k": "q",
+        "en": "Are you sure it's no big deal if I drop by thirty minutes later than planned?",
+        "tr": "Planlanandan otuz dakika geç uğramamın gerçekten sorun olmadığından emin misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Zıddı 'a big deal' (büyük olay / çok önemli) kalıbıdır; 'no a big deal' denmez",
+        "bad": "Relax, it is no a big deal.",
+        "good": "Relax, it's no big deal.",
+        "en": "Getting promoted to lead architect is a huge deal, even if she insists it's no big deal.",
+        "tr": "Baş mimarlığa terfi etmek çok büyük bir olay, kendisi abartılacak bir şey değil dese de.",
+        "n": "'no' zaten tanımlık işlevi gördüğü için ardından 'a' gelmez ('no big deal' / 'not a big deal')."
+      }
+    ]
+  },
+  "GK-006": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Uzun bir macerayı özetlerken",
+        "en": "A: Wait, how did you end up in Rome when your ticket was to Milan? / B: Long story short, fog closed the runway and they rerouted the whole plane.",
+        "tr": "A: Dur, biletin Milano'yayken Roma'ya nasıl düştün? / B: Uzun lafın kısası, sis pisti kapatınca tüm uçağı başka yere yönlendirdiler."
+      },
+      {
+        "k": "ex",
+        "en": "Long story short, we negotiated a lower rent and got the balcony repainted for free.",
+        "tr": "Uzun lafın kısası, daha düşük kirada anlaştık ve balkonu da ücretsiz boyattık."
+      },
+      {
+        "k": "sense",
+        "l": "Tam biçimi: 'To make a long story short'",
+        "en": "To make a long story short, the bakery ran out of flour so I ended up baking banana bread instead.",
+        "tr": "Uzun lafı kısa keseyim, fırında un kalmayınca ben de onun yerine muzlu kek pişirdim."
+      },
+      {
+        "k": "q",
+        "en": "Can you give me the long story short version before the meeting starts in two minutes?",
+        "tr": "Toplantı iki dakika sonra başlamadan bana uzun lafın kısası halini anlatabilir misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Cümle başında hemen virgülden önce kullanılır — dinleyicinin dikkatini canlı tutar",
+        "bad": "Shortly long story, we moved to Berlin.",
+        "good": "Long story short, we moved to Berlin.",
+        "en": "Long story short, the missing package was sitting at our neighbor's door the whole week.",
+        "tr": "Sözün özü, kayıp kargo bütün hafta komşumuzun kapısında duruyormuş.",
+        "n": "Britanya İngilizcesinde 'To cut a long story short', Amerikan İngilizcesinde ise kısaca 'Long story short,' çok yaygındır."
+      }
+    ]
+  },
+  "GK-007": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Kibar ama dürüst bir görüş paylaşırken",
+        "en": "A: Did you like the new rooftop café? / B: To be honest, the view was gorgeous, though the coffee felt overpriced.",
+        "tr": "A: Yeni teras kafeyi beğendin mi? / B: Dürüst olmak gerekirse manzara şahaneydi ama kahveler gereksiz pahalı geldi."
+      },
+      {
+        "k": "dial",
+        "l": "Kararsızlığını itiraf ederken",
+        "en": "A: Are you ready for tomorrow's exam? / B: To be honest with you, I still mix up half the irregular verbs.",
+        "tr": "A: Yarınki sınava hazır mısın? / B: Sana karşı dürüst olayım, düzensiz fiillerin yarısını hâlâ karıştırıyorum."
+      },
+      {
+        "k": "ex",
+        "en": "I wasn't thrilled about working remotely at first, to be honest, yet now I love the quiet.",
+        "tr": "Açıkçası başta uzaktan çalışma fikrine bayılmamıştım ama şimdi bu sessizliği çok seviyorum."
+      },
+      {
+        "k": "q",
+        "en": "To be honest, wouldn't you rather spend Sunday reading by the sea than cleaning the garage?",
+        "tr": "Dürüst olalım, pazarı garaj temizlemek yerine deniz kenarında kitap okuyarak geçirmeyi tercih etmez miydin?"
+      },
+      {
+        "k": "warn",
+        "l": "Mesajlarda sıkça 'tbh' diye kısaltılır; 'with you' eklenecekse 'to you' değil 'with you' olur",
+        "bad": "To be honest to you, I forgot the date.",
+        "good": "To be honest with you, I forgot the date.",
+        "en": "To be honest, I'd never tried Turkish coffee with mastic until last summer.",
+        "tr": "Dürüst olmak gerekirse geçen yaza kadar damla sakızlı Türk kahvesini hiç denememiştim.",
+        "n": "Eleştiri veya itirafı yumuşatmak için cümlenin hem başında hem sonunda çok doğal durur."
+      }
+    ]
+  },
+  "GK-008": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Sohbette konu değiştirirken veya ek bilgi hatırlayınca",
+        "en": "A: Sounds great, see you at seven! / B: Oh, by the way, bring a light jacket — we're sitting out in the courtyard.",
+        "tr": "A: Harika, yedide görüşürüz! / B: Ha bu arada, ince bir ceket getir — avluda oturacağız."
+      },
+      {
+        "k": "ex",
+        "en": "Thanks for sending the invoice — by the way, your new studio logo looks super sharp.",
+        "tr": "Faturayı gönderdiğin için sağ ol — bu arada yeni stüdyo logon çok şık olmuş."
+      },
+      {
+        "k": "sense",
+        "l": "Cümle sonunda hafif hatırlatma olarak",
+        "en": "I left the spare metro card on the hallway table, by the way.",
+        "tr": "Yedek metro kartını antredeki masaya bıraktım bu arada."
+      },
+      {
+        "k": "q",
+        "en": "By the way, did you ever hear back from that architecture firm in Amsterdam?",
+        "tr": "Bu arada, Amsterdam'daki o mimarlık firmasından hiç dönüş aldın mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Mesajlaşmada 'btw' diye kısaltılır; 'on the way' (yolda) ile karıştırma!",
+        "bad": "On the way, did you call your mom?",
+        "good": "By the way, did you call your mom?",
+        "en": "By the way, the express tram stops running after midnight on Sundays.",
+        "tr": "Aklıma gelmişken, pazar günleri ekspres tramvay gece yarısından sonra çalışmıyor.",
+        "n": "'on the way' fiziksel olarak yolda olmak, 'by the way' ise sohbet içinde konuya parantez açıp yeni bir şey hatırlatmaktır."
+      }
+    ]
+  },
+  "GK-009": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Az önce açılan bir konuya doğrudan bağlarken",
+        "en": "A: I'm craving real wood-fired pizza tonight. / B: Speaking of which, did you know that Neapolitan spot on our corner reopened?",
+        "tr": "A: Bu akşam canım gerçek odun ateşinde pizza çekiyor. / B: Hazır lafı açılmışken, köşemizdeki Napoliten mekânın yeniden açıldığını biliyor muydun?"
+      },
+      {
+        "k": "dial",
+        "l": "İş toplantısında ilgili konuya geçerken",
+        "en": "A: We really need to test the app on older phones too. / B: Speaking of which, I just borrowed three older Android devices from QA.",
+        "tr": "A: Uygulamayı eski telefonlarda da test etmemiz gerekiyor. / B: Yeri gelmişken, kalite ekibinden az önce üç eski Android cihaz ödünç aldım."
+      },
+      {
+        "k": "ex",
+        "en": "She mentioned her trip to Athens — speaking of which, I still need to return her travel guidebook.",
+        "tr": "Atina gezisinden söz etti — hazır lafı açılmışken, gezi rehberini hâlâ geri vermem gerekiyor."
+      },
+      {
+        "k": "q",
+        "en": "Speaking of which, have you already booked your train tickets for the holiday weekend?",
+        "tr": "Hazır lafı açılmışken, bayram tatili hafta sonu için tren biletlerini şimdiden aldın mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Önceki konuyu anmadan sıfırdan 'Speaking of which' denmez — alakasız geçişte 'By the way' kullanılır!",
+        "bad": "Speaking of that which, let's check the budget.",
+        "good": "Speaking of which, let's check the budget.",
+        "en": "Everyone loves fresh figs — speaking of which, the farmer's market has them for half price today.",
+        "tr": "Herkes taze incire bayılır — yeri gelmişken, semt pazarında bugün yarı fiyatına satılıyor.",
+        "n": "Eğer spesifik bir kelimeyi tekrar edeceksen 'Speaking of coffee,...' (Kahve demişken...), genel olarak az önceki konuya bağlanacaksan 'Speaking of which,...' kullanılır."
+      }
+    ]
+  },
+  "GK-010": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Şaşırtıcı bir gerçeği paylaşırken",
+        "en": "A: You actually finished assembling that huge wardrobe by yourself? / B: Believe it or not, I only had two leftover wooden dowels!",
+        "tr": "A: O kocaman gardırobu gerçekten tek başına mı kurdun? / B: İnan ya da inanma, sadece iki tane ahşap dübel arttı!"
+      },
+      {
+        "k": "ex",
+        "en": "Believe it or not, that quiet stone café used to be a bustling boat repair yard.",
+        "tr": "İnanamayacaksın ama o sessiz taş kafe eskiden hareketli bir tekne tamirhanesiymiş."
+      },
+      {
+        "k": "sense",
+        "l": "Cümle sonunda şaşırtıcı vurgu olarak",
+        "en": "He grew up on a coastal island and still doesn't know how to swim, believe it or not.",
+        "tr": "İnanır mısın, sahil adasında büyümüş ama hâlâ yüzme bilmiyor."
+      },
+      {
+        "k": "q",
+        "en": "Believe it or not, did you know that octopuses actually have three separate hearts?",
+        "tr": "İnanır mısın, ahtapotların aslında üç ayrı kalbi olduğunu biliyor muydun?"
+      },
+      {
+        "k": "warn",
+        "l": "Sabit kalıptır — 'Believe it or no' denmez, her zaman 'or not' ile biter",
+        "bad": "Believe or not, it snowed in May.",
+        "good": "Believe it or not, it snowed in May.",
+        "en": "Believe it or not, our tiny podcast reached listeners in forty countries this month.",
+        "tr": "İnan ya da inanma, minik podcastimiz bu ay kırk ülkede dinleyicilere ulaştı.",
+        "n": "'it' zamiri asla atılmaz; 'Believe it or not,' kalıbı dinleyicide anında merak uyandırır."
+      }
+    ]
+  },
+  "GK-011": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Kesin evet/hayır demeden koşula bağlarken",
+        "en": "A: How long does it take to drive from Istanbul to Izmir? / B: It depends on bridge traffic, though usually around four and a half hours.",
+        "tr": "A: İstanbul'dan İzmir'e arabayla gitmek ne kadar sürüyor? / B: Köprü trafiğine göre değişir ama genelde dört buçuk saat civarı."
+      },
+      {
+        "k": "dial",
+        "l": "Kısa ve doğal günlük yanıt olarak",
+        "en": "A: Do you like working from coffee shops? / B: It depends — great for brainstorming, terrible for quiet writing.",
+        "tr": "A: Kafelerde çalışmayı seviyor musun? / B: Duruma göre değişir — beyin fırtınası için harika, sessiz yazım için berbat."
+      },
+      {
+        "k": "ex",
+        "en": "Whether we rent bikes or take the ferry entirely depends on how windy it gets.",
+        "tr": "Bisiklet mi kiralayacağımız yoksa vapura mı bineceğimiz tamamen havanın ne kadar rüzgârlı olacağına bağlı."
+      },
+      {
+        "k": "q",
+        "en": "Does the ticket refund depend on how far in advance you cancel?",
+        "tr": "Bilet iadesi ne kadar önceden iptal ettiğine mi bağlı?"
+      },
+      {
+        "k": "warn",
+        "l": "EN SIK TÜRKÇE TUZAĞI: 'It is depend' DENMEZ ve edatı her zaman 'on'dur ('of/to' değil)!",
+        "bad": "It is depend of the weather.",
+        "good": "It depends on the weather.",
+        "en": "Honestly, it depends on who else is coming along on Saturday.",
+        "tr": "Açıkçası cumartesi başka kimlerin geldiğine bağlı.",
+        "n": "'depend' bir fiildir, sıfat değildir — önüne 'is' gelmez ve nesne eklenince mutlaka 'on' alır ('It depends on...')."
+      }
+    ]
+  },
+  "GK-012": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Seçimi nezaketle karşı tarafa bırakırken",
+        "en": "A: Should we watch the indie comedy or the sci-fi documentary? / B: Totally up to you — both are on my watchlist anyway.",
+        "tr": "A: Bağımsız komediyi mi izleyelim yoksa bilimkurgu belgeselini mi? / B: Tamamen sana kalmış — ikisi de zaten izleme listemde."
+      },
+      {
+        "k": "dial",
+        "l": "Karar sorumluluğunu vurgularken",
+        "en": "A: Should I accept the Berlin role or stay here another year? / B: I can share my thoughts, yet ultimately it's up to you.",
+        "tr": "A: Berlin'deki pozisyonu kabul mü edeyim yoksa burada bir yıl daha mı kalayım? / B: Fikrimi paylaşabilirim ama sonuçta karar sana kalmış."
+      },
+      {
+        "k": "ex",
+        "en": "Whether you pay monthly or annually is completely up to you.",
+        "tr": "Aylık mı yoksa yıllık mı ödeyeceğin tamamen sana kalmış."
+      },
+      {
+        "k": "q",
+        "en": "Isn't it really up to the lead designer to pick the final color palette?",
+        "tr": "Son renk paletini seçmek aslında baş tasarımcıya bağlı değil mi?"
+      },
+      {
+        "k": "warn",
+        "l": "Türkçedeki 'sana bağlı' için 'It depends on you' yerine çoğu zaman 'It's up to you' çok daha doğaldır!",
+        "bad": "Pizza or pasta? It's up on you.",
+        "good": "Pizza or pasta? It's up to you.",
+        "en": "We can walk along the pier or grab tea first — entirely up to you.",
+        "tr": "İskele boyunca yürüyebiliriz ya da önce çay içebiliriz — tamamen sen bilirsin.",
+        "n": "Kişinin özgür tercihini bırakırken 'up to you' sıcak ve samimidir; 'Suit yourself' ise hafif soğuk/sitemlidir."
+      }
+    ]
+  },
+  "GK-013": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Tavsiyeyi dinlemeyen birine hafif sitemle",
+        "en": "A: I don't need an umbrella, those clouds will pass. / B: Suit yourself — just don't complain when you're soaked!",
+        "tr": "A: Şemsiyeye ihtiyacım yok, o bulutlar geçer. / B: Keyfin bilir — sırılsıklam olunca şikâyet etme yeter!"
+      },
+      {
+        "k": "dial",
+        "l": "İsteksizce kabullenirken",
+        "en": "A: Actually, I'd rather skip the concert and stay home. / B: Suit yourself, I'll offer the extra ticket to Deniz.",
+        "tr": "A: Aslında konseri pas geçip evde kalmayı tercih ederim. / B: Sen bilirsin, fazladan bileti Deniz'e teklif ederim."
+      },
+      {
+        "k": "ex",
+        "en": "I warned him twice that the spicy sauce wasn't a joke, then finally shrugged and said, 'Suit yourself.'",
+        "tr": "Acı sosun şaka olmadığını iki kez uyardım, sonra sonunda omuz silkip 'Keyfin bilir' dedim."
+      },
+      {
+        "k": "q",
+        "en": "Wait, why did you say 'suit yourself' like you're annoyed with my choice?",
+        "tr": "Dur, seçimime sinirlenmiş gibi neden 'keyfin bilir' dedin?"
+      },
+      {
+        "k": "warn",
+        "l": "TON TUZAĞI: Kibar 'Up to you' ile soğuk/sitemli 'Suit yourself'i asla karıştırma!",
+        "bad": "What tea would you like, guest? Suit yourself.",
+        "good": "What tea would you like? Totally up to you.",
+        "en": "If you really want to carry that heavy trunk up five flights alone, suit yourself.",
+        "tr": "O ağır sandığı beş kat tek başına taşımak istiyorsan keyfin bilir.",
+        "n": "Misafire veya müşteriye 'Suit yourself' demek kaba kaçar; bu kalıp 'Ben uyardım, yine de sen bilirsin' tonundadır."
+      }
+    ]
+  },
+  "GK-014": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Küçük bir dalgınlığı hemen üstlenirken",
+        "en": "A: Hey, you attached last month's spreadsheet instead of April's. / B: Oops, my bad! Sending the right file right now.",
+        "tr": "A: Hey, nisan yerine geçen ayın tablosunu eklemişsin. / B: Ups, benim hatam! Doğru dosyayı hemen gönderiyorum."
+      },
+      {
+        "k": "dial",
+        "l": "Spor veya günlük küçük çarpışmalarda",
+        "en": "A: Watch the elbow! / B: My bad, man — didn't see you cutting inside.",
+        "tr": "A: Dirseğe dikkat! / B: Pardon dostum — içeri kırdığını görmedim."
+      },
+      {
+        "k": "ex",
+        "en": "I totally misread the departure time as eight instead of seven — completely my bad.",
+        "tr": "Kalkış saatini yedi yerine tamamen sekiz diye yanlış okumuşum — tamamen benim hatam."
+      },
+      {
+        "k": "q",
+        "en": "Oh, did I accidentally grab your grey mug instead of mine — my bad, want a fresh cup?",
+        "tr": "Ah, yanlışlıkla kendi kupam yerine senin gri kupanı mı almışım — kusura bakma, taze bir fincan ister misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Sadece küçük ve samimi hatalarda kullanılır; büyük krizlerde 'I'm truly sorry' gerekir!",
+        "bad": "I crashed your car into a tree — my bad.",
+        "good": "I accidentally bumped your chair — my bad!",
+        "en": "Sorry for keeping you waiting at the wrong exit — my bad, the station has four of them.",
+        "tr": "Seni yanlış çıkışta beklettiğim için kusura bakma — benim hatam, istasyonun dört çıkışı varmış.",
+        "n": "Arkadaşlar ve samimi iş arkadaşları arasında hızlı ve egosuz bir özürdür; resmi mektuplarda kullanılmaz."
+      }
+    ]
+  },
+  "GK-015": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Teşekküre sıcak ve rahat karşılık verirken",
+        "en": "A: Thanks a ton for carrying my bike up the stairs! / B: No worries, happy to help.",
+        "tr": "A: Bisikletimi merdivenlerden çıkardığın için çok teşekkürler! / B: Ne demek, memnuniyetle yardım ettim."
+      },
+      {
+        "k": "dial",
+        "l": "Özür dileyen birini rahatlatırken",
+        "en": "A: Sorry I'm five minutes late, the tram stopped at the crossing. / B: No worries at all — I just sat down myself.",
+        "tr": "A: Beş dakika geç kaldığım için kusura bakma, tramvay geçitte durdu. / B: Hiç dert etme — ben de daha yeni oturdum."
+      },
+      {
+        "k": "ex",
+        "en": "If you can't make the live workshop, no worries — we're emailing the full recording afterward.",
+        "tr": "Canlı atölyeye katılamazsan hiç dert etme — kaydın tamamını sonrasında e-postayla göndereceğiz."
+      },
+      {
+        "k": "q",
+        "en": "Did I interrupt your lunch break, or is it no worries if we chat for two minutes?",
+        "tr": "Öğle aranı mı böldüm yoksa iki dakika konuşmamız sorun değil mi?"
+      },
+      {
+        "k": "warn",
+        "l": "Hem 'You're welcome' hem 'No problem' yerine geçen en sıcak modern İngilizce karşılıktır",
+        "bad": "No worry at all, take your time.",
+        "good": "No worries at all, take your time.",
+        "en": "No worries about paying me back tonight — just buy the next round of coffee.",
+        "tr": "Bu akşam geri ödemeyi hiç dert etme — bir dahaki kahveleri sen ısmarlarsın.",
+        "n": "Her zaman çoğul ('worries') kullanılır; Avustralya'dan çıkıp tüm İngilizce konuşulan dünyada standart haline gelmiştir."
+      }
+    ]
+  },
+  "GK-016": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Toplantıda isabetli bir uyarıyı takdir ederken",
+        "en": "A: Shouldn't we test the checkout page in Turkish too before Friday? / B: Good point — long Turkish words often wrap awkwardly on small buttons.",
+        "tr": "A: Cumadan önce ödeme sayfasını Türkçe olarak da test etmemiz gerekmez mi? / B: Güzel yakaladın — uzun Türkçe kelimeler küçük butonlarda sıkça tuhaf kayıyor."
+      },
+      {
+        "k": "dial",
+        "l": "Günlük sohbette karşı tarafın haklılığını onaylarken",
+        "en": "A: If we book the early ferry, we'll beat both the heat and the tour buses. / B: Good point, let's grab the eight-thirty tickets.",
+        "tr": "A: Erken feribotu ayırtırsak hem sıcağı hem tur otobüslerini atlatırız. / B: Çok iyi nokta, sekiz buçuk biletlerini alalım."
+      },
+      {
+        "k": "ex",
+        "en": "She raised a really good point about how newcomers actually discover the search bar.",
+        "tr": "Yeni kullanıcıların arama çubuğunu gerçekte nasıl fark ettiğine dair çok isabetli bir noktaya değindi."
+      },
+      {
+        "k": "q",
+        "en": "Wait, isn't that a pretty good point about keeping the menu short and seasonal?",
+        "tr": "Dur, menüyü kısa ve mevsimlik tutmak konusunda bu epey haklı bir tespit değil mi?"
+      },
+      {
+        "k": "warn",
+        "l": "Vurgulamak için 'Great point!' veya 'That's a fair point.' çeşitleri de çok doğaldır",
+        "bad": "You did a good point in the meeting.",
+        "good": "You made a good point in the meeting.",
+        "en": "Good point — I completely forgot Monday is a national holiday and the banks will be shut.",
+        "tr": "İyi yakaladın — pazartesinin resmi tatil olduğunu ve bankaların kapalı olacağını tamamen unutmuşum.",
+        "n": "Fiille kullanılacaksa 'do' değil her zaman 'make a good point' veya 'raise a good point' seçilir."
+      }
+    ]
+  },
+  "GK-017": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Tuhaf bir durumun sebebini duyunca aydınlanırken",
+        "en": "A: The bridge had one lane closed for repaving all morning. / B: Ah, that explains it! I couldn't figure out why the bus took twice as long.",
+        "tr": "A: Bütün sabah köprüde asfalt yenilemesi yüzünden tek şerit kapalıymış. / B: Ha, şimdi anlaşıldı! Otobüsün neden iki katı sürdüğünü çözememiştim."
+      },
+      {
+        "k": "dial",
+        "l": "Küçük bir günlük gizem çözülünce",
+        "en": "A: Look, someone switched the studio thermostat to Celsius instead of Fahrenheit. / B: Oh, that explains it — I thought the heater was broken!",
+        "tr": "A: Bak, biri stüdyo termostatını Fahrenhayt yerine Santigrat'a çevirmiş. / B: Demek o yüzdenmiş — ben de ısıtıcı bozuk sandım!"
+      },
+      {
+        "k": "ex",
+        "en": "She grew up in a family of classical violinists — well, that explains it!",
+        "tr": "Klasik kemancılardan oluşan bir ailede büyümüş — eh, şimdi anlaşıldı!"
+      },
+      {
+        "k": "q",
+        "en": "Wait, they rescheduled the keynote to ten instead of nine — doesn't that explain it?",
+        "tr": "Dur, açılış konuşmasını dokuz yerine ona almışlar — bu her şeyi açıklamıyor mu?"
+      },
+      {
+        "k": "warn",
+        "l": "Sebebi açıkça eklemek istersen 'That explains why + düz cümle' kalıbı kurulur",
+        "bad": "That explains why was the shop closed.",
+        "good": "That explains why the shop was closed.",
+        "en": "You forgot to plug the charger into the wall? Well, that explains it!",
+        "tr": "Şarj aletini prize takmayı mı unuttun? Eee, demek o yüzdenmiş!",
+        "n": "'why' ardından soru sırası değil düz özne+fiil sırası gelir ('That explains why he left early')."
+      }
+    ]
+  },
+  "GK-018": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Grup planına coşkuyla katılırken",
+        "en": "A: We're renting a sailboat in Göcek for three days in September. / B: Count me in — tell me what dates to block off!",
+        "tr": "A: Eylülde üç günlüğüne Göcek'te yelkenli kiralıyoruz. / B: Beni de yaz — hangi tarihleri boşaltayım söyle!"
+      },
+      {
+        "k": "dial",
+        "l": "Basit bir yemek veya aktivite davetinde",
+        "en": "A: Anyone want to split a huge tray of baklava after lunch? / B: You don't even have to ask — count me in!",
+        "tr": "A: Öğle yemeğinden sonra kocaman bir tepsi baklavayı paylaşmak isteyen var mı? / B: Sormana bile gerek yok — ben varım!"
+      },
+      {
+        "k": "ex",
+        "en": "If the studio organizes another weekend photography walk, definitely count me in.",
+        "tr": "Stüdyo hafta sonu bir fotoğraf yürüyüşü daha düzenlerse beni kesinlikle yazın."
+      },
+      {
+        "k": "q",
+        "en": "Are you still organizing the Sunday futsal match, and can you count me in this week?",
+        "tr": "Pazar halı saha maçını hâlâ ayarlıyor musun, bu hafta beni de yazabilir misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Tam zıddı 'Count me out!' (Beni sayma / ben yokum!) kalıbıdır",
+        "bad": "Count in me for the road trip!",
+        "good": "Count me in for the road trip!",
+        "en": "Hiking at five a.m. in freezing drizzle? Sorry guys, count me out — wait, brunch after? Okay, count me in!",
+        "tr": "Dondurucu yağmurda sabah beşte yürüyüş mü? Kusura bakmayın beni saymayın — dur, sonra brunch mı var? Tamam, beni de yazın!",
+        "n": "Zamir her zaman araya girer ('count me in', 'count us in'); katılacağın şeyi eklersen 'for' ile bağlanır."
+      }
+    ]
+  },
+  "GK-019": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Hızlı bir daveti anında kabul ederken",
+        "en": "A: Quick espresso break down the street before the two o'clock call? / B: I'm in — grab your coat.",
+        "tr": "A: İkideki görüşmeden önce sokağın aşağısında hızlı bir espresso molası? / B: Varım — ceketini kap."
+      },
+      {
+        "k": "dial",
+        "l": "Ortak proje veya fikre onay verirken",
+        "en": "A: If you write the music, I'll animate the short film. Deal? / B: I'm in! Let's sketch the storyboard tonight.",
+        "tr": "A: Müziği sen bestelersen kısa filmi ben canlandırırım. Anlaştık mı? / B: Tamamım, varım! Bu akşam hikâye tahtasını çizelim."
+      },
+      {
+        "k": "ex",
+        "en": "As soon as she heard the weekend retreat included a pottery class, she smiled and said, 'I'm in.'",
+        "tr": "Hafta sonu kampında seramik atölyesi olduğunu duyar duymaz gülümseyip 'Ben varım' dedi."
+      },
+      {
+        "k": "q",
+        "en": "We need one more player for trivia night — are you in?",
+        "tr": "Bilgi yarışması gecesi için bir oyuncuya daha ihtiyacımız var — var mısın?"
+      },
+      {
+        "k": "warn",
+        "l": "Soru hali 'Are you in?', ret hali 'I'm out.' (Ben yokum) şeklindedir",
+        "bad": "I'm in to the Saturday picnic.",
+        "good": "I'm in for the Saturday picnic.",
+        "en": "If everyone else is splitting the van rental, I'm in too.",
+        "tr": "Diğer herkes minibüs kirasını bölüşüyorsa ben de varım.",
+        "n": "Kısa, enerjik ve doğal bir onaydır; devamına etkinlik eklenecekse 'for' edatı kullanılır."
+      }
+    ]
+  },
+  "GK-020": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Teşekküre sıcak Amerikan üslubuyla yanıt verirken",
+        "en": "A: Thanks so much for driving me to the station so early! / B: You bet — have a wonderful trip!",
+        "tr": "A: Sabahın köründe beni istasyona bıraktığın için çok teşekkürler! / B: Ne demek, harika bir yolculuk olsun!"
+      },
+      {
+        "k": "dial",
+        "l": "Coşkulu 'Elbette / kesinlikle!' onayı olarak",
+        "en": "A: Are you coming to cheer at my first half-marathon? / B: You bet I am! I'll be at kilometer eighteen with signs.",
+        "tr": "A: İlk yarı maratonumda desteklemeye geliyor musun? / B: Kesinlikle geliyorum! On sekizinci kilometrede pankartlarla orada olacağım."
+      },
+      {
+        "k": "ex",
+        "en": "Can we grab two extra chairs for the patio? — You bet, coming right up.",
+        "tr": "Teras için iki fazladan sandalye alabilir miyiz? — Elbette, hemen getiriyorum."
+      },
+      {
+        "k": "q",
+        "en": "Wait, do people in the Midwest really say 'you bet' instead of 'you're welcome'?",
+        "tr": "Dur, Amerika'nın Ortabatı bölgesinde insanlar gerçekten 'rica ederim' yerine 'you bet' mi diyor?"
+      },
+      {
+        "k": "warn",
+        "l": "İki anlamı bağlamdan çıkar: 'Thanks!' → 'You bet!' (Rica ederim), soru → 'You bet!' (Kesinlikle!)",
+        "bad": "You bet to me I'll be there.",
+        "good": "You bet I'll be there.",
+        "en": "You bet your boots we're celebrating once this release goes live.",
+        "tr": "Bu sürüm yayına girer girmez kutlama yapacağımıza emin olabilirsin.",
+        "n": "Kuzey Amerika dizilerinde ve günlük hizmet dilinde çok sık duyulan, son derece dostane bir kalıptır."
+      }
+    ]
+  },
+  "GK-021": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Kesin evet diyemediğin bir soruya yumuşak yanıt verirken",
+        "en": "A: Did you finish packing for London already? / B: Kind of — clothes are in, though I still need chargers and adapters.",
+        "tr": "A: Londra için bavulunu şimdiden hazırladın mı? / B: Sayılır — kıyafetler tamam ama hâlâ şarj aletleri ve adaptörler eksik."
+      },
+      {
+        "k": "dial",
+        "l": "Bir duyguyu veya tadı tarif ederken",
+        "en": "A: What does cardamom coffee taste like? / B: Sort of warm, citrusy, and lightly spiced — you'll love it.",
+        "tr": "A: Kakuleli kahvenin tadı neye benziyor? / B: Bir nevi sıcak, narenciye dokunuşlu ve hafif baharatlı — bayılacaksın."
+      },
+      {
+        "k": "sense",
+        "l": "Sıfat veya fiili yumuşatma ('biraz / hafiften')",
+        "en": "I'm kind of nervous about giving my first talk in English, yet excited too.",
+        "tr": "İlk konuşmamı İngilizce yapacağım için biraz gerginim ama aynı zamanda heyecanlıyım."
+      },
+      {
+        "k": "q",
+        "en": "Doesn't this misty harbor view look sort of like a watercolor painting?",
+        "tr": "Bu sisli liman manzarası bir nevi suluboya tablo gibi görünmüyor mu?"
+      },
+      {
+        "k": "warn",
+        "l": "Hızlı konuşmada 'kinda / sorta' diye söylenir; resmi akademik metinlerde kullanılmaz",
+        "bad": "This book is a kind of boring.",
+        "good": "This book is kind of boring.",
+        "en": "After six hours on the train, my legs felt sort of stiff.",
+        "tr": "Trende altı saatin ardından bacaklarım hafiften tutulmuş gibiydi.",
+        "n": "Önüne 'a' koyarsan ('a kind of') 'bir tür' anlamına döner; 'biraz/sayılır' anlamında başında 'a' olmadan 'kind of / sort of' kullanılır."
+      }
+    ]
+  },
+  "GK-022": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Kuru 'No.' yerine kibar ve doğal ret verirken",
+        "en": "A: Are you a big fan of crowded rooftop clubs? / B: Not really — I'd much rather sit in a quiet jazz bar.",
+        "tr": "A: Kalabalık teras kulüplerinin büyük hayranı mısın? / B: Pek sayılmaz — sessiz bir caz barda oturmayı çok daha fazla tercih ederim."
+      },
+      {
+        "k": "dial",
+        "l": "Bir sorunun ciddiyetini hafifletirken",
+        "en": "A: Did the sudden rain ruin your morning hike? / B: Not really, we had rain shells and the forest smelled incredible.",
+        "tr": "A: Ani yağmur sabah yürüyüşünüzü mahvetti mi? / B: Aslında hayır, yağmurluklarımız vardı ve orman harika kokuyordu."
+      },
+      {
+        "k": "ex",
+        "en": "I tried watching that viral reality show, yet it's not really my thing.",
+        "tr": "O viral yarışma programını izlemeyi denedim ama pek bana göre değil."
+      },
+      {
+        "k": "q",
+        "en": "You're not really going to skip lunch again before a three-hour workshop, are you?",
+        "tr": "Üç saatlik atölyeden önce öğle yemeğini yine atlayacak değilsin herhalde, değil mi?"
+      },
+      {
+        "k": "warn",
+        "l": "İngilizcede tek başına sert 'No.' bazen kaba tınlar — 'Not really.' konuşmayı anında yumuşatır!",
+        "bad": "Do you like sweet tea? — Really not.",
+        "good": "Do you like sweet tea? — Not really.",
+        "en": "Did it take long to assemble the bookshelf? — Not really, about twenty minutes.",
+        "tr": "Kitaplığı kurmak uzun sürdü mü? — Pek değil, yirmi dakika kadar.",
+        "n": "Sözcük sırası sabittir: her zaman 'Not really' olur ('Really not' denmez)."
+      }
+    ]
+  },
+  "GK-023": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Şaşırtıcı bir haberi teyit ederken",
+        "en": "A: Our neighbor just turned his balcony into a mini greenhouse with forty tomato plants. / B: For real? I have to go see that!",
+        "tr": "A: Komşumuz balkonunu kırk domates fidesiyle mini bir seraya çevirmiş. / B: Cidden mi? Bunu gidip görmem lazım!"
+      },
+      {
+        "k": "dial",
+        "l": "Ciddiyetini vurgularken ('I'm being for real')",
+        "en": "A: You're joking about biking all the way to the lighthouse, right? / B: No, for real — the bike path is completely flat!",
+        "tr": "A: Deniz fenerine kadar bisikletle gitme konusunda şaka yapıyorsun, değil mi? / B: Hayır cidden — bisiklet yolu tamamen düz!"
+      },
+      {
+        "k": "sense",
+        "l": "Şaka değil gerçek anlamında ('for real')",
+        "en": "After two practice runs, tomorrow we perform the scene for real in front of a live audience.",
+        "tr": "İki provanın ardından yarın sahneyi canlı seyirci önünde gerçekten oynuyoruz."
+      },
+      {
+        "k": "q",
+        "en": "Wait, for real? They're giving everyone Friday afternoon off in July?",
+        "tr": "Dur, cidden mi? Temmuzda herkese cuma öğleden sonra izin mi veriyorlar?"
+      },
+      {
+        "k": "warn",
+        "l": "Çok samimi günlük/genç konuşma dilidir; iş e-postasında 'Seriously / Truly' tercih edilir",
+        "bad": "Are you for really leaving tomorrow?",
+        "good": "Are you for real leaving tomorrow?",
+        "en": "That thunder shook the coffee cups on the shelf — winter is here for real.",
+        "tr": "O gök gürültüsü raftaki kahve fincanlarını titretti — kış gerçekten geldi.",
+        "n": "'really' değil sıfat olan 'real' ile kurulur ('for real?')."
+      }
+    ]
+  },
+  "GK-024": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Gerçek olamayacak kadar iyi bir tekliften şüphelenirken",
+        "en": "A: This streaming plan is half the normal price for a full year! / B: Hold on — what's the catch? Does it play ads every five minutes?",
+        "tr": "A: Bu yayın paketi tam bir yıl boyunca normal fiyatın yarısı! / B: Dur bir saniye — bit yeniği ne? Beş dakikada bir reklam mı gösteriyor?"
+      },
+      {
+        "k": "dial",
+        "l": "Arkadaşından gelen beklenmedik iyilikte şakayla",
+        "en": "A: I washed your dishes and brewed fresh filter coffee. / B: Okay, what's the catch? Do you need help moving a couch this weekend?",
+        "tr": "A: Bulaşıklarını yıkadım ve taze filtre kahve demledim. / B: Tamam, bunun altında ne var? Bu hafta sonu koltuk taşımaya yardım mı lazım?"
+      },
+      {
+        "k": "ex",
+        "en": "Whenever a rental listing looks suspiciously cheap in the city center, I immediately ask what's the catch.",
+        "tr": "Şehir merkezinde bir kiralık ilan şüpheli derecede ucuz göründüğünde hemen bit yeniği ne diye sorarım."
+      },
+      {
+        "k": "q",
+        "en": "Zero annual fee and free lounge access — seriously, what's the catch?",
+        "tr": "Sıfır yıllık ücret ve ücretsiz bekleme salonu erişimi — cidden, bunun altındaki bit yeniği ne?"
+      },
+      {
+        "k": "warn",
+        "l": "Buradaki 'catch' fiil (yakalamak) değil, 'gizli tuzak / şart' anlamında isimdir!",
+        "bad": "What is the trap under this offer?",
+        "good": "What's the catch with this offer?",
+        "en": "There's no catch — the studio just wants honest feedback from early testers.",
+        "tr": "Altında bir bit yeniği yok — stüdyo sadece ilk deneyenlerden dürüst geri bildirim istiyor.",
+        "n": "Olumlu/güven verici yanıtı 'There's no catch!' (Hiçbir gizli şartı yok!) şeklindedir."
+      }
+    ]
+  },
+  "GK-025": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Konuşurken o an yeni bir detay fark edince",
+        "en": "A: Should we invite Mert to Saturday's board game night? / B: Come to think of it, I think he's flying to Sofia on Saturday morning.",
+        "tr": "A: Cumartesi kutu oyunu gecesine Mert'i de çağıralım mı? / B: Şimdi düşündüm de, galiba cumartesi sabahı Sofya'ya uçuyor."
+      },
+      {
+        "k": "dial",
+        "l": "Eski bir ayrıntıyı aniden hatırlayınca",
+        "en": "A: Have you seen my ceramic travel mug anywhere? / B: Come to think of it, I think I spotted it sitting on the back seat of your car.",
+        "tr": "A: Seramik termos kupamı bir yerde gördün mü? / B: Şimdi aklıma geldi de, galiba arabanın arka koltuğunda dururken gördüm."
+      },
+      {
+        "k": "ex",
+        "en": "Come to think of it, our landlord hasn't sent the new lease renewal yet either.",
+        "tr": "Şimdi düşündüm de, ev sahibimiz yeni kira yenileme sözleşmesini de henüz göndermedi."
+      },
+      {
+        "k": "q",
+        "en": "Come to think of it, did anyone ever lock the storage shed after the barbecue?",
+        "tr": "Şimdi aklıma geldi de, mangaldan sonra bahçe deposunu kilitleyen oldu mu?"
+      },
+      {
+        "k": "warn",
+        "l": "Başına 'I' konmaz — sabit giriş kalıbı 'Come to think of it,' şeklindedir",
+        "bad": "I come to think of it, he was right.",
+        "good": "Come to think of it, he was right.",
+        "en": "Come to think of it, this is the first winter in five years I haven't caught a cold.",
+        "tr": "Şimdi düşündüm de, beş yıldır ilk kez hiç üşütmediğim bir kış oldu.",
+        "n": "'Now that I think about it' ifadesinin çok daha akıcı ve doğal konuşma versiyonudur."
+      }
+    ]
+  },
+  "GK-026": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Kişisel görüşünü net ama doğal biçimde söylerken",
+        "en": "A: Do you think we should add five more features before beta? / B: If you ask me, shipping a rock-solid core app first is way smarter.",
+        "tr": "A: Beta öncesi beş özellik daha eklemeli miyiz sence? / B: Bana sorarsan, önce taş gibi çalışan temel uygulamayı çıkarmak çok daha akıllıca."
+      },
+      {
+        "k": "dial",
+        "l": "Film veya mekan yorumlarken",
+        "en": "A: Was that three-hour historical epic worth the ticket? / B: If you ask me, they could have cut forty minutes from the middle.",
+        "tr": "A: O üç saatlik tarihi destan bilet parasına değdi mi? / B: Bana sorarsan, ortasından kırk dakika kesebilirlerdi."
+      },
+      {
+        "k": "ex",
+        "en": "Walking along the Bosphorus at sunrise is the best free therapy in the world, if you ask me.",
+        "tr": "Bana sorarsan gün doğumunda Boğaz boyunca yürümek dünyadaki en iyi ücretsiz terapi."
+      },
+      {
+        "k": "q",
+        "en": "Wait, if you ask me, wouldn't a darker green look calmer on those kitchen cabinets?",
+        "tr": "Dur, bana sorarsan o mutfak dolaplarında daha koyu bir yeşil daha dingin durmaz mıydı?"
+      },
+      {
+        "k": "warn",
+        "l": "'In my opinion' her cümlede robotik tınlar; günlük konuşmada 'If you ask me' çok daha doğaldır",
+        "bad": "If you ask to me, the price is fair.",
+        "good": "If you ask me, the price is fair.",
+        "en": "If you ask me, autumn is a far better season to visit Cappadocia than July.",
+        "tr": "Bana sorarsan sonbahar Kapadokya'yı gezmek için temmuzdan çok daha güzel bir mevsim.",
+        "n": "'ask' fiili 'to' almaz ('ask me'); cümlenin başında ya da sonunda rahatça kullanılabilir."
+      }
+    ]
+  },
+  "GK-027": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Bir varsayımı şaşırtıcı gerçekle güçlendirirken",
+        "en": "A: Have you ever tried making homemade pasta from scratch? / B: As a matter of fact, my aunt taught me her recipe just last Sunday!",
+        "tr": "A: Sıfırdan ev yapımı makarna yapmayı hiç denedin mi? / B: Aslında tam geçen pazar teyzem bana kendi tarifini öğretti!"
+      },
+      {
+        "k": "dial",
+        "l": "Önceki cümleyi 'hatta üstelik' diye pekiştirirken",
+        "en": "A: Did the neighborhood bakery survive the street construction? / B: As a matter of fact, they just opened a second patio out back.",
+        "tr": "A: Mahalle fırını sokak çalışmasını atlatabildi mi? / B: Hatta üstelik arka tarafta ikinci bir bahçe bile açtılar."
+      },
+      {
+        "k": "ex",
+        "en": "He isn't just familiar with Japanese cinema; as a matter of fact, he wrote his thesis on Kurosawa.",
+        "tr": "Japon sinemasına sadece aşina değil; doğrusu tezini Kurosawa üzerine yazdı."
+      },
+      {
+        "k": "q",
+        "en": "Did I forget my umbrella? As a matter of fact, isn't that mine hanging behind your door?",
+        "tr": "Şemsiyemi mi unuttum? Doğrusu, kapının arkasında asılı duran benimki değil mi?"
+      },
+      {
+        "k": "warn",
+        "l": "Kalıp tekil ve sabittir: 'as a matter of fact' (asla 'facts' çoğul yapılmaz)",
+        "bad": "As a matter of facts, I met him yesterday.",
+        "good": "As a matter of fact, I met him yesterday.",
+        "en": "I don't mind driving in the snow; as a matter of fact, I grew up in Erzurum.",
+        "tr": "Karda araba kullanmak beni hiç rahatsız etmez; aslında Erzurum'da büyüdüm.",
+        "n": "Hem nazikçe düzeltmek hem de 'üstelik' anlamında güçlü bir gerçek eklemek için B2-C1 seviyesinde mükemmeldir."
+      }
+    ]
+  },
+  "GK-028": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Yapıcı eleştiri öncesi kırıcılığı önlerken",
+        "en": "A: What did you think of my draft poster? / B: Don't get me wrong, the colors are stunning — the event date is just a bit hard to spot.",
+        "tr": "A: Taslak posterimi nasıl buldun? / B: Beni yanlış anlama, renkler şahane — sadece etkinlik tarihini seçmek biraz zor."
+      },
+      {
+        "k": "dial",
+        "l": "Sevdiği bir şeyin eksi yönünü söylerken",
+        "en": "A: Sounds like you're tired of working from home! / B: Don't get me wrong, I love skipping the commute — I just miss casual hallway chats.",
+        "tr": "A: Evden çalışmaktan bıkmışsın gibi geliyor! / B: Beni yanlış anlama, trafikte vakit kaybetmemeye bayılıyorum — sadece ayaküstü sohbetleri özledim."
+      },
+      {
+        "k": "ex",
+        "en": "Don't get me wrong, she's a brilliant engineer, yet we still need a second pair of eyes on security.",
+        "tr": "Beni yanlış anlama, harika bir mühendis ama güvenlik konusunda yine de ikinci bir göze ihtiyacımız var."
+      },
+      {
+        "k": "q",
+        "en": "Don't get me wrong, I appreciate the offer, yet wouldn't a simpler setup save us weeks?",
+        "tr": "Beni yanlış anlama, teklifi takdir ediyorum ama daha sade bir kurulum bize haftalar kazandırmaz mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Türkçedeki 'beni yanlış anlama' için 'Don't misunderstand me'den çok daha sıcak ve doğal olan 'Don't get me wrong' kullanılır",
+        "bad": "Don't take me wrong, I enjoyed the concert.",
+        "good": "Don't get me wrong, I enjoyed the concert.",
+        "en": "Don't get me wrong, I adore summer, though forty-degree humidity is where I draw the line.",
+        "tr": "Beni yanlış anlama, yaza bayılırım ama kırk derece nem benim sınırım.",
+        "n": "Her zaman 'get' fiiliyle kurulur ('take/understand' değil) ve ardından genelde 'but / though / yet' ile asıl eleştiri gelir."
+      }
+    ]
+  },
+  "GK-029": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Kaçınılmaz bir gerçeği dürüstçe kabullenirken",
+        "en": "A: Maybe if we leave at seven we'll still catch the sunset from the ridge. / B: Let's face it, it's already six-thirty — let's enjoy dinner down here instead.",
+        "tr": "A: Belki yedide çıkarsak sırttan gün batımına yine yetişiriz. / B: Gerçekçi olalım, saat şimdiden altı buçuk — onun yerine aşağıda akşam yemeğinin tadını çıkaralım."
+      },
+      {
+        "k": "ex",
+        "en": "Let's face it, learning a language without speaking aloud is like learning to swim from a brochure.",
+        "tr": "Kabul edelim ki yüksek sesle konuşmadan dil öğrenmek broşürden yüzme öğrenmeye benzer."
+      },
+      {
+        "k": "sense",
+        "l": "Vurgulu sürüm: 'Face it!' (Kabul et artık!)",
+        "en": "Let's face it — we only bought that fancy juicer to use it twice a year.",
+        "tr": "Gerçekçi olalım — o süslü meyve sıkacağını yılda iki kez kullanmak için aldık."
+      },
+      {
+        "k": "q",
+        "en": "Let's face it, who actually enjoys unpacking suitcases after a long trip?",
+        "tr": "Gerçekçi olalım, uzun bir yolculuktan sonra bavul boşaltmaktan gerçekten kim keyif alır ki?"
+      },
+      {
+        "k": "warn",
+        "l": "Her zaman 'Let's face it,' diye sabit kurulur; 'Be realistic'ten daha samimi ve akıcıdır",
+        "bad": "Let's face with it, the plan failed.",
+        "good": "Let's face it, the plan failed.",
+        "en": "Let's face it, none of us had any idea what we were doing during our first job.",
+        "tr": "Kabul edelim ki ilk işimizde hiçbirimizin ne yaptığımıza dair en ufak fikri yoktu.",
+        "n": "'face' doğrudan nesne alır, araya 'with' girmez."
+      }
+    ]
+  },
+  "GK-030": {
+    "exs": [
+      {
+        "k": "dial",
+        "l": "Tartışmada konuyu saptırmaya çalışan birini odağa çekerken",
+        "en": "A: Come on, I was only twenty minutes late! / B: That's beside the point — you didn't even text to let me know.",
+        "tr": "A: Hadi ama, sadece yirmi dakika geç kaldım! / B: Konumuz o değil — haber vermek için tek bir mesaj bile atmadın."
+      },
+      {
+        "k": "dial",
+        "l": "İş toplantısında asıl meseleye dönerken",
+        "en": "A: Well, our competitor uses purple buttons too. / B: That's beside the point — our users say they can't read the white text on them.",
+        "tr": "A: Eee rakibimiz de mor düğmeler kullanıyor. / B: Asıl mesele o değil — kullanıcılarımız üstündeki beyaz yazıyı okuyamadığını söylüyor."
+      },
+      {
+        "k": "ex",
+        "en": "Whether the café is trendy or not is completely beside the point if the coffee tastes burnt.",
+        "tr": "Kahve yanık tadı veriyorsa kafenin popüler olup olmaması tamamen konu dışı."
+      },
+      {
+        "k": "q",
+        "en": "Isn't arguing about who chose the restaurant totally beside the point right now?",
+        "tr": "Restoranı kimin seçtiğini tartışmak şu an tamamen konumuzun dışında değil mi?"
+      },
+      {
+        "k": "warn",
+        "l": "DİKKAT: 'beside' (tekil, yanında/dışında) kullanılır — 'besides' (ayrıca) DEĞİL!",
+        "bad": "That's besides the point.",
+        "good": "That's beside the point.",
+        "en": "He tried to mention how busy he'd been, yet that was beside the point.",
+        "tr": "Ne kadar yoğun olduğundan söz etmeye çalıştı ama asıl mesele bu değildi.",
+        "n": "Tek harf farkı büyük sınav/konuşma tuzağıdır: kalıp her zaman '-s'siz 'beside the point'tir."
+      }
+    ]
+  }
+}

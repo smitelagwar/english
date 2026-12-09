@@ -1,0 +1,180 @@
+{
+  "B1-0896": {
+    "ex": "Please hang your wet raincoat on the wooden hook near the front door.",
+    "ext": "Lütfen ıslak yağmurluğunu ön kapının yanındaki ahşap askıya as.",
+    "exs": [
+      { "k": "q", "en": "Where did you hang the framed map of the Aegean coast?", "tr": "Çerçeveli Ege kıyısı haritasını nereye astın?" },
+      { "k": "sense", "l": "vakit geçirmek (hang out — günlük)", "en": "On Sunday afternoons, we usually hang out at a quiet tea garden near the pier.", "tr": "Pazar öğleden sonraları genellikle iskelenin yakınındaki sakin bir çay bahçesinde takılırız." },
+      { "k": "sense", "l": "beklemek / telefonu kapatmak (hang on / hang up)", "en": "Hang on a second while I grab a pen to write down your address.", "tr": "Adresini yazmak için bir kalem alırken bir saniye bekle." },
+      { "k": "sense", "l": "havada asılı kalmak (sis, duman)", "en": "A cool morning mist hung low over the tea plantations.", "tr": "Serin bir sabah sisi çay bahçelerinin üzerinde alçaktan asılı kaldı." },
+      { "k": "warn", "l": "hang – hung – hung (eşya asmak) vs hanged (idam — tarih)", "en": "She hung fresh white curtains in the living room before the guests arrived.", "tr": "Misafirler gelmeden önce oturma odasına tertemiz beyaz perdeler astı.", "n": "DÜZENSİZ FİİL: Eşya/tablo/kıyafet asmak için her zaman 'hang – hung – hung' kullanılır ('I hung my jacket'). 'hanged' yalnızca tarihsel/hukuki idam anlamında kullanılır." }
+    ]
+  },
+  "B1-0909": {
+    "ex": "Keep the small cut clean and dry so it will heal cleanly within a week.",
+    "ext": "Küçük kesik bir hafta içinde temizce iyileşsin diye onu temiz ve kuru tut.",
+    "exs": [
+      { "k": "q", "en": "How many weeks did it take for your sprained ankle to heal completely?", "tr": "Burkulan bileğinin tamamen iyileşmesi kaç hafta sürdü?" },
+      { "k": "sense", "l": "duygusal yara / kırgınlık iyileşmek", "en": "Honest apologies can slowly heal old misunderstandings inside a family.", "tr": "Samimi özürler bir aile içindeki eski yanlış anlaşılmaları yavaşça iyileştirebilir." },
+      { "k": "warn", "l": "heal (yara/kemik iyileşmesi) vs cure (hastalık tedavisi) vs recover (hasta kişinin toparlanması)", "en": "The fracture healed in six weeks, and the antibiotics cured the infection.", "tr": "Kırık altı haftada kaynadı ve antibiyotikler enfeksiyonu tedavi etti.", "n": "ÜÇ SAĞLIK FİİLİ: 'heal' = kesik, yanık, kırık veya duygusal yaranın kapanması/iyileşmesi. 'cure' = hastalığı tamamen yok etmek. 'recover from' = kişinin hastalıktan sonra eski gücüne kavuşması." }
+    ]
+  },
+  "B1-0928": {
+    "ex": "Our software studio plans to hire three junior developers before autumn.",
+    "ext": "Yazılım stüdyomuz sonbahardan önce üç yeni mezun geliştirici işe almayı planlıyor.",
+    "exs": [
+      { "k": "q", "en": "How much does it cost to hire a small car for four days in Antalya?", "tr": "Antalya'da dört günlüğüne küçük bir araba kiralamak ne kadara mal oluyor?" },
+      { "k": "sense", "l": "kısa süreli kiralamak (İngiliz İngilizcesi: araba, bisiklet, tekne)", "en": "We hired two bicycles near the harbor and rode all the way to the lighthouse.", "tr": "Liman yakınından iki bisiklet kiraladık ve deniz fenerine kadar sürdük." },
+      { "k": "sense", "l": "kiralık (for hire)", "en": "Colorful kayaks are available for hire along the calm bay all summer.", "tr": "Tüm yaz boyunca sakin koy boyunca renkli kanolar kiralanabilir." },
+      { "k": "warn", "l": "hire (işe almak / kısa kiralama UK) vs rent (ev/daire kiralamak)", "en": "They hired an experienced architect and rented a bright office downtown.", "tr": "Deneyimli bir mimarı işe aldılar ve şehir merkezinde aydınlık bir ofis kiraladılar.", "n": "FARK: Ev, daire veya ofis kiralamak için her zaman 'rent' kullanılır ('rent a flat'). 'hire' öncelikle 'birini işe almak' (ABD/UK) ve İngiltere'de kısa süreli araç/bisiklet kiralamak demektir." }
+    ]
+  },
+  "B1-0931": {
+    "ex": "She loves reading historical novels set in nineteenth-century Mediterranean ports.",
+    "ext": "On dokuzuncu yüzyıl Akdeniz limanlarında geçen tarihî romanları okumayı çok seviyor.",
+    "exs": [
+      { "k": "q", "en": "Which historical documents are displayed inside the Topkapı archive room?", "tr": "Topkapı arşiv odasında hangi tarihî belgeler sergileniyor?" },
+      { "k": "sense", "l": "tarih bilimine / geçmiş kayıtlara dayalı", "en": "The documentary draws on historical maps to trace how the city's shoreline changed.", "tr": "Belgesel şehrin kıyı şeridinin nasıl değiştiğini izlemek için tarihî haritalardan yararlanıyor." },
+      { "k": "warn", "l": "historical (tarihle ilgili / geçmişe ait) vs historic (tarihe geçen / çok önemli)", "en": "A historical museum displays everyday objects from the past, while a historic vote changes a nation's future.", "tr": "Tarih müzesi geçmişten gündelik eşyaları sergiler; tarihî bir oylama ise bir ülkenin geleceğini değiştirir.", "n": "KLASİK B1 AYRIMI: 'historical' = tarihle ilgili veya geçmiş döneme ait ('historical novel/fact/data'). 'historic' = tarihte iz bırakan, çok büyük önem taşıyan ('a historic moment/victory/building')." }
+    ]
+  },
+  "B1-0956": {
+    "ex": "Owls hunt quietly at night using their sharp eyesight and silent feathers.",
+    "ext": "Baykuşlar keskin görüşlerini ve sessiz tüylerini kullanarak geceleri sessizce avlanır.",
+    "exs": [
+      { "k": "q", "en": "How long did you have to hunt for a quiet apartment near the metro line?", "tr": "Metro hattının yakınında sakin bir daire bulmak için ne kadar aramak zorunda kaldın?" },
+      { "k": "sense", "l": "fiil: yoğun biçimde aramak (hunt for — iş, ev, anahtar)", "en": "I spent twenty minutes hunting for my charger before finding it under a cushion.", "tr": "Bir minderin altında bulmadan önce şarj aletimi aramak için yirmi dakika harcadım." },
+      { "k": "sense", "l": "isim: arayış / av (job hunt / treasure hunt)", "en": "Her three-month job hunt ended happily with an offer from a robotics lab.", "tr": "Üç aylık iş arayışı bir robotik laboratuvarından gelen teklifle mutlu sonlandı." },
+      { "k": "sense", "l": "isim: avlanma / av", "en": "Ancient cave paintings often show deer and scenes from a winter hunt.", "tr": "Antik mağara resimleri sık sık geyikleri ve bir kış avından sahneleri gösterir." }
+    ]
+  },
+  "B1-0965": {
+    "ex": "Never ignore a warning light on your car's dashboard during a long drive.",
+    "ext": "Uzun bir yolculukta arabanın gösterge panelindeki bir uyarı ışığını asla görmezden gelme.",
+    "exs": [
+      { "k": "q", "en": "How do you ignore background noise when studying in a busy campus library?", "tr": "Kalabalık bir kampüs kütüphanesinde ders çalışırken arka plan gürültüsünü nasıl görmezden geliyorsun?" },
+      { "k": "sense", "l": "birini bilerek yok saymak / selam vermemek", "en": "She walked right past him in the hallway and completely ignored his greeting.", "tr": "Koridorda tam yanından geçti ve selamını tamamen görmezden geldi." },
+      { "k": "warn", "l": "ignore (bilerek aldırmamak) vs not know (bilmemek)", "en": "He didn't misunderstand the rule; he deliberately ignored it and parked in the bus lane.", "tr": "Kuralı yanlış anlamadı; kasten görmezden gelip otobüs şeridine park etti.", "n": "ANLAM TUZAĞI: 'ignore' bilmemek değil, BİLEREK aldırmamak/görmezden gelmektir. 'Bilmemek' için 'not know' veya 'be unaware of' kullanılır." }
+    ]
+  },
+  "B1-0980": {
+    "ex": "A minor security incident delayed boarding at Gate 7 for about fifteen minutes.",
+    "ext": "Küçük bir güvenlik olayı 7 numaralı kapıda uçağa binişi yaklaşık on beş dakika geciktirdi.",
+    "exs": [
+      { "k": "q", "en": "Did the bus driver file a brief report after the traffic incident near the tunnel?", "tr": "Otobüs şoförü tünel yakınındaki trafik olayından sonra kısa bir rapor tuttu mu?" },
+      { "k": "sense", "l": "olaysız / sorunsuz (without incident)", "en": "Thousands of runners completed the city marathon smoothly and without incident.", "tr": "Binlerce koşucu şehir maratonunu sorunsuz ve olaysız tamamladı." },
+      { "k": "warn", "l": "incident (beklenmedik/tatsız olay) vs event (planlı etkinlik) vs accident (kaza)", "en": "The charity concert was a joyful event, and thankfully it ended without a single incident.", "tr": "Yardım konseri neşeli bir etkinlikti ve neyse ki tek bir tatsız olay yaşanmadan sona erdi.", "n": "ÜÇ 'OLAY' FARKI: 'event' = planlı/önemli etkinlik (konser, düğün, spor). 'accident' = istenmeden zarar veren kaza. 'incident' = beklenmedik, çoğunlukla tatsız/olağandışı hadise (tartışma, arıza, güvenlik olayı)." }
+    ]
+  },
+  "B1-1001": {
+    "ex": "Always check the list of ingredients on packaged snacks if you have a nut allergy.",
+    "ext": "Kuruyemiş alerjin varsa paketli atıştırmalıkların içindekiler listesini daima kontrol et.",
+    "exs": [
+      { "k": "q", "en": "What are the three basic ingredients you need to bake crispy homemade flatbread?", "tr": "Çıtır ev yapımı lavaş pişirmek için gereken üç temel malzeme nedir?" },
+      { "k": "sense", "l": "mecazi: başarının temel unsuru (key ingredient)", "en": "Consistent daily practice is the secret ingredient behind fluent speaking.", "tr": "Düzenli günlük pratik akıcı konuşmanın arkasındaki gizli unsurdur." },
+      { "k": "warn", "l": "ingredient (yemek malzemesi) vs material (inşaat/kumaş/ders materyali)", "en": "Fresh olive oil is the star ingredient of this dish, while cotton is a breathable fabric material.", "tr": "Taze zeytinyağı bu yemeğin baş malzemesi, pamuk ise nefes alan bir kumaş materyalidir.", "n": "FARK: Yemek, içecek veya kozmetik tariflerindeki bileşenler için 'ingredient' kullanılır ('fresh ingredients'). İnşaat, giyim veya eğitim malzemesi için 'material' kullanılır." }
+    ]
+  },
+  "B1-1017": {
+    "ex": "My grandmother always insists on sending us home with a jar of homemade jam.",
+    "ext": "Anneannem bizi eve her zaman bir kavanoz ev yapımı reçelle göndermekte ısrar eder.",
+    "exs": [
+      { "k": "q", "en": "Why did the inspector insist on checking every fire extinguisher personally?", "tr": "Müfettiş her yangın söndürücüyü bizzat kontrol etmekte neden ısrar etti?" },
+      { "k": "sense", "l": "doğruluğunda ısrar etmek (insist that)", "en": "The witness insisted that the traffic light had already turned green.", "tr": "Tanık trafik ışığının çoktan yeşile dönmüş olduğu konusunda ısrar etti." },
+      { "k": "sense", "l": "birinin bir şey yapmasında ısrar (insist that sb + yalın fiil)", "en": "Our professor insisted that every lab team wear safety goggles.", "tr": "Profesörümüz her laboratuvar ekibinin koruyucu gözlük takmasında ısrar etti." },
+      { "k": "warn", "l": "insist ON + V-ing (asla 'insist to do' veya 'insist in' değil!)", "en": "He insisted on paying for everyone's tea after passing his driving test.", "tr": "Ehliyet sınavını geçtikten sonra herkesin çayını ödemekte ısrar etti.", "n": "EN SIK EDAT TUZAĞI: Türkçede '-de ısrar etmek' dediğimiz için 'insist in' veya 'insist to pay' YANLIŞTIR! Doğrusu her zaman 'insist ON + isim/V-ing' ('insist on paying') veya 'insist that + cümle'." }
+    ]
+  },
+  "B1-1027": {
+    "ex": "We intend to launch the mobile flashcard app before the autumn semester begins.",
+    "ext": "Mobil kelime kartı uygulamasını güz dönemi başlamadan önce yayınlamayı amaçlıyoruz.",
+    "exs": [
+      { "k": "q", "en": "How long do you intend to stay in Munich during your summer exchange?", "tr": "Yaz değişim programın sırasında Münih'te ne kadar kalmayı planlıyorsun?" },
+      { "k": "sense", "l": "belirli bir amaç/kitle için tasarlanmak (be intended for)", "en": "These short reading exercises are intended for intermediate learners studying on their phones.", "tr": "Bu kısa okuma alıştırmaları telefonlarında çalışan orta düzey öğrenciler için tasarlanmıştır." },
+      { "k": "sense", "l": "kastetmek (intend no harm)", "en": "I didn't intend to sound impatient; I was just rushing to catch the ferry.", "tr": "Sabırsız görünmek istemedim; sadece feribota yetişmek için acele ediyordum." },
+      { "k": "warn", "l": "intend TO + V1 / intend sth FOR sb (asla 'pretend' ile karıştırma!)", "en": "She intended to become an architect, not pretend to know every detail on day one.", "tr": "İlk günden her detayı biliyormuş gibi davranmayı değil, mimar olmayı amaçladı.", "n": "KARIŞTIRMA: 'intend' = niyet etmek, amaçlamak ('intend to study'). 'pretend' = ...-mış gibi yapmak! Ayrıca edilgen kalıp 'be intended for' (= ... için tasarlanmış) çok sık çıkar." }
+    ]
+  },
+  "B1-1047": {
+    "ex": "Managing a construction site involves coordinating dozens of engineers and suppliers.",
+    "ext": "Bir şantiyeyi yönetmek onlarca mühendis ve tedarikçiyi koordine etmeyi gerektirir.",
+    "exs": [
+      { "k": "q", "en": "Does this volunteer role involve working on Saturday mornings?", "tr": "Bu gönüllülük görevi cumartesi sabahları çalışmayı içeriyor mu?" },
+      { "k": "sense", "l": "birini dâhil etmek (involve sb in)", "en": "Good managers involve their whole team in setting realistic weekly goals.", "tr": "İyi yöneticiler gerçekçi haftalık hedefler belirlemeye tüm ekiplerini dâhil eder." },
+      { "k": "sense", "l": "olaya / kazaya karışmak (be involved in)", "en": "Three delivery vans were involved in the minor chain collision near the bridge.", "tr": "Köprü yakınındaki küçük zincirleme çarpışmaya üç teslimat minibüsü karıştı." },
+      { "k": "warn", "l": "involve + V-ing (asla 'involve to do' değil!)", "en": "Learning a musical instrument involves practicing the same passage patiently.", "tr": "Bir müzik aleti öğrenmek aynı pasajı sabırla çalışmayı içerir.", "n": "GRAMER KURALI: 'involve' ardından fiil geldiğinde mutlaka -ing alır ('involves traveling', asla 'involves to travel' değil). Edilgen kalıp: 'be involved IN sth' (= bir işin/olayın içinde olmak)." }
+    ]
+  },
+  "B1-1049": {
+    "ex": "Cast iron pans hold heat evenly and can last for generations if cared for properly.",
+    "ext": "Dökme demir tavalar ısıyı eşit tutar ve düzgün bakılırsa nesiller boyu dayanabilir.",
+    "exs": [
+      { "k": "q", "en": "Did you remember to unplug the steam iron before leaving for the office?", "tr": "Ofise gitmeden önce buharlı ütünün fişini çekmeyi hatırladın mı?" },
+      { "k": "sense", "l": "isim: ütü (sayılabilir: an iron)", "en": "Every hotel room comes with a compact hair dryer and a small iron.", "tr": "Her otel odasında küçük bir saç kurutma makinesi ve küçük bir ütü bulunur." },
+      { "k": "sense", "l": "fiil: ütülemek", "en": "He ironed his white linen shirt carefully the night before his job interview.", "tr": "İş görüşmesinden önceki gece beyaz keten gömleğini özenle ütüledi." },
+      { "k": "sense", "l": "beslenme: demir minerali", "en": "Spinach, lentils, and dried apricots are rich natural sources of iron.", "tr": "Ispanak, mercimek ve kuru kayısı zengin doğal demir kaynaklarıdır." },
+      { "k": "warn", "l": "telaffuz tuzağı: 'r' OKUNMAZ (/ˈaɪ.ən/ — 'ay-ın')!", "en": "Iron gates and a hot iron share the exact same silent 'r' pronunciation.", "tr": "Demir kapılar ve sıcak bir ütü tam olarak aynı okunmayan 'r' telaffuzunu paylaşır.", "n": "TELAFFUZ & SAYILABİLİRLİK: 'iron' kelimesinde 'r' harfi İngiliz İngilizcesinde hiç okunmaz, Amerikan İngilizcesinde ise /ˈaɪ.ərn/ ('ay-ırn') gibi okunur — asla 'ay-ron' değil! Metal/mineral 'iron' sayılamaz; ev aleti 'an iron' (ütü) sayılabilir." }
+    ]
+  },
+  "B1-1089": {
+    "ex": "The engineering club launched a free bilingual website for exam preparation last month.",
+    "ext": "Mühendislik kulübü geçen ay sınav hazırlığı için ücretsiz iki dilli bir web sitesi başlattı.",
+    "exs": [
+      { "k": "q", "en": "When will the space agency launch the new weather satellite into orbit?", "tr": "Uzay ajansı yeni hava durumu uydusunu yörüngeye ne zaman fırlatacak?" },
+      { "k": "sense", "l": "roket / uydu fırlatmak", "en": "Engineers checked every sensor twice before launching the research rocket.", "tr": "Mühendisler araştırma roketini fırlatmadan önce her sensörü iki kez kontrol etti." },
+      { "k": "sense", "l": "kampanya / soruşturma / ürün başlatmak", "en": "The bakery launched a new line of sugar-free pastries for health-conscious shoppers.", "tr": "Fırın sağlığına dikkat eden müşteriler için şekersiz yeni bir hamur işi serisi çıkardı." },
+      { "k": "sense", "l": "gemi / tekne suya indirmek", "en": "The shipyard launched the electric passenger ferry after eighteen months of work.", "tr": "Tersane on sekiz aylık çalışmanın ardından elektrikli yolcu feribotunu suya indirdi." }
+    ]
+  },
+  "B1-1091": {
+    "ex": "Please lay the clean tablecloth smoothly across the dining table before guests arrive.",
+    "ext": "Misafirler gelmeden önce lütfen temiz masa örtüsünü yemek masasının üzerine düzgünce ser.",
+    "exs": [
+      { "k": "q", "en": "How many eggs does a healthy free-range hen lay in a typical week?", "tr": "Sağlıklı bir gezen tavuk tipik bir haftada kaç yumurta yumurtlar?" },
+      { "k": "sense", "l": "sofra kurmak (lay the table)", "en": "While I heated the lentil soup, my younger brother laid the table for four.", "tr": "Ben mercimek çorbasını ısıtırken küçük kardeşim dört kişilik sofrayı kurdu." },
+      { "k": "sense", "l": "yumurtlamak (kuş, kaplumbağa)", "en": "Sea turtles return to the same warm beaches every summer to lay their eggs.", "tr": "Deniz kaplumbağaları yumurtalarını bırakmak için her yaz aynı sıcak kumsallara döner." },
+      { "k": "sense", "l": "temel atmak / kablo döşemek", "en": "Technicians are laying fiber-optic cables along our street this week.", "tr": "Teknisyenler bu hafta sokağımız boyunca fiber optik kablolar döşüyor." },
+      { "k": "warn", "l": "lay – laid – laid (NESNE ALIR) vs lie – lay – lain (UZANMAK, nesnesiz!)", "en": "She laid her backpack on the chair and then lay down on the sofa for twenty minutes.", "tr": "Sırt çantasını sandalyeye koydu ve ardından yirmi dakikalığına kanepeye uzandı.", "n": "İNGİLİZCENİN EN ÜNLÜ TUZAĞI: 1) 'lay + NESNE' = bir şeyi koymak/sermek (lay – laid – laid). 2) 'lie' = uzanmak, NESNE ALMAZ (lie – lay – lain). 'lie' fiilinin 2. hâli 'lay' olduğu için çok karıştırılır!" }
+    ]
+  },
+  "B1-1098": {
+    "ex": "Professor Demir gave a fascinating lecture on how ancient Roman bridges still stand.",
+    "ext": "Profesör Demir, antik Roma köprülerinin hâlâ nasıl ayakta kaldığı üzerine büyüleyici bir ders verdi.",
+    "exs": [
+      { "k": "q", "en": "Did you manage to attend Monday's nine-o'clock thermodynamics lecture?", "tr": "Pazartesi günkü saat dokuz termodinamik dersine katılmayı başardın mı?" },
+      { "k": "sense", "l": "nutuk çekmek / uzun uzun azarlamak (give sb a lecture)", "en": "I apologized right away, so my father didn't give me a long lecture about arriving late.", "tr": "Hemen özür diledim, bu yüzden babam geç kalmak hakkında uzun bir nutuk çekmedi." },
+      { "k": "warn", "l": "lecture (üniversite dersi/konferans) vs lesson (okul/kurs dersi) — 'okuma' DEĞİL!", "en": "First-year students attend large lectures in the hall and smaller practice lessons in labs.", "tr": "Birinci sınıf öğrencileri amfide büyük derslere, laboratuvarlarda ise daha küçük uygulama derslerine katılır.", "n": "FARK: 'lecture' = üniversite amfi dersi veya konuşmacının verdiği konferans ('attend/give a lecture'). 'lesson' = okul/dil/müzik/sürüş dersi ('driving lesson'). Fransızca gibi 'okuma' anlamına GELMEZ!" }
+    ]
+  },
+  "B1-1110": {
+    "ex": "Could you help me lift this heavy box of books onto the top shelf?",
+    "ext": "Bu ağır kitap kutusunu en üst rafa kaldırmama yardım edebilir misin?",
+    "exs": [
+      { "k": "q", "en": "Do you need a lift to the train station after work today?", "tr": "Bugün işten sonra tren istasyonuna arabayla bırakılmaya ihtiyacın var mı?" },
+      { "k": "sense", "l": "isim: asansör (İngiliz İngilizcesi = ABD 'elevator')", "en": "The lift was out of order, so we climbed all six flights of stairs.", "tr": "Asansör arızalıydı, bu yüzden altı kat merdiveni yürüyerek çıktık." },
+      { "k": "sense", "l": "isim: arabayla bırakma (give sb a lift)", "en": "Thanks for giving me a lift in the rain — I would have been soaked!", "tr": "Yağmurda beni arabayla bıraktığın için teşekkürler — yoksa sırılsıklam olacaktım!" },
+      { "k": "sense", "l": "fiil: yasak kaldırmak / sis dağılmak / moral yükseltmek", "en": "The morning fog finally lifted around ten, revealing the snow-covered peaks.", "tr": "Sabah sisi saat on civarında nihayet dağılıp karla kaplı zirveleri ortaya çıkardı." },
+      { "k": "warn", "l": "give sb a lift (arabayla bırakmak) vs lift (UK: asansör / ABD: elevator)", "en": "In London you take the lift to the fifth floor, whereas in New York you take the elevator.", "tr": "Londra'da beşinci kata çıkmak için 'lift'e, New York'ta ise 'elevator'a binersin.", "n": "UK vs US & KALIP: İngiltere'de asansör = 'lift', ABD'de = 'elevator'. 'give someone a lift' (UK) / 'give someone a ride' (US) = birini arabayla bir yere bırakmak." }
+    ]
+  },
+  "B1-1115": {
+    "ex": "Always obey the posted speed limit when driving through residential neighborhoods.",
+    "ext": "Yerleşim mahallelerinden geçerken tabelalarda belirtilen hız sınırına daima uy.",
+    "exs": [
+      { "k": "q", "en": "Is there a strict weight limit for carry-on luggage on this budget airline?", "tr": "Bu ekonomik havayolunda el bagajı için katı bir ağırlık sınırı var mı?" },
+      { "k": "sense", "l": "fiil: sınırlamak / kısıtlamak (limit sth to)", "en": "To sleep better, try to limit your caffeine intake to two cups before noon.", "tr": "Daha iyi uyumak için kafein alımını öğleden önce iki fincanla sınırlamaya çalış." },
+      { "k": "sense", "l": "kalıp: sınırlar içinde / sabrın sınırı (within limits / push to the limit)", "en": "The steep mountain climb pushed every cyclist to the limit of their endurance.", "tr": "Dik dağ tırmanışı her bisikletçiyi dayanıklılığının sınırına kadar zorladı." },
+      { "k": "warn", "l": "limit sth TO (asla 'limit with' değil!) vs border (ülke sınırı)", "en": "Please limit your summary to two hundred words so everyone can read it quickly.", "tr": "Herkesin hızlıca okuyabilmesi için özetini lütfen iki yüz kelimeyle sınırla.", "n": "EDAT KURALI: Fiil 'limit' her zaman 'TO' edatıyla kullanılır ('limit screen time to one hour'). Ayrıca izin verilen üst sınır = 'limit' ('age/time/speed limit'); ülke sınırı = 'border'." }
+    ]
+  },
+  "B1-1119": {
+    "ex": "A new underwater rail tunnel links the European and Asian sides of the city in minutes.",
+    "ext": "Yeni bir deniz altı demir yolu tüneli şehrin Avrupa ve Asya yakalarını dakikalar içinde bağlıyor.",
+    "exs": [
+      { "k": "q", "en": "Could you send me the link to the recorded lecture from yesterday afternoon?", "tr": "Dün öğleden sonraki kayıtlı dersin bağlantısını bana gönderebilir misin?" },
+      { "k": "sense", "l": "isim: internet bağlantısı / köprü (web link)", "en": "Never click a suspicious link in an email asking for your bank password.", "tr": "Banka şifreni isteyen bir e-postadaki şüpheli bir bağlantıya asla tıklama." },
+      { "k": "sense", "l": "isim: ilişki / bağlantı (a link between A and B)", "en": "Medical studies show a clear link between regular walking and lower blood pressure.", "tr": "Tıbbi çalışmalar düzenli yürüyüş ile daha düşük tansiyon arasında net bir bağlantı gösteriyor." },
+      { "k": "sense", "l": "isim: zincir halkası (weakest link)", "en": "A chain is only as strong as its weakest link, and the same applies to cybersecurity.", "tr": "Bir zincir en zayıf halkası kadar güçlüdür; aynısı siber güvenlik için de geçerlidir." }
+    ]
+  }
+}

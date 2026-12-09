@@ -1,0 +1,200 @@
+{
+  "C1-0058": {
+    "ex": "Gale-force Atlantic swells battered the harbor breakwater for thirty-six straight hours.",
+    "ext": "Fırtına şiddetindeki Atlas Okyanusu dalgaları otuz altı saat kesintisiz liman dalgakıranını dövdü.",
+    "exs": [
+      { "k": "q", "en": "How long should you let the crepe batter rest in the fridge before pouring the first ladle?", "tr": "İlk kepçeyi dökmeden önce krep hamurunu buzdolabında ne kadar dinlendirmelisin?" },
+      { "k": "sense", "l": "mutfak isim (sayılamayan): akışkan krep / kızartma hamuru", "en": "Whisk cold sparkling water into the flour batter so the fried zucchini rings crisp up lightly.", "tr": "Kızarmış kabak halkaları hafifçe çıtır olsun diye unlu kızartma hamuruna soğuk maden suyu çırp." },
+      { "k": "sense", "l": "spor isim (sayılabilir): beyzbol veya kriket vurucusu", "en": "The left-handed batter fouled off three fastballs before lining a clean double into right field.", "tr": "Solak vurucu sağ sahaya temiz bir ikili vuruş yapmadan önce üç hızlı topu faul bölgesine vurdu." },
+      { "k": "sense", "l": "fiil: kapıya veya bir nesneye şiddetle vurmak / zorlamak (batter down)", "en": "Firefighters had to batter down the jammed steel security door to reach the smoky hallway.", "tr": "İtfaiyeciler dumanlı koridora ulaşmak için sıkışan çelik güvenlik kapısını kırarak açmak zorunda kaldı." },
+      { "k": "sense", "l": "mecazi fiil: ekonomi veya eleştiriyle ağır darbe indirmek", "en": "Six months of surging cocoa prices battered small independent chocolate makers across Europe.", "tr": "Altı ay boyunca fırlayan kakao fiyatları Avrupa genelindeki küçük bağımsız çikolata üreticilerini sarstı." },
+      { "k": "warn", "l": "Üç bambaşka anlam + sayılabilirlik: 'batter' (akışkan hamur = sayılamayan) vs 'dough' (katı hamur)", "en": "A light lemon pancake batter pours smoothly off a spoon, whereas bread dough is kneaded by hand.", "tr": "Hafif limonlu pankek hamuru kaşıktan akıcı biçimde dökülür, oysa ekmek hamuru elle yoğrulur.", "n": "Mutfakta 'batter' (sayılamayan) = kaşıkla dökülen sıvı/akışkan hamur (krep, waffle, fish and chips); 'dough' = elle yoğrulan katı hamur (ekmek, pizza). Spor anlamında 'a batter' (sayılabilir) = beyzbol/kriket vurucusu. Fiil olarak ise 'defalarca sertçe vurmak/hırpalamak'tır." }
+    ]
+  },
+  "C1-0080": {
+    "ex": "Financial advisors recommend keeping a six-month cash buffer in case an unexpected layoff strikes.",
+    "ext": "Finans danışmanları beklenmedik bir işten çıkarma ihtimaline karşı altı aylık nakit tamponu tutmayı önerir.",
+    "exs": [
+      { "k": "q", "en": "Why does the live football stream pause to buffer whenever two people join a video call?", "tr": "İki kişi görüntülü görüşmeye katıldığında canlı futbol yayını neden ara belleğe almak için duraksıyor?" },
+      { "k": "sense", "l": "bilişim isim/fiil: ara bellek / videonun tampon belleğe yüklenmesi", "en": "Preloading thirty seconds of audio into a local memory buffer prevents dropouts inside subway tunnels.", "tr": "Yerel ara belleğe otuz saniyelik ses ön yüklemek metro tünellerinde kesintileri önler." },
+      { "k": "sense", "l": "coğrafya/çevre: tampon bölge veya koruyucu kuşak (buffer zone)", "en": "A fifty-meter wooded buffer zone separates the organic orchard from the busy freight highway.", "tr": "Elli metrelik ağaçlık bir tampon kuşak organik meyve bahçesini yoğun yük otoyolundan ayırıyor." },
+      { "k": "sense", "l": "fiil: darbeyi veya olumsuz etkiyi hafifletmek (buffer against)", "en": "Long-term fixed-price grain contracts helped buffer the bakery against sudden commodity spikes.", "tr": "Uzun vadeli sabit fiyatlı tahıl sözleşmeleri fırını ani emtia sıçramalarına karşı korudu." },
+      { "k": "warn", "l": "Edat + beş alan: 'buffer sb/sth AGAINST sth' (finans, bilişim, çevre, demiryolu, kimya)", "en": "Diversifying export markets buffered the furniture maker against a downturn in any single country.", "tr": "İhracat pazarlarını çeşitlendirmek mobilya üreticisini tek bir ülkedeki durgunluğa karşı tamponladı.", "n": "'Buffer' hem isim ('cash buffer', 'buffer zone', 'memory buffer') hem de fiil ('video is buffering', 'buffer against shocks') olarak C1 İngilizcesinin en verimli sözcüklerindendir. Koruma anlamında daima 'buffer against' alır." }
+    ]
+  },
+  "C1-0104": {
+    "ex": "A sharp autumn chill settled over the mountain valley the moment the sun dropped behind the ridge.",
+    "ext": "Güneş sırtın arkasına indiği an dağ vadisinin üzerine keskin bir sonbahar ayazı çöktü.",
+    "exs": [
+      { "k": "q", "en": "How long should we chill the shortcrust pastry dough before rolling it into the tart pan?", "tr": "Turta kalıbına açmadan önce tart hamurunu ne kadar süre soğutmalıyız?" },
+      { "k": "sense", "l": "fiil (mutfak): buzdolabında soğutmak / buz gibi yapmak", "en": "Chill the glass pitcher for twenty minutes so the homemade lemonade stays crisp without melting ice.", "tr": "Ev yapımı limonata buz eritmeden ferah kalsın diye cam sürahiyi yirmi dakika soğut." },
+      { "k": "sense", "l": "günlük fiil: rahatlamak, kafa dinlemek (chill / chill out)", "en": "After submitting our final exam papers, we just wanted to chill on the grass with cold peaches.", "tr": "Final sınavı kâğıtlarımızı teslim ettikten sonra sadece soğuk şeftalilerle çimlerde yayılmak istedik." },
+      { "k": "sense", "l": "mecazi isim/deyim: ortamı buz gibi yapmak (cast a chill over / send a chill down one's spine)", "en": "News of the sudden shipyard closure cast a heavy chill over the otherwise festive town square.", "tr": "Tersanenin aniden kapanacağı haberi normalde şenlikli olan kasaba meydanına ağır bir soğukluk çöktürdü." },
+      { "k": "sense", "l": "fiziksel/duygusal fiil: iliklerine kadar dondurmak (chill to the bone)", "en": "Waiting forty minutes on an exposed ferry deck in sleet chilled every passenger to the bone.", "tr": "Sulu karda açık vapur güvertesinde kırk dakika beklemek her yolcunun iliklerine kadar donmasına yol açtı." },
+      { "k": "warn", "l": "Resmî vs gündelik ton: 'cast a chill' (edebi/haber) vs 'chill out / a chill vibe' (samimi günlük)", "en": "Her eerie campfire story sent a sudden chill down my spine despite the warm August night.", "tr": "Sıcak ağustos gecesine rağmen anlattığı ürpertici kamp ateşi hikâyesi sırtımdan aşağı bir ürperti indirdi.", "n": "'Chill' çok geniş bir üslup yelpazesine sahiptir: (1) isim: serinlik/ürperti ('a chill in the air', 'catch a chill'), (2) fiil: soğutmak ('chill the wine'), (3) deyim: 'send a chill down sb's spine' (tüylerini ürpertmek), (4) günlük konuşma: 'chill out' (sakinleşmek/dinlenmek) ve sıfat 'a really chill person' (rahat/kafa dengi)." }
+    ]
+  },
+  "C1-0108": {
+    "ex": "In the mountain dairy, artisans still churn cultured cream slowly until golden butter separates.",
+    "ext": "Dağ mandırasında ustalar altın sarısı tereyağı ayrışana kadar mayalanmış kremayı hâlâ ağır ağır yayıkta çalkalıyor.",
+    "exs": [
+      { "k": "q", "en": "Why did my stomach start to churn the second the flight attendant announced a holding pattern?", "tr": "Kabin memuru havada tur atacağımızı anons ettiği saniye midem neden altüst olmaya başladı?" },
+      { "k": "sense", "l": "doğa: denizin/suyun köpürüp çalkalanması", "en": "Twin ferry propellers churned the shallow harbor water into thick white foam.", "tr": "İkiz feribot pervaneleri sığ liman suyunu yoğun beyaz köpüklere çevirerek çalkaladı." },
+      { "k": "sense", "l": "deyim (phrasal verb): churn out (kalitesiz/seri biçimde peş peşe üretmek)", "en": "Some content farms churn out hundreds of recycled travel articles every single week.", "tr": "Bazı içerik fabrikaları her hafta yüzlerce kopya seyahat yazısını seri üretim gibi basıp çıkarıyor." },
+      { "k": "sense", "l": "iş dünyası (isim): müşteri veya çalışan kaybı / devir oranı (customer/staff churn)", "en": "Improving live phone support cut annual subscriber churn from eighteen percent down to seven.", "tr": "Canlı telefon desteğini iyileştirmek yıllık abone kayıp oranını yüzde on sekizden yediye düşürdü." },
+      { "k": "warn", "l": "Üç C1 kullanımı: 'stomach churns' (endişe/mide bulantısı), 'churn out' (seri basmak), 'customer churn' (abone kaybı)", "en": "Her stomach churned nervously as she walked up to the podium for her thesis defense.", "tr": "Tez savunması için kürsüye yürürken midesi gerginlikten düğüm düğüm oldu.", "n": "'Churn' (yayıkta dövmek) modern C1 İngilizcesinde en çok üç bağlamda parlar: (1) kaygıdan midenin bulanması ('my stomach was churning'), (2) 'churn out' (hızlı ve özenmeden seri üretmek), (3) iş/SaaS dünyasında 'churn / churn rate' (müşteri veya çalışan ayrılma oranı)." }
+    ]
+  },
+  "C1-0126": {
+    "ex": "The startled toddler clutched her grandfather's wool coat sleeve as fireworks burst overhead.",
+    "ext": "Ürken küçük çocuk başının üstünde havai fişekler patlarken dedesinin yün palto koluna sıkıca yapıştı.",
+    "exs": [
+      { "k": "q", "en": "How long did it take you to master balancing the clutch on steep cobblestone hills?", "tr": "Dik Arnavut kaldırımlı yokuşlarda debriyajı dengelemekte ustalaşman ne kadar sürdü?" },
+      { "k": "sense", "l": "otomotiv (isim): debriyaj pedalı / kavrama", "en": "Press the clutch all the way to the floor before shifting the manual gearbox into reverse.", "tr": "Düz vites kutusunu geri vitese geçirmeden önce debriyaja dibine kadar bas." },
+      { "k": "sense", "l": "moda (isim): askısız küçük el çantası (clutch bag)", "en": "She carried a beaded navy silk clutch that held just her keys, card, and concert ticket.", "tr": "İçine yalnızca anahtarını, kartını ve konser biletini sığdırdığı boncuklu lacivert ipek bir el çantası taşıdı." },
+      { "k": "sense", "l": "deyim: in the clutches of (birinin pençesinde / kıskacında)", "en": "Free debt counseling helped the small family printshop escape the clutches of predatory lenders.", "tr": "Ücretsiz borç danışmanlığı küçük aile matbaasının tefeci kredilerin pençesinden kurtulmasına yardım etti." },
+      { "k": "sense", "l": "deyim: clutch at straws (denize düşen yılana sarılır gibi zayıf umuda tutunmak)", "en": "With only ninety seconds left and three goals down, the commentator admitted they were clutching at straws.", "tr": "Sadece doksan saniye kala üç gol gerideyken yorumcu artık çaresizce saman çöpüne sarıldıklarını kabul etti." },
+      { "k": "sense", "l": "doğa/biyoloji (isim): bir kuluçka yumurta veya küçük grup (a clutch of)", "en": "Rangers cordoned off the dune path to protect a rare clutch of sea-turtle eggs.", "tr": "Korucular nadir bir deniz kaplumbağası yumurta kuluçkasını korumak için kumul patikasını şeritle kapattı." },
+      { "k": "warn", "l": "Deyimler + ABD spor argosu: 'clutch at straws', 'in the clutches of', 'clutch shot'", "en": "The veteran point guard sank a clutch three-pointer with two seconds left on the game clock.", "tr": "Deneyimli oyun kurucu maç saatinde iki saniye kala kritik anın üçlüğünü potaya gönderdi.", "n": "'Clutch' hem fiil ('sıkıca kavramak': clutch one's chest/bag) hem de dört farklı isimdir (debriyaj, el çantası, kuluçka, çoğul 'clutches' = pençe). Ayrıca ABD spor ve günlük dilinde sıfat olarak 'clutch' = 'en kritik baskı anında harika iş çıkaran' demektir!" }
+    ]
+  },
+  "C1-0145": {
+    "ex": "Smooth-talking phone scammers tried to con retired homeowners out of their life savings.",
+    "ext": "Tatlı dilli telefon dolandırıcıları emekli ev sahiplerini ömürlük birikimlerinden dolandırmaya çalıştı.",
+    "exs": [
+      { "k": "q", "en": "Have you listed all the pros and cons of moving your dental clinic to the suburbs?", "tr": "Diş kliniğini banliyölere taşımanın tüm artılarını ve eksilerini listeledin mi?" },
+      { "k": "sense", "l": "isim: dolandırıcılık, tezgâh (con artist / con man)", "en": "The rare-coin auction turned out to be an elaborate con orchestrated across three countries.", "tr": "Nadir sikke müzayedesi üç ülkeye yayılan ayrıntılı bir dolandırıcılık tezgâhı çıktı." },
+      { "k": "sense", "l": "isim: dezavantaj, eksi yön (pros and cons)", "en": "One obvious con of a top-floor walk-up apartment is hauling heavy suitcases up five flights.", "tr": "Asansörsüz en üst kat bir dairenin bariz bir eksi yönü ağır bavulları beş kat yukarı taşımaktır." },
+      { "k": "sense", "l": "fiil: kandırıp bir şey yaptırmak (con sb into + V-ing)", "en": "A fake repair invoice nearly conned the office manager into wiring four thousand euros.", "tr": "Sahte bir onarım faturası ofis yöneticisini neredeyse dört bin avro havale etmeye kandırıyordu." },
+      { "k": "sense", "l": "günlük (isim): mahkûm / eski hükümlü (ex-con)", "en": "The community kitchen pairs culinary chefs with ex-cons rebuilding their careers after release.", "tr": "Toplum mutfağı tahliye sonrası kariyerlerini yeniden kuran eski hükümlüleri aşçılarla eşleştiriyor." },
+      { "k": "warn", "l": "Yapı + çekim: 'con sb OUT OF sth' & 'con sb INTO + V-ing' ('n' çiftlenir: conned, conning!)", "en": "Before accepting the overseas transfer, they spent a quiet evening weighing every pro and con.", "tr": "Yurt dışı görev değişikliğini kabul etmeden önce her artı ve eksiyi tartarak sakin bir akşam geçirdiler.", "n": "'Con' fiil olarak çift 'n' ile çekilir ('conned, conning') ve iki kalıpla kurulur: 'con sb out of money' (parasını dolandırmak) ve 'con sb into doing sth' (kandırıp yaptırmak). İsim olarak ise hem 'dolandırıcılık' ('confidence trick' kısaltması) hem de 'eksi yön' ('pros and cons') demektir." }
+    ]
+  },
+  "C1-0175": {
+    "ex": "Public radio earned wide praise for its balanced, on-the-ground coverage of the coastal floods.",
+    "ext": "Kamu radyosu kıyı sellerine dair dengeli ve sahadan haber kapsamıyla geniş övgü topladı.",
+    "exs": [
+      { "k": "q", "en": "Does your travel insurance provide full medical coverage for high-altitude mountain trekking?", "tr": "Seyahat sigortan yüksek irtifa dağ yürüyüşleri için tam tıbbi teminat sağlıyor mu?" },
+      { "k": "sense", "l": "sigorta: teminat, sigorta kapsamı", "en": "Check your homeowner policy closely because standard plans rarely include earthquake coverage.", "tr": "Ev sigortası poliçeni yakından incele çünkü standart paketler nadiren deprem teminatı içerir." },
+      { "k": "sense", "l": "telekom/teknoloji: şebeke veya uydu kapsama alanı", "en": "Two new solar repeater towers finally brought reliable cellular coverage to the mountain pass.", "tr": "İki yeni güneş enerjili aktarıcı kule sonunda dağ geçidine güvenilir cep telefonu kapsama alanı getirdi." },
+      { "k": "sense", "l": "halk sağlığı / eğitim: aşılama veya konu kapsama oranı", "en": "Mobile clinics raised childhood measles vaccine coverage above ninety-six percent across rural counties.", "tr": "Gezici klinikler kırsal ilçelerde çocukluk çağı kızamık aşılama kapsamını yüzde doksan altının üzerine çıkardı." },
+      { "k": "warn", "l": "Sayılamayan isim: 'coverage' (ASLA 'a coverage' veya 'coverages' değil!)", "en": "Live television coverage of the women's volleyball final broke domestic viewership records.", "tr": "Kadınlar voleybol finalinin canlı televizyon yayını yurt içi izlenme rekorlarını kırdı.", "n": "'Coverage' dört büyük C1 alanında da (medya yayını, sigorta teminatı, şebeke sinyali, aşılama/müfredat kapsamı) SAYILAMAYAN isimdir: 'live coverage', 'broad coverage', 'health coverage' (önüne 'a' gelmez!)." }
+    ]
+  },
+  "C1-0184": {
+    "ex": "Refineries process heavy crude oil into diesel, jet fuel, and industrial lubricants.",
+    "ext": "Rafineriler ağır ham petrolü dizel, jet yakıtı ve endüstriyel yağlara işler.",
+    "exs": [
+      { "k": "q", "en": "Why did he ruin a warm farewell dinner by telling such a crude, embarrassing joke?", "tr": "Sıcak bir veda yemeğini neden bu kadar kaba ve utandırıcı bir şaka yaparak mahvetti?" },
+      { "k": "sense", "l": "kaba taslak, basit, yaklaşık (crude estimate / model / method)", "en": "Even a crude back-of-the-envelope calculation showed the ferry route would lose money in winter.", "tr": "Kâğıt arkasında yapılan kaba bir hesap bile feribot hattının kışın zarar edeceğini gösterdi." },
+      { "k": "sense", "l": "ilkel, özensiz yapılmış (crude shelter / tool / sketch)", "en": "Stranded hikers built a crude windbreak from fallen pine boughs until rescue arrived.", "tr": "Mahsur kalan yürüyüşçüler kurtarma ekibi gelene kadar devrilmiş çam dallarından ilkel bir rüzgâr siperi kurdu." },
+      { "k": "sense", "l": "kaba, müstehcen, terbiyesiz (crude humor / remark / language)", "en": "The comedy festival dropped one act after audiences complained about crude, lazy stereotypes.", "tr": "İzleyiciler kaba ve tembel klişelerden şikâyet edince komedi festivali bir gösteriyi programdan çıkardı." },
+      { "k": "warn", "l": "Üç ayrı C1 anlamı: 'ham madde' (crude oil/sugar), 'kabaca/ilkel' (crude estimate), 'kaba/edepsiz' (crude joke)", "en": "In crude terms, doubling ferry frequency will require hiring forty additional deckhands.", "tr": "Kaba hatlarıyla söylemek gerekirse, vapur sıklığını iki katına çıkarmak kırk ek gemici alımını gerektirecek.", "n": "'Crude' bağlama göre tamamen farklı tonlar taşır: ekonomide 'crude oil' (ham petrol — tek başına 'crude' diye de geçer!), bilimde 'a crude measure/estimate' (hassas olmayan kabaca ölçüm), günlük dilde ise 'crude humor' (kaba/müstehcen espri)." }
+    ]
+  },
+  "C1-0232": {
+    "ex": "Contactless lobby kiosks now dispense boarding passes and luggage tags in under twenty seconds.",
+    "ext": "Temassız lobi kioskları artık yirmi saniyenin altında biniş kartı ve bagaj etiketi veriyor.",
+    "exs": [
+      { "k": "q", "en": "Can a community pharmacist legally dispense antibiotics here without a physician's signed prescription?", "tr": "Burada bir mahalle eczacısı hekimin imzalı reçetesi olmadan yasal olarak antibiyotik verebilir mi?" },
+      { "k": "sense", "l": "tıp/eczacılık: reçeteli ilaç hazırlayıp vermek", "en": "Before dispensing the eye drops, the pharmacist carefully explained how to store them cool.", "tr": "Göz damlasını vermeden önce eczacı onu nasıl serin saklayacağını dikkatle anlattı." },
+      { "k": "sense", "l": "hukuk/resmî: adalet dağıtmak veya öğüt vermek (dispense justice/advice)", "en": "Rural circuit judges traveled from town to town to dispense justice fairly and promptly.", "tr": "Gezici bölge yargıçları adaleti adil ve hızlı biçimde tesis etmek için kasabadan kasabaya dolaşırdı." },
+      { "k": "sense", "l": "altın C1 phrasal verb: dispense with (gereksiz görüp vazgeçmek / kaldırmak)", "en": "Since everyone knew each other well, the chair suggested we dispense with formal introductions.", "tr": "Herkes birbirini iyi tanıdığı için oturum başkanı resmî tanışmaları atlamamızı önerdi." },
+      { "k": "warn", "l": "Dikkat: 'dispense sth' (dağıtmak/vermek) vs 'dispense WITH sth' (vazgeçmek/kaldırmak) — ZIT anlam!", "en": "Modern smartphones allowed most travelers to dispense with separate paper road maps.", "tr": "Modern akıllı telefonlar çoğu gezginin ayrı kâğıt yol haritalarına ihtiyaç duymadan yola çıkmasını sağladı.", "n": "Çok kritik edat farkı! Edatsız 'dispense cash/medicine/advice' = vermek, dağıtmak; 'dispense WITH sth' = bir şeye artık gerek görmeyip tamamen kaldırmak/bırakmak ('dispense with formalities') demektir!" }
+    ]
+  },
+  "C1-0265": {
+    "ex": "After five summers of sea salt and sunshine, the elastic in my swimming trunks finally gave out.",
+    "ext": "Beş yazlık deniz tuzu ve güneşin ardından yüzme şortumun lastiği sonunda kendini saldı.",
+    "exs": [
+      { "k": "q", "en": "Why is consumer demand for luxury airline tickets far more elastic than demand for daily commuter rail?", "tr": "Lüks uçak biletlerine olan tüketici talebi günlük banliyö treni talebinden neden çok daha esnektir?" },
+      { "k": "sense", "l": "sıfat (fiziksel): esnek, gerilip eski hâline dönen", "en": "Healthy young skin contains abundant elastic collagen fibers that bounce back smoothly.", "tr": "Sağlıklı genç cilt pürüzsüzce eski hâline dönen bol miktarda esnek kolajen lifi içerir." },
+      { "k": "sense", "l": "ekonomi (sıfat): fiyata duyarlı, esnek talep/arz (elastic demand)", "en": "Because travelers have many holiday options, hotel demand is highly elastic when rates climb.", "tr": "Gezginlerin çok sayıda tatil seçeneği olduğundan fiyatlar yükseldiğinde otel talebi son derece esnektir." },
+      { "k": "sense", "l": "mecazi (sıfat): lastik gibi her yöne çekilebilen, gevşek (elastic rules/definition)", "en": "Auditors criticized the contract's overly elastic definition of incidental travel expenses.", "tr": "Denetçiler sözleşmenin olağan dışı seyahat giderlerine dair aşırı lastikli tanımını eleştirdi." },
+      { "k": "warn", "l": "İsim vs sıfat: 'the elastic' (sayılamayan: giysi lastiği) & 'an elastic band' (paket lastiği)", "en": "She wrapped a thick elastic band around the bundle of vintage tram tickets.", "tr": "Eski tramvay biletleri destesinin etrafına kalın bir paket lastiği sardı.", "n": "İsim olarak 'elastic' (sayılamayan) = giysi veya kumaşın içindeki lastik şerit ('the elastic snapped'). Paket lastiği için BK'da 'elastic band', ABD'de çoğunlukla 'rubber band' kullanılır." }
+    ]
+  },
+  "C1-0316": {
+    "ex": "Stop fiddling with the thermostat dial every ten minutes or the boiler will never settle.",
+    "ext": "On dakikada bir termostat düğmesiyle oynamayı bırak, yoksa kombi hiç dengelenmeyecek.",
+    "exs": [
+      { "k": "q", "en": "Did anyone notice him nervously fiddling with his wedding ring throughout the press briefing?", "tr": "Basın toplantısı boyunca yüzüğüyle gergin biçimde oynadığını fark eden oldu mu?" },
+      { "k": "sense", "l": "müzik (isim/fiil): halk müziği kemanı / keman çalmak", "en": "Every Thursday evening, two Irish fiddles and an accordion fill the cozy corner pub with reels.", "tr": "Her perşembe akşamı iki İrlanda kemanı ve bir akordeon sıcak köşe barını halk dansı ezgileriyle doldurur." },
+      { "k": "sense", "l": "deyim: fit as a fiddle (turp gibi, sapasağlam)", "en": "At eighty-three, my grandfather stays fit as a fiddle by swimming every morning and tending figs.", "tr": "Seksen üç yaşındaki dedem her sabah yüzerek ve incir ağaçlarıyla ilgilenerek turp gibi kalıyor." },
+      { "k": "sense", "l": "deyim: play second fiddle (ikinci planda kalmak)", "en": "After ten years as assistant director, she refused to play second fiddle on another studio project.", "tr": "On yıl yönetmen yardımcılığı yaptıktan sonra bir stüdyo projesinde daha ikinci planda kalmayı reddetti." },
+      { "k": "sense", "l": "BK günlük fiil/isim: hesaplarda hile yapmak / dalavere (fiddle the books/expenses)", "en": "Digital mileage trackers made it impossible for sales reps to fiddle their monthly travel claims.", "tr": "Dijital kilometre takipçileri satış temsilcilerinin aylık yol masrafı beyanlarıyla oynamasını imkânsız kıldı." },
+      { "k": "warn", "l": "Edat + deyimler: 'fiddle WITH sth' (kurcalamak), 'fit as a fiddle', 'play second fiddle to sb'", "en": "He spent all Saturday morning fiddling with the carburetor until the vintage Vespa purred smoothly.", "tr": "Eski Vespa pürüzsüzce çalışana kadar bütün cumartesi sabahını karbüratörü kurcalayarak geçirdi.", "n": "'Fiddle' C1'de hem 'fiddle with' (sinirli/meraklı biçimde kurcalamak veya ince ayar yapmak) hem de üç müthiş deyimle karşımıza çıkar: 'fit as a fiddle' (turp gibi), 'play second fiddle' (ikinci rolde kalmak), BK 'fiddle the books' (muhasebe hilesi yapmak)." }
+    ]
+  },
+  "C1-0325": {
+    "ex": "Before signing the house sale contract, clarify which brass light fixtures stay with the property.",
+    "ext": "Ev satış sözleşmesini imzalamadan önce hangi pirinç aydınlatma armatürlerinin mülkte kalacağını netleştir.",
+    "exs": [
+      { "k": "q", "en": "Which weekend league fixtures are most likely to be postponed if heavy snow hits the plateau?", "tr": "Yaylaya yoğun kar düşerse hangi hafta sonu lig maçlarının ertelenme olasılığı en yüksek?" },
+      { "k": "sense", "l": "hukuk/emlak kalıbı: fixtures and fittings (demirbaşlar ve donanım)", "en": "The agreed purchase price includes all built-in kitchen cabinets, fixtures, and fittings.", "tr": "Anlaşılan satış fiyatına tüm ankastre mutfak dolapları, sabit tesisat ve demirbaşlar dâhildir." },
+      { "k": "sense", "l": "BK spor: fikstür / planlanmış resmi maç", "en": "A congested December fixture list forced the manager to rotate five starting midfielders.", "tr": "Sıkışık aralık maç takvimi teknik direktörü ilk on birden beş orta saha oyuncusunu dinlendirmeye zorladı." },
+      { "k": "sense", "l": "mecazi: bir yerin demirbaşı, vazgeçilmez parçası (a permanent fixture)", "en": "With his checkered cap and whistling kettle, the tea seller has been a beloved fixture of the pier for forty years.", "tr": "Kareli kasketi ve ıslık çalan demliğiyle çaycı kırk yıldır iskelenin sevilen bir demirbaşı oldu." },
+      { "k": "warn", "l": "Üç ayrı bağlam: bina sabit tesisatı ('light/bathroom fixtures'), BK spor maçı, mecazi 'permanent fixture'", "en": "Upgrading to low-flow bathroom fixtures cut the boutique hotel's water bill by thirty percent.", "tr": "Düşük debili banyo armatürlerine geçmek butik otelin su faturasını yüzde otuz düşürdü.", "n": "Emlakta 'fixture' = binaya sabitlenmiş tesisat (musluk, avize, radyatör). BK spor İngilizcesinde 'fixture' = takvimdeki resmi maç ('Saturday's fixtures'). Mecazda 'a fixture of/in' = artık orayla özdeşleşmiş kişi veya etkinliktir." }
+    ]
+  },
+  "C1-0332": {
+    "ex": "Wild rosemary and caper bushes flourish effortlessly in dry, rocky Mediterranean limestone crevices.",
+    "ext": "Yabani biberiye ve kapari çalıları kurak, kayalık Akdeniz kireç taşı çatlaklarında zahmetsizce serpilip gelişir.",
+    "exs": [
+      { "k": "q", "en": "What policies helped independent neighborhood cinemas flourish again in several European capitals?", "tr": "Avrupa'nın birçok başkentinde bağımsız mahalle sinemalarının yeniden serpilmesine hangi politikalar yardımcı oldu?" },
+      { "k": "sense", "l": "fiil (iş/sanat/insan): serpilmek, parlak biçimde gelişmek", "en": "Under a supportive mentor, the shy junior architect flourished into one of the studio's sharpest leads.", "tr": "Destekleyici bir mentorun yanında çekingen genç mimar stüdyonun en keskin liderlerinden birine dönüştü." },
+      { "k": "sense", "l": "fiil: dikkat çekmek için havada gösterişle sallamak", "en": "The defense attorney flourished the original dated shipping receipt in front of the silent jury.", "tr": "Savunma avukatı sessiz jürinin önünde tarihli orijinal sevkiyat makbuzunu gösterişle havaya kaldırdı." },
+      { "k": "sense", "l": "isim + deyim: gösterişli hareket / süslü dokunuş (with a flourish)", "en": "The waiter lifted the silver cloche with a theatrical flourish, revealing steaming roasted figs.", "tr": "Garson tiyatral bir el hareketiyle gümüş kapağı kaldırarak buharı tüten fırınlanmış incirleri ortaya çıkardı." },
+      { "k": "sense", "l": "yazı/müzik (isim): kaligrafik süs kıvrımı veya kısa trompet fanfarı", "en": "The calligrapher finished the wedding certificate with a delicate gold-ink flourish beneath the date.", "tr": "Hattat nikâh belgesini tarihin altına attığı zarif altın mürekkepli süslü bir kıvrımla tamamladı." },
+      { "k": "warn", "l": "İki zıt ton: geçişsiz 'flourish' (serpilip gelişmek) vs geçişli 'flourish sth' (gösterişle sallamak)", "en": "Traditional ceramic arts began to flourish anew once younger designers blended old glazes with clean forms.", "tr": "Genç tasarımcılar eski sırları yalın formlarla harmanlayınca geleneksel seramik sanatları yeniden canlandı.", "n": "'Flourish' nesnesizken ('businesses flourish') = 'thrive' (gürbüzce gelişmek); nesne alınca ('flourish a sword/receipt') = 'herkesin göreceği biçimde gösterişle sallamak'tır. İsim kalıbı 'with a flourish' = 'havalı/gösterişli bir jestle' demektir." }
+    ]
+  },
+  "C1-0362": {
+    "ex": "Visitors are welcome to stroll through the palace gardens and wooded grounds until dusk.",
+    "ext": "Ziyaretçiler gün batımına kadar saray bahçelerinde ve ağaçlık arazide yürüyüş yapmaya davetlidir.",
+    "exs": [
+      { "k": "q", "en": "On what legal grounds did the appellate panel overturn the district court's zoning ruling?", "tr": "Temyiz kurulu bölge mahkemesinin imar kararını hangi hukuki gerekçelerle bozdu?" },
+      { "k": "sense", "l": "hukuk/mantık: gerekçe, haklı sebep (grounds for / on the grounds of/that)", "en": "Repeated safety violations constitute clear legal grounds for immediate dismissal.", "tr": "Tekrarlanan güvenlik ihlalleri derhâl işten çıkarma için açık yasal gerekçe oluşturur." },
+      { "k": "sense", "l": "bağlaç kalıbı: on the grounds that (... gerekçesiyle)", "en": "The committee rejected the billboard permit on the grounds that it blocked sightlines to the castle.", "tr": "Komite kaleye olan görüş hattını kapattığı gerekçesiyle reklam panosu iznini reddetti." },
+      { "k": "sense", "l": "mutfak: kahve telvesi (coffee grounds)", "en": "Do not tip spent coffee grounds down narrow kitchen drains; add them to the garden compost instead.", "tr": "Kullanılmış kahve telvesini dar mutfak giderine dökme; bunun yerine bahçe kompostuna ekle." },
+      { "k": "sense", "l": "deyim: grounds for optimism / concern (iyimserlik / endişe için sebep)", "en": "Falling battery prices and faster permitting give climate researchers solid grounds for optimism.", "tr": "Düşen batarya fiyatları ve hızlanan izin süreçleri iklim araştırmacılarına iyimserlik için sağlam gerekçeler veriyor." },
+      { "k": "warn", "l": "Daima ÇOĞUL: bu üç anlamda tekil 'ground' KULLANILMAZ! ('on the grounds that', 'coffee grounds', 'hospital grounds')", "en": "She resigned on health grounds after twenty-two demanding years running the trauma ward.", "tr": "Travma servisini yönettiği yirmi iki zorlu yılın ardından sağlık gerekçeleriyle görevinden ayrıldı.", "n": "Tekil 'ground' = yer/toprak; ancak ÇOĞUL 'grounds' üç hayati C1 anlamı taşır: (1) büyük bir binayı çevreleyen bahçe/arazi ('school/hospital grounds'), (2) hukuki/mantıksal gerekçe ('on medical grounds', 'on the grounds that...', 'grounds for divorce'), (3) kahve telvesi ('coffee grounds')." }
+    ]
+  },
+  "C1-0367": {
+    "ex": "Pressurized water began to gush from the cracked street main seconds after the excavator struck it.",
+    "ext": "Ekskavatör çarptıktan saniyeler sonra çatlayan ana cadde borusundan basınçlı su fışkırmaya başladı.",
+    "exs": [
+      { "k": "q", "en": "Why do celebrity interviewers still gush over mediocre films during red-carpet broadcasts?", "tr": "Ünlü röportajcıları kırmızı halı yayınlarında sıradan filmleri neden hâlâ abartılı coşkuyla övüyor?" },
+      { "k": "sense", "l": "mecazi fiil: abartılı coşkuyla övmek / taşkınca konuşmak (gush over/about)", "en": "Food travelers continued to gush about the tiny İzmir bakery's warm pistachio boyoz all summer.", "tr": "Gastronomi gezginleri bütün yaz İzmir'deki o minik fırının sıcak fıstıklı boyozunu yere göğe sığdıramadı." },
+      { "k": "sense", "l": "isim: ani sıvı veya hava fışkırması (a gush of)", "en": "Opening the relief valve released a brief, loud gush of white steam across the boiler room.", "tr": "Tahliye vanasını açmak kazan dairesine kısa ve gürültülü bir beyaz buhar fışkırması saldı." },
+      { "k": "sense", "l": "mecazi isim: duygu veya söz taşkınlığı", "en": "After reading the acceptance email, she burst into a joyful gush of phone calls to her family.", "tr": "Kabul e-postasını okuduktan sonra ailesine neşeli bir telefon yağmuruyla duygularını coşkuyla döktü." },
+      { "k": "warn", "l": "Ton uyarısı: 'gush over/about' genelde 'biraz aşırı/abartılı övmek' iması taşır!", "en": "Critics noted that the biography gushed uncritically over its subject's early career.", "tr": "Eleştirmenler biyografinin konu aldığı kişinin ilk yıllarını hiç eleştirmeden aşırı coşkuyla övdüğünü belirtti.", "n": "Fiziksel anlamda 'gush' = bolca ve hızla fışkırmak ('oil/blood/water gushed out'). İnsan konuşması için 'gush about/over sth' ise çoğu zaman 'fazla duygusal, abartılı biçimde övmek' anlamına gelir." }
+    ]
+  },
+  "C1-0373": {
+    "ex": "Security analysts proved that an unpatched office router let attackers hack into the billing database.",
+    "ext": "Güvenlik analistleri yamalanmamış bir ofis yönlendiricisinin saldırganların fatura veri tabanına sızmasına yol açtığını kanıtladı.",
+    "exs": [
+      { "k": "q", "en": "What tiny kitchen hack saves you the most prep time on busy weeknights?", "tr": "Yoğun hafta içi akşamlarında sana en çok hazırlık süresi kazandıran minik mutfak püf noktası hangisi?" },
+      { "k": "sense", "l": "fiil (gerçek anlam): balta veya palayla kabaca kesip yarmak", "en": "Botanists had to hack their way through waist-high brambles to reach the forgotten stone spring.", "tr": "Botanikçiler unutulmuş taş pınara ulaşmak için bel hizasındaki böğürtlen çalılarını keserek yol açmak zorunda kaldı." },
+      { "k": "sense", "l": "günlük isim: pratik çözüm, hayat kolaylaştıran püf noktası (life hack)", "en": "Freezing leftover fresh herbs in olive oil inside ice trays is a simple cooking hack that works.", "tr": "Artan taze otları buz kalıplarında zeytinyağıyla dondurmak gerçekten işe yarayan basit bir mutfak püf noktasıdır." },
+      { "k": "sense", "l": "bilişim isim: siber saldırı / veri sızıntısı", "en": "Following the massive customer-data hack, the retailer mandated two-factor login for every employee.", "tr": "Büyük müşteri verisi siber saldırısının ardından perakendeci her çalışan için iki adımlı girişi zorunlu kıldı." },
+      { "k": "sense", "l": "medya/edebiyat isim (küçümseyici): para için sıradan işler yazan kalemşor", "en": "Rival columnists dismissed him as a partisan political hack rather than a serious reporter.", "tr": "Rakip köşe yazarları onu ciddi bir gazeteciden çok taraflı bir kalemşor olarak küçümsedi." },
+      { "k": "sense", "l": "günlük deyim: can't hack it (dayanamamak, altından kalkamamak)", "en": "Two new interns quit within a month because they simply could not hack the pre-dawn bakery shifts.", "tr": "İki yeni stajyer gün doğumu öncesi fırın vardiyalarına dayanamadıkları için bir ay içinde işi bıraktı." },
+      { "k": "warn", "l": "Edat + çok anlamlılık: 'hack into a system', 'hack through', 'life hack', 'journalistic hack', 'can't hack it'", "en": "She developed a dry, hacking cough after spending three hours sanding old plaster without a mask.", "tr": "Maskesiz üç saat eski sıva zımparaladıktan sonra kuru, kesik kesik bir öksürük tuttu.", "n": "'Hack' İngilizcenin en çok yüzlü C1 sözcüklerindendir: (1) bilişim: 'hack (into) a network', (2) doğramak/yarmak: 'hack through jungle', (3) pratik ipucu: 'life hack', (4) küçümseyici: 'a political/tabloid hack' (kalemşor), (5) 'can't hack it' (baş edememek), (6) 'a hacking cough' (kuru, sarsıcı öksürük)!" }
+    ]
+  },
+  "C1-0464": {
+    "ex": "One momentary lapse in concentration allowed the chess grandmaster to trap her opponent's queen.",
+    "ext": "Anlık bir konsantrasyon dalgınlığı satranç büyükustasının rakibinin vezirini tuzağa düşürmesini sağladı.",
+    "exs": [
+      { "k": "q", "en": "Will my professional nursing license automatically lapse if I forget to log continuing-education credits?", "tr": "Sürekli eğitim kredilerini kaydetmeyi unutursam mesleki hemşirelik ruhsatımın geçerliliği kendiliğinden sona erer mi?" },
+      { "k": "sense", "l": "isim: muhakeme veya hafıza hatası (lapse of judgment / memory)", "en": "Posting an unverified client chart online was a serious lapse of professional judgment.", "tr": "Doğrulanmamış bir müşteri tablosunu çevrimiçi paylaşmak ciddi bir mesleki muhakeme hatasıydı." },
+      { "k": "sense", "l": "isim: aradan geçen süre (lapse of time)", "en": "After a lapse of eleven years, the two architectural studios reunited to design the waterfront library.", "tr": "Aradan geçen on bir yılın ardından iki mimarlık stüdyosu sahil kütüphanesini tasarlamak için yeniden bir araya geldi." },
+      { "k": "sense", "l": "fiil (hukuk/abonelik): süresi dolup geçerliliğini yitirmek", "en": "Because nobody paid the annual domain renewal invoice, the museum's website briefly lapsed.", "tr": "Yıllık alan adı yenileme faturasını kimse ödemediği için müzenin web sitesi kısa süreliğine düştü." },
+      { "k": "sense", "l": "fiil: eski alışkanlığa, dile veya sessizliğe kaymak (lapse into)", "en": "Whenever he grew exhausted late at night, the bilingual playwright would lapse effortlessly into Ladino.", "tr": "Gece geç saatlerde yorulduğunda iki dilli oyun yazarı farkında olmadan akıcı biçimde Ladinoya kayardı." },
+      { "k": "warn", "l": "İsim eşdizimleri + fiil edatı: 'lapse of memory/judgment/concentration' & 'lapse INTO silence/old habits'", "en": "A single dietary lapse on vacation does not erase six months of steady healthy cooking.", "tr": "Tatildeki tek bir diyet kaçamağı altı aylık düzenli sağlıklı beslenmeyi silip atmaz.", "n": "'Lapse' isim olarak (1) kısa dikkat/hafıza/muhakeme hatası, (2) geçen zaman aralığı ('after a lapse of...'); fiil olarak (3) üyelik/sigorta/anlaşmanın yenilenmeyip düşmesi, (4) 'lapse INTO' kalıbıyla eski hâle/sessizliğe/kötü alışkanlığa geri dönmek demektir." }
+    ]
+  }
+}

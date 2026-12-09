@@ -1,0 +1,272 @@
+{
+  "ED-151": {
+    "exs": [
+      { "k": "ex", "en": "Even when the referee made a terrible call, the captain refused to lose his temper.", "tr": "Hakem berbat bir karar verdiğinde bile kaptan sinirine hâkim olmayı başardı." },
+      { "k": "sense", "l": "Birisinin üstüne patlamak (with)", "en": "She apologized afterward for losing her temper with the intern during the rush.", "tr": "Yoğunluk sırasında stajyere patladığı için sonrasında özür diledi." },
+      { "k": "dial", "en": "A: Did the meeting really get that heated? / B: Yeah, Mark completely lost his temper and walked out.", "tr": "A: Toplantı gerçekten o kadar hararetlendi mi? / B: Evet, Mark'ın tepesi tamamen attı ve çıkıp gitti." },
+      { "k": "q", "en": "What helps you cool down right before you're about to lose your temper?", "tr": "Tam tepen atmak üzereyken sakinleşmene ne yardımcı oluyor?" },
+      { "k": "warn", "l": "İyelik zamiri uyumu: lose temper değil", "bad": "He lost temper when the printer jammed.", "good": "He lost his temper when the printer jammed.", "en": "Losing your temper in a negotiation almost always hands the advantage to the other side.", "tr": "Pazarlıkta sinirine yenik düşmek neredeyse her zaman avantajı karşı tarafa verir.", "n": "'Temper' önüne mutlaka özneye uygun iyelik zamiri gelir: 'lose my / his / her / your temper'." }
+    ]
+  },
+  "ED-152": {
+    "exs": [
+      { "k": "ex", "en": "We hesitated for two days and ended up missing the chance to rent that sunny loft.", "tr": "İki gün tereddüt ettik ve sonunda o güneşli loftu kiralama fırsatını kaçırdık." },
+      { "k": "sense", "l": "Büyük kariyer fırsatı", "en": "Don't miss the opportunity to ask the guest speaker questions after the panel.", "tr": "Panelden sonra konuk konuşmacıya soru sorma fırsatını kaçırma." },
+      { "k": "dial", "en": "A: Did you manage to see the exhibition before it closed? / B: Sadly no—I completely missed the chance.", "tr": "A: Sergiyi kapanmadan önce görebildin mi? / B: Maalesef hayır—fırsatı tamamen kaçırdım." },
+      { "k": "q", "en": "Is there an opportunity you missed years ago that still pops into your head?", "tr": "Yıllar önce kaçırdığın ve hâlâ aklına gelen bir fırsat var mı?" },
+      { "k": "warn", "l": "Fiil eşdizimi: escape a chance değil", "bad": "I don't want to escape this opportunity.", "good": "I don't want to miss this opportunity.", "en": "Booking early ensures you won't miss the chance to get front-row seats.", "tr": "Erken rezervasyon ön sıra koltuk alma şansını kaçırmamanı garanti eder.", "n": "Türkçe 'fırsatı kaçırmak' yüzünden 'escape' veya 'lose a chance' yerine doğal eşdizim 'miss a chance/opportunity' kullanılır." }
+    ]
+  },
+  "ED-153": {
+    "exs": [
+      { "k": "ex", "en": "He slept right through two alarms and missed his morning flight to Frankfurt.", "tr": "İki alarmı da duymadan uyudu ve Frankfurt'a giden sabah uçağını kaçırdı." },
+      { "k": "sense", "l": "Otobüsü saniyelerle kaçırmak", "en": "I sprinted to the corner only to watch myself miss the bus by ten seconds.", "tr": "Köşeye kadar depar attım ama otobüsü on saniyeyle kaçırmamı izlemekle yetindim." },
+      { "k": "dial", "en": "A: Why are you still sitting at the terminal? / B: Security took forever, so I missed my flight by five minutes.", "tr": "A: Neden hâlâ terminalde oturuyorsun? / B: Güvenlik bitmek bilmedi, bu yüzden uçağımı beş dakikayla kaçırdım." },
+      { "k": "q", "en": "Have you ever missed a flight and had to sleep overnight at the airport?", "tr": "Hiç uçak kaçırıp geceyi havalimanında uyuyarak geçirmek zorunda kaldın mı?" },
+      { "k": "warn", "l": "Fiil eşdizimi: lose the bus değil", "bad": "Hurry up or we will lose the last bus.", "good": "Hurry up or we will miss the last bus.", "en": "Missing one commuter bus during rush hour can easily make you half an hour late.", "tr": "Yoğun saatte tek bir banliyö otobüsünü kaçırmak seni kolayca yarım saat geciktirebilir.", "n": "Toplu taşıma veya uçağı kaçırmak asla 'lose' değildir; mutlaka 'miss a flight/bus/train' kullanılır." }
+    ]
+  },
+  "ED-154": {
+    "exs": [
+      { "k": "ex", "en": "Focusing only on test scores misses the whole point of learning a language.", "tr": "Sadece sınav puanlarına odaklanmak dil öğrenmenin bütün amacını kaçırmak olur." },
+      { "k": "sense", "l": "Esas meseleyi kaçırmak", "en": "If you think this argument is about dirty dishes, you're totally missing the point.", "tr": "Bu tartışmanın kirli bulaşıklarla ilgili olduğunu sanıyorsan asıl noktayı tamamen kaçırıyorsun." },
+      { "k": "dial", "en": "A: So we should just buy cheaper coffee beans? / B: You're missing the point—it's not about money, it's about waste.", "tr": "A: Yani sadece daha ucuz kahve çekirdeği mi alalım? / B: Asıl noktayı kaçırıyorsun—mesele para değil, israf." },
+      { "k": "q", "en": "Wait, did I miss the point of the article, or was the author being sarcastic?", "tr": "Dur, makalenin asıl noktasını mı kaçırdım yoksa yazar alaycı mıydı?" },
+      { "k": "warn", "l": "Belirli artikel: miss the point", "bad": "I think you missed a point of my story.", "good": "I think you missed the point of my story.", "en": "He skimmed the email so fast that he missed the main point entirely.", "tr": "E-postayı o kadar hızlı gözden geçirdi ki ana noktayı tamamen kaçırdı.", "n": "'Asıl noktayı kaçırmak' deyiminde her zaman 'the' kullanılır: 'miss the point'." }
+    ]
+  },
+  "ED-155": {
+    "exs": [
+      { "k": "ex", "en": "She missed the scholarship deadline by twenty minutes because the portal crashed.", "tr": "Portal çöktüğü için burs başvuru tarihini yirmi dakikayla kaçırdı." },
+      { "k": "sense", "l": "İş / proje gecikmesi", "en": "In ten years of freelancing, he has never missed a single deadline.", "tr": "On yıllık serbest çalışmasında tek bir teslim tarihini bile kaçırmadı." },
+      { "k": "dial", "en": "A: Are we going to finish the tax forms before midnight? / B: We have to—if we miss the deadline, there's a steep penalty.", "tr": "A: Vergi formlarını gece yarısından önce bitirebilecek miyiz? / B: Bitirmeliyiz—son tarihi kaçırırsak yüklü ceza var." },
+      { "k": "q", "en": "What's the best way to tell a client early if you're going to miss a deadline?", "tr": "Bir teslim tarihini kaçıracaksan bunu müşteriye erkenden söylemenin en iyi yolu nedir?" },
+      { "k": "warn", "l": "Zıt eşdizim çifti: meet vs miss a deadline", "bad": "We lost the project deadline by two days.", "good": "We missed the project deadline by two days.", "en": "Breaking a giant task into small checkpoints keeps you from missing a deadline.", "tr": "Devasa bir işi küçük ara hedeflere bölmek teslim tarihini kaçırmanı önler.", "n": "Teslim tarihine yetişmek = 'meet a deadline', kaçırmak = 'miss a deadline' (asla 'lose/pass a deadline' değil)." }
+    ]
+  },
+  "ED-156": {
+    "exs": [
+      { "k": "ex", "en": "The neighborhood association holds a monthly meeting at the community library.", "tr": "Mahalle derneği halk kütüphanesinde aylık toplantı düzenliyor." },
+      { "k": "sense", "l": "Kısa / çevrimiçi toplantı", "en": "Instead of writing twenty emails, let's hold a ten-minute meeting to align.", "tr": "Yirmi e-posta yazmak yerine hizalanmak için on dakikalık bir toplantı yapalım." },
+      { "k": "dial", "en": "A: Where is everyone from the product team? / B: They're holding a quick meeting in the glass conference room.", "tr": "A: Ürün ekibinden herkes nerede? / B: Cam toplantı odasında hızlı bir toplantı yapıyorlar." },
+      { "k": "q", "en": "Do we really need to hold a meeting for this, or can we settle it in chat?", "tr": "Bunun için gerçekten toplantı yapmamız gerekiyor mu, yoksa sohbetten halledebilir miyiz?" },
+      { "k": "warn", "l": "Fiil eşdizimi: do/make a meeting değil", "bad": "We will make a meeting tomorrow morning.", "good": "We will hold a meeting tomorrow morning.", "en": "The board held a closed-door meeting to discuss next year's expansion.", "tr": "Yönetim kurulu gelecek yılın büyüme planını görüşmek için kapalı kapılar ardında toplantı düzenledi.", "n": "Türkçe 'toplantı yapmak' yüzünden 'make/do a meeting' denmez; doğal eşdizimler 'hold a meeting' (düzenlemek) veya 'have a meeting'tir." }
+    ]
+  },
+  "ED-157": {
+    "exs": [
+      { "k": "ex", "en": "Competitive freedivers train their lungs to hold their breath for over five minutes.", "tr": "Yarışmacı serbest dalgıçlar ciğerlerini beş dakikadan uzun süre nefes tutmak için eğitiyor." },
+      { "k": "sense", "l": "Mecaz: boşuna umutlanma", "en": "He said he'll fix the fence this weekend, though I'm not holding my breath.", "tr": "Bu hafta sonu çiti tamir edeceğini söyledi ama pek umut bağlamıyorum." },
+      { "k": "dial", "en": "A: Do you think the train fares will go down next year? / B: Honestly, don't hold your breath.", "tr": "A: Sence gelecek yıl tren bilet fiyatları düşer mi? / B: Açıkçası boşuna umutlanma." },
+      { "k": "q", "en": "How long can you comfortably hold your breath underwater?", "tr": "Su altında rahatça ne kadar süre nefesini tutabilirsin?" },
+      { "k": "warn", "l": "İsim yazımı: hold your breathe değil", "bad": "Hold your breathe while the X-ray runs.", "good": "Hold your breath while the X-ray runs.", "en": "The whole stadium held its breath as the final penalty kick sailed toward the corner.", "tr": "Son penaltı vuruşu köşeye süzülürken bütün stadyum nefesini tuttu.", "n": "Sonunda 'e' olmayan 'breath' (isim) kullanılır ve iyelik zamiri özneye uyar: 'hold my/your/his breath'." }
+    ]
+  },
+  "ED-158": {
+    "exs": [
+      { "k": "ex", "en": "My sister forgives fast and never holds a grudge, even after a big family clash.", "tr": "Kız kardeşim çabuk affeder ve büyük bir aile tartışmasından sonra bile asla kin tutmaz." },
+      { "k": "sense", "l": "Birine kin beslemek (against)", "en": "He still holds a grudge against his former coach for benching him in the final.", "tr": "Finalde onu yedek bıraktığı için eski antrenörüne hâlâ kin tutuyor." },
+      { "k": "dial", "en": "A: Why didn't you invite Leo to the reunion? / B: He's been holding a grudge against me since high school.", "tr": "A: Leo'yu buluşmaya neden davet etmedin? / B: Liseden beri bana kin tutuyor." },
+      { "k": "q", "en": "Are you the type to let things go quickly, or do you tend to hold a grudge?", "tr": "Olayları çabuk unutan biri misin yoksa kin tutmaya eğilimli misin?" },
+      { "k": "warn", "l": "Edat kuralı: hold a grudge against", "bad": "She holds a grudge to her old manager.", "good": "She holds a grudge against her old manager.", "en": "Holding a grudge only drains your own peace while the other person moves on.", "tr": "Kin tutmak karşı taraf hayatına devam ederken sadece senin kendi huzurunu tüketir.", "n": "'Birine kin tutmak' için 'to' değil mutlaka 'against' kullanılır: 'hold a grudge against someone'." }
+    ]
+  },
+  "ED-159": {
+    "exs": [
+      { "k": "ex", "en": "The bar music was so loud that we could barely hold a conversation across the table.", "tr": "Bardaki müzik o kadar yüksekti ki masanın karşısından zar zor sohbet edebildik." },
+      { "k": "sense", "l": "Yabancı dil yeterliliği", "en": "You don't need perfect grammar to hold a natural conversation in a new language.", "tr": "Yeni bir dilde doğal bir sohbeti sürdürmek için kusursuz gramer gerekmez." },
+      { "k": "dial", "en": "A: How's your Spanish coming along before the trip? / B: Pretty well—I can finally hold a basic conversation without freezing.", "tr": "A: Geziden önce İspanyolcan nasıl gidiyor? / B: Oldukça iyi—sonunda donup kalmadan temel bir sohbeti sürdürebiliyorum." },
+      { "k": "q", "en": "How long did you study before you could comfortably hold a conversation in English?", "tr": "İngilizcede rahatça sohbet sürdürebilmeden önce ne kadar çalıştın?" },
+      { "k": "warn", "l": "Fiil eşdizimi: keep/carry vs hold", "bad": "It's hard to do a conversation when he's glued to his phone.", "good": "It's hard to hold a conversation when he's glued to his phone.", "en": "Even at age six, my niece can hold a surprisingly sharp conversation with adults.", "tr": "Yeğenim altı yaşında olmasına rağmen yetişkinlerle şaşırtıcı derecede akıllı sohbetler yürütebiliyor.", "n": "'Karşılıklı sohbeti sürdürebilmek' için 'do a conversation' değil, 'hold a conversation' (veya 'carry on a conversation') kullanılır." }
+    ]
+  },
+  "ED-160": {
+    "exs": [
+      { "k": "ex", "en": "Her parents have been running a family-owned bookshop business on that street since 1994.", "tr": "Anne babası 1994'ten beri o sokakta aile işletmesi bir kitapçı yürütüyor." },
+      { "k": "sense", "l": "Evden / çevrimiçi işletme", "en": "Running an online business from home still demands strict daily discipline.", "tr": "Evden çevrimiçi bir iş yönetmek yine de sıkı günlük disiplin gerektirir." },
+      { "k": "dial", "en": "A: Do you miss working at a big agency? / B: Sometimes, though running my own business gives me way more freedom.", "tr": "A: Büyük bir ajansta çalışmayı özlüyor musun? / B: Bazen, ama kendi işimi yürütmek bana çok daha fazla özgürlük veriyor." },
+      { "k": "q", "en": "What surprised you most during your first year of running a business?", "tr": "Bir işletme yönettiğin ilk yılda seni en çok ne şaşırttı?" },
+      { "k": "warn", "l": "Fiil eşdizimi: walk/drive a business değil", "bad": "My uncle drives a small printing business.", "good": "My uncle runs a small printing business.", "en": "You learn accounting fast when you're the one running a business solo.", "tr": "Tek başına bir iş yöneten kişi sensen muhasebeyi hızlı öğrenirsin.", "n": "Türkçe 'işletme yürütmek' için 'walk/drive a business' denmez; doğal eşdizim 'run a business'tır." }
+    ]
+  },
+  "ED-161": {
+    "exs": [
+      { "k": "ex", "en": "Skipping backups means you run the risk of losing months of work in one crash.", "tr": "Yedeklemeyi atlamak tek bir çökmede aylarca süren emeği kaybetme riskini taşımak demektir." },
+      { "k": "sense", "l": "Sağlık / güvenlik riski", "en": "Hiking without checking the forecast runs the serious risk of getting caught in fog.", "tr": "Hava durumuna bakmadan yürüyüşe çıkmak sise yakalanma gibi ciddi bir risk taşır." },
+      { "k": "dial", "en": "A: Should we buy the cheaper non-refundable flights? / B: Only if you're okay running the risk of losing the whole fare.", "tr": "A: Daha ucuz iadesiz biletleri mi alalım? / B: Sadece tüm ücreti kaybetme riskini göze alıyorsan." },
+      { "k": "q", "en": "Aren't we running a huge risk by relying on just one supplier?", "tr": "Tek bir tedarikçiye bel bağlayarak çok büyük bir riske girmiyor muyuz?" },
+      { "k": "warn", "l": "Edat + '-ing': run the risk of + -ing", "bad": "You run the risk to miss the train.", "good": "You run the risk of missing the train.", "en": "Pricing the product too low runs the risk of making buyers question its quality.", "tr": "Ürünü fazla ucuza fiyatlandırmak alıcıların kalitesinden şüphe etmesi riskini doğurur.", "n": "'Run the risk' kalıbından sonra 'to + fiil' gelmez; mutlaka 'of + -ing' kullanılır." }
+    ]
+  },
+  "ED-162": {
+    "exs": [
+      { "k": "ex", "en": "All flights out of Munich are running late because of heavy runway fog.", "tr": "Pistteki yoğun sis yüzünden Münih çıkışlı tüm uçuşlar gecikmeli ilerliyor." },
+      { "k": "sense", "l": "Randevuya gecikiyor olmak", "en": "I'm running a few minutes late—grab us a table by the window and I'll be right there.", "tr": "Birkaç dakika gecikiyorum—bize pencere kenarında bir masa kap, hemen oradayım." },
+      { "k": "dial", "en": "A: Where are you? The ceremony starts in five minutes! / B: I'm running late, stuck behind a stalled bus on the avenue.", "tr": "A: Neredesin? Tören beş dakika sonra başlıyor! / B: Gecikiyorum, caddede arızalanan bir otobüsün arkasında kaldım." },
+      { "k": "q", "en": "Is the clinic running late today, or are they seeing patients on time?", "tr": "Klinik bugün gecikmeli mi gidiyor yoksa hastaları zamanında mı alıyorlar?" },
+      { "k": "warn", "l": "Süreç ifadesi: run lately değil", "bad": "Sorry, I am running lately for our call.", "good": "Sorry, I am running late for our call.", "en": "Because the earlier speaker went overtime, the entire conference is running twenty minutes late.", "tr": "Önceki konuşmacı süresini aştığı için tüm konferans yirmi dakika gecikmeli gidiyor.", "n": "'Lately' = 'son zamanlarda' demektir! 'Gecikiyor olmak' her zaman 'run late' (genelde şimdiki zamanla 'be running late') ile söylenir." }
+    ]
+  },
+  "ED-163": {
+    "exs": [
+      { "k": "ex", "en": "Before launching the new payment flow, engineers ran automated tests all night.", "tr": "Yeni ödeme akışını yayına almadan önce mühendisler bütün gece otomatik testler çalıştırdı." },
+      { "k": "sense", "l": "Tıbbi tahlil", "en": "The clinic ran a quick blood test and emailed the results the very next morning.", "tr": "Klinik hızlı bir kan tahlili yaptı ve sonuçları ertesi sabah e-postayla gönderdi." },
+      { "k": "dial", "en": "A: Did the mechanic figure out what's causing that rattling noise? / B: Not yet—he's running a diagnostic test on the engine now.", "tr": "A: Tamirci o tıkırtı sesinin sebebini buldu mu? / B: Henüz değil—şu an motorda arıza tespit testi yapıyor." },
+      { "k": "q", "en": "Did you run a speed test after resetting the router?", "tr": "Modemi sıfırladıktan sonra bir hız testi yaptın mı?" },
+      { "k": "warn", "l": "Rol farkı: take a test vs run a test", "bad": "The lab technician took three blood tests on my sample.", "good": "The lab technician ran three blood tests on my sample.", "en": "Always run a quick microphone test five minutes before a live webinar starts.", "tr": "Canlı bir seminer başlamadan beş dakika önce mutlaka hızlı bir mikrofon testi yap.", "n": "Öğrenci veya hasta için 'take a test'; doktor, laboratuvar veya mühendis testi uygularken 'run a test' kullanılır." }
+    ]
+  },
+  "ED-164": {
+    "exs": [
+      { "k": "ex", "en": "At the start of every January, she sits down with a blank notebook to set clear goals.", "tr": "Her ocak başında net hedefler koymak için boş bir defterle masaya oturur." },
+      { "k": "sense", "l": "Ölçülebilir hedef", "en": "Setting a small daily goal—like reading ten pages—beats vague resolutions every time.", "tr": "On sayfa okumak gibi küçük bir günlük hedef koymak muğlak kararları her seferinde yener." },
+      { "k": "dial", "en": "A: Are you training for anything specific at the pool? / B: Yeah, I set a goal to swim a full kilometer without stopping.", "tr": "A: Havuzda özel bir şey için mi antrenman yapıyorsun? / B: Evet, durmadan tam bir kilometre yüzme hedefi koydum." },
+      { "k": "q", "en": "Do you prefer to set ambitious goals or realistic ones you know you'll hit?", "tr": "İddialı hedefler mi koymayı tercih edersin yoksa tutturacağını bildiğin gerçekçi hedefler mi?" },
+      { "k": "warn", "l": "Fiil eşdizimi: put a goal değil", "bad": "We should put a clear goal for this quarter.", "good": "We should set a clear goal for this quarter.", "en": "Our team set a realistic goal of cutting response times in half by autumn.", "tr": "Ekibimiz sonbahara kadar yanıt sürelerini yarıya indirme konusunda gerçekçi bir hedef belirledi.", "n": "Türkçe 'hedef koymak' yüzünden 'put a goal' denmez; doğal eşdizim 'set a goal'dur." }
+    ]
+  },
+  "ED-165": {
+    "exs": [
+      { "k": "ex", "en": "Even on personal side projects, setting a deadline keeps you from tinkering forever.", "tr": "Kişisel yan projelerde bile bir teslim tarihi belirlemek sonsuza dek oyalanmanı engeller." },
+      { "k": "sense", "l": "Net son tarih koymak", "en": "The editor set a strict Friday noon deadline for all magazine columns.", "tr": "Editör tüm dergi köşe yazıları için katı bir cuma öğlen son teslim tarihi belirledi." },
+      { "k": "dial", "en": "A: When do you want feedback on the new logo concepts? / B: Let's set a deadline for Wednesday at five so we stay on track.", "tr": "A: Yeni logo taslakları için geri bildirimi ne zaman istiyorsun? / B: Plana sadık kalmak için çarşamba beşe son tarih koyalım." },
+      { "k": "q", "en": "Who gets to set the deadline when two departments share the same project?", "tr": "İki departman aynı projeyi paylaştığında son teslim tarihini kim belirliyor?" },
+      { "k": "warn", "l": "Fiil eşdizimi: put/give a deadline yerine", "bad": "The teacher put a deadline for Monday.", "good": "The teacher set a deadline for Monday.", "en": "If nobody sets a clear deadline, tasks quietly slide to the bottom of everyone's list.", "tr": "Kimse net bir son tarih belirlemezse işler sessizce herkesin listesinin en altına kayar.", "n": "'Son tarih belirlemek' için 'put a deadline' değil, 'set a deadline (for)' kullanılır." }
+    ]
+  },
+  "ED-166": {
+    "exs": [
+      { "k": "ex", "en": "Parents set the strongest example when they apologize openly after making a mistake.", "tr": "Ebeveynler hata yaptıktan sonra açıkça özür dilediklerinde en güçlü örneği sergilerler." },
+      { "k": "sense", "l": "Kötü örnek olmak", "en": "Texting while driving sets a terrible example for teenagers sitting in the back seat.", "tr": "Araba sürerken mesajlaşmak arka koltukta oturan gençlere berbat bir örnek oluyor." },
+      { "k": "dial", "en": "A: Why do you always pick up trash on the hiking trail? / B: Somebody has to set an example if we want clean parks.", "tr": "A: Yürüyüş parkurundaki çöpleri neden hep topluyorsun? / B: Temiz parklar istiyorsak birilerinin örnek olması lazım." },
+      { "k": "q", "en": "Which teacher in your school really set an example you still remember today?", "tr": "Okulundaki hangi öğretmen bugün bile hatırladığın harika bir örnek oldu?" },
+      { "k": "warn", "l": "Anlam farkı: give vs set an example", "bad": "Older siblings should be an example for younger kids.", "good": "Older siblings should set an example for younger kids.", "en": "By leaving the office on time himself, the director set a healthy example for the staff.", "tr": "Direktör ofisten kendisi vaktinde çıkarak çalışanlara sağlıklı bir örnek oldu.", "n": "'Give an example' = açıklamak için örnek vermek; 'set an example (for)' = davranışıyla başkalarına örnek olmak." }
+    ]
+  },
+  "ED-167": {
+    "exs": [
+      { "k": "ex", "en": "In our house, whoever doesn't cook is always in charge of setting the table.", "tr": "Bizim evde yemeği kim yapmadıysa sofrayı kurmaktan her zaman o sorumludur." },
+      { "k": "sense", "l": "Misafir sofrası hazırlamak", "en": "She set the table with linen napkins and fresh olive branches before the guests arrived.", "tr": "Misafirler gelmeden önce sofrayı keten peçeteler ve taze zeytin dallarıyla kurdu." },
+      { "k": "dial", "en": "A: Is there anything I can help with in the kitchen? / B: Yes please—could you set the table for six out on the patio?", "tr": "A: Mutfakta yardım edebileceğim bir şey var mı? / B: Evet lütfen—verandada altı kişilik sofrayı kurabilir misin?" },
+      { "k": "q", "en": "Did you remember to put out soup spoons when you set the table?", "tr": "Sofrayı kurarken çorba kaşıklarını koymayı unutmadın değil mi?" },
+      { "k": "warn", "l": "Fiil eşdizimi: make/prepare the table değil", "bad": "Can you prepare the table before dinner?", "good": "Can you set the table before dinner?", "en": "The kids raced to set the table as soon as they smelled fresh bread coming out of the oven.", "tr": "Fırından taze ekmek kokusu geldiğini duyar duymaz çocuklar sofrayı kurmak için yarıştı.", "n": "'Sofrayı kurmak' için 'make/prepare the table' değil, 'set the table' (UK'de 'lay the table') kullanılır." }
+    ]
+  },
+  "ED-168": {
+    "exs": [
+      { "k": "ex", "en": "Always double-check AM versus PM when you set an alarm for an early flight.", "tr": "Erken bir uçuş için alarm kurarken öğleden önce/sonra ayarını her zaman iki kez kontrol et." },
+      { "k": "sense", "l": "Hatırlatıcı alarm", "en": "I set a quick alarm on my watch so I wouldn't forget to take the bread out of the oven.", "tr": "Ekmeği fırından çıkarmayı unutmamak için saatime hızlı bir alarm kurdum." },
+      { "k": "dial", "en": "A: Did you set an alarm for tomorrow's sunrise hike? / B: Yep, I set two—one on my phone and one across the room.", "tr": "A: Yarınki gün doğumu yürüyüşü için alarm kurdun mu? / B: Evet, iki tane kurdum—biri telefonda, biri odanın öbür ucunda." },
+      { "k": "q", "en": "Do you set one single alarm, or five alarms spaced five minutes apart?", "tr": "Tek bir alarm mı kurarsın yoksa beşer dakika arayla beş alarm mı?" },
+      { "k": "warn", "l": "Edat kuralı: set an alarm for (saat)", "bad": "I opened my alarm to seven o'clock.", "good": "I set my alarm for seven o'clock.", "en": "Nothing feels better on a Friday night than turning off every alarm you set all week.", "tr": "Cuma gecesi bütün hafta kurduğun tüm alarmları kapatmaktan daha iyi bir his yoktur.", "n": "Türkçe 'alarm kurmak' için 'open/build an alarm' denmez; saat belirtirken 'set an alarm for + saat' kullanılır." }
+    ]
+  },
+  "ED-169": {
+    "exs": [
+      { "k": "ex", "en": "To tell you the truth, I've never actually seen the original Star Wars trilogy.", "tr": "Doğrusunu söylemek gerekirse orijinal Star Wars üçlemesini hiç izlemedim." },
+      { "k": "sense", "l": "Dürüst itiraf", "en": "Even if it's awkward, telling the truth upfront saves everyone a lot of headaches later.", "tr": "Tuhaf gelse bile en baştan doğruyu söylemek sonradan herkesi büyük baş ağrılarından kurtarır." },
+      { "k": "dial", "en": "A: Did you actually like the cake I baked? / B: If I'm telling the truth, it was a tiny bit dry, but the frosting was amazing.", "tr": "A: Yaptığım pastayı gerçekten beğendin mi? / B: Doğruyu söylemek gerekirse azıcık kuruydu ama kreması şahaneydi." },
+      { "k": "q", "en": "Do you think he was telling the truth about missing the train?", "tr": "Treni kaçırdığı konusunda doğruyu söylediğine inanıyor musun?" },
+      { "k": "warn", "l": "Fiil ayrımı: say the truth değil", "bad": "Always say the truth to your doctor.", "good": "Always tell the truth to your doctor.", "en": "Witnesses swear to tell the whole truth before answering any questions in court.", "tr": "Tanıklar mahkemede soruları yanıtlamadan önce tüm gerçeği söyleyeceklerine yemin ederler.", "n": "İngilizcede 'say the truth' yanlıştır; 'truth', 'lie', 'story', 'joke' kelimeleri her zaman 'tell' ile kullanılır." }
+    ]
+  },
+  "ED-170": {
+    "exs": [
+      { "k": "ex", "en": "One tiny fib often forces you to tell a bigger lie just to cover your tracks.", "tr": "Küçücük bir pembe yalan çoğu zaman izini örtmek için daha büyük bir yalan söylemene yol açar." },
+      { "k": "sense", "l": "Pembe yalan (white lie)", "en": "Sometimes people tell a harmless white lie just to spare a friend's feelings.", "tr": "Bazen insanlar sadece bir arkadaşını incitmemek için zararsız bir pembe yalan söyler." },
+      { "k": "dial", "en": "A: How did you know he wasn't really sick? / B: He always avoids eye contact whenever he tells a lie.", "tr": "A: Gerçekten hasta olmadığını nereden anladın? / B: Ne zaman yalan söylese göz temasından kaçar." },
+      { "k": "q", "en": "Is it ever okay to tell a lie if you're trying to protect someone?", "tr": "Birini korumaya çalışıyorsan yalan söylemek bazen kabul edilebilir mi?" },
+      { "k": "warn", "l": "Fiil ayrımı: say a lie değil", "bad": "He said a lie to get out of the shift.", "good": "He told a lie to get out of the shift.", "en": "I'd much rather hear an uncomfortable fact than have someone tell me a smooth lie.", "tr": "Birinin bana usturuplu bir yalan söylemesindense rahatsız edici bir gerçeği duymayı tercih ederim.", "n": "'Yalan söylemek' asla 'say a lie' değildir; daima 'tell a lie' (veya tek fiille 'lie') kullanılır." }
+    ]
+  },
+  "ED-171": {
+    "exs": [
+      { "k": "ex", "en": "Every night before lights out, she reads or tells a short bedtime story to her son.", "tr": "Her gece ışıklar kapanmadan önce oğluna kısa bir uyku masalı okur ya da anlatır." },
+      { "k": "sense", "l": "Bir görselin / verinin anlattığı", "en": "The worn-out scuffs on those boots tell a story of twenty years on the trail.", "tr": "O botlardaki aşınmış çizikler patikalarda geçen yirmi yılın hikâyesini anlatıyor." },
+      { "k": "dial", "en": "A: Why is everyone laughing around Uncle Kemal? / B: He's telling the story about the time he got locked on the roof.", "tr": "A: Herkes Kemal Amca'nın etrafında neden gülüyor? / B: Çatıda kilitli kaldığı günün hikâyesini anlatıyor." },
+      { "k": "q", "en": "Who in your family knows how to tell a story better than anyone else?", "tr": "Ailende herkesten daha iyi hikâye anlatmayı kim bilir?" },
+      { "k": "warn", "l": "Fiil ayrımı: say a story değil", "bad": "Grandpa said us a story about his youth.", "good": "Grandpa told us a story about his youth.", "en": "Great documentaries don't lecture—they simply tell a compelling human story.", "tr": "Harika belgeseller ders vermez—sadece sürükleyici bir insan hikâyesi anlatır.", "n": "'Hikâye anlatmak' için 'say a story' veya 'speak a story' denmez; mutlaka 'tell a story' kullanılır." }
+    ]
+  },
+  "ED-172": {
+    "exs": [
+      { "k": "ex", "en": "In a blind taste test, almost nobody could tell the difference between the two olive oils.", "tr": "Kör tadım testinde neredeyse kimse iki zeytinyağı arasındaki farkı ayırt edemedi." },
+      { "k": "sense", "l": "İkizleri / sesleri ayırt etmek", "en": "At first I couldn't tell the difference between the twins, even when they stood side by side.", "tr": "Başta yan yana durduklarında bile ikizlerin arasındaki farkı anlayamıyordum." },
+      { "k": "dial", "en": "A: Did you notice I switched us to decaf coffee this week? / B: No way—I honestly couldn't tell the difference!", "tr": "A: Bu hafta bizi kafeinsiz kahveye geçirdiğimi fark ettin mi? / B: Yok artık—gerçekten farkı hiç anlayamadım!" },
+      { "k": "q", "en": "Can you actually tell the difference between cheap and expensive headphones?", "tr": "Ucuz ve pahalı kulaklıklar arasındaki farkı gerçekten ayırt edebiliyor musun?" },
+      { "k": "warn", "l": "Fiil eşdizimi: say/understand the difference değil", "bad": "I can't say the difference between these two shades.", "good": "I can't tell the difference between these two shades.", "en": "With practice, your ear starts to tell the difference between similar English vowels.", "tr": "Pratik yaptıkça kulağın benzer İngilizce ünlü harfler arasındaki farkı ayırt etmeye başlar.", "n": "İngilizcede 'farkı ayırt etmek' için 'say/understand' değil, mutlaka 'tell the difference (between A and B)' kullanılır." }
+    ]
+  },
+  "ED-173": {
+    "exs": [
+      { "k": "ex", "en": "My brother has a talent for telling a joke with a completely straight face.", "tr": "Kardeşimin hiç mimik oynatmadan espri anlatma yeteneği var." },
+      { "k": "sense", "l": "Gergin ortamı yumuşatmak", "en": "The pilot told a lighthearted joke over the intercom right before takeoff.", "tr": "Pilot kalkıştan hemen önce anons sisteminden hafif bir espri yaptı." },
+      { "k": "dial", "en": "A: You're grinning—what's so funny? / B: Wait till you hear the joke my coworker just told me.", "tr": "A: Sırıtıyorsun—bu kadar komik olan ne? / B: İş arkadaşımın az önce anlattığı fıkrayı duyunca görürsün." },
+      { "k": "q", "en": "Why do I always forget the punchline halfway through telling a joke?", "tr": "Neden bir fıkra anlatırken tam yarısında can alıcı cümleyi hep unutuyorum?" },
+      { "k": "warn", "l": "Fiil ayrımı: say/do a joke değil", "bad": "He always says funny jokes at dinner.", "good": "He always tells funny jokes at dinner.", "en": "Timing is everything when you're trying to tell a joke to a quiet room.", "tr": "Sessiz bir odaya espri anlatmaya çalışırken zamanlama her şeydir.", "n": "'Fıkra anlatmak' için 'say a joke' veya 'do a joke' denmez; doğal eşdizim 'tell a joke' (veya 'crack/make a joke') şeklindedir." }
+    ]
+  },
+  "ED-174": {
+    "exs": [
+      { "k": "ex", "en": "She stopped by every desk on her last afternoon to say goodbye in person.", "tr": "Son öğleden sonrasında yüz yüze vedalaşmak için her masaya uğradı." },
+      { "k": "sense", "l": "Bir alışkanlığa / döneme veda etmek", "en": "Moving out of the city meant saying goodbye to two-hour daily commutes.", "tr": "Şehir dışına taşınmak günde iki saatlik yol çilesine veda etmek anlamına geliyordu." },
+      { "k": "dial", "en": "A: Where's Nora? I wanted to say goodbye before her cab arrives. / B: She's right outside by the gate loading her bags.", "tr": "A: Nora nerede? Taksisi gelmeden hoşça kal demek istedim. / B: Hemen dışarıda kapının önünde çantalarını yüklüyor." },
+      { "k": "q", "en": "Do you hate long airport goodbyes, or do you prefer to say goodbye quickly?", "tr": "Uzun havalimanı vedalarından nefret mi edersin yoksa hızlıca vedalaşmayı mı tercih edersin?" },
+      { "k": "warn", "l": "Fiil + edat: say goodbye to", "bad": "Let's tell goodbye to our hosts before leaving.", "good": "Let's say goodbye to our hosts before leaving.", "en": "I always get a lump in my throat when it's time to say goodbye at the train station.", "tr": "Tren istasyonunda vedalaşma vakti geldiğinde boğazım hep düğümlenir.", "n": "Selamlaşma ve vedalaşmalarda 'tell' değil mutlaka 'say' kullanılır: 'say goodbye to someone'." }
+    ]
+  },
+  "ED-175": {
+    "exs": [
+      { "k": "ex", "en": "It takes real maturity to admit you were wrong and simply say sorry without excuses.", "tr": "Hatalı olduğunu kabul edip bahanesizce özür dilemek gerçek olgunluk ister." },
+      { "k": "sense", "l": "Birine özür dilemek (to)", "en": "He called right away to say sorry to his neighbor for the loud renovation noise.", "tr": "Yüksek tadilat gürültüsü için komşusundan özür dilemek üzere hemen aradı." },
+      { "k": "dial", "en": "A: Did you two patch things up after yesterday's argument? / B: Yeah, I went over this morning to say sorry and we hugged it out.", "tr": "A: Dünkü tartışmadan sonra aranız düzeldi mi? / B: Evet, bu sabah gidip özür diledim ve sarılıp barıştık." },
+      { "k": "q", "en": "Why is it so much harder to say sorry to the people closest to us?", "tr": "Bize en yakın insanlardan özür dilemek neden çok daha zor?" },
+      { "k": "warn", "l": "Fiil ayrımı: tell sorry / do sorry değil", "bad": "You should tell sorry to her for being late.", "good": "You should say sorry to her for being late.", "en": "Saying sorry early can stop a tiny misunderstanding from turning into a week-long silence.", "tr": "Erkenden özür dilemek küçük bir yanlış anlaşılmanın bir haftalık sessizliğe dönüşmesini önleyebilir.", "n": "'Özür dilemek' için 'tell sorry' değil, mutlaka 'say sorry (to someone for something)' veya 'apologize' kullanılır." }
+    ]
+  },
+  "ED-176": {
+    "exs": [
+      { "k": "ex", "en": "He sat through the entire two-hour debate without saying a single word.", "tr": "İki saatlik tartışmanın tamamında tek bir kelime bile etmeden oturdu." },
+      { "k": "sense", "l": "Sır saklama uyarısı", "en": "Don't say a word to anyone—we haven't told the rest of the team yet.", "tr": "Kimseye tek kelime etme—ekibin geri kalanına henüz söylemedik." },
+      { "k": "dial", "en": "A: Did she seem upset when you handed in the notice? / B: Honestly, she didn't say a word—she just nodded slowly.", "tr": "A: İstifa dilekçesini verdiğinde üzgün göründü mü? / B: Açıkçası tek kelime etmedi—sadece yavaşça başını salladı." },
+      { "k": "q", "en": "How did you manage to sit right next to your favorite actor and not say a word?", "tr": "En sevdiğin oyuncunun hemen yanında oturup da nasıl tek kelime etmedin?" },
+      { "k": "warn", "l": "Fiil ayrımı: tell a word değil", "bad": "He left the room and didn't tell a word.", "good": "He left the room and didn't say a word.", "en": "Before you say a word, let me explain why the shipment was delayed.", "tr": "Tek kelime etmeden önce gönderinin neden geciktiğini açıklamama izin ver.", "n": "'Tek kelime etmek' daima 'say a word' ile kurulur (olumsuzda 'not say a word / not say a single word')." }
+    ]
+  },
+  "ED-177": {
+    "exs": [
+      { "k": "ex", "en": "Her presentation raised an important question about how we store user data.", "tr": "Sunumu kullanıcı verilerini nasıl sakladığımız hakkında önemli bir soruyu gündeme getirdi." },
+      { "k": "sense", "l": "Toplantıda soru yöneltmek", "en": "Several residents raised tough questions about parking during the town hall.", "tr": "Halk toplantısında birkaç mahalle sakini otopark konusunda zorlu sorular gündeme getirdi." },
+      { "k": "dial", "en": "A: Anything unclear in the updated policy? / B: Well, the remote-work clause raised a few questions for our team.", "tr": "A: Güncellenen politikada belirsiz bir yer var mı? / B: Aslında uzaktan çalışma maddesi ekibimiz için birkaç soru işareti doğurdu." },
+      { "k": "q", "en": "Doesn't that sudden price hike raise serious questions about their strategy?", "tr": "O ani fiyat artışı stratejileri hakkında ciddi soruları gündeme getirmiyor mu?" },
+      { "k": "warn", "l": "Fiil ayrımı: rise vs raise", "bad": "The new report rose many questions about safety.", "good": "The new report raised many questions about safety.", "en": "That single leaked document raised more questions than it answered.", "tr": "O sızdırılan tek belge yanıtladığından daha fazla soruyu gündeme getirdi.", "n": "'Rise' nesne almaz (kendi yükselir); nesne alan 'gündeme getirmek' fiili mutlaka 'raise'dir: 'raise a question'." }
+    ]
+  },
+  "ED-178": {
+    "exs": [
+      { "k": "ex", "en": "It's risky to draw a sweeping conclusion from a survey of just twelve people.", "tr": "Sadece on iki kişilik bir anketten kapsamlı bir sonuç çıkarmak risklidir." },
+      { "k": "sense", "l": "Kendi sonucunu çıkarmak", "en": "The documentary presents the raw interviews and lets viewers draw their own conclusions.", "tr": "Belgesel ham röportajları sunuyor ve izleyicilerin kendi sonuçlarını çıkarmasına izin veriyor." },
+      { "k": "dial", "en": "A: So you think the deal is already dead? / B: Let's not draw any hasty conclusions until we read their reply.", "tr": "A: Yani anlaşmanın şimdiden yattığını mı düşünüyorsun? / B: Yanıtlarını okuyana kadar acele sonuçlar çıkarmayalım." },
+      { "k": "q", "en": "What conclusion did the investigators finally draw from the lab results?", "tr": "Araştırmacılar laboratuvar sonuçlarından nihayet nasıl bir sonuç çıkardı?" },
+      { "k": "warn", "l": "Fiil eşdizimi: take/extract a conclusion değil", "bad": "We can extract a clear conclusion from this chart.", "good": "We can draw a clear conclusion from this chart.", "en": "Comparing both quarters side by side made it easy to draw a clear conclusion.", "tr": "İki çeyreği yan yana kıyaslamak net bir sonuç çıkarmayı kolaylaştırdı.", "n": "Türkçe 'sonuç çıkarmak' yüzünden 'extract/take a conclusion' denmez; doğal eşdizim 'draw a conclusion (from)'dur." }
+    ]
+  },
+  "ED-179": {
+    "exs": [
+      { "k": "ex", "en": "The landlord and tenants finally reached an agreement on splitting the roof repair costs.", "tr": "Ev sahibi ile kiracılar çatı tamir masrafını bölüşme konusunda sonunda anlaşmaya vardı." },
+      { "k": "sense", "l": "Uluslararası / ticari uzlaşma", "en": "Negotiators worked past midnight hoping to reach a lasting trade agreement.", "tr": "Müzakereciler kalıcı bir ticaret anlaşmasına varmak umuduyla gece yarısını geçene kadar çalıştı." },
+      { "k": "dial", "en": "A: Did the union and management settle the wage dispute? / B: Yes—they reached an agreement early this morning.", "tr": "A: Sendika ve yönetim maaş anlaşmazlığını çözdü mü? / B: Evet—bu sabah erken saatlerde anlaşmaya vardılar." },
+      { "k": "q", "en": "How long did it take the two co-founders to reach an agreement on equity?", "tr": "İki kurucu ortağın hisse paylaşımı konusunda anlaşmaya varması ne kadar sürdü?" },
+      { "k": "warn", "l": "Edat yok: reach to an agreement değil", "bad": "Both sides reached to an agreement quickly.", "good": "Both sides reached an agreement quickly.", "en": "When both parties listen closely, it's much easier to reach a fair agreement.", "tr": "İki taraf da dikkatle dinlediğinde adil bir anlaşmaya varmak çok daha kolaydır.", "n": "'Reach' fiili doğrudan nesne alır, arasına asla 'to' girmez: 'reach an agreement (on)'." }
+    ]
+  },
+  "ED-180": {
+    "exs": [
+      { "k": "ex", "en": "Stepping away for a ten-minute walk often helps me solve a stubborn coding problem.", "tr": "On dakikalık bir yürüyüşe çıkmak inatçı bir kodlama sorununu çözmeme sıkça yardımcı oluyor." },
+      { "k": "sense", "l": "Kök nedeni çözmek", "en": "Simply adding more servers won't solve the underlying performance problem.", "tr": "Sadece daha fazla sunucu eklemek altta yatan performans sorununu çözmeyecektir." },
+      { "k": "dial", "en": "A: Did restarting the modem fix the drop-outs? / B: Surprisingly, yes—that completely solved the problem.", "tr": "A: Modemi yeniden başlatmak kopmaları düzeltti mi? / B: Şaşırtıcı biçimde evet—sorunu tamamen çözdü." },
+      { "k": "q", "en": "What's the most creative way you've ever solved a last-minute problem?", "tr": "Son dakika çıkan bir sorunu bugüne dek çözdüğün en yaratıcı yol neydi?" },
+      { "k": "warn", "l": "Kelime seçimi: resolve vs solve", "bad": "Let's untie this scheduling problem together.", "good": "Let's solve this scheduling problem together.", "en": "Good engineers fall in love with the problem they're solving, not just their first idea.", "tr": "İyi mühendisler sadece ilk fikirlerine değil, çözdükleri soruna odaklanırlar.", "n": "'Sorun çözmek' için en temel ve doğal eşdizim 'solve a problem'dır (iş/anlaşmazlık dilinde 'resolve' da kullanılır)." }
+    ]
+  }
+}

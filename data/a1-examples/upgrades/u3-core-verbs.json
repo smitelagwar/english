@@ -1,0 +1,345 @@
+{
+  "A1-0010": {
+    "ex": "Please add a little salt to the soup.",
+    "ext": "Lütfen çorbaya biraz tuz ekle.",
+    "exs": [
+      { "k": "q", "en": "Should I add sugar to your tea?", "tr": "Çayına şeker ekleyeyim mi?" },
+      { "k": "sense", "l": "toplamak (matematik)", "en": "If you add five and three, you get eight.", "tr": "Beş ile üçü toplarsan sekiz bulursun." },
+      { "k": "sense", "l": "listeye / gruba eklemek", "en": "Can you add my name to the list?", "tr": "Adımı listeye ekleyebilir misin?" },
+      { "k": "sense", "l": "söze eklemek", "en": "She smiled and added that she loved the cake.", "tr": "Gülümsedi ve pastayı çok sevdiğini ekledi." },
+      { "k": "warn", "en": "Don't forget to add milk to the coffee.", "tr": "Kahveye süt eklemeyi unutma.", "n": "Bir şeye bir şey eklerken 'add A to B' kalıbı kullanılır ('add milk in coffee' değil, 'add milk to coffee')." }
+    ]
+  },
+  "A1-0136": {
+    "ex": "Be careful — don't break that glass!",
+    "ext": "Dikkatli ol — o bardağı kırma!",
+    "exs": [
+      { "k": "q", "en": "How did you break your phone screen?", "tr": "Telefonunun ekranını nasıl kırdın?" },
+      { "k": "sense", "l": "kuralı bozmak", "en": "Drivers must not break the traffic rules.", "tr": "Sürücüler trafik kurallarını ihlal etmemelidir." },
+      { "k": "sense", "l": "bozulmak (makine)", "en": "My old watch broke last week.", "tr": "Eski saatim geçen hafta bozuldu." },
+      { "k": "warn", "en": "He fell off his bike and broke his arm.", "tr": "Bisikletinden düştü ve kolunu kırdı.", "n": "'break' düzensiz bir fiildir: break → broke → broken." }
+    ]
+  },
+  "A1-0141": {
+    "ex": "Please bring your notebook to class tomorrow.",
+    "ext": "Lütfen yarın derse defterini getir.",
+    "exs": [
+      { "k": "q", "en": "Should I bring anything to the dinner party?", "tr": "Akşam yemeği partisine bir şey getireyim mi?" },
+      { "k": "ex", "l": "yanında getirmek", "en": "You can bring a friend with you.", "tr": "Yanında bir arkadaşını getirebilirsin." },
+      { "k": "warn", "en": "She brought fresh bread from the bakery.", "tr": "Fırından taze ekmek getirdi.", "n": "'bring' (buraya getirmek) ↔ 'take' (buradan götürmek). Geçmişi düzensizdir: bring → brought → brought." }
+    ]
+  },
+  "A1-0179": {
+    "ex": "Hurry up, or we will not catch the train!",
+    "ext": "Acele et, yoksa trene yetişemeyeceğiz!",
+    "exs": [
+      { "k": "q", "en": "Can you catch the ball with one hand?", "tr": "Topu tek elle yakalayabilir misin?" },
+      { "k": "sense", "l": "üşütmek / soğuk algınlığı kapmak", "en": "Wear your coat, or you might catch a cold.", "tr": "Kabanını giy, yoksa üşütebilirsin." },
+      { "k": "sense", "l": "balık tutmak", "en": "My uncle caught three big fish in the river.", "tr": "Amcam nehirde üç büyük balık yakaladı." },
+      { "k": "warn", "en": "We ran to the station and caught the eight o'clock bus.", "tr": "İstasyona koştuk ve saat sekiz otobüsüne yetiştik.", "n": "'catch' düzensizdir: catch → caught → caught. Otobüs/tren/uçağa yetişmek için 'catch' kullanılır." }
+    ]
+  },
+  "A1-0186": {
+    "ex": "The weather in spring can change very quickly.",
+    "ext": "İlkbaharda hava çok çabuk değişebilir.",
+    "exs": [
+      { "k": "q", "en": "Can we change our meeting to Friday?", "tr": "Toplantımızı cumaya alabilir miyiz?" },
+      { "k": "sense", "l": "kıyafet değiştirmek", "en": "Give me five minutes to change my clothes.", "tr": "Üstümü değiştirmem için bana beş dakika ver." },
+      { "k": "sense", "l": "aktarma yapmak / para bozdurmak", "en": "We need to change trains at the central station.", "tr": "Merkez istasyonda tren değiştirmemiz (aktarma) gerekiyor." },
+      { "k": "ex", "l": "fikir değiştirmek", "en": "She changed her mind and stayed at home.", "tr": "Fikrini değiştirdi ve evde kaldı." }
+    ]
+  },
+  "A1-0207": {
+    "ex": "Please close the window — it is cold outside.",
+    "ext": "Lütfen pencereyi kapat — dışarısı soğuk.",
+    "exs": [
+      { "k": "q", "en": "What time does the supermarket close tonight?", "tr": "Süpermarket bu akşam saat kaçta kapanıyor?" },
+      { "k": "ex", "l": "göz / kitap kapatmak", "en": "Close your eyes and listen to the music.", "tr": "Gözlerini kapat ve müziği dinle." },
+      { "k": "warn", "en": "Close the door quietly, please.", "tr": "Lütfen kapıyı sessizce kapat.", "n": "Fiil 'close' (kapatmak) /z/ sesiyle, sıfat 'close' (yakın) /s/ sesiyle okunur!" }
+    ]
+  },
+  "A1-0226": {
+    "ex": "Come here and look at this funny photo!",
+    "ext": "Buraya gel ve bu komik fotoğrafa bak!",
+    "exs": [
+      { "k": "q", "en": "Are you coming to the picnic on Sunday?", "tr": "Pazar günü pikniğe geliyor musun?" },
+      { "k": "sense", "l": "memleket / köken (come from)", "en": "Where do you come from? — I come from Turkey.", "tr": "Nerelisin? — Türkiyeliyim." },
+      { "k": "sense", "l": "geri dönmek (come back)", "en": "What time will your father come back home?", "tr": "Baban eve saat kaçta geri dönecek?" },
+      { "k": "sense", "l": "içeri girmek (come in)", "en": "Please come in and sit down!", "tr": "Lütfen içeri gir ve otur!" },
+      { "k": "warn", "en": "My cousin came to visit us last weekend.", "tr": "Kuzenim geçen hafta sonu bizi ziyarete geldi.", "n": "'come' düzensiz bir fiildir: come → came → come. Konuşan kişiye doğru hareket için 'come', uzağa gitmek için 'go' kullanılır." }
+    ]
+  },
+  "A1-0251": {
+    "ex": "Cut the bread into thin pieces with a knife.",
+    "ext": "Ekmeği bıçakla ince dilimler hâlinde kes.",
+    "exs": [
+      { "k": "q", "en": "Where do you usually cut your hair?", "tr": "Saçını genellikle nerede kestirirsin?" },
+      { "k": "ex", "l": "kaza", "en": "Ouch! I cut my finger while making salad.", "tr": "Ah! Salata yaparken parmağımı kestim." },
+      { "k": "warn", "en": "She cut the cake into eight pieces yesterday.", "tr": "Dün pastayı sekiz parçaya kesti.", "n": "'cut' fiilinin 3 hâli de aynıdır: cut → cut → cut. '-ing' alırken 't' çiftlenir: cutting." }
+    ]
+  },
+  "A1-0354": {
+    "ex": "I feel much better after a good night's sleep.",
+    "ext": "İyi bir gece uykusundan sonra kendimi çok daha iyi hissediyorum.",
+    "exs": [
+      { "k": "q", "en": "How are you feeling today?", "tr": "Bugün kendini nasıl hissediyorsun?" },
+      { "k": "sense", "l": "dokunma hissi", "en": "This wool coat feels very soft and warm.", "tr": "Bu yün kaban çok yumuşak ve sıcak hissettiriyor." },
+      { "k": "sense", "l": "canı çekmek (feel like)", "en": "I feel like eating ice cream today.", "tr": "Bugün canım dondurma yemek istiyor." },
+      { "k": "warn", "en": "She felt nervous before her first exam.", "tr": "İlk sınavından önce heyecanlı hissetti.", "n": "'feel' düzensizdir: feel → felt → felt. İngilizcede 'I feel myself good' denmez, sadece 'I feel good' denir!" }
+    ]
+  },
+  "A1-0364": {
+    "ex": "I cannot find my keys anywhere in the house.",
+    "ext": "Evde hiçbir yerde anahtarlarımı bulamıyorum.",
+    "exs": [
+      { "k": "q", "en": "Did you find a good hotel near the beach?", "tr": "Plajın yakınında iyi bir otel bulabildin mi?" },
+      { "k": "sense", "l": "bir şey hakkında fikir (bulmak / düşünmek)", "en": "I find English pronunciation interesting.", "tr": "İngilizce telaffuzu ilginç buluyorum." },
+      { "k": "sense", "l": "öğrenmek / ortaya çıkarmak (find out)", "en": "Let's find out what time the museum opens.", "tr": "Müzenin saat kaçta açıldığını öğrenelim." },
+      { "k": "warn", "en": "He found ten euros in his old jacket pocket.", "tr": "Eski ceketinin cebinde on avro buldu.", "n": "'find' düzensiz bir fiildir: find → found → found." }
+    ]
+  },
+  "A1-0408": {
+    "ex": "I get a lot of emails at work every day.",
+    "ext": "İşte her gün çok sayıda e-posta alıyorum.",
+    "exs": [
+      { "k": "q", "en": "What time do you usually get home?", "tr": "Eve genellikle saat kaçta varırsın?" },
+      { "k": "sense", "l": "satın almak / getirmek", "en": "Can you get some milk and bread from the shop?", "tr": "Dükkândan biraz süt ve ekmek alabilir misin?" },
+      { "k": "sense", "l": "olmak / hâle gelmek (get + sıfat)", "en": "It gets dark early in winter, and I get tired quickly.", "tr": "Kışın hava erken kararır ve ben çabuk yorulurum." },
+      { "k": "sense", "l": "kalkmak / hazırlanmak (get up / get ready)", "en": "I get up at seven and get ready for work.", "tr": "Yedide kalkarım ve iş için hazırlanırım." },
+      { "k": "sense", "l": "ulaşım (get on / get off / get a taxi)", "en": "Let's get a taxi — it is raining hard.", "tr": "Bir taksi tutalım — şiddetli yağmur yağıyor." },
+      { "k": "sense", "l": "anlamak (konuşma dilinde)", "en": "Oh, now I get it! That rule is very clear.", "tr": "Ha, şimdi anladım! O kural çok netmiş." },
+      { "k": "warn", "en": "She got a nice birthday gift from her friends.", "tr": "Arkadaşlarından güzel bir doğum günü hediyesi aldı.", "n": "'get' İngilizcenin en çok yönlü fiilidir (almak, varmak, olmak). Düzensizdir: get → got → got/gotten." }
+    ]
+  },
+  "A1-0413": {
+    "ex": "My aunt gave me a warm scarf for my birthday.",
+    "ext": "Halam doğum günümde bana sıcak tutan bir atkı verdi.",
+    "exs": [
+      { "k": "q", "en": "Can you give me your phone number?", "tr": "Bana telefon numaranı verebilir misin?" },
+      { "k": "sense", "l": "geri vermek (give back)", "en": "Please give the book back to Ali tomorrow.", "tr": "Lütfen kitabı yarın Ali'ye geri ver." },
+      { "k": "sense", "l": "vazgeçmek / bırakmak (give up)", "en": "Learning takes time — never give up!", "tr": "Öğrenmek zaman alır — asla vazgeçme!" },
+      { "k": "sense", "l": "konuşma / tavsiye vermek", "en": "The teacher gave us very helpful advice.", "tr": "Öğretmen bize çok faydalı tavsiyeler verdi." },
+      { "k": "warn", "en": "Give me the key, or give the key to me.", "tr": "Anahtarı bana ver.", "n": "'give' düzensizdir: give → gave → given. Kişi hemen sonra gelirse 'to' konmaz ('give me'), nesne önce gelirse 'to' gelir ('give it to me')." }
+    ]
+  },
+  "A1-0417": {
+    "ex": "We go to the park every Sunday afternoon.",
+    "ext": "Her pazar öğleden sonra parka gideriz.",
+    "exs": [
+      { "k": "q", "en": "Where did you go for your summer holiday?", "tr": "Yaz tatilin için nereye gittin?" },
+      { "k": "sense", "l": "etkinliğe gitmek (go + V-ing)", "en": "Let's go swimming in the morning and go shopping later.", "tr": "Sabah yüzmeye, sonra da alışverişe gidelim." },
+      { "k": "sense", "l": "yatmak / dışarı çıkmak", "en": "I usually go to bed at eleven o'clock.", "tr": "Genellikle saat on birde yatarım." },
+      { "k": "sense", "l": "gelecek planı (be going to)", "en": "We are going to visit my grandparents this weekend.", "tr": "Bu hafta sonu büyükannemle büyükbabamı ziyaret edeceğiz." },
+      { "k": "warn", "en": "I went to work early, and then I went home.", "tr": "İşe erken gittim ve sonra eve döndüm.", "n": "'go' düzensizdir: go → went → gone. 'go to work / go to school' denir ama 'go home' arasında 'to' olmaz!" }
+    ]
+  },
+  "A1-0541": {
+    "ex": "Keep the milk in the fridge so it stays fresh.",
+    "ext": "Taze kalması için sütü buzdolabında sakla.",
+    "exs": [
+      { "k": "q", "en": "Where do you keep your passport?", "tr": "Pasaportunu nerede saklarsın?" },
+      { "k": "sense", "l": "devam etmek (keep + V-ing)", "en": "Keep practicing every day and you will improve fast.", "tr": "Her gün pratik yapmaya devam et, hızla gelişeceksin." },
+      { "k": "sense", "l": "durumu korumak (keep + sıfat)", "en": "Please keep quiet during the movie.", "tr": "Film sırasında lütfen sessiz olun." },
+      { "k": "sense", "l": "kendinde tutmak", "en": "You can keep this pen — I have another one.", "tr": "Bu kalem sende kalabilir — bende bir tane daha var." },
+      { "k": "warn", "en": "She kept my secret and never told anyone.", "tr": "Sırrımı sakladı ve kimseye söylemedi.", "n": "'keep' düzensiz bir fiildir: keep → kept → kept." }
+    ]
+  },
+  "A1-0555": {
+    "ex": "Do you know the name of that new cafe?",
+    "ext": "O yeni kafenin adını biliyor musun?",
+    "exs": [
+      { "k": "q", "en": "Do you know how to cook pasta?", "tr": "Makarna pişirmeyi biliyor musun?" },
+      { "k": "sense", "l": "birini tanımak", "en": "I know your sister — we went to the same school.", "tr": "Kız kardeşini tanıyorum — aynı okula gittik." },
+      { "k": "ex", "l": "bilmemek", "en": "Sorry, I don't know the answer to this question.", "tr": "Üzgünüm, bu sorunun cevabını bilmiyorum." },
+      { "k": "warn", "en": "I knew him well, and I know where he lives.", "tr": "Onu iyi tanırdım ve nerede yaşadığını biliyorum.", "n": "'know' başındaki 'k' okunmaz (/noʊ/), geçmişi 'knew'dür ve şimdiki zamanda ('I am knowing') kullanılmaz!" }
+    ]
+  },
+  "A1-0568": {
+    "ex": "The bus leaves at half past eight.",
+    "ext": "Otobüs sekiz buçukta kalkıyor.",
+    "exs": [
+      { "k": "q", "en": "What time do you leave home in the morning?", "tr": "Sabah evden saat kaçta çıkıyorsun?" },
+      { "k": "sense", "l": "bir şeyi unutmak / bırakmak", "en": "Oh no! I left my umbrella on the train.", "tr": "Eyvah! Şemsiyemi trende unuttum." },
+      { "k": "sense", "l": "mesaj / not bırakmak", "en": "Please leave a short message after the beep.", "tr": "Lütfen sinyal sesinden sonra kısa bir mesaj bırakın." },
+      { "k": "warn", "en": "We left Ankara early and arrived in Istanbul at noon.", "tr": "Ankara'dan erken ayrıldık ve öğlen İstanbul'a vardık.", "n": "'leave' düzensizdir: leave → left → left. Ayrılınan yerden önce 'from' gerekmez ('leave home', 'leave Ankara')." }
+    ]
+  },
+  "A1-0593": {
+    "ex": "Look at those white clouds in the blue sky!",
+    "ext": "Mavi gökyüzündeki şu beyaz bulutlara bak!",
+    "exs": [
+      { "k": "q", "en": "What are you looking for? — My glasses!", "tr": "Ne arıyorsun? — Gözlüklerimi!" },
+      { "k": "sense", "l": "görünmek (look + sıfat)", "en": "You look very happy today!", "tr": "Bugün çok mutlu görünüyorsun!" },
+      { "k": "sense", "l": "benzemek (look like)", "en": "That baby looks just like his father.", "tr": "O bebek tıpkı babasına benziyor." },
+      { "k": "sense", "l": "ilgilenmek / bakmak (look after)", "en": "My neighbor looks after my cat when I travel.", "tr": "Ben seyahatteyken komşum kedime bakar." },
+      { "k": "warn", "en": "Look at this photo, please!", "tr": "Lütfen bu fotoğrafa bak!", "n": "Bir şeye bakmak için mutlaka 'look at' kullanılır ('look this photo' yanlıştır!)." }
+    ]
+  },
+  "A1-0606": {
+    "ex": "My mother makes fresh bread every Sunday.",
+    "ext": "Annem her pazar taze ekmek yapar.",
+    "exs": [
+      { "k": "q", "en": "Can you make a cup of tea for us?", "tr": "Bize bir fincan çay yapabilir misin?" },
+      { "k": "sense", "l": "hata / gürültü / plan yapmak", "en": "Don't worry if you make a mistake while speaking.", "tr": "Konuşurken hata yaparsan endişelenme." },
+      { "k": "sense", "l": "birini bir duyguya sokmak (make + kişi + sıfat)", "en": "Good music always makes me happy.", "tr": "Güzel müzik beni her zaman mutlu eder." },
+      { "k": "sense", "l": "arkadaş edinmek / karar vermek", "en": "It is easy to make friends in this friendly class.", "tr": "Bu samimi sınıfta arkadaş edinmek kolay." },
+      { "k": "warn", "en": "She made dinner, and he did the dishes.", "tr": "Akşam yemeğini o (kadın) yaptı, bulaşıkları o (erkek) yıkadı.", "n": "'make' düzensizdir: make → made → made. Yemek, hata, plan, karar, arkadaş için 'make'; ödev ve ev işi için 'do' kullanılır." }
+    ]
+  },
+  "A1-0620": {
+    "ex": "What does this English word mean?",
+    "ext": "Bu İngilizce kelime ne anlama geliyor?",
+    "exs": [
+      { "k": "q", "en": "What do you mean by that?", "tr": "Bununla ne demek istiyorsun?" },
+      { "k": "sense", "l": "kastetmek (I mean)", "en": "Let's meet on Tuesday — I mean Wednesday!", "tr": "Salı buluşalım — yani çarşambayı kastettim!" },
+      { "k": "sense", "l": "önem taşımak", "en": "Your kind message means a lot to me.", "tr": "Nazik mesajın benim için çok anlamlı." },
+      { "k": "warn", "en": "Sorry, I didn't mean to wake you up.", "tr": "Üzgünüm, seni uyandırmak istememiştim.", "n": "'mean' düzensizdir: mean → meant → meant (/ment/ diye okunur)." }
+    ]
+  },
+  "A1-0634": {
+    "ex": "Run! We don't want to miss the last bus.",
+    "ext": "Koş! Son otobüsü kaçırmak istemiyoruz.",
+    "exs": [
+      { "k": "q", "en": "Do you miss your hometown when you travel?", "tr": "Seyahatteyken memleketini özlüyor musun?" },
+      { "k": "sense", "l": "özlemek", "en": "I really miss my family and my dog.", "tr": "Ailemi ve köpeğimi gerçekten çok özlüyorum." },
+      { "k": "sense", "l": "dersi / fırsatı kaçırmak", "en": "He was sick, so he missed two English classes.", "tr": "Hasta olduğu için iki İngilizce dersini kaçırdı." },
+      { "k": "ex", "l": "ıskalamak", "en": "The player kicked the ball and missed the goal.", "tr": "Oyuncu topa vurdu ve kaleyi ıskaladı." }
+    ]
+  },
+  "A1-0711": {
+    "ex": "Please open your books to page ten.",
+    "ext": "Lütfen kitaplarınızın onuncu sayfasını açın.",
+    "exs": [
+      { "k": "q", "en": "What time does the bank open on Mondays?", "tr": "Banka pazartesileri saat kaçta açılıyor?" },
+      { "k": "ex", "l": "kapı / pencere", "en": "Could you open the window for some fresh air?", "tr": "Biraz temiz hava için pencereyi açabilir misin?" },
+      { "k": "sense", "l": "hesap / dükkân açmak", "en": "They opened a small bakery on our street.", "tr": "Sokağımızda küçük bir fırın açtılar." },
+      { "k": "warn", "en": "Open the door, and turn on the light.", "tr": "Kapıyı aç (open) ve ışığı aç (turn on).", "n": "Kapı, pencere, kitap, kutu için 'open'; ama elektrikli cihazlar (ışık, TV, telefon) için 'turn on' kullanılır!" }
+    ]
+  },
+  "A1-0767": {
+    "ex": "The children love to play football in the park.",
+    "ext": "Çocuklar parkta futbol oynamayı çok sever.",
+    "exs": [
+      { "k": "q", "en": "Can you play the piano or the guitar?", "tr": "Piyano veya gitar çalabilir misin?" },
+      { "k": "sense", "l": "müzik aleti çalmak", "en": "My sister plays the violin very well.", "tr": "Kız kardeşim çok iyi keman çalar." },
+      { "k": "sense", "l": "müzik / video oynatmak", "en": "Play that song again — I really like it!", "tr": "O şarkıyı tekrar çal — çok beğendim!" },
+      { "k": "sense", "l": "oyun / satranç oynamak", "en": "My grandfather and I play chess every weekend.", "tr": "Dedemle her hafta sonu satranç oynarız." },
+      { "k": "warn", "en": "He plays tennis, and she plays the piano.", "tr": "O tenis oynar (the yok), o ise piyano çalar (the var).", "n": "Sporlarda 'the' konmaz ('play football'); müzik aletlerinde genellikle 'the' kullanılır ('play the piano')." }
+    ]
+  },
+  "A1-0793": {
+    "ex": "Put your keys on the table so you don't lose them.",
+    "ext": "Kaybetmemek için anahtarlarını masaya koy.",
+    "exs": [
+      { "k": "q", "en": "Where did you put my glasses?", "tr": "Gözlüklerimi nereye koydun?" },
+      { "k": "sense", "l": "giymek (put on)", "en": "It's cold outside — put on your warm coat.", "tr": "Dışarısı soğuk — sıcak tutan kabanını giy." },
+      { "k": "sense", "l": "yerine geri koymak (put back / put away)", "en": "Please put the books away after reading.", "tr": "Okuduktan sonra lütfen kitapları yerine kaldır." },
+      { "k": "warn", "en": "Yesterday she put her phone in her bag.", "tr": "Dün telefonunu çantasına koydu.", "n": "'put' fiilinin 3 hâli de aynıdır: put → put → put ('puted' yanlıştır!)." }
+    ]
+  },
+  "A1-0837": {
+    "ex": "I run in the park for twenty minutes every morning.",
+    "ext": "Her sabah parkta yirmi dakika koşarım.",
+    "exs": [
+      { "k": "q", "en": "How fast can you run?", "tr": "Ne kadar hızlı koşabilirsin?" },
+      { "k": "sense", "l": "işlemek / sefer yapmak (otobüs, tren)", "en": "The trains run every ten minutes.", "tr": "Trenler her on dakikada bir çalışır." },
+      { "k": "sense", "l": "işletmek / yönetmek", "en": "Her family runs a small hotel by the sea.", "tr": "Ailesi deniz kenarında küçük bir otel işletiyor." },
+      { "k": "sense", "l": "akmak (su)", "en": "Don't leave the hot water running.", "tr": "Sıcak suyu açık akıtma." },
+      { "k": "warn", "en": "He ran to catch the bus this morning.", "tr": "Bu sabah otobüse yetişmek için koştu.", "n": "'run' düzensiz bir fiildir: run → ran → run. '-ing' alırken 'n' çiftlenir: running." }
+    ]
+  },
+  "A1-0848": {
+    "ex": "Remember to save your file on the computer.",
+    "ext": "Bilgisayarda dosyanı kaydetmeyi unutma.",
+    "exs": [
+      { "k": "q", "en": "How much money do you save every month?", "tr": "Her ay ne kadar para biriktiriyorsun?" },
+      { "k": "sense", "l": "kurtarmak", "en": "The doctor worked hard to save the man's life.", "tr": "Doktor adamın hayatını kurtarmak için çok çalıştı." },
+      { "k": "sense", "l": "para biriktirmek", "en": "She is saving money to buy a new bike.", "tr": "Yeni bir bisiklet almak için para biriktiriyor." },
+      { "k": "sense", "l": "zaman / enerji tasarrufu yapmak", "en": "Taking the subway saves a lot of time.", "tr": "Metroya binmek çok zaman kazandırır." }
+    ]
+  },
+  "A1-0850": {
+    "ex": "Please say your name again slowly.",
+    "ext": "Lütfen adını tekrar yavaşça söyle.",
+    "exs": [
+      { "k": "q", "en": "How do you say 'teşekkürler' in English?", "tr": "İngilizcede 'teşekkürler' nasıl söylenir?" },
+      { "k": "ex", "l": "selamlaşma / vedalaşma", "en": "She smiled and said hello to everyone.", "tr": "Gülümsedi ve herkese merhaba dedi." },
+      { "k": "sense", "l": "yazmak / belirtmek (tabela, saat)", "en": "The sign says that the shop is closed today.", "tr": "Tabelada dükkânın bugün kapalı olduğu yazıyor." },
+      { "k": "warn", "en": "He said something nice to me, and he told me a story.", "tr": "Bana hoş bir şey söyledi (said ... to me) ve bana bir hikâye anlattı (told me).", "n": "'say' kişiye söylerken 'to' alır ('said to me'); 'tell' ise doğrudan kişi alır ('told me'). Düzensizdir: say → said (/sed/)." }
+    ]
+  },
+  "A1-0858": {
+    "ex": "I can see the blue sea from my window.",
+    "ext": "Penceremden mavi denizi görebiliyorum.",
+    "exs": [
+      { "k": "q", "en": "Did you see my blue bag anywhere?", "tr": "Mavi çantamı bir yerde gördün mü?" },
+      { "k": "sense", "l": "anlamak (I see)", "en": "Oh, I see! Thank you for explaining.", "tr": "Ha, anladım! Açıkladığın için teşekkür ederim." },
+      { "k": "sense", "l": "görüşmek / doktora görünmek", "en": "See you tomorrow! I need to see a doctor today.", "tr": "Yarın görüşürüz! Bugün bir doktora görünmem gerekiyor." },
+      { "k": "warn", "en": "I saw Ali at the station yesterday.", "tr": "Dün istasyonda Ali'yi gördüm.", "n": "'see' düzensizdir: see → saw → seen. Gözün kendiliğinden görmesi 'see', dikkatle bakmak 'look at', hareketli izlemek 'watch'tır." }
+    ]
+  },
+  "A1-0863": {
+    "ex": "Please set the alarm for seven o'clock.",
+    "ext": "Lütfen alarmı saat yediye kur.",
+    "exs": [
+      { "k": "q", "en": "Can you help me set the table for dinner?", "tr": "Akşam yemeği için sofrayı kurmama yardım edebilir misin?" },
+      { "k": "sense", "l": "yerleştirmek / koymak", "en": "She set the hot tea carefully on the table.", "tr": "Sıcak çayı dikkatlice masaya koydu." },
+      { "k": "sense", "l": "batmak (güneş)", "en": "In summer, the sun sets late in the evening.", "tr": "Yazın güneş akşam geç saatte batar." },
+      { "k": "warn", "en": "Yesterday I set my watch ten minutes fast.", "tr": "Dün saatimi on dakika ileri ayarladım.", "n": "'set' fiilinin 3 hâli de aynıdır: set → set → set. '-ing' alırken 't' çiftlenir: setting." }
+    ]
+  },
+  "A1-0947": {
+    "ex": "The red bus stops right in front of the school.",
+    "ext": "Kırmızı otobüs tam okulun önünde duruyor.",
+    "exs": [
+      { "k": "q", "en": "When will the rain stop?", "tr": "Yağmur ne zaman dinecek?" },
+      { "k": "sense", "l": "bir işi bırakmak (stop + V-ing)", "en": "Please stop talking and listen to the teacher.", "tr": "Lütfen konuşmayı bırakın ve öğretmeni dinleyin." },
+      { "k": "sense", "l": "bir şey yapmak için durmak (stop + to V1)", "en": "On the way home, we stopped to buy fresh bread.", "tr": "Eve dönerken taze ekmek almak için durduk." },
+      { "k": "warn", "en": "He stopped smoking last year.", "tr": "Geçen yıl sigara içmeyi bıraktı.", "n": "'stop + V-ing' = o eylemi bırakmak; 'stop + to V1' = o eylemi yapmak için yolda durmak. Geçmişi: stopped." }
+    ]
+  },
+  "A1-0980": {
+    "ex": "Take an umbrella with you — it is raining.",
+    "ext": "Yanına bir şemsiye al — yağmur yağıyor.",
+    "exs": [
+      { "k": "q", "en": "How long does it take to walk to the station?", "tr": "İstasyona yürümek ne kadar sürüyor?" },
+      { "k": "sense", "l": "ulaşım aracına binmek", "en": "I take the bus to work every morning.", "tr": "Her sabah işe otobüsle giderim." },
+      { "k": "sense", "l": "fotoğraf çekmek / duş almak", "en": "Can you take a photo of us? Then I will take a shower.", "tr": "Bizim bir fotoğrafımızı çekebilir misin? Sonra duş alacağım." },
+      { "k": "sense", "l": "ilaç içmek / sınav olmak", "en": "Take this medicine after dinner with water.", "tr": "Bu ilacı akşam yemeğinden sonra suyla al." },
+      { "k": "sense", "l": "götürmek", "en": "My father took us to the zoo on Sunday.", "tr": "Babam pazar günü bizi hayvanat bahçesine götürdü." },
+      { "k": "sense", "l": "çıkarmak (take off)", "en": "Please take off your shoes at the door.", "tr": "Lütfen kapıda ayakkabılarını çıkar." },
+      { "k": "warn", "en": "It took thirty minutes to get home yesterday.", "tr": "Dün eve ulaşmak otuz dakika sürdü.", "n": "'take' düzensizdir: take → took → taken. Süre anlatırken 'It takes + süre + to V1' kalıbı çok sık kullanılır." }
+    ]
+  },
+  "A1-0991": {
+    "ex": "Please tell me the truth.",
+    "ext": "Lütfen bana doğruyu söyle.",
+    "exs": [
+      { "k": "q", "en": "Could you tell me the time, please?", "tr": "Bana saati söyleyebilir misiniz lütfen?" },
+      { "k": "sense", "l": "hikâye / fıkra anlatmak", "en": "My grandfather tells funny stories after dinner.", "tr": "Dedem akşam yemeğinden sonra komik hikâyeler anlatır." },
+      { "k": "sense", "l": "birine bir şey yapmasını söylemek", "en": "The doctor told him to drink more water.", "tr": "Doktor ona daha çok su içmesini söyledi." },
+      { "k": "warn", "en": "She told me her address clearly.", "tr": "Bana adresini açıkça söyledi.", "n": "'tell' hemen arkasından kişi alır ve asla 'to' almaz ('told me', 'told to me' yanlıştır!). Geçmişi: told." }
+    ]
+  },
+  "A1-1065": {
+    "ex": "Turn left at the traffic lights.",
+    "ext": "Trafik ışıklarından sola dön.",
+    "exs": [
+      { "k": "q", "en": "Could you turn on the light? It is dark here.", "tr": "Işığı açabilir misin? Burası karanlık." },
+      { "k": "sense", "l": "cihazı kapatmak (turn off)", "en": "Don't forget to turn off the TV before bed.", "tr": "Yatmadan önce televizyonu kapatmayı unutma." },
+      { "k": "sense", "l": "sayfa çevirmek / arkaya dönmek", "en": "Turn the page and read the next question.", "tr": "Sayfayı çevir ve sonraki soruyu oku." },
+      { "k": "sense", "l": "renk / yaş değişimi", "en": "The leaves turn yellow in autumn, and I turn twenty next month.", "tr": "Yapraklar sonbaharda sararır ve ben gelecek ay yirmi yaşıma giriyorum." }
+    ]
+  },
+  "A1-1145": {
+    "ex": "My father works in a big hospital.",
+    "ext": "Babam büyük bir hastanede çalışıyor.",
+    "exs": [
+      { "k": "q", "en": "Where do you work?", "tr": "Nerede çalışıyorsun?" },
+      { "k": "sense", "l": "çalışmak / işlemek (makine, cihaz)", "en": "Oh no, my phone doesn't work!", "tr": "Eyvah, telefonum çalışmıyor!" },
+      { "k": "sense", "l": "işe yaramak (plan, ilaç)", "en": "That new medicine worked very well.", "tr": "O yeni ilaç çok işe yaradı." },
+      { "k": "ex", "l": "evden çalışmak", "en": "She works from home on Fridays.", "tr": "Cuma günleri evden çalışıyor." },
+      { "k": "warn", "en": "He works hard every day.", "tr": "Her gün çok çalışır.", "n": "'work' düzenli fiildir (worked). Çok çalışmak 'work hard'dır ('work hardly' değil — 'hardly' neredeyse hiç demektir!)." }
+    ]
+  }
+}

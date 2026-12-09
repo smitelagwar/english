@@ -1,0 +1,1273 @@
+{
+  "B1-0001": {
+    "ex": "Heavy snow forced the climbers to abandon their plan to reach the summit.",
+    "ext": "Yoğun kar, dağcıları zirveye ulaşma planlarından vazgeçmeye zorladı.",
+    "exs": [
+      { "k": "q", "en": "Why did the family abandon the old farmhouse in the mountains?", "tr": "Aile dağlardaki eski çiftlik evini neden terk etti?" },
+      { "k": "sense", "l": "terk edilmiş (abandoned)", "en": "The city turned an abandoned factory into a modern art centre.", "tr": "Şehir terk edilmiş bir fabrikayı modern bir sanat merkezine dönüştürdü." },
+      { "k": "sense", "l": "umudu / çabayı bırakmak", "en": "Never abandon your studies just because one exam felt tough.", "tr": "Sırf bir sınav zor geçti diye çalışmalarını asla bırakma." }
+    ]
+  },
+  "B1-0002": {
+    "ex": "After three months of daily practice, she was able to hold a smooth conversation.",
+    "ext": "Üç aylık günlük pratiğin ardından akıcı bir sohbet yürütebildi.",
+    "exs": [
+      { "k": "q", "en": "Will you be able to join our online call at four o'clock?", "tr": "Saat dörtteki çevrimiçi görüşmemize katılabilecek misin?" },
+      { "k": "sense", "l": "yetenekli / becerikli", "en": "Kerem is an able engineer who solves tricky problems calmly.", "tr": "Kerem zorlu sorunları sakinlikle çözen yetenekli bir mühendistir." },
+      { "k": "warn", "l": "be able to (gelecek & tekil geçmiş başarı)", "en": "The ferry was full, but we were able to catch the next boat.", "tr": "Vapur doluydu ama bir sonraki tekneye yetişebildik.", "n": "Gelecek zamanda 'will can' denmez → 'will be able to' kullanılır; geçmişte zorlu tek bir başarıda 'could' yerine 'was/were able to' tercih edilir." }
+    ]
+  },
+  "B1-0003": {
+    "ex": "The doctor ordered a second test after seeing an abnormal result.",
+    "ext": "Doktor olağan dışı bir sonuç görünce ikinci bir test istedi.",
+    "exs": [
+      { "k": "q", "en": "Did the mechanic hear any abnormal noise from the engine?", "tr": "Tamirci motordan olağan dışı bir ses duydu mu?" },
+      { "k": "ex", "l": "hava durumu", "en": "Snow in late May is completely abnormal for this coastal town.", "tr": "Mayıs sonunda kar yağması bu sahil kasabası için tamamen anormaldir." }
+    ]
+  },
+  "B1-0004": {
+    "ex": "All passengers must be aboard ten minutes before the ferry departs.",
+    "ext": "Tüm yolcular vapur kalkmadan on dakika önce gemide olmalıdır.",
+    "exs": [
+      { "k": "q", "en": "How many crew members are aboard the overnight ship?", "tr": "Gece gemisinde kaç mürettebat üyesi bulunuyor?" },
+      { "k": "sense", "l": "hoş geldiniz (welcome aboard)", "en": "The captain smiled and said welcome aboard to every passenger.", "tr": "Kaptan gülümsedi ve her yolcuya 'gemimize hoş geldiniz' dedi." },
+      { "k": "warn", "l": "aboard (gemide/uçakta) vs abroad (yurt dışında)", "en": "Once everyone was aboard, the plane left for our trip abroad.", "tr": "Herkes uçağa bindikten sonra uçak yurt dışı gezimiz için havalandı.", "n": "Çok sık karışır: 'aboard' = gemide/uçakta/trende; 'abroad' = yurt dışında." }
+    ]
+  },
+  "B1-0005": {
+    "ex": "The museum displays traditional art created by Australian Aborigines.",
+    "ext": "Müze, Avustralya Aborjinleri tarafından yapılmış geleneksel sanat eserlerini sergiliyor.",
+    "exs": [
+      { "k": "q", "en": "What did you learn about the history of Aborigines in Australia?", "tr": "Avustralya'daki Aborjinlerin tarihi hakkında neler öğrendin?" },
+      { "k": "warn", "l": "güncel nazik kullanım", "en": "Many modern guides prefer 'Aboriginal people' rather than the older noun 'Aborigine'.", "tr": "Birçok modern rehber, eski 'Aborigine' ismi yerine 'Aboriginal people' ifadesini tercih eder.", "n": "Güncel İngilizcede 'Aboriginal people' veya 'Indigenous Australians' ifadeleri daha kibar ve yaygındır." }
+    ]
+  },
+  "B1-0006": {
+    "ex": "During the manager's absence, Selin handled all urgent client emails.",
+    "ext": "Müdürün yokluğunda tüm acil müşteri e-postalarını Selin yönetti.",
+    "exs": [
+      { "k": "q", "en": "Did the student explain the reason for her three-day absence?", "tr": "Öğrenci üç günlük devamsızlığının nedenini açıkladı mı?" },
+      { "k": "sense", "l": "eksiklik / bulunmama", "en": "In the absence of clear evidence, the team delayed the release.", "tr": "Net bir kanıt bulunmadığından ekip yayını erteledi." }
+    ]
+  },
+  "B1-0007": {
+    "ex": "Two students were absent from class today because of the flu.",
+    "ext": "İki öğrenci grip nedeniyle bugün derste yoktu.",
+    "exs": [
+      { "k": "q", "en": "Why was Murat absent from the Monday morning meeting?", "tr": "Murat pazartesi sabahı toplantısında neden yoktu?" },
+      { "k": "warn", "l": "kalıp: absent FROM", "en": "She has never been absent from work once this entire year.", "tr": "Bu yıl boyunca işten tek bir gün bile devamsızlık yapmadı.", "n": "'absent' her zaman 'from' edatıyla kullanılır: 'absent from school/work'." }
+    ]
+  },
+  "B1-0008": {
+    "ex": "The library reading hall asks visitors to keep absolute silence.",
+    "ext": "Kütüphane okuma salonu ziyaretçilerden mutlak sessizlik bekliyor.",
+    "exs": [
+      { "k": "q", "en": "Is there any absolute rule for choosing the right preposition?", "tr": "Doğru edatı seçmek için mutlak bir kural var mı?" },
+      { "k": "sense", "l": "tam / eksiksiz (vurgu)", "en": "Working with such a supportive team was an absolute pleasure.", "tr": "Bu kadar destekleyici bir ekiple çalışmak tam bir keyifti." }
+    ]
+  },
+  "B1-0009": {
+    "ex": "You are absolutely right about checking the timetable twice.",
+    "ext": "Saat çizelgesini iki kez kontrol etme konusunda kesinlikle haklısın.",
+    "exs": [
+      { "k": "q", "en": "Are you absolutely certain we locked the front door?", "tr": "Ön kapıyı kilitlediğimizden kesinlikle emin misin?" },
+      { "k": "sense", "l": "elbette / kesinlikle! (güçlü onay)", "en": "Everyone replied 'Absolutely!' the moment she suggested stopping for hot soup after the hike.", "tr": "Yürüyüşten sonra sıcak çorba için durmayı önerdiği anda herkes 'Kesinlikle!' diye karşılık verdi." },
+      { "k": "warn", "l": "güçlü sıfatlarla 'absolutely'", "en": "The view from the hilltop castle was absolutely stunning.", "tr": "Tepedeki kaleden manzara kesinlikle büyüleyiciydi.", "n": "'stunning, exhausted, freezing' gibi güçlü sıfatlarla 'very' yerine 'absolutely' kullanılır ('very freezing' yerine 'absolutely freezing')." }
+    ]
+  },
+  "B1-0010": {
+    "ex": "Dry cotton towels absorb water much faster than synthetic fabric.",
+    "ext": "Kuru pamuklu havlular suyu sentetik kumaştan çok daha hızlı emer.",
+    "exs": [
+      { "k": "q", "en": "How do dark surfaces absorb more sunlight than white walls?", "tr": "Koyu yüzeyler beyaz duvarlardan daha fazla güneş ışığını nasıl soğurur?" },
+      { "k": "sense", "l": "bilgiyi özümsemek", "en": "Take short breaks so your brain can absorb the new vocabulary.", "tr": "Beyninin yeni kelimeleri özümseyebilmesi için kısa molalar ver." },
+      { "k": "sense", "l": "kendini kaptırmış (absorbed in)", "en": "He was so absorbed in his novel that he missed his metro stop.", "tr": "Romanına kendini o kadar kaptırmıştı ki metro durağını kaçırdı." }
+    ]
+  },
+  "B1-0011": {
+    "ex": "Freedom and honesty are abstract ideas that you cannot touch.",
+    "ext": "Özgürlük ve dürüstlük dokunamayacağın soyut kavramlardır.",
+    "exs": [
+      { "k": "q", "en": "Do you enjoy looking at abstract paintings in modern galleries?", "tr": "Modern galerilerde soyut tablolara bakmaktan hoşlanır mısın?" },
+      { "k": "ex", "l": "öğrenme", "en": "Real-life examples make abstract grammar rules much easier to grasp.", "tr": "Gerçek hayat örnekleri soyut dilbilgisi kurallarını kavramayı çok kolaylaştırır." }
+    ]
+  },
+  "B1-0012": {
+    "ex": "The fertile valley produces an abundance of olives and fresh figs.",
+    "ext": "Verimli vadi bol miktarda zeytin ve taze incir üretir.",
+    "exs": [
+      { "k": "q", "en": "Why does this coastal region have such an abundance of seafood?", "tr": "Bu kıyı bölgesinde neden bu kadar bol deniz ürünü var?" },
+      { "k": "ex", "l": "bolluk", "en": "Wildflowers grew in abundance along the mountain trail in spring.", "tr": "Baharda dağ patikası boyunca kır çiçekleri bolca açtı." }
+    ]
+  },
+  "B1-0013": {
+    "ex": "Fresh spring water is abundant in the northern hills of the country.",
+    "ext": "Ülkenin kuzey tepelerinde taze kaynak suyu boldur.",
+    "exs": [
+      { "k": "q", "en": "Is solar energy abundant enough here to power the whole village?", "tr": "Burada güneş enerjisi bütün köye elektrik sağlayacak kadar bol mu?" },
+      { "k": "ex", "l": "doğa", "en": "Clean air and pine forests are abundant around the quiet lake.", "tr": "Sakin gölün çevresinde temiz hava ve çam ormanları bolca bulunur." }
+    ]
+  },
+  "B1-0014": {
+    "ex": "She spent the summer preparing for the new academic year.",
+    "ext": "Yazı yeni akademik yıla hazırlanarak geçirdi.",
+    "exs": [
+      { "k": "q", "en": "How is academic writing different from casual text messages?", "tr": "Akademik yazım gündelik kısa mesajlardan nasıl farklıdır?" },
+      { "k": "ex", "l": "araştırma", "en": "The library gives students free access to thousands of academic journals.", "tr": "Kütüphane öğrencilere binlerce bilimsel dergiye ücretsiz erişim sağlıyor." }
+    ]
+  },
+  "B1-0015": {
+    "ex": "Her younger brother won a scholarship to a well-known music academy.",
+    "ext": "Küçük erkek kardeşi tanınmış bir müzik akademisine burs kazandı.",
+    "exs": [
+      { "k": "q", "en": "When did the national science academy open its new campus?", "tr": "Ulusal bilim akademisi yeni kampüsünü ne zaman açtı?" },
+      { "k": "ex", "l": "eğitim", "en": "Young players train six days a week at the youth football academy.", "tr": "Genç oyuncular altyapı futbol akademisinde haftada altı gün antrenman yapıyor." }
+    ]
+  },
+  "B1-0016": {
+    "ex": "She speaks fluent English with a clear Scottish accent.",
+    "ext": "Belirgin bir İskoç aksanıyla akıcı İngilizce konuşuyor.",
+    "exs": [
+      { "k": "q", "en": "Which regional English accent do you find easiest to understand?", "tr": "Hangi bölgesel İngilizce aksanını anlaması en kolay buluyorsun?" },
+      { "k": "sense", "l": "vurgu / tonlama", "en": "Put the spoken accent on the second syllable of the word 'hotel'.", "tr": "'Hotel' kelimesinde konuşma vurgusunu ikinci heceye koy." }
+    ]
+  },
+  "B1-0017": {
+    "ex": "He cheered loudly when he received his university acceptance letter.",
+    "ext": "Üniversite kabul mektubunu aldığında yüksek sesle sevindi.",
+    "exs": [
+      { "k": "q", "en": "Has the new recycling programme gained wide acceptance among locals?", "tr": "Yeni geri dönüşüm programı yerliler arasında geniş kabul gördü mü?" },
+      { "k": "ex", "l": "onay", "en": "Please reply by Friday to confirm your acceptance of the job offer.", "tr": "İş teklifini kabul ettiğini onaylamak için lütfen cumaya kadar yanıt ver." }
+    ]
+  },
+  "B1-0018": {
+    "ex": "All hotel guests get free access to the rooftop swimming pool.",
+    "ext": "Tüm otel misafirleri çatıdaki yüzme havuzuna ücretsiz erişim hakkı alır.",
+    "exs": [
+      { "k": "q", "en": "Do students have online access to the recorded lecture slides?", "tr": "Öğrencilerin kaydedilmiş ders slaytlarına çevrimiçi erişimi var mı?" },
+      { "k": "sense", "l": "ulaşım / giriş yolu", "en": "The new ramp provides easy wheelchair access to the museum entrance.", "tr": "Yeni rampa müze girişine kolay tekerlekli sandalye erişimi sağlıyor." },
+      { "k": "warn", "l": "kalıp: access TO (sayılamaz)", "en": "Reliable internet access to study materials saves hours every week.", "tr": "Ders materyallerine güvenilir internet erişimi her hafta saatler kazandırır.", "n": "'access' isim olarak sayılamaz ('an access' denmez) ve daima 'to' edatıyla kullanılır: 'access to sth'." }
+    ]
+  },
+  "B1-0019": {
+    "ex": "The coastal park is easily accessible by tram or bicycle.",
+    "ext": "Sahil parkına tramvay veya bisikletle kolayca ulaşılabilir.",
+    "exs": [
+      { "k": "q", "en": "Are all the museum galleries accessible for visitors with strollers?", "tr": "Tüm müze galerileri bebek arabalı ziyaretçiler için erişilebilir mi?" },
+      { "k": "sense", "l": "anlaşılır / sade", "en": "The author explains complex physics in clear, accessible language.", "tr": "Yazar karmaşık fiziği açık ve anlaşılır bir dille açıklıyor." }
+    ]
+  },
+  "B1-0020": {
+    "ex": "A bright wool scarf is her favourite winter fashion accessory.",
+    "ext": "Parlak bir yün atkı onun en sevdiği kış moda aksesuarıdır.",
+    "exs": [
+      { "k": "q", "en": "Which phone accessory do you use most while commuting?", "tr": "İşe gidip gelirken en çok hangi telefon aksesuarını kullanıyorsun?" },
+      { "k": "warn", "l": "çoğul: accessories", "en": "The camera kit includes useful accessories like a tripod and lens cap.", "tr": "Kamera seti üçayak ve lens kapağı gibi yararlı ek parçalar içerir.", "n": "'accessory' çoğulu: accessories (y → ies)." }
+    ]
+  },
+  "B1-0021": {
+    "ex": "Insurance covers accidental damage if you drop your laptop.",
+    "ext": "Dizüstü bilgisayarını düşürürsen sigorta kazara oluşan hasarı karşılar.",
+    "exs": [
+      { "k": "q", "en": "Was meeting your former classmate at the airport completely accidental?", "tr": "Eski sınıf arkadaşınla havalimanında karşılaşman tamamen tesadüfi miydi?" },
+      { "k": "ex", "l": "keşif", "en": "Several famous medicines began as accidental discoveries in a lab.", "tr": "Birçok ünlü ilaç laboratuvardaki tesadüfi keşiflerle başladı." }
+    ]
+  },
+  "B1-0022": {
+    "ex": "I accidentally deleted the draft email before saving a copy.",
+    "ext": "Bir kopyasını kaydetmeden taslak e-postayı yanlışlıkla sildim.",
+    "exs": [
+      { "k": "q", "en": "Have you ever accidentally sent a message to the wrong group chat?", "tr": "Hiç yanlışlıkla yanlış grup sohbetine mesaj gönderdin mi?" },
+      { "k": "ex", "l": "günlük", "en": "She accidentally took her sister's umbrella because they looked identical.", "tr": "Aynı göründükleri için yanlışlıkla kız kardeşinin şemsiyesini aldı." }
+    ]
+  },
+  "B1-0023": {
+    "ex": "My older sister offered to accompany me to the dentist.",
+    "ext": "Ablam dişçiye giderken bana eşlik etmeyi teklif etti.",
+    "exs": [
+      { "k": "q", "en": "Must an adult accompany children under twelve on this train?", "tr": "Bu trende on iki yaş altı çocuklara bir yetişkinin eşlik etmesi gerekiyor mu?" },
+      { "k": "sense", "l": "müzikte eşlik etmek", "en": "A gentle acoustic guitar accompanied the singer on stage.", "tr": "Sahnede şarkıcıya yumuşak bir akustik gitar eşlik etti." },
+      { "k": "warn", "l": "accompany + kişi ('with' YOK!)", "en": "He accompanied his grandmother to the airport gate.", "tr": "Büyükannesine havalimanı kapısına kadar eşlik etti.", "n": "Etken cümlede 'accompany with sb' YANLIŞTIR; doğrudan kişi gelir ('accompany me'). Edilgende 'accompanied by' kullanılır." }
+    ]
+  },
+  "B1-0024": {
+    "ex": "With a steady daily routine, you can accomplish surprisingly big goals.",
+    "ext": "Düzenli bir günlük rutinle şaşırtıcı derecede büyük hedefler başarabilirsin.",
+    "exs": [
+      { "k": "q", "en": "What is the main task you hope to accomplish before Friday?", "tr": "Cumadan önce tamamlamayı umduğun ana görev nedir?" },
+      { "k": "ex", "l": "ekip", "en": "The small volunteer team accomplished the cleanup in a single morning.", "tr": "Küçük gönüllü ekibi temizliği tek bir sabahta tamamladı." }
+    ]
+  },
+  "B1-0025": {
+    "ex": "According to the weather forecast, strong winds will reach the coast tonight.",
+    "ext": "Hava tahminine göre bu gece kıyıya kuvvetli rüzgârlar ulaşacak.",
+    "exs": [
+      { "k": "q", "en": "According to the bus schedule, when does the last coach leave?", "tr": "Otobüs tarifesine göre son şehirlerarası otobüs ne zaman kalkıyor?" },
+      { "k": "sense", "l": "… uyarınca / sırasına göre", "en": "The books on the shelf are sorted according to their subject.", "tr": "Raftaki kitaplar konularına göre sıralanmış." },
+      { "k": "warn", "l": "'According to me' YANLIŞTIR!", "en": "According to our teacher, short daily sessions beat weekend cramming.", "tr": "Öğretmenimize göre kısa günlük çalışmalar hafta sonu sıkıştırmasından üstündür.", "n": "Çok sık hata: Kendi fikrin için 'According to me' DENMEZ! 'In my opinion' veya 'In my view' kullan; 'according to' başkası veya bir kaynak içindir." }
+    ]
+  },
+  "B1-0026": {
+    "ex": "Our small family café hired an experienced accountant to handle taxes.",
+    "ext": "Küçük aile kafemiz vergileri yönetmesi için deneyimli bir muhasebeci tuttu.",
+    "exs": [
+      { "k": "q", "en": "How many years of study does it take to become a certified accountant?", "tr": "Serbest muhasebeci olmak kaç yıl eğitim gerektiriyor?" },
+      { "k": "ex", "l": "iş", "en": "The accountant checked every invoice before closing the monthly report.", "tr": "Muhasebeci aylık raporu kapatmadan önce her faturayı kontrol etti." }
+    ]
+  },
+  "B1-0027": {
+    "ex": "In engineering measurements, accuracy matters far more than speed.",
+    "ext": "Mühendislik ölçümlerinde doğruluk hızdan çok daha önemlidir.",
+    "exs": [
+      { "k": "q", "en": "How can we test the accuracy of this digital kitchen scale?", "tr": "Bu dijital mutfak tartısının doğruluğunu nasıl test edebiliriz?" },
+      { "k": "ex", "l": "dil", "en": "Good speakers balance fluency with grammatical accuracy.", "tr": "İyi konuşmacılar akıcılık ile dilbilgisi doğruluğunu dengeler." }
+    ]
+  },
+  "B1-0028": {
+    "ex": "The new train app gives accurate arrival times down to the minute.",
+    "ext": "Yeni tren uygulaması dakikası dakikasına doğru varış saatleri veriyor.",
+    "exs": [
+      { "k": "q", "en": "Is this online map accurate enough for rural hiking trails?", "tr": "Bu çevrimiçi harita kırsal yürüyüş rotaları için yeterince doğru mu?" },
+      { "k": "ex", "l": "bilgi", "en": "Please double-check that your email address is accurate on the form.", "tr": "Formdaki e-posta adresinin doğru olduğunu lütfen iki kez kontrol et." }
+    ]
+  },
+  "B1-0029": {
+    "ex": "She described the quiet mountain village so accurately that I recognized every street.",
+    "ext": "Sakin dağ köyünü o kadar isabetli tarif etti ki her sokağı tanıdım.",
+    "exs": [
+      { "k": "q", "en": "Can modern satellites predict local rainfall accurately three days ahead?", "tr": "Modern uydular yerel yağışı üç gün önceden doğru biçimde tahmin edebilir mi?" },
+      { "k": "ex", "l": "çeviri", "en": "He translated the technical manual accurately without losing the tone.", "tr": "Teknik kılavuzu tonunu kaybetmeden doğru bir şekilde çevirdi." }
+    ]
+  },
+  "B1-0030": {
+    "ex": "Nobody should accuse a colleague without checking the facts first.",
+    "ext": "Kimse önce gerçekleri kontrol etmeden bir iş arkadaşını suçlamamalıdır.",
+    "exs": [
+      { "k": "q", "en": "Why did the witness accuse the driver of running a red light?", "tr": "Tanık sürücüyü kırmızı ışıkta geçmekle neden suçladı?" },
+      { "k": "warn", "l": "kalıp: accuse sb OF (doing) sth", "en": "The store guard accused the teenager of stealing headphones.", "tr": "Mağaza görevlisi genci kulaklık çalmakla suçladı.", "n": "'accuse' daima 'of' edatı alır ('accuse for' yanlış!): 'accuse someone of + isim/-ing'." }
+    ]
+  },
+  "B1-0031": {
+    "ex": "It took a few weeks to accustom myself to waking up at six.",
+    "ext": "Kendimi saat altıda uyanmaya alıştırmam birkaç hafta sürdü.",
+    "exs": [
+      { "k": "q", "en": "How quickly did your eyes accustom to the dim light in the cave?", "tr": "Gözlerin mağaradaki loş ışığa ne kadar çabuk alıştı?" },
+      { "k": "warn", "l": "be accustomed to + -ing/isim", "en": "Living in a big port city, we are accustomed to lively street noise.", "tr": "Büyük bir liman şehrinde yaşadığımız için canlı sokak gürültüsüne alışığız.", "n": "'be accustomed to' = 'be used to' (daha resmî); ardından fiil gelirse '-ing' alır." }
+    ]
+  },
+  "B1-0032": {
+    "ex": "After sitting in front of a screen all day, I felt a dull ache in my shoulders.",
+    "ext": "Bütün gün ekran karşısında oturduktan sonra omuzlarımda hafif bir sızı hissettim.",
+    "exs": [
+      { "k": "q", "en": "Does a warm shower help ease the ache in your tired legs?", "tr": "Ilık bir duş yorgun bacaklarındaki ağrıyı hafifletmeye yardımcı oluyor mu?" },
+      { "k": "sense", "l": "bileşik kelimeler (-ache)", "en": "Drink plenty of water when you have a headache or stomach ache.", "tr": "Baş ağrın veya mide ağrın olduğunda bol su iç." }
+    ]
+  },
+  "B1-0033": {
+    "ex": "Finishing her first marathon at forty was a proud personal achievement.",
+    "ext": "Kırk yaşında ilk maratonunu bitirmek gurur verici kişisel bir başarıydı.",
+    "exs": [
+      { "k": "q", "en": "What is the achievement you are most proud of from last year?", "tr": "Geçen yıldan en çok gurur duyduğun başarın nedir?" },
+      { "k": "ex", "l": "akademik", "en": "The university gives annual awards for outstanding student achievement.", "tr": "Üniversite üstün öğrenci başarısı için yıllık ödüller veriyor." }
+    ]
+  },
+  "B1-0034": {
+    "ex": "The airline sent an automated email to acknowledge our baggage claim.",
+    "ext": "Hava yolu şirketi bagaj başvurumuzu aldığını bildirmek için otomatik bir e-posta gönderdi.",
+    "exs": [
+      { "k": "q", "en": "Did the committee acknowledge that the deadline was too tight?", "tr": "Komite son teslim tarihinin çok dar olduğunu kabul etti mi?" },
+      { "k": "sense", "l": "selamla karşılık vermek / fark etmek", "en": "She smiled to acknowledge her neighbour across the busy street.", "tr": "Kalabalık caddenin karşısındaki komşusunu fark ettiğini göstermek için gülümsedi." }
+    ]
+  },
+  "B1-0035": {
+    "ex": "We received an instant email acknowledgment after submitting the application.",
+    "ext": "Başvuruyu gönderdikten hemen sonra e-postayla alındı bildirimi aldık.",
+    "exs": [
+      { "k": "q", "en": "Did the author include her teachers in the book's acknowledgements page?", "tr": "Yazar kitabın teşekkür sayfasında öğretmenlerine yer verdi mi?" },
+      { "k": "warn", "l": "yazım: acknowledgment / acknowledgement", "en": "He gave a quiet nod in acknowledgement of her helpful suggestion.", "tr": "Yararlı önerisini takdir ettiğini göstermek için sessizce başını salladı.", "n": "'acknowledgment' (ABD) ve 'acknowledgement' (İngiltere) yazımlarının ikisi de doğrudur." }
+    ]
+  },
+  "B1-0036": {
+    "ex": "He is not a close friend, just a friendly acquaintance from my gym.",
+    "ext": "Yakın bir arkadaş değil, sadece spor salonumdan samimi bir tanıdık.",
+    "exs": [
+      { "k": "q", "en": "How do you turn a casual acquaintance into a real friend?", "tr": "Sıradan bir tanıdığı gerçek bir arkadaşa nasıl dönüştürürsün?" },
+      { "k": "sense", "l": "tanışıklık (make someone's acquaintance)", "en": "I had a brief acquaintance with Italian during a summer course in Rome.", "tr": "Roma'daki bir yaz kursunda İtalyancayla kısa bir tanışıklığım oldu." }
+    ]
+  },
+  "B1-0037": {
+    "ex": "Children acquire a second language remarkably fast when they hear it daily.",
+    "ext": "Çocuklar her gün duyduklarında ikinci bir dili şaşırtıcı hızda edinirler.",
+    "exs": [
+      { "k": "q", "en": "Which practical skills did you acquire during your summer internship?", "tr": "Yaz stajın sırasında hangi pratik becerileri edindin?" },
+      { "k": "sense", "l": "satın almak / bünyesine katmak", "en": "The museum recently acquired three rare seventeenth-century maps.", "tr": "Müze yakın zamanda on yedinci yüzyıldan kalma üç nadir harita edindi." }
+    ]
+  },
+  "B1-0038": {
+    "ex": "My seventy-year-old grandfather stays active by walking five kilometres every morning.",
+    "ext": "Yetmiş yaşındaki dedem her sabah beş kilometre yürüyerek aktif kalıyor.",
+    "exs": [
+      { "k": "q", "en": "Are you an active member of any student club on campus?", "tr": "Kampüste herhangi bir öğrenci kulübünün aktif üyesi misin?" },
+      { "k": "sense", "l": "etkin / faal (volkan, hesap)", "en": "Make sure your library card is still active before borrowing books.", "tr": "Kitap ödünç almadan önce kütüphane kartının hâlâ etkin olduğundan emin ol." }
+    ]
+  },
+  "B1-0039": {
+    "ex": "The young actress won an award for her moving stage performance.",
+    "ext": "Genç kadın oyuncu etkileyici sahne performansıyla ödül kazandı.",
+    "exs": [
+      { "k": "q", "en": "Who is the lead actress in the Turkish drama you recommended?", "tr": "Önerdiğin Türk dizisindeki başrol kadın oyuncu kim?" },
+      { "k": "ex", "l": "kariyer", "en": "Before becoming a film actress, she studied theatre in Ankara.", "tr": "Sinema oyuncusu olmadan önce Ankara'da tiyatro okudu." }
+    ]
+  },
+  "B1-0040": {
+    "ex": "I spotted a great second-hand bicycle in an online local ad.",
+    "ext": "Yerel bir çevrimiçi ilanda harika bir ikinci el bisiklet gördüm.",
+    "exs": [
+      { "k": "q", "en": "Do you skip video ads as soon as the five-second timer ends?", "tr": "Beş saniyelik sayaç biter bitmez video reklamlarını atlıyor musun?" },
+      { "k": "ex", "l": "kısaltma", "en": "They placed a short ad in the campus newsletter to find a roommate.", "tr": "Ev arkadaşı bulmak için kampüs bültenine kısa bir ilan verdiler." }
+    ]
+  },
+  "B1-0041": {
+    "ex": "It takes patience to adapt to the rhythm of a brand-new city.",
+    "ext": "Yepyeni bir şehrin ritmine uyum sağlamak sabır gerektirir.",
+    "exs": [
+      { "k": "q", "en": "How quickly did you adapt to working from home?", "tr": "Evden çalışmaya ne kadar çabuk uyum sağladın?" },
+      { "k": "sense", "l": "uyarlamak (kitap / tarif)", "en": "The director adapted the classic novel for a modern television series.", "tr": "Yönetmen klasik romanı modern bir televizyon dizisine uyarladı." },
+      { "k": "warn", "l": "adapt TO vs adopt (benimsemek/evlat edinmek)", "en": "Learners adapt to new accents faster when they listen every day.", "tr": "Öğrenciler her gün dinlediklerinde yeni aksanlara daha hızlı uyum sağlar.", "n": "Karıştırma: 'adapt (to)' = uyum sağlamak / uyarlamak; 'adopt' = evlat edinmek / bir yöntemi benimsemek!" }
+    ]
+  },
+  "B1-0042": {
+    "ex": "Write the name of the addressee clearly in the centre of the envelope.",
+    "ext": "Alıcının adını zarfın ortasına okunaklı bir şekilde yaz.",
+    "exs": [
+      { "k": "q", "en": "What happens to a parcel if the addressee has moved to a new flat?", "tr": "Alıcı yeni bir daireye taşındıysa pakete ne olur?" },
+      { "k": "ex", "l": "posta", "en": "The courier asked the addressee to sign the digital screen upon delivery.", "tr": "Kurye teslimat sırasında alıcıdan dijital ekranı imzalamasını istedi." }
+    ]
+  },
+  "B1-0043": {
+    "ex": "She works in university administration, helping new students register.",
+    "ext": "Yeni öğrencilerin kayıt olmasına yardım ederek üniversite idaresinde çalışıyor.",
+    "exs": [
+      { "k": "q", "en": "How much of your week goes to paperwork and daily administration?", "tr": "Haftanın ne kadarı evrak işleri ve günlük idari işlere gidiyor?" },
+      { "k": "sense", "l": "hükûmet / yönetim dönemi", "en": "The city administration announced three new metro lines for next year.", "tr": "Şehir yönetimi gelecek yıl için üç yeni metro hattı duyurdu." }
+    ]
+  },
+  "B1-0044": {
+    "ex": "I have deep admiration for paramedics who stay calm in emergencies.",
+    "ext": "Acil durumlarda sakin kalan sağlık görevlilerine derin bir hayranlık duyuyorum.",
+    "exs": [
+      { "k": "q", "en": "Which historical inventor earns your greatest admiration?", "tr": "Hangi tarihi mucit senin en büyük hayranlığını kazanıyor?" },
+      { "k": "ex", "l": "takdir", "en": "Visitors looked up in silent admiration at the painted dome.", "tr": "Ziyaretçiler boyalı kubbeye sessiz bir hayranlıkla yukarı baktı." }
+    ]
+  },
+  "B1-0045": {
+    "ex": "Admission to the city art museum is free every first Sunday of the month.",
+    "ext": "Şehir sanat müzesine giriş her ayın ilk pazar günü ücretsizdir.",
+    "exs": [
+      { "k": "q", "en": "What are the main requirements for admission to the engineering faculty?", "tr": "Mühendislik fakültesine kabul için ana koşullar nelerdir?" },
+      { "k": "sense", "l": "itiraf / kabullenme", "en": "His quiet silence felt like an admission that he had forgotten the date.", "tr": "Sessizliği, tarihi unuttuğunun bir itirafı gibi hissedildi." }
+    ]
+  },
+  "B1-0046": {
+    "ex": "My neighbours decided to adopt a rescue dog from the local shelter.",
+    "ext": "Komşularım yerel barınaktan sahipsiz bir köpeği sahiplenmeye karar verdi.",
+    "exs": [
+      { "k": "q", "en": "Why did the company adopt a four-day workweek for the summer?", "tr": "Şirket yaz için dört günlük çalışma haftasını neden benimsedi?" },
+      { "k": "sense", "l": "yöntem / yaklaşım benimsemek", "en": "We adopted a simpler daily study method and saw faster results.", "tr": "Daha sade bir günlük çalışma yöntemi benimsedik ve daha hızlı sonuç aldık." },
+      { "k": "warn", "l": "adopt (benimsemek/sahiplenmek) vs adapt (uyum sağlamak)", "en": "The couple adopted a baby boy and adapted their home for him.", "tr": "Çift bir erkek bebek evlat edindi ve evlerini ona göre uyarladı.", "n": "'adopt' (o) = evlat edinmek / bir fikri benimsemek; 'adapt' (a) = uyum sağlamak / uyarlamak." }
+    ]
+  },
+  "B1-0047": {
+    "ex": "Look at that adorable little kitten sleeping inside the warm basket!",
+    "ext": "Sıcak sepetin içinde uyuyan şu sevimli küçük kedi yavrusuna bak!",
+    "exs": [
+      { "k": "q", "en": "Where did you find such an adorable ceramic coffee mug?", "tr": "Bu kadar sevimli bir seramik kahve kupasını nereden buldun?" },
+      { "k": "ex", "l": "günlük", "en": "Their two-year-old daughter looked adorable in her yellow raincoat.", "tr": "İki yaşındaki kızları sarı yağmurluğu içinde çok tatlı görünüyordu." }
+    ]
+  },
+  "B1-0048": {
+    "ex": "Medical technology continues to advance rapidly every decade.",
+    "ext": "Tıp teknolojisi her on yılda hızla ilerlemeye devam ediyor.",
+    "exs": [
+      { "k": "q", "en": "Did our national team advance to the quarter-finals of the tournament?", "tr": "Millî takımımız turnuvada çeyrek finale yükseldi mi?" },
+      { "k": "sense", "l": "önceden (in advance)", "en": "Book your high-speed train tickets in advance during public holidays.", "tr": "Resmî tatillerde yüksek hızlı tren biletlerini önceden ayırt." },
+      { "k": "sense", "l": "öne almak (tarih / saat)", "en": "The organizers had to advance the match by one hour because of rain.", "tr": "Organizatörler yağmur yüzünden maçı bir saat öne almak zorunda kaldı." }
+    ]
+  },
+  "B1-0049": {
+    "ex": "In the sentence 'She spoke clearly', the word 'clearly' is an adverb.",
+    "ext": "'She spoke clearly' cümlesinde 'clearly' sözcüğü bir zarftır.",
+    "exs": [
+      { "k": "q", "en": "Why do many English adverbs end with the letters '-ly'?", "tr": "Neden birçok İngilizce zarf '-ly' harfleriyle biter?" },
+      { "k": "ex", "l": "dil bilgisi", "en": "Words like 'always', 'never', and 'often' are adverbs of frequency.", "tr": "'Always', 'never' ve 'often' gibi sözcükler sıklık zarflarıdır." }
+    ]
+  },
+  "B1-0050": {
+    "ex": "In 'We met at sunrise', the phrase 'at sunrise' plays an adverbial role.",
+    "ext": "'We met at sunrise' cümlesinde 'at sunrise' öbeği zarf görevi görür.",
+    "exs": [
+      { "k": "q", "en": "Where can an adverbial phrase of time sit in an English sentence?", "tr": "Bir zaman zarfı öbeği İngilizce cümlede nerede yer alabilir?" },
+      { "k": "ex", "l": "dil bilgisi", "en": "Placing an adverbial clause at the start adds emphasis to the sentence.", "tr": "Zarf yan cümlesini başa koymak cümleye vurgu katar." }
+    ]
+  },
+  "B1-0051": {
+    "ex": "That clever radio advert made everyone in the car laugh.",
+    "ext": "O zekice radyo reklamı arabadaki herkesi güldürdü.",
+    "exs": [
+      { "k": "q", "en": "Did you see the job advert on the university career board?", "tr": "Üniversite kariyer panosundaki iş ilanını gördün mü?" },
+      { "k": "warn", "l": "İngiltere 'advert' vs ABD 'ad'", "en": "In British English, people often say 'advert' for a short TV commercial.", "tr": "İngiliz İngilizcesinde insanlar kısa bir televizyon reklamı için sıkça 'advert' der.", "n": "'advertisement' kelimesinin kısaltması İngiltere'de 'advert' veya 'ad', ABD'de genelde 'ad' şeklindedir." }
+    ]
+  },
+  "B1-0052": {
+    "ex": "Small cafés often advertise their daily specials on a chalkboard outside.",
+    "ext": "Küçük kafeler günlük özel menülerini sıkça dışarıdaki kara tahtada duyurur.",
+    "exs": [
+      { "k": "q", "en": "Where do local studios usually advertise part-time design jobs?", "tr": "Yerel stüdyolar yarı zamanlı tasarım işlerini genellikle nerede ilan eder?" },
+      { "k": "ex", "l": "pazarlama", "en": "They decided to advertise the autumn book fair on public buses.", "tr": "Sonbahar kitap fuarının reklamını belediye otobüslerinde yapmaya karar verdiler." }
+    ]
+  },
+  "B1-0053": {
+    "ex": "Before choosing my elective courses, I spoke with my academic adviser.",
+    "ext": "Seçmeli derslerimi seçmeden önce akademik danışmanımla konuştum.",
+    "exs": [
+      { "k": "q", "en": "Should a new business owner talk to a tax advisor before launching?", "tr": "Yeni bir işletme sahibi açılıştan önce bir vergi danışmanıyla konuşmalı mı?" },
+      { "k": "warn", "l": "yazım: adviser / advisor", "en": "Both 'adviser' and 'advisor' are widely accepted in modern English.", "tr": "Modern İngilizcede hem 'adviser' hem 'advisor' yaygın olarak kabul edilir.", "n": "İki yazım da tamamen doğrudur; 'advisor' ABD'de ve unvanlarda, 'adviser' İngiltere'de biraz daha sık görülür." }
+    ]
+  },
+  "B1-0054": {
+    "ex": "My aunt goes to a lively water aerobics class twice a week.",
+    "ext": "Teyzem haftada iki kez enerjik bir su aerobiği dersine gidiyor.",
+    "exs": [
+      { "k": "q", "en": "Does the community sports centre offer morning aerobics classes?", "tr": "Semt spor merkezi sabah aerobik dersleri sunuyor mu?" },
+      { "k": "warn", "l": "aerobics + tekil fiil!", "en": "Aerobics is an excellent way to build stamina without heavy weights.", "tr": "Aerobik ağır ağırlıklar olmadan dayanıklılık kazanmanın harika bir yoludur.", "n": "Sonunda '-s' olsa da 'aerobics' tekil fiil alır: 'Aerobics is fun'." }
+    ]
+  },
+  "B1-0055": {
+    "ex": "Poor sleep can strongly affect your focus during morning lectures.",
+    "ext": "Kötü uyku sabah derslerindeki odaklanmanı güçlü biçimde etkileyebilir.",
+    "exs": [
+      { "k": "q", "en": "How did the sudden rail strike affect commuters across the city?", "tr": "Ani demiryolu grevi şehir genelindeki yolcuları nasıl etkiledi?" },
+      { "k": "sense", "l": "duygusal olarak etkilemek", "en": "That documentary about coastal pollution deeply affected everyone in class.", "tr": "Kıyı kirliliği hakkındaki o belgesel sınıftaki herkesi derinden etkiledi." },
+      { "k": "warn", "l": "affect (FİİL) vs effect (İSİM)", "en": "Cold weather affects battery life, and the effect is easy to notice.", "tr": "Soğuk hava pil ömrünü etkiler ve bu etkiyi fark etmek kolaydır.", "n": "En büyük B1 tuzağı: 'affect' = etkilemek (fiil); 'effect' = etki/sonuç (isim)." }
+    ]
+  },
+  "B1-0056": {
+    "ex": "She still remembers her primary school teacher with great affection.",
+    "ext": "İlkokul öğretmenini hâlâ büyük bir sevgiyle hatırlıyor.",
+    "exs": [
+      { "k": "q", "en": "How do dogs show affection when their owners return home?", "tr": "Köpekler sahipleri eve döndüğünde sevgilerini nasıl gösterir?" },
+      { "k": "ex", "l": "aile", "en": "Growing up in a warm home filled with affection builds quiet confidence.", "tr": "Şefkat dolu sıcak bir evde büyümek sakin bir özgüven kazandırır." }
+    ]
+  },
+  "B1-0057": {
+    "ex": "As students, we could not afford a central hotel, so we booked a hostel.",
+    "ext": "Öğrenci olarak merkezî bir otele gücümüz yetmedi; bu yüzden bir hostel ayırttık.",
+    "exs": [
+      { "k": "q", "en": "Can we afford to buy a reliable laptop before the new term?", "tr": "Yeni dönemden önce güvenilir bir dizüstü bilgisayar almaya bütçemiz yeter mi?" },
+      { "k": "sense", "l": "vakti / lüksü olmamak (mecazi)", "en": "We cannot afford to lose another hour in bridge traffic.", "tr": "Köprü trafiğinde bir saat daha kaybetme lüksümüz yok." },
+      { "k": "warn", "l": "can/could + afford + to V1", "en": "He can finally afford to take his parents on a coastal holiday.", "tr": "Sonunda anne babasını sahil tatiline götürmeye maddi gücü yetiyor.", "n": "'afford' neredeyse her zaman 'can/could/be able to' ile kullanılır; ardından fiil gelirse 'to + V1' alır." }
+    ]
+  },
+  "B1-0058": {
+    "ex": "We watched the sunset from the pier and walked to a fish restaurant afterwards.",
+    "ext": "İskeleden gün batımını izledik ve ardından bir balık restoranına yürüdük.",
+    "exs": [
+      { "k": "q", "en": "Are you free for a quick coffee afterward, or do you have another class?", "tr": "Sonrasında hızlı bir kahve için müsait misin yoksa başka dersin mi var?" },
+      { "k": "warn", "l": "afterward (ABD) / afterwards (İngiltere)", "en": "The lecture was long, so everyone went outside for fresh air afterwards.", "tr": "Ders uzundu; bu yüzden sonrasında herkes temiz hava almak için dışarı çıktı.", "n": "İki yazım da aynı anlamdadır; 'afterwards' İngiltere'de, 'afterward' ABD'de daha yaygındır." }
+    ]
+  },
+  "B1-0059": {
+    "ex": "Let's review the three main items on today's meeting agenda.",
+    "ext": "Bugünkü toplantı gündemindeki üç ana maddeyi gözden geçirelim.",
+    "exs": [
+      { "k": "q", "en": "What is the top priority on the city council's agenda this month?", "tr": "Bu ay belediye meclisinin gündemindeki en büyük öncelik nedir?" },
+      { "k": "ex", "l": "toplantı", "en": "Please email me if you want to add a topic to Friday's agenda.", "tr": "Cuma günkü gündeme bir konu eklemek istersen lütfen bana e-posta at." }
+    ]
+  },
+  "B1-0060": {
+    "ex": "Keep your distance from aggressive drivers on the motorway.",
+    "ext": "Otoyolda saldırgan sürücülerle aranda mesafe bırak.",
+    "exs": [
+      { "k": "q", "en": "Why do stray animals sometimes look aggressive when they feel cornered?", "tr": "Sokak hayvanları köşeye sıkıştıklarını hissettiklerinde neden bazen saldırgan görünür?" },
+      { "k": "sense", "l": "iddialı / hırslı (iş/spor)", "en": "The startup launched an aggressive marketing campaign before summer.", "tr": "Girişim yazdan önce iddialı bir pazarlama kampanyası başlattı." }
+    ]
+  },
+  "B1-0061": {
+    "ex": "After two hours of polite talks, both sides signed the rental agreement.",
+    "ext": "İki saatlik kibar görüşmelerin ardından her iki taraf kira sözleşmesini imzaladı.",
+    "exs": [
+      { "k": "q", "en": "Did the neighbours finally reach an agreement about the shared garden?", "tr": "Komşular ortak bahçe konusunda sonunda bir anlaşmaya vardı mı?" },
+      { "k": "sense", "l": "hemfikir olma (in agreement)", "en": "Everyone on the committee was in full agreement about the new schedule.", "tr": "Komitedeki herkes yeni program konusunda tam bir mutabakat içindeydi." }
+    ]
+  },
+  "B1-0062": {
+    "ex": "Agricultural exports play a vital role in the region's economy.",
+    "ext": "Tarımsal ihracat bölgenin ekonomisinde hayati bir rol oynuyor.",
+    "exs": [
+      { "k": "q", "en": "How does a dry winter affect local agricultural production?", "tr": "Kurak bir kış yerel tarımsal üretimi nasıl etkiler?" },
+      { "k": "ex", "l": "kırsal", "en": "The train passed miles of green agricultural land outside Konya.", "tr": "Tren Konya dışında kilometrelerce yeşil tarım arazisinin yanından geçti." }
+    ]
+  },
+  "B1-0063": {
+    "ex": "Modern agriculture relies heavily on smart irrigation to save water.",
+    "ext": "Modern tarım su tasarrufu yapmak için akıllı sulamaya büyük ölçüde dayanır.",
+    "exs": [
+      { "k": "q", "en": "What percentage of the workforce in this province works in agriculture?", "tr": "Bu ildeki iş gücünün yüzde kaçı tarımda çalışıyor?" },
+      { "k": "ex", "l": "tarih", "en": "Ancient Anatolian villages were among the earliest centres of agriculture.", "tr": "Antik Anadolu köyleri tarımın en erken merkezleri arasındaydı." }
+    ]
+  },
+  "B1-0064": {
+    "ex": "Every car should carry a basic first-aid kit in the boot.",
+    "ext": "Her arabanın bagajında temel bir ilk yardım çantası bulunmalıdır.",
+    "exs": [
+      { "k": "q", "en": "How did international aid reach the mountain villages after the storm?", "tr": "Fırtınadan sonra uluslararası yardım dağ köylerine nasıl ulaştı?" },
+      { "k": "sense", "l": "desteklemek / kolaylaştırmak (fiil)", "en": "Clear visual charts can aid memory when studying complex topics.", "tr": "Karmaşık konuları çalışırken net görsel şemalar hafızayı destekleyebilir." },
+      { "k": "sense", "l": "yardımına koşmak (come to someone's aid)", "en": "Two passers-by immediately came to the cyclist's aid after he slipped.", "tr": "Bisikletçi kaydıktan sonra yoldan geçen iki kişi hemen yardımına koştu." }
+    ]
+  },
+  "B1-0065": {
+    "ex": "Our main aim this term is to speak more naturally without translating word by word.",
+    "ext": "Bu dönemdeki ana amacımız kelime kelime çevirmeden daha doğal konuşmak.",
+    "exs": [
+      { "k": "q", "en": "What is the primary aim of this weekend photography workshop?", "tr": "Bu hafta sonu fotoğrafçılık atölyesinin temel amacı nedir?" },
+      { "k": "sense", "l": "hedef / nişan", "en": "The archer took careful aim before releasing the arrow.", "tr": "Okçu oku bırakmadan önce dikkatlice nişan aldı." }
+    ]
+  },
+  "B1-0066": {
+    "ex": "During July heatwaves, the library's cool air conditioning feels like heaven.",
+    "ext": "Temmuz sıcak hava dalgalarında kütüphanenin serin kliması cennet gibi geliyor.",
+    "exs": [
+      { "k": "q", "en": "Does the overnight coach to Antalya have working air conditioning?", "tr": "Antalya'ya giden gece otobüsünün çalışan kliması var mı?" },
+      { "k": "warn", "l": "air conditioning SAYILAMAZ!", "en": "Please close the balcony door while the air conditioning is running.", "tr": "Klima çalışırken lütfen balkon kapısını kapat.", "n": "'air conditioning' sistem anlamında sayılamaz ('an air conditioning' denmez; cihazın kendisi için 'an air conditioner' kullanılır)." }
+    ]
+  },
+  "B1-0067": {
+    "ex": "Her grandfather served as a mechanic in the air force for twenty years.",
+    "ext": "Dedesi yirmi yıl boyunca hava kuvvetlerinde teknisyen olarak görev yaptı.",
+    "exs": [
+      { "k": "q", "en": "Did you watch the air force jets flying over the harbour on Republic Day?", "tr": "Cumhuriyet Bayramı'nda limanın üzerinden uçan hava kuvvetleri jetlerini izledin mi?" },
+      { "k": "ex", "l": "savunma", "en": "The air force sent rescue helicopters to reach the flooded valley.", "tr": "Hava kuvvetleri sel basan vadiye ulaşmak için kurtarma helikopterleri gönderdi." }
+    ]
+  },
+  "B1-0068": {
+    "ex": "Always compare baggage rules before booking with a budget airline.",
+    "ext": "Ekonomik bir hava yolu şirketiyle bilet almadan önce bagaj kurallarını mutlaka karşılaştır.",
+    "exs": [
+      { "k": "q", "en": "Which airline offers the most direct flights from Istanbul to Lisbon?", "tr": "Hangi hava yolu şirketi İstanbul'dan Lizbon'a en fazla direkt uçuş sunuyor?" },
+      { "k": "ex", "l": "seyahat", "en": "The airline sent a text message warning passengers about the thirty-minute delay.", "tr": "Hava yolu şirketi yolcuları otuz dakikalık gecikme konusunda uyaran bir kısa mesaj gönderdi." }
+    ]
+  },
+  "B1-0069": {
+    "ex": "The restaurant offers a wide list of fresh juices with no alcohol.",
+    "ext": "Restoran alkol içermeyen geniş bir taze meyve suyu listesi sunuyor.",
+    "exs": [
+      { "k": "q", "en": "Why should drivers strictly avoid alcohol before getting behind the wheel?", "tr": "Sürücüler direksiyon başına geçmeden önce alkolden neden kesinlikle uzak durmalıdır?" },
+      { "k": "ex", "l": "sağlık", "en": "Rubbing alcohol is often used to clean minor medical instruments.", "tr": "Tıbbi alkol genellikle küçük tıbbi aletleri temizlemek için kullanılır." }
+    ]
+  },
+  "B1-0070": {
+    "ex": "The café serves both soft drinks and alcoholic beverages on its evening menu.",
+    "ext": "Kafe akşam menüsünde hem meşrubatlar hem de alkollü içecekler sunuyor.",
+    "exs": [
+      { "k": "q", "en": "Does this traditional winter dessert contain any alcoholic ingredients?", "tr": "Bu geleneksel kış tatlısı herhangi bir alkollü bileşen içeriyor mu?" },
+      { "k": "ex", "l": "etiket", "en": "Shops cannot sell alcoholic drinks to anyone under the legal age limit.", "tr": "Dükkânlar yasal yaş sınırının altındaki hiç kimseye alkollü içki satamaz." }
+    ]
+  },
+  "B1-0071": {
+    "ex": "The twin sisters look so much alike that even their teachers mix them up.",
+    "ext": "İkiz kız kardeşler birbirine o kadar benziyor ki öğretmenleri bile onları karıştırıyor.",
+    "exs": [
+      { "k": "q", "en": "Do you and your older brother think alike about weekend plans?", "tr": "Sen ve ağabeyin hafta sonu planları konusunda aynı şekilde mi düşünürsünüz?" },
+      { "k": "sense", "l": "hem … hem … (zarf: A and B alike)", "en": "The new coastal park is popular with locals and tourists alike.", "tr": "Yeni sahil parkı hem yerliler hem de turistler arasında popülerdir." },
+      { "k": "warn", "l": "'alike' isimden önce GELMEZ!", "en": "Their two bicycles are almost alike in colour and weight.", "tr": "İki bisikletleri renk ve ağırlık bakımından neredeyse aynı.", "n": "'alike' isim önüne gelmez ('alike shirts' YANLIŞ → 'similar shirts'); 'look/be alike' şeklinde fiilden sonra kullanılır." }
+    ]
+  },
+  "B1-0072": {
+    "ex": "Please tell the waiter right away if you are allergic to peanuts.",
+    "ext": "Yer fıstığına alerjin varsa lütfen garsona hemen söyle.",
+    "exs": [
+      { "k": "q", "en": "Are you allergic to spring pollen or cat fur?", "tr": "Bahar polenine veya kedi tüyüne alerjin var mı?" },
+      { "k": "warn", "l": "kalıp: allergic TO", "en": "My roommate is allergic to dust, so we vacuum twice a week.", "tr": "Ev arkadaşımın toza alerjisi var; bu yüzden haftada iki kez süpürüyoruz.", "n": "'allergic' daima 'to' edatı alır: 'allergic to milk/cats'." }
+    ]
+  },
+  "B1-0073": {
+    "ex": "Most airlines set a twenty-kilogram baggage allowance for economy tickets.",
+    "ext": "Çoğu hava yolu ekonomi biletleri için yirmi kilogram bagaj hakkı belirler.",
+    "exs": [
+      { "k": "q", "en": "Did your parents give you a small weekly allowance when you were a child?", "tr": "Çocukken anne baban sana küçük bir haftalık harçlık verir miydi?" },
+      { "k": "sense", "l": "pay bırakmak (make allowance for)", "en": "Leave early to make allowance for rainy Friday traffic.", "tr": "Yağmurlu cuma trafiğine pay bırakmak için erken çık." }
+    ]
+  },
+  "B1-0074": {
+    "ex": "Reading English sentences aloud for five minutes trains both your ear and your tongue.",
+    "ext": "İngilizce cümleleri beş dakika sesli okumak hem kulağını hem dilini eğitir.",
+    "exs": [
+      { "k": "q", "en": "Do you ever think aloud while solving a tricky maths problem?", "tr": "Zorlu bir matematik problemini çözerken hiç sesli düşünür müsün?" },
+      { "k": "warn", "l": "aloud (duyulur sesle) vs loudly (gürültülü)", "en": "The teacher asked Deniz to read the short paragraph aloud to the class.", "tr": "Öğretmen Deniz'den kısa paragrafı sınıfa sesli okumasını istedi.", "n": "'read/think/laugh aloud' = sessiz değil, duyulur biçimde; 'loudly' ise yüksek/gürültülü ses demektir." }
+    ]
+  },
+  "B1-0075": {
+    "ex": "The English alphabet has twenty-six letters from A to Z.",
+    "ext": "İngiliz alfabesinde A'dan Z'ye yirmi altı harf vardır.",
+    "exs": [
+      { "k": "q", "en": "How many letters are in the modern Turkish alphabet?", "tr": "Modern Türk alfabesinde kaç harf vardır?" },
+      { "k": "ex", "l": "sıralama", "en": "All the files in this folder are arranged in the order of the alphabet.", "tr": "Bu klasördeki tüm dosyalar alfabe sırasına göre dizilmiştir." }
+    ]
+  },
+  "B1-0076": {
+    "ex": "When the bridge was closed, we took the ferry as a calm alternative.",
+    "ext": "Köprü kapalıyken sakin bir alternatif olarak vapura bindik.",
+    "exs": [
+      { "k": "q", "en": "Is there a cheaper alternative to driving alone to campus every day?", "tr": "Her gün kampüse tek başına araba sürmeye daha ucuz bir alternatif var mı?" },
+      { "k": "sense", "l": "alternatif / başka (sıfat)", "en": "The driver chose an alternative route to avoid the roadworks.", "tr": "Sürücü yol çalışmalarından kaçınmak için alternatif bir güzergâh seçti." },
+      { "k": "warn", "l": "kalıp: alternative TO", "en": "Oat milk has become a popular alternative to dairy milk in coffee shops.", "tr": "Yulaf sütü kahvecilerde inek sütüne popüler bir alternatif hâline geldi.", "n": "İsim olarak 'alternative' daima 'to' edatıyla kullanılır: 'an alternative to sth'." }
+    ]
+  },
+  "B1-0077": {
+    "ex": "The bus tickets, lunch, and museum passes cost four hundred liras altogether.",
+    "ext": "Otobüs biletleri, öğle yemeği ve müze girişleri toplamda dört yüz lira tuttu.",
+    "exs": [
+      { "k": "q", "en": "Did he stop drinking sugary soda altogether this year?", "tr": "Bu yıl şekerli gazlı içecekleri tamamen bıraktı mı?" },
+      { "k": "sense", "l": "büsbütün / tamamen", "en": "That is a different question altogether, so let's discuss it tomorrow.", "tr": "O büsbütün başka bir soru; o hâlde yarın tartışalım." },
+      { "k": "warn", "l": "altogether (toplamda/tamamen) vs all together (hep birlikte)", "en": "Altogether, twelve friends sang 'Happy Birthday' all together.", "tr": "Toplamda on iki arkadaş hep birlikte 'İyi ki doğdun' şarkısını söyledi.", "n": "Bitişik 'altogether' = toplamda / tamamen; ayrı 'all together' = hep birlikte / bir arada." }
+    ]
+  },
+  "B1-0078": {
+    "ex": "I was amazed by how quickly my listening improved after one month of podcasts.",
+    "ext": "Bir aylık podcast dinlemesinden sonra dinleme becerimin ne kadar hızlı geliştiğine şaşırdım.",
+    "exs": [
+      { "k": "q", "en": "Were the tourists amazed at the size of the ancient amphitheatre?", "tr": "Turistler antik amfitiyatronun büyüklüğüne hayret etti mi?" },
+      { "k": "warn", "l": "amazed (duyguyu hisseden) vs amazing (şaşırtıcı olan)", "en": "We were truly amazed when we saw the view from the cable car.", "tr": "Teleferikten manzarayı gördüğümüzde gerçekten hayrete düştük.", "n": "İnsanın hissettiği şaşkınlık '-ed' (I am amazed), şaşırtıcı olan şey '-ing' (an amazing view)." }
+    ]
+  },
+  "B1-0079": {
+    "ex": "Our neighbours baked an amazing walnut cake for the welcome party.",
+    "ext": "Komşularımız hoş geldin partisi için harika bir cevizli kek pişirdi.",
+    "exs": [
+      { "k": "q", "en": "What is the most amazing natural place you have ever visited?", "tr": "Şimdiye kadar ziyaret ettiğin en muhteşem doğal yer neresidir?" },
+      { "k": "ex", "l": "övgü", "en": "It is amazing how much energy a twenty-minute walk gives you.", "tr": "Yirmi dakikalık bir yürüyüşün sana ne kadar enerji vermesi şaşırtıcı." }
+    ]
+  },
+  "B1-0080": {
+    "ex": "She is an ambitious young architect with dreams of designing eco-friendly cities.",
+    "ext": "Çevre dostu şehirler tasarlama hayalleri olan hırslı bir genç mimar.",
+    "exs": [
+      { "k": "q", "en": "Do you think finishing all B1 words in two months is too ambitious?", "tr": "Tüm B1 kelimelerini iki ayda bitirmenin fazla iddialı olduğunu mu düşünüyorsun?" },
+      { "k": "ex", "l": "proje", "en": "The city launched an ambitious plan to plant one million trees.", "tr": "Şehir bir milyon ağaç dikmek için iddialı bir plan başlattı." }
+    ]
+  },
+  "B1-0081": {
+    "ex": "All cars pulled over to the side so the ambulance could pass safely.",
+    "ext": "Ambulansın güvenle geçebilmesi için tüm arabalar kenara çekildi.",
+    "exs": [
+      { "k": "q", "en": "How quickly did the ambulance arrive at the sports field?", "tr": "Ambulans spor sahasına ne kadar çabuk ulaştı?" },
+      { "k": "ex", "l": "acil", "en": "Someone called an ambulance right away after the cyclist fell.", "tr": "Bisikletçi düştükten hemen sonra birisi ambulans çağırdı." }
+    ]
+  },
+  "B1-0082": {
+    "ex": "Learning a language takes a steady amount of time each week.",
+    "ext": "Bir dil öğrenmek her hafta düzenli miktarda zaman gerektirir.",
+    "exs": [
+      { "k": "q", "en": "What is the exact amount we owe for the shared electricity bill?", "tr": "Ortak elektrik faturası için borçlu olduğumuz tam tutar nedir?" },
+      { "k": "warn", "l": "amount of + SAYILAMAYAN isim!", "en": "A huge amount of rain fell in just two hours yesterday.", "tr": "Dün sadece iki saat içinde çok büyük miktarda yağmur yağdı.", "n": "'amount of' sayılamayan isimlerle (amount of water/money/time) kullanılır; sayılabilen çoğullarla 'number of' (a number of people) kullanılır!" }
+    ]
+  },
+  "B1-0083": {
+    "ex": "Our history professor always tells amusing stories that make the whole hall laugh.",
+    "ext": "Tarih profesörümüz her zaman tüm salonu güldüren eğlenceli hikâyeler anlatır.",
+    "exs": [
+      { "k": "q", "en": "Did you find that short comedy sketch genuinely amusing?", "tr": "O kısa komedi skecini gerçekten eğlenceli buldun mu?" },
+      { "k": "ex", "l": "günlük", "en": "It was amusing to watch the stray cat chase falling autumn leaves.", "tr": "Sokak kedisinin düşen sonbahar yapraklarını kovalamasını izlemek eğlenceliydi." }
+    ]
+  },
+  "B1-0084": {
+    "ex": "The lab sent a detailed analysis of the river water samples.",
+    "ext": "Laboratuvar nehir suyu örneklerinin ayrıntılı bir analizini gönderdi.",
+    "exs": [
+      { "k": "q", "en": "Did the coach's post-match analysis show where the defence broke down?", "tr": "Antrenörün maç sonu analizi savunmanın nerede aksadığını gösterdi mi?" },
+      { "k": "warn", "l": "düzensiz çoğul: analysis → analyses", "en": "In the final analysis, consistent effort matters more than talent alone.", "tr": "Son tahlilde düzenli çaba tek başına yetenekten daha önemlidir.", "n": "Yunanca kökenli düzensiz çoğul: 1 analysis → 2 analyses (okunuşu /-siːz/)." }
+    ]
+  },
+  "B1-0085": {
+    "ex": "Engineers analyze sensor data carefully before testing a new bridge design.",
+    "ext": "Mühendisler yeni bir köprü tasarımını test etmeden önce sensör verilerini dikkatlice analiz eder.",
+    "exs": [
+      { "k": "q", "en": "How should we analyse the survey answers from two hundred students?", "tr": "İki yüz öğrenciden gelen anket yanıtlarını nasıl çözümlemeliyiz?" },
+      { "k": "warn", "l": "analyze (ABD) / analyse (İngiltere)", "en": "Stop and analyze why a mistake happened instead of rushing past it.", "tr": "Hızla geçmek yerine bir hatanın neden olduğunu durup analiz et.", "n": "'analyze' (ABD) ve 'analyse' (İngiltere) aynı fiildir; ikisi de geçerlidir." }
+    ]
+  },
+  "B1-0086": {
+    "ex": "Take a deep breath and count to ten before speaking in anger.",
+    "ext": "Öfkeyle konuşmadan önce derin bir nefes al ve ona kadar say.",
+    "exs": [
+      { "k": "q", "en": "How do you calm your anger when someone cuts in front of you in a queue?", "tr": "Birisi sırada önüne geçtiğinde öfkeni nasıl yatıştırırsın?" },
+      { "k": "ex", "l": "duygu", "en": "Her initial anger quickly faded when he offered a sincere apology.", "tr": "Samimi bir özür dileyince ilk öfkesi çabucak geçti." }
+    ]
+  },
+  "B1-0087": {
+    "ex": "A square has four right angles of ninety degrees each.",
+    "ext": "Bir karenin her biri doksan derecelik dört dik açısı vardır.",
+    "exs": [
+      { "k": "q", "en": "Could you take the photo from a slightly higher angle?", "tr": "Fotoğrafı biraz daha yüksek bir açıdan çekebilir misin?" },
+      { "k": "sense", "l": "bakış açısı (mecazi)", "en": "Discussing the issue with a friend helped me see it from a fresh angle.", "tr": "Konuyu bir arkadaşımla tartışmak ona taze bir bakış açısından bakmama yardım etti." },
+      { "k": "warn", "l": "angle (açı) vs angel (melek)", "en": "The morning sun hit the castle walls at a low golden angle.", "tr": "Sabah güneşi kale surlarına alçak altın bir açıyla vurdu.", "n": "Yazımı karıştırma: 'angle' = açı; 'angel' = melek!" }
+    ]
+  },
+  "B1-0088": {
+    "ex": "We watched a charming Japanese animated film with subtitles last night.",
+    "ext": "Dün gece altyazılı büyüleyici bir Japon animasyon filmi izledik.",
+    "exs": [
+      { "k": "q", "en": "Which animated movie from your childhood do you still love rewatching?", "tr": "Çocukluğundan kalma hangi animasyon filmini hâlâ tekrar izlemeyi seversin?" },
+      { "k": "sense", "l": "canlı / hararetli (sohbet)", "en": "The two friends were having an animated discussion about football over tea.", "tr": "İki arkadaş çay eşliğinde futbol hakkında hararetli bir sohbet yürütüyordu." }
+    ]
+  },
+  "B1-0089": {
+    "ex": "Creating a ten-minute hand-drawn animation can take a small team months.",
+    "ext": "On dakikalık el çizimi bir animasyon oluşturmak küçük bir ekibin aylarını alabilir.",
+    "exs": [
+      { "k": "q", "en": "Does this design university offer a degree in 3D animation?", "tr": "Bu tasarım üniversitesi 3D animasyon alanında lisans programı sunuyor mu?" },
+      { "k": "ex", "l": "teknoloji", "en": "Subtle button animation makes a mobile app feel responsive and clear.", "tr": "İnce düğme animasyonu bir mobil uygulamanın akıcı ve net hissettirmesini sağlar." }
+    ]
+  },
+  "B1-0090": {
+    "ex": "The station speaker announced that the Ankara train would depart from platform three.",
+    "ext": "İstasyon hoparlörü Ankara treninin üçüncü perondan kalkacağını duyurdu.",
+    "exs": [
+      { "k": "q", "en": "When will the jury announce the winners of the short film contest?", "tr": "Jüri kısa film yarışmasının kazananlarını ne zaman açıklayacak?" },
+      { "k": "ex", "l": "haber", "en": "They happily announced their engagement during Sunday family dinner.", "tr": "Pazar aile yemeğinde nişanlandıklarını mutlulukla duyurdular." }
+    ]
+  },
+  "B1-0091": {
+    "ex": "Listen carefully to the boarding announcement so we do not miss our gate.",
+    "ext": "Kapımızı kaçırmamak için uçağa biniş anonsunu dikkatlice dinle.",
+    "exs": [
+      { "k": "q", "en": "Did you read the official announcement about next week's exam schedule?", "tr": "Gelecek haftanın sınav takvimiyle ilgili resmî duyuruyu okudun mu?" },
+      { "k": "ex", "l": "kurumsal", "en": "The director made a brief announcement before the concert began.", "tr": "Yönetmen konser başlamadan önce kısa bir duyuru yaptı." }
+    ]
+  },
+  "B1-0092": {
+    "ex": "Loud phone videos on a quiet train are a common daily annoyance.",
+    "ext": "Sessiz bir trende yüksek sesli telefon videoları yaygın bir günlük rahatsızlıktır.",
+    "exs": [
+      { "k": "q", "en": "What is the biggest small annoyance you deal with during your commute?", "tr": "İşe gidip gelirken karşılaştığın en büyük küçük rahatsızlık nedir?" },
+      { "k": "ex", "l": "ifade", "en": "To his annoyance, the café had just sold the last warm croissant.", "tr": "Canını sıkan şekilde kafe son sıcak kruvasanı az önce satmıştı." }
+    ]
+  },
+  "B1-0093": {
+    "ex": "She was understandably annoyed when the delivery arrived two hours late.",
+    "ext": "Teslimat iki saat geç gelince haklı olarak sinirlendi.",
+    "exs": [
+      { "k": "q", "en": "Do you get annoyed with people who check their phones during movies?", "tr": "Film sırasında telefonuna bakan insanlara sinirlenir misin?" },
+      { "k": "warn", "l": "annoyed WITH (kişi) / AT, ABOUT (durum)", "en": "He felt annoyed about losing his notes right before the presentation.", "tr": "Sunumdan hemen önce notlarını kaybettiği için canı sıkıldı.", "n": "Birine kızgınken 'annoyed with sb', bir duruma kızgınken 'annoyed about/at sth' kullanılır; 'annoying' ise 'sinir bozucu' demektir." }
+    ]
+  },
+  "B1-0094": {
+    "ex": "Our town hosts an annual olive harvest festival every October.",
+    "ext": "Kasabamız her ekim ayında yıllık bir zeytin hasadı festivaline ev sahipliği yapar.",
+    "exs": [
+      { "k": "q", "en": "Is it cheaper to pay for an annual membership or a monthly plan?", "tr": "Yıllık üyelik mi yoksa aylık plan mı ödemek daha ucuz?" },
+      { "k": "ex", "l": "iş", "en": "The company published its annual environmental report this morning.", "tr": "Şirket yıllık çevre raporunu bu sabah yayımladı." }
+    ]
+  },
+  "B1-0095": {
+    "ex": "Over two million visitors travel to Cappadocia annually.",
+    "ext": "Her yıl iki milyondan fazla ziyaretçi Kapadokya'ya seyahat ediyor.",
+    "exs": [
+      { "k": "q", "en": "Should heating boilers be inspected annually before winter arrives?", "tr": "Kombiler kış gelmeden önce her yıl kontrol edilmeli mi?" },
+      { "k": "ex", "l": "finans", "en": "Software licence fees are billed annually in January.", "tr": "Yazılım lisans ücretleri her yıl ocak ayında faturalandırılır." }
+    ]
+  },
+  "B1-0096": {
+    "ex": "A neat line of tiny black ants marched across the sunny kitchen balcony.",
+    "ext": "Küçük siyah karıncalardan oluşan düzgün bir sıra güneşli mutfak balkonundan geçti.",
+    "exs": [
+      { "k": "q", "en": "How can a single ant carry food much heavier than its own body?", "tr": "Tek bir karınca kendi vücudundan çok daha ağır yiyeceği nasıl taşıyabilir?" },
+      { "k": "ex", "l": "piknik", "en": "Keep the honey jar tightly closed so ants do not find it.", "tr": "Karıncaların bulmaması için bal kavanozunu sıkıca kapalı tut." }
+    ]
+  },
+  "B1-0097": {
+    "ex": "Local residents organized a peaceful anti-pollution march along the river.",
+    "ext": "Yerel sakinler nehir boyunca barışçıl bir kirlilik karşıtı yürüyüş düzenledi.",
+    "exs": [
+      { "k": "q", "en": "Are you pro or anti building a new shopping mall near the park?", "tr": "Parkın yanına yeni bir alışveriş merkezi yapılmasından yana mısın yoksa karşı mısın?" },
+      { "k": "ex", "l": "kullanım", "en": "She is strongly anti single-use plastic bags at supermarkets.", "tr": "Süpermarketlerde tek kullanımlık plastik poşetlere kesinlikle karşı." }
+    ]
+  },
+  "B1-0098": {
+    "ex": "My grandmother's wooden wall clock is a genuine nineteenth-century antique.",
+    "ext": "Anneannemin ahşap duvar saati gerçek bir on dokuzuncu yüzyıl antikasıdır.",
+    "exs": [
+      { "k": "q", "en": "Do you enjoy browsing small antique shops on Sunday mornings?", "tr": "Pazar sabahları küçük antika dükkânlarını gezmekten hoşlanır mısın?" },
+      { "k": "ex", "l": "koleksiyon", "en": "We discovered a charming brass lamp at the weekend antique market.", "tr": "Hafta sonu antika pazarında büyüleyici bir pirinç lamba keşfettik." }
+    ]
+  },
+  "B1-0099": {
+    "ex": "The direct antonym of 'generous' is 'selfish' or 'mean'.",
+    "ext": "'Generous' kelimesinin doğrudan zıt anlamlısı 'selfish' veya 'mean'dir.",
+    "exs": [
+      { "k": "q", "en": "Does learning each new adjective with its antonym help you remember both?", "tr": "Her yeni sıfatı zıt anlamlısıyla birlikte öğrenmek ikisini de hatırlamana yardım ediyor mu?" },
+      { "k": "ex", "l": "sözlük", "en": "A good learner's dictionary often lists both synonyms and antonyms.", "tr": "İyi bir öğrenci sözlüğü genellikle hem eş anlamlıları hem zıt anlamlıları listeler." }
+    ]
+  },
+  "B1-0100": {
+    "ex": "Steady preparation is the best cure for exam anxiety.",
+    "ext": "Düzenli hazırlık sınav kaygısının en iyi ilacıdır.",
+    "exs": [
+      { "k": "q", "en": "Does a brisk evening walk help lower your daily anxiety?", "tr": "Tempolu bir akşam yürüyüşü günlük kaygını azaltmaya yardımcı oluyor mu?" },
+      { "k": "ex", "l": "psikoloji", "en": "He felt a wave of anxiety while waiting for the interview results.", "tr": "Mülakat sonuçlarını beklerken bir endişe dalgası hissetti." }
+    ]
+  },
+  "B1-0101": {
+    "ex": "Passengers watched the departure board anxiously during the heavy fog.",
+    "ext": "Yolcular yoğun sis sırasında kalkış panosunu endişeyle izledi.",
+    "exs": [
+      { "k": "q", "en": "Why was he glancing anxiously at his watch every two minutes?", "tr": "Neden iki dakikada bir kaygıyla saatine bakıyordu?" },
+      { "k": "sense", "l": "sabırsızlıkla", "en": "The students waited anxiously for the scholarship results to appear online.", "tr": "Öğrenciler burs sonuçlarının internette yayınlanmasını sabırsızlıkla bekledi." }
+    ]
+  },
+  "B1-0102": {
+    "ex": "The cafe was out of cheesecake, but I was too full for dessert anyhow.",
+    "ext": "Kafede cheesecake kalmamıştı ama ben zaten tatlı için fazla toktum.",
+    "exs": [
+      { "k": "q", "en": "Even if the tickets cost a little more, are we going to the match anyhow?", "tr": "Biletler biraz daha pahalı olsa bile maça yine de gidiyor muyuz?" },
+      { "k": "sense", "l": "her neyse (konuyu toparlama)", "en": "Anyhow, let's get back to planning our Saturday road trip.", "tr": "Her neyse, cumartesi günkü araba gezimizi planlamaya dönelim." }
+    ]
+  },
+  "B1-0103": {
+    "ex": "Chimpanzees and gorillas are intelligent apes closely related to humans.",
+    "ext": "Şempanzeler ve goriller insanlara yakın akraba olan zeki insansı maymunlardır.",
+    "exs": [
+      { "k": "q", "en": "What is the main physical difference between a monkey and an ape?", "tr": "Bir maymun ile insansı maymun arasındaki temel fiziksel fark nedir?" },
+      { "k": "ex", "l": "doğa", "en": "Unlike most monkeys, great apes do not have tails.", "tr": "Çoğu maymunun aksine büyük insansı maymunların kuyruğu yoktur." }
+    ]
+  },
+  "B1-0104": {
+    "ex": "The airline offered a sincere apology and a meal voucher for the long delay.",
+    "ext": "Hava yolu uzun gecikme için samimi bir özür ve yemek kuponu sundu.",
+    "exs": [
+      { "k": "q", "en": "Do you think he owes his teammate a quick apology for being late?", "tr": "Geç kaldığı için takım arkadaşına hızlı bir özür borçlu olduğunu düşünüyor musun?" },
+      { "k": "warn", "l": "make / accept an apology (for)", "en": "Please accept my sincere apology for missing your phone call.", "tr": "Telefon aramanı kaçırdığım için lütfen samimi özrümü kabul et.", "n": "'apology' isimdir ('make/offer/accept an apology for sth'); fiil hâli 'apologize'dır." }
+    ]
+  },
+  "B1-0105": {
+    "ex": "It soon became apparent that we had taken the wrong footpath.",
+    "ext": "Yanlış patikaya girdiğimiz kısa sürede açıkça ortaya çıktı.",
+    "exs": [
+      { "k": "q", "en": "Was the reason for the sudden power cut immediately apparent?", "tr": "Ani elektrik kesintisinin nedeni hemen anlaşılır mıydı?" },
+      { "k": "sense", "l": "görünürdeki (for no apparent reason)", "en": "My old laptop suddenly restarted for no apparent reason.", "tr": "Eski dizüstü bilgisayarım görünürde hiçbir neden yokken aniden yeniden başladı." }
+    ]
+  },
+  "B1-0106": {
+    "ex": "The coastal village never loses its quiet autumn appeal.",
+    "ext": "Sahil köyü sakin sonbahar cazibesini asla kaybetmiyor.",
+    "exs": [
+      { "k": "q", "en": "Did the charity appeal raise enough money to buy new library books?", "tr": "Yardım çağrısı yeni kütüphane kitapları alacak kadar para topladı mı?" },
+      { "k": "sense", "l": "hukuki itiraz / temyiz", "en": "The player's club filed an official appeal against the red card.", "tr": "Oyuncunun kulübü kırmızı karta karşı resmî bir itiraz başvurusu yaptı." },
+      { "k": "sense", "l": "yardım / bağış çağrısı", "en": "The Red Crescent launched an urgent appeal for winter blankets.", "tr": "Kızılay kışlık battaniyeler için acil bir yardım çağrısı başlattı." }
+    ]
+  },
+  "B1-0107": {
+    "ex": "Two hours of swimming in the sea always gives me a huge appetite.",
+    "ext": "Denizde iki saat yüzmek bende her zaman müthiş bir iştah açar.",
+    "exs": [
+      { "k": "q", "en": "Why do people often lose their appetite when they have a fever?", "tr": "İnsanlar ateşleri çıktığında neden sıkça iştahlarını kaybeder?" },
+      { "k": "sense", "l": "merak / istek (mecazi)", "en": "Traveling to Greece gave her an appetite for learning Mediterranean history.", "tr": "Yunanistan'a seyahat etmek onda Akdeniz tarihini öğrenme iştahı uyandırdı." }
+    ]
+  },
+  "B1-0108": {
+    "ex": "The audience stood up to applaud the young violinist for several minutes.",
+    "ext": "Dinleyiciler genç kemancıyı dakikalarca alkışlamak için ayağa kalktı.",
+    "exs": [
+      { "k": "q", "en": "Do passengers in your country sometimes applaud when a plane lands?", "tr": "Ülkende yolcular bazen uçak indiğinde alkışlar mı?" },
+      { "k": "sense", "l": "takdir etmek (bir kararı)", "en": "Everyone applauded the school's decision to add more bicycle racks.", "tr": "Herkes okulun daha fazla bisiklet park yeri ekleme kararını takdir etti." }
+    ]
+  },
+  "B1-0109": {
+    "ex": "Warm applause filled the theatre as the curtain slowly came down.",
+    "ext": "Perde yavaşça inerken tiyatroyu sıcak bir alkış doldurdu.",
+    "exs": [
+      { "k": "q", "en": "Did the speaker pause to wait for the applause to fade?", "tr": "Konuşmacı alkışın dinmesini beklemek için durakladı mı?" },
+      { "k": "warn", "l": "applause SAYILAMAZ! (a round of applause)", "en": "Let's give a big round of applause to all the student volunteers!", "tr": "Tüm öğrenci gönüllülere kocaman bir alkış verelim!", "n": "'applause' sayılamaz ('an applause' denmez); 'bir alkış' demek için 'a round of applause' kullanılır." }
+    ]
+  },
+  "B1-0110": {
+    "ex": "Submit your online scholarship application before the midnight deadline.",
+    "ext": "Çevrimiçi burs başvurunu gece yarısı son teslim tarihinden önce gönder.",
+    "exs": [
+      { "k": "q", "en": "Which mobile application do you use to review English flashcards?", "tr": "İngilizce kelime kartlarını tekrar etmek için hangi mobil uygulamayı kullanıyorsun?" },
+      { "k": "sense", "l": "pratik uygulama / kullanım alanı", "en": "This mathematical formula has many practical applications in civil engineering.", "tr": "Bu matematiksel formülün inşaat mühendisliğinde birçok pratik kullanım alanı vardır." }
+    ]
+  },
+  "B1-0111": {
+    "ex": "The board voted to appoint Dr. Kaya as the new hospital director.",
+    "ext": "Yönetim kurulu Dr. Kaya'yı yeni hastane müdürü olarak atamak için oy verdi.",
+    "exs": [
+      { "k": "q", "en": "When will the club appoint a new head coach for next season?", "tr": "Kulüp gelecek sezon için yeni bir başantrenör ne zaman atayacak?" },
+      { "k": "ex", "l": "belirleme", "en": "We agreed to meet at the appointed hour outside the library.", "tr": "Belirlenen saatte kütüphanenin önünde buluşmak üzere anlaştık." }
+    ]
+  },
+  "B1-0112": {
+    "ex": "We brought a box of baklava to show our appreciation for her help.",
+    "ext": "Yardımına duyduğumuz minnettarlığı göstermek için bir kutu baklava getirdik.",
+    "exs": [
+      { "k": "q", "en": "How do you express genuine appreciation to a mentor who guided you?", "tr": "Sana rehberlik eden bir mentora samimi takdirini nasıl ifade edersin?" },
+      { "k": "sense", "l": "sanat/değer kavrayışı", "en": "Taking an architecture course deepened my appreciation of historic stone bridges.", "tr": "Mimarlık dersi almak tarihi taş köprülerin değerini daha derinden anlamamı sağladı." }
+    ]
+  },
+  "B1-0113": {
+    "ex": "A calm, step-by-step approach works best when learning grammar.",
+    "ext": "Dilbilgisi öğrenirken sakin, adım adım bir yaklaşım en iyi sonucu verir.",
+    "exs": [
+      { "k": "q", "en": "What is your usual approach to preparing for a tough technical interview?", "tr": "Zorlu bir teknik mülakata hazırlanırken her zamanki yaklaşımın nedir?" },
+      { "k": "sense", "l": "yaklaşma (mevsim / uçak)", "en": "The plane began its smooth approach to Izmir Airport at dusk.", "tr": "Uçak alacakaranlıkta İzmir Havalimanı'na yumuşak yaklaşmasına başladı." }
+    ]
+  },
+  "B1-0114": {
+    "ex": "The building design needs final approval from the city council.",
+    "ext": "Bina tasarımı belediye meclisinden nihai onay gerektiriyor.",
+    "exs": [
+      { "k": "q", "en": "Did your manager give her approval for your August holiday dates?", "tr": "Müdürün ağustos tatil tarihlerin için onayını verdi mi?" },
+      { "k": "ex", "l": "takdir", "en": "She nodded in quiet approval when she tasted the homemade soup.", "tr": "Ev yapımı çorbanın tadına baktığında sessiz bir onayla başını salladı." }
+    ]
+  },
+  "B1-0115": {
+    "ex": "The university committee approved our proposal for a student robotics lab.",
+    "ext": "Üniversite komitesi öğrenci robotik laboratuvarı önerimizi onayladı.",
+    "exs": [
+      { "k": "q", "en": "Do your parents approve of your plan to move abroad for a year?", "tr": "Anne baban bir yıllığına yurt dışına taşınma planını uygun buluyor mu?" },
+      { "k": "warn", "l": "approve (resmen onaylamak) vs approve OF (hoş görmek/tasvip etmek)", "en": "Not everyone approved of building a loud café next to the quiet park.", "tr": "Herkes sakin parkın yanına gürültülü bir kafe yapılmasını uygun bulmadı.", "n": "Resmî onayda edat yok ('approve a budget'); kişisel tasvip/beğenide 'approve of' kullanılır!" }
+    ]
+  },
+  "B1-0116": {
+    "ex": "The high-speed train from Istanbul to Eskisehir takes approximately three hours.",
+    "ext": "İstanbul'dan Eskişehir'e yüksek hızlı tren yaklaşık üç saat sürüyor.",
+    "exs": [
+      { "k": "q", "en": "Approximately how many kilometres is it from your home to the coast?", "tr": "Evinden sahile yaklaşık kaç kilometre var?" },
+      { "k": "ex", "l": "tahmin", "en": "There were approximately eighty guests at the outdoor concert.", "tr": "Açık hava konserinde yaklaşık seksen konuk vardı." }
+    ]
+  },
+  "B1-0117": {
+    "ex": "The famous Ottoman architect Mimar Sinan designed hundreds of lasting structures.",
+    "ext": "Ünlü Osmanlı mimarı Mimar Sinan yüzlerce kalıcı yapı tasarladı.",
+    "exs": [
+      { "k": "q", "en": "Which modern architect designed the new glass library downtown?", "tr": "Şehir merkezindeki yeni cam kütüphaneyi hangi modern mimar tasarladı?" },
+      { "k": "ex", "l": "meslek", "en": "Before drawing the final plans, the architect studied the sunlight on the hill.", "tr": "Son planları çizmeden önce mimar tepedeki güneş ışığını inceledi." }
+    ]
+  },
+  "B1-0118": {
+    "ex": "Unexpected technical issues often arise right before a major launch.",
+    "ext": "Beklenmedik teknik sorunlar sıkça büyük bir lansmandan hemen önce ortaya çıkar.",
+    "exs": [
+      { "k": "q", "en": "Could any legal problems arise if we share these photos publicly?", "tr": "Bu fotoğrafları herkese açık paylaşırsak herhangi bir hukuki sorun ortaya çıkabilir mi?" },
+      { "k": "sense", "l": "…den kaynaklanmak (arise from)", "en": "Many workplace misunderstandings arise from rushed emails.", "tr": "Birçok iş yeri yanlış anlaşılması aceleyle yazılan e-postalardan kaynaklanır." },
+      { "k": "warn", "l": "düzensiz fiil: arise - arose - arisen", "en": "A golden opportunity arose while she was attending the conference.", "tr": "Konferansa katıldığı sırada altın bir fırsat doğdu.", "n": "Düzensiz fiil: arise → arose → arisen. 'arise' nesne almaz; sorunlar/fırsatlar için kullanılır." }
+    ]
+  },
+  "B1-0119": {
+    "ex": "Doing simple mental arithmetic at the market keeps your mind sharp.",
+    "ext": "Pazarda basit zihinsel aritmetik yapmak zihnini dinç tutar.",
+    "exs": [
+      { "k": "q", "en": "Did you enjoy learning basic arithmetic in primary school?", "tr": "İlkokulda temel aritmetik öğrenmekten hoşlanır mıydın?" },
+      { "k": "ex", "l": "hesap", "en": "Let's check the arithmetic on the split dinner bill one more time.", "tr": "Paylaşılan akşam yemeği hesabındaki toplamayı bir kez daha kontrol edelim." }
+    ]
+  },
+  "B1-0120": {
+    "ex": "Emergency engineers from the army helped build a temporary bridge after the flood.",
+    "ext": "Ordudan acil durum mühendisleri selden sonra geçici bir köprü kurulmasına yardım etti.",
+    "exs": [
+      { "k": "q", "en": "In which year did your uncle complete his service in the army?", "tr": "Amcan ordudaki görevini hangi yıl tamamladı?" },
+      { "k": "sense", "l": "kalabalık topluluk (mecazi)", "en": "An army of volunteers cleaned the entire shoreline before noon.", "tr": "Bir gönüllü ordusu öğleden önce tüm sahil şeridini temizledi." }
+    ]
+  },
+  "B1-0121": {
+    "ex": "Let's arrange a quick call for Tuesday morning to finalize the plan.",
+    "ext": "Planı netleştirmek için salı sabahına hızlı bir görüşme ayarlayalım.",
+    "exs": [
+      { "k": "q", "en": "Who arranged the flowers so beautifully on the dining table?", "tr": "Yemek masasındaki çiçekleri kim bu kadar güzel düzenledi?" },
+      { "k": "sense", "l": "sıralamak / dizmek", "en": "She arranged her books by colour so the shelf looked tidy.", "tr": "Raf düzenli görünsün diye kitaplarını rengine göre dizdi." }
+    ]
+  },
+  "B1-0122": {
+    "ex": "We made all the travel arrangements a month before the conference.",
+    "ext": "Tüm seyahat düzenlemelerini konferanstan bir ay önce yaptık.",
+    "exs": [
+      { "k": "q", "en": "Are you happy with the flexible work arrangement at your new job?", "tr": "Yeni işindeki esnek çalışma düzenlemesinden memnun musun?" },
+      { "k": "ex", "l": "plan", "en": "Thank you for taking care of the airport pickup arrangement.", "tr": "Havalimanı karşılama ayarlamasıyla ilgilendiğin için teşekkürler." }
+    ]
+  },
+  "B1-0123": {
+    "ex": "The police arrested the suspect near the central bus terminal.",
+    "ext": "Polis şüpheliyi merkez otobüs terminalinin yakınında tutukladı.",
+    "exs": [
+      { "k": "q", "en": "Did the officers make an arrest after reviewing the security footage?", "tr": "Memurlar güvenlik kamerası görüntülerini inceledikten sonra tutuklama yaptı mı?" },
+      { "k": "sense", "l": "gözaltında / tutuklu (under arrest)", "en": "The suspect was placed under arrest for stealing two motorbikes.", "tr": "Şüpheli iki motosiklet çaldığı için gözaltına alındı." },
+      { "k": "warn", "l": "kalıp: arrest sb FOR + -ing/suç", "en": "He was arrested for driving without a valid licence.", "tr": "Geçerli ehliyeti olmadan araba kullandığı için gözaltına alındı.", "n": "Sebep belirtirken daima 'for' kullanılır: 'arrest someone for + suç/-ing'." }
+    ]
+  },
+  "B1-0124": {
+    "ex": "Check the airport arrival board to see if her flight has landed.",
+    "ext": "Uçuşunun inip inmediğini görmek için havalimanı varış panosunu kontrol et.",
+    "exs": [
+      { "k": "q", "en": "What is our estimated time of arrival at the mountain cabin?", "tr": "Dağ kulübesine tahmini varış saatimiz nedir?" },
+      { "k": "sense", "l": "yeni gelen kişi / dönem", "en": "The arrival of warm spring weather brought everyone out to the parks.", "tr": "Ilık bahar havasının gelişi herkesi parklara çıkardı." }
+    ]
+  },
+  "B1-0125": {
+    "ex": "Follow the bright yellow arrows painted on the rocks to stay on the trail.",
+    "ext": "Patikada kalmak için kayalara boyanmış parlak sarı okları takip et.",
+    "exs": [
+      { "k": "q", "en": "Which arrow key moves the cursor back to the previous slide?", "tr": "Hangi yön oku tuşu imleci önceki slayta geri götürür?" },
+      { "k": "sense", "l": "okçuluk oku", "en": "The museum displays bronze arrows from an ancient Anatolian fortress.", "tr": "Müze antik bir Anadolu kalesinden kalma bronz okları sergiliyor." }
+    ]
+  },
+  "B1-0126": {
+    "ex": "A local street artist painted a colourful mural on the grey wall.",
+    "ext": "Yerel bir sokak sanatçısı gri duvara renkli bir duvar resmi çizdi.",
+    "exs": [
+      { "k": "q", "en": "Which painter or musical artist has inspired your taste the most?", "tr": "Hangi ressam veya müzik sanatçısı zevkine en çok ilham verdi?" },
+      { "k": "ex", "l": "sergi", "en": "The gallery opened a small retrospective of the artist's early sketches.", "tr": "Galeri sanatçının erken dönem eskizlerinden oluşan küçük bir sergi açtı." }
+    ]
+  },
+  "B1-0127": {
+    "ex": "Even simple homemade dishes can look special with a little artistic touch.",
+    "ext": "Basit ev yemekleri bile küçük bir sanatsal dokunuşla özel görünebilir.",
+    "exs": [
+      { "k": "q", "en": "Did you inherit your artistic talent from your mother or your father?", "tr": "Sanatsal yeteneğini annenden mi yoksa babandan mı aldın?" },
+      { "k": "ex", "l": "yetenek", "en": "She has a wonderful artistic eye for combining light and colour.", "tr": "Işık ve rengi birleştirmede harika bir sanatsal gözü var." }
+    ]
+  },
+  "B1-0128": {
+    "ex": "You should never feel ashamed of making mistakes while speaking a new language.",
+    "ext": "Yeni bir dil konuşurken hata yapmaktan asla utanmamalısın.",
+    "exs": [
+      { "k": "q", "en": "Why did he feel so ashamed after losing his temper during the match?", "tr": "Maç sırasında öfkesine yenildikten sonra neden bu kadar utandı?" },
+      { "k": "warn", "l": "ashamed OF (utanmış) vs embarrassed (mahcup)", "en": "She was deeply ashamed of forgetting her grandmother's birthday.", "tr": "Anneannesinin doğum gününü unuttuğu için derin bir utanç duydu.", "n": "'ashamed of' genelde yanlış/ahlaki bir hata sonrası derin utançtır; 'embarrassed' ise sokakta tökezlemek gibi anlık mahcubiyettir." }
+    ]
+  },
+  "B1-0129": {
+    "ex": "Please step aside so passengers can get off the train first.",
+    "ext": "Yolcuların önce trenden inebilmesi için lütfen kenara çekil.",
+    "exs": [
+      { "k": "q", "en": "Can you set aside fifteen quiet minutes each morning for vocabulary?", "tr": "Her sabah kelime çalışmak için on beş sakin dakika ayırabilir misin?" },
+      { "k": "sense", "l": "bir yana / haricinde (aside from)", "en": "Aside from a brief rain shower, our weekend in Sapanca was sunny.", "tr": "Kısa bir yağmur sağanağı haricinde Sapanca'daki hafta sonumuz güneşliydi." }
+    ]
+  },
+  "B1-0130": {
+    "ex": "Listening to native audio is the most enjoyable aspect of my study routine.",
+    "ext": "Ana dili ses kayıtlarını dinlemek çalışma rutinimin en keyifli yönüdür.",
+    "exs": [
+      { "k": "q", "en": "Which aspect of living in a new city took you longest to get used to?", "tr": "Yeni bir şehirde yaşamanın hangi yönüne alışman en uzun sürdü?" },
+      { "k": "ex", "l": "analiz", "en": "We need to consider every practical aspect of the budget before deciding.", "tr": "Karar vermeden önce bütçenin her pratik boyutunu değerlendirmeliyiz." }
+    ]
+  },
+  "B1-0131": {
+    "ex": "Ask a pharmacist before taking aspirin if you have a sensitive stomach.",
+    "ext": "Hassas bir miden varsa aspirin almadan önce bir eczacıya danış.",
+    "exs": [
+      { "k": "q", "en": "Do you keep a small pack of aspirin in your travel first-aid kit?", "tr": "Seyahat ilk yardım çantanda küçük bir paket aspirin bulundurur musun?" },
+      { "k": "ex", "l": "sağlık", "en": "He took an aspirin with a full glass of water to ease his headache.", "tr": "Baş ağrısını hafifletmek için bir dolu bardak suyla aspirin içti." }
+    ]
+  },
+  "B1-0132": {
+    "ex": "The professor assigned two short articles for Monday's seminar.",
+    "ext": "Profesör pazartesi semineri için iki kısa makale ödev verdi.",
+    "exs": [
+      { "k": "q", "en": "Which seating row was assigned to us on the evening train?", "tr": "Akşam treninde bize hangi koltuk sırası atandı?" },
+      { "k": "ex", "l": "ekip", "en": "Our lead engineer assigned each teammate a clear part of the prototype.", "tr": "Baş mühendisimiz her takım arkadaşına prototipin net bir bölümünü görevlendirdi." }
+    ]
+  },
+  "B1-0133": {
+    "ex": "I finished my coding assignment an hour before the online portal closed.",
+    "ext": "Kodlama ödevimi çevrimiçi portal kapanmadan bir saat önce bitirdim.",
+    "exs": [
+      { "k": "q", "en": "How many pages long does this history assignment need to be?", "tr": "Bu tarih ödevinin kaç sayfa uzunluğunda olması gerekiyor?" },
+      { "k": "sense", "l": "iş görevi / saha görevi", "en": "The photojournalist flew to Norway on a three-week magazine assignment.", "tr": "Foto muhabiri üç haftalık bir dergi görevi için Norveç'e uçtu." }
+    ]
+  },
+  "B1-0134": {
+    "ex": "A friendly station officer came over to assist the elderly traveller with his bags.",
+    "ext": "Güler yüzlü bir istasyon görevlisi yaşlı yolcuya çantaları konusunda yardım etmek için yanına geldi.",
+    "exs": [
+      { "k": "q", "en": "May I assist you in finding the right textbook section?", "tr": "Doğru ders kitabı bölümünü bulmanızda size yardımcı olabilir miyim?" },
+      { "k": "ex", "l": "resmî", "en": "Two junior doctors assisted the surgeon during the three-hour operation.", "tr": "Üç saatlik ameliyat sırasında iki asistan doktor cerraha yardım etti." }
+    ]
+  },
+  "B1-0135": {
+    "ex": "Thank you so much for your prompt assistance with our booking issue.",
+    "ext": "Rezervasyon sorunumuzdaki hızlı yardımınız için çok teşekkür ederiz.",
+    "exs": [
+      { "k": "q", "en": "Do you need any assistance carrying those grocery bags upstairs?", "tr": "O market poşetlerini yukarı taşırken herhangi bir yardıma ihtiyacın var mı?" },
+      { "k": "ex", "l": "hizmet", "en": "Roadside assistance arrived within twenty minutes when our tyre went flat.", "tr": "Lastiğimiz patladığında yol yardımı yirmi dakika içinde geldi." }
+    ]
+  },
+  "B1-0136": {
+    "ex": "I always associate the smell of roasted chestnuts with cold winter nights in Istanbul.",
+    "ext": "Közlenmiş kestane kokusunu her zaman İstanbul'daki soğuk kış geceleriyle bağdaştırırım.",
+    "exs": [
+      { "k": "q", "en": "What happy memory do you associate with the scent of fresh pine?", "tr": "Taze çam kokusunu hangi mutlu anıyla ilişkilendiriyorsun?" },
+      { "k": "warn", "l": "kalıp: associate A WITH B", "en": "Most learners associate red ink with exam corrections.", "tr": "Çoğu öğrenci kırmızı mürekkebi sınav düzeltmeleriyle ilişkilendirir.", "n": "'associate' her zaman 'with' edatıyla kullanılır: 'associate A with B'." }
+    ]
+  },
+  "B1-0137": {
+    "ex": "Do not assume the shop is open on Sundays without checking first.",
+    "ext": "Önce kontrol etmeden dükkânın pazar günleri açık olduğunu varsayma.",
+    "exs": [
+      { "k": "q", "en": "Why did everyone assume that the quiet new student was shy?", "tr": "Neden herkes sessiz yeni öğrencinin utangaç olduğunu varsaydı?" },
+      { "k": "sense", "l": "görev / sorumluluk üstlenmek", "en": "She assumed full responsibility for organizing the charity concert.", "tr": "Yardım konserini düzenlemenin tüm sorumluluğunu üstlendi." }
+    ]
+  },
+  "B1-0138": {
+    "ex": "The astronomer pointed her telescope toward Jupiter's four bright moons.",
+    "ext": "Gök bilimci teleskobunu Jüpiter'in dört parlak uydusuna doğrulttu.",
+    "exs": [
+      { "k": "q", "en": "Why do astronomers prefer building observatories on high, dry mountains?", "tr": "Gök bilimciler gözlemevlerini neden yüksek ve kuru dağlara kurmayı tercih eder?" },
+      { "k": "ex", "l": "bilim", "en": "Amateur astronomers gathered outside the town to watch the meteor shower.", "tr": "Amatör gök bilimciler meteor yağmurunu izlemek için kasaba dışında toplandı." }
+    ]
+  },
+  "B1-0139": {
+    "ex": "Swimming and rowing helped him develop an athletic build.",
+    "ext": "Yüzme ve kürek çekme onun atletik bir yapı geliştirmesine yardımcı oldu.",
+    "exs": [
+      { "k": "q", "en": "Were you an athletic kid who loved running outdoors?", "tr": "Dışarıda koşmayı seven sportif bir çocuk muydun?" },
+      { "k": "ex", "l": "spor", "en": "The campus athletic track stays open under floodlights until ten.", "tr": "Kampüs atletizm pisti projektörler altında ona kadar açık kalıyor." }
+    ]
+  },
+  "B1-0140": {
+    "ex": "Cold Atlantic winds keep the coast of Portugal fresh even in August.",
+    "ext": "Soğuk Atlantik rüzgârları ağustosta bile Portekiz kıyısını serin tutar.",
+    "exs": [
+      { "k": "q", "en": "How many hours does a direct flight across the Atlantic Ocean take?", "tr": "Atlantik Okyanusu üzerinden direkt bir uçuş kaç saat sürer?" },
+      { "k": "ex", "l": "coğrafya", "en": "Lisbon sits right where the Tagus River meets the Atlantic coast.", "tr": "Lizbon tam Tejo Nehri'nin Atlantik kıyısıyla buluştuğu yerde kuruludur." }
+    ]
+  },
+  "B1-0141": {
+    "ex": "The small neighbourhood bookshop has a warm, welcoming atmosphere.",
+    "ext": "Küçük mahalle kitapçısının sıcak ve samimi bir ortamı var.",
+    "exs": [
+      { "k": "q", "en": "How does the Earth's atmosphere protect us from harmful solar radiation?", "tr": "Dünya'nın atmosferi bizi zararlı güneş radyasyonundan nasıl korur?" },
+      { "k": "sense", "l": "gergin / neşeli hava (ortam)", "en": "The atmosphere inside the stadium turned electric after the equalizing goal.", "tr": "Beraberlik golünün ardından stadyumdaki hava heyecanla doldu." }
+    ]
+  },
+  "B1-0142": {
+    "ex": "Modern GPS satellites rely on ultra-precise atomic clocks.",
+    "ext": "Modern GPS uyduları son derece hassas atomik saatlere dayanır.",
+    "exs": [
+      { "k": "q", "en": "What is the atomic number of carbon on the periodic table?", "tr": "Periyodik tabloda karbonun atom numarası kaçtır?" },
+      { "k": "ex", "l": "bilim", "en": "Physicists studied atomic structure closely throughout the twentieth century.", "tr": "Fizikçiler yirminci yüzyıl boyunca atom yapısını yakından inceledi." }
+    ]
+  },
+  "B1-0143": {
+    "ex": "Don't forget to attach your updated CV before clicking send.",
+    "ext": "Göndere tıklamadan önce güncel özgeçmişini eklemeyi unutma.",
+    "exs": [
+      { "k": "q", "en": "How do you attach this bike light securely to the handlebars?", "tr": "Bu bisiklet ışığını gidona sağlamca nasıl takıyorsun?" },
+      { "k": "sense", "l": "duygusal olarak bağlı (attached to)", "en": "I have grown quite attached to this quiet corner café over the years.", "tr": "Yıllar içinde bu sessiz köşe kafeye epey bağlandım." },
+      { "k": "warn", "l": "kalıp: attach A TO B", "en": "Please attach a clear copy of your student ID to the email.", "tr": "Lütfen e-postaya öğrenci kimliğinin net bir kopyasını ekle.", "n": "'attach' bir şeye bağlarken 'to' edatıyla kullanılır: 'attach a file to an email'." }
+    ]
+  },
+  "B1-0144": {
+    "ex": "The PDF attachment was too large to send by regular email.",
+    "ext": "PDF eki normal e-postayla gönderilemeyecek kadar büyüktü.",
+    "exs": [
+      { "k": "q", "en": "Could you open the invoice attachment I sent ten minutes ago?", "tr": "On dakika önce gönderdiğim fatura ekini açabildin mi?" },
+      { "k": "sense", "l": "duygusal bağlılık", "en": "He still feels a strong attachment to the seaside town where he grew up.", "tr": "Büyüdüğü sahil kasabasına hâlâ güçlü bir bağlılık hissediyor." }
+    ]
+  },
+  "B1-0145": {
+    "ex": "Through daily reading and listening, she attained a strong B2 level in one year.",
+    "ext": "Günlük okuma ve dinleme sayesinde bir yılda güçlü bir B2 seviyesine ulaştı.",
+    "exs": [
+      { "k": "q", "en": "What professional goal do you hope to attain within the next five years?", "tr": "Önümüzdeki beş yıl içinde hangi mesleki hedefe ulaşmayı umuyorsun?" },
+      { "k": "ex", "l": "bilim", "en": "Modern high-speed trains can easily attain speeds of three hundred kilometres per hour.", "tr": "Modern yüksek hızlı trenler saatte üç yüz kilometre hıza kolayca ulaşabilir." }
+    ]
+  },
+  "B1-0146": {
+    "ex": "Over three hundred engineers attended the renewable energy conference in Izmir.",
+    "ext": "İzmir'deki yenilenebilir enerji konferansına üç yüzden fazla mühendis katıldı.",
+    "exs": [
+      { "k": "q", "en": "Which secondary school did you attend before starting university?", "tr": "Üniversiteye başlamadan önce hangi liseye devam ettin?" },
+      { "k": "sense", "l": "ilgilenmek (attend to)", "en": "Excuse me for a minute; I have an urgent client call to attend to.", "tr": "Bir dakika müsaade et; ilgilenmem gereken acil bir müşteri araması var." },
+      { "k": "warn", "l": "attend + etkinlik ('to' YOK!)", "en": "She attended every morning lecture without missing a single one.", "tr": "Tek birini bile kaçırmadan her sabah dersine katıldı.", "n": "'attend to a meeting' YANLIŞTIR! Katılmak anlamında 'attend' doğrudan nesne alır ('attend a class/wedding')." }
+    ]
+  },
+  "B1-0147": {
+    "ex": "The sweet smell of freshly baked simit always attracts hungry commuters.",
+    "ext": "Taze pişmiş simidin mis gibi kokusu her zaman acıkmış yolcuları çeker.",
+    "exs": [
+      { "k": "q", "en": "What originally attracted you to studying mechanical engineering?", "tr": "Seni ilk başta makine mühendisliği okumaya çeken şey neydi?" },
+      { "k": "sense", "l": "dikkat çekmek (attract attention)", "en": "Wave your hand gently to attract the waiter's attention.", "tr": "Garsonun dikkatini çekmek için elini hafifçe salla." }
+    ]
+  },
+  "B1-0148": {
+    "ex": "The ancient underground city is the region's most famous tourist attraction.",
+    "ext": "Antik yeraltı şehri bölgenin en ünlü turistik cazibe merkezidir.",
+    "exs": [
+      { "k": "q", "en": "What is the main attraction of living near the sea for you?", "tr": "Senin için deniz kenarında yaşamanın ana cazibesi nedir?" },
+      { "k": "ex", "l": "fizik", "en": "Magnets demonstrate the invisible force of attraction between opposite poles.", "tr": "Mıknatıslar zıt kutuplar arasındaki görünmez çekim kuvvetini gösterir." }
+    ]
+  },
+  "B1-0149": {
+    "ex": "Local health authorities advised citizens to drink extra water during the heatwave.",
+    "ext": "Yerel sağlık makamları sıcak hava dalgası boyunca vatandaşlara fazladan su içmelerini tavsiye etti.",
+    "exs": [
+      { "k": "q", "en": "Who has the authority to sign off on this laboratory budget?", "tr": "Bu laboratuvar bütçesini onaylama yetkisi kimde?" },
+      { "k": "sense", "l": "alanında uzman / otorite", "en": "Professor Demir is a respected authority on earthquake-resistant buildings.", "tr": "Profesör Demir depreme dayanıklı binalar konusunda saygın bir otoritedir." }
+    ]
+  },
+  "B1-0150": {
+    "ex": "In English, 'be', 'do', and 'have' are the three primary auxiliary verbs.",
+    "ext": "İngilizcede 'be', 'do' ve 'have' üç temel yardımcı fiildir.",
+    "exs": [
+      { "k": "q", "en": "Which auxiliary verb do we use to form questions in the past simple?", "tr": "Geçmiş zamanda soru cümlesi kurmak için hangi yardımcı fiili kullanırız?" },
+      { "k": "sense", "l": "yedek (teknik)", "en": "The hospital keeps an auxiliary generator ready for power outages.", "tr": "Hastane elektrik kesintilerine karşı yedek bir jeneratör hazır tutuyor." }
+    ]
+  },
+  "B1-0151": {
+    "ex": "Freshly brewed Turkish coffee is available at the café all day.",
+    "ext": "Kafede gün boyu taze demlenmiş Türk kahvesi mevcuttur.",
+    "exs": [
+      { "k": "q", "en": "Are you available for a fifteen-minute chat after lunch?", "tr": "Öğle yemeğinden sonra on beş dakikalık bir sohbet için müsait misin?" },
+      { "k": "ex", "l": "rezervasyon", "en": "Only two window seats were still available on the evening flight.", "tr": "Akşam uçuşunda yalnızca iki pencere kenarı koltuğu hâlâ müsaitti." }
+    ]
+  },
+  "B1-0152": {
+    "ex": "Tall plane trees line both sides of the wide avenue.",
+    "ext": "Yüksek çınar ağaçları geniş bulvarın iki yanını sıralıyor.",
+    "exs": [
+      { "k": "q", "en": "Which bus runs straight down the main avenue to the square?", "tr": "Ana bulvardan dosdoğru meydana giden otobüs hangisi?" },
+      { "k": "ex", "l": "şehir", "en": "The bookshop moved to a brighter corner on Istiklal Avenue.", "tr": "Kitapçı İstiklal Caddesi'nde daha aydınlık bir köşeye taşındı." }
+    ]
+  },
+  "B1-0153": {
+    "ex": "Are you aware of the new tram timetable that started this Monday?",
+    "ext": "Bu pazartesi başlayan yeni tramvay saat çizelgesinin farkında mısın?",
+    "exs": [
+      { "k": "q", "en": "Were the hikers aware that the weather can change rapidly on the ridge?", "tr": "Yürüyüşçüler sırtta havanın hızla değişebileceğinin farkında mıydı?" },
+      { "k": "warn", "l": "kalıp: be aware OF / be aware THAT", "en": "Most drivers are well aware of the slippery bend after the tunnel.", "tr": "Çoğu sürücü tünelden sonraki kaygan virajın gayet farkındadır.", "n": "'aware' isim alırken daima 'of' (aware of the problem), cümle alırken 'that' (aware that...) ile kullanılır." }
+    ]
+  },
+  "B1-0154": {
+    "ex": "The campaign raised public awareness about reducing household food waste.",
+    "ext": "Kampanya evsel gıda israfını azaltma konusunda kamuoyu farkındalığını artırdı.",
+    "exs": [
+      { "k": "q", "en": "How can schools build stronger environmental awareness among young people?", "tr": "Okullar gençler arasında daha güçlü bir çevre bilinci nasıl oluşturabilir?" },
+      { "k": "ex", "l": "sağlık", "en": "Growing awareness of mental health has encouraged more people to seek support.", "tr": "Ruh sağlığı konusundaki artan farkındalık daha fazla insanı destek aramaya teşvik etti." }
+    ]
+  },
+  "B1-0155": {
+    "ex": "You did an awesome job explaining that tricky grammar point so clearly!",
+    "ext": "O zorlu dilbilgisi noktasını bu kadar net açıklayarak harika bir iş çıkardın!",
+    "exs": [
+      { "k": "q", "en": "Wasn't the sunset over the golden canyon completely awesome?", "tr": "Altın kanyon üzerindeki gün batımı tamamen müthiş değil miydi?" },
+      { "k": "ex", "l": "günlük", "en": "Thanks for sharing your lecture notes; you are awesome!", "tr": "Ders notlarını paylaştığın için teşekkürler; harikasın!" }
+    ]
+  },
+  "B1-0156": {
+    "ex": "There was a brief awkward silence after nobody remembered the guest's name.",
+    "ext": "Kimse misafirin adını hatırlayamayınca kısa ve tuhaf bir sessizlik oldu.",
+    "exs": [
+      { "k": "q", "en": "Is seven o'clock an awkward time for us to call your office?", "tr": "Saat yedi ofisini aramamız için ters bir saat mi?" },
+      { "k": "sense", "l": "sakar / hantal (taşımak)", "en": "The narrow staircase made carrying the wide sofa quite awkward.", "tr": "Dar merdiven geniş kanepeyi taşımayı epey zorlaştırdı." }
+    ]
+  }
+}

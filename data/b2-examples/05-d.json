@@ -1,0 +1,1269 @@
+{
+  "B2-0496": {
+    "ex": "Don't ask such a daft question — of course you need a waterproof jacket in Rize!",
+    "ext": "Böyle saçma bir soru sorma; Rize'de elbette su geçirmez ceket gerekir!",
+    "exs": [
+      { "k": "q", "en": "Isn't it a bit daft to leave your umbrella at home when dark storm clouds are overhead?", "tr": "Tepende kara fırtına bulutları varken şemsiyeni evde bırakmak biraz akılsızca değil mi?" },
+      { "k": "ex", "en": "We laughed at our own daft mistake after walking ten minutes in the wrong direction.", "tr": "Yanlış yönde on dakika yürüdükten sonra kendi aptalca hatamıza güldük." }
+    ]
+  },
+  "B2-0497": {
+    "ex": "Damn, I left my reading glasses on the ferry seat again!",
+    "ext": "Kahretsin, okuma gözlüğümü yine vapur koltuğunda unuttum!",
+    "exs": [
+      { "k": "q", "en": "Why won't this damn stubborn jar lid budge even under hot tap water?", "tr": "Bu lanet olası inatçı kavanoz kapağı sıcak musluk suyunun altında bile neden kıpırdamıyor?" },
+      { "k": "warn", "l": "günlük konuşma dilinde hafif argo (resmi yazıda kullanma!)", "en": "He did a damn good job restoring that cracked walnut dining table.", "tr": "O çatlak ceviz yemek masasını onarmada fena hâlde iyi iş çıkardı.", "n": "ÜSLUP NOTU: 'damn' sinirlenme ünlemi veya 'damn good' gibi vurgu zarfı olarak günlük konuşmada çok sık geçer; ancak resmi toplantı ve akademik metinlerde kullanma." }
+    ]
+  },
+  "B2-0498": {
+    "ex": "Children blew gently on white dandelion heads and watched the tiny seeds drift away.",
+    "ext": "Çocuklar beyaz karahindiba başlarına usulca üfledi ve minik tohumların süzülerek uçuşunu izledi.",
+    "exs": [
+      { "k": "q", "en": "Did you know that young spring dandelion leaves are eaten in salads across the Aegean?", "tr": "Genç bahar karahindiba yapraklarının Ege boyunca salatalarda yendiğini biliyor muydun?" },
+      { "k": "ex", "en": "Bright yellow dandelions dotted the sunny hillside beside the stone wall.", "tr": "Parlak sarı karahindibalar taş duvarın yanındaki güneşli yamacı süslüyordu." }
+    ]
+  },
+  "B2-0499": {
+    "ex": "'Could you pass me the thyme, darling?' she called out from the kitchen.",
+    "ext": "Mutfaktan 'Bana kekiği uzatabilir misin canım?' diye seslendi.",
+    "exs": [
+      { "k": "q", "en": "How did that small acoustic trio suddenly become the darling of European indie festivals?", "tr": "O küçük akustik üçlü Avrupa bağımsız müzik festivallerinin gözdesi hâline nasıl aniden geldi?" },
+      { "k": "sense", "l": "sıfat: çok sevimli / pek hoş", "en": "They moved into a darling little stone house with bright blue wooden shutters.", "tr": "Parlak mavi ahşap panjurlu pek sevimli küçük bir taş eve taşındılar." }
+    ]
+  },
+  "B2-0500": {
+    "ex": "Add a dash of fresh lemon juice to the lentil soup right before bringing it to the table.",
+    "ext": "Sofraya getirmeden hemen önce mercimek çorbasına bir damla taze limon suyu ekle.",
+    "exs": [
+      { "k": "q", "en": "Did you have to dash across the terminal to catch the connecting flight to Frankfurt?", "tr": "Frankfurt aktarmalı uçağına yetişmek için terminal boyunca hızla koşmak zorunda kaldın mı?" },
+      { "k": "sense", "l": "noktalama: kısa/uzun çizgi (—) veya araç gösterge paneli", "en": "Use a dash instead of parentheses when you want a parenthetical comment to stand out.", "tr": "Ara açıklamanın öne çıkmasını istediğinde parantez yerine çizgi kullan." },
+      { "k": "sense", "l": "fiil: umutları suya düşürmek / yıkmak (dash sb's hopes)", "en": "Heavy freezing rain dashed our hopes of reaching the mountain summit before noon.", "tr": "Şiddetli dondurucu yağmur öğleden önce zirveye ulaşma umutlarımızı suya düşürdü." },
+      { "k": "sense", "l": "kısa mesafe depar / hızlı koşu (make a dash for)", "en": "When thunder boomed, everyone on the beach made a mad dash for the café awning.", "tr": "Gök gürleyince plajdaki herkes kafe tentelerine doğru deli gibi koştu." }
+    ]
+  },
+  "B2-0501": {
+    "ex": "Always encrypt sensitive medical data before backing it up to an external cloud server.",
+    "ext": "Hassas tıbbi verileri harici bir bulut sunucusuna yedeklemeden önce her zaman şifrele.",
+    "exs": [
+      { "k": "q", "en": "How much mobile data does streaming a one-hour podcast typically consume?", "tr": "Bir saatlik bir podcast yayınını dinlemek normalde ne kadar mobil veri harcar?" },
+      { "k": "warn", "l": "SAYILAMAZ/ÇOĞUL: 'the data is' (günlük) veya 'the data are' (akademik) — asla 'datas' değil!", "en": "The raw telemetry data was checked twice before the launch team signed off.", "tr": "Fırlatma ekibi onay vermeden önce ham telemetri verileri iki kez kontrol edildi.", "n": "GRAMER KURALI: 'data' asla '-s' almaz ('datas' YANLIŞ!) ve 'a data' denmez ('a piece of data'). Günlük İngilizcede tekil fiil ('data shows'), akademik bilim metinlerinde çoğul fiil ('data show') kullanılır." }
+    ]
+  },
+  "B2-0502": {
+    "ex": "Indexing the customer email column made database queries forty times faster overnight.",
+    "ext": "Müşteri e-posta sütununu dizinlemek veritabanı sorgularını bir gecede kırk kat hızlandırdı.",
+    "exs": [
+      { "k": "q", "en": "How frequently does the hospital mirror its patient database to an off-site backup?", "tr": "Hastane hasta veritabanını kurum dışı bir yedeğe ne sıklıkla kopyalıyor?" },
+      { "k": "ex", "en": "The university's open flora database catalogues more than nine thousand native Anatolian plants.", "tr": "Üniversitenin açık bitki örtüsü veritabanı dokuz binden fazla yerli Anadolu bitkisini listeliyor." }
+    ]
+  },
+  "B2-0503": {
+    "ex": "Some of the visual effects in that 1995 sci-fi movie look charmingly dated today.",
+    "ext": "O 1995 bilim kurgu filmindeki görsel efektlerin bazıları bugün sevimli biçimde eskimiş görünüyor.",
+    "exs": [
+      { "k": "q", "en": "Did the accountant file the invoice dated fourteenth of March inside the spring folder?", "tr": "Muhasebeci on dört mart tarihli faturayı bahar klasörüne dosyaladı mı?" },
+      { "k": "sense", "l": "... tarihli (dated + tarih)", "en": "We found a faded postcard dated August 1964 tucked inside my grandfather's dictionary.", "tr": "Dedemin sözlüğünün arasında Ağustos 1964 tarihli soluk bir kartpostal bulduk." }
+    ]
+  },
+  "B2-0504": {
+    "ex": "My parents get along wonderfully with their daughter-in-law and invite her over every Sunday.",
+    "ext": "Annemle babam gelinleriyle harika anlaşıyor ve onu her pazar yemeğe davet ediyor.",
+    "exs": [
+      { "k": "q", "en": "Did your uncle's daughter-in-law open a ceramic studio in Eskişehir last month?", "tr": "Amcanın gelini geçen ay Eskişehir'de bir seramik atölyesi mi açtı?" },
+      { "k": "warn", "l": "ÇOĞULU: daughters-in-law (asla 'daughter-in-laws' değil!)", "en": "Both of her daughters-in-law are paediatricians at the regional teaching hospital.", "tr": "Her iki gelini de bölge eğitim hastanesinde çocuk doktoru.", "n": "ÇOĞUL KURALI: 'brother-in-law' gibi burada da '-s' takısı ilk sözcüğe gelir: 'daughters-in-law'." }
+    ]
+  },
+  "B2-0505": {
+    "ex": "We set out just before dawn so we could watch sunrise from Mount Nemrut's terrace.",
+    "ext": "Gün doğumunu Nemrut Dağı'nın terasından izleyebilmek için tam şafaktan önce yola çıktık.",
+    "exs": [
+      { "k": "q", "en": "How did the dawn of affordable printing presses reshape European literacy?", "tr": "Uygun maliyetli matbaanın doğuşu Avrupa'da okuryazarlığı nasıl yeniden şekillendirdi?" },
+      { "k": "sense", "l": "mecazi: yeni bir çağın başlangıcı (the dawn of)", "en": "From dawn to dusk, swallows darted in and out of the old stone bridge.", "tr": "Şafaktan günbatımına kadar kırlangıçlar eski taş köprünün altından girip çıktı." }
+    ]
+  },
+  "B2-0506": {
+    "ex": "Desert temperatures soar during the daytime yet drop close to freezing after midnight.",
+    "ext": "Çöl sıcaklıkları gündüz vakti hızla yükselir ama gece yarısından sonra donma noktasına yaklaşır.",
+    "exs": [
+      { "k": "q", "en": "Do owls ever hunt in the daytime when winter snow makes food scarce?", "tr": "Kış karı yiyeceği kıtlaştırdığında baykuşlar hiç gündüz vakti avlanır mı?" },
+      { "k": "ex", "en": "Daytime ferries run every twenty minutes, whereas night boats leave hourly.", "tr": "Gündüz vapurları her yirmi dakikada bir kalkarken gece tekneleri saat başı hareket ediyor." }
+    ]
+  },
+  "B2-0507": {
+    "ex": "Although she holds no formal title, everyone treats her as the de facto team lead.",
+    "ext": "Resmî bir unvanı olmasa da herkes onu fiili ekip lideri olarak görüyor.",
+    "exs": [
+      { "k": "q", "en": "How did English become the de facto international language of civil aviation?", "tr": "İngilizce sivil havacılığın fiili uluslararası dili hâline nasıl geldi?" },
+      { "k": "warn", "l": "de facto (fiili/uygulamada) vs de jure (hukuken/resmen)", "en": "The port town served as the region's de facto commercial capital for over a century.", "tr": "Liman kasabası bir yüzyıldan fazla süre bölgenin fiili ticaret başkenti olarak işlev gördü.", "n": "LATİNCE TERİM: 'de facto' = 'resmî olarak ilan edilmese de fiilen/uygulamada geçerli'. Zıddı 'de jure' (kanunen/resmen)." }
+    ]
+  },
+  "B2-0508": {
+    "ex": "Ignoring early rust under the hull cost the shipping company dearly two winters later.",
+    "ext": "Gövde altındaki erken pası görmezden gelmek iki kış sonra denizcilik şirketine çok pahalıya mal oldu.",
+    "exs": [
+      { "k": "q", "en": "Would you dearly love a quiet month off to finish writing your travel memoir?", "tr": "Gezi anılarını bitirmek için sakin bir aylık izni candan istemez miydin?" },
+      { "k": "sense", "l": "çok / yürekten (love/miss dearly)", "en": "Even years after moving abroad, she still misses her childhood friends dearly.", "tr": "Yurt dışına taşındıktan yıllar sonra bile çocukluk arkadaşlarını hâlâ çok özlüyor." }
+    ]
+  },
+  "B2-0509": {
+    "ex": "The utility company will automatically debit forty euros from your account on the first of each month.",
+    "ext": "Elektrik-su şirketi her ayın birinde hesabınızdan kırk avroyu otomatik olarak düşecektir.",
+    "exs": [
+      { "k": "q", "en": "Did you recognise that unfamiliar twelve-euro debit on your March bank statement?", "tr": "Mart ayı banka ekstrendeki o tanıdık gelmeyen on iki avroluk borç kaydını tanıdın mı?" },
+      { "k": "sense", "l": "otomatik ödeme talimatı (direct debit)", "en": "Setting up a direct debit ensures you never accidentally pay your broadband bill late.", "tr": "Otomatik ödeme talimatı kurmak internet faturanı kazara geç ödememeni sağlar." }
+    ]
+  },
+  "B2-0510": {
+    "ex": "Unlike a credit card, a debit card withdraws money straight from your current bank balance.",
+    "ext": "Kredi kartının aksine banka kartı parayı doğrudan vadesiz banka bakiyenden çeker.",
+    "exs": [
+      { "k": "q", "en": "Does this tiny hilltop tea garden accept contactless debit cards or only cash?", "tr": "Bu küçük tepe çay bahçesi temassız banka kartı kabul ediyor mu yoksa sadece nakit mi?" },
+      { "k": "ex", "en": "Freeze your debit card immediately inside the banking app if you misplace your wallet.", "tr": "Cüzdanını kaybedersen banka kartını bankacılık uygulamasından derhâl dondur." }
+    ]
+  },
+  "B2-0511": {
+    "ex": "Battery energy density has more than doubled over the past decade.",
+    "ext": "Pil enerji yoğunluğu son on yılda iki kattan fazla arttı.",
+    "exs": [
+      { "k": "q", "en": "Which decade of cinema produced your favourite classic thrillers?", "tr": "En sevdiğin klasik gerilim filmlerini sinemanın hangi on yılı üretti?" },
+      { "k": "ex", "en": "For nearly three decades, the lighthouse keeper logged daily wind speeds by hand.", "tr": "Neredeyse otuz yıl boyunca deniz feneri bekçisi günlük rüzgâr hızlarını elle kaydetti." }
+    ]
+  },
+  "B2-0512": {
+    "ex": "Sugary snacks left on teeth overnight produce acids that gradually decay enamel.",
+    "ext": "Gece dişlerde kalan şekerli atıştırmalıklar mineyi zamanla çürüten asitler üretir.",
+    "exs": [
+      { "k": "q", "en": "How rapidly do fallen oak leaves decay on a damp forest floor?", "tr": "Düşmüş meşe yaprakları nemli orman tabanında ne kadar hızla çürür?" },
+      { "k": "sense", "l": "binaların / mahallelerin bakımsızlıktan eskimesi", "en": "Without regular roof repairs, historic timber mansions decay alarmingly fast.", "tr": "Düzenli çatı onarımı olmazsa tarihi ahşap konaklar ürkütücü hızda harap olur." }
+    ]
+  },
+  "B2-0513": {
+    "ex": "The smooth website design deceived dozens of shoppers into paying for nonexistent concert tickets.",
+    "ext": "Pürüzsüz web sitesi tasarımı onlarca alışverişçiyi var olmayan konser biletlerine ödeme yapmaya kandırdı.",
+    "exs": [
+      { "k": "q", "en": "How can a desert mirage deceive even experienced travellers into seeing water ahead?", "tr": "Bir çöl serabı deneyimli gezginleri bile ileride su varmış gibi nasıl yanıltabilir?" },
+      { "k": "sense", "l": "kendi kendini kandırmak (deceive oneself)", "en": "Don't deceive yourself into thinking last-minute cramming builds lasting fluency.", "tr": "Son dakika ezberinin kalıcı akıcılık sağladığını düşünerek kendini kandırma." }
+    ]
+  },
+  "B2-0514": {
+    "ex": "Finding a decent neighbourhood mechanic who explains repairs honestly is worth its weight in gold.",
+    "ext": "Onarımları dürüstçe açıklayan düzgün bir mahalle tamircisi bulmak altın değerindedir.",
+    "exs": [
+      { "k": "q", "en": "Is there anywhere near the train station that serves a decent cup of filter coffee?", "tr": "Tren istasyonunun yakınında düzgün bir fincan filtre kahve yapan bir yer var mı?" },
+      { "k": "ex", "en": "Every full-time apprentice deserves decent working hours and fair supervision.", "tr": "Her tam zamanlı çırak insanca çalışma saatlerini ve adil gözetimi hak eder." }
+    ]
+  },
+  "B2-0515": {
+    "ex": "Appearances can be deceptive: that quiet mountain stream turns into a roaring torrent after storms.",
+    "ext": "Görünüş aldatıcı olabilir; o sakin dağ deresi fırtınalardan sonra gürleyen bir sele dönüşür.",
+    "exs": [
+      { "k": "q", "en": "Did consumer watchdogs fine the retailer for deceptive 'half-price' window posters?", "tr": "Tüketici denetim kurumları yanıltıcı 'yarı fiyat' vitrin afişleri yüzünden perakendeciye ceza kesti mi?" },
+      { "k": "ex", "en": "Distances across clear mountain air are notoriously deceptive to first-time hikers.", "tr": "Berrak dağ havasında mesafeler ilk kez yürüyenler için meşhur biçimde yanıltıcıdır." }
+    ]
+  },
+  "B2-0516": {
+    "ex": "Her decisive action in shutting down the leaking pipeline prevented a major environmental spill.",
+    "ext": "Sızdıran boru hattını kapatmadaki kararlı hamlesi büyük bir çevre felaketini önledi.",
+    "exs": [
+      { "k": "q", "en": "What proved to be the decisive factor in choosing Izmir over Warsaw for the plant?", "tr": "Fabrika için Varşova yerine İzmir'in seçilmesinde belirleyici etken ne oldu?" },
+      { "k": "ex", "en": "A decisive third-quarter rally sealed the basketball team's spot in the semifinals.", "tr": "Üçüncü çeyrekteki kesin bir seri basketbol takımının yarı finaldeki yerini garantiledi." }
+    ]
+  },
+  "B2-0517": {
+    "ex": "Passengers stepped out onto the upper ferry deck to toss simit crumbs to the seagulls.",
+    "ext": "Yolcular martılara simit kırıntısı atmak için vapurun üst güvertesine çıktı.",
+    "exs": [
+      { "k": "q", "en": "Did someone bring a fresh deck of playing cards for the rainy cabin evening?", "tr": "Yağmurlu kulübe akşamı için yanında yeni bir iskambil destesi getiren oldu mu?" },
+      { "k": "sense", "l": "iskambil destesi (ABD: deck of cards / İng.: pack of cards)", "en": "Shuffle the deck thoroughly before dealing seven cards to each player.", "tr": "Her oyuncuya yedi kart dağıtmadan önce desteyi iyice kar." },
+      { "k": "sense", "l": "ahşap bahçe terası / sunum slayt seti (slide deck)", "en": "We built a raised timber deck overlooking the olive valley.", "tr": "Zeytin vadisine bakan yükseltilmiş ahşap bir teras inşa ettik." }
+    ]
+  },
+  "B2-0518": {
+    "ex": "Warmth and moisture accelerate the natural decomposition of garden compost.",
+    "ext": "Sıcaklık ve nem bahçe kompostunun doğal ayrışmasını hızlandırır.",
+    "exs": [
+      { "k": "q", "en": "Why does plastic resist natural decomposition for centuries in marine landfills?", "tr": "Plastik deniz ve çöplük ortamlarında doğal çürümeye yüzyıllarca neden direnir?" },
+      { "k": "ex", "en": "In software engineering, problem decomposition breaks a giant system into testable modules.", "tr": "Yazılım mühendisliğinde problem ayrıştırması dev bir sistemi test edilebilir modüllere böler." }
+    ]
+  },
+  "B2-0519": {
+    "ex": "We spent Saturday painting the living room and decorating the shelves with handmade pottery.",
+    "ext": "Cumartesiyi salonu boyayarak ve rafları el yapımı çömleklerle süsleyerek geçirdik.",
+    "exs": [
+      { "k": "q", "en": "How did the village square look after volunteers decorated it with paper lanterns?", "tr": "Gönüllüler kâğıt fenerlerle süsledikten sonra köy meydanı nasıl göründü?" },
+      { "k": "sense", "l": "resmî madalya / nişan takmak (decorated for bravery)", "en": "The rescue diver was decorated for bravery after saving four crew members in winter surf.", "tr": "Kurtarma dalgıcı kış dalgalarında dört mürettebatı kurtardıktan sonra cesaret nişanıyla ödüllendirildi." }
+    ]
+  },
+  "B2-0520": {
+    "ex": "Minimalist ceramic bowls need no extra decoration to look striking on a wooden table.",
+    "ext": "Minimalist seramik kâselerin ahşap bir masada etkileyici görünmek için ek süslemeye ihtiyacı yoktur.",
+    "exs": [
+      { "k": "q", "en": "Did you store all the New Year window decorations safely in the attic boxes?", "tr": "Tüm yılbaşı pencere süslerini çatı katındaki kutulara güvenle kaldırdın mı?" },
+      { "k": "ex", "en": "Interior decoration of the renovated cafe highlights natural travertine stone and warm oak.", "tr": "Yenilenen kafenin iç dekorasyonu doğal traverten taşı ve sıcak meşeyi öne çıkarıyor." }
+    ]
+  },
+  "B2-0521": {
+    "ex": "Those carved marble columns are purely decorative; hidden steel beams carry the roof load.",
+    "ext": "O oymalı mermer sütunlar tamamen dekoratif; çatının yükünü gizli çelik kirişler taşıyor.",
+    "exs": [
+      { "k": "q", "en": "Where did you buy those hand-painted decorative tiles around your kitchen backsplash?", "tr": "Mutfak tezgâh arkasındaki o el boyaması süsleme çinilerini nereden aldın?" },
+      { "k": "ex", "en": "The museum's decorative arts wing displays Ottoman glassware alongside silver inkwells.", "tr": "Müzenin süsleme sanatları kanadı gümüş hokkaların yanında Osmanlı cam eserlerini sergiliyor." }
+    ]
+  },
+  "B2-0522": {
+    "ex": "Reaching national-team level took ten years of quiet dedication and 5 a.m. swims.",
+    "ext": "Milli takım düzeyine ulaşmak on yıl süren sessiz bir adanmışlık ve sabah beş yüzmeleri gerektirdi.",
+    "exs": [
+      { "k": "q", "en": "Did you read the touching dedication to her high-school chemistry teacher on the book's first page?", "tr": "Kitabın ilk sayfasında lise kimya öğretmenine yazdığı dokunaklı ithafı okudun mu?" },
+      { "k": "sense", "l": "kitap/eser ithafı (a dedication to sb)", "en": "His sheer dedication to mentoring young apprentices inspired everyone in the shipyard.", "tr": "Genç çıraklara rehberlik etmeye olan katıksız özverisi tersanedeki herkese ilham verdi." }
+    ]
+  },
+  "B2-0523": {
+    "ex": "From the muddy footprints by the garden gate, we deduced that a hedgehog had visited overnight.",
+    "ext": "Bahçe kapısının yanındaki çamurlu ayak izlerinden gece bir kirpinin uğradığı sonucunu çıkardık.",
+    "exs": [
+      { "k": "q", "en": "Can you deduce the meaning of an unfamiliar B2 word simply from surrounding context clues?", "tr": "Aşina olmadığın bir B2 kelimesinin anlamını yalnızca çevresindeki bağlam ipuçlarından çıkarabilir misin?" },
+      { "k": "ex", "en": "Astronomers deduced the planet's orbit long before any telescope photographed it directly.", "tr": "Gök bilimciler herhangi bir teleskop onu doğrudan fotoğraflamadan çok önce gezegenin yörüngesini çıkarımla buldu." }
+    ]
+  },
+  "B2-0524": {
+    "ex": "After tax and pension deductions, your net monthly pay is deposited directly into your account.",
+    "ext": "Vergi ve emeklilik kesintilerinden sonra net aylık maaşınız doğrudan hesabınıza yatırılır.",
+    "exs": [
+      { "k": "q", "en": "How did Sherlock Holmes arrive at such an astonishing deduction from a single frayed cuff?", "tr": "Sherlock Holmes tek bir yıpranmış gömlek manşetinden böylesine şaşırtıcı bir çıkarıma nasıl vardı?" },
+      { "k": "sense", "l": "mantıksal çıkarım / tümdengelim (logical deduction)", "en": "By pure logical deduction, she ruled out every wiring fault except the main relay.", "tr": "Saf mantıksal çıkarımla ana röle dışındaki tüm kablolama arızalarını eledi." }
+    ]
+  },
+  "B2-0525": {
+    "ex": "Safety inspectors deemed the timber footbridge unsafe after spring floods eroded its foundations.",
+    "ext": "Bahar selleri temellerini aşındırınca güvenlik müfettişleri ahşap yaya köprüsünü güvensiz saydı.",
+    "exs": [
+      { "k": "q", "en": "Would the ethics board deem an undeclared gift from a vendor a conflict of interest?", "tr": "Etik kurulu bir tedarikçiden gelen bildirilmemiş hediyeyi çıkar çatışması sayar mı?" },
+      { "k": "warn", "l": "resmi kalıp: deem sth + sıfat / isim (be deemed necessary)", "en": "Passengers may be asked for extra identification whenever customs officers deem it necessary.", "tr": "Gümrük memurları gerekli gördüğünde yolculardan ek kimlik istenebilir.", "n": "ÜSLUP & YAPI: 'deem' (resmi 'consider/judge') sıklıkla edilgen yapıda ('be deemed safe/appropriate/necessary') kullanılır." }
+    ]
+  },
+  "B2-0526": {
+    "ex": "A red deer paused silently at the edge of the misty pine clearing before bounding away.",
+    "ext": "Bir kızıl geyik uzaklaşmadan önce sisli çam açıklığının kenarında sessizce durdu.",
+    "exs": [
+      { "k": "q", "en": "Did you spot any wild deer grazing near the highland lake at sunrise?", "tr": "Gün doğumunda yayla gölünün yakınında otlayan hiç yabani geyik gördün mü?" },
+      { "k": "warn", "l": "ÇOĞULU DA 'deer' (asla 'deers' değil!)", "en": "Slow down along this wooded bend because herds of deer often cross at dusk.", "tr": "Geyik sürüleri alacakaranlıkta sık sık geçtiği için bu ormanlık virajda yavaşla.", "n": "DÜZENSİZ ÇOĞUL: 'sheep' ve 'aircraft' gibi 'deer' de tekil ve çoğulda aynıdır: 'one deer', 'five deer' ('deers' YANLIŞTIR)." }
+    ]
+  },
+  "B2-0527": {
+    "ex": "Rising energy imports widened the country's annual trade deficit by four percent.",
+    "ext": "Artan enerji ithalatı ülkenin yıllık ticaret açığını yüzde dört genişletti.",
+    "exs": [
+      { "k": "q", "en": "How does a chronic sleep deficit affect a driver's braking reaction time?", "tr": "Kronik uyku açığı bir sürücünün fren tepki süresini nasıl etkiler?" },
+      { "k": "sense", "l": "eksiklik / noksan (sleep/attention/trust deficit)", "en": "The municipality cut its budget deficit by switching streetlights to low-energy LEDs.", "tr": "Belediye sokak lambalarını düşük enerjili LED'lere çevirerek bütçe açığını azalttı." }
+    ]
+  },
+  "B2-0528": {
+    "ex": "Rapid tropical deforestation threatens both regional rainfall patterns and countless rare species.",
+    "ext": "Hızlı tropikal ormansızlaşma hem bölgesel yağış düzenlerini hem de sayısız nadir türü tehdit ediyor.",
+    "exs": [
+      { "k": "q", "en": "How can satellite monitoring help conservationists spot illegal deforestation within days?", "tr": "Uydu takibi doğa korumacıların yasa dışı orman tahribatını günler içinde tespit etmesine nasıl yardımcı olabilir?" },
+      { "k": "ex", "en": "Sustainable timber certification ensures furniture makers do not contribute to deforestation.", "tr": "Sürdürülebilir kereste sertifikasyonu mobilya üreticilerinin ormansızlaşmaya katkı yapmamasını sağlar." }
+    ]
+  },
+  "B2-0529": {
+    "ex": "The tiny coastal cafe defied winter storms and stayed open every single morning.",
+    "ext": "Küçük sahil kafesi kış fırtınalarına meydan okudu ve tek bir sabah bile kapanmadı.",
+    "exs": [
+      { "k": "q", "en": "How did that century-old stone bridge defy both earthquakes and heavy floods without cracking?", "tr": "O yüz yıllık taş köprü hem depremlere hem şiddetli sellere çatlamadan nasıl meydan okudu?" },
+      { "k": "sense", "l": "akla/tarife sığmamak (defy belief/explanation/description)", "en": "The beauty of the aurora over the frozen fjord truly defied description.", "tr": "Donmuş fiyordun üzerindeki kuzey ışıklarının güzelliği gerçekten kelimelere sığmıyordu." }
+    ]
+  },
+  "B2-0530": {
+    "ex": "Historians warn how wartime propaganda deliberately seeks to dehumanize opposing civilians.",
+    "ext": "Tarihçiler savaş dönemi propagandasının karşı taraftaki sivilleri kasıtlı olarak nasıl insanlıktan çıkarmaya çalıştığını vurgular.",
+    "exs": [
+      { "k": "q", "en": "Can reducing workers solely to productivity numbers gradually dehumanise a workplace?", "tr": "Çalışanları yalnızca verimlilik rakamlarına indirgemek bir iş yerini zamanla insanlıktan uzaklaştırabilir mi?" },
+      { "k": "ex", "en": "Thoughtful journalism resists labels that dehumanize refugees and focuses on real personal stories.", "tr": "Özenli gazetecilik mültecileri insanlıktan çıkaran etiketlere direnir ve gerçek kişisel hikâyelere odaklanır." }
+    ]
+  },
+  "B2-0531": {
+    "ex": "Each participating university sent two student delegates to the Mediterranean climate forum.",
+    "ext": "Katılımcı her üniversite Akdeniz iklim forumuna iki öğrenci temsilcisi gönderdi.",
+    "exs": [
+      { "k": "q", "en": "How many international delegates registered for Tuesday's maritime safety summit?", "tr": "Salı günkü deniz güvenliği zirvesine kaç uluslararası delege kaydoldu?" },
+      { "k": "warn", "l": "TELAFFUZ: İSİM /ˈdelɪɡət/ (delege) vs FİİL /ˈdelɪɡeɪt/ (yetki devretmek)", "en": "Conference delegates received digital name badges and local transit passes upon arrival.", "tr": "Konferans delegeleri varışta dijital yaka kartları ve yerel ulaşım kartları aldı.", "n": "TELAFFUZ FARKI: İsim (delege/temsilci) son hecede zayıf '/-ɡət/', fiil (görev/yetki devretmek) ise uzun '/-ɡeɪt/' okunur." }
+    ]
+  },
+  "B2-0532": {
+    "ex": "The referee decided the collision was accidental rather than a deliberate foul.",
+    "ext": "Hakem çarpışmanın kasıtlı bir faul değil kazara olduğuna karar verdi.",
+    "exs": [
+      { "k": "q", "en": "Was that quiet pause in her speech a deliberate rhetorical choice?", "tr": "Konuşmasındaki o sessiz duraksama bilinçli bir hitabet tercihi miydi?" },
+      { "k": "sense", "l": "ağırbaşlı / ölçülü ve telaşsız (hareket, adım)", "en": "The watchmaker worked with slow, deliberate precision to seat the tiny ruby gear.", "tr": "Saat ustası minik yakut dişliyi oturtmak için yavaş ve temkinli bir hassasiyetle çalıştı." }
+    ]
+  },
+  "B2-0533": {
+    "ex": "We deliberately booked a morning train so we could watch the Anatolian steppes in daylight.",
+    "ext": "Anadolu bozkırlarını gün ışığında izleyebilmek için bilerek sabah trenine bilet aldık.",
+    "exs": [
+      { "k": "q", "en": "Do you think he deliberately left the technical specs vague to keep negotiations flexible?", "tr": "Müzakereleri esnek tutmak için teknik şartnameyi kasten muğlak bıraktığını mı düşünüyorsun?" },
+      { "k": "ex", "en": "She spoke slowly and deliberately so every listener at the back could follow easily.", "tr": "Arkadaki her dinleyici rahatça takip edebilsin diye yavaş ve tane tane konuştu." }
+    ]
+  },
+  "B2-0534": {
+    "ex": "Freshly stuffed zucchini blossoms are a prized summer delicacy along the Aegean coast.",
+    "ext": "Taze kabak çiçeği dolması Ege kıyısı boyunca çok kıymetli bir yaz lezzetidir.",
+    "exs": [
+      { "k": "q", "en": "What local delicacy should every visitor sample at least once in Gaziantep?", "tr": "Her ziyaretçinin Gaziantep'te en az bir kez tatması gereken yerel lezzet hangisidir?" },
+      { "k": "sense", "l": "incelik / diplomatik hassasiyet", "en": "Handling family inheritance disputes requires extraordinary tact and delicacy.", "tr": "Aile miras anlaşmazlıklarını yönetmek olağanüstü bir incelik ve hassasiyet gerektirir." }
+    ]
+  },
+  "B2-0535": {
+    "ex": "The restorer lifted the fragile sixteenth-century parchment delicately with bamboo tweezers.",
+    "ext": "Restoratör kırılgan on altıncı yüzyıl parşömenini bambu cımbızla özenle kaldırdı.",
+    "exs": [
+      { "k": "q", "en": "How do you phrase constructive feedback delicately without sounding evasive?", "tr": "Yapıcı geri bildirimi kaçamak durmadan nazikçe nasıl ifade edersin?" },
+      { "k": "ex", "en": "The pastry was delicately flavoured with cardamom and bitter orange zest.", "tr": "Hamur işi kakule ve turunç kabuğu rendesiyle incelikle tatlandırılmıştı." }
+    ]
+  },
+  "B2-0536": {
+    "ex": "Surgical nursing is physically and emotionally demanding, yet deeply rewarding.",
+    "ext": "Cerrahi hemşireliği fiziksel ve duygusal olarak çok zorlu, ancak bir o kadar da tatmin edicidir.",
+    "exs": [
+      { "k": "q", "en": "Which university semester turned out to be the most demanding of your whole degree?", "tr": "Tüm lisans eğitiminin en zahmetli dönemi hangisi çıktı?" },
+      { "k": "sense", "l": "talepkâr / memnun etmesi zor (kişi, müşteri)", "en": "Even our most demanding corporate client praised the punctual delivery.", "tr": "En talepkâr kurumsal müşterimiz bile dakiklikle yapılan teslimatı övdü." }
+    ]
+  },
+  "B2-0537": {
+    "ex": "Crews carefully demolished the earthquake-damaged warehouse to make room for a public park.",
+    "ext": "Ekipler halk parkına yer açmak için deprem hasarlı depoyu dikkatle yıktı.",
+    "exs": [
+      { "k": "q", "en": "Did the debater completely demolish her opponent's flawed budget figures in two minutes?", "tr": "Münazaracı rakibinin hatalı bütçe rakamlarını iki dakikada tamamen çürüttü mü?" },
+      { "k": "sense", "l": "bir argümanı yerle bir etmek / çürütmek", "en": "Controlled lab tests demolished the myth that cold air alone causes viral colds.", "tr": "Kontrollü laboratuvar testleri yalnızca soğuk havanın viral nezleye yol açtığı mitini çürüttü." }
+    ]
+  },
+  "B2-0538": {
+    "ex": "Heavy cotton denim softens naturally with every wash while remaining remarkably tough.",
+    "ext": "Kalın pamuklu kot kumaşı son derece dayanıklı kalırken her yıkamada doğal olarak yumuşar.",
+    "exs": [
+      { "k": "q", "en": "Do you wash dark indigo denim jackets inside out to keep the colour rich?", "tr": "Rengi canlı kalsın diye koyu çivit rengi denim ceketleri ters çevirip mi yıkıyorsun?" },
+      { "k": "ex", "en": "Turkey is one of Europe's leading producers of sustainably dyed organic denim.", "tr": "Türkiye, sürdürülebilir biçimde boyanan organik kot kumaşında Avrupa'nın önde gelen üreticilerindendir." }
+    ]
+  },
+  "B2-0539": {
+    "ex": "Dense morning fog over the Bosphorus briefly halted all northbound cargo vessels.",
+    "ext": "Boğaziçi üzerindeki yoğun sabah sisi kuzeye giden tüm yük gemilerini kısa süreliğine durdurdu.",
+    "exs": [
+      { "k": "q", "en": "Why is oak timber noticeably denser and heavier than pine of the exact same size?", "tr": "Meşe kerestesi tam aynı boyuttaki çamdan neden belirgin biçimde daha yoğun ve ağırdır?" },
+      { "k": "sense", "l": "yoğun bilgi yüklü / okuması ağır (metin)", "en": "Take breaks every twenty pages when reading a dense legal handbook.", "tr": "Yoğun bir hukuk el kitabını okurken her yirmi sayfada bir mola ver." }
+    ]
+  },
+  "B2-0540": {
+    "ex": "Densely populated coastal districts rely heavily on frequent underground rail links.",
+    "ext": "Yoğun nüfuslu kıyı ilçeleri sık seferli yer altı raylı sistem bağlantılarına büyük ölçüde dayanıyor.",
+    "exs": [
+      { "k": "q", "en": "Are those northern mountain slopes still densely forested with beech and fir trees?", "tr": "O kuzey dağ yamaçları hâlâ sık biçimde kayın ve köknar ağaçlarıyla kaplı mı?" },
+      { "k": "ex", "en": "The historical atlas is densely packed with hand-drawn coastal trade charts.", "tr": "Tarih atlası el çizimi kıyı ticaret haritalarıyla dopdolu." }
+    ]
+  },
+  "B2-0541": {
+    "ex": "Scheduling a dental check-up every six months catches minor cavities before they ache.",
+    "ext": "Altı ayda bir diş kontrolü ayarlamak küçük çürükleri ağrımadan önce yakalar.",
+    "exs": [
+      { "k": "q", "en": "Does your private health plan include routine dental cleaning and X-rays?", "tr": "Özel sağlık sigortan düzenli diş taşı temizliği ve röntgenleri kapsıyor mu?" },
+      { "k": "ex", "en": "Daily flossing removes dental plaque between molars far better than brushing alone.", "tr": "Günlük diş ipi kullanımı azı dişleri arasındaki diş plağını tek başına fırçalamaktan çok daha iyi temizler." }
+    ]
+  },
+  "B2-0542": {
+    "ex": "Even in freezing mountain passes, that old manual station wagon proved completely dependable.",
+    "ext": "Dondurucu dağ geçitlerinde bile o eski manuel istasyon vagonu tamamen güvenilir çıktı.",
+    "exs": [
+      { "k": "q", "en": "Who is the most dependable teammate you turn to when a launch deadline gets tight?", "tr": "Yayın tarihi sıkıştığında başvurduğun en güvenilir ekip arkadaşın kim?" },
+      { "k": "ex", "en": "Consistent wind speeds make the northern ridge a dependable site for small turbines.", "tr": "İstikrarlı rüzgâr hızları kuzey sırtını küçük türbinler için güvenilir bir nokta yapıyor." }
+    ]
+  },
+  "B2-0543": {
+    "ex": "While the chief surgeon attended the conference in Vienna, her deputy led the morning rounds.",
+    "ext": "Başcerrah Viyana'daki konferansa katılırken yardımcısı sabah vizitlerine liderlik etti.",
+    "exs": [
+      { "k": "q", "en": "Who was appointed deputy head of the electrical engineering department this term?", "tr": "Bu dönem elektrik mühendisliği bölüm başkan yardımcılığına kim atandı?" },
+      { "k": "sense", "l": "milletvekili (parlamento)", "en": "A local deputy raised the coastal rail delay during Tuesday's parliamentary session.", "tr": "Yerel bir milletvekili salı günkü meclis oturumunda sahil treni gecikmesini gündeme getirdi." }
+    ]
+  },
+  "B2-0544": {
+    "ex": "A winding stone staircase descends nearly eighty metres into the underground Cappadocian city.",
+    "ext": "Kıvrımlı bir taş merdiven yer altı Kapadokya şehrinin neredeyse seksen metre derinliğine iniyor.",
+    "exs": [
+      { "k": "q", "en": "Did the airliner begin to descend smoothly through the cloud deck thirty minutes before landing?", "tr": "Yolcu uçağı inişten otuz dakika önce bulut katmanından aşağı pürüzsüzce alçalmaya başladı mı?" },
+      { "k": "sense", "l": "soyundan gelmek (be descended from)", "en": "Modern domestic dogs are all descended from ancient Eurasian wolf populations.", "tr": "Modern evcil köpeklerin tamamı antik Avrasya kurt popülasyonlarının soyundan gelir." },
+      { "k": "sense", "l": "karanlığın/sessizliğin çökmesi (descend on/over)", "en": "A peaceful hush descended over the harbour once the last commuter ferry departed.", "tr": "Son yolcu vapuru kalkınca limanın üzerine huzurlu bir sessizlik çöktü." }
+    ]
+  },
+  "B2-0545": {
+    "ex": "Choosing vivid, descriptive verbs brings a travel essay alive far better than piling on adjectives.",
+    "ext": "Canlı ve betimleyici fiiller seçmek bir gezi yazısını sıfat yığmaktan çok daha iyi canlandırır.",
+    "exs": [
+      { "k": "q", "en": "Does the textbook start with descriptive statistics like mean and median before hypothesis testing?", "tr": "Ders kitabı hipotez testlerinden önce ortalama ve medyan gibi betimleyici istatistiklerle mi başlıyor?" },
+      { "k": "ex", "en": "Her descriptive notes from the field notebook helped illustrators draw the rare orchid accurately.", "tr": "Saha defterindeki ayrıntılı betimleyici notları çizerlerin nadir orkideyi doğru resmetmesine yardım etti." }
+    ]
+  },
+  "B2-0546": {
+    "ex": "Proximity to parks and quiet tram stops makes the district highly desirable for young families.",
+    "ext": "Parklara ve sakin tramvay duraklarına yakınlık, bölgeyi genç aileler için son derece cazip kılıyor.",
+    "exs": [
+      { "k": "q", "en": "Which non-technical skills are most desirable for graduate engineering applicants today?", "tr": "Bugün mühendislik mezunu adaylar için hangi teknik dışı beceriler en çok aranan özelliklerdir?" },
+      { "k": "ex", "en": "It is clearly desirable to test backup generators before the winter storm season begins.", "tr": "Kış fırtına mevsimi başlamadan yedek jeneratörleri test etmek açıkça arzu edilen bir önlemdir." }
+    ]
+  },
+  "B2-0547": {
+    "ex": "I edit heavy 3D mechanical models on my desktop workstation and review notes on my phone.",
+    "ext": "Ağır 3B mekanik modelleri masaüstü iş istasyonumda düzenliyor, notları telefonumdan gözden geçiriyorum.",
+    "exs": [
+      { "k": "q", "en": "Why are there forty unorganised screenshots scattered across your computer desktop?", "tr": "Bilgisayar masaüstüne dağılmış neden kırk tane düzensiz ekran görüntüsü var?" },
+      { "k": "ex", "en": "Modern desktop displays with anti-glare matte coatings noticeably reduce evening eye strain.", "tr": "Yansıma önleyici mat kaplamalı modern masaüstü ekranları akşam göz yorgunluğunu belirgin biçimde azaltır." }
+    ]
+  },
+  "B2-0548": {
+    "ex": "Walking through the wildfire-scarred valley left the rangers stunned by the sheer desolation.",
+    "ext": "Orman yangınının iz bıraktığı vadide yürümek korucuları mutlak yıkım karşısında donakalmış bıraktı.",
+    "exs": [
+      { "k": "q", "en": "How did the photographer capture both the beauty and eerie desolation of the salt flats?", "tr": "Fotoğrafçı tuz düzlüklerinin hem güzelliğini hem ürpertici ıssızlığını nasıl yakaladı?" },
+      { "k": "ex", "en": "Within five springs, natural pine seedlings began softening the volcanic slope's desolation.", "tr": "Beş bahar içinde doğal çam fideleri volkanik yamacın ıssızlığını yumuşatmaya başladı." }
+    ]
+  },
+  "B2-0549": {
+    "ex": "After hiking six hours in dry heat, we were desperately looking forward to cold spring water.",
+    "ext": "Kuru sıcakta altı saat yürüdükten sonra soğuk kaynak suyunu dört gözle bekliyorduk.",
+    "exs": [
+      { "k": "q", "en": "Why was he searching his coat pockets so desperately right outside the metro turnstile?", "tr": "Metro turnikesinin hemen dışında palto ceplerini neden o kadar telaşla ve çaresizce arıyordu?" },
+      { "k": "ex", "en": "The historic wooden ferry pier desperately needs fresh timber pilings before winter swells hit.", "tr": "Tarihi ahşap vapur iskelesinin kış dalgaları vurmadan önce acilen yeni ahşap kazıklara ihtiyacı var." }
+    ]
+  },
+  "B2-0550": {
+    "ex": "Out of sheer desperation after three failed prints, she stayed up until dawn redesigning the hinge.",
+    "ext": "Başarısız üç baskının ardından çaresizlikten menteşeyi yeniden tasarlamak için şafağa kadar uyanık kaldı.",
+    "exs": [
+      { "k": "q", "en": "Have you ever tried an unorthodox fix in desperation and been amazed when it worked?", "tr": "Çaresizlik içinde alışılmadık bir çözüm deneyip işe yarayınca hayrete düştüğün oldu mu?" },
+      { "k": "ex", "en": "The coach warned players not to throw away disciplined passes in late-game desperation.", "tr": "Antrenör oyuncuları maç sonu telaşıyla disiplinli pasları boşa harcamamaları konusunda uyardı." }
+    ]
+  },
+  "B2-0551": {
+    "ex": "He genuinely despises petty office gossip and walks away whenever rumours start.",
+    "ext": "Küçük ofis dedikodularından gerçekten nefret eder ve söylentiler başlar başlamaz oradan uzaklaşır.",
+    "exs": [
+      { "k": "q", "en": "Why did the meticulous craftsperson despise shortcuts that weakened a joint's lifespan?", "tr": "Titiz zanaatkâr bir birleşimin ömrünü kısaltan kestirme yollardan neden nefret ediyordu?" },
+      { "k": "warn", "l": "DURUM FİİLİ: 'I am despising' YANLIŞ -> 'I despise'", "en": "She despised dishonesty above everything else, even when an error was embarrassing.", "tr": "Bir hata utandırıcı olsa bile dürüst olmamayı her şeyden çok hor görürdü.", "n": "GRAMER KURALI: 'despise' (nefret etmek/hor görmek) durum fiilidir; '-ing' şimdiki zaman biçimiyle kullanılmaz." }
+    ]
+  },
+  "B2-0552": {
+    "ex": "Great mentors remind students that daily habits shape your destiny far more than luck.",
+    "ext": "İyi mentorlar öğrencilere kaderini şanstan çok günlük alışkanlıkların şekillendirdiğini hatırlatır.",
+    "exs": [
+      { "k": "q", "en": "Do you believe people create their own destiny or simply respond to unexpected chances?", "tr": "İnsanların kendi kaderini kendisinin yarattığına mı yoksa beklenmedik fırsatlara yanıt verdiğine mi inanıyorsun?" },
+      { "k": "ex", "en": "Taking control of her own destiny, she applied for the marine-robotics fellowship abroad.", "tr": "Kendi yazgısının kontrolünü eline alarak yurt dışındaki deniz robotiği bursuna başvurdu." }
+    ]
+  },
+  "B2-0553": {
+    "ex": "Detach the tear-off receipt along the dotted line and keep it for warranty service.",
+    "ext": "Noktalı çizgiden koparılabilir makbuzu ayır ve garanti servisi için sakla.",
+    "exs": [
+      { "k": "q", "en": "Can you easily detach the waterproof battery pack from this electric bike frame?", "tr": "Bu elektrikli bisiklet kadrosundan su geçirmez pil paketini kolayca sökebilir misin?" },
+      { "k": "warn", "l": "kalıp: detach A FROM B (ayırmak / sökmek)", "en": "It is hard to detach yourself emotionally when you have spent years designing a product.", "tr": "Bir ürünü tasarlamak için yıllarını verdiğinde kendini duygusal olarak ayırmak zordur.", "n": "EDAT KURALI: 'bir şeyi bir yerden sökmek/ayırmak' = 'detach A FROM B' ('attach TO' ile tam zıt edat!)." }
+    ]
+  },
+  "B2-0554": {
+    "ex": "A seasoned judge listens to emotional testimony with calm, objective detachment.",
+    "ext": "Deneyimli bir yargıç duygusal tanıklıkları sakin ve nesnel bir mesafeyle dinler.",
+    "exs": [
+      { "k": "q", "en": "What early symptoms warn eye doctors of a sudden retinal detachment?", "tr": "Göz doktorlarını ani bir retina ayrılması konusunda hangi erken belirtiler uyarır?" },
+      { "k": "sense", "l": "askerî müfreze / birlik", "en": "A small mountain rescue detachment reached the snowed-in shepherds before nightfall.", "tr": "Küçük bir dağ kurtarma müfrezesi hava kararmadan karda mahsur kalan çobanlara ulaştı." }
+    ]
+  },
+  "B2-0555": {
+    "ex": "Before signing, ask the builder for a detailed itemized estimate covering every tile and pipe.",
+    "ext": "İmzalamadan önce inşaatçıdan her fayansı ve boruyu kapsayan ayrıntılı, kalem kalem bir teklif iste.",
+    "exs": [
+      { "k": "q", "en": "Did the botanist keep detailed watercolour sketches of every wild iris she found?", "tr": "Botanikçi bulduğu her yabani süsenin ayrıntılı sulu boya eskizlerini tuttu mu?" },
+      { "k": "ex", "en": "Her detailed bug report let developers reproduce and patch the crash in ten minutes.", "tr": "Kapsamlı hata raporu geliştiricilerin çökmeyi on dakikada yeniden üretip düzeltmesini sağladı." }
+    ]
+  },
+  "B2-0556": {
+    "ex": "Trained sniffer dogs can detect trace scents beneath rubble with remarkable accuracy.",
+    "ext": "Eğitimli arama köpekleri enkaz altındaki eser miktardaki kokuları olağanüstü bir doğrulukla tespit edebilir.",
+    "exs": [
+      { "k": "q", "en": "Did you detect a faint hint of smoked paprika in the chef's tomato soup?", "tr": "Şefin domates çorbasında hafif bir isli kırmızı biber tadı sezdin mi?" },
+      { "k": "ex", "en": "Automated vibration sensors detect worn railway bearings long before human ears notice.", "tr": "Otomatik titreşim sensörleri aşınmış tren rulmanlarını insan kulağı fark etmeden çok önce saptar." }
+    ]
+  },
+  "B2-0557": {
+    "ex": "After failing her first driving test, she was determined to master parallel parking before retrying.",
+    "ext": "İlk direksiyon sınavından kaldıktan sonra tekrar denemeden önce paralel parkta ustalaşmaya kararlıydı.",
+    "exs": [
+      { "k": "q", "en": "Why was the small coastal town so determined to preserve its wooden boatbuilding heritage?", "tr": "Küçük sahil kasabası ahşap tekne yapımı mirasını korumaya neden bu kadar azimliydi?" },
+      { "k": "warn", "l": "kalıp: be determined TO + fiil (kararlı olmak)", "en": "We are determined to finish the entire B2 deck with zero shortcuts.", "tr": "Tüm B2 destesini hiçbir kestirmeye kaçmadan bitirmeye kararlıyız.", "n": "FİİL KALIBI: 'bir şey yapmaya kararlı olmak' = 'be determined TO + yalın fiil' (veya 'determined that...')." }
+    ]
+  },
+  "B2-0558": {
+    "ex": "Words like 'the', 'every', 'this', and 'whose' act as determiners introducing a noun phrase.",
+    "ext": "'The', 'every', 'this' ve 'whose' gibi sözcükler bir isim tamlamasını başlatan belirleyiciler olarak görev yapar.",
+    "exs": [
+      { "k": "q", "en": "Why do singular countable nouns in English almost always require a determiner before them?", "tr": "İngilizcede tekil sayılabilir isimler önlerinde neredeyse her zaman neden bir belirleyici gerektirir?" },
+      { "k": "ex", "en": "Forgetting a determiner like 'a' or 'my' before a singular noun is a classic Turkish-to-English slip.", "tr": "Tekil bir ismin önünde 'a' veya 'my' gibi bir belirleyiciyi unutmak klasik bir Türkçeden İngilizceye geçiş hatasıdır." }
+    ]
+  },
+  "B2-0559": {
+    "ex": "Affordable mobile banking transformed daily commerce across many developing economies.",
+    "ext": "Uygun maliyetli mobil bankacılık birçok gelişmekte olan ekonomide günlük ticareti dönüştürdü.",
+    "exs": [
+      { "k": "q", "en": "How is your university supporting developing nations with open-source water-filtration designs?", "tr": "Üniversiteniz gelişmekte olan ülkelere açık kaynaklı su arıtma tasarımlarıyla nasıl destek oluyor?" },
+      { "k": "ex", "en": "Forecasters kept a close eye on a developing low-pressure system south of Crete.", "tr": "Tahmin uzmanları Girit'in güneyinde gelişmekte olan alçak basınç sistemini yakından izledi." }
+    ]
+  },
+  "B2-0560": {
+    "ex": "The broad architectural sketch looked effortless, but as always the devil was in the detail.",
+    "ext": "Genel mimari eskiz zahmetsiz görünüyordu ama her zamanki gibi şeytan ayrıntıda gizliydi.",
+    "exs": [
+      { "k": "q", "en": "Mind if I play devil's advocate for a moment and test the weakest part of our proposal?", "tr": "Bir anlığına şeytanın avukatlığını yapıp teklifimizin en zayıf yanını test etmemde sakınca var mı?" },
+      { "k": "sense", "l": "deyim: şeytanın avukatlığı (play devil's advocate)", "en": "Playing devil's advocate during design reviews exposes hidden edge cases before launch.", "tr": "Tasarım incelemelerinde şeytanın avukatlığını yapmak yayından önce gizli uç durumları ortaya çıkarır." }
+    ]
+  },
+  "B2-0561": {
+    "ex": "She devotes two full hours every Saturday morning to mentoring high-school robotics teams.",
+    "ext": "Her cumartesi sabahı tam iki saatini lise robotik takımlarına rehberlik etmeye adıyor.",
+    "exs": [
+      { "k": "q", "en": "How much of your weekly commute do you devote to listening to English podcasts?", "tr": "Haftalık işe gidiş geliş sürenin ne kadarını İngilizce podcast dinlemeye ayırıyorsun?" },
+      { "k": "warn", "l": "GRAMER TUZAĞI: devote sth TO + V-ing (asla 'to + yalın fiil' değil!)", "en": "After retiring from surgery, he devoted his energy to writing clear health guides for parents.", "tr": "Cerrahlıktan emekli olduktan sonra enerjisini ebeveynler için anlaşılır sağlık rehberleri yazmaya adadı.", "n": "EN SIK B2 HATASI: 'devote ... TO' içindeki 'to' EDATTIR! Fiil gelirse mutlaka -ing alır: 'devote time to practising' (asla 'to practise' değil)." }
+    ]
+  },
+  "B2-0562": {
+    "ex": "Even at ninety, my grandfather remained a devoted fan of weekend classical radio concerts.",
+    "ext": "Doksan yaşında bile dedem hafta sonu klasik müzik radyo konserlerinin sadık bir tutkunuydu.",
+    "exs": [
+      { "k": "q", "en": "Did you notice the entire second floor is devoted to Anatolian maritime cartography?", "tr": "İkinci katın tamamının Anadolu deniz haritacılığına ayrıldığını fark ettin mi?" },
+      { "k": "warn", "l": "kalıp: be devoted TO + isim / V-ing", "en": "A devoted group of neighbourhood volunteers has cared for the street cats for twelve winters.", "tr": "Kendini adamış bir mahalle gönüllü grubu on iki kıştır sokak kedilerine bakıyor.", "n": "EDAT KURALI: 'birine/bir şeye bağlı, adanmış' = 'devoted TO' ('devoted to her family / to teaching')." }
+    ]
+  },
+  "B2-0563": {
+    "ex": "Drinking oral rehydration salts quickly replaces lost fluids during sudden traveller's diarrhea.",
+    "ext": "Ağızdan sıvı takviyesi tuzları ani seyahat ishalinde kaybedilen sıvıları hızla yerine koyar.",
+    "exs": [
+      { "k": "q", "en": "When should parents consult a doctor immediately if a toddler develops persistent diarrhoea?", "tr": "Küçük bir çocukta geçmeyen ishal gelişirse ebeveynler ne zaman derhâl doktora başvurmalıdır?" },
+      { "k": "ex", "en": "Always boil suspect mountain stream water to avoid stomach cramps and diarrhoea.", "tr": "Mide krampları ve ishalden kaçınmak için şüpheli dağ deresi suyunu her zaman kaynat." }
+    ]
+  },
+  "B2-0564": {
+    "ex": "An independent press and free courts prevent any single ruler from becoming an unchecked dictator.",
+    "ext": "Bağımsız basın ve özgür mahkemeler tek bir yöneticinin denetimsiz bir diktatöre dönüşmesini önler.",
+    "exs": [
+      { "k": "q", "en": "How did Roman historians originally define the temporary emergency title of dictator?", "tr": "Roma tarihçileri başlangıçta geçici acil durum unvanı olan diktatörü nasıl tanımlıyordu?" },
+      { "k": "ex", "en": "The satire poked fun at petty office managers who act like miniature dictators over stationery.", "tr": "Hiciv, kırtasiye malzemesi üzerinde küçük diktatörler gibi davranan dar görüşlü ofis yöneticileriyle dalga geçiyordu." }
+    ]
+  },
+  "B2-0565": {
+    "ex": "Every Monday morning, subscribers receive a five-minute email digest of global energy news.",
+    "ext": "Her pazartesi sabahı aboneler küresel enerji haberlerinden oluşan beş dakikalık bir e-posta özeti alıyor.",
+    "exs": [
+      { "k": "q", "en": "Do you read full industry white papers or start with the weekly engineering digest?", "tr": "Sektör teknik raporlarının tamamını mı okuyorsun yoksa haftalık mühendislik derlemesiyle mi başlıyorsun?" },
+      { "k": "warn", "l": "VURGU FARKI: İSİM /ˈdaɪdʒest/ (özet/derleme) vs FİİL /daɪˈdʒest/ (sindirmek)", "en": "The library keeps bound volumes of the monthly science digest going back to 1978.", "tr": "Kütüphane 1978'e kadar uzanan aylık bilim özet dergisinin ciltli sayılarını saklıyor.", "n": "TELAFFUZ FARKI: İsim ('DI-gest') = özet/derleme yayın; fiil ('di-GEST') = yiyeceği veya yoğun bilgiyi sindirmek." }
+    ]
+  },
+  "B2-0566": {
+    "ex": "She refused to dignify the baseless rumour with a public reply.",
+    "ext": "Dayanaksız söylentiyi halka açık bir yanıtla ciddiye alıp değer kazandırmayı reddetti.",
+    "exs": [
+      { "k": "q", "en": "Why would a serious journal dignify an unverified blog post by printing it as news?", "tr": "Ciddi bir dergi doğrulanmamış bir blog yazısını haber diye basarak ona neden saygınlık kazandırsın?" },
+      { "k": "ex", "en": "Honest craftsmanship can dignify even the simplest everyday wooden stool.", "tr": "Dürüst zanaatkârlık en basit gündelik ahşap tabureye bile değer katabilir." }
+    ]
+  },
+  "B2-0567": {
+    "ex": "Even after losing a gruelling five-set final, the champion congratulated his rival with quiet dignity.",
+    "ext": "Yorucu beş setlik finali kaybettikten sonra bile şampiyon rakibini sakin bir onurla tebrik etti.",
+    "exs": [
+      { "k": "q", "en": "How do elder-care homes ensure every resident lives with independence and personal dignity?", "tr": "Yaşlı bakım evleri her sakinin bağımsızlık ve kişisel saygınlıkla yaşamasını nasıl güvence altına alıyor?" },
+      { "k": "ex", "en": "She felt it was beneath her dignity to spread gossip about a former colleague.", "tr": "Eski bir iş arkadaşı hakkında dedikodu yaymayı kendi onuruna yakıştırmadı." }
+    ]
+  },
+  "B2-0568": {
+    "ex": "Graduates often face a tough dilemma between a higher salary abroad and staying close to family.",
+    "ext": "Mezunlar çoğu zaman yurt dışında yüksek maaş ile aileye yakın kalmak arasında zor bir ikilemle karşılaşır.",
+    "exs": [
+      { "k": "q", "en": "How did you resolve the dilemma of choosing between two equally exciting job offers?", "tr": "Eşit derecede heyecan verici iki iş teklifi arasında seçim yapma ikilemini nasıl çözdün?" },
+      { "k": "warn", "l": "kalıp: face a dilemma / be in a dilemma (iki zor seçenek arasında)", "en": "Urban planners face a constant dilemma over preserving historic narrow lanes while easing bus access.", "tr": "Şehir plancıları otobüs erişimini kolaylaştırırken tarihi dar sokakları koruma konusunda sürekli bir açmazla yüzleşiyor.", "n": "EŞDİZİM: 'ikilemle karşılaşmak' = 'face a dilemma'; 'ikilemde kalmak' = 'be in a dilemma'. Sıradan 'problem' yerine özellikle iki zor seçenek arası kararsızlıkta kullan." }
+    ]
+  },
+  "B2-0569": {
+    "ex": "Reading small print in dim hallway lighting quickly gives me a dull headache.",
+    "ext": "Loş koridor ışığında küçük puntolu yazı okumak bende çabucak hafif bir baş ağrısı yapıyor.",
+    "exs": [
+      { "k": "q", "en": "Do you only have a dim memory of the little coastal town where we spent summer 2004?", "tr": "2004 yazını geçirdiğimiz o küçük sahil kasabasına dair yalnızca bulanık bir anın mı var?" },
+      { "k": "sense", "l": "mecazi: zayıf / bulanık (anı, umut, bakış)", "en": "Neighbours took a dim view of construction trucks idling outside before seven a.m.", "tr": "Komşular sabah yediden önce dışarıda rölantide bekleyen inşaat kamyonlarına hiç iyi gözle bakmadı." }
+    ]
+  },
+  "B2-0570": {
+    "ex": "In the United States, a tiny silver dime is worth ten cents — twice a larger nickel.",
+    "ext": "Amerika Birleşik Devletleri'nde minik gümüş on sentlik (dime), kendisinden büyük beş sentliğin iki katı değerindedir.",
+    "exs": [
+      { "k": "q", "en": "Why do people say 'a dime a dozen' when describing overly common tourist souvenirs?", "tr": "İnsanlar aşırı sıradan turistik hediyelik eşyaları anlatırken neden 'a dime a dozen' (sıradan/bol) diyor?" },
+      { "k": "sense", "l": "deyim: bol ve sıradan (a dime a dozen) / anında durmak (stop on a dime)", "en": "Upgraded ceramic brakes let the heavy touring bike stop on a dime in wet weather.", "tr": "Yükseltilmiş seramik frenler ağır tur bisikletinin ıslak havada olduğu yerde zınk diye durmasını sağlıyor." }
+    ]
+  },
+  "B2-0571": {
+    "ex": "Double-check every external dimension of the dishwasher before ordering the kitchen cabinetry.",
+    "ext": "Mutfak dolaplarını sipariş etmeden önce bulaşık makinesinin her dış ölçüsünü iki kez kontrol et.",
+    "exs": [
+      { "k": "q", "en": "How did adding live acoustic cello bring a whole new emotional dimension to the film?", "tr": "Canlı akustik çello eklemek filme nasıl yepyeni bir duygusal boyut kattı?" },
+      { "k": "sense", "l": "mecazi: yön / boyut / kapsam", "en": "Remote teamwork adds a cross-cultural dimension to everyday engineering communication.", "tr": "Uzaktan ekip çalışması günlük mühendislik iletişimine kültürlerarası bir boyut kazandırır." }
+    ]
+  },
+  "B2-0572": {
+    "ex": "Dip warm crusty sourdough straight into fresh Aegean olive oil mixed with wild oregano.",
+    "ext": "Sıcak çıtır ekşi mayalı ekmeği doğrudan yabani kekikli taze Ege zeytinyağına bandır.",
+    "exs": [
+      { "k": "q", "en": "Did daytime temperatures dip below zero anywhere along the plateau overnight?", "tr": "Gece boyunca yaylanın herhangi bir yerinde sıcaklıklar sıfırın altına hafifçe düştü mü?" },
+      { "k": "sense", "l": "hafifçe düşmek / azalmak (sıcaklık, satış, güneş)", "en": "Visitor numbers usually dip in November before picking up again for winter skiing.", "tr": "Ziyaretçi sayıları kış kayağı için yeniden yükselmeden önce genellikle kasımda hafifçe düşer." },
+      { "k": "sense", "l": "birikime el atmak (dip into savings)", "en": "We had to dip into our emergency savings to replace the broken boiler.", "tr": "Bozulan kombiyi değiştirmek için acil durum birikimimizden harcamak zorunda kaldık." }
+    ]
+  },
+  "B2-0573": {
+    "ex": "Routine childhood vaccination has nearly eliminated diphtheria across most European countries.",
+    "ext": "Düzenli çocukluk aşısı çoğu Avrupa ülkesinde difteriyi neredeyse tamamen ortadan kaldırdı.",
+    "exs": [
+      { "k": "q", "en": "When are adults recommended to get a booster shot covering tetanus and diphtheria?", "tr": "Yetişkinlere tetanos ve difteriyi kapsayan hatırlatma dozunu ne zaman yaptırmaları öneriliyor?" },
+      { "k": "ex", "en": "Nineteenth-century medical logs show how feared diphtheria outbreaks once were in crowded cities.", "tr": "On dokuzuncu yüzyıl tıp kayıtları kalabalık şehirlerde difteri salgınlarından bir zamanlar ne kadar korkulduğunu gösteriyor." }
+    ]
+  },
+  "B2-0574": {
+    "ex": "She framed her mechanical engineering diploma beside a photograph from graduation day.",
+    "ext": "Makine mühendisliği diplomasını mezuniyet gününden bir fotoğrafın yanına çerçeveletip astı.",
+    "exs": [
+      { "k": "q", "en": "Did your postgraduate diploma in acoustic design require a final studio thesis?", "tr": "Akustik tasarım yüksek lisans sertifika programın son bir stüdyo tezi gerektirdi mi?" },
+      { "k": "warn", "l": "diploma (sertifika/lise veya yüksek okul diploması) vs degree (üniversite lisans/yüksek lisans derecesi)", "en": "He earned a two-year culinary diploma in Lyon before opening his neighbourhood bakery.", "tr": "Mahalle fırınını açmadan önce Lyon'da iki yıllık aşçılık diploması aldı.", "n": "EĞİTİM TERİMİ FARKI: İngiltere'de üniversite 4 yıllık lisans mezunu için 'degree' ('a degree in engineering') kullanılır; 'diploma' daha çok mesleki/ön lisans/sertifika programları içindir (ABD'de lise diploması da 'high school diploma')." }
+    ]
+  },
+  "B2-0575": {
+    "ex": "A seasoned diplomat knows how to disagree firmly while keeping every channel of dialogue open.",
+    "ext": "Deneyimli bir diplomat tüm diyalog kanallarını açık tutarken kararlı biçimde karşı çıkmayı bilir.",
+    "exs": [
+      { "k": "q", "en": "How many languages does a career diplomat usually master over two decades abroad?", "tr": "Kariyer diplomatı yurt dışında geçen yirmi yılda genellikle kaç dilde ustalaşır?" },
+      { "k": "ex", "en": "Our aunt is such a natural diplomat that she calms every heated family dinner debate effortlessly.", "tr": "Teyzem öylesine doğuştan bir diplomat ki hararetlenen her aile yemeği tartışmasını zahmetsizce yatıştırır." }
+    ]
+  },
+  "B2-0576": {
+    "ex": "Biologists are investigating the sudden disappearance of migratory storks from the wetland.",
+    "ext": "Biyologlar göçmen leyleklerin sulak alandan ani ortadan kayboluşunu araştırıyor.",
+    "exs": [
+      { "k": "q", "en": "What caused the gradual disappearance of small neighbourhood cobblers over the last twenty years?", "tr": "Son yirmi yılda küçük mahalle ayakkabı tamircilerinin yavaş yavaş yok olmasına ne yol açtı?" },
+      { "k": "ex", "en": "Detectives traced the mystery of the vanished ledger back to its unexplained disappearance in 1989.", "tr": "Dedektifler kayıp defterin gizemini 1989'daki açıklanamayan ortadan kayboluşuna kadar izledi." }
+    ]
+  },
+  "B2-0577": {
+    "ex": "Several residents voiced strong disapproval of the plan to fell the century-old chestnut trees.",
+    "ext": "Birçok mahalle sakini asırlık kestane ağaçlarını kesme planına karşı güçlü hoşnutsuzluğunu dile getirdi.",
+    "exs": [
+      { "k": "q", "en": "Did the head coach shake his head in clear disapproval after the unnecessary yellow card?", "tr": "Başantrenör gereksiz sarı karttan sonra açık bir onaylamama ifadesiyle başını mı salladı?" },
+      { "k": "ex", "en": "Despite her parents' initial disapproval, she turned her woodworking hobby into a thriving studio.", "tr": "Anne babasının başlangıçtaki onaylamamasına rağmen ahşap işçiliği hobisini başarılı bir atölyeye dönüştürdü." }
+    ]
+  },
+  "B2-0578": {
+    "ex": "Even friends who usually back his risks strongly disapproved of driving through the blizzard.",
+    "ext": "Genelde riskli kararlarını destekleyen arkadaşları bile tipide araba sürmesini şiddetle kınadı.",
+    "exs": [
+      { "k": "q", "en": "Why did the conservation board disapprove of installing bright neon signs on historic façades?", "tr": "Koruma kurulu tarihi cephelere parlak neon tabelalar takılmasını neden onaylamadı?" },
+      { "k": "warn", "l": "kalıp: disapprove OF + isim / V-ing (asla 'OF'suz nesne değil!)", "en": "My grandmother firmly disapproves of checking phones during family meals.", "tr": "Büyükannem aile yemeklerinde telefona bakılmasını kesinlikle tasvip etmiyor.", "n": "EDAT KURALI: 'disapprove' (ve olumlusu 'approve') daima 'OF' edatıyla kullanılır: 'disapprove OF smoking / OF the plan'." }
+    ]
+  },
+  "B2-0579": {
+    "ex": "Read the hospital discharge notes carefully so you take each antibiotic tablet at the right hour.",
+    "ext": "Her antibiyotik tabletini doğru saatte almak için hastane taburcu notlarını dikkatle oku.",
+    "exs": [
+      { "k": "q", "en": "Do strict environmental laws prohibit factories from any untreated chemical discharge into bays?", "tr": "Sıkı çevre yasaları fabrikaların koylara arıtılmamış kimyasal deşarj yapmasını yasaklıyor mu?" },
+      { "k": "sense", "l": "atık boşaltma / elektrik deşarjı / askerî terhis", "en": "Static electrical discharge can permanently ruin an exposed microprocessor in a split second.", "tr": "Statik elektrik boşalması açıkta duran bir mikroişlemciyi saniyenin kesrinde kalıcı olarak bozabilir." }
+    ]
+  },
+  "B2-0580": {
+    "ex": "The master calligrapher trained dozens of patient disciples across four decades in Istanbul.",
+    "ext": "Usta hattat İstanbul'da kırk yıl boyunca onlarca sabırlı öğrenci ve takipçi yetiştirdi.",
+    "exs": [
+      { "k": "q", "en": "Which architectural disciples carried Mimar Sinan's dome-building methods into the next century?", "tr": "Mimar Sinan'ın kubbe inşa yöntemlerini sonraki yüzyıla hangi mimar takipçileri taşıdı?" },
+      { "k": "ex", "en": "Early disciples of the philosopher carefully copied his spoken lectures onto scrolls.", "tr": "Filozofun ilk öğrencileri sözlü derslerini özenle parşömenlere kopyaladı." }
+    ]
+  },
+  "B2-0581": {
+    "ex": "Learning a foreign language steadily relies far more on quiet daily discipline than sudden bursts of motivation.",
+    "ext": "Yabancı dili istikrarlı öğrenmek ani motivasyon patlamalarından çok sessiz günlük disipline dayanır.",
+    "exs": [
+      { "k": "q", "en": "Which academic discipline bridges mechanical engineering and human anatomy?", "tr": "Hangi bilim dalı makine mühendisliği ile insan anatomisi arasında köprü kurar?" },
+      { "k": "sense", "l": "bilim dalı / akademik disiplin / spor branşı", "en": "Modern robotics draws simultaneously on computer science, optics, and several engineering disciplines.", "tr": "Modern robotik aynı anda bilgisayar bilimi, optik ve çeşitli mühendislik disiplinlerinden beslenir." }
+    ]
+  },
+  "B2-0582": {
+    "ex": "Always disconnect the washing machine from the wall socket before inspecting the drain pump.",
+    "ext": "Tahliye pompasını incelemeden önce çamaşır makinesinin fişini her zaman prizden çek.",
+    "exs": [
+      { "k": "q", "en": "Do you intentionally disconnect from work emails during weekend camping trips?", "tr": "Hafta sonu kamp gezilerinde iş e-postalarından bilinçli olarak bağlantını kesiyor musun?" },
+      { "k": "ex", "en": "A fallen pine branch accidentally disconnected power to twelve hillside cottages.", "tr": "Düşen bir çam dalı yamaçtaki on iki kır evinin elektriğini kazara kesti." }
+    ]
+  },
+  "B2-0583": {
+    "ex": "Independent lab replications quickly discredited the company's exaggerated battery-life claims.",
+    "ext": "Bağımsız laboratuvar tekrarları şirketin abartılı pil ömrü iddialarını hızla itibarsızlaştırdı.",
+    "exs": [
+      { "k": "q", "en": "How did a single forged fossil nearly discredit an entire decade of museum research?", "tr": "Tek bir sahte fosil neredeyse on yıllık müze araştırmasının güvenilirliğini nasıl sarstı?" },
+      { "k": "ex", "en": "Once discredited in peer review, the flawed study was formally withdrawn by the journal.", "tr": "Hakem değerlendirmesinde geçerliliği çürütülünce hatalı çalışma dergi tarafından resmen geri çekildi." }
+    ]
+  },
+  "B2-0584": {
+    "ex": "Fair hiring laws strictly forbid employers from discriminating against applicants on the basis of age.",
+    "ext": "Adil işe alım yasaları işverenlerin adaylara yaş temelinde ayrımcılık yapmasını kesinlikle yasaklar.",
+    "exs": [
+      { "k": "q", "en": "Can a trained olive-oil taster genuinely discriminate between three different harvest weeks?", "tr": "Eğitimli bir zeytinyağı tadımcısı üç farklı hasat haftasını gerçekten ayırt edebilir mi?" },
+      { "k": "warn", "l": "EDAT FARKI: discriminate AGAINST (ayrımcılık yapmak) vs discriminate BETWEEN (ayırt etmek)", "en": "High-resolution medical scanners help radiologists discriminate between harmless cysts and tumours.", "tr": "Yüksek çözünürlüklü tıbbi tarayıcılar radyologların zararsız kistlerle tümörleri ayırt etmesine yardım eder.", "n": "İKİ FARKLI ANLAM & EDAT: 'discriminate AGAINST sb' = birine haksız ayrımcılık yapmak; 'discriminate BETWEEN A and B' = ince farkı ayırt etmek (olumlu/nötr)." }
+    ]
+  },
+  "B2-0585": {
+    "ex": "Leaving plastic picnic rubbish beside a crystal mountain spring is an absolute disgrace.",
+    "ext": "Berrak bir dağ pınarının kenarında plastik piknik çöpü bırakmak tam bir rezalettir.",
+    "exs": [
+      { "k": "q", "en": "Why did the minister resign in disgrace after the hidden contract came to light?", "tr": "Gizli sözleşme ortaya çıktıktan sonra bakan neden yüz kızartıcı biçimde istifa etti?" },
+      { "k": "ex", "en": "There is no disgrace in failing a tough exam once if you learn from your mistakes.", "tr": "Hatalarından ders çıkarıyorsan zor bir sınavdan bir kez kalmakta utanılacak hiçbir şey yoktur." }
+    ]
+  },
+  "B2-0586": {
+    "ex": "In the play, the clever merchant enters the palace in disguise as a travelling spice seller.",
+    "ext": "Oyunda zeki tüccar saraya gezgin bir baharat satıcısı kılığında giriyor.",
+    "exs": [
+      { "k": "q", "en": "Did missing that stressful job turn out to be a blessing in disguise after all?", "tr": "O stresli işi kaçırmak meğer kılık değiştirmiş bir şans (hayra vesile) mıymış?" },
+      { "k": "sense", "l": "deyim: hayra vesile / gizli nimet (a blessing in disguise)", "en": "Getting rained out of our hike was a blessing in disguise because we discovered a lovely village bakery.", "tr": "Yağmur yüzünden yürüyüşümüzün iptal olması hayra vesile oldu çünkü harika bir köy fırını keşfettik." },
+      { "k": "sense", "l": "fiil: gizlemek / belli etmemek (disguise one's voice/feelings)", "en": "He barely tried to disguise his delight when the acceptance email popped up.", "tr": "Kabul e-postası ekrana düştüğünde sevincini neredeyse hiç gizlemeye çalışmadı." }
+    ]
+  },
+  "B2-0587": {
+    "ex": "Even minor dishonesty on an academic reference check can end a candidate's application instantly.",
+    "ext": "Akademik referans kontrolünde küçücük bir sahtekârlık bile bir adayın başvurusunu anında sonlandırabilir.",
+    "exs": [
+      { "k": "q", "en": "How do university plagiarism detectors curb academic dishonesty in thesis drafts?", "tr": "Üniversite intihal tarayıcıları tez taslaklarında akademik dürüstlük ihlalini nasıl engelliyor?" },
+      { "k": "ex", "en": "Long-term customer loyalty never survives dishonesty about hidden subscription fees.", "tr": "Gizli abonelik ücretleri konusunda dürüst olmamak uzun vadeli müşteri sadakatini bitirir." }
+    ]
+  },
+  "B2-0588": {
+    "ex": "Seeing how slowly paperwork moved initially disillusioned the idealistic young planner.",
+    "ext": "Evrak işlerinin ne kadar yavaş ilerlediğini görmek başlangıçta idealist genç plancıyı hayal kırıklığına uğrattı.",
+    "exs": [
+      { "k": "q", "en": "What eventually disillusioned so many fans about the once-beloved video game studio?", "tr": "Bir zamanlar çok sevilen oyun stüdyosu hakkında bu kadar çok hayranın gözünü sonunda ne açtı?" },
+      { "k": "ex", "en": "Broken promises quickly disillusion voters who expected transparent municipal spending.", "tr": "Tutulmayan vaatler şeffaf belediye harcaması bekleyen seçmenleri hızla hayal kırıklığına sürükler." }
+    ]
+  },
+  "B2-0589": {
+    "ex": "Don't dismiss a junior engineer's suggestion before testing it against real field data.",
+    "ext": "Genç bir mühendisin önerisini gerçek saha verileriyle test etmeden elinin tersiyle reddetme.",
+    "exs": [
+      { "k": "q", "en": "Did the judge immediately dismiss the case due to lack of admissible evidence?", "tr": "Yargıç geçerli kanıt yetersizliğinden davayı derhâl reddetti mi?" },
+      { "k": "sense", "l": "işten çıkarmak (resmi: be dismissed from a job)", "en": "Two staff members were dismissed for sharing confidential client records externally.", "tr": "İki çalışan gizli müşteri kayıtlarını kurum dışıyla paylaştığı için işten çıkarıldı." },
+      { "k": "sense", "l": "sınıfı / toplantıyı dağıtmak", "en": "The professor dismissed the class ten minutes early because of the sudden snowfall.", "tr": "Profesör ani kar yağışı nedeniyle sınıfı on dakika erken dağıttı." }
+    ]
+  },
+  "B2-0590": {
+    "ex": "Sleep specialists treat circadian rhythm disorders with structured morning light exposure.",
+    "ext": "Uyku uzmanları sirkadiyen ritim bozukluklarını planlı sabah ışığı maruziyetiyle tedavi ediyor.",
+    "exs": [
+      { "k": "q", "en": "Why was the entire attic in such chaotic disorder when we opened the door?", "tr": "Kapıyı açtığımızda tüm çatı katı neden o kadar karmakarışık bir düzensizlik içindeydi?" },
+      { "k": "sense", "l": "düzensizlik / toplumsal kargaşa (public disorder)", "en": "Calm crowd stewards prevented any public disorder outside the packed stadium gates.", "tr": "Sakin saha görevlileri tıklım tıklım stadyum kapılarının dışında herhangi bir kargaşa çıkmasını önledi." }
+    ]
+  },
+  "B2-0591": {
+    "ex": "Security escorted two disorderly spectators out of the concert hall during intermission.",
+    "ext": "Güvenlik görevlileri ara sırasında taşkınlık yapan iki izleyiciyi konser salonundan dışarı çıkardı.",
+    "exs": [
+      { "k": "q", "en": "How did you locate the warranty slip inside that disorderly stack of drawers?", "tr": "O karmakarışık çekmece yığınının içinde garanti fişini nasıl buldun?" },
+      { "k": "ex", "en": "Police issued fines for disorderly behaviour near the late-night ferry terminal.", "tr": "Polis gece yarısı vapur iskelesi yakınında taşkın davranışlar nedeniyle para cezası kesti." }
+    ]
+  },
+  "B2-0592": {
+    "ex": "Even a brilliant researcher loses hours every week if lab folders are hopelessly disorganized.",
+    "ext": "Laboratuvar klasörleri umutsuzca dağınıksa parlak bir araştırmacı bile her hafta saatler kaybeder.",
+    "exs": [
+      { "k": "q", "en": "Why did the registration desk feel so disorganised during the opening hour of the summit?", "tr": "Zirvenin açılış saatinde kayıt masası neden bu kadar plansız ve dağınık göründü?" },
+      { "k": "ex", "en": "A five-minute Friday desk tidy prevents my workspace from turning disorganized.", "tr": "Cuma günleri beş dakikalık masa toparlama çalışma alanımın dağılmasını önlüyor." }
+    ]
+  },
+  "B2-0593": {
+    "ex": "Cutting dispensable meetings freed six uninterrupted coding hours every Wednesday.",
+    "ext": "Vazgeçilebilir toplantıları azaltmak her çarşamba kesintisiz altı kodlama saati kazandırdı.",
+    "exs": [
+      { "k": "q", "en": "Which items on your backpacking checklist turned out to be completely dispensable?", "tr": "Sırt çantalı gezi listendeki hangi eşyalar tamamen gereksiz çıktı?" },
+      { "k": "ex", "en": "Good managers never make loyal employees feel easily dispensable.", "tr": "İyi yöneticiler sadık çalışanlara asla kolayca gözden çıkarılabilir olduklarını hissettirmez." }
+    ]
+  },
+  "B2-0594": {
+    "ex": "Spring floods displaced nearly four hundred riverside households for over a week.",
+    "ext": "Bahar selleri neredeyse dört yüz nehir kenarı hanesini bir haftadan fazla süreyle yerinden etti.",
+    "exs": [
+      { "k": "q", "en": "Will silent electric scooters eventually displace noisy petrol mopeds on narrow island streets?", "tr": "Sessiz elektrikli scooterlar dar ada sokaklarında zamanla gürültülü benzinli mopedlerin yerini alacak mı?" },
+      { "k": "sense", "l": "fizik: suyun/hacmin yerini almak", "en": "Archimedes realised that a submerged crown displaces a volume of water equal to its own.", "tr": "Arşimet suya batırılan bir tacın kendi hacmine eşit miktarda suyun yerini değiştirdiğini fark etti." }
+    ]
+  },
+  "B2-0595": {
+    "ex": "Commuters made their displeasure unmistakably clear when bus intervals were stretched to thirty minutes.",
+    "ext": "Otobüs sefer aralıkları otuz dakikaya çıkarıldığında yolcular hoşnutsuzluklarını tereddütsüz biçimde belli etti.",
+    "exs": [
+      { "k": "q", "en": "Did the orchestra conductor frown in mild displeasure when a phone chimed mid-adagio?", "tr": "Adagio ortasında bir telefon çalınca orkestra şefi hafif bir hoşnutsuzlukla kaşlarını mı çattı?" },
+      { "k": "ex", "en": "She expressed her displeasure politely in writing rather than snapping in the meeting.", "tr": "Toplantıda parlamak yerine memnuniyetsizliğini yazılı olarak kibarca ifade etti." }
+    ]
+  },
+  "B2-0596": {
+    "ex": "Safe disposal of old lithium laptop batteries requires dropping them at designated e-waste bins.",
+    "ext": "Eski lityum dizüstü bilgisayar pillerinin güvenli imhası, onları belirlenmiş e-atık kutularına bırakmayı gerektirir.",
+    "exs": [
+      { "k": "q", "en": "Which acoustic measurement tools do we have at our disposal for tomorrow's auditorium test?", "tr": "Yarınki salon testi için elimizin altında hangi akustik ölçüm cihazları var?" },
+      { "k": "sense", "l": "ALTIN KALIP: emrinde / kullanımında (at someone's disposal)", "en": "Please call the front desk any time; our concierge team is completely at your disposal.", "tr": "Lütfen istediğiniz zaman resepsiyonu arayın; danışma ekibimiz tamamen hizmetinizdedir." }
+    ]
+  },
+  "B2-0597": {
+    "ex": "Her sunny, unflappable disposition made her everyone's favourite teammate during stressful deadlines.",
+    "ext": "Neşeli ve soğukkanlı mizacı onu stresli teslim tarihlerinde herkesin en sevdiği ekip arkadaşı yaptı.",
+    "exs": [
+      { "k": "q", "en": "Did our rescue dog's gentle disposition surprise visitors who expected a noisy guard dog?", "tr": "Barınaktan sahiplendiğimiz köpeğin uysal huyu gürültülü bir bekçi köpeği bekleyen ziyaretçileri şaşırttı mı?" },
+      { "k": "ex", "en": "He has a natural disposition to look for practical compromises instead of escalating rows.", "tr": "Kavgaları büyütmek yerine pratik uzlaşmalar arama yönünde doğal bir eğilimi var." }
+    ]
+  },
+  "B2-0598": {
+    "ex": "An independent mediator helped the landlord and shopkeeper settle their rent dispute out of court.",
+    "ext": "Bağımsız bir arabulucu ev sahibi ile esnafın kira anlaşmazlığını mahkemeye gitmeden çözmesine yardımcı oldu.",
+    "exs": [
+      { "k": "q", "en": "Are the exact historical dates of that fortress still in dispute among archaeologists?", "tr": "O kalenin kesin tarihi dönemleri arkeologlar arasında hâlâ tartışmalı mı?" },
+      { "k": "warn", "l": "kalıp: beyond dispute (tartışmasız) / settle a dispute OVER sth", "en": "Her mastery of structural mechanics is completely beyond dispute.", "tr": "Yapı mekaniğindeki ustalığı kesinlikle tartışma götürmez.", "n": "EŞDİZİM: 'anlaşmazlığı çözmek' = 'settle/resolve a dispute OVER sth'; 'tartışmasız' = 'beyond dispute'." }
+    ]
+  },
+  "B2-0599": {
+    "ex": "Two false starts automatically disqualify a sprinter from the championship heat.",
+    "ext": "İki hatalı çıkış bir kısa mesafe koşucusunu şampiyona serisinden otomatik olarak diskalifiye eder.",
+    "exs": [
+      { "k": "q", "en": "Can accumulating too many speeding points disqualify a driver from holding a licence?", "tr": "Çok fazla hız ceza puanı biriktirmek bir sürücünün ehliyet hakkını elinden alabilir mi?" },
+      { "k": "warn", "l": "kalıp: disqualify sb FROM + isim / V-ing", "en": "A conflict of interest disqualified the consultant from bidding on the municipal contract.", "tr": "Çıkar çatışması danışmanı belediye ihalesine teklif vermekten men etti.", "n": "EDAT KURALI: 'disqualify someone FROM + isim / V-ing' ('disqualified from competing')." }
+    ]
+  },
+  "B2-0600": {
+    "ex": "Driving through a red pedestrian light shows reckless disregard for everyone else on the road.",
+    "ext": "Kırmızı yaya ışığından geçmek yoldaki diğer herkese karşı pervasız bir aldırmazlık gösterir.",
+    "exs": [
+      { "k": "q", "en": "Why did the contractor act in total disregard of the signed noise-curfew agreement?", "tr": "Müteahhit imzalanan gürültü saatleri sözleşmesini neden tamamen hiçe sayarak hareket etti?" },
+      { "k": "warn", "l": "kalıp: disregard FOR + isim / in disregard OF", "en": "The audit fined the firm for its blatant disregard for worker safety rules.", "tr": "Denetim, işçi güvenliği kurallarına açık kayıtsızlığı nedeniyle firmaya para cezası kesti.", "n": "EDAT KURALI: İsim 'disregard' -> 'disregard FOR safety/rules' veya 'in disregard OF the law'." }
+    ]
+  },
+  "B2-0601": {
+    "ex": "Freezing rain downed overhead cables and severely disrupted morning suburban rail services.",
+    "ext": "Dondurucu yağmur havai hatları düşürdü ve sabah banliyö tren seferlerini ciddi biçimde aksattı.",
+    "exs": [
+      { "k": "q", "en": "Will tomorrow's server upgrade disrupt live customer orders during lunch hour?", "tr": "Yarınki sunucu güncellemesi öğle saatinde canlı müşteri siparişlerini kesintiye uğratacak mı?" },
+      { "k": "ex", "en": "Loud drilling next door disrupted our online oral exam for twenty minutes.", "tr": "Yan taraftaki yüksek sesli matkap çevrimiçi sözlü sınavımızı yirmi dakika boyunca böldü." }
+    ]
+  },
+  "B2-0602": {
+    "ex": "Survey comments revealed widespread dissatisfaction with the hospital's slow appointment hotline.",
+    "ext": "Anket yorumları hastanenin yavaş randevu hattına yönelik yaygın memnuniyetsizliği ortaya koydu.",
+    "exs": [
+      { "k": "q", "en": "How should a product team turn early user dissatisfaction into concrete UI improvements?", "tr": "Bir ürün ekibi erken dönem kullanıcı tatminsizliğini somut arayüz iyileştirmelerine nasıl dönüştürmeli?" },
+      { "k": "ex", "en": "Growing dissatisfaction over bus crowding pushed the council to order thirty articulated buses.", "tr": "Otobüs kalabalığına dair artan hoşnutsuzluk meclisi otuz körüklü otobüs sipariş etmeye yöneltti." }
+    ]
+  },
+  "B2-0603": {
+    "ex": "Any customer who feels dissatisfied with their shoes may return them unworn within thirty days.",
+    "ext": "Ayakkabısından memnun kalmayan her müşteri giyilmemiş olarak otuz gün içinde iade edebilir.",
+    "exs": [
+      { "k": "q", "en": "Were readers genuinely dissatisfied with the new typeface, or simply unused to it?", "tr": "Okuyucular yeni yazı tipinden gerçekten memnuniyetsiz miydi yoksa sadece henüz alışmamış mıydı?" },
+      { "k": "warn", "l": "kalıp: dissatisfied WITH + isim (asla 'from' veya 'about' yerine 'WITH'!)", "en": "Dissatisfied with vague estimates, she built her own transparent energy-cost spreadsheet.", "tr": "Muğlak tahminlerden tatmin olmayınca kendi şeffaf enerji maliyeti tablosunu oluşturdu.", "n": "EDAT KURALI: 'satisfied' ve 'dissatisfied' daima 'WITH' edatıyla eşleşir ('dissatisfied with the service')." }
+    ]
+  },
+  "B2-0604": {
+    "ex": "The memoir chronicles how a quiet poet became an outspoken political dissident in the 1970s.",
+    "ext": "Anı kitabı sessiz bir şairin 1970'lerde nasıl açık sözlü bir siyasi muhalife dönüştüğünü anlatıyor.",
+    "exs": [
+      { "k": "q", "en": "Which historical essays by nineteenth-century dissidents are still studied in political science?", "tr": "On dokuzuncu yüzyıl muhaliflerinin hangi tarihi denemeleri siyaset biliminde hâlâ okutuluyor?" },
+      { "k": "ex", "en": "Dissident journalists relied on underground printing presses to circulate uncensored reports.", "tr": "Muhalif gazeteciler sansürsüz haberleri yaymak için yer altı matbaalarına güveniyordu." }
+    ]
+  },
+  "B2-0605": {
+    "ex": "After a distinguished forty-year career in cardiology, Professor Kaya still lectures twice a week.",
+    "ext": "Kardiyolojide seçkin bir kırk yıllık kariyerin ardından Profesör Kaya hâlâ haftada iki kez ders veriyor.",
+    "exs": [
+      { "k": "q", "en": "Which distinguished guest speaker will deliver this year's graduation address?", "tr": "Bu yılki mezuniyet konuşmasını hangi saygın konuk konuşmacı yapacak?" },
+      { "k": "ex", "en": "The hall welcomed a distinguished audience of composers, architects, and historians.", "tr": "Salon besteciler, mimarlar ve tarihçilerden oluşan seçkin bir dinleyici kitlesini ağırladı." }
+    ]
+  },
+  "B2-0606": {
+    "ex": "Cranking the speaker volume past ninety percent introduces noticeable audio distortion.",
+    "ext": "Hoparlör sesini yüzde doksanın üzerine çıkarmak fark edilir bir ses bozulması yaratır.",
+    "exs": [
+      { "k": "q", "en": "Why does a flat Mercator world map create severe size distortion near the poles?", "tr": "Düz Mercator dünya haritası kutuplara yakın bölgelerde neden ciddi boyut çarpıtması yaratır?" },
+      { "k": "sense", "l": "gerçekleri çarpıtma (distortion of the truth/facts)", "en": "Quoting half a sentence out of context is a blatant distortion of what the scientist said.", "tr": "Bağlamdan kopararak yarım cümle alıntılamak bilim insanının söylediklerinin açıkça çarpıtılmasıdır." }
+    ]
+  },
+  "B2-0607": {
+    "ex": "Silencing phone alerts during study sessions prevents trivial messages from distracting you.",
+    "ext": "Çalışma seanslarında telefon bildirimlerini sessize almak önemsiz mesajların dikkatini dağıtmasını önler.",
+    "exs": [
+      { "k": "q", "en": "Does quiet instrumental jazz help you focus, or does any music distract you while reading?", "tr": "Sakin enstrümantal caz odaklanmana yardım mı ediyor yoksa okurken her türlü müzik dikkatini mi dağıtıyor?" },
+      { "k": "warn", "l": "kalıp: distract sb FROM + isim / V-ing", "en": "Please don't distract the bus driver from watching the narrow intersection.", "tr": "Lütfen otobüs şoförünün dar kavşağı izlemekten dikkatini dağıtma.", "n": "EDAT KURALI: 'birinin dikkatini bir işten uzaklaştırmak' = 'distract someone FROM something / doing something'." }
+    ]
+  },
+  "B2-0608": {
+    "ex": "Putting my phone in another room removed my biggest daily study distraction.",
+    "ext": "Telefonumu başka bir odaya koymak en büyük günlük çalışma dikkat dağıtıcımı ortadan kaldırdı.",
+    "exs": [
+      { "k": "q", "en": "Was a brisk seaside walk a welcome distraction while waiting for the lab results?", "tr": "Laboratuvar sonuçlarını beklerken tempolu bir sahil yürüyüşü hoş bir oyalanma oldu mu?" },
+      { "k": "sense", "l": "hoş oyalanma / kafa dağıtma", "en": "Working on a weekend woodworking project offered a healthy distraction from work stress.", "tr": "Hafta sonu bir ahşap projesiyle uğraşmak iş stresinden sağlıklı bir kafa dağıtma sundu." }
+    ]
+  },
+  "B2-0609": {
+    "ex": "Watching ancient olive groves burn on the evening news was deeply distressing for locals.",
+    "ext": "Akşam haberlerinde asırlık zeytinliklerin yandığını izlemek yöre halkı için derinden üzücüydü.",
+    "exs": [
+      { "k": "q", "en": "Did the wildlife documentary include a warning before showing distressing footage of stranded whales?", "tr": "Yaban hayatı belgeseli karaya vuran balinaların üzücü görüntülerini göstermeden önce uyarı koydu mu?" },
+      { "k": "ex", "en": "Losing six months of unbacked-up family photographs can be genuinely distressing.", "tr": "Yedeklenmemiş altı aylık aile fotoğraflarını kaybetmek gerçekten sıkıntı verici olabilir." }
+    ]
+  },
+  "B2-0610": {
+    "ex": "Our Izmir workshop signed an exclusive agreement with a German medical equipment distributor.",
+    "ext": "İzmir'deki atölyemiz Alman bir tıbbi cihaz distribütörüyle münhasır anlaşma imzaladı.",
+    "exs": [
+      { "k": "q", "en": "Which independent film distributor brought that award-winning Japanese anime to Turkish cinemas?", "tr": "O ödüllü Japon animesini Türk sinemalarına hangi bağımsız film dağıtımcısı getirdi?" },
+      { "k": "ex", "en": "Buying spare sensors directly from an authorised distributor guarantees full factory warranty.", "tr": "Yedek sensörleri doğrudan yetkili bayiden almak tam fabrika garantisini güvence altına alır." }
+    ]
+  },
+  "B2-0611": {
+    "ex": "Follow the yellow diversion signs around the square while crews repave the tram tracks.",
+    "ext": "Ekipler tramvay raylarını yeniden döşerken meydanın etrafındaki sarı yön değiştirme tabelalarını takip et.",
+    "exs": [
+      { "k": "q", "en": "Did the river diversion tunnel finally protect the lower valley from spring snowmelt floods?", "tr": "Nehir derivasyon tüneli sonunda alt vadiyi bahar kar erimesi sellerinden korudu mu?" },
+      { "k": "sense", "l": "oyalanma / şaşırtmaca (create a diversion)", "en": "In the adventure story, the hero rang the bell to create a diversion near the gate.", "tr": "Macera hikâyesinde kahraman kapı yakınında dikkat dağıtıcı bir şaşırtmaca yaratmak için zili çaldı." }
+    ]
+  },
+  "B2-0612": {
+    "ex": "Heavy crosswinds forced air traffic control to divert two evening flights to Dalaman.",
+    "ext": "Şiddetli yan rüzgârlar hava trafik kontrolünü iki akşam uçuşunu Dalaman'a yönlendirmeye zorladı.",
+    "exs": [
+      { "k": "q", "en": "How can cities divert rainwater away from basements and into underground storage cisterns?", "tr": "Şehirler yağmur suyunu bodrumlardan uzaklaştırıp yer altı depolama sarnıçlarına nasıl yönlendirebilir?" },
+      { "k": "sense", "l": "dikkati / kaynakları başka yöne çekmek (divert attention/funds from... to...)", "en": "Don't let minor side arguments divert attention from the main safety deadline.", "tr": "Küçük yan tartışmaların dikkati ana güvenlik teslim tarihinden uzaklaştırmasına izin verme." }
+    ]
+  },
+  "B2-0613": {
+    "ex": "Opinion among shopkeepers remains sharply divided over turning the avenue into a pedestrian zone.",
+    "ext": "Esnaf arasındaki görüşler caddenin yaya bölgesine dönüştürülmesi konusunda keskin biçimde bölünmüş durumda.",
+    "exs": [
+      { "k": "q", "en": "Is sixty-four divided by eight really the easiest mental check in your whole table?", "tr": "Altmış dört bölü sekiz tüm tablandaki gerçekten en kolay zihinden kontrol mü?" },
+      { "k": "ex", "en": "The spacious studio was divided into a quiet reading zone and a bright drafting corner.", "tr": "Geniş stüdyo sessiz bir okuma bölümü ve aydınlık bir çizim köşesi olarak ikiye ayrılmıştı." }
+    ]
+  },
+  "B2-0614": {
+    "ex": "Clear division of responsibilities kept all five engineers from duplicating work.",
+    "ext": "Sorumlulukların net paylaşımı beş mühendisin de aynı işi iki kez yapmasını önledi.",
+    "exs": [
+      { "k": "q", "en": "Which research division inside the firm designs solid-state battery membranes?", "tr": "Şirket içindeki hangi araştırma bölümü katı hâl pil zarlarını tasarlıyor?" },
+      { "k": "sense", "l": "matematik: bölme işlemi / lig kümesi (First Division)", "en": "Third-graders practised long division on the chalkboard after mastering multiplication.", "tr": "Üçüncü sınıf öğrencileri çarpmada ustalaştıktan sonra kara tahtada uzun bölme alıştırması yaptı." }
+    ]
+  },
+  "B2-0615": {
+    "ex": "Even after an amicable divorce, both parents stayed close neighbours for their children's sake.",
+    "ext": "Anlaşmalı bir boşanmanın ardından bile her iki ebeveyn çocuklarının iyiliği için yakın komşu kaldı.",
+    "exs": [
+      { "k": "q", "en": "How long does an uncontested divorce typically take to finalise in family court?", "tr": "Anlaşmalı bir boşanmanın aile mahkemesinde kesinleşmesi genellikle ne kadar sürüyor?" },
+      { "k": "sense", "l": "fiil: boşanmak (divorce someone — edatsız!)", "en": "She divorced her first husband ten years ago and later moved to Lisbon.", "tr": "On yıl önce ilk eşinden boşandı ve daha sonra Lizbon'a taşındı." },
+      { "k": "warn", "l": "GRAMER: 'divorce SOMEONE' (edatsız!) vs 'get divorced FROM someone'", "en": "Never divorce engineering theory completely from hands-on workshop testing.", "tr": "Mühendislik kuramını uygulamalı atölye testlerinden asla tamamen koparma.", "n": "EDAT TUZAĞI: Fiil olarak 'divorce' doğrudan nesne alır ('She divorced him', asla 'divorced from him' değil!). Sıfat kalıbında ise 'be/get divorced FROM someone' kullanılır." }
+    ]
+  },
+  "B2-0616": {
+    "ex": "Forensic scientists extracted a clean DNA profile from a single strand of hair.",
+    "ext": "Adli tıp uzmanları tek bir saç telinden temiz bir DNA profili çıkardı.",
+    "exs": [
+      { "k": "q", "en": "How did modern DNA sequencing help archaeologists trace ancient Anatolian wheat varieties?", "tr": "Modern DNA dizilemesi arkeologların antik Anadolu buğday çeşitlerinin izini sürmesine nasıl yardım etti?" },
+      { "k": "ex", "en": "Careful craftsmanship has been part of this family workshop's DNA for three generations.", "tr": "Özenli zanaatkârlık üç kuşaktır bu aile atölyesinin DNA'sının bir parçası oldu." }
+    ]
+  },
+  "B2-0617": {
+    "ex": "Heavy cranes unloaded refrigerated fruit containers along the deep-water cargo dock.",
+    "ext": "Ağır vinçler derin su yük rıhtımı boyunca soğutmalı meyve konteynerlerini indirdi.",
+    "exs": [
+      { "k": "q", "en": "Does your laptop connect to both studio monitors through a single USB-C dock?", "tr": "Dizüstü bilgisayarın her iki stüdyo monitörüne tek bir USB-C bağlantı istasyonu üzerinden mi bağlanıyor?" },
+      { "k": "sense", "l": "mahkeme sanık kürsüsü / tersane kuru havuzu (dry dock)", "en": "The historic wooden ferry spent three weeks in dry dock for fresh hull paint.", "tr": "Tarihi ahşap vapur yeni gövde boyası için tersane kuru havuzunda üç hafta kaldı." }
+    ]
+  },
+  "B2-0618": {
+    "ex": "Passengers flying domestic routes only need to arrive at the terminal one hour before takeoff.",
+    "ext": "Yurt içi hatlarda uçan yolcuların kalkıştan yalnızca bir saat önce terminale gelmesi yeterlidir.",
+    "exs": [
+      { "k": "q", "en": "How much electricity does an average domestic refrigerator consume over an entire year?", "tr": "Ortalama bir ev tipi buzdolabı bütün bir yıl boyunca ne kadar elektrik tüketir?" },
+      { "k": "sense", "l": "ev içi / evcil hayvan (domestic chores/animals)", "en": "Sharing domestic chores fairly leaves both partners with genuine weekend rest.", "tr": "Ev içi işleri adil paylaşmak her iki eşe de gerçek hafta sonu dinlenmesi bırakır." }
+    ]
+  },
+  "B2-0619": {
+    "ex": "An imposing Roman aqueduct still dominates the quiet valley skyline outside the town.",
+    "ext": "Heybetli bir Roma su kemeri kasaba dışındaki sakin vadinin silüetine hâlâ hâkim duruyor.",
+    "exs": [
+      { "k": "q", "en": "Why did clean-energy news dominate almost every panel at this year's economic forum?", "tr": "Bu yılki ekonomi forumunda neredeyse her panele temiz enerji haberleri neden damga vurdu?" },
+      { "k": "ex", "en": "Good facilitators stop one loud voice from dominating a collaborative team meeting.", "tr": "İyi kolaylaştırıcılar tek bir yüksek sesin ortak bir ekip toplantısına baskın çıkmasını engeller." }
+    ]
+  },
+  "B2-0620": {
+    "ex": "Our library asked alumni to donate outgrown children's books for rural village schools.",
+    "ext": "Kütüphanemiz mezunlardan köy okulları için artık okunmayan çocuk kitaplarını bağışlamasını istedi.",
+    "exs": [
+      { "k": "q", "en": "How often is a healthy adult allowed to donate blood at the Red Crescent mobile clinic?", "tr": "Sağlıklı bir yetişkin Kızılay mobil kliniğinde ne sıklıkla kan bağışı yapabilir?" },
+      { "k": "ex", "en": "She donated ten percent of her book royalties to coastal sea-turtle clinics.", "tr": "Kitap telif gelirlerinin yüzde onunu kıyıdaki deniz kaplumbağası kliniklerine bağışladı." }
+    ]
+  },
+  "B2-0621": {
+    "ex": "Admission to the botanical garden is free, though visitors may leave a voluntary donation.",
+    "ext": "Botanik bahçesine giriş ücretsiz, ancak ziyaretçiler gönüllü bir bağış bırakabiliyor.",
+    "exs": [
+      { "k": "q", "en": "Did the charity send an official tax receipt for your annual scholarship donation?", "tr": "Hayır kurumu yıllık burs bağışın için resmi vergi makbuzu gönderdi mi?" },
+      { "k": "ex", "en": "Every modest monthly donation keeps the free community bike-repair workshop running.", "tr": "Her mütevazı aylık bağış ücretsiz mahalle bisiklet tamir atölyesini ayakta tutuyor." }
+    ]
+  },
+  "B2-0622": {
+    "ex": "On car-free Greek and Aegean islands, sure-footed donkeys still carry luggage up steep stone stairs.",
+    "ext": "Arabasız Ege adalarında ayağı yere sağlam basan eşekler dik taş merdivenlerden hâlâ yük taşıyor.",
+    "exs": [
+      { "k": "q", "en": "Have you ever heard the British idiom 'donkey's years' used to mean a very long time?", "tr": "İngiliz İngilizcesinde 'çok uzun zaman' anlamında kullanılan 'donkey's years' deyimini hiç duydun mu?" },
+      { "k": "sense", "l": "deyim: yıllar yıllar / çok uzun süre (donkey's years)", "en": "I haven't seen my primary-school deskmate in donkey's years!", "tr": "İlkokul sıra arkadaşımı yıllar yılıdır görmedim!" }
+    ]
+  },
+  "B2-0623": {
+    "ex": "Don't let constant gloomy headlines fill you with a sense of inevitable doom.",
+    "ext": "Sürekli karamsar manşetlerin içini kaçınılmaz bir felaket duygusuyla doldurmasına izin verme.",
+    "exs": [
+      { "k": "q", "en": "Why did analysts stop talking of doom and gloom once spring export orders rebounded?", "tr": "Bahar ihracat siparişleri toparlanınca analistler karamsar felaket senaryolarından söz etmeyi neden bıraktı?" },
+      { "k": "ex", "en": "The ancient mariners read the sudden purple horizon as a sign of approaching doom.", "tr": "Eski denizciler aniden moraran ufku yaklaşan bir felaketin işareti olarak okurdu." }
+    ]
+  },
+  "B2-0624": {
+    "ex": "The courteous museum doorkeeper welcomed every guest and pointed out the cloakroom.",
+    "ext": "Nazik müze kapı görevlisi her konuğu karşılayıp vestiyeri gösterdi.",
+    "exs": [
+      { "k": "q", "en": "Did the hotel doorkeeper hail a metered cab for you during last night's downpour?", "tr": "Dün geceki sağanakta otelin kapı görevlisi senin için taksimetreli bir taksi çağırdı mı?" },
+      { "k": "ex", "en": "Working as a theatre doorkeeper gave the drama student free glimpses of master actors.", "tr": "Tiyatro kapı görevlisi olarak çalışmak tiyatro öğrencisine usta oyuncuları ücretsiz izleme fırsatı verdi." }
+    ]
+  },
+  "B2-0625": {
+    "ex": "He paused in the sunlit bakery doorway just to breathe in the scent of fresh sesame rings.",
+    "ext": "Taze susamlı simit kokusunu içine çekmek için güneşli fırının kapı eşiğinde durakladı.",
+    "exs": [
+      { "k": "q", "en": "Could you please step aside from the tram doorway so passengers can get off first?", "tr": "Yolcuların önce inebilmesi için tramvay kapı aralığından biraz kenara çekilebilir misin?" },
+      { "k": "ex", "en": "Two hikers sheltered inside a stone doorway until the ten-minute hailstorm passed.", "tr": "İki yürüyüşçü on dakikalık dolu fırtınası geçene kadar taş bir kapı girişine sığındı." }
+    ]
+  },
+  "B2-0626": {
+    "ex": "Living in a noisy campus dorm taught me to study calmly even with headphones on.",
+    "ext": "Gürültülü bir kampüs yurdunda yaşamak bana kulaklıkla bile sakince ders çalışmayı öğretti.",
+    "exs": [
+      { "k": "q", "en": "Did you share your first-year dorm room with someone from a completely different faculty?", "tr": "Birinci sınıfta yurt odanı tamamen farklı bir fakülteden biriyle mi paylaştın?" },
+      { "k": "ex", "en": "Late-night tea debates in the dorm kitchen created friendships that lasted decades.", "tr": "Yurt mutfağındaki gece yarısı çay sohbetleri onlarca yıl süren dostluklar yarattı." }
+    ]
+  },
+  "B2-0627": {
+    "ex": "The newly built university dormitory offers sunlit study lounges and secure bicycle racks.",
+    "ext": "Yeni inşa edilen üniversite yurdu güneş alan çalışma salonları ve güvenli bisiklet parkları sunuyor.",
+    "exs": [
+      { "k": "q", "en": "How many bunk beds are inside the shared hikers' dormitory at the alpine hut?", "tr": "Dağ evindeki ortak yürüyüşçü yatakhanesinde kaç ranza bulunuyor?" },
+      { "k": "ex", "en": "Quiet hours across the entire dormitory begin at eleven every weeknight.", "tr": "Yurdun tamamında sessiz saatler hafta içi her gece saat on birde başlıyor." }
+    ]
+  },
+  "B2-0628": {
+    "ex": "Never double your next medicine dose if you accidentally forget an evening tablet.",
+    "ext": "Akşam tabletini kazara unutursan bir sonraki ilaç dozunu asla iki katına çıkarma.",
+    "exs": [
+      { "k": "q", "en": "What is the recommended daily dose of vitamin D during overcast winter months?", "tr": "Kapalı kış aylarında önerilen günlük D vitamini dozu nedir?" },
+      { "k": "sense", "l": "mecazi: belirli bir miktar / doz (a healthy dose of humour/realism)", "en": "A healthy dose of humour keeps intense engineering sprints from burning everyone out.", "tr": "Sağlıklı bir doz mizah yoğun mühendislik dönemlerinin herkesi tüketmesini önler." }
+    ]
+  },
+  "B2-0629": {
+    "ex": "Check torque specs doubly carefully whenever a bolt holds rotating aircraft parts.",
+    "ext": "Bir cıvata dönen uçak parçalarını tutuyorsa tork değerlerini iki kat dikkatli kontrol et.",
+    "exs": [
+      { "k": "q", "en": "Wasn't winning the regional match away from home doubly sweet after last year's defeat?", "tr": "Geçen yılki yenilgiden sonra bölge maçını deplasmanda kazanmak iki kat tatlı olmadı mı?" },
+      { "k": "ex", "en": "Icy bridges are doubly hazardous after sunset because black ice looks like plain wet asphalt.", "tr": "Kara buz düz ıslak asfalt gibi göründüğünden buzlu köprüler gün batımından sonra iki kat tehlikelidir." }
+    ]
+  },
+  "B2-0630": {
+    "ex": "Given the forecast of gale-force winds, it seems doubtful that the outdoor ferry will sail.",
+    "ext": "Fırtına şiddetinde rüzgâr tahmini göz önüne alındığında açık deniz feribotunun kalkması şüpheli görünüyor.",
+    "exs": [
+      { "k": "q", "en": "Why did the structural inspector sound so doubtful about finishing renovations by June?", "tr": "Yapı müfettişi tadilatın hazirana kadar bitmesi konusunda neden bu kadar kuşkulu konuştu?" },
+      { "k": "warn", "l": "kalıp: be doubtful ABOUT sth / doubtful WHETHER...", "en": "She was initially doubtful about switching to flashcards, yet her recall soared within weeks.", "tr": "Başlangıçta kelime kartlarına geçme konusunda şüpheliydi ama haftalar içinde hatırlaması fırladı.", "n": "EDAT KURALI: 'bir şey hakkında kuşkulu olmak' = 'doubtful ABOUT + isim' veya 'doubtful WHETHER/THAT + cümle'." }
+    ]
+  },
+  "B2-0631": {
+    "ex": "A pair of collared doves nested peacefully above our balcony awning all spring.",
+    "ext": "Bir çift kumru tüm bahar boyunca balkon tentemizin üzerinde huzurla yuva yaptı.",
+    "exs": [
+      { "k": "q", "en": "Why has the white dove carrying an olive branch symbolised peace for millennia?", "tr": "Zeytin dalı taşıyan beyaz güvercin binlerce yıldır neden barışı simgeliyor?" },
+      { "k": "ex", "en": "In diplomatic debates, commentators often contrast cautious doves with hardline hawks.", "tr": "Diplomatik tartışmalarda yorumcular temkinli barış yanlılarını (doves) sık sık şahinlerle (hawks) karşılaştırır." }
+    ]
+  },
+  "B2-0632": {
+    "ex": "Ignoring smartphone touchscreens eventually led to the rapid downfall of several giant handset makers.",
+    "ext": "Akıllı telefon dokunmatik ekranlarını görmezden gelmek sonunda birkaç dev telefon üreticisinin hızlı çöküşüne yol açtı.",
+    "exs": [
+      { "k": "q", "en": "What single fatal flaw brings about the hero's downfall in that classic tragedy?", "tr": "O klasik trajedide kahramanın yıkımına hangi tek ölümcül kusur yol açıyor?" },
+      { "k": "ex", "en": "Overconfidence after an undefeated season nearly caused the team's unexpected downfall.", "tr": "Namağlup bir sezonun ardından gelen aşırı öz güven neredeyse takımın beklenmedik düşüşüne yol açıyordu." }
+    ]
+  },
+  "B2-0633": {
+    "ex": "After their children moved away, my aunt and uncle decided to downsize to a bright two-room flat.",
+    "ext": "Çocukları taşındıktan sonra teyzem ve eniştem aydınlık iki odalı bir daireye küçülmeye karar verdi.",
+    "exs": [
+      { "k": "q", "en": "Did the logistics firm avoid downsizing its warehouse staff by retraining workers for e-commerce?", "tr": "Lojistik firması işçileri e-ticaret için yeniden eğiterek depo kadrosunu küçültmekten kaçındı mı?" },
+      { "k": "ex", "en": "Several carmakers downsized engine capacity while using turbochargers to keep power steady.", "tr": "Birçok otomobil üreticisi gücü sabit tutmak için turbo kullanarak motor hacmini küçülttü." }
+    ]
+  },
+  "B2-0634": {
+    "ex": "The ethnographic museum displays hand-embroidered silk towels from a nineteenth-century bridal dowry.",
+    "ext": "Etnografya müzesi on dokuzuncu yüzyıldan kalma bir gelin çeyizindeki el işlemesi ipek havluları sergiliyor.",
+    "exs": [
+      { "k": "q", "en": "How did traditional walnut dowry chests preserve fine wool linens for generations?", "tr": "Geleneksel ceviz çeyiz sandıkları ince yün örtüleri kuşaklar boyu nasıl korudu?" },
+      { "k": "ex", "en": "In many rural communities, grandmothers once began weaving lace for a granddaughter's dowry years ahead.", "tr": "Birçok kırsal toplulukta büyükanneler bir zamanlar torununun çeyizi için yıllar öncesinden dantel örmeye başlardı." }
+    ]
+  },
+  "B2-0635": {
+    "ex": "Never submit the very first draft of an important essay without letting it rest overnight.",
+    "ext": "Önemli bir makalenin en ilk taslağını bir gece dinlendirmeden asla teslim etme.",
+    "exs": [
+      { "k": "q", "en": "Can you feel a chilly draught sneaking under the hallway door whenever the north wind blows?", "tr": "Poyraz her estiğinde koridor kapısının altından sızan serin hava akımını hissedebiliyor musun?" },
+      { "k": "sense", "l": "soğuk hava akımı / cereyan (İng.: draught / ABD: draft)", "en": "Sticking a simple foam seal along the window frame stopped the winter draught immediately.", "tr": "Pencere çerçevesine basit bir sünger şerit yapıştırmak kış cereyanını anında kesti." },
+      { "k": "sense", "l": "fıçı içecek (draught beer) / askerlik celbi (military draft)", "en": "The tavern serves cold local lager on draught alongside bottled craft ales.", "tr": "Lokanta şişe butik biraların yanı sıra soğuk yerel fıçı bira da servis ediyor." },
+      { "k": "warn", "l": "TELAFFUZ İKİSİNDE DE /drɑːft/ (ABD: /dræft/) — 'drought' (/draʊt/ = kuraklık) ile KARIŞTIRMA!", "en": "Please send me your rough draft by Wednesday so we can polish the introduction together.", "tr": "Giriş bölümünü birlikte parlatabilmemiz için lütfen kaba taslağını çarşambaya kadar gönder.", "n": "BÖLGE & TELAFFUZ: İngiltere'de 'taslak' = 'draft', 'cereyan / fıçı' = 'draught'; ABD'de hepsi 'draft' yazılır ve hepsi 'draft' okunur! 'drought' (/draʊt/ = kuraklık) bambaşkadır." }
+    ]
+  },
+  "B2-0636": {
+    "ex": "Drain the boiled chickpeas thoroughly in a metal colander before blending the hummus.",
+    "ext": "Humusu çekmeden önce haşlanmış nohutların suyunu metal süzgeçte iyice süz.",
+    "exs": [
+      { "k": "q", "en": "Why does running GPS navigation at full screen brightness drain your phone battery so fast?", "tr": "GPS navigasyonunu tam ekran parlaklığında çalıştırmak telefon pilini neden bu kadar hızlı tüketiyor?" },
+      { "k": "sense", "l": "isim: su gideri / kanalizasyon ızgarası", "en": "Pouring boiling water and baking soda down the kitchen drain cleared the slow flow.", "tr": "Mutfak giderine kaynar su ve karbonat dökmek yavaş akışı açtı." },
+      { "k": "sense", "l": "beyin göçü / büyük kaynak yükü (brain drain / a drain on)", "en": "Keeping outdated diesel buses running became an enormous drain on the city's budget.", "tr": "Eskimiş dizel otobüsleri yürütmeye devam etmek belediye bütçesinde devasa bir yük hâline geldi." }
+    ]
+  },
+  "B2-0637": {
+    "ex": "Solar panel prices have fallen dramatically over the past fifteen years.",
+    "ext": "Güneş paneli fiyatları son on beş yılda çarpıcı biçimde düştü.",
+    "exs": [
+      { "k": "q", "en": "Did your English reading speed improve dramatically once you stopped translating every word?", "tr": "Her kelimeyi tek tek çevirmeyi bıraktığında İngilizce okuma hızın büyük ölçüde arttı mı?" },
+      { "k": "ex", "en": "Coastal visibility dropped dramatically within ten minutes as thick sea mist rolled inland.", "tr": "Yoğun deniz sisi içeri doğru ilerlerken kıyı görüş mesafesi on dakika içinde dramatik biçimde düştü." }
+    ]
+  },
+  "B2-0638": {
+    "ex": "Heavy velvet drapery along the concert hall walls absorbs unwanted high-frequency echo.",
+    "ext": "Konser salonu duvarlarındaki kalın kadife perdelik kumaş istenmeyen yüksek frekanslı yankıyı emer.",
+    "exs": [
+      { "k": "q", "en": "How did Renaissance painters render realistic folds of silk drapery with just oil glazes?", "tr": "Rönesans ressamları yalnızca yağlı boya sırlarıyla gerçekçi ipek kumaş kıvrımlarını nasıl işledi?" },
+      { "k": "ex", "en": "Floor-to-ceiling linen drapery keeps the west-facing studio cool during August afternoons.", "tr": "Tavan-taban keten perdeler ağustos öğleden sonralarında batıya bakan stüdyoyu serin tutuyor." }
+    ]
+  },
+  "B2-0639": {
+    "ex": "I used to dread speaking English on live work calls until daily practice broke the habit.",
+    "ext": "Günlük pratik bu alışkanlığı kırana kadar canlı iş görüşmelerinde İngilizce konuşmaktan çok korkardım.",
+    "exs": [
+      { "k": "q", "en": "Do you also dread Monday morning traffic right after a long sunny holiday?", "tr": "Uzun güneşli bir tatilin hemen ardından pazartesi sabahı trafiğinden sen de gözün korkuyor mu?" },
+      { "k": "warn", "l": "GRAMER KURALI: dread + V-ing (istisna: 'I dread to think')", "en": "I dread to think how much that roof leak would have cost if we hadn't spotted it early.", "tr": "O çatı sızıntısını erken fark etmeseydik ne kadara mal olacağını düşünmek bile istemiyorum.", "n": "FİİL KALIBI: 'dread' neredeyse her zaman V-ing alır ('dread going / dread telling him'). Yalnızca 'I dread to think (what/how...)' kalıbında 'to' kullanılır." }
+    ]
+  },
+  "B2-0640": {
+    "ex": "We woke up to dreadful sleet and sideways wind on the very first day of our camping trip.",
+    "ext": "Kamp gezimizin tam ilk gününde berbat bir sulu kar ve yandan vuran rüzgâra uyandık.",
+    "exs": [
+      { "k": "q", "en": "Did you have a dreadful headache after sitting in that stuffy windowless seminar room?", "tr": "O havasız, penceresiz seminer odasında oturduktan sonra korkunç bir baş ağrısı çektin mi?" },
+      { "k": "ex", "en": "I feel dreadful about forgetting your birthday yesterday — let me treat you to dinner tonight!", "tr": "Dün doğum gününü unuttuğum için kendimi berbat hissediyorum — bu akşam yemeği benden olsun!" }
+    ]
+  },
+  "B2-0641": {
+    "ex": "Soft morning mist drifting over the pine lake gave the landscape a dreamy, timeless glow.",
+    "ext": "Çam gölünün üzerinde süzülen yumuşak sabah sisi manzaraya rüya gibi, zamansız bir ışıltı verdi.",
+    "exs": [
+      { "k": "q", "en": "Why did he wear such a dreamy expression throughout the entire afternoon lecture?", "tr": "Tüm öğleden sonra dersi boyunca yüzünde neden o kadar hülyalı bir ifade vardı?" },
+      { "k": "ex", "en": "The indie band is loved for its dreamy acoustic melodies and understated lyrics.", "tr": "Bağımsız grup rüya gibi akustik melodileri ve yalın sözleriyle seviliyor." }
+    ]
+  },
+  "B2-0642": {
+    "ex": "Portable ceramic filters can turn clear mountain stream water into safe, drinkable water in minutes.",
+    "ext": "Taşınabilir seramik filtreler berrak dağ deresi suyunu dakikalar içinde güvenli, içilebilir suya çevirebilir.",
+    "exs": [
+      { "k": "q", "en": "Is tap water directly drinkable in Vienna without boiling or filtering?", "tr": "Viyana'da musluk suyu kaynatmadan veya filtrelemeden doğrudan içilebilir mi?" },
+      { "k": "ex", "en": "Desalination plants supply reliable drinkable water to arid Mediterranean islands during summer.", "tr": "Deniz suyu arıtma tesisleri yaz aylarında kurak Akdeniz adalarına güvenilir içilebilir su sağlıyor." }
+    ]
+  },
+  "B2-0643": {
+    "ex": "Notice the slight droop in the tomato leaves — that means the pots need water right away.",
+    "ext": "Domates yapraklarındaki hafif sarkmayı fark et; bu, saksıların hemen suya ihtiyacı olduğu anlamına gelir.",
+    "exs": [
+      { "k": "q", "en": "Did the exhausted runner's sudden shoulder droop reveal how tired he was on the last lap?", "tr": "Yorgun koşucunun omuzlarındaki ani çökme son turda ne kadar bitkin olduğunu ele verdi mi?" },
+      { "k": "ex", "en": "Doctors check immediately for any sudden facial droop as a critical early stroke sign.", "tr": "Doktorlar kritik bir erken inme belirtisi olarak yüzdeki herhangi bir ani sarkmayı derhâl kontrol eder." }
+    ]
+  },
+  "B2-0644": {
+    "ex": "Flexible evening scholarships helped cut the university's first-year dropout rate by half.",
+    "ext": "Esnek akşam bursları üniversitenin birinci sınıf okulu bırakma oranını yarıya indirmeye yardımcı oldu.",
+    "exs": [
+      { "k": "q", "en": "Why do tech magazines love telling stories about a famous college dropout while ignoring thousands of graduates?", "tr": "Teknoloji dergileri binlerce mezunu görmezden gelip üniversiteyi yarım bırakan ünlü birinin hikâyesini anlatmaya neden bayılıyor?" },
+      { "k": "ex", "en": "Mentoring networks give working students support so financial pressure never turns them into dropouts.", "tr": "Mentorluk ağları çalışan öğrencilere destek vererek maddi baskının onları eğitimden koparmasını önlüyor." }
+    ]
+  },
+  "B2-0645": {
+    "ex": "Three consecutive winters with minimal snow triggered the worst agricultural drought in forty years.",
+    "ext": "Çok az kar yağan peş peşe üç kış kırk yılın en ağır tarımsal kuraklığını tetikledi.",
+    "exs": [
+      { "k": "q", "en": "How do drought-resistant olive trees survive dry Aegean summers without irrigation?", "tr": "Kuraklığa dayanıklı zeytin ağaçları kurak Ege yazlarını sulama olmadan nasıl atlatıyor?" },
+      { "k": "warn", "l": "TELAFFUZ: /draʊt/ (kafiyesi: out/shout) — 'draught' (/drɑːft/) ile KARIŞTIRMA!", "en": "Smart drip irrigation helped orchards weather the prolonged summer drought.", "tr": "Akıllı damla sulama meyve bahçelerinin uzun yaz kuraklığını atlatmasına yardım etti.", "n": "EN SIK TELAFFUZ HATASI: 'drought' (kuraklık) '/draʊt/' diye okunur ('out' gibi)! 'draught' (cereyan/taslak) ise '/drɑːft/' okunur." }
+    ]
+  },
+  "B2-0646": {
+    "ex": "The final set turned into a gripping tactical duel between two exhausted baseline players.",
+    "ext": "Son set yorgun iki dip çizgi oyuncusu arasında sürükleyici bir taktik düellosuna dönüştü.",
+    "exs": [
+      { "k": "q", "en": "In which century did European parliaments finally outlaw aristocratic pistol duels?", "tr": "Avrupa parlamentoları soylular arasındaki tabanca düellolarını nihayet hangi yüzyılda yasakladı?" },
+      { "k": "warn", "l": "EŞSESLİ: duel (düello) vs dual (ikili/çift: dual-SIM)", "en": "Two rival chess grandmasters fought a five-hour intellectual duel in the final round.", "tr": "Rakip iki satranç büyükustası final turunda beş saatlik bir zekâ düellosu verdi.", "n": "YAZIM TUZAĞI: 'duel' (e ile) = teke tek düello; 'dual' (a ile) = çift/ikili ('dual citizenship', 'dual-core')." }
+    ]
+  },
+  "B2-0647": {
+    "ex": "Don't feel silly — there is no such thing as a dumb question when you are learning a new skill.",
+    "ext": "Kendini tuhaf hissetme; yeni bir beceri öğrenirken aptalca soru diye bir şey yoktur.",
+    "exs": [
+      { "k": "q", "en": "Was I really dumb enough to lock my spare house keys inside the car boot?", "tr": "Yedek ev anahtarlarımı gerçekten arabanın bagajında kilitleyecek kadar şaşkın mıydım?" },
+      { "k": "warn", "l": "ÜSLUP NOTU: 'dilsiz' anlamında 'dumb' eskidir — 'mute' / 'non-speaking' kullan!", "en": "Standing in front of the glowing northern lights left every traveller struck dumb with wonder.", "tr": "Parlayan kuzey ışıklarının önünde durmak her gezgini hayranlıktan nutku tutulmuş hâlde bıraktı.", "n": "ÖNEMLİ ÜSLUP: Konuşma engelli insanlar için 'dumb' günümüzde kırıcıdır; 'non-speaking' veya 'mute' kullan. Günlük ABD İngilizcesinde 'dumb' daha çok 'aptalca/saçma' anlamındadır." }
+    ]
+  },
+  "B2-0648": {
+    "ex": "Keep a duplicate of your house key with a trusted neighbour in case the latch clicks shut.",
+    "ext": "Kapı dili kilitlenirse diye ev anahtarının bir yedeğini güvendiğin bir komşuda bırak.",
+    "exs": [
+      { "k": "q", "en": "Can the university registrar issue an official duplicate of my lost graduation transcript?", "tr": "Üniversite öğrenci işleri kaybolan mezuniyet transkriptimin resmi bir ikinci nüshasını düzenleyebilir mi?" },
+      { "k": "warn", "l": "TELAFFUZ: İSİM/SIFAT /ˈdjuːplɪkət/ (kopya) vs FİİL /ˈdjuːplɪkeɪt/ (çoğaltmak)", "en": "Check the spreadsheet for accidental duplicate entries before importing the contacts.", "tr": "Kişileri içe aktarmadan önce tabloda kazara oluşmuş mükerrer kayıtlar olup olmadığını kontrol et.", "n": "TELAFFUZ FARKI: İsim/sıfat ('kopya/çift') son hecede '/-kət/', fiil ('kopyalamak') ise '/-keɪt/' okunur." }
+    ]
+  },
+  "B2-0649": {
+    "ex": "Sharing a single master calendar prevented costly duplication of effort between the two labs.",
+    "ext": "Tek bir ana takvim paylaşmak iki laboratuvar arasında maliyetli iş tekrarını önledi.",
+    "exs": [
+      { "k": "q", "en": "How did our automated script detect exact sentence duplication across nine thousand flashcards?", "tr": "Otomatik betiğimiz dokuz bin kelime kartı genelinde birebir cümle yinelemesini nasıl yakaladı?" },
+      { "k": "ex", "en": "Clear team boundaries eliminate unnecessary duplication of administrative forms.", "tr": "Net ekip sınırları idari formların gereksiz yere tekrarlanmasını ortadan kaldırır." }
+    ]
+  },
+  "B2-0650": {
+    "ex": "Astronomers classify Pluto as a dwarf planet orbiting in the icy Kuiper Belt.",
+    "ext": "Gök bilimciler Plüton'u buzlu Kuiper Kuşağı'nda dönen bir cüce gezegen olarak sınıflandırıyor.",
+    "exs": [
+      { "k": "q", "en": "Do compact dwarf lemon trees really bear full-sized fruit inside a sunny balcony pot?", "tr": "Bodur limon ağaçları güneşli bir balkon saksısında gerçekten tam boy meyve verir mi?" },
+      { "k": "ex", "en": "In fantasy folklore, skilled mountain dwarves forge legendary steel blades beneath stone halls.", "tr": "Fantastik halk masallarında usta dağ cüceleri taş salonların altında efsanevi çelik kılıçlar döver." }
+    ]
+  },
+  "B2-0651": {
+    "ex": "Traditional Anatolian rug weavers still extract rich crimson dye from dried madder roots.",
+    "ext": "Geleneksel Anadolu halı dokumacıları koyu kırmızı boyar maddeyi hâlâ kurutulmuş kökboya köklerinden elde ediyor.",
+    "exs": [
+      { "k": "q", "en": "Did the bright indigo dye from your new jeans bleed onto your white cotton socks?", "tr": "Yeni kot pantolonunun parlak çivit boyası beyaz pamuklu çoraplarına mı geçti?" },
+      { "k": "warn", "l": "dye (kumaş/saç boyası) vs paint (duvar/resim boyası) — homophone 'die'", "en": "Natural walnut-husk dye gives hand-spun wool a warm, lasting chestnut shade.", "tr": "Doğal ceviz kabuğu boyası elde eğrilmiş yüne sıcak ve kalıcı bir kestane tonu verir.", "n": "KELİME FARKI: Duvar, araba, tablo boyası = 'paint'; saç, kumaş, gıda boyası = 'dye' (çekimi: 'dyeing' — 'dying' = ölmek ile karıştırma!)." }
+    ]
+  },
+  "B2-0652": {
+    "ex": "A dynamic workshop leader keeps trainees engaged through live prototypes rather than endless slides.",
+    "ext": "Dinamik bir atölye lideri katılımcıları bitmeyen slaytlar yerine canlı prototiplerle ilgili tutar.",
+    "exs": [
+      { "k": "q", "en": "How does dynamic pricing adjust train fares during peak holiday travel weeks?", "tr": "Dinamik fiyatlandırma yoğun bayram seyahati haftalarında tren biletlerini nasıl ayarlıyor?" },
+      { "k": "ex", "en": "Istanbul's ferry terminals capture the dynamic rhythm of a city straddling two continents.", "tr": "İstanbul'un vapur iskeleleri iki kıtaya yayılan bir kentin hareketli ritmini yakalıyor." }
+    ]
+  }
+}

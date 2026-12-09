@@ -1,0 +1,314 @@
+{
+  "B1-0001": {
+    "ex": "The hikers had to abandon their climb when thick fog covered the mountain trail.",
+    "ext": "Yoğun sis dağ patikasını kaplayınca yürüyüşçüler tırmanışı bırakmak zorunda kaldı.",
+    "exs": [
+      { "k": "q", "en": "Why did the builders abandon the hotel project halfway through construction?", "tr": "İnşaatçılar otel projesini yapımın yarısında neden yarıda bıraktı?" },
+      { "k": "sense", "l": "terk etmek (bina, gemi, yer)", "en": "Villagers abandoned the old stone houses after the new highway bypassed the valley.", "tr": "Yeni otoyol vadiyi teğet geçince köylüler eski taş evleri terk etti." },
+      { "k": "sense", "l": "vazgeçmek (umut, fikir, alışkanlık)", "en": "Even after two rejections, she refused to abandon her dream of studying robotics.", "tr": "İki ret cevabından sonra bile robotik okuma hayalinden vazgeçmeyi reddetti." },
+      { "k": "sense", "l": "sıfat: terk edilmiş (abandoned)", "en": "The city turned an abandoned train depot into a bright public library.", "tr": "Şehir, terk edilmiş bir tren deposunu aydınlık bir halk kütüphanesine dönüştürdü." },
+      { "k": "warn", "l": "abandon vs leave (kalıcı/çaresiz bırakma)", "en": "Never abandon a pet when moving to a new apartment.", "tr": "Yeni bir daireye taşınırken bir evcil hayvanı asla terk etme.", "n": "FARK: 'leave' nötrdür ('leave the house'), 'abandon' ise bir şeyi veya birini kalıcı olarak, sorumluluktan vazgeçerek ya da zorunlu kalarak yüzüstü bırakmak demektir." }
+    ]
+  },
+  "B1-0010": {
+    "ex": "Dry kitchen towels quickly absorb spilled coffee before it stains the wooden table.",
+    "ext": "Kuru mutfak havluları, ahşap masayı lekelemeden önce dökülen kahveyi hızla emer.",
+    "exs": [
+      { "k": "q", "en": "How much carbon dioxide can a mature forest absorb in a single year?", "tr": "Olgun bir orman tek bir yılda ne kadar karbondioksit emebilir?" },
+      { "k": "sense", "l": "bilgiyi özümsemek / kavramak", "en": "Take short breaks every hour so your brain can actually absorb what you read.", "tr": "Beynin okuduklarını gerçekten özümseyebilsin diye her saat kısa molalar ver." },
+      { "k": "sense", "l": "dalıp gitmek (be absorbed in)", "en": "He was so absorbed in his chess game that he didn't hear the doorbell.", "tr": "Satranç oyununa öylesine dalmıştı ki kapı zilini duymadı." },
+      { "k": "sense", "l": "darbeyi / maliyeti karşılamak (soğurmak)", "en": "Good running shoes absorb impact and protect your knees on concrete roads.", "tr": "İyi koşu ayakkabıları darbeyi soğurur ve beton yollarda dizlerini korur." }
+    ]
+  },
+  "B1-0018": {
+    "ex": "All registered students have free access to the university's online journal archive.",
+    "ext": "Tüm kayıtlı öğrencilerin üniversitenin çevrimiçi dergi arşivine ücretsiz erişimi vardır.",
+    "exs": [
+      { "k": "q", "en": "Do guests on the ground floor have direct access to the garden?", "tr": "Zemin kattaki misafirlerin bahçeye doğrudan erişimi var mı?" },
+      { "k": "sense", "l": "erişim kazanmak (gain access to)", "en": "Use two-factor authentication so strangers cannot gain access to your email account.", "tr": "Yabancıların e-posta hesabına erişim sağlayamaması için iki aşamalı doğrulama kullan." },
+      { "k": "sense", "l": "ulaşım / giriş yolu", "en": "Heavy snow blocked access to three mountain villages overnight.", "tr": "Yoğun kar gece boyunca üç dağ köyüne ulaşımı kapattı." },
+      { "k": "warn", "l": "access SAYILAMAZ + daima 'access TO'", "en": "Every citizen deserves equal access to clean drinking water and healthcare.", "tr": "Her vatandaş temiz içme suyuna ve sağlık hizmetlerine eşit erişimi hak eder.", "n": "GRAMER TUZAĞI: İsim olarak 'access' sayılamaz ('an access' YANLIŞ!) ve her zaman 'to' edatıyla kullanılır ('access to the internet')." }
+    ]
+  },
+  "B1-0041": {
+    "ex": "It took a few weeks for the new interns to adapt to the fast studio schedule.",
+    "ext": "Yeni stajyerlerin hızlı stüdyo programına uyum sağlaması birkaç hafta sürdü.",
+    "exs": [
+      { "k": "q", "en": "How quickly did you adapt to living in a city with rainy winters?", "tr": "Kışları yağmurlu bir şehirde yaşamaya ne kadar çabuk uyum sağladın?" },
+      { "k": "sense", "l": "uyarlamak (kitap, film, tarif)", "en": "The director adapted a classic Turkish novel into a six-part television series.", "tr": "Yönetmen klasik bir Türk romanını altı bölümlük bir televizyon dizisine uyarladı." },
+      { "k": "sense", "l": "koşullara göre değiştirmek (adapt sth for)", "en": "We adapted the old garage for use as a quiet woodworking workshop.", "tr": "Eski garajı sessiz bir marangozluk atölyesi olarak kullanmak üzere uyarladık." },
+      { "k": "warn", "l": "adapt (uyum sağlamak) vs adopt (benimsemek / evlat edinmek)", "en": "Desert plants adapt to heat by storing water inside their thick leaves.", "tr": "Çöl bitkileri kalın yapraklarının içinde su depolayarak sıcağa uyum sağlar.", "n": "EN SIK KARIŞTIRILAN İKİLİ: 'adapt' (a = adjust, uyum sağlamak / uyarlamak) ile 'adopt' (o = own, evlat edinmek / benimsemek) tek harfle değişir! Ayrıca 'adapt TO + V-ing/isim' kullanılır." }
+    ]
+  },
+  "B1-0046": {
+    "ex": "Our neighbors adopted a friendly stray dog from the municipal animal shelter.",
+    "ext": "Komşularımız belediye hayvan barınağından cana yakın bir sokak köpeği sahiplendi.",
+    "exs": [
+      { "k": "q", "en": "When did the university adopt its new flexible remote-work policy?", "tr": "Üniversite yeni esnek uzaktan çalışma politikasını ne zaman benimsedi?" },
+      { "k": "sense", "l": "yöntem / yaklaşım benimsemek", "en": "Many small cafés have adopted reusable glass jars to cut down on plastic waste.", "tr": "Birçok küçük kafe plastik atığı azaltmak için yeniden kullanılabilir cam kavanozları benimsedi." },
+      { "k": "sense", "l": "evlat edinmek (çocuk)", "en": "They decided to adopt a child after five years of marriage.", "tr": "Beş yıllık evlilikten sonra bir çocuk evlat edinmeye karar verdiler." },
+      { "k": "warn", "l": "adopt (benimsemek) vs adapt (uyarlamak)", "en": "Our department adopted a clearer coding standard so newcomers could read projects easily.", "tr": "Bölümümüz yeni gelenlerin projeleri kolayca okuyabilmesi için daha net bir kodlama standardı benimsedi.", "n": "KARIŞTIRMA: 'adopt' = olduğu gibi kabul edip benimsemek veya evlat/hayvan sahiplenmek. 'adapt' = değiştirip uyarlamak, uyum sağlamak." }
+    ]
+  },
+  "B1-0048": {
+    "ex": "Battery technology has advanced rapidly over the past ten years.",
+    "ext": "Pil teknolojisi son on yılda hızla ilerledi.",
+    "exs": [
+      { "k": "q", "en": "Did your local basketball team advance to the national semifinals?", "tr": "Yerel basketbol takımın ulusal yarı finallere yükseldi mi?" },
+      { "k": "sense", "l": "kariyerde ilerlemek / yükselmek", "en": "Taking an evening project-management course helped her advance in her career.", "tr": "Akşam proje yönetimi kursuna gitmesi kariyerinde ilerlemesine yardımcı oldu." },
+      { "k": "sense", "l": "tarihi öne almak / avans vermek", "en": "The publisher agreed to advance the author part of her royalties before release.", "tr": "Yayıncı, kitabın çıkışından önce yazara telif ücretinin bir kısmını avans olarak vermeyi kabul etti." },
+      { "k": "sense", "l": "kalıp: önceden (in advance)", "en": "Book your high-speed train seats at least a week in advance to save money.", "tr": "Tasarruf etmek için hızlı tren koltuklarını en az bir hafta önceden ayırt." }
+    ]
+  },
+  "B1-0055": {
+    "ex": "Lack of sleep can seriously affect your concentration and mood the next day.",
+    "ext": "Uyku eksikliği ertesi gün odaklanmanı ve ruh hâlini ciddi şekilde etkileyebilir.",
+    "exs": [
+      { "k": "q", "en": "How will the new bridge construction affect morning bus routes?", "tr": "Yeni köprü inşaatı sabah otobüs güzergâhlarını nasıl etkileyecek?" },
+      { "k": "sense", "l": "duygusal olarak etkilemek / sarsmak", "en": "The documentary about disappearing wetlands deeply affected everyone in the hall.", "tr": "Yok olan sulak alanlarla ilgili belgesel salondaki herkesi derinden etkiledi." },
+      { "k": "sense", "l": "hastalık / hava koşulları etkilemek", "en": "Seasonal allergies mostly affect people during spring and early summer.", "tr": "Mevsimsel alerjiler insanları çoğunlukla ilkbahar ve yaz başında etkiler." },
+      { "k": "warn", "l": "affect (FİİL) vs effect (İSİM) — asla 'affect on' yok!", "en": "Stress affects your memory directly, and its effect shows up during exams.", "tr": "Stres hafızanı doğrudan etkiler ve etkisi sınavlarda ortaya çıkar.", "n": "ALTIN B1 KURALI: 'affect' FİİLDİR (etkilemek — 'on' almaz: 'affect my work'). 'effect' İSİMDİR (etki — 'have an effect on'). İpucu: A = Action (fiil), E = End result (isim)." }
+    ]
+  },
+  "B1-0057": {
+    "ex": "We couldn't afford to rent an apartment right next to the university campus.",
+    "ext": "Üniversite kampüsünün hemen yanında bir daire kiralamaya maddi gücümüz yetmedi.",
+    "exs": [
+      { "k": "q", "en": "Can your startup afford a full-time designer this year?", "tr": "Girişimin bu yıl tam zamanlı bir tasarımcının maliyetini karşılayabilir mi?" },
+      { "k": "sense", "l": "zaman / risk göze alabilmek", "en": "We cannot afford to waste another day before the client presentation.", "tr": "Müşteri sunumundan önce bir gün daha boşa harcamayı göze alamayız." },
+      { "k": "sense", "l": "fırsat / imkân sunmak (resmî)", "en": "The rooftop terrace affords a sweeping view of the entire harbor.", "tr": "Çatı terası tüm limanın geniş bir manzarasını sunuyor." },
+      { "k": "warn", "l": "afford TO + fiil (asla 'afford -ing' değil!)", "en": "If we save a little every month, we will be able to afford to visit Japan next spring.", "tr": "Her ay biraz biriktirirsek gelecek bahar Japonya'yı ziyaret etmeye gücümüz yetecek.", "n": "GRAMER KURALI: 'afford' neredeyse her zaman 'can / could / be able to' ile kullanılır ve ardından fiil gelirse mutlaka 'to + V1' alır ('afford to buy', asla 'afford buying' değil)." }
+    ]
+  },
+  "B1-0064": {
+    "ex": "Emergency medical aid reached the earthquake zone within six hours.",
+    "ext": "Acil tıbbi yardım altı saat içinde deprem bölgesine ulaştı.",
+    "exs": [
+      { "k": "q", "en": "Did international volunteers aid local teams in clearing the blocked roads?", "tr": "Uluslararası gönüllüler kapalı yolları açmada yerel ekiplere yardım etti mi?" },
+      { "k": "sense", "l": "ilk yardım / yardımcı araç (first aid / hearing aid)", "en": "Every driver should keep a basic first-aid kit in the trunk of their car.", "tr": "Her sürücü arabasının bagajında temel bir ilk yardım çantası bulundurmalıdır." },
+      { "k": "sense", "l": "fiil: desteklemek / kolaylaştırmak", "en": "Color-coded maps aid travelers in finding the right metro line quickly.", "tr": "Renk kodlu haritalar yolcuların doğru metro hattını hızla bulmasına yardımcı olur." },
+      { "k": "warn", "l": "aid (sayılamaz: yardım) vs an aid (sayılabilir: yardımcı araç)", "en": "Visual aids like charts and diagrams make technical talks much easier to follow.", "tr": "Grafik ve şema gibi görsel araçlar teknik konuşmaları takip etmeyi çok kolaylaştırır.", "n": "FARK: 'financial/medical aid' sayılamaz ('an aid' denmez); ama 'a visual aid / a hearing aid' (= yardımcı araç) sayılabilir ve çoğul olur." }
+    ]
+  },
+  "B1-0065": {
+    "ex": "The main aim of this free workshop is to help students speak English with confidence.",
+    "ext": "Bu ücretsiz atölyenin ana amacı, öğrencilerin İngilizceyi özgüvenle konuşmasına yardımcı olmaktır.",
+    "exs": [
+      { "k": "q", "en": "What is your primary aim for the next twelve months of your career?", "tr": "Kariyerinin önündeki on iki ayı için temel hedefin nedir?" },
+      { "k": "sense", "l": "nişan alma / isabet (take aim)", "en": "The archer took careful aim before releasing the arrow toward the target.", "tr": "Okçu, oku hedefe doğru bırakmadan önce dikkatlice nişan aldı." },
+      { "k": "sense", "l": "kalıp: amacıyla (with the aim of + V-ing)", "en": "They launched the neighborhood garden with the aim of bringing families together.", "tr": "Aileleri bir araya getirmek amacıyla mahalle bahçesini başlattılar." },
+      { "k": "warn", "l": "with the aim OF + V-ing vs aim TO + V1", "en": "Our club started a podcast with the aim of sharing real engineering stories.", "tr": "Kulübümüz gerçek mühendislik hikâyelerini paylaşmak amacıyla bir podcast başlattı.", "n": "GRAMER KALIBI: İsimle 'with the aim of + V-ing' ('with the aim of improving'), fiil olarak 'aim to + V1' ('We aim to finish by June') veya 'aim at + hedef' kullanılır." }
+    ]
+  },
+  "B1-0076": {
+    "ex": "Cycling to work is a healthy alternative to sitting in rush-hour traffic.",
+    "ext": "İşe bisikletle gitmek, yoğun saat trafiğinde beklemeye sağlıklı bir alternatiftir.",
+    "exs": [
+      { "k": "q", "en": "Did the airline offer you an alternative flight when the evening plane was cancelled?", "tr": "Akşam uçağı iptal edildiğinde havayolu sana alternatif bir uçuş sundu mu?" },
+      { "k": "sense", "l": "sıfat: alternatif (enerji, yol, plan)", "en": "Solar and wind are the fastest-growing alternative energy sources in the country.", "tr": "Güneş ve rüzgâr, ülkede en hızlı büyüyen alternatif enerji kaynaklarıdır." },
+      { "k": "sense", "l": "başka çaresi olmamak (have no alternative but to)", "en": "When the bridge closed, drivers had no alternative but to take the coastal ferry.", "tr": "Köprü kapanınca sürücülerin kıyı feribotunu kullanmaktan başka çaresi kalmadı." },
+      { "k": "warn", "l": "alternative TO (asla 'alternative of / for' değil!)", "en": "Oat milk has become a popular alternative to regular dairy milk in cafés.", "tr": "Yulaf sütü kafelerde normal inek sütüne popüler bir alternatif hâline geldi.", "n": "EDAT KURALI: İsim olan 'alternative' her zaman 'TO' edatıyla bağlanır: 'an alternative to driving'. Ayrıca 'have no alternative but to + V1' çok sık çıkan bir B1 kalıbıdır." }
+    ]
+  },
+  "B1-0082": {
+    "ex": "Cooking at home saves a surprising amount of money over a whole year.",
+    "ext": "Evde yemek yapmak bir yıl boyunca şaşırtıcı miktarda para tasarrufu sağlar.",
+    "exs": [
+      { "k": "q", "en": "What is the total amount due on this month's electricity bill?", "tr": "Bu ayki elektrik faturasında ödenmesi gereken toplam tutar nedir?" },
+      { "k": "sense", "l": "tutar / meblağ (para)", "en": "Please double-check the exact amount before confirming the bank transfer.", "tr": "Banka havalesini onaylamadan önce kesin tutarı iki kez kontrol et lütfen." },
+      { "k": "sense", "l": "büyük / küçük miktar (a large/small amount of)", "en": "Building a good mobile app requires a huge amount of patience and testing.", "tr": "İyi bir mobil uygulama yapmak çok büyük miktarda sabır ve test gerektirir." },
+      { "k": "warn", "l": "amount of (SAYILAMAZ) vs number of (SAYILABİLİR)", "en": "A large amount of snow fell overnight, while a small number of buses kept running.", "tr": "Gece boyunca büyük miktarda kar yağarken az sayıda otobüs çalışmaya devam etti.", "n": "EN SIK B1 HATASI: 'amount of' YALNIZCA sayılamayan isimlerle kullanılır ('amount of water / time / money'). Sayılabilen çoğul isimler için 'number of' ('a large number of people', asla 'amount of people' değil!) kullan." }
+    ]
+  },
+  "B1-0087": {
+    "ex": "A right angle in geometry measures exactly ninety degrees.",
+    "ext": "Geometride dik açı tam olarak doksan derece ölçülür.",
+    "exs": [
+      { "k": "q", "en": "Have you tried looking at this budget problem from a completely different angle?", "tr": "Bu bütçe sorununa tamamen farklı bir bakış açısından bakmayı denedin mi?" },
+      { "k": "sense", "l": "fotoğraf / kamera açısı", "en": "She crouched down to shoot the historic tower from a dramatic low angle.", "tr": "Tarihî kuleyi çarpıcı bir alt açıdan çekmek için çömeldi." },
+      { "k": "sense", "l": "bakış açısı / yaklaşım (from every angle)", "en": "Before signing the lease, our lawyer examined the contract from every possible angle.", "tr": "Kira sözleşmesini imzalamadan önce avukatımız sözleşmeyi her olası açıdan inceledi." },
+      { "k": "warn", "l": "angle (açı) vs angel (melek) — yazım tuzağı!", "en": "Adjust the laptop screen angle slightly so the window glare disappears.", "tr": "Pencere parlamasının kaybolması için dizüstü bilgisayar ekranının açısını hafifçe ayarla.", "n": "YAZIM TUZAĞI: 'angle' (açı, -le) ile 'angel' (melek, -el) çok sık karıştırılır! İpucu: triANGLE = üçgen (angle = açı)." }
+    ]
+  },
+  "B1-0090": {
+    "ex": "The airline announced a thirty-minute delay over the terminal loudspeaker.",
+    "ext": "Havayolu terminal hoparlöründen otuz dakikalık bir gecikme duyurdu.",
+    "exs": [
+      { "k": "q", "en": "When will the committee announce the winners of the design competition?", "tr": "Komite tasarım yarışmasının kazananlarını ne zaman açıklayacak?" },
+      { "k": "sense", "l": "resmen ilan etmek (announce that)", "en": "The mayor announced that three new bike lanes will open before summer.", "tr": "Belediye başkanı yazdan önce üç yeni bisiklet yolunun açılacağını ilan etti." },
+      { "k": "sense", "l": "kişisel haber duyurmak (nişan, emeklilik)", "en": "They happily announced their engagement at the family dinner on Saturday.", "tr": "Cumartesi günkü aile yemeğinde nişanlandıklarını mutlulukla duyurdular." },
+      { "k": "warn", "l": "announce TO sb (asla 'announce me' değil!)", "en": "The principal announced the new exam dates to all students during assembly.", "tr": "Müdür yeni sınav tarihlerini tören sırasında tüm öğrencilere duyurdu.", "n": "GRAMER TUZAĞI: 'tell me' doğrudur ama 'announce me' YANLIŞTIR! Birine duyurmak için 'announce sth TO sb' ('announced the news to us') kullanılır." }
+    ]
+  },
+  "B1-0106": {
+    "ex": "The hospital launched an urgent appeal for blood donors after the storm.",
+    "ext": "Hastane fırtınadan sonra kan bağışçıları için acil bir çağrı başlattı.",
+    "exs": [
+      { "k": "q", "en": "What is the main appeal of living in a small coastal town instead of a big city?", "tr": "Büyük bir şehir yerine küçük bir sahil kasabasında yaşamanın başlıca cazibesi nedir?" },
+      { "k": "sense", "l": "cazibe / çekicilik (have appeal)", "en": "Simple handwritten notes still have a timeless appeal in our digital age.", "tr": "Sade el yazısı notlar dijital çağımızda hâlâ zamansız bir cazibeye sahip." },
+      { "k": "sense", "l": "hukuk: temyiz / itiraz başvurusu", "en": "His lawyer filed an appeal against the parking fine within seven days.", "tr": "Avukatı yedi gün içinde park cezasına karşı itiraz başvurusunda bulundu." },
+      { "k": "sense", "l": "kalıp: çağrıda bulunmak (make an appeal)", "en": "The rescue group made a public appeal for warm blankets and dry food.", "tr": "Kurtarma grubu sıcak battaniye ve kuru gıda için halka çağrıda bulundu." }
+    ]
+  },
+  "B1-0113": {
+    "ex": "Our teacher uses a practical, conversation-first approach to learning grammar.",
+    "ext": "Öğretmenimiz dil bilgisini öğrenmede pratik ve konuşma odaklı bir yaklaşım kullanıyor.",
+    "exs": [
+      { "k": "q", "en": "Do you prefer a step-by-step approach when solving difficult math problems?", "tr": "Zor matematik problemlerini çözerken adım adım bir yaklaşımı mı tercih edersin?" },
+      { "k": "sense", "l": "yaklaşma / geliş (mevsim, fırtına, uçak)", "en": "Birds began flying south at the approach of cold autumn weather.", "tr": "Soğuk sonbahar havasının yaklaşmasıyla kuşlar güneye uçmaya başladı." },
+      { "k": "sense", "l": "iniş / giriş yolu", "en": "Passengers tightened their seatbelts during the plane's final approach to Ankara.", "tr": "Uçağın Ankara'ya son yaklaşması sırasında yolcular emniyet kemerlerini sıktı." },
+      { "k": "warn", "l": "isim: approach TO vs fiil: approach (edatsız!)", "en": "We need a fresh approach to saving water before dry summer months arrive.", "tr": "Kurak yaz ayları gelmeden su tasarrufuna yönelik taze bir yaklaşıma ihtiyacımız var.", "n": "EDAT KURALI: İsim olan 'approach' (= yaklaşım/yöntem) 'TO + isim/V-ing' alır ('approach to teaching'). Fiil olarak kullanıldığında ise edat ALMAZ ('approach the building', asla 'approach to the building' değil)." }
+    ]
+  },
+  "B1-0115": {
+    "ex": "The city council approved the budget for two new neighborhood parks.",
+    "ext": "Belediye meclisi iki yeni mahalle parkının bütçesini onayladı.",
+    "exs": [
+      { "k": "q", "en": "Did your parents approve of your plan to take a gap year before university?", "tr": "Anne baban üniversiteden önce bir ara yıl verme planını onayladı mı?" },
+      { "k": "sense", "l": "tasvip etmek / uygun bulmak (approve of)", "en": "Most residents strongly approve of turning the central square into a car-free zone.", "tr": "Mahalle sakinlerinin çoğu merkez meydanın araçsız bölgeye dönüştürülmesini güçlü biçimde destekliyor." },
+      { "k": "warn", "l": "approve sth (resmî onay) vs approve OF sth (tasvip etmek)", "en": "My manager approved my vacation request, even though she didn't approve of flying overnight.", "tr": "Müdürüm gece uçmamı pek tasvip etmese de izin talebimi onayladı.", "n": "İNCE FARK: Resmî izin/onay verirken edatsız 'approve a plan/request' kullanılır. Kişisel olarak beğenmek/tasvip etmek için mutlaka 'approve OF + isim/V-ing' kullanılır." }
+    ]
+  },
+  "B1-0118": {
+    "ex": "Unexpected problems often arise when two teams skip the planning stage.",
+    "ext": "İki ekip planlama aşamasını atladığında sık sık beklenmedik sorunlar ortaya çıkar.",
+    "exs": [
+      { "k": "q", "en": "What should we do if any technical difficulties arise during the live demo?", "tr": "Canlı demo sırasında herhangi bir teknik aksaklık ortaya çıkarsa ne yapmalıyız?" },
+      { "k": "sense", "l": "bir şeyden kaynaklanmak (arise from / out of)", "en": "Many workplace misunderstandings arise from hurried emails rather than bad intentions.", "tr": "İş yerindeki birçok yanlış anlaşılma kötü niyetten çok aceleyle yazılmış e-postalardan kaynaklanır." },
+      { "k": "sense", "l": "fırsat doğmak", "en": "Take the internship immediately if the opportunity arises next semester.", "tr": "Gelecek dönem fırsat doğarsa stajı hemen kabul et." },
+      { "k": "warn", "l": "düzensiz fiil: arise – arose – arisen (asla nesne almaz!)", "en": "A heated debate arose after the committee published the draft traffic rules.", "tr": "Komite taslak trafik kurallarını yayımladıktan sonra hararetli bir tartışma doğdu.", "n": "GRAMER KURALI: 'arise' düzensizdir (arise – arose – arisen) ve geçişsizdir (nesne almaz, edilgen yapılmaz: 'A problem arose', asla 'was arisen' değil)." }
+    ]
+  },
+  "B1-0121": {
+    "ex": "Could you arrange a brief video call with the supplier for Tuesday morning?",
+    "ext": "Salı sabahı için tedarikçiyle kısa bir görüntülü görüşme ayarlayabilir misin?",
+    "exs": [
+      { "k": "q", "en": "Who arranged the chairs in a semicircle for the reading club?", "tr": "Okuma kulübü için sandalyeleri yarım daire şeklinde kim düzenledi?" },
+      { "k": "sense", "l": "düzenlemek / dizmek (sıraya koymak)", "en": "She arranged all her spices in alphabetical order along the kitchen shelf.", "tr": "Tüm baharatlarını mutfak rafı boyunca alfabetik sırayla dizdi." },
+      { "k": "sense", "l": "sözleşmek / kararlaştırmak (arrange to + V1)", "en": "We arranged to meet outside the cinema twenty minutes before the show.", "tr": "Gösterimden yirmi dakika önce sinemanın önünde buluşmak üzere anlaştık." },
+      { "k": "warn", "l": "arrange FOR sb TO do sth", "en": "The hotel arranged for a shuttle bus to pick us up from the ferry terminal.", "tr": "Otel, bizi feribot terminalinden alması için bir servis otobüsü ayarladı.", "n": "GRAMER KALIBI: Birinin bir şey yapmasını ayarlarken 'arrange someone to do' YANLIŞTIR! Doğrusu: 'arrange FOR someone TO do something' ('arranged for a taxi to wait')." }
+    ]
+  },
+  "B1-0134": {
+    "ex": "Two trained paramedics assisted the injured cyclist until the ambulance arrived.",
+    "ext": "İki eğitimli sağlık görevlisi ambulans gelene kadar yaralı bisikletçiye yardım etti.",
+    "exs": [
+      { "k": "q", "en": "May I assist you with finding the right size in our winter jacket section?", "tr": "Kışlık mont bölümümüzde doğru bedeni bulmanızda size yardımcı olabilir miyim?" },
+      { "k": "sense", "l": "katkıda bulunmak / işinde yardım etmek (assist in + V-ing)", "en": "Student volunteers assisted in organizing the university's annual career fair.", "tr": "Öğrenci gönüllüler üniversitenin yıllık kariyer fuarını düzenlemeye yardımcı oldu." },
+      { "k": "warn", "l": "assist (yardım etmek) — 'katılmak' DEĞİLDİR! + assist sb WITH/IN", "en": "Our customer service team is happy to assist you with any booking changes.", "tr": "Müşteri hizmetleri ekibimiz her türlü rezervasyon değişikliğinde size yardımcı olmaktan mutluluk duyar.", "n": "YALANCI EŞDEĞER / EDAT: 'assist' = yardım etmek (asla 'toplantıya katılmak' değil; o 'attend'!). Yapısı: 'assist sb with sth' veya 'assist (sb) in + V-ing'." }
+    ]
+  },
+  "B1-0137": {
+    "ex": "Don't assume the train is on time without checking the departure board first.",
+    "ext": "Önce kalkış panosuna bakmadan trenin zamanında olduğunu varsayma.",
+    "exs": [
+      { "k": "q", "en": "Why did everyone assume the quiet student wouldn't want to lead the debate?", "tr": "Herkes sessiz öğrencinin münazaraya liderlik etmek istemeyeceğini neden varsaydı?" },
+      { "k": "sense", "l": "sorumluluk / görev üstlenmek", "en": "She will assume full responsibility for the European branch starting in April.", "tr": "Nisandan itibaren Avrupa şubesinin tam sorumluluğunu üstlenecek." },
+      { "k": "sense", "l": "biçim / rol kazanmak (assume a role/form)", "en": "Clean energy has assumed a central role in every modern urban plan.", "tr": "Temiz enerji her modern şehir planında merkezi bir rol üstlendi." },
+      { "k": "warn", "l": "assume (kanıt olmadan varsaymak) vs guess (tahmin etmek)", "en": "I assumed you had already read the email, so I didn't mention the room change.", "tr": "E-postayı çoktan okuduğunu varsaydım, bu yüzden oda değişikliğinden bahsetmedim.", "n": "ANLAM FARKI: 'assume' bir şeyi kanıt olmadan doğru kabul edip ona göre hareket etmektir ('assume that...'); 'guess' ise bilmeden tahminde bulunmaktır." }
+    ]
+  },
+  "B1-0141": {
+    "ex": "Earth's thin atmosphere protects living things from harmful solar radiation.",
+    "ext": "Dünya'nın ince atmosferi canlıları zararlı güneş radyasyonundan korur.",
+    "exs": [
+      { "k": "q", "en": "What kind of atmosphere do you look for when choosing a café to study in?", "tr": "Ders çalışmak için bir kafe seçerken nasıl bir ortam ararsın?" },
+      { "k": "sense", "l": "ortam / hava (bir yerin duygusal havası)", "en": "Warm lighting and soft jazz gave the small bookstore a welcoming atmosphere.", "tr": "Sıcak aydınlatma ve yumuşak caz, küçük kitapçıya samimi bir ortam kattı." },
+      { "k": "sense", "l": "gergin / dostane hava (ilişki, toplantı)", "en": "A few friendly jokes at the start broke the tense atmosphere in the interview room.", "tr": "Başlangıçtaki birkaç samimi şaka mülakat odasındaki gergin havayı dağıttı." },
+      { "k": "warn", "l": "'the atmosphere' (gezegen) vs 'a ... atmosphere' (ortam)", "en": "Our workshop has a relaxed atmosphere where beginners feel safe asking questions.", "tr": "Atölyemizde yeni başlayanların soru sormaktan çekinmediği rahat bir ortam var.", "n": "ARTİKEL İPUCU: Dünya'nın atmosferinden söz ederken 'the atmosphere', bir mekânın havasını/ortamını sıfatla anlatırken tekil 'a warm/friendly atmosphere' kullanılır." }
+    ]
+  },
+  "B1-0146": {
+    "ex": "More than two hundred engineers attended the robotics conference in Ankara.",
+    "ext": "Ankara'daki robotik konferansına iki yüzden fazla mühendis katıldı.",
+    "exs": [
+      { "k": "q", "en": "Which high school did you attend before moving to Istanbul for university?", "tr": "Üniversite için İstanbul'a taşınmadan önce hangi liseye gittin?" },
+      { "k": "sense", "l": "düzenli devam etmek (okul, kurs, ders)", "en": "She attends evening Spanish classes twice a week after work.", "tr": "İşten sonra haftada iki kez akşam İspanyolca derslerine devam ediyor." },
+      { "k": "sense", "l": "ilgilenmek / bakmak (attend to)", "en": "Excuse me for a moment while I attend to an urgent phone call.", "tr": "Acil bir telefon görüşmesiyle ilgilenirken bana bir dakikalığına müsaade et." },
+      { "k": "warn", "l": "attend + ETKİNLİK (asla 'attend TO a meeting' değil!)", "en": "All team members must attend the safety briefing on Monday morning.", "tr": "Tüm ekip üyeleri pazartesi sabahındaki güvenlik bilgilendirmesine katılmalıdır.", "n": "EN SIK TÜRKÇE TUZAĞI: Türkçede 'toplantıya katılmak' (-e) dediğimiz için 'attend to a meeting' demek YANLIŞTIR! 'attend' doğrudan nesne alır: 'attend a meeting / class / wedding'. ('attend to' = bir işle/hastayla ilgilenmek demektir.)" }
+    ]
+  },
+  "B1-0149": {
+    "ex": "Only the building supervisor has the authority to approve after-hours entry.",
+    "ext": "Mesai dışı girişi onaylama yetkisi yalnızca bina sorumlusundadır.",
+    "exs": [
+      { "k": "q", "en": "Which local authority is responsible for repairing streetlights on this avenue?", "tr": "Bu caddedeki sokak lambalarını tamir etmekten hangi yerel makam sorumlu?" },
+      { "k": "sense", "l": "yetkililer / resmî makamlar (the authorities)", "en": "Port authorities closed the ferry piers until the strong wind calmed down.", "tr": "Liman yetkilileri şiddetli rüzgâr dinene kadar feribot iskelelerini kapattı." },
+      { "k": "sense", "l": "alanında uzman / otorite (an authority on)", "en": "Professor Kaya is widely recognized as an international authority on earthquake engineering.", "tr": "Profesör Kaya, deprem mühendisliği alanında uluslararası bir otorite olarak yaygın biçimde tanınır." },
+      { "k": "warn", "l": "authority (yetki, sayılamaz) vs the authorities (yetkililer, çoğul)", "en": "She spoke with quiet authority, and the noisy hall fell completely silent.", "tr": "Sakin bir otoriteyle konuştu ve gürültülü salon tamamen sessizliğe büründü.", "n": "KULLANIM: 'yetki/otorite' anlamında sayılamaz ('have authority over'). Resmî makamlar/yetkililer anlamında her zaman çoğul kullanılır: 'the local authorities' (çoğul fiil alır)." }
+    ]
+  },
+  "B1-0151": {
+    "ex": "Fresh figs are usually only available in local markets during late summer.",
+    "ext": "Taze incir genellikle yalnızca yaz sonunda yerel pazarlarda bulunur.",
+    "exs": [
+      { "k": "q", "en": "Are you available for a quick fifteen-minute chat tomorrow morning?", "tr": "Yarın sabah on beş dakikalık kısa bir sohbet için müsait misin?" },
+      { "k": "sense", "l": "müsait (kişi / oda / koltuk)", "en": "I'm sorry, all window seats on the morning train are no longer available.", "tr": "Üzgünüm, sabah trenindeki tüm cam kenarı koltuklar artık dolu." },
+      { "k": "sense", "l": "erişilebilir / indirilebilir (available to / for)", "en": "The study guide is available to download for free on the course website.", "tr": "Çalışma kılavuzu ders web sitesinden ücretsiz olarak indirilebilir." },
+      { "k": "warn", "l": "available FOR (amaç/zaman) vs available TO (kişi)", "en": "Scholarships are available to undergraduate students who maintain strong grades.", "tr": "Burslar yüksek not ortalamasını koruyan lisans öğrencilerinin kullanımına açıktır.", "n": "EDAT KURALI: Bir şeye/zamana müsait olmak: 'available for a meeting / for rent'. Birinin erişimine açık olmak: 'available to everyone / to students'." }
+    ]
+  },
+  "B1-0184": {
+    "ex": "Our university volleyball team beat last year's champions in three straight sets!",
+    "ext": "Üniversite voleybol takımımız geçen yılın şampiyonlarını üst üste üç sette yendi!",
+    "exs": [
+      { "k": "q", "en": "Can you hear your own heart beat faster right before a public speech?", "tr": "Topluluk önünde konuşmadan hemen önce kendi kalbinin daha hızlı attığını duyabiliyor musun?" },
+      { "k": "sense", "l": "kalp atmak / ritim tutmak", "en": "My heart was beating so fast as I opened the exam results email.", "tr": "Sınav sonucu e-postasını açarken kalbim o kadar hızlı atıyordu ki." },
+      { "k": "sense", "l": "çırpmak (yumurta, krema — mutfak)", "en": "Beat two eggs with a pinch of salt before pouring them into the warm pan.", "tr": "Sıcak tavaya dökmeden önce iki yumurtayı bir tutam tuzla çırp." },
+      { "k": "sense", "l": "rekor kırmak / daha iyisini yapmak", "en": "Nothing beats a glass of cold lemonade after walking uphill in July.", "tr": "Temmuzda yokuş yukarı yürüdükten sonra bir bardak soğuk limonatanın yerini hiçbir şey tutmaz." },
+      { "k": "sense", "l": "trafiği / kalabalığı atlatmak (beat the traffic/rush)", "en": "We left at six thirty in the morning to beat the weekend bridge traffic.", "tr": "Hafta sonu köprü trafiğine yakalanmamak için sabah altı buçukta yola çıktık." },
+      { "k": "warn", "l": "beat (rakibi yenmek) vs win (maçı/ödülü kazanmak) + beat–beat–beaten", "en": "We beat our rivals three to one, and finally won the regional cup.", "tr": "Rakiplerimizi üçe bir yendik ve sonunda bölge kupasını kazandık.", "n": "EN SIK B1 HATASI: 'beat + RAKİP/TAKIM' ('beat the other team'), 'win + MAÇ/ÖDÜL' ('win the match/medal' — asla 'win the other team' değil!). Düzensiz fiil: beat – beat – beaten." }
+    ]
+  },
+  "B1-0194": {
+    "ex": "Regular morning walks bring lasting benefits for both sleep and concentration.",
+    "ext": "Düzenli sabah yürüyüşleri hem uyku hem de odaklanma için kalıcı faydalar sağlar.",
+    "exs": [
+      { "k": "q", "en": "What extra benefits come with this full-time engineering contract?", "tr": "Bu tam zamanlı mühendislik sözleşmesiyle birlikte hangi yan haklar geliyor?" },
+      { "k": "sense", "l": "yan hak / sosyal yardım (iş, devlet)", "en": "The job package includes health insurance, meal vouchers, and other staff benefits.", "tr": "İş paketi sağlık sigortası, yemek kartı ve diğer çalışan yan haklarını içeriyor." },
+      { "k": "sense", "l": "kalıp: yararına (for the benefit of)", "en": "The volunteers planted three hundred trees for the benefit of future generations.", "tr": "Gönüllüler gelecek nesillerin yararına üç yüz ağaç dikti." },
+      { "k": "sense", "l": "iyi niyetle değerlendirmek (give the benefit of the doubt)", "en": "He has never missed a deadline before, so let's give him the benefit of the doubt.", "tr": "Daha önce hiç teslim tarihi kaçırmadı, o yüzden bu kez ona iyi niyetle yaklaşalım." }
+    ]
+  },
+  "B1-0216": {
+    "ex": "Sharing a small kitchen during university created a lifelong bond between the four roommates.",
+    "ext": "Üniversitede küçük bir mutfağı paylaşmak dört ev arkadaşı arasında ömür boyu süren bir bağ oluşturdu.",
+    "exs": [
+      { "k": "q", "en": "What kinds of shared activities strengthen the bond between parents and teenagers?", "tr": "Hangi ortak etkinlikler ebeveynlerle gençler arasındaki bağı güçlendirir?" },
+      { "k": "sense", "l": "kimya / malzeme: kimyasal bağ / yapışma", "en": "Water molecules are held together by strong chemical bonds between hydrogen and oxygen.", "tr": "Su molekülleri hidrojen ve oksijen arasındaki güçlü kimyasal bağlarla bir arada tutulur." },
+      { "k": "sense", "l": "finans: devlet / şirket tahvili", "en": "Conservative investors often keep part of their savings in government bonds.", "tr": "Temkinli yatırımcılar birikimlerinin bir kısmını genellikle devlet tahvillerinde tutar." },
+      { "k": "sense", "l": "ortak bağ / tutkal etkisi", "en": "Their mutual love of jazz became an instant bond on the first day of work.", "tr": "Ortak caz sevgileri işin ilk gününde anında bir bağ hâline geldi." }
+    ]
+  },
+  "B1-0220": {
+    "ex": "Remember to carry your passport whenever you cross an international border.",
+    "ext": "Uluslararası bir sınırı ne zaman geçersen geç pasaportunu yanında taşımayı unutma.",
+    "exs": [
+      { "k": "q", "en": "How long did the bus wait at the border checkpoint last night?", "tr": "Otobüs dün gece sınır kontrol noktasında ne kadar bekledi?" },
+      { "k": "sense", "l": "kenar şeridi / çerçeve (halı, bahçe, sayfa)", "en": "She painted a thin gold border around the handmade wedding invitation.", "tr": "El yapımı düğün davetiyesinin etrafına ince bir altın kenar şeridi çizdi." },
+      { "k": "warn", "l": "border (ülke sınırı) vs limit (üst sınır) vs edge (fiziksel kenar)", "en": "The river forms a natural border between the two neighboring countries.", "tr": "Nehir, iki komşu ülke arasında doğal bir sınır oluşturuyor.", "n": "FARK: 'border' ülkeler/bölgeler arası sınır ('cross the border'); 'limit' izin verilen üst sınır ('speed limit'); 'edge' bir masanın/uçurumun fiziksel kenarıdır ('edge of the table')." }
+    ]
+  },
+  "B1-0224": {
+    "ex": "Check the platform screen carefully to make sure you board the train bound for Izmir.",
+    "ext": "İzmir yönüne giden trene bindiğinden emin olmak için peron ekranını dikkatle kontrol et.",
+    "exs": [
+      { "k": "q", "en": "With so many hours of practice, aren't you bound to pass the speaking test?", "tr": "Bu kadar saat pratikle konuşma sınavını kesinlikle geçecek değil misin?" },
+      { "k": "sense", "l": "kesinlikle olacak / kaçınılmaz (be bound to + V1)", "en": "If you leave your wet boots near the radiator, they are bound to dry by morning.", "tr": "Islak botlarını kaloriferin yanına bırakırsan sabaha kadar mutlaka kuruyacaktır." },
+      { "k": "sense", "l": "yükümlü / sözleşmeyle bağlı (be bound by)", "en": "Doctors are legally and ethically bound by patient confidentiality.", "tr": "Doktorlar yasal ve etik olarak hasta gizliliğiyle yükümlüdür." },
+      { "k": "sense", "l": "ciltli (kitap) / bağlı", "en": "The library still keeps a leather-bound dictionary from the nineteenth century.", "tr": "Kütüphane hâlâ on dokuzuncu yüzyıldan kalma deri ciltli bir sözlük saklıyor." },
+      { "k": "warn", "l": "be bound TO + V1 (= kesinlikle olacak) vs be bound FOR (= -e gidiyor)", "en": "The cargo ship bound for Rotterdam is bound to face rough waves tonight.", "tr": "Rotterdam'a giden yük gemisinin bu gece sert dalgalarla karşılaşması kaçınılmaz.", "n": "İKİ BÜYÜK KALIP: 'be bound to + V1' = kesinlikle/mutlaka olacak; 'be bound for + yer' = bir yere doğru yolda olmak (uçak, gemi, tren)." }
+    ]
+  },
+  "B1-0259": {
+    "ex": "A frozen water pipe burst in the basement during the coldest night of January.",
+    "ext": "Ocak ayının en soğuk gecesinde bodrumda donmuş bir su borusu patladı.",
+    "exs": [
+      { "k": "q", "en": "Did the whole room suddenly burst into laughter when the microphone squeaked?", "tr": "Mikrofon cızırdadığında bütün oda aniden kahkahaya mı boğuldu?" },
+      { "k": "sense", "l": "aniden ağlamaya/gülmeye başlamak (burst into tears / burst out laughing)", "en": "When she saw her grandparents waiting at the airport gate, she burst into tears of joy.", "tr": "Büyükanne ve büyükbabasını havaalanı kapısında beklerken görünce sevinçten gözyaşlarına boğuldu." },
+      { "k": "sense", "l": "hızla dalmak / içeri fırlamak (burst into)", "en": "The excited kids burst into the kitchen asking when the cake would be ready.", "tr": "Heyecanlı çocuklar kekin ne zaman hazır olacağını sorarak mutfağa daldı." },
+      { "k": "sense", "l": "dopdolu olmak (bursting with)", "en": "In April, the botanical park is bursting with bright red and yellow tulips.", "tr": "Nisanda botanik parkı parlak kırmızı ve sarı lalelerle dolup taşar." },
+      { "k": "warn", "l": "düzensiz fiil: burst – burst – burst (asla 'bursted' yok!)", "en": "The overinflated balloon burst loudly and startled everyone at the table.", "tr": "Aşırı şişirilen balon gürültüyle patladı ve masadaki herkesi ürküttü.", "n": "DÜZENSİZ FİİL: 'burst' üç hâlinde de aynıdır: burst – burst – burst ('bursted' YANLIŞTIR). Kalıplar: 'burst into tears/flames/laughter' ve 'burst out laughing/crying'." }
+    ]
+  }
+}

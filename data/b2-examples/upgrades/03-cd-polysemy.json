@@ -1,0 +1,580 @@
+{
+  "B2-0260": {
+    "ex": "We keep extra spare batteries and flashlight bulbs inside the top hallway cabinet.",
+    "ext": "Yedek pilleri ve el feneri ampullerini koridordaki üst dolapta saklıyoruz.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "When does the prime minister's cabinet usually convene to review the annual budget?",
+        "tr": "Başbakanın bakanlar kurulu yıllık bütçeyi görüşmek için genellikle ne zaman toplanır?"
+      },
+      {
+        "k": "sense",
+        "l": "siyaset: bakanlar kurulu / kabine (the Cabinet)",
+        "en": "Two new energy ministers joined the cabinet following last week's reshuffle.",
+        "tr": "Geçen haftaki değişikliğin ardından kabineye iki yeni enerji bakanı katıldı."
+      },
+      {
+        "k": "sense",
+        "l": "cam vitrin / dosya dolabı (display/filing cabinet)",
+        "en": "The natural history museum restored its mahogany display cabinet to house rare fossils.",
+        "tr": "Doğa tarihi müzesi nadir fosilleri sergilemek için maun vitrinini restore etti."
+      }
+    ]
+  },
+  "B2-0261": {
+    "ex": "Always label your laptop charging cable before sharing a long coworking table.",
+    "ext": "Uzun bir ortak çalışma masasını paylaşmadan önce dizüstü şarj kablonu her zaman etiketle.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How much steel cable supports the main roadway of a modern suspension bridge?",
+        "tr": "Modern bir asma köprünün ana yol tabliyesini ne kadar çelik halat taşır?"
+      },
+      {
+        "k": "sense",
+        "l": "teleferik (cable car) & mühendislik çelik halatı",
+        "en": "The mountain cable car lifted skiers smoothly above the pine canopy in eight minutes.",
+        "tr": "Dağ teleferiği kayakçıları sekiz dakikada çam ağaçlarının tepesinin üzerine rahatça çıkardı."
+      },
+      {
+        "k": "sense",
+        "l": "kablolu yayın / denizaltı internet hattı (undersea cable)",
+        "en": "Over ninety-five percent of global internet traffic travels through undersea fiber-optic cables.",
+        "tr": "Küresel internet trafiğinin yüzde doksan beşinden fazlası denizaltı fiber optik kablolarından geçer."
+      }
+    ]
+  },
+  "B2-0284": {
+    "ex": "The entire theater cast stayed onstage after the curtain call to thank the orchestra.",
+    "ext": "Tüm tiyatro oyuncu kadrosu, selamlamanın ardından orkestraya teşekkür etmek için sahnede kaldı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How many weeks did your cousin have to wear a fiberglass cast after fracturing his wrist?",
+        "tr": "Kuzenin bileğini kırdıktan sonra kaç hafta fiberglas alçı takmak zorunda kaldı?"
+      },
+      {
+        "k": "sense",
+        "l": "tıp: kırık alçısı (plaster/fiberglass cast)",
+        "en": "Every classmate signed colorful get-well messages across her bright blue arm cast.",
+        "tr": "Her sınıf arkadaşı parlak mavi kol alçısının üzerine renkli geçmiş olsun mesajları imzaladı."
+      },
+      {
+        "k": "sense",
+        "l": "oy kullanmak (cast a vote / ballot)",
+        "en": "More than eighty percent of registered alumni cast their votes online before midnight.",
+        "tr": "Kayıtlı mezunların yüzde sekseninden fazlası gece yarısından önce çevrim içi oyunu kullandı."
+      },
+      {
+        "k": "sense",
+        "l": "gölge / ışık / şüphe düşürmek (cast a shadow / cast doubt on)",
+        "en": "Contradictory lab readings cast serious doubt on the manufacturer's battery range claim.",
+        "tr": "Çelişkili laboratuvar ölçümleri üreticinin pil menzili iddiası üzerine ciddi şüphe düşürdü."
+      },
+      {
+        "k": "sense",
+        "l": "sinema/tiyatro: rol vermek (cast someone as)",
+        "en": "The director boldly cast an unknown theater graduate as the lead detective.",
+        "tr": "Yönetmen baş dedektif rolünü cesurca tanınmayan bir tiyatro mezununa verdi."
+      },
+      {
+        "k": "sense",
+        "l": "metal döküm / dökme demir (cast iron) & olta atmak",
+        "en": "A seasoned cast-iron skillet holds steady heat far better than thin aluminum pans.",
+        "tr": "İyi hazırlanmış bir dökme demir tava, ince alüminyum tavalara göre ısıyı çok daha dengeli tutar."
+      },
+      {
+        "k": "warn",
+        "l": "Düzensiz fiil: cast – cast – cast (asla 'casted' YAZMA!)",
+        "en": "Tall cypress trees cast long cool shadows across the courtyard as afternoon faded.",
+        "tr": "Öğleden sonra serinlerken uzun selvi ağaçları avluya uzun, serin gölgeler düşürdü.",
+        "n": "EN SIK ÇEKİM HATASI: 'cast' (ve 'broadcast', 'forecast') üç hâlde de değişmez: cast – cast – cast! Asla 'casted' yazma."
+      }
+    ]
+  },
+  "B2-0318": {
+    "ex": "A single semiconductor chip inside a modern smartphone contains billions of microscopic transistors.",
+    "ext": "Modern bir akıllı telefonun içindeki tek bir yarı iletken çip milyarlarca mikroskobik transistör barındırır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did that tiny porcelain chip break off the rim of our favorite teapot?",
+        "tr": "En sevdiğimiz demliğin kenarından o küçücük porselen parçası nasıl kırılıp koptu?"
+      },
+      {
+        "k": "sense",
+        "l": "ufak kırık / çentik (boya, cam, porselen)",
+        "en": "Flying highway gravel left a faint chip near the bottom corner of the windshield.",
+        "tr": "Otoyolda sıçrayan çakıl taşı ön camın alt köşesinde hafif bir çentik bıraktı."
+      },
+      {
+        "k": "sense",
+        "l": "yiyecek: patates kızartması (İng.) vs cips (ABD)",
+        "en": "In London we ordered crispy fish and chips wrapped in brown paper near the pier.",
+        "tr": "Londra'da iskelenin yanında kahverengi kâğıda sarılı çıtır balık ve patates kızartması sipariş ettik."
+      },
+      {
+        "k": "sense",
+        "l": "phrasal verb: para toplayıp ortaklaşa katılmak (chip in)",
+        "en": "Everyone in the design studio chipped in ten euros to buy a birthday espresso machine.",
+        "tr": "Tasarım stüdyosundaki herkes doğum günü espresso makinesi almak için onar avro koyup ortak oldu."
+      },
+      {
+        "k": "sense",
+        "l": "oyun pulu / pazarlık kozu (bargaining chip)",
+        "en": "Energy transit routes often become a major bargaining chip during regional trade talks.",
+        "tr": "Enerji geçiş hatları bölgesel ticaret görüşmelerinde çoğu zaman büyük bir pazarlık kozuna dönüşür."
+      },
+      {
+        "k": "warn",
+        "l": "İng./ABD farkı: İng. 'chips' = kalın patates kızartması ('crisps' = cips)!",
+        "en": "British menus call thick-cut fries chips, whereas American menus call thin bagged potato slices chips.",
+        "tr": "İngiliz menüleri kalın patates kızartmasına 'chips' derken, Amerikan menüleri paketli ince patates cipsine 'chips' der.",
+        "n": "BÖLGESEL KELİME FARKI: İngiltere'de: chips = patates kızartması, crisps = cips. ABD'de: fries = patates kızartması, chips = cips. Ayrıca 'chocolate chips' = damla çikolata!"
+      }
+    ]
+  },
+  "B2-0329": {
+    "ex": "Read the early-termination clause carefully before signing a twelve-month gym membership.",
+    "ext": "On iki aylık spor salonu üyeliği imzalamadan önce erken fesih maddesini dikkatle oku.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can you spot the main clause and the relative clause in this B2 exam sentence?",
+        "tr": "Bu B2 sınav cümlesindeki ana tümceyi ve sıfat yan tümcesini ayırt edebilir misin?"
+      },
+      {
+        "k": "sense",
+        "l": "dil bilgisi: tümce / yan cümlecik (main/subordinate clause)",
+        "en": "A dependent clause cannot stand alone as a complete sentence without a main clause.",
+        "tr": "Bir yan tümce, ana tümce olmadan tek başına tam bir cümle olarak duramaz."
+      },
+      {
+        "k": "sense",
+        "l": "hukuk / sözleşme: kaçış / gizlilik maddesi (escape/confidentiality clause)",
+        "en": "Their book contract included a clear translation-rights clause for international editions.",
+        "tr": "Kitap sözleşmeleri uluslararası baskılar için açık bir çeviri hakları maddesi içeriyordu."
+      }
+    ]
+  },
+  "B2-0359": {
+    "ex": "Real estate agents usually earn a small percentage commission once a home sale closes.",
+    "ext": "Emlak danışmanları genellikle bir ev satışı tamamlandığında küçük bir yüzdelik komisyon kazanır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "When will the independent safety commission release its findings on the railway signal failure?",
+        "tr": "Bağımsız güvenlik komisyonu demiryolu sinyal arızasına dair bulgularını ne zaman açıklayacak?"
+      },
+      {
+        "k": "sense",
+        "l": "resmî kurul / komisyon (inquiry/ethics commission)",
+        "en": "An international commission of oceanographers reviewed the coral conservation targets.",
+        "tr": "Okyanus bilimcilerden oluşan uluslararası bir komisyon mercan koruma hedeflerini gözden geçirdi."
+      },
+      {
+        "k": "sense",
+        "l": "sanat / mimari siparişi (a sculpture commission / fiil: sipariş vermek)",
+        "en": "The city library commissioned a young illustrator to paint a bright mural for the children's wing.",
+        "tr": "Şehir kütüphanesi, çocuk kanadı için parlak bir duvar resmi yapması amacıyla genç bir çizerle anlaştı."
+      },
+      {
+        "k": "sense",
+        "l": "kalıp: arızalı / hizmet dışı (out of commission)",
+        "en": "The main elevator remained out of commission for three days while engineers replaced its motor.",
+        "tr": "Mühendisler motorunu değiştirirken ana asansör üç gün boyunca hizmet dışı kaldı."
+      }
+    ]
+  },
+  "B2-0390": {
+    "ex": "Rainwater collects rapidly when entire neighborhoods are paved over with solid concrete.",
+    "ext": "Tüm mahalleler masif betonla kaplandığında yağmur suyu hızla birikir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can you offer one concrete example of how this workflow saves time for nurses?",
+        "tr": "Bu iş akışının hemşirelere nasıl zaman kazandırdığına dair somut bir örnek verebilir misin?"
+      },
+      {
+        "k": "sense",
+        "l": "sıfat: somut, elle tutulur (concrete evidence/steps — zıddı: abstract)",
+        "en": "Vague promises are easy; commuters want concrete dates for the new metro opening.",
+        "tr": "Muğlak vaatler kolaydır; yolcular yeni metronun açılışı için somut tarihler istiyor."
+      },
+      {
+        "k": "warn",
+        "l": "concrete (malzeme = SAYILAMAZ) & 'set in concrete' (değiştirilemez)!",
+        "en": "Relax, our draft schedule is not set in concrete yet — we can still swap Tuesday's talk.",
+        "tr": "Rahat ol, taslak programımız henüz taşa kazınmış değil — salı günkü konuşmayı hâlâ değiştirebiliriz.",
+        "n": "SAYILAMAYAN & DEYİM: 'beton' anlamında sayılamaz ('reinforced concrete' = betonarme). Yaygın B2 deyimi: 'not set in concrete' (= henüz kesin/değiştirilemez değil)."
+      }
+    ]
+  },
+  "B2-0418": {
+    "ex": "Have a lawyer review any commercial lease contract before paying a large deposit.",
+    "ext": "Yüksek bir depozito ödemeden önce herhangi bir ticari kira sözleşmesini bir avukata incelet.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why do metal train rails slightly expand in July heat and contract in January frost?",
+        "tr": "Metal tren rayları neden temmuz sıcağında hafifçe genleşip ocak donunda büzülür?"
+      },
+      {
+        "k": "sense",
+        "l": "fiil: büzülmek / daralmak (/kənˈtrækt/ — ekonomi, kas, metal)",
+        "en": "Regional manufacturing output contracted slightly during the first quarter of the year.",
+        "tr": "Yılın ilk çeyreğinde bölgesel imalat üretimi hafifçe daraldı."
+      },
+      {
+        "k": "sense",
+        "l": "fiil (tıp): bulaşıcı bir hastalığa yakalanmak (contract a virus)",
+        "en": "Hikers can contract tick-borne illnesses if they skip protective repellent in tall summer grass.",
+        "tr": "Yürüyüşçüler uzun yaz otlarında koruyucu kovucu kullanmazlarsa kene kaynaklı hastalıklara yakalanabilir."
+      },
+      {
+        "k": "warn",
+        "l": "VURGU FARKI: İsim CON-tract (/ˈkɒntrækt/ sözleşme) vs Fiil con-TRACT (/kənˈtrækt/ daralmak)!",
+        "en": "Our studio won a two-year contract to design wayfinding signs for the new metro.",
+        "tr": "Stüdyomuz yeni metro için yönlendirme tabelaları tasarlamak üzere iki yıllık bir sözleşme kazandı.",
+        "n": "TELAFFUZ KURALI: İsim olarak ('sözleşme') ilk hece vurgulu: CON-tract. Fiil olarak ('büzülmek / hastalığa yakalanmak') ikinci hece vurgulu: con-TRACT! Ayrıca 'under contract' = sözleşmeli."
+      }
+    ]
+  },
+  "B2-0424": {
+    "ex": "Over three thousand robotics researchers attended the annual engineering convention in Munich.",
+    "ext": "Münih'teki yıllık mühendislik kongresine üç binden fazla robotik araştırmacısı katıldı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why is it a polite social convention in Japan to exchange business cards with both hands?",
+        "tr": "Japonya'da kartvizitleri iki elle alıp vermek neden kibar bir toplumsal gelenektir?"
+      },
+      {
+        "k": "sense",
+        "l": "yerleşik gelenek / görgü kuralı (social convention)",
+        "en": "Her minimalist play deliberately broke theatrical convention by keeping the house lights on.",
+        "tr": "Minimalist oyunu salon ışıklarını açık tutarak tiyatro geleneğini bilinçli olarak kırdı."
+      },
+      {
+        "k": "sense",
+        "l": "uluslararası sözleşme / antlaşma (the Geneva Convention)",
+        "en": "Nearly every nation signed the international convention protecting endangered migratory birds.",
+        "tr": "Neredeyse her ülke nesli tehlikedeki göçmen kuşları koruyan uluslararası sözleşmeyi imzaladı."
+      },
+      {
+        "k": "sense",
+        "l": "yazılım / bilim: adlandırma kuralı (naming convention)",
+        "en": "Following a clean file-naming convention saves new developers hours during onboarding.",
+        "tr": "Temiz bir dosya adlandırma kuralına uymak yeni geliştiricilere alışma sürecinde saatler kazandırır."
+      }
+    ]
+  },
+  "B2-0437": {
+    "ex": "Geologists study seismic waves to model the molten iron at Earth's outer core.",
+    "ext": "Jeologlar, Dünya'nın dış çekirdeğindeki erimiş demiri modellemek için sismik dalgaları inceler.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What are the three core skills every junior backend engineer needs on day one?",
+        "tr": "Her yeni başlayan arka uç mühendisinin ilk günden ihtiyaç duyduğu üç temel beceri nedir?"
+      },
+      {
+        "k": "sense",
+        "l": "meyve çekirdeği / koçanı (apple core)",
+        "en": "Drop apple cores and coffee grounds straight into the kitchen compost bin.",
+        "tr": "Elma koçanlarını ve kahve telvesini doğrudan mutfaktaki kompost kutusuna at."
+      },
+      {
+        "k": "sense",
+        "l": "sorunun özü / temel (at the core of / core values)",
+        "en": "Lack of reliable rural transit lies at the very core of the region's job gap.",
+        "tr": "Güvenilir kırsal ulaşımın eksikliği bölgedeki istihdam açığının tam özünde yatıyor."
+      },
+      {
+        "k": "sense",
+        "l": "deyim: iliğine kadar / ta derinden (shaken / rotten to the core)",
+        "en": "He is an honest craftsperson to the core and never cuts corners on hidden joints.",
+        "tr": "İliğine kadar dürüst bir zanaatkârdır ve görünmeyen ek yerlerinde bile asla işten kaçmaz."
+      }
+    ]
+  },
+  "B2-0463": {
+    "ex": "Inspect the plastered hallway wall carefully to see if that hairline crack grew over winter.",
+    "ext": "O kılcal çatlağın kış boyunca büyüyüp büyümediğini görmek için sıvalı koridor duvarını dikkatle incele.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How long did it take the cybersecurity team to crack the encrypted test puzzle?",
+        "tr": "Siber güvenlik ekibinin şifreli test bulmacasını çözmesi ne kadar sürdü?"
+      },
+      {
+        "k": "sense",
+        "l": "fiil: şifre / gizem / zor sorun çözmek (crack a code/case)",
+        "en": "After four cups of tea, we finally cracked the timing bug in the checkout script.",
+        "tr": "Dört bardak çaydan sonra ödeme betiğindeki zamanlama hatasını sonunda çözdük."
+      },
+      {
+        "k": "sense",
+        "l": "deyim: gün doğarken / şafak vakti (at the crack of dawn)",
+        "en": "Bakers wake at the crack of dawn so warm simit is ready before the first metro.",
+        "tr": "Fırıncılar sıcak simit ilk metrodan önce hazır olsun diye şafak sökerken uyanır."
+      },
+      {
+        "k": "sense",
+        "l": "espri patlatmak (crack a joke) & gülümsemek (crack a smile)",
+        "en": "Even the stern exam proctor cracked a quick smile when the power flickered back on.",
+        "tr": "Elektrik yeniden geldiğinde en ciddi sınav gözetmeni bile kısacık bir gülümseme gösterdi."
+      },
+      {
+        "k": "sense",
+        "l": "phrasal verb: sıkı önlem almak (crack down on)",
+        "en": "Traffic police are cracking down on drivers who park across wheelchair curb ramps.",
+        "tr": "Trafik polisi tekerlekli sandalye kaldırım rampalarının önüne park eden sürücülere karşı sıkı denetim uyguluyor."
+      },
+      {
+        "k": "sense",
+        "l": "baskı altında çözülmek / sesi çatlamak (crack under pressure)",
+        "en": "A calm goalkeeper never cracks under pressure during a sudden penalty shootout.",
+        "tr": "Sakin bir kaleci ani bir penaltı atış serisinde baskı altında asla dağılmaz."
+      }
+    ]
+  },
+  "B2-0500": {
+    "ex": "Use an em dash sparingly in formal essays when you want to set off a crisp aside.",
+    "ext": "Resmî makalelerde keskin bir ara açıklama ayırmak istediğinde uzun tireyi ölçülü kullan.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did our sprinter really set a personal record in the hundred-meter dash yesterday?",
+        "tr": "Kısa mesafe koşucumuz dün yüz metre koşusunda gerçekten kişisel rekorunu kırdı mı?"
+      },
+      {
+        "k": "sense",
+        "l": "mutfak: bir tutam / bir damla (a dash of cinnamon/lemon)",
+        "en": "Just a tiny dash of freshly grated nutmeg transforms plain mashed potatoes completely.",
+        "tr": "Yalnızca küçücük bir tutam taze rendelenmiş muskat sade patates püresini tamamen dönüştürür."
+      },
+      {
+        "k": "sense",
+        "l": "fiil: aceleyle fırlamak (make a dash for / dash off)",
+        "en": "When hail suddenly started falling, café diners dashed indoors clutching their laptops.",
+        "tr": "Dolu aniden yağmaya başlayınca kafe müşterileri dizüstü bilgisayarlarına sarılıp hızla içeri fırladı."
+      },
+      {
+        "k": "sense",
+        "l": "fiil: umutları yıkmak (dash someone's hopes)",
+        "en": "A last-minute ankle sprain dashed her hopes of competing in the autumn half marathon.",
+        "tr": "Son dakika bilek burkulması, sonbahar yarı maratonunda yarışma umutlarını yıktı."
+      },
+      {
+        "k": "sense",
+        "l": "kısaltma: araba ön paneli / gösterge tablosu (dashboard → dash)",
+        "en": "Never leave sunglasses baking directly on the car dash during July afternoons.",
+        "tr": "Temmuz öğleden sonralarında güneş gözlüklerini asla doğrudan arabanın ön panelinde bırakma."
+      }
+    ]
+  },
+  "B2-0539": {
+    "ex": "Dense morning fog over the valley delayed early commuter flights by ninety minutes.",
+    "ext": "Vadi üzerindeki yoğun sabah sisi erken iş uçuşlarını doksan dakika geciktirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How do urban planners design quiet parks inside such a dense residential district?",
+        "tr": "Şehir plancıları böylesine yoğun bir yerleşim bölgesinin içine sakin parkları nasıl tasarlıyor?"
+      },
+      {
+        "k": "sense",
+        "l": "metin / konu: yoğun, ağır ve zor anlaşılır (dense prose/text)",
+        "en": "Her new textbook turns dense legal theory into clear, readable everyday cases.",
+        "tr": "Yeni ders kitabı ağır ve yoğun hukuk kuramını anlaşılır, okunabilir günlük vakalara dönüştürüyor."
+      },
+      {
+        "k": "sense",
+        "l": "fizik: özkütlesi yüksek / sık dokulu (dense timber/metal)",
+        "en": "Because water is far denser than air, submarines need reinforced titanium hulls.",
+        "tr": "Su havadan çok daha yoğun olduğu için denizaltılar güçlendirilmiş titanyum gövdelere ihtiyaç duyar."
+      }
+    ]
+  },
+  "B2-0540": {
+    "ex": "Tokyo and Singapore show how densely populated cities can still run spotless, punctual trains.",
+    "ext": "Tokyo ve Singapur, yoğun nüfuslu şehirlerin bile tertemiz ve dakik trenler işletebildiğini gösteriyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why do densely packed commuter buses need wider sliding doors and clear ventilation?",
+        "tr": "Tıklım tıklım dolu şehir otobüsleri neden daha geniş sürgülü kapılara ve iyi havalandırmaya ihtiyaç duyar?"
+      },
+      {
+        "k": "sense",
+        "l": "sık ormanlık / yoğun dokulu (densely wooded/packed)",
+        "en": "A winding bicycle trail threads through densely wooded hills just north of the university.",
+        "tr": "Kıvrımlı bir bisiklet patikası üniversitenin hemen kuzeyindeki sık ağaçlı tepelerden geçiyor."
+      }
+    ]
+  },
+  "B2-0579": {
+    "ex": "Hospital nurses review every medication dose carefully before signing a patient's discharge papers.",
+    "ext": "Hastane hemşireleri bir hastanın taburcu belgelerini imzalamadan önce her ilaç dozunu dikkatle gözden geçirir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do strict environmental rules prevent factories from releasing untreated chemical discharge into rivers?",
+        "tr": "Katı çevre kuralları fabrikaların nehirlere arıtılmamış kimyasal atık boşaltmasını önlüyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "çevre / mühendislik: atık / akıntı / elektrik deşarjı",
+        "en": "Lightning is essentially a sudden giant electrical discharge between storm clouds and Earth.",
+        "tr": "Yıldırım esasen fırtına bulutları ile yer arasındaki ani ve devasa bir elektrik boşalmasıdır."
+      },
+      {
+        "k": "sense",
+        "l": "fiil: görevini yerine getirmek (discharge one's duties) / terhis etmek",
+        "en": "She discharged her duties as student union treasurer with exemplary transparency.",
+        "tr": "Öğrenci birliği saymanı olarak görevlerini örnek bir şeffaflıkla yerine getirdi."
+      },
+      {
+        "k": "sense",
+        "l": "fiil: hastaneden taburcu etmek (be discharged from hospital)",
+        "en": "After two quiet days under observation, my uncle was discharged from hospital feeling much stronger.",
+        "tr": "Gözlem altında geçen iki sakin günün ardından amcam çok daha güçlü hissederek hastaneden taburcu edildi."
+      }
+    ]
+  },
+  "B2-0581": {
+    "ex": "Learning a musical instrument builds quiet daily discipline that carries over into academic study.",
+    "ext": "Bir müzik aleti öğrenmek, akademik çalışmaya da yansıyan sakin bir günlük disiplin kazandırır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which academic discipline bridges computer science and human psychology most closely?",
+        "tr": "Hangi akademik bilim dalı bilgisayar bilimi ile insan psikolojisini en yakından birleştirir?"
+      },
+      {
+        "k": "sense",
+        "l": "bilim dalı / akademik alan (an academic discipline)",
+        "en": "Climate modeling unites experts from disciplines ranging from physics to agronomy.",
+        "tr": "İklim modellemesi fizikten tarım bilimine uzanan farklı disiplinlerden uzmanları bir araya getirir."
+      },
+      {
+        "k": "sense",
+        "l": "fiil: disiplin cezası vermek / terbiye etmek",
+        "en": "The sports federation disciplined two players for arriving late to mandatory testing.",
+        "tr": "Spor federasyonu zorunlu teste geç kaldıkları için iki oyuncuya disiplin yaptırımı uyguladı."
+      }
+    ]
+  },
+  "B2-0589": {
+    "ex": "The supervisor cannot legally dismiss an employee without documented warnings and a fair hearing.",
+    "ext": "Yönetici, belgelenmiş uyarılar ve adil bir savunma hakkı olmadan bir çalışanı yasal olarak işten çıkaramaz.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did the committee dismiss her low-cost rainwater proposal without even testing a prototype?",
+        "tr": "Komite onun düşük maliyetli yağmur suyu önerisini bir prototip bile denemeden neden reddetti?"
+      },
+      {
+        "k": "sense",
+        "l": "bir fikri / endişeyi ciddiye almayıp geri çevirmek (dismiss sth as)",
+        "en": "Early doctors mistakenly dismissed the chemist's hand-washing rule as unnecessary.",
+        "tr": "Eski doktorlar kimyacının el yıkama kuralını gereksiz diyerek yanlışlıkla göz ardı etti."
+      },
+      {
+        "k": "sense",
+        "l": "sınıfı / toplantıyı dağıtmak; hukukta davayı düşürmek (dismiss a case)",
+        "en": "Because the evidence was inconclusive, the judge dismissed the civil claim immediately.",
+        "tr": "Kanıtlar yetersiz kaldığı için hâkim hukuk davasını derhâl düşürdü."
+      },
+      {
+        "k": "sense",
+        "l": "aklından çıkarmak (dismiss from one's mind)",
+        "en": "Try to dismiss minor exam nerves from your mind and focus on one question at a time.",
+        "tr": "Küçük sınav heyecanlarını aklından çıkarmaya çalış ve her seferinde tek bir soruya odaklan."
+      }
+    ]
+  },
+  "B2-0617": {
+    "ex": "Two electric cargo cranes unloaded fruit containers swiftly along the main shipping dock.",
+    "ext": "İki elektrikli yük vinci, ana yükleme rıhtımı boyunca meyve konteynerlerini hızla boşalttı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does that compact USB-C laptop dock support two external 4K monitors at once?",
+        "tr": "O küçük USB-C dizüstü bağlantı istasyonu aynı anda iki harici 4K monitörü destekliyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "teknoloji: bağlantı istasyonu (charging/laptop dock) & uzay aracı kenetlenmesi",
+        "en": "The supply capsule successfully docked with the space station two hours ahead of schedule.",
+        "tr": "İkmal kapsülü planlanandan iki saat önce uzay istasyonuna başarıyla kenetlendi."
+      },
+      {
+        "k": "sense",
+        "l": "hukuk (İng.): sanık kürsüsü (in the dock)",
+        "en": "The defendant stood silently in the wooden dock while the clerk read the formal charge.",
+        "tr": "Kâtip resmî suçlamayı okurken sanık ahşap sanık kürsüsünde sessizce durdu."
+      },
+      {
+        "k": "sense",
+        "l": "iş dili: maaştan kesmek (dock someone's pay)",
+        "en": "Unfair employers used to dock factory workers' pay for arriving three minutes late.",
+        "tr": "Adil olmayan işverenler eskiden üç dakika geç kalan fabrika işçilerinin maaşından kesinti yapardı."
+      }
+    ]
+  },
+  "B2-0618": {
+    "ex": "Sharing domestic chores fairly keeps roommates from quietly building resentment over unwashed dishes.",
+    "ext": "Ev içi işleri adil paylaşmak, ev arkadaşlarının yıkanmamış bulaşıklar yüzünden gizlice kırgınlık biriktirmesini önler.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which terminal handles domestic flights to Izmir, Trabzon, and Gaziantep?",
+        "tr": "İzmir, Trabzon ve Gaziantep'e giden iç hat uçuşları hangi terminalden yapılıyor?"
+      },
+      {
+        "k": "sense",
+        "l": "yurt içi / iç hat / iç piyasa (domestic flight/economy/policy)",
+        "en": "Stronger domestic train links cut short-haul aviation emissions by twenty percent.",
+        "tr": "Daha güçlü yurt içi tren bağlantıları kısa mesafe havacılık salımlarını yüzde yirmi azalttı."
+      },
+      {
+        "k": "sense",
+        "l": "evcil hayvan (domestic animals — zıddı: wild)",
+        "en": "Archaeologists trace the earliest domestic cats back to ancient grain-storing villages.",
+        "tr": "Arkeologlar en eski evcil kedilerin izini antik tahıl depolayan köylere kadar sürüyor."
+      }
+    ]
+  },
+  "B2-0636": {
+    "ex": "Pouring cooled cooking oil down the kitchen drain eventually clogs apartment plumbing.",
+    "ext": "Soğumuş kızartma yağını mutfak giderine dökmek sonunda apartman tesisatını tıkar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why does running GPS navigation at maximum screen brightness drain a phone battery so fast?",
+        "tr": "GPS navigasyonu en yüksek ekran parlaklığında çalıştırmak telefon pilini neden bu kadar çabuk tüketiyor?"
+      },
+      {
+        "k": "sense",
+        "l": "mutfak: makarna / sebze suyunu süzmek",
+        "en": "Drain the boiled chickpeas thoroughly in a colander before roasting them with paprika.",
+        "tr": "Haşlanmış nohutları kırmızı toz biberle fırınlamadan önce süzgeçte iyice süz."
+      },
+      {
+        "k": "sense",
+        "l": "mecazi: enerji / bütçe / uzman gücü tüketmek (brain drain)",
+        "en": "Constant late-night messaging is a serious drain on creative focus and emotional energy.",
+        "tr": "Sürekli gece geç saat mesajlaşmak yaratıcı odak ve duygusal enerji için ciddi bir tüketim kaynağıdır."
+      },
+      {
+        "k": "sense",
+        "l": "deyim: boşa gitmek / çöpe atılmak (go down the drain)",
+        "en": "Months of careful rehearsal went down the drain when the touring bus broke down.",
+        "tr": "Turne otobüsü arızalanınca aylarca süren titiz provalar boşa gitti."
+      }
+    ]
+  }
+}

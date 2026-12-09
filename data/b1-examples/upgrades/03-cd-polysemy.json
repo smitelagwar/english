@@ -1,0 +1,236 @@
+{
+  "B1-0284": {
+    "ex": "The wildlife photographer waited four hours to capture a rare owl in flight.",
+    "ext": "Yaban hayatı fotoğrafçısı nadir bir baykuşu uçarken yakalamak için dört saat bekledi.",
+    "exs": [
+      { "k": "q", "en": "Did the museum documentary successfully capture the everyday life of old Istanbul?", "tr": "Müze belgeseli eski İstanbul'un gündelik yaşamını başarıyla yansıtabildi mi?" },
+      { "k": "sense", "l": "fiil: ele geçirmek / yakalamak (suçlu, hayvan)", "en": "Local rangers safely captured the injured fox and drove it to the animal clinic.", "tr": "Yerel korucular yaralı tilkiyi güvenle yakalayıp hayvan kliniğine götürdü." },
+      { "k": "sense", "l": "fiil: ilgisini / dikkatini yakalamak", "en": "Her opening story immediately captured the audience's attention.", "tr": "Açılış hikâyesi dinleyicilerin dikkatini anında yakaladı." },
+      { "k": "sense", "l": "isim: yakalanma / ele geçirme", "en": "The capture of the escaped circus monkey made the evening news across the city.", "tr": "Kaçan sirk maymununun yakalanması şehir genelinde akşam haberlerine çıktı." }
+    ]
+  },
+  "B1-0302": {
+    "ex": "Under a microscope, you can see the green wall around each tiny plant cell.",
+    "ext": "Mikroskop altında her minicik bitki hücresinin etrafındaki yeşil duvarı görebilirsin.",
+    "exs": [
+      { "k": "q", "en": "How many solar cells does this rooftop panel need to power a cabin?", "tr": "Bu çatı panelinin bir kulübeye elektrik vermesi için kaç güneş hücresi gerekir?" },
+      { "k": "sense", "l": "hapishane hücresi", "en": "The historic castle tour includes a visit to the cold stone prison cells below.", "tr": "Tarihî kale turu aşağıdaki soğuk taş hapishane hücrelerine bir ziyareti de içeriyor." },
+      { "k": "sense", "l": "tablo hücresi (Excel / e-tablo)", "en": "Click the top-right cell in the spreadsheet to calculate the monthly total.", "tr": "Aylık toplamı hesaplamak için e-tablodaki sağ üst hücreye tıkla." },
+      { "k": "sense", "l": "cep telefonu (cell phone — ABD)", "en": "Please switch your cell phone to silent mode before entering the concert hall.", "tr": "Konser salonuna girmeden önce lütfen cep telefonunu sessize al." }
+    ]
+  },
+  "B1-0309": {
+    "ex": "Which television channel broadcasts the live athletics championship tonight?",
+    "ext": "Bu akşamki canlı atletizm şampiyonasını hangi televizyon kanalı yayınlıyor?",
+    "exs": [
+      { "k": "q", "en": "Do you subscribe to any science channels that explain physics with simple experiments?", "tr": "Fiziği basit deneylerle anlatan herhangi bir bilim kanalına abone misin?" },
+      { "k": "sense", "l": "iletişim / destek kanalı", "en": "Customers can submit refund requests through our online support channel.", "tr": "Müşteriler iade taleplerini çevrimiçi destek kanalımız üzerinden iletebilir." },
+      { "k": "sense", "l": "su kanalı / boğaz (the English Channel)", "en": "High-speed trains run in a tunnel right underneath the English Channel.", "tr": "Hızlı trenler tam Manş Denizi'nin altındaki bir tünelden geçiyor." },
+      { "k": "warn", "l": "channel (TV/doğal boğaz/iletişim) vs canal (yapay su kanalı)", "en": "Cargo ships pass through the narrow sea channel slowly in foggy weather.", "tr": "Yük gemileri sisli havada dar deniz kanalından yavaşça geçer.", "n": "KARIŞTIRMA: 'channel' = TV/YouTube kanalı, iletişim kanalı veya doğal deniz geçidi; 'canal' = insan yapımı su kanalı (Suez Canal, Panama Canal)." }
+    ]
+  },
+  "B1-0313": {
+    "ex": "Does this café charge extra if I ask for oat milk in my cappuccino?",
+    "ext": "Kapuçinomda yulaf sütü istersem bu kafe ekstra ücret alıyor mu?",
+    "exs": [
+      { "k": "q", "en": "How long does it take to fully charge your electric scooter at home?", "tr": "Elektrikli scooter'ını evde tamamen şarj etmek ne kadar sürüyor?" },
+      { "k": "sense", "l": "isim: ücret / masraf (free of charge)", "en": "The hotel delivers extra pillows to your room completely free of charge.", "tr": "Otel odana ekstra yastıkları tamamen ücretsiz olarak getiriyor." },
+      { "k": "sense", "l": "sorumlu olmak (in charge of / take charge)", "en": "Leyla is in charge of coordinating all volunteers during the marathon.", "tr": "Leyla maraton boyunca tüm gönüllüleri koordine etmekten sorumlu." },
+      { "k": "sense", "l": "fiil: şarj etmek (pil, telefon)", "en": "Remember to charge your power bank tonight before our early train.", "tr": "Sabahki erken trenimizden önce bu gece taşınabilir şarj cihazını şarj etmeyi unutma." },
+      { "k": "sense", "l": "hukuk: suçlamak / suçlama (charge sb with)", "en": "Police formally charged the suspect with theft after reviewing the store cameras.", "tr": "Polis mağaza kameralarını inceledikten sonra şüpheliyi resmen hırsızlıkla suçladı." },
+      { "k": "sense", "l": "fiil: hızla atılmak / saldırmak", "en": "The enthusiastic dog charged straight across the wet grass to greet us.", "tr": "Coşkulu köpek bizi karşılamak için ıslak çimlerin üzerinden dosdoğru koşup geldi." },
+      { "k": "warn", "l": "charge sb FOR sth (ücret) vs charge sb WITH sth (suçlama)", "en": "The garage charged me forty euros for the repair, not a cent more.", "tr": "Tamirhane onarım için benden kırk avro ücret aldı, bir kuruş fazlasını değil.", "n": "EDAT KURALI: Ücret kesmek: 'charge sb FOR sth' ('charge €10 for delivery'). Suçlamak: 'charge sb WITH a crime'. Sorumlu olmak: 'be IN charge OF sth'. Ücretsiz: 'free OF charge'." }
+    ]
+  },
+  "B1-0361": {
+    "ex": "Thank you for leaving such a thoughtful comment under my study notes.",
+    "ext": "Ders notlarımın altına bu kadar düşünceli bir yorum bıraktığın için teşekkür ederim.",
+    "exs": [
+      { "k": "q", "en": "Did your advisor make any comments on the conclusion of your lab report?", "tr": "Danışmanın laboratuvar raporunun sonuç bölümü hakkında herhangi bir yorum yaptı mı?" },
+      { "k": "sense", "l": "kalıp: yorum yapmak (make a comment on)", "en": "The coach refused to make a public comment until he spoke with the players.", "tr": "Antrenör oyuncularla konuşana kadar kamuoyuna yorum yapmayı reddetti." },
+      { "k": "sense", "l": "kalıp: yorum yok (no comment)", "en": "When reporters asked about the rumored transfer, the striker simply said 'No comment.'", "tr": "Muhabirler söylentisi çıkan transferi sorduğunda golcü yalnızca 'Yorum yok.' dedi." },
+      { "k": "warn", "l": "MAKE a comment ON (asla 'do a comment' veya 'comment about' değil!)", "en": "Several readers posted helpful comments on how to simplify the recipe.", "tr": "Birkaç okuyucu tarifi nasıl sadeleştireceğine dair faydalı yorumlar yazdı.", "n": "EŞDİZİM: Yorum yapmak = 'make a comment' veya 'leave/post a comment' (asla 'do a comment' değil). Edat olarak 'comment ON sth' en doğal kullanımdır." }
+    ]
+  },
+  "B1-0363": {
+    "ex": "If you commit to practicing fifteen minutes a day, your fluency will grow steadily.",
+    "ext": "Günde on beş dakika pratik yapmaya kendini adarsan akıcılığın istikrarlı biçimde artar.",
+    "exs": [
+      { "k": "q", "en": "Are you ready to commit to a two-year apartment lease in this district?", "tr": "Bu semtte iki yıllık bir kira sözleşmesine bağlanmaya hazır mısın?" },
+      { "k": "sense", "l": "suç / ağır hata işlemek (commit a crime/error)", "en": "The security audit proved that the employee had never committed any fraud.", "tr": "Güvenlik denetimi çalışanın hiçbir dolandırıcılık yapmadığını kanıtladı." },
+      { "k": "sense", "l": "kendini adamak / bütçe ayırmak (commit to)", "en": "The municipality committed extra funds to repairing rural school roofs.", "tr": "Belediye kırsal okul çatılarını onarmak için ek bütçe ayırdı." },
+      { "k": "sense", "l": "ezberlemek (commit to memory)", "en": "Actors often commit long speeches to memory by reading them aloud while walking.", "tr": "Oyuncular uzun tiratları yürürken sesli okuyarak hafızalarına kazırlar." },
+      { "k": "warn", "l": "commit TO + V-ing (buradaki 'to' edattır!)", "en": "Our university committed to reducing campus paper use by half this year.", "tr": "Üniversitemiz bu yıl kampüsteki kâğıt kullanımını yarıya indirmeyi taahhüt etti.", "n": "GRAMER TUZAĞI: 'commit to' yapısındaki 'to' mastar değil EDATTIR! Bu yüzden ardından fiil gelirse -ing alır: 'commit to learning / to reducing' (asla 'commit to reduce' değil)." }
+    ]
+  },
+  "B1-0383": {
+    "ex": "Many parents are concerned about how much time teenagers spend on short videos.",
+    "ext": "Birçok ebeveyn gençlerin kısa videolara ne kadar zaman harcadığı konusunda endişeli.",
+    "exs": [
+      { "k": "q", "en": "Are you concerned that the rain might delay Saturday's outdoor tournament?", "tr": "Yağmurun cumartesi günkü açık hava turnuvasını erteleyebileceğinden endişeli misin?" },
+      { "k": "sense", "l": "ilgili / alakalı olmak (be concerned with)", "en": "This introductory chapter is mainly concerned with basic circuit design.", "tr": "Bu giriş bölümü esas olarak temel devre tasarımıyla ilgileniyor." },
+      { "k": "sense", "l": "kalıp: bana kalırsa (as far as I'm concerned)", "en": "As far as I'm concerned, clear communication matters more than fancy slides.", "tr": "Bana kalırsa net iletişim süslü slaytlardan daha önemlidir." },
+      { "k": "sense", "l": "ilgili kişiler (isimden SONRA: those concerned)", "en": "Please forward the updated safety schedule to all staff members concerned.", "tr": "Lütfen güncellenmiş güvenlik takvimini ilgili tüm personel üyelerine ilet." },
+      { "k": "warn", "l": "concerned ABOUT (endişeli) vs concerned WITH (ilgili/konusu)", "en": "We are concerned about rising rents, while the report is concerned with transport.", "tr": "Artan kiralar konusunda endişeliyiz, oysa rapor ulaşımla ilgili.", "n": "İKİ FARKLI ANLAM: 'concerned about/for' = endişeli ('concerned about your health'). 'concerned with' = konusu/ilgi alanı bu olmak. İsimden önce 'concerned parents' = endişeli ebeveynler; isimden sonra 'the people concerned' = ilgili kişiler." }
+    ]
+  },
+  "B1-0413": {
+    "ex": "The table of contents at the front of the book lists all twelve chapters clearly.",
+    "ext": "Kitabın önündeki içindekiler tablosu on iki bölümün tamamını açıkça listeliyor.",
+    "exs": [
+      { "k": "q", "en": "Did the lab check the exact sugar content of the new fruit drink?", "tr": "Laboratuvar yeni meyveli içeceğin kesin şeker oranını kontrol etti mi?" },
+      { "k": "sense", "l": "dijital içerik (sayılamaz: online content)", "en": "She creates educational science content for high school students every week.", "tr": "Her hafta lise öğrencileri için eğitici bilim içeriği üretiyor." },
+      { "k": "sense", "l": "içindekiler / bir kabın içi (contents — çoğul)", "en": "He emptied the contents of his backpack onto the desk to find his keys.", "tr": "Anahtarlarını bulmak için sırt çantasının içindekileri masanın üzerine boşalttı." },
+      { "k": "warn", "l": "CONtent (isim: içerik) vs conTENT (sıfat: memnun/halinden hoşnut)", "en": "Even in a modest apartment, they felt completely content with their quiet life.", "tr": "Mütevazı bir dairede bile sakin yaşamlarından son derece memnundular.", "n": "VURGU VE ANLAM FARKI: İlk hece vurgulu 'CON-tent' = içerik (isim). İkinci hece vurgulu 'con-TENT' = halinden memnun, tatmin olmuş (sıfat: 'content with sth'). Dijital 'content' sayılamaz ('contents' değil)." }
+    ]
+  },
+  "B1-0437": {
+    "ex": "Thankfully, nobody was seriously injured in the three-car crash on the ring road.",
+    "ext": "Neyse ki çevre yolundaki üç araçlı kazada kimse ağır yaralanmadı.",
+    "exs": [
+      { "k": "q", "en": "Did your laptop crash right before you clicked save on the presentation?", "tr": "Sunumda kaydet butonuna tıklamadan hemen önce dizüstü bilgisayarın mı çöktü?" },
+      { "k": "sense", "l": "fiil: çarpmak (crash into)", "en": "An icy patch made the delivery van slide and crash into a wooden fence.", "tr": "Buzlu bir yer teslimat minibüsünün kayıp ahşap bir çite çarpmasına yol açtı." },
+      { "k": "sense", "l": "bilgisayar / piyasa çökmesi (system/market crash)", "en": "A sudden server crash knocked the ticket website offline for twenty minutes.", "tr": "Ani bir sunucu çökmesi bilet web sitesini yirmi dakika boyunca devre dışı bıraktı." },
+      { "k": "sense", "l": "günlük: birinde yatıya kalmak / sızıp kalmak", "en": "Since the last tram had already left, he crashed on my sofa for the night.", "tr": "Son tramvay çoktan gittiği için o gece benim kanepemde kaldı." },
+      { "k": "sense", "l": "hızlandırılmış kurs (crash course)", "en": "Before moving to Germany, she took a three-week crash course in spoken German.", "tr": "Almanya'ya taşınmadan önce üç haftalık hızlandırılmış konuşma Almancası kursu aldı." }
+    ]
+  },
+  "B1-0442": {
+    "ex": "Drinking enough water is critical for staying focused during long summer exams.",
+    "ext": "Uzun yaz sınavlarında odaklanmayı sürdürmek için yeterince su içmek kritik önemdedir.",
+    "exs": [
+      { "k": "q", "en": "Why was the local newspaper so critical of the city's new parking plan?", "tr": "Yerel gazete şehrin yeni otopark planına karşı neden bu kadar eleştireldi?" },
+      { "k": "sense", "l": "eleştirel (be critical of)", "en": "Don't be overly critical of your own mistakes when you are still learning a language.", "tr": "Hâlâ bir dil öğrenirken kendi hatalarına karşı aşırı eleştirel olma." },
+      { "k": "sense", "l": "eleştirel düşünme (critical thinking)", "en": "Good university seminars encourage critical thinking instead of pure memorization.", "tr": "İyi üniversite seminerleri salt ezber yerine eleştirel düşünmeyi teşvik eder." },
+      { "k": "sense", "l": "tıbbi: kritik / hayati durum (critical condition)", "en": "After emergency surgery, the injured motorcyclist is no longer in critical condition.", "tr": "Acil ameliyattan sonra yaralı motosiklet sürücüsü artık kritik durumda değil." }
+    ]
+  },
+  "B1-0458": {
+    "ex": "Our current internet contract expires at the end of September.",
+    "ext": "Mevcut internet sözleşmemiz eylül sonunda bitiyor.",
+    "exs": [
+      { "k": "q", "en": "Do you follow current affairs through podcasts or daily newspapers?", "tr": "Güncel olayları podcast'lerden mi yoksa günlük gazetelerden mi takip edersin?" },
+      { "k": "sense", "l": "isim: akıntı (deniz/nehir) & elektrik akımı", "en": "Swimmers should stay near the buoys because the sea current grows strong past the rocks.", "tr": "Kayaların ötesinde deniz akıntısı güçlendiği için yüzücüler şamandıraların yakınında kalmalı." },
+      { "k": "sense", "l": "elektrik akımı (alternating/direct current)", "en": "Household wall outlets supply alternating current to appliances.", "tr": "Evlerdeki duvar prizleri elektrikli aletlere alternatif akım sağlar." },
+      { "k": "warn", "l": "current (şu anki/güncel) vs actual (gerçek) — YALANCI EŞDEĞER!", "en": "The current price is twelve euros, though the actual cost may include shipping.", "tr": "Güncel fiyat on iki avro, ancak gerçek maliyet kargoyu da içerebilir.", "n": "TÜRKÇE TUZAĞI: Türkçedeki 'aktüel' (= güncel) kelimesinin İngilizcesi 'actual' DEĞİL, 'CURRENT'tır! ('current news / current job'). 'actual' = gerçek/asıl demektir." }
+    ]
+  },
+  "B1-0468": {
+    "ex": "Last night's hailstorm caused heavy damage to dozens of parked cars.",
+    "ext": "Dün geceki dolu fırtınası park hâlindeki onlarca araçta ağır hasara yol açtı.",
+    "exs": [
+      { "k": "q", "en": "Can prolonged exposure to loud music permanently damage your hearing?", "tr": "Uzun süre yüksek sese maruz kalmak işitmenize kalıcı olarak zarar verebilir mi?" },
+      { "k": "sense", "l": "fiil: zarar vermek / bozmak (itibar, ilişki)", "en": "Spreading unverified rumors can seriously damage a colleague's reputation.", "tr": "Doğrulanmamış söylentiler yaymak bir meslektaşın itibarına ciddi zarar verebilir." },
+      { "k": "sense", "l": "kalıp: hasar vermek (do/cause damage to)", "en": "Salt water will quickly do damage to untreated iron railings.", "tr": "Tuzlu su korumasız demir korkuluklara hızla zarar verir." },
+      { "k": "warn", "l": "damage SAYILAMAZ ('damages' = mahkeme tazminatı!)", "en": "The flood caused severe damage to the ground floor, so the insurer paid quickly.", "tr": "Sel zemin katta ciddi hasara yol açtı, bu yüzden sigorta şirketi ödemeyi hızlı yaptı.", "n": "GRAMER TUZAĞI: 'hasar/zarar' anlamında 'damage' sayılamaz ('a damage / many damages' YANLIŞ; doğrusu: 'much damage / a lot of damage'). Çoğul 'damages' hukukta 'tazminat parası' demektir!" }
+    ]
+  },
+  "B1-0472": {
+    "ex": "Nobody dared to open the window while the freezing blizzard howled outside.",
+    "ext": "Dışarıda dondurucu tipi ulurken kimse pencereyi açmaya cesaret edemedi.",
+    "exs": [
+      { "k": "q", "en": "Would you dare to give a five-minute speech in English without any notes?", "tr": "Hiç not almadan İngilizce beş dakikalık bir konuşma yapmaya cesaret eder miydin?" },
+      { "k": "sense", "l": "meydan okumak / iddiaya zorlamak (dare sb to do)", "en": "My cousin dared me to swim in the icy mountain lake for ten seconds.", "tr": "Kuzenim buz gibi dağ gölünde on saniye yüzmem için bana meydan okudu." },
+      { "k": "sense", "l": "ne cüretle! (How dare you!)", "en": "How dare you read my private journal without asking my permission first!", "tr": "Önce iznimi almadan özel günlüğümü okumaya ne cüretle kalkışırsın!" },
+      { "k": "warn", "l": "normal fiil ('didn't dare to') vs yarı-modal ('daren't')", "en": "I didn't dare disturb her while she was finishing her final architecture model.", "tr": "Son mimarlık maketini bitirirken onu rahatsız etmeye cesaret edemedim.", "n": "GRAMER İPUCU: 'dare' hem normal fiil gibi ('didn't dare to ask' / 'didn't dare ask') hem de resmî/İngiliz İngilizcesinde modal gibi ('I daren't tell him') kullanılabilir. 'dare sb to do' = birine meydan okumak." }
+    ]
+  },
+  "B1-0490": {
+    "ex": "The underdog team defeated the reigning champions with a last-minute goal.",
+    "ext": "Favori gösterilmeyen takım son dakika golüyle son şampiyonları mağlup etti.",
+    "exs": [
+      { "k": "q", "en": "How did the engineers defeat the persistent overheating issue in the new motor?", "tr": "Mühendisler yeni motordaki inatçı aşırı ısınma sorununu nasıl yendi?" },
+      { "k": "sense", "l": "oylamada reddetmek / boşa çıkarmak", "en": "Parliament defeated the controversial parking tax proposal by twelve votes.", "tr": "Meclis tartışmalı otopark vergisi teklifini on iki oyla reddetti." },
+      { "k": "sense", "l": "isim: yenilgi / mağlubiyet (admit defeat)", "en": "Even after two tough losses, the athletes refused to admit defeat.", "tr": "İki zorlu kayıptan sonra bile sporcular yenilgiyi kabul etmeyi reddetti." },
+      { "k": "warn", "l": "defeat (resmî: yenmek) vs beat (günlük: yenmek) — 'win sb' YANLIŞ!", "en": "She defeated three higher-ranked players to reach the tennis final.", "tr": "Tenis finaline ulaşmak için kendisinden üst sıradaki üç oyuncuyu mağlup etti.", "n": "FARK: 'defeat' ve 'beat' doğrudan rakip/takım alır ('defeat an opponent'). 'defeat' spor haberlerinde, tarihte ve resmî dilde daha yaygındır; 'beat' günlük konuşmada daha doğaldır." }
+    ]
+  },
+  "B1-0491": {
+    "ex": "A skilled lawyer defended the innocent shopkeeper throughout the trial.",
+    "ext": "Deneyimli bir avukat duruşma boyunca masum dükkân sahibini savundu.",
+    "exs": [
+      { "k": "q", "en": "Will the national team be able to defend its European title next summer?", "tr": "Milli takım gelecek yaz Avrupa şampiyonluğunu koruyabilecek mi?" },
+      { "k": "sense", "l": "görüşünü / tezini savunmak", "en": "Graduate students must clearly defend their research findings before a jury.", "tr": "Lisansüstü öğrenciler araştırma bulgularını bir jüri önünde açıkça savunmalıdır." },
+      { "k": "sense", "l": "korumak (defend ... against/from)", "en": "Strong passwords help defend your online accounts against unauthorized logins.", "tr": "Güçlü şifreler çevrimiçi hesaplarını yetkisiz girişlere karşı korumaya yardımcı olur." },
+      { "k": "warn", "l": "defend (saldırı/eleştiriye karşı savunmak) vs protect (zarardan korumak)", "en": "The goalkeeper jumped quickly to defend the corner of the net.", "tr": "Kaleci kalenin köşesini savunmak için hızla sıçradı.", "n": "FARK: 'defend' genellikle aktif bir saldırıya, suçlamaya veya rakibe karşı savunmadır ('defend against'). 'protect' daha geniş anlamda her türlü zarardan/tehlikeden korumaktır ('protect skin from the sun')." }
+    ]
+  },
+  "B1-0505": {
+    "ex": "The local bakery delivers warm sourdough loaves to neighborhood cafés at dawn.",
+    "ext": "Yerel fırın şafakta mahalle kafelerine sıcak ekşi mayalı ekmekler teslim ediyor.",
+    "exs": [
+      { "k": "q", "en": "Can the furniture store deliver our new bookshelf on Saturday morning?", "tr": "Mobilya mağazası yeni kitaplığımızı cumartesi sabahı teslim edebilir mi?" },
+      { "k": "sense", "l": "konuşma / ders yapmak (deliver a speech/lecture)", "en": "The Nobel chemist delivered an inspiring keynote speech to first-year students.", "tr": "Nobel ödüllü kimyager birinci sınıf öğrencilerine ilham verici bir açılış konuşması yaptı." },
+      { "k": "sense", "l": "sözünü tutmak / beklenen sonucu vermek", "en": "The new battery prototype actually delivered on every single promise.", "tr": "Yeni pil prototipi gerçekten de verdiği her sözü yerine getirdi." },
+      { "k": "sense", "l": "tıp: doğum yaptırmak (deliver a baby)", "en": "The experienced midwife has delivered more than a thousand babies at this clinic.", "tr": "Deneyimli ebe bu klinikte binden fazla bebek dünyaya getirdi." }
+    ]
+  },
+  "B1-0507": {
+    "ex": "Customer demand for quiet electric bikes has doubled over the past two summers.",
+    "ext": "Sessiz elektrikli bisikletlere yönelik müşteri talebi son iki yazda iki katına çıktı.",
+    "exs": [
+      { "k": "q", "en": "Why did passengers demand an immediate explanation from the airline desk?", "tr": "Yolcular havayolu bankosundan neden derhal bir açıklama talep etti?" },
+      { "k": "sense", "l": "fiil: kararlılıkla istemek / gerektirmek", "en": "Learning to play the violin demands daily practice and steady patience.", "tr": "Keman çalmayı öğrenmek günlük pratik ve istikrarlı sabır gerektirir." },
+      { "k": "sense", "l": "kalıp: talep üzerine / çok rağbet gören (on demand / in demand)", "en": "Bilingual software engineers remain in high demand across Europe.", "tr": "İki dil bilen yazılım mühendisleri Avrupa genelinde yüksek talep görmeye devam ediyor." },
+      { "k": "warn", "l": "demand TO + V1 / demand THAT... (asla 'demand sb to do' değil!)", "en": "The tenants demanded that the landlord fix the leaking roof before winter.", "tr": "Kiracılar ev sahibinin kıştan önce akan çatıyı onarmasını talep etti.", "n": "GRAMER TUZAĞI: 'ask someone to do' doğrudur ama 'demand someone to do' YANLIŞTIR! Doğrusu: 'demand to see the manager' veya 'demand that he fix it' (resmî dilek kipi: yalın fiil)." }
+    ]
+  },
+  "B1-0512": {
+    "ex": "He firmly denied spreading the rumor and showed his chat history to prove it.",
+    "ext": "Söylentiyi yaydığını kesin bir dille inkâr etti ve kanıtlamak için sohbet geçmişini gösterdi.",
+    "exs": [
+      { "k": "q", "en": "Can anyone deny that regular sleep improves memory before an exam?", "tr": "Düzenli uykunun sınav öncesinde hafızayı güçlendirdiğini kim inkâr edebilir?" },
+      { "k": "sense", "l": "erişim / hak reddetmek (deny sb sth)", "en": "The embassy denied his visa application because one financial document was missing.", "tr": "Bir mali belge eksik olduğu için büyükelçilik vize başvurusunu reddetti." },
+      { "k": "sense", "l": "inkâr edilemez (there is no denying)", "en": "There is no denying that daily flashcards build vocabulary faster than cramming.", "tr": "Günlük kelime kartlarının son gece ezberinden daha hızlı kelime kazandırdığı inkâr edilemez." },
+      { "k": "warn", "l": "deny + V-ing (asla 'deny to do' değil!) vs refuse + TO V1", "en": "She denied breaking the lab beaker, while her partner refused to blame anyone.", "tr": "O, laboratuvar beherini kırdığını inkâr etti; çalışma arkadaşı ise kimseyi suçlamayı reddetti.", "n": "KRİTİK B1 AYRIMI: 'deny' (= inkâr etmek) mutlaka V-ing alır ('denied taking it'). 'refuse' (= bir şeyi yapmayı reddetmek) ise 'to + V1' alır ('refused to sign')." }
+    ]
+  },
+  "B1-0519": {
+    "ex": "Grey, rainy weeks in November can feel depressing if you stay indoors all day.",
+    "ext": "Bütün gün içeride kalırsan kasımdaki gri ve yağmurlu haftalar iç karartıcı gelebilir.",
+    "exs": [
+      { "k": "q", "en": "Why do you find that classic novel depressing when the ending is actually hopeful?", "tr": "Sonu aslında umutlu olduğu hâlde o klasik romanı neden kasvetli buluyorsun?" },
+      { "k": "warn", "l": "depressing (iç karartıcı - ETKİ) vs depressed (bunalımlı - DUYGU)", "en": "The depressing news report left many viewers feeling depressed for the rest of the evening.", "tr": "İç karartıcı haber bülteni birçok izleyiciyi akşamın geri kalanında morali bozuk bıraktı.", "n": "-ED / -ING KURALI: Moral bozan şeye '-ing' ('a depressing movie/day'), bu duyguyu hisseden kişiye '-ed' ('I feel depressed') denir. 'I am depressing' = 'Ben başkalarının moralini bozan biriyim' anlamına gelir!" }
+    ]
+  },
+  "B1-0524": {
+    "ex": "After studying every evening for three months, you truly deserve a relaxing weekend.",
+    "ext": "Üç ay boyunca her akşam ders çalıştıktan sonra dinlendirici bir hafta sonunu gerçekten hak ediyorsun.",
+    "exs": [
+      { "k": "q", "en": "Which teammate do you think deserves the Most Improved Player award this season?", "tr": "Sence bu sezon En Çok Gelişim Gösteren Oyuncu ödülünü hangi takım arkadaşı hak ediyor?" },
+      { "k": "sense", "l": "hak etmek: deserve to + V1", "en": "Every volunteer deserves to be thanked publicly for keeping the beach clean.", "tr": "Her gönüllü sahili temiz tuttuğu için kamuoyu önünde teşekkür edilmeyi hak ediyor." },
+      { "k": "sense", "l": "dikkat / övgü hak etmek (deserve + V-ing = edilgen anlam)", "en": "This smart energy-saving proposal really deserves looking into.", "tr": "Bu akıllı enerji tasarrufu önerisi gerçekten incelenmeyi hak ediyor." },
+      { "k": "warn", "l": "deserve DURUM FİİLİDİR ('is deserving' yerine 'deserves')", "en": "Your patient mentor deserves all the praise she receives from her students.", "tr": "Sabırlı rehberin öğrencilerinden aldığı tüm övgüyü hak ediyor.", "n": "GRAMER KURALI: 'deserve' durum fiilidir; şimdiki zamanda '-ing' almaz ('He deserves a break', asla 'He is deserving a break' değil). Ardından isim veya 'to + V1' gelir." }
+    ]
+  },
+  "B1-0551": {
+    "ex": "The new express train runs directly from Ankara to Sivas without changing lines.",
+    "ext": "Yeni ekspres tren hat değiştirmeden doğrudan Ankara'dan Sivas'a gidiyor.",
+    "exs": [
+      { "k": "q", "en": "Should I send the signed invoice directly to the accounting office?", "tr": "İmzalı faturayı doğrudan muhasebe ofisine mi göndereyim?" },
+      { "k": "sense", "l": "tam karşısında / hemen önünde", "en": "The pharmacy is located directly opposite the main hospital entrance.", "tr": "Eczane tam ana hastane girişinin karşısında yer alıyor." },
+      { "k": "sense", "l": "doğrudan etkilenmek / ilişki kurmak", "en": "Rising wheat prices directly affect the cost of everyday bread.", "tr": "Artan buğday fiyatları günlük ekmeğin maliyetini doğrudan etkiler." },
+      { "k": "warn", "l": "directly (zarf: doğrudan) vs direct (sıfat/zarf — uçuş, tren)", "en": "We flew direct to Vienna and then took a shuttle directly to our hotel.", "tr": "Viyana'ya aktarmasız uçtuk ve ardından servisle doğrudan otelimize geçtik.", "n": "İPUCU: Uçuş/tren için 'fly direct' (aktarmasız) çok yaygındır; ancak genel eylemlerde 'doğrudan, aracısız' derken zarf olan 'directly' kullanılır ('speak directly to the manager')." }
+    ]
+  },
+  "B1-0602": {
+    "ex": "Factories face heavy fines if they illegally dump chemical waste into rivers.",
+    "ext": "Fabrikalar kimyasal atıkları yasa dışı biçimde nehirlere boşaltırsa ağır para cezalarıyla karşılaşır.",
+    "exs": [
+      { "k": "q", "en": "Where is the municipal recycling dump for old refrigerators and broken furniture?", "tr": "Eski buzdolapları ve kırık mobilyalar için belediye geri dönüşüm döküm alanı nerede?" },
+      { "k": "sense", "l": "isim: çöplük / döküm sahası", "en": "The town closed its open rubbish dump and built a modern recycling plant.", "tr": "Kasaba açık çöp döküm alanını kapattı ve modern bir geri dönüşüm tesisi kurdu." },
+      { "k": "sense", "l": "fiil: üstüne bırakmak / yığmak (günlük)", "en": "Don't dump your wet gym bag right on top of the clean laundry!", "tr": "Islak spor çantanı temiz çamaşırların tam üstüne bırakma!" },
+      { "k": "sense", "l": "günlük: sevgiliden ayrılmak / terk etmek", "en": "He felt awful after his girlfriend dumped him via a two-line text message.", "tr": "Kız arkadaşı iki satırlık bir mesajla ondan ayrılınca kendini berbat hissetti." }
+    ]
+  },
+  "B1-0605": {
+    "ex": "Every citizen has a duty to respect public spaces and keep them clean.",
+    "ext": "Her vatandaşın kamusal alanlara saygı gösterme ve onları temiz tutma görevi vardır.",
+    "exs": [
+      { "k": "q", "en": "Which doctor is on duty at the clinic tonight after eight o'clock?", "tr": "Bu akşam saat sekizden sonra klinikte hangi doktor nöbette?" },
+      { "k": "sense", "l": "nöbette / görev başında (on duty / off duty)", "en": "Although the lifeguard was off duty, he ran straight into the water to help.", "tr": "Cankurtaran mesai dışında olmasına rağmen yardım etmek için dosdoğru suya koştu." },
+      { "k": "sense", "l": "gümrük vergisi (customs duty / duty-free)", "en": "Travelers can buy perfume without paying local tax at the airport duty-free shop.", "tr": "Yolcular havaalanındaki gümrüksüz mağazadan yerel vergi ödemeden parfüm alabilir." },
+      { "k": "sense", "l": "görev / sorumluluk hissi (sense of duty)", "en": "Out of a deep sense of duty, she stayed late to check every single safety report.", "tr": "Derin bir görev bilinciyle her bir güvenlik raporunu kontrol etmek için geç saate kadar kaldı." }
+    ]
+  }
+}

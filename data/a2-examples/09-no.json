@@ -1,0 +1,381 @@
+{
+  "A2-0702": {
+    "ex": "Could I have an extra paper napkin, please? I spilled some sauce.",
+    "ext": "Fazladan bir kâğıt peçete alabilir miyim lütfen? Biraz sos döktüm.",
+    "exs": [
+      { "k": "q", "en": "Where did we put the clean cloth napkins for dinner?", "tr": "Akşam yemeği için temiz kumaş peçeteleri nereye koyduk?" },
+      { "k": "ex", "l": "sofra", "en": "He folded a white napkin neatly next to every plate.", "tr": "Her tabağın yanına beyaz bir peçeteyi özenle katlayıp koydu." }
+    ]
+  },
+  "A2-0703": {
+    "ex": "Athletes from over two hundred nations marched in the Olympic ceremony.",
+    "ext": "İki yüzden fazla ulustan sporcular Olimpiyat töreninde yürüdü.",
+    "exs": [
+      { "k": "q", "en": "How can different nations work together to protect the planet?", "tr": "Farklı uluslar gezegeni korumak için birlikte nasıl çalışabilir?" },
+      { "k": "ex", "l": "kurum", "en": "The United Nations headquarters is located in New York City.", "tr": "Birleşmiş Milletler genel merkezi New York şehrinde bulunuyor." }
+    ]
+  },
+  "A2-0704": {
+    "ex": "October 29th is a joyful national holiday across all of Turkey.",
+    "ext": "29 Ekim tüm Türkiye'de neşeli bir ulusal bayramdır.",
+    "exs": [
+      { "k": "q", "en": "Have you ever camped inside a protected national park?", "tr": "Koruma altındaki bir millî parkın içinde hiç kamp yaptın mı?" },
+      { "k": "ex", "l": "spor", "en": "Everyone cheered proudly for our national volleyball team.", "tr": "Herkes millî voleybol takımımız için gururla tezahürat yaptı." }
+    ]
+  },
+  "A2-0705": {
+    "ex": "My native language is Turkish, and I am learning English every day.",
+    "ext": "Ana dilim Türkçe ve her gün İngilizce öğreniyorum.",
+    "exs": [
+      { "k": "q", "en": "Have you ever practiced speaking with a native English speaker?", "tr": "Ana dili İngilizce olan biriyle hiç konuşma pratiği yaptın mı?" },
+      { "k": "sense", "l": "yerli (bitki / hayvan)", "en": "Olive trees are native to the sunny Mediterranean region.", "tr": "Zeytin ağaçları güneşli Akdeniz bölgesine özgüdür." }
+    ]
+  },
+  "A2-0706": {
+    "ex": "It is completely natural to feel a little shy when speaking a new language.",
+    "ext": "Yeni bir dil konuşurken biraz utangaç hissetmek tamamen doğaldır.",
+    "exs": [
+      { "k": "q", "en": "Does this yogurt contain only natural ingredients?", "tr": "Bu yoğurt yalnızca doğal malzemeler mi içeriyor?" },
+      { "k": "ex", "l": "ev", "en": "Large south-facing windows bring lots of natural light into the flat.", "tr": "Güneye bakan büyük pencereler daireye bol doğal ışık getiriyor." }
+    ]
+  },
+  "A2-0707": {
+    "ex": "Spending a few hours in nature every weekend helps reduce stress.",
+    "ext": "Her hafta sonu doğada birkaç saat geçirmek stresi azaltmaya yardım eder.",
+    "exs": [
+      { "k": "q", "en": "Do you enjoy watching wildlife and nature documentaries?", "tr": "Yaban hayatı ve doğa belgeselleri izlemekten hoşlanır mısın?" },
+      { "k": "warn", "en": "I love walking in nature, not in the nature!", "tr": "Doğada yürümeyi seviyorum.", "n": "Genel 'doğa' anlamında 'nature' önüne 'the' ALMAZ ('in nature', 'love nature')!" }
+    ]
+  },
+  "A2-0708": {
+    "ex": "Hurry up — it is nearly eight o'clock and our train leaves at eight fifteen!",
+    "ext": "Acele et — saat neredeyse sekiz oldu ve trenimiz sekiz on beşte kalkıyor!",
+    "exs": [
+      { "k": "q", "en": "Are you nearly finished studying the A2 vocabulary deck?", "tr": "A2 kelime destesini çalışmayı neredeyse bitirdin mi?" },
+      { "k": "ex", "l": "sayı", "en": "Nearly every student in the room brought a laptop.", "tr": "Odadaki neredeyse her öğrenci dizüstü bilgisayarını getirdi." }
+    ]
+  },
+  "A2-0709": {
+    "ex": "A valid passport is necessary for all international flights.",
+    "ext": "Tüm uluslararası uçuşlar için geçerli bir pasaport gereklidir.",
+    "exs": [
+      { "k": "q", "en": "Is it really necessary to book train tickets a week in advance?", "tr": "Tren biletlerini bir hafta önceden ayırtmak gerçekten gerekli mi?" },
+      { "k": "warn", "en": "Take only what is necessary for a light three-day trip.", "tr": "Hafif üç günlük bir gezi için yalnızca gerekli olanları al.", "n": "YAZIM İPUCU: 'necessary' tek 'c', çift 's' ile yazılır (1 c, 2 s — 'one collar, two sleeves'!)!" }
+    ]
+  },
+  "A2-0710": {
+    "ex": "Too much bad news late at night can have a negative effect on your sleep.",
+    "ext": "Gece geç saatte çok fazla kötü haberin uykun üzerinde olumsuz bir etkisi olabilir.",
+    "exs": [
+      { "k": "q", "en": "How do you form a negative sentence in the past simple tense?", "tr": "Geçmiş zamanda olumsuz bir cümleyi nasıl kurarsın?" },
+      { "k": "sense", "l": "sıfırın altında / negatif (sayı / test)", "en": "Good news — his flu test came back negative!", "tr": "Güzel haber — grip testi negatif çıktı!" }
+    ]
+  },
+  "A2-0711": {
+    "ex": "Everyone feels a bit nervous before their first job interview.",
+    "ext": "Herkes ilk iş görüşmesinden önce biraz heyecanlı ve gergin hisseder.",
+    "exs": [
+      { "k": "q", "en": "Do you get nervous when speaking English on the phone?", "tr": "Telefonda İngilizce konuşurken gerginleşiyor musun?" },
+      { "k": "warn", "en": "He was nervous about his driving test, so he breathed slowly.", "tr": "Direksiyon sınavı için gergindi, bu yüzden yavaş nefes aldı.", "n": "Bir şey hakkında gergin/heyecanlı olmak: 'nervous ABOUT something'." }
+    ]
+  },
+  "A2-0712": {
+    "ex": "Check the net weight printed on the back of the olive oil tin.",
+    "ext": "Zeytinyağı tenekesinin arkasında yazılı net ağırlığı kontrol et.",
+    "exs": [
+      { "k": "q", "en": "Do you know your exact monthly net salary after taxes?", "tr": "Vergilerden sonra tam aylık net maaşını biliyor musun?" },
+      { "k": "ex", "l": "finans", "en": "The company reported a strong net profit at the end of the year.", "tr": "Şirket yıl sonunda güçlü bir net kâr açıkladı." }
+    ]
+  },
+  "A2-0713": {
+    "ex": "What should we study next after we finish the A2 deck?",
+    "ext": "A2 destesini bitirdikten sonra sıradaki olarak ne çalışalım?",
+    "exs": [
+      { "k": "q", "en": "Are you traveling anywhere next month?", "tr": "Gelecek ay bir yere seyahat ediyor musun?" },
+      { "k": "warn", "en": "See you next Monday, not on next Monday!", "tr": "Gelecek pazartesi görüşürüz.", "n": "'next week / next month / next Friday' ifadelerinin önüne 'in / on / at' KONMAZ!" }
+    ]
+  },
+  "A2-0714": {
+    "ex": "The pharmacy is right next to the neighborhood bakery.",
+    "ext": "Eczane mahalle fırınının hemen yanında.",
+    "exs": [
+      { "k": "q", "en": "Excuse me, may I sit next to the window?", "tr": "Affedersiniz, pencerenin yanına oturabilir miyim?" },
+      { "k": "ex", "l": "ev", "en": "Put your charger on the small table next to your bed.", "tr": "Şarj aletini yatağının yanındaki küçük sehpaya koy." }
+    ]
+  },
+  "A2-0715": {
+    "ex": "No one knew the right way, so we checked the map on my phone.",
+    "ext": "Hiç kimse doğru yolu bilmiyordu, bu yüzden telefonumdaki haritaya baktık.",
+    "exs": [
+      { "k": "q", "en": "Why did no one answer the office phone this afternoon?", "tr": "Bu öğleden sonra ofis telefonunu neden hiç kimse açmadı?" },
+      { "k": "warn", "en": "No one is perfect — everyone makes mistakes while learning.", "tr": "Hiç kimse mükemmel değildir — öğrenirken herkes hata yapar.", "n": "KRİTİK KURAL: 'no one' iki ayrı kelime yazılır, TEKİL fiil alır ('No one is') ve zaten olumsuz olduğu için yanına 'not' almaz!" }
+    ]
+  },
+  "A2-0716": {
+    "ex": "I knocked three times, but nobody was at home.",
+    "ext": "Kapıyı üç kez çaldım ama evde hiç kimse yoktu.",
+    "exs": [
+      { "k": "q", "en": "Did nobody tell you that today's meeting moved to three o'clock?", "tr": "Bugünkü toplantının saat üçe alındığını sana hiç kimse söylemedi mi?" },
+      { "k": "warn", "en": "Nobody knows the answer, or I don't know anybody here.", "tr": "Cevabı hiç kimse bilmiyor (Nobody knows) veya burada kimseyi tanımıyorum (don't know anybody).", "n": "'nobody' TEKİL fiil alır ('Nobody knows') ve olumsuz fiille birlikte kullanılmaz ('I don't see nobody' yanlıştır!)." }
+    ]
+  },
+  "A2-0717": {
+    "ex": "That street is too noisy at night because of buses and late cafes.",
+    "ext": "O cadde otobüsler ve geç saatte açık kafeler yüzünden gece çok gürültülü.",
+    "exs": [
+      { "k": "q", "en": "Can you study in a noisy coffee shop, or do you need silence?", "tr": "Gürültülü bir kafede ders çalışabiliyor musun yoksa sessizliğe mi ihtiyacın var?" },
+      { "k": "ex", "l": "karşılaştırma", "en": "Our old fridge was much noisier than this new quiet one.", "tr": "Eski buzdolabımız bu yeni sessiz olandan çok daha gürültülüydü." }
+    ]
+  },
+  "A2-0718": {
+    "ex": "Let's meet right outside the library at noon for a quick lunch.",
+    "ext": "Hızlı bir öğle yemeği için saat tam öğlen kütüphanenin hemen önünde buluşalım.",
+    "exs": [
+      { "k": "q", "en": "Does the morning ferry arrive before noon?", "tr": "Sabah vapuru öğleden önce varıyor mu?" },
+      { "k": "warn", "en": "We usually take our lunch break at noon.", "tr": "Öğle aramızı genellikle öğlen saat on ikide veririz.", "n": "Öğlen saat 12:00 için 'at noon' kullanılır ('in noon' değil!)." }
+    ]
+  },
+  "A2-0719": {
+    "ex": "Feeling a bit tired after a long week is completely normal.",
+    "ext": "Uzun bir haftadan sonra biraz yorgun hissetmek tamamen normaldir.",
+    "exs": [
+      { "k": "q", "en": "What is the normal price of a metro ticket in your city?", "tr": "Şehrinde bir metro biletinin normal fiyatı ne kadar?" },
+      { "k": "ex", "l": "rutin", "en": "After the holiday, everything went back to normal on Monday.", "tr": "Tatilden sonra pazartesi günü her şey normale döndü." }
+    ]
+  },
+  "A2-0720": {
+    "ex": "The Black Sea lies to the north of Turkey.",
+    "ext": "Karadeniz Türkiye'nin kuzeyinde yer alır.",
+    "exs": [
+      { "k": "q", "en": "Do you have a compass app to check which way is north?", "tr": "Hangi yönün kuzey olduğunu kontrol etmek için pusula uygulaman var mı?" },
+      { "k": "sense", "l": "kuzeye doğru (zarf)", "en": "Drive north for thirty kilometers to reach the forest park.", "tr": "Orman parkına ulaşmak için otuz kilometre kuzeye doğru sür." }
+    ]
+  },
+  "A2-0721": {
+    "ex": "There is a short notice on the elevator door about maintenance tomorrow.",
+    "ext": "Asansör kapısında yarınki bakım hakkında kısa bir duyuru var.",
+    "exs": [
+      { "k": "q", "en": "Did you read the exam notice on the school noticeboard?", "tr": "Okul panosundaki sınav duyurusunu okudun mu?" },
+      { "k": "sense", "l": "önceden bildirim (short notice)", "en": "Thank you for coming on such short notice!", "tr": "Bu kadar kısa sürede haber vermemize rağmen geldiğin için teşekkürler!" }
+    ]
+  },
+  "A2-0722": {
+    "ex": "Words like 'book', 'city', and 'happiness' are all examples of a noun.",
+    "ext": "'Book', 'city' ve 'happiness' gibi kelimelerin hepsi birer isim örneğidir.",
+    "exs": [
+      { "k": "q", "en": "Is 'advice' a countable noun or an uncountable noun?", "tr": "'Advice' sayılabilir bir isim mi yoksa sayılamayan bir isim mi?" },
+      { "k": "ex", "l": "gramer", "en": "In English, most plural nouns end in '-s' or '-es'.", "tr": "İngilizcede çoğu çoğul isim '-s' veya '-es' ile biter." }
+    ]
+  },
+  "A2-0723": {
+    "ex": "I am reading a short, easy English novel to build my reading speed.",
+    "ext": "Okuma hızımı geliştirmek için kısa ve kolay bir İngilizce roman okuyorum.",
+    "exs": [
+      { "k": "q", "en": "What is the best Turkish novel you would recommend to a friend?", "tr": "Bir arkadaşına önereceğin en iyi Türk romanı hangisi?" },
+      { "k": "ex", "l": "boş zaman", "en": "She finished the entire mystery novel during the long train ride.", "tr": "Uzun tren yolculuğu boyunca bütün gizem romanını bitirdi." }
+    ]
+  },
+  "A2-0724": {
+    "ex": "Nowadays, almost everyone uses a smartphone to check bus times.",
+    "ext": "Günümüzde neredeyse herkes otobüs saatlerini kontrol etmek için akıllı telefon kullanıyor.",
+    "exs": [
+      { "k": "q", "en": "Do young people read fewer paper newspapers nowadays?", "tr": "Günümüzde gençler daha az kâğıt gazete mi okuyor?" },
+      { "k": "warn", "en": "Nowadays, many engineers work remotely two days a week.", "tr": "Günümüzde birçok mühendis haftada iki gün uzaktan çalışıyor.", "n": "'nowadays' tek kelimedir, sonunda 's' vardır ve geniş/şimdiki zamanla kullanılır." }
+    ]
+  },
+  "A2-0725": {
+    "ex": "We rested in the cool shade under a giant old oak tree.",
+    "ext": "Dev bir yaşlı meşe ağacının altındaki serin gölgede dinlendik.",
+    "exs": [
+      { "k": "q", "en": "Is that heavy dining table made of solid oak wood?", "tr": "O ağır yemek masası masif meşe ağacından mı yapılmış?" },
+      { "k": "ex", "l": "doğa", "en": "Tall oak trees can live for several hundred years.", "tr": "Uzun meşe ağaçları birkaç yüz yıl yaşayabilir." }
+    ]
+  },
+  "A2-0726": {
+    "ex": "Please write your full name, address, and occupation on the hotel form.",
+    "ext": "Lütfen otel formuna tam adınızı, adresinizi ve mesleğinizi yazın.",
+    "exs": [
+      { "k": "q", "en": "What is your father's current occupation?", "tr": "Babanın şu anki mesleği nedir?" },
+      { "k": "warn", "en": "'Occupation' is common on official forms, while 'job' is used in everyday speech.", "tr": "'Occupation' resmî formlarda yaygındır, günlük konuşmada ise 'job' kullanılır.", "n": "Günlük sohbette 'What's your occupation?' yerine 'What do you do?' çok daha doğaldır." }
+    ]
+  },
+  "A2-0727": {
+    "ex": "He kindly offered to drive us to the airport at six in the morning.",
+    "ext": "Sabah saat altıda bizi havaalanına arabayla bırakmayı nazikçe teklif etti.",
+    "exs": [
+      { "k": "q", "en": "Did you accept their job offer in Izmir?", "tr": "İzmir'deki iş tekliflerini kabul ettin mi?" },
+      { "k": "sense", "l": "kampanya / özel indirim (special offer)", "en": "This week there is a special offer on fresh Turkish coffee.", "tr": "Bu hafta taze Türk kahvesinde özel indirim var." },
+      { "k": "warn", "en": "She offered me a cup of tea, and offered to help with my bags.", "tr": "Bana bir fincan çay ikram etti ve çantalarıma yardım etmeyi teklif etti.", "n": "'offer' arkasından fiil gelirse 'to + yalın fiil' alır ('offer to help')." }
+    ]
+  },
+  "A2-0728": {
+    "ex": "Always check the official airline website for exact luggage rules.",
+    "ext": "Kesin bagaj kuralları için her zaman resmî hava yolu web sitesini kontrol et.",
+    "exs": [
+      { "k": "q", "en": "What are the official languages of Switzerland?", "tr": "İsviçre'nin resmî dilleri nelerdir?" },
+      { "k": "ex", "l": "haber", "en": "Wait for the official exam date before booking your train ticket.", "tr": "Tren biletini ayırtmadan önce resmî sınav tarihini bekle." }
+    ]
+  },
+  "A2-0729": {
+    "ex": "Heat two spoons of vegetable oil in the frying pan first.",
+    "ext": "Önce tavada iki kaşık bitkisel yağı ısıt.",
+    "exs": [
+      { "k": "q", "en": "When did you last check the engine oil in your car?", "tr": "Arabanın motor yağını en son ne zaman kontrol ettin?" },
+      { "k": "sense", "l": "petrol / yakıt", "en": "Many countries are moving from oil toward solar and wind energy.", "tr": "Birçok ülke petrolden güneş ve rüzgâr enerjisine doğru geçiyor." }
+    ]
+  },
+  "A2-0730": {
+    "ex": "Aegean villages produce some of the world's finest pure olive oil.",
+    "ext": "Ege köyleri dünyanın en kaliteli saf zeytinyağlarından bazılarını üretiyor.",
+    "exs": [
+      { "k": "q", "en": "Do you cook green beans with fresh tomatoes and olive oil?", "tr": "Taze fasulyeyi taze domates ve zeytinyağıyla mı pişirirsin?" },
+      { "k": "ex", "l": "sofra", "en": "Pour a little olive oil and lemon juice over the warm salad.", "tr": "Ilık salatanın üzerine biraz zeytinyağı ve limon suyu gezdir." }
+    ]
+  },
+  "A2-0731": {
+    "ex": "Every four years, the best athletes meet at the Olympic Games.",
+    "ext": "Her dört yılda bir en iyi sporcular Olimpiyat Oyunları'nda buluşur.",
+    "exs": [
+      { "k": "q", "en": "Which Olympic sport do you enjoy watching the most?", "tr": "En çok hangi Olimpiyat sporunu izlemekten hoşlanırsın?" },
+      { "k": "ex", "l": "spor", "en": "She trained for ten years to reach her Olympic dream.", "tr": "Olimpiyat hayaline ulaşmak için on yıl antrenman yaptı." }
+    ]
+  },
+  "A2-0732": {
+    "ex": "I made a quick cheese and tomato omelet for Sunday breakfast.",
+    "ext": "Pazar kahvaltısı için hızlıca peynirli ve domatesli bir omlet yaptım.",
+    "exs": [
+      { "k": "q", "en": "Would you like mushrooms or peppers inside your omelette?", "tr": "Omletinin içinde mantar mı yoksa biber mi istersin?" },
+      { "k": "warn", "en": "In the US it is spelled 'omelet', and in the UK 'omelette'.", "tr": "ABD'de 'omelet', İngiltere'de 'omelette' yazılır.", "n": "İki yazım da tamamen doğrudur." }
+    ]
+  },
+  "A2-0733": {
+    "ex": "Chopping raw onions always makes my eyes water!",
+    "ext": "Çiğ soğan doğramak her zaman gözlerimi yaşartıyor!",
+    "exs": [
+      { "k": "q", "en": "Should I add red onion to the shepherd's salad?", "tr": "Çoban salatasına kırmızı soğan ekleyeyim mi?" },
+      { "k": "ex", "l": "mutfak", "en": "Fry the chopped onion gently in olive oil until it turns golden.", "tr": "Doğranmış soğanı altın rengi olana kadar zeytinyağında hafifçe kavur." }
+    ]
+  },
+  "A2-0734": {
+    "ex": "Almost everyone books flights and train tickets online nowadays.",
+    "ext": "Günümüzde neredeyse herkes uçak ve tren biletlerini internet üzerinden ayırtıyor.",
+    "exs": [
+      { "k": "q", "en": "Do you prefer taking an online English course or going to a classroom?", "tr": "Çevrim içi bir İngilizce kursu almayı mı yoksa sınıfa gitmeyi mi tercih edersin?" },
+      { "k": "ex", "l": "alışveriş", "en": "Always check real customer reviews before buying shoes online.", "tr": "İnternetten ayakkabı almadan önce daima gerçek müşteri yorumlarına bak." }
+    ]
+  },
+  "A2-0735": {
+    "ex": "This coffee machine is very simple to clean and operate.",
+    "ext": "Bu kahve makinesini temizlemek ve çalıştırmak çok basit.",
+    "exs": [
+      { "k": "q", "en": "What hours does the metro operate on Friday and Saturday nights?", "tr": "Metro cuma ve cumartesi geceleri hangi saatlerde çalışıyor?" },
+      { "k": "sense", "l": "ameliyat etmek (operate on)", "en": "The skilled surgeon operated on his injured knee yesterday.", "tr": "Deneyimli cerrah dün onun sakatlanan dizini ameliyat etti." }
+    ]
+  },
+  "A2-0736": {
+    "ex": "In my opinion, studying ten minutes daily beats cramming once a week.",
+    "ext": "Benim fikrime göre günde on dakika çalışmak haftada bir kez sıkıştırmaktan iyidir.",
+    "exs": [
+      { "k": "q", "en": "What is your honest opinion about the new dark mobile design?", "tr": "Yeni koyu mobil tasarım hakkındaki samimi görüşün ne?" },
+      { "k": "warn", "en": "In my opinion, this is the clearest A2 study tool.", "tr": "Bence bu en anlaşılır A2 çalışma aracı.", "n": "'Bence / benim fikrime göre' her zaman 'IN my opinion' şeklinde söylenir ('for my opinion' veya 'according to me' YANLIŞTIR!)." }
+    ]
+  },
+  "A2-0737": {
+    "ex": "Studying abroad for one semester is a wonderful opportunity to practice English.",
+    "ext": "Bir dönem yurt dışında okumak İngilizce pratik yapmak için harika bir fırsattır.",
+    "exs": [
+      { "k": "q", "en": "Did you get the opportunity to visit the museum while in Rome?", "tr": "Roma'dayken müzeyi ziyaret etme fırsatını yakaladın mı?" },
+      { "k": "warn", "en": "Learning English opens many global job opportunities.", "tr": "İngilizce öğrenmek birçok küresel iş fırsatı açar.", "n": "'opportunity' çoğulu: opportunities." }
+    ]
+  },
+  "A2-0738": {
+    "ex": "Local residents strongly opposed cutting down the old park trees.",
+    "ext": "Mahalle sakinleri yaşlı park ağaçlarının kesilmesine kesin olarak karşı çıktı.",
+    "exs": [
+      { "k": "q", "en": "Why did some parents oppose the longer school day?", "tr": "Bazı veliler daha uzun okul gününe neden karşı çıktı?" },
+      { "k": "ex", "l": "tartışma", "en": "We should listen politely even to people who oppose our idea.", "tr": "Fikrimize karşı çıkan insanları bile nezaketle dinlemeliyiz." }
+    ]
+  },
+  "A2-0739": {
+    "ex": "The new bookshop is right opposite the central bus station.",
+    "ext": "Yeni kitapçı merkez otobüs durağının tam karşısında.",
+    "exs": [
+      { "k": "q", "en": "What is the exact opposite of the word 'generous'?", "tr": "'Generous' kelimesinin tam zıttı nedir?" },
+      { "k": "sense", "l": "zıt / karşıt (sıfat)", "en": "Wait — we got on the train going in the opposite direction!", "tr": "Dur — ters yöne giden trene bindik!" },
+      { "k": "warn", "en": "Our cafe is opposite the bank, not opposite of the bank.", "tr": "Kafemiz bankanın karşısında.", "n": "YER edatı olarak 'opposite' arkasından 'of' veya 'to' ALMAZ ('opposite the park')! İsim olarak zıt anlamda ise 'the opposite of hot is cold' denir." }
+    ]
+  },
+  "A2-0740": {
+    "ex": "Our student club organized a charity book fair on campus.",
+    "ext": "Öğrenci kulübümüz kampüste bir yardım kitap fuarı düzenledi.",
+    "exs": [
+      { "k": "q", "en": "Who is going to organize the surprise birthday dinner for Ali?", "tr": "Ali için sürpriz doğum günü yemeğini kim düzenleyecek?" },
+      { "k": "warn", "en": "She organised all her study notes neatly by level.", "tr": "Tüm çalışma notlarını seviyeye göre düzenli biçimde sıraladı.", "n": "ABD'de 'organize', İngiltere'de 'organise' yazılır." }
+    ]
+  },
+  "A2-0741": {
+    "ex": "Being organized saves you so much time before big exams.",
+    "ext": "Düzenli olmak büyük sınavlardan önce sana çok fazla zaman kazandırır.",
+    "exs": [
+      { "k": "q", "en": "Do you keep a very organized desk, or is it usually a bit messy?", "tr": "Masanı çok düzenli mi tutarsın yoksa genelde biraz dağınık mı olur?" },
+      { "k": "ex", "l": "gezi", "en": "The city tour was so well-organised that we saw everything calmly.", "tr": "Şehir turu o kadar iyi planlanmıştı ki her şeyi sakince gördük." }
+    ]
+  },
+  "A2-0742": {
+    "ex": "I always prefer watching foreign movies in their original language.",
+    "ext": "Yabancı filmleri her zaman kendi özgün dilinde izlemeyi tercih ederim.",
+    "exs": [
+      { "k": "q", "en": "Did the team come up with an original design for the website?", "tr": "Ekip web sitesi için özgün bir tasarım buldu mu?" },
+      { "k": "sense", "l": "ilk / asıl (orijinal)", "en": "The original stone bridge was built over five hundred years ago.", "tr": "İlk taş köprü beş yüz yıldan uzun süre önce inşa edilmiş." }
+    ]
+  },
+  "A2-0743": {
+    "ex": "Oliver Twist is a famous novel about a kind young orphan in London.",
+    "ext": "Oliver Twist Londra'da yaşayan iyi kalpli küçük bir yetim hakkındaki ünlü bir romandır.",
+    "exs": [
+      { "k": "q", "en": "Did the local charity raise money to support school orphans?", "tr": "Yerel yardım derneği okul çağındaki yetimleri desteklemek için bağış topladı mı?" },
+      { "k": "ex", "l": "yardım", "en": "A loving couple adopted the little orphan and gave him a warm home.", "tr": "Sevgi dolu bir çift küçük yetimi evlat edindi ve ona sıcak bir yuva verdi." }
+    ]
+  },
+  "A2-0744": {
+    "ex": "We painted the entire living room ourselves in just one weekend!",
+    "ext": "Sadece bir hafta sonunda bütün oturma odasını kendimiz boyadık!",
+    "exs": [
+      { "k": "q", "en": "Did we enjoy ourselves at the seaside picnic yesterday?", "tr": "Dün deniz kenarındaki piknikte keyifli vakit geçirdik mi?" },
+      { "k": "ex", "l": "günlük", "en": "Let's cook dinner ourselves tonight instead of ordering out.", "tr": "Bu akşam dışarıdan söylemek yerine yemeği kendimiz pişirelim." }
+    ]
+  },
+  "A2-0745": {
+    "ex": "He ran out of the building quickly to catch the green bus.",
+    "ext": "Yeşil otobüse yetişmek için binadan hızla dışarı koştu.",
+    "exs": [
+      { "k": "q", "en": "Oh no — are we out of milk and eggs already?", "tr": "Eyvah — sütümüz ve yumurtamız şimdiden bitti mi?" },
+      { "k": "sense", "l": "arızalı (out of order)", "en": "The metro ticket machine was out of order, so we paid at the desk.", "tr": "Metro bilet makinesi arızalıydı, bu yüzden gişeden ödedik." },
+      { "k": "sense", "l": "malzeme / yapılmış (made out of)", "en": "The children built a funny robot out of empty cardboard boxes.", "tr": "Çocuklar boş karton kutulardan komik bir robot yaptı." }
+    ]
+  },
+  "A2-0746": {
+    "ex": "Take the warm bread out of the oven before the top burns!",
+    "ext": "Üstü yanmadan sıcak ekmeği fırından çıkar!",
+    "exs": [
+      { "k": "q", "en": "What temperature should I set the oven to for baking cookies?", "tr": "Kurabiye pişirmek için fırını kaç dereceye ayarlamalıyım?" },
+      { "k": "ex", "l": "mutfak", "en": "Always wear thick gloves when touching hot oven trays.", "tr": "Sıcak fırın tepsilerine dokunurken her zaman kalın eldiven tak." }
+    ]
+  },
+  "A2-0747": {
+    "ex": "Her brother moved overseas to work as an engineer in Canada.",
+    "ext": "Erkek kardeşi Kanada'da mühendis olarak çalışmak için yurt dışına taşındı.",
+    "exs": [
+      { "k": "q", "en": "Have you ever ordered a book from an overseas website?", "tr": "Hiç yurt dışındaki bir web sitesinden kitap sipariş ettin mi?" },
+      { "k": "warn", "en": "Many university graduates hope to work overseas for a few years.", "tr": "Birçok üniversite mezunu birkaç yıllığına yurt dışında çalışmayı umuyor.", "n": "'overseas' tıpkı 'abroad' gibi önüne 'to' veya 'in' almaz ('live overseas', 'go overseas')." }
+    ]
+  },
+  "A2-0748": {
+    "ex": "Watch the airline rules — an overweight suitcase costs extra money.",
+    "ext": "Hava yolu kurallarına dikkat et — fazla kilolu bir bavul ek ücrete mal olur.",
+    "exs": [
+      { "k": "q", "en": "Did the vet say our lazy indoor cat is slightly overweight?", "tr": "Veteriner tembel ev kedimizin biraz fazla kilolu olduğunu mu söyledi?" },
+      { "k": "ex", "l": "sağlık", "en": "Regular walking and home-cooked meals help people avoid becoming overweight.", "tr": "Düzenli yürüyüş ve ev yemekleri insanların fazla kilo almasını önlemeye yardım eder." }
+    ]
+  }
+}

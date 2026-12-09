@@ -1,0 +1,272 @@
+{
+  "ED-241": {
+    "exs": [
+      { "k": "ex", "en": "After the painter blended the patch, the crack in the plaster was barely noticeable.", "tr": "Boyacı yamayı yedirdikten sonra sıvada kalan çatlak zar zor fark ediliyordu." },
+      { "k": "sense", "l": "Küçük performans / ses farkı", "en": "The extra weight of the protective case is barely noticeable once you slip the phone into your pocket.", "tr": "Koruyucu kılıfın ekstra ağırlığı telefonu cebine koyduğunda zar zor hissediliyor." },
+      { "k": "dial", "en": "A: Does this tiny coffee stain on my sleeve stand out? / B: Honestly, it's barely noticeable—I wouldn't have spotted it if you hadn't pointed.", "tr": "A: Kolumdaki şu minik kahve lekesi göze batıyor mu? / B: Açıkçası zar zor fark ediliyor—göstermesen hiç görmezdim." },
+      { "k": "q", "en": "Was the scar on your hand barely noticeable after a few months?", "tr": "Birkaç ay sonra elindeki iz zar zor fark edilir hale geldi mi?" },
+      { "k": "warn", "l": "Zarf eşdizimi: hardly/barely noticeable", "bad": "The small scratch is scarcely seen on the table.", "good": "The small scratch is barely noticeable on the table.", "en": "A two-percent shift in lighting temperature is barely noticeable at first, yet it calms the whole room.", "tr": "Işık sıcaklığındaki yüzde ikilik bir kayma ilk başta zar zor fark edilir ama tüm odayı sakinleştirir.", "n": "'Zar zor fark edilen' için doğal eşdizim 'barely noticeable' (veya 'hardly noticeable') kalıbıdır." }
+    ]
+  },
+  "ED-242": {
+    "exs": [
+      { "k": "ex", "en": "Fresh figs are readily available at every neighborhood market in late August.", "tr": "Ağustos sonunda her mahalle pazarında taze incir kolayca bulunabiliyor." },
+      { "k": "sense", "l": "Bilgi / kaynak erişilebilirliği", "en": "Public bus timetables and live arrival maps are readily available on the city's app.", "tr": "Belediye otobüs saatleri ve canlı varış haritaları şehir uygulamasında her an el altında." },
+      { "k": "dial", "en": "A: Are spare parts for that espresso machine hard to track down? / B: Not at all—gaskets and filters are readily available online.", "tr": "A: O espresso makinesinin yedek parçalarını bulmak zor mu? / B: Hiç değil—contalar ve filtreler internette kolayca bulunuyor." },
+      { "k": "q", "en": "Is gluten-free bread readily available in small towns around here?", "tr": "Buralardaki küçük kasabalarda glütensiz ekmek kolayca bulunabiliyor mu?" },
+      { "k": "warn", "l": "Zarf eşdizimi: easily available yerine", "bad": "Clean drinking water should be simply available everywhere.", "good": "Clean drinking water should be readily available everywhere.", "en": "Because tutorials are readily available for free, anyone with curiosity can pick up photo editing.", "tr": "Eğitimler ücretsiz olarak kolayca erişilebilir olduğu için merakı olan herkes fotoğraf düzenlemeyi öğrenebilir.", "n": "'Her an el altında / kolayca ulaşılabilir' için en doğal ve güçlü eşdizim 'readily available'dır." }
+    ]
+  },
+  "ED-243": {
+    "exs": [
+      { "k": "ex", "en": "Concert tickets on resale sites have gotten ridiculously expensive over the last two years.", "tr": "İkinci el satış sitelerinde konser biletleri son iki yılda saçma derecede pahalılaştı." },
+      { "k": "sense", "l": "Uçuk hizmet ücreti", "en": "Parking right inside the airport garage is ridiculously expensive if you stay longer than a day.", "tr": "Bir günden uzun kalacaksan doğrudan havalimanı otoparkına park etmek uçuk derecede pahalı." },
+      { "k": "dial", "en": "A: Did you check out that new boutique gym on the corner? / B: Yeah, the locker rooms look like a spa, though the membership is ridiculously expensive.", "tr": "A: Köşedeki yeni butik spor salonuna baktın mı? / B: Evet, soyunma odaları spa gibi ama üyelik saçma derecede pahalı." },
+      { "k": "q", "en": "What ordinary grocery item has become ridiculously expensive where you live?", "tr": "Yaşadığın yerde hangi sıradan market ürünü saçma derecede pahalı hale geldi?" },
+      { "k": "warn", "l": "Zarf + sıfat: ridiculous expensive değil", "bad": "Hotels near the harbor are ridiculous expensive in July.", "good": "Hotels near the harbor are ridiculously expensive in July.", "en": "Replacing a tiny plastic clip on a luxury stroller shouldn't be ridiculously expensive.", "tr": "Lüks bir bebek arabasındaki minik plastik klipsi değiştirmek bu kadar uçuk pahalı olmamalı.", "n": "Bir sıfatı ('expensive') nitelerken sıfat ('ridiculous') değil mutlaka zarf ('ridiculously') kullanılır." }
+    ]
+  },
+  "ED-244": {
+    "exs": [
+      { "k": "ex", "en": "Whether we eat on the terrace or indoors depends on how chilly the evening breeze gets.", "tr": "Terasta mı yoksa içeride mi yiyeceğimiz akşam esintisinin ne kadar serinleyeceğine bağlı." },
+      { "k": "sense", "l": "Birine / bir kaynağa bel bağlamak", "en": "Hundreds of coastal villages still depend on small-scale fishing for their livelihood.", "tr": "Yüzlerce kıyı köyü geçimi için hâlâ küçük ölçekli balıkçılığa dayanıyor." },
+      { "k": "dial", "en": "A: Are you driving or taking the overnight train to Ankara? / B: It depends on whether the snow clears up by Thursday.", "tr": "A: Ankara'ya arabayla mı gidiyorsun yoksa gece treniyle mi? / B: Perşembeye kadar karın açılıp açılmayacağına bağlı." },
+      { "k": "q", "en": "Does the delivery fee depend on distance or on the total order weight?", "tr": "Teslimat ücreti mesafeye mi yoksa toplam sipariş ağırlığına mı bağlı?" },
+      { "k": "warn", "l": "Edat tuzağı: depend to / from değil", "bad": "Our weekend hike depends to the forecast.", "good": "Our weekend hike depends on the forecast.", "en": "You can always depend on Hannah to show up early with extra snacks for everyone.", "tr": "Herkes için fazladan atıştırmalıkla erken geleceğine dair Hannah'ya her zaman güvenebilirsin.", "n": "Türkçe '...e bağlı olmak' yüzünden 'depend to' veya 'depend from' demek en büyük hatadır; mutlaka 'depend on' kullanılır." }
+    ]
+  },
+  "ED-245": {
+    "exs": [
+      { "k": "ex", "en": "Putting my phone in another room is the only way I can focus on reading for an hour.", "tr": "Bir saat boyunca okumaya odaklanabilmemin tek yolu telefonumu başka bir odaya bırakmak." },
+      { "k": "sense", "l": "İş / strateji odağı", "en": "Instead of chasing ten features, let's focus on making search instantaneous.", "tr": "On özelliğin peşinden koşmak yerine aramayı anlık hale getirmeye odaklanalım." },
+      { "k": "dial", "en": "A: You seem distracted during this review. / B: Sorry—I'm trying to focus on the slides, though the construction outside is brutal.", "tr": "A: Bu değerlendirmede dalgın görünüyorsun. / B: Kusura bakma—slaytlara odaklanmaya çalışıyorum ama dışarıdaki inşaat gürültüsü fena." },
+      { "k": "q", "en": "What kind of ambient sound helps you focus on deep work the best?", "tr": "Derin çalışmaya en iyi şekilde odaklanmana hangi tür ortam sesi yardımcı oluyor?" },
+      { "k": "warn", "l": "Edat tuzağı: focus to değil", "bad": "Let's focus to one goal at a time.", "good": "Let's focus on one goal at a time.", "en": "The documentary focuses on three local bakers keeping ancient grain recipes alive.", "tr": "Belgesel kadim tahıl tariflerini yaşatan üç yerel fırıncıya odaklanıyor.", "n": "Türkçe '...e odaklanmak' yüzünden 'focus to' denmez; mutlaka 'focus on + isim / -ing' kullanılır." }
+    ]
+  },
+  "ED-246": {
+    "exs": [
+      { "k": "ex", "en": "My grandmother still insists on sending us home with three containers of stuffed peppers.", "tr": "Anneannem bizi hâlâ üç kap biber dolmasıyla eve göndermekte ısrar ediyor." },
+      { "k": "sense", "l": "Hak / standart konusunda diretmek", "en": "The architect insisted on using natural stone despite the extra two-week wait.", "tr": "Mimar iki haftalık ek beklemeye rağmen doğal taş kullanmakta diretti." },
+      { "k": "dial", "en": "A: I told you I'd split the cab fare! / B: Put your card away—I insist on covering it tonight.", "tr": "A: Taksi ücretini bölüşeceğimizi söylemiştim! / B: Kartını kaldır—bu gece benim ödememde ısrar ediyorum." },
+      { "k": "q", "en": "Why did the client insist on launching before we finished mobile testing?", "tr": "Müşteri mobil testleri bitirmeden yayına çıkmakta neden ısrar etti?" },
+      { "k": "warn", "l": "Edat + '-ing': insist on + -ing (insist to değil)", "bad": "She insisted to carry the heavy suitcase herself.", "good": "She insisted on carrying the heavy suitcase herself.", "en": "If your toddler insists on wearing rain boots in July, sometimes it's easier just to smile.", "tr": "Küçük çocuğun temmuzda yağmur çizmesi giymekte ısrar ediyorsa bazen sadece gülümsemek daha kolaydır.", "n": "'Insist' ardından asla 'to + fiil' gelmez; mutlaka 'insist on + isim / -ing' (veya 'insist that + cümle') kullanılır." }
+    ]
+  },
+  "ED-247": {
+    "exs": [
+      { "k": "ex", "en": "Small island towns rely heavily on summer ferries for fresh produce and mail.", "tr": "Küçük ada kasabaları taze sebze meyve ve posta için yaz feribotlarına büyük ölçüde bel bağlar." },
+      { "k": "sense", "l": "Birine güvenmek / sırtını dayamak", "en": "She's the one coworker you can rely on to stay calm when everything breaks at once.", "tr": "Her şey aynı anda bozulduğunda sakin kalacağına güvenebileceğin tek iş arkadaşı o." },
+      { "k": "dial", "en": "A: Are you bringing a paper map for the canyon trail? / B: Definitely—I never rely on phone signal out in the mountains.", "tr": "A: Kanyon parkuru için kâğıt harita getiriyor musun? / B: Kesinlikle—dağlarda telefon sinyaline asla güvenmem." },
+      { "k": "q", "en": "How much do you rely on calendar alerts to remember birthdays?", "tr": "Doğum günlerini hatırlamak için takvim uyarılarına ne kadar bel bağlıyorsun?" },
+      { "k": "warn", "l": "Edat tuzağı: rely to değil", "bad": "We can't rely to a single backup drive.", "good": "We can't rely on a single backup drive.", "en": "Don't rely on memory alone when a ten-second checklist can prevent costly mistakes.", "tr": "On saniyelik bir kontrol listesi pahalı hataları önleyebilirken sadece hafızana güvenme.", "n": "Türkçe '...e güvenmek' yüzünden 'rely to' denmez; daima 'rely on' (veya 'rely upon') kullanılır." }
+    ]
+  },
+  "ED-248": {
+    "exs": [
+      { "k": "ex", "en": "The whole studio gathered around her desk to congratulate her on winning the design award.", "tr": "Tasarım ödülünü kazandığı için onu tebrik etmek üzere tüm stüdyo masasının etrafında toplandı." },
+      { "k": "sense", "l": "Sportmenlik", "en": "Right after the final whistle, he walked across the court to congratulate his opponent on a great match.", "tr": "Son düdükten hemen sonra sahanın karşısına yürüyüp harika maçı için rakibini tebrik etti." },
+      { "k": "dial", "en": "A: Did you hear Marco just passed his citizenship interview? / B: No way—let me call and congratulate him on the great news!", "tr": "A: Marco'nun vatandaşlık mülakatını az önce geçtiğini duydun mu? / B: Hadi canım—hemen arayıp bu harika haber için onu tebrik edeyim!" },
+      { "k": "q", "en": "Did the manager publicly congratulate the interns on finishing the migration early?", "tr": "Müdür stajyerleri veri aktarımını erken bitirdikleri için herkesin önünde tebrik etti mi?" },
+      { "k": "warn", "l": "Edat tuzağı: congratulate for değil", "bad": "I want to congratulate you for your graduation.", "good": "I want to congratulate you on your graduation.", "en": "Please congratulate your brother on opening his very first coffee roastery.", "tr": "İlk kahve kavurma atölyesini açtığı için kardeşini lütfen tebrik et.", "n": "Türkçe '...için tebrik etmek' yüzünden 'congratulate for' demek çok yaygındır ama yanlıştır; doğrusu 'congratulate someone on + isim / -ing'." }
+    ]
+  },
+  "ED-249": {
+    "exs": [
+      { "k": "ex", "en": "The company spokesperson declined to comment on the rumored buyout before Friday's filing.", "tr": "Şirket sözcüsü cuma günkü bildirimden önce söylenti halindeki satın alma hakkında yorum yapmayı reddetti." },
+      { "k": "sense", "l": "Birinin görünüşü / işi hakkında yorum", "en": "Several guests commented on how cozy the handwoven rugs made the living room feel.", "tr": "Birkaç misafir el dokuması halıların oturma odasına ne kadar sıcak bir hava kattığı hakkında yorum yaptı." },
+      { "k": "dial", "en": "A: Has the coach commented on the referee's decision yet? / B: Not really—he just smiled and said he'd let the replay speak for itself.", "tr": "A: Antrenör hakemin kararı hakkında henüz yorum yaptı mı? / B: Pek değil—sadece gülümsedi ve tekrar görüntülerinin kendisinin konuşacağını söyledi." },
+      { "k": "q", "en": "Could you comment on the draft proposal before we lock the final PDF?", "tr": "Nihai PDF'i kilitlemeden önce taslak teklif hakkında yorum yapabilir misin?" },
+      { "k": "warn", "l": "Edat tuzağı: comment about yerine", "bad": "She didn't comment about the new schedule.", "good": "She didn't comment on the new schedule.", "en": "It's unfair to comment on someone's finished film if you've only watched a thirty-second clip.", "tr": "Sadece otuz saniyelik bir kesit izlediysen birinin bitmiş filmi hakkında yorum yapmak haksızlıktır.", "n": "Türkçe 'hakkında' yüzünden 'comment about' yerine standart ve doğal eşdizim 'comment on' kullanılır." }
+    ]
+  },
+  "ED-250": {
+    "exs": [
+      { "k": "ex", "en": "Students often spend half their monthly money on rent before buying a single grocery item.", "tr": "Öğrenciler tek bir market ürünü bile almadan aylık paralarının yarısını kiraya harcıyor." },
+      { "k": "sense", "l": "Zamanını bir şeye ayırmak", "en": "She spent so much weekend time on restoring her grandfather's wooden rocking chair.", "tr": "Dedesinin ahşap sallanan sandalyesini yenilemek için hafta sonundan çok fazla zaman harcadı." },
+      { "k": "dial", "en": "A: Where did all your bonus go so fast? / B: I spent most of the money on plane tickets and a good hiking pack.", "tr": "A: İkramiyenin hepsi bu kadar çabuk nereye gitti? / B: Paranın çoğunu uçak biletlerine ve iyi bir yürüyüş çantasına harcadım." },
+      { "k": "q", "en": "What hobby do you happily spend money on without ever feeling guilty?", "tr": "Hiç suçluluk duymadan mutlulukla para harcadığın hobi hangisi?" },
+      { "k": "warn", "l": "Edat tuzağı: spend money for/to değil", "bad": "Don't spend so much money for snacks at the airport.", "good": "Don't spend so much money on snacks at the airport.", "en": "I'd rather spend my time on learning practical skills than chasing empty status.", "tr": "Zamanımı boş statü peşinde koşmaktansa pratik beceriler öğrenmeye harcamayı tercih ederim.", "n": "İsimle 'spend money/time on' kullanılır (asla 'for' ya da 'to' değil); fiille ise edatsız '-ing' gelir." }
+    ]
+  },
+  "ED-251": {
+    "exs": [
+      { "k": "ex", "en": "Good medical advice should always be based on peer-reviewed evidence rather than viral clips.", "tr": "İyi tıbbi tavsiye viral videolara değil her zaman hakemli kanıtlara dayalı olmalıdır." },
+      { "k": "sense", "l": "Kitaptan uyarlama", "en": "That gripping detective series is loosely based on a bestselling Norwegian novel.", "tr": "O sürükleyici polisiye dizi çok satan bir Norveç romanından serbestçe uyarlanmış." },
+      { "k": "dial", "en": "A: How did the bank calculate my new credit limit? / B: It's mostly based on your income history and on-time payments.", "tr": "A: Banka yeni kredi limitimi nasıl hesapladı? / B: Çoğunlukla gelir geçmişine ve zamanında ödemelerine dayanıyor." },
+      { "k": "q", "en": "Are your travel recommendations based on personal visits or online reviews?", "tr": "Seyahat önerilerin kişisel ziyaretlerine mi yoksa internet yorumlarına mı dayanıyor?" },
+      { "k": "warn", "l": "Edat tuzağı: based to / from değil", "bad": "The pricing model is based from monthly usage.", "good": "The pricing model is based on monthly usage.", "en": "Lasting friendships are based on mutual honesty, not just convenience.", "tr": "Kalıcı dostluklar sadece kolaycılığa değil, karşılıklı dürüstlüğe dayanır.", "n": "'...e dayalı / ...den uyarlanmış' her zaman 'be based on' ile kurulur (asla 'based to' veya 'based from' değil)." }
+    ]
+  },
+  "ED-252": {
+    "exs": [
+      { "k": "ex", "en": "My dad has always been keen on woodworking and spends every Saturday in his garage.", "tr": "Babam ahşap işçiliğine her zaman meraklı olmuştur ve her cumartesi garajında vakit geçirir." },
+      { "k": "sense", "l": "Pek hevesli olmamak", "en": "I'm not super keen on spicy food, so I usually ask for the mild curry.", "tr": "Acı yemeğe pek düşkün değilim, o yüzden genelde acısız köri isterim." },
+      { "k": "dial", "en": "A: Want to join our six a.m. cold-plunge club tomorrow? / B: Thanks, though I'm not really keen on jumping into freezing water.", "tr": "A: Yarın sabah altı soğuk su dalışı kulübümüze katılmak ister misin? / B: Sağ ol ama buz gibi suya atlamaya pek hevesli değilim." },
+      { "k": "q", "en": "Are your kids keen on trying snorkeling when we reach Kaş?", "tr": "Kaş'a vardığımızda çocukların şnorkelle dalışı denemeye hevesli mi?" },
+      { "k": "warn", "l": "Edat + '-ing': keen on + -ing", "bad": "She's very keen about learning ceramics.", "good": "She's very keen on learning ceramics.", "en": "Our new manager is keen on cutting out unnecessary meetings right away.", "tr": "Yeni müdürümüz gereksiz toplantıları hemen kaldırma konusunda çok hevesli.", "n": "'Keen' sıfatı isim veya '-ing' alırken mutlaka 'on' ile kullanılır ('keen about/in' değil; mastarla 'keen to + fiil' de mümkündür)." }
+    ]
+  },
+  "ED-253": {
+    "exs": [
+      { "k": "ex", "en": "She's been deeply interested in urban photography ever since she borrowed her uncle's film camera.", "tr": "Amcasının filmli kamerasını ödünç aldığından beri kent fotoğrafçılığıyla derinden ilgileniyor." },
+      { "k": "sense", "l": "Teklife / fikre ilgi göstermek", "en": "Two local bookshops sounded genuinely interested in hosting our poetry reading.", "tr": "İki yerel kitapçı şiir okumamıza ev sahipliği yapmaya gerçekten ilgili göründü." },
+      { "k": "dial", "en": "A: Would you be interested in splitting a ride to the festival? / B: Definitely—splitting gas and parking sounds way smarter.", "tr": "A: Festivale ortak araçla gitmek ilgini çeker mi? / B: Kesinlikle—yakıt ve otoparkı bölüşmek çok daha akıllıca." },
+      { "k": "q", "en": "What subject were you never interested in at school that fascinates you now?", "tr": "Okulda hiç ilgilenmediğin ama şimdi seni büyüleyen konu hangisi?" },
+      { "k": "warn", "l": "Edat + '-ed/-ing' çift tuzağı", "bad": "I am very interesting with modern architecture.", "good": "I am very interested in modern architecture.", "en": "If you're interested in joining the choir, auditions start next Wednesday at seven.", "tr": "Koroya katılmakla ilgileniyorsan seçmeler gelecek çarşamba saat yedide başlıyor.", "n": "İki tuzak birden: kişi için 'interesting' değil 'interested', edat olarak da 'with' değil mutlaka 'in' kullanılır: 'interested in'." }
+    ]
+  },
+  "ED-254": {
+    "exs": [
+      { "k": "ex", "en": "Having just one teacher who truly believes in you can change the entire arc of your confidence.", "tr": "Sana gerçekten inanan tek bir öğretmenin olması bile özgüveninin tüm seyrini değiştirebilir." },
+      { "k": "sense", "l": "İlkeye / fikre inanmak", "en": "Our founder strongly believes in transparent salaries across every level of the company.", "tr": "Kurucumuz şirketin her kademesinde şeffaf maaş ilkesine kuvvetle inanıyor." },
+      { "k": "dial", "en": "A: Do you actually believe in luck, or is it all preparation? / B: Mostly preparation, though a lucky break never hurts!", "tr": "A: Şansa gerçekten inanıyor musun yoksa her şey hazırlık mı? / B: Çoğunlukla hazırlık ama şanslı bir fırsatın da zararı olmaz!" },
+      { "k": "q", "en": "Why is it sometimes harder to believe in yourself than to cheer on a friend?", "tr": "Bazen kendine inanmak neden bir arkadaşına destek olmaktan daha zor?" },
+      { "k": "warn", "l": "Anlam farkı: believe vs believe in", "bad": "I really believe to your ability to lead.", "good": "I really believe in your ability to lead.", "en": "It's much easier to sell a product when you genuinely believe in what it does.", "tr": "Ne yaptığına gerçekten inandığında bir ürünü satmak çok daha kolaydır.", "n": "'Believe someone' = söylediğine inanmak; 'believe in someone/something' = değerine, gücüne veya varlığına inanmaktır (asla 'believe to' değil)." }
+    ]
+  },
+  "ED-255": {
+    "exs": [
+      { "k": "ex", "en": "Despite freezing wind, the crew succeeded in repairing the power line before sunset.", "tr": "Dondurucu rüzgâra rağmen ekip gün batımından önce elektrik hattını onarmayı başardı." },
+      { "k": "sense", "l": "Kariyer / alan başarısı", "en": "Patience and curiosity matter more than raw talent if you want to succeed in research.", "tr": "Araştırmada başarılı olmak istiyorsan sabır ve merak ham yetenekten daha önemlidir." },
+      { "k": "dial", "en": "A: Did the neighborhood petition stop them from cutting the old oaks? / B: Yes! They actually succeeded in getting the park protected.", "tr": "A: Mahalle imza kampanyası yaşlı meşeleri kesmelerini durdurabildi mi? / B: Evet! Parkı koruma altına aldırmayı gerçekten başardılar." },
+      { "k": "q", "en": "How did a tiny three-person team succeed in outperforming much larger studios?", "tr": "Küçücük üç kişilik bir ekip çok daha büyük stüdyoları geride bırakmayı nasıl başardı?" },
+      { "k": "warn", "l": "Edat + '-ing': succeed in + -ing (succeed to değil)", "bad": "She finally succeeded to pass the driving test.", "good": "She finally succeeded in passing the driving test.", "en": "After six failed prototypes, the engineers finally succeeded in cutting the battery weight in half.", "tr": "Altı başarısız prototipten sonra mühendisler nihayet pil ağırlığını yarıya indirmeyi başardı.", "n": "'Manage to do' iken 'succeed' mutlaka 'in + -ing' ile kullanılır: 'succeed in doing something' (asla 'succeed to do' değil)." }
+    ]
+  },
+  "ED-256": {
+    "exs": [
+      { "k": "ex", "en": "More than two thousand runners participated in the charity half-marathon along the coast.", "tr": "Sahil boyunca düzenlenen yardım yarı maratonuna iki binden fazla koşucu katıldı." },
+      { "k": "sense", "l": "Aktif katkı sunmak", "en": "Remote staff can participate in the town hall just as easily as people in headquarters.", "tr": "Uzaktan çalışanlar genel toplantıya merkez ofistekiler kadar kolay katılabiliyor." },
+      { "k": "dial", "en": "A: Are you participating in this weekend's beach cleanup? / B: Count me in—I already signed up for the morning shift.", "tr": "A: Bu hafta sonu sahil temizliğine katılıyor musun? / B: Beni de yaz—sabah vardiyasına çoktan kaydoldum." },
+      { "k": "q", "en": "How many schools are expected to participate in the regional robotics fair?", "tr": "Bölgesel robotik fuarına kaç okulun katılması bekleniyor?" },
+      { "k": "warn", "l": "Edat tuzağı: participate to değil", "bad": "I want to participate to the photography workshop.", "good": "I want to participate in the photography workshop.", "en": "Everyone in the seminar was encouraged to participate in the open Q&A session.", "tr": "Seminerdeki herkes açık soru-cevap oturumuna katılmaya teşvik edildi.", "n": "Türkçe '...e katılmak' yüzünden 'participate to' demek sık yapılan bir hatadır; doğrusu daima 'participate in'dir." }
+    ]
+  },
+  "ED-257": {
+    "exs": [
+      { "k": "ex", "en": "Instead of doing everything poorly, the boutique agency specializes in mobile accessibility.", "tr": "Her şeyi yarım yamalak yapmak yerine butik ajans mobil erişilebilirlik alanında uzmanlaşıyor." },
+      { "k": "sense", "l": "Tıp / mutfak uzmanlığı", "en": "That tiny corner restaurant specializes in handmade Aegean olive-oil dishes.", "tr": "Köşedeki o küçük restoran el yapımı Ege zeytinyağlıları konusunda uzman." },
+      { "k": "dial", "en": "A: Do you know a good repair shop for vintage lenses? / B: Yeah, there's an old craftsman near Galata who specializes in analog cameras.", "tr": "A: Eski lensler için iyi bir tamirci biliyor musun? / B: Evet, Galata yakınında analog kameralar konusunda uzmanlaşmış yaşlı bir usta var." },
+      { "k": "q", "en": "Which branch of medicine did your sister decide to specialize in?", "tr": "Kız kardeşin tıbbın hangi dalında uzmanlaşmaya karar verdi?" },
+      { "k": "warn", "l": "Edat tuzağı: specialize on / about değil", "bad": "Our lawyer specializes on copyright contracts.", "good": "Our lawyer specializes in copyright contracts.", "en": "Freelancers who specialize in one clear niche usually earn far more than generalists.", "tr": "Tek bir net alanda uzmanlaşan serbest çalışanlar genelde her işi yapanlardan çok daha fazla kazanır.", "n": "'...alanında uzmanlaşmak' için 'on' veya 'about' değil mutlaka 'in' kullanılır: 'specialize in + isim / -ing'." }
+    ]
+  },
+  "ED-258": {
+    "exs": [
+      { "k": "ex", "en": "Ignoring a minor roof leak all winter can easily result in thousands of dollars of ceiling damage.", "tr": "Küçük bir çatı sızıntısını bütün kış görmezden gelmek kolayca binlerce dolarlık tavan hasarına yol açabilir." },
+      { "k": "sense", "l": "Olumlu sonuç doğurmak", "en": "Their late-night brainstorming session resulted in our most popular feature of the year.", "tr": "Gece geç saatteki beyin fırtınaları yılın en popüler özelliğimizle sonuçlandı." },
+      { "k": "dial", "en": "A: Why were three trains canceled on the north line? / B: A fallen branch damaged the overhead cable and resulted in a two-hour shutdown.", "tr": "A: Kuzey hattında üç tren neden iptal edildi? / B: Düşen bir dal havai kabloya zarar verdi ve iki saatlik kapanmayla sonuçlandı." },
+      { "k": "q", "en": "Did the new speed bumps actually result in fewer accidents on that avenue?", "tr": "Yeni hız kesiciler o caddede gerçekten daha az kazayla mı sonuçlandı?" },
+      { "k": "warn", "l": "Yön farkı: result in vs result from", "bad": "Skipping warm-ups often results with muscle strains.", "good": "Skipping warm-ups often results in muscle strains.", "en": "Poor sleep over several weeks inevitably results in slower focus and shorter patience.", "tr": "Birkaç hafta süren kötü uyku kaçınılmaz olarak daha yavaş odaklanma ve daha az sabırla sonuçlanır.", "n": "'Result with' yanlıştır! 'Result in' = ...ile sonuçlanmak (sonucu gösterir); 'result from' = ...den kaynaklanmak (sebebi gösterir)." }
+    ]
+  },
+  "ED-259": {
+    "exs": [
+      { "k": "ex", "en": "She's been actively involved in local literacy programs since her university days.", "tr": "Üniversite yıllarından beri yerel okuryazarlık programlarında aktif olarak yer alıyor." },
+      { "k": "sense", "l": "Sürece dahil olmak", "en": "Engineers should be involved in product planning early so nobody promises the impossible.", "tr": "Kimse imkânsızı vadetmesin diye mühendisler ürün planlamasına erkenden dahil edilmeli." },
+      { "k": "dial", "en": "A: Wait, are you involved in organizing the autumn film festival? / B: Just a tiny bit—I'm helping review the short documentaries.", "tr": "A: Dur, sonbahar film festivalini organize etme işine dahil misin? / B: Çok az—kısa belgeselleri incelemeye yardım ediyorum." },
+      { "k": "q", "en": "How did you first get involved in restoring classic bicycles?", "tr": "Klasik bisikletleri yenileme işine ilk nasıl dahil oldun?" },
+      { "k": "warn", "l": "Edat tuzağı: involved to / with farkı", "bad": "He didn't want to get involved to office gossip.", "good": "He didn't want to get involved in office gossip.", "en": "Getting involved in a neighborhood sports league is a great way to meet people in a new city.", "tr": "Bir mahalle spor ligine katılmak yeni bir şehirde insanlarla tanışmanın harika bir yoludur.", "n": "Bir etkinlik/olay/işe dahil olmak 'involved in' ile söylenir ('involved to' yanlıştır; 'involved with' daha çok kişilerle ilişki içindir)." }
+    ]
+  },
+  "ED-260": {
+    "exs": [
+      { "k": "ex", "en": "My brother has always been weirdly good at fixing broken appliances with zero manual.", "tr": "Kardeşim hiçbir kılavuz olmadan bozuk ev aletlerini tamir etmekte hep tuhaf derecede iyi olmuştur." },
+      { "k": "sense", "l": "Sosyal / iletişim becerisi", "en": "You're genuinely good at putting nervous interviewees at ease within the first minute.", "tr": "Gergin mülakat adaylarını ilk dakika içinde rahatlatmakta gerçekten çok iyisin." },
+      { "k": "dial", "en": "A: Can you help me fold this fitted bedsheet? / B: Gladly—I'm actually pretty good at taming those corners.", "tr": "A: Bu lastikli çarşafı katlamama yardım edebilir misin? / B: Memnuniyetle—o köşeleri hizaya sokmakta aslında epey iyiyim." },
+      { "k": "q", "en": "What's a random skill you're surprisingly good at that most coworkers don't know about?", "tr": "Çoğu iş arkadaşının bilmediği ama şaşırtıcı derecede iyi olduğun rastgele bir becerin ne?" },
+      { "k": "warn", "l": "Edat tuzağı: good in değil", "bad": "She is really good in mental math.", "good": "She is really good at mental math.", "en": "Nobody starts out good at public speaking—it's a muscle you build by doing it awkwardly first.", "tr": "Kimse topluluk önünde konuşmakta baştan iyi değildir—önce biraz acemice yaparak geliştirdiğin bir kastır.", "n": "Türkçe '...de iyi' yüzünden 'good in' demek en yaygın hatadır; beceri ve yetenekte daima 'good at + isim / -ing' kullanılır." }
+    ]
+  },
+  "ED-261": {
+    "exs": [
+      { "k": "ex", "en": "I'm notoriously bad at keeping indoor ferns alive, yet my balcony tomatoes thrive.", "tr": "Ev içi eğrelti otlarını yaşatmakta meşhur derecede kötüyüm ama balkon domateslerim coşuyor." },
+      { "k": "sense", "l": "Duyguyu gizleyememek", "en": "He's terribly bad at hiding his excitement whenever he buys someone a surprise gift.", "tr": "Birine sürpriz hediye aldığında heyecanını saklamakta berbat derecede başarısız." },
+      { "k": "dial", "en": "A: Wait, why did you park three blocks away? / B: Honestly, I'm still bad at parallel parking in tight spots.", "tr": "A: Dur, neden üç sokak öteye park ettin? / B: Açıkçası dar yerlere paralel park etmekte hâlâ kötüyüm." },
+      { "k": "q", "en": "Are you bad at saying no when friends ask you for last-minute favors?", "tr": "Arkadaşların son dakika iyilik istediğinde hayır demekte kötü müsün?" },
+      { "k": "warn", "l": "Edat tuzağı: bad in / bad for farkı", "bad": "I've always been bad in drawing straight lines.", "good": "I've always been bad at drawing straight lines.", "en": "Admitting what you're bad at saves a team hours of frustration.", "tr": "Nede kötü olduğunu kabul etmek bir ekibi saatlerce sürecek hayal kırıklığından kurtarır.", "n": "'Bad at' = bir konuda beceriksiz; 'bad for' = sağlık/durum için zararlı ('Smoking is bad for you'); 'bad in' yanlıştır." }
+    ]
+  },
+  "ED-262": {
+    "exs": [
+      { "k": "ex", "en": "Everyone was genuinely surprised at how fast the neighborhood kids cleaned up the park.", "tr": "Mahalle çocuklarının parkı ne kadar hızlı temizlediğine herkes gerçekten şaşırdı." },
+      { "k": "sense", "l": "Beklenmedik sonuç", "en": "She wasn't even slightly surprised at the verdict after reading the contract.", "tr": "Sözleşmeyi okuduktan sonra karara zerre kadar şaşırmadı." },
+      { "k": "dial", "en": "A: Did you try that tiny noodle shop behind the station? / B: Yeah, I was pleasantly surprised at how fresh the broth tasted.", "tr": "A: İstasyonun arkasındaki o küçük erişte dükkânını denedin mi? / B: Evet, çorba suyunun ne kadar taze olduğuna hoş bir şekilde şaşırdım." },
+      { "k": "q", "en": "Were you surprised at how quiet the city center gets on Sunday mornings?", "tr": "Pazar sabahları şehir merkezinin ne kadar sessizleştiğine şaşırdın mı?" },
+      { "k": "warn", "l": "Edat tuzağı: surprised to + isim değil", "bad": "We were all surprised to his sudden decision.", "good": "We were all surprised at his sudden decision.", "en": "You'd be surprised at how much warmer a room feels once you hang heavy curtains.", "tr": "Kalın perdeler astıktan sonra bir odanın ne kadar daha sıcak hissettirdiğine şaşırırsın.", "n": "İsimle 'surprised at' (veya 'surprised by') kullanılır; 'to' sadece ardından fiil gelirse kullanılır ('surprised to see you')." }
+    ]
+  },
+  "ED-263": {
+    "exs": [
+      { "k": "ex", "en": "Nobody was laughing at your accent—we were laughing at the autocorrect typo on the screen!", "tr": "Kimse aksanına gülmüyordu—ekrandaki otomatik düzeltme hatasına gülüyorduk!" },
+      { "k": "sense", "l": "Kendisiyle dalga geçebilmek", "en": "People who can laugh at their own silly mistakes are always the easiest to travel with.", "tr": "Kendi saçma hatalarına gülebilen insanlar her zaman birlikte seyahat etmesi en rahat kişilerdir." },
+      { "k": "dial", "en": "A: Did they really laugh at the idea of selling books from a boat? / B: At first, yes—until it became the busiest bookstore on the river.", "tr": "A: Tekneden kitap satma fikrine gerçekten güldüler mi? / B: Başta evet—nehirdeki en işlek kitapçı olana kadar." },
+      { "k": "q", "en": "Why do people laugh at their own terrible dad jokes even when nobody else does?", "tr": "İnsanlar kimse gülmese bile kendi berbat baba esprilerine neden güler?" },
+      { "k": "warn", "l": "Edat tuzağı: laugh to değil", "bad": "Don't laugh to someone who is learning a new language.", "good": "Don't laugh at someone who is learning a new language.", "en": "Good comedy invites you to laugh with people rather than just laugh at them.", "tr": "İyi komedi seni insanlara gülmeye değil, insanlarla birlikte gülmeye davet eder.", "n": "'Birine / bir şeye gülmek' için asla 'laugh to' denmez; doğrusu 'laugh at'tır ('laugh with' = birlikte gülmek)." }
+    ]
+  },
+  "ED-264": {
+    "exs": [
+      { "k": "ex", "en": "Stop and look at the sunset over the roofs—the sky turned completely copper!", "tr": "Dur ve çatıların üstündeki gün batımına bak—gökyüzü tamamen bakır rengine döndü!" },
+      { "k": "sense", "l": "İncelemek / farklı açıdan bakmak", "en": "If you look at the numbers quarter by quarter, the seasonal dip makes total sense.", "tr": "Rakamlara çeyrek bazında bakarsan mevsimsel düşüş tamamen mantıklı geliyor." },
+      { "k": "dial", "en": "A: Can you look at this error message on my laptop? / B: Sure, tilt the screen this way so I can read it.", "tr": "A: Dizüstü bilgisayarımdaki şu hata mesajına bakabilir misin? / B: Tabii, okuyabilmem için ekranı bu tarafa çevir." },
+      { "k": "q", "en": "How many hours a day do you think you look at a glowing screen?", "tr": "Sence günde kaç saat parlayan bir ekrana bakıyorsun?" },
+      { "k": "warn", "l": "Edat tuzağı: look to / look + nesne değil", "bad": "Look that huge sailboat passing under the bridge!", "good": "Look at that huge sailboat passing under the bridge!", "en": "Never judge a book by its cover—at least look at the first two pages first.", "tr": "Bir kitabı asla kapağına göre yargılama—en azından önce ilk iki sayfasına bak.", "n": "Bir şeye bakarken 'look' tek başına nesne almaz ve 'to' ile kullanılmaz; mutlaka 'look at + nesne' gerekir." }
+    ]
+  },
+  "ED-265": {
+    "exs": [
+      { "k": "ex", "en": "The overnight ferry arrives in Rhodes just as the harbor cafés start setting out chairs.", "tr": "Gece feribotu tam liman kafeleri sandalyeleri çıkarmaya başlarken Rodos'a varıyor." },
+      { "k": "sense", "l": "Bina / belirli nokta (arrive at)", "en": "Try to arrive at the test center at least thirty minutes before registration closes.", "tr": "Kayıt kapanmadan en az otuz dakika önce sınav merkezine varmaya çalış." },
+      { "k": "dial", "en": "A: What time does your brother's train arrive at the main station? / B: Right at six-fifteen—I'm heading down to meet him now.", "tr": "A: Kardeşinin treni ana gara saat kaçta varıyor? / B: Tam altı on beşte—şimdi onu karşılamaya iniyorum." },
+      { "k": "q", "en": "Did your suitcase arrive at the baggage carousel right away, or did you wait forever?", "tr": "Valizin bagaj bandına hemen mi geldi yoksa sonsuza dek mi bekledin?" },
+      { "k": "warn", "l": "Edat tuzağı: arrive to asla olmaz!", "bad": "We arrived to the airport two hours early.", "good": "We arrived at the airport two hours early.", "en": "When you arrive in a new country, buy a local SIM card before leaving the terminal.", "tr": "Yeni bir ülkeye vardığında terminalden çıkmadan yerel bir SIM kart al.", "n": "İngilizcede 'arrive to' ASLA yoktur! Şehir/ülke = 'arrive in', bina/durak/nokta = 'arrive at', 'home/here/there' = edatsız ('arrive home')." }
+    ]
+  },
+  "ED-266": {
+    "exs": [
+      { "k": "ex", "en": "I love listening to jazz vinyl while cooking a slow Sunday dinner.", "tr": "Pazar akşamı telaşsız yemek pişirirken caz plakları dinlemeye bayılıyorum." },
+      { "k": "sense", "l": "Öğüt / tavsiye dinlemek", "en": "She wished she had listened to her mechanic when he warned her about the brake pads.", "tr": "Tamircisi fren balataları konusunda uyardığında onu dinlemiş olmayı diledi." },
+      { "k": "dial", "en": "A: What are you listening to on your headphones? / B: A history podcast about ancient trade routes—it's weirdly gripping.", "tr": "A: Kulaklığında ne dinliyorsun? / B: Antik ticaret yollarıyla ilgili bir tarih podcasti—tuhaf derecede sürükleyici." },
+      { "k": "q", "en": "Do you listen to music while studying, or do lyrics distract you?", "tr": "Ders çalışırken müzik dinler misin yoksa şarkı sözleri dikkatini mi dağıtır?" },
+      { "k": "warn", "l": "Edat tuzağı: listen + nesne (to'suz) olmaz!", "bad": "I listen podcasts every morning on the bus.", "good": "I listen to podcasts every morning on the bus.", "en": "Great interviewers listen carefully to what guests pause over, not just what they say.", "tr": "İyi röportajcılar konukların sadece söylediklerini değil, duraksadıkları yerleri de dikkatle dinler.", "n": "Türkçede 'müzik dinlemek' edatsız olduğu için 'to' çok sık unutulur; nesne varsa mutlaka 'listen to' gerekir." }
+    ]
+  },
+  "ED-267": {
+    "exs": [
+      { "k": "ex", "en": "That weathered leather jacket originally belonged to my grandfather in the nineteen-seventies.", "tr": "O yıpranmış deri ceket aslen yetmişli yıllarda dedeme aitti." },
+      { "k": "sense", "l": "Üye olmak / bir gruba ait olmak", "en": "She belongs to a weekend hiking club that maps forgotten village trails.", "tr": "Unutulmuş köy patikalarını haritalayan bir hafta sonu yürüyüş kulübüne üye." },
+      { "k": "dial", "en": "A: Whose green umbrella is leaning by the front door? / B: Oh, that belongs to Emre—he forgot it here last Tuesday.", "tr": "A: Ön kapının yanında yaslı duran yeşil şemsiye kimin? / B: Ha, o Emre'ye ait—geçen salı burada unutmuş." },
+      { "k": "q", "en": "Do you know which department this misplaced hard drive belongs to?", "tr": "Bu yeri karışmış harici diskin hangi departmana ait olduğunu biliyor musun?" },
+      { "k": "warn", "l": "Durum fiili: is belonging / is belong değil", "bad": "This backpack is belonging to my cousin.", "good": "This backpack belongs to my cousin.", "en": "The rooftop terrace belongs to the whole building, not just the top-floor tenants.", "tr": "Çatı terası sadece en üst kat kiracılarına değil, tüm binaya ait.", "n": "'Belong to' durum fiilidir; asla '-ing' almaz ve önüne 'is/are' konmaz ('This belongs to me')." }
+    ]
+  },
+  "ED-268": {
+    "exs": [
+      { "k": "ex", "en": "My aunt has been happily married to a retired ferry captain for thirty-five years.", "tr": "Teyzem otuz beş yıldır emekli bir vapur kaptanıyla mutlu bir şekilde evli." },
+      { "k": "sense", "l": "Mecazi: işine / fikrine sıkı sıkıya bağlı", "en": "Don't get married to your first draft—be willing to cut lines that don't serve the story.", "tr": "İlk taslağına körü körüne bağlanma—hikâyeye hizmet etmeyen satırları kesmeye razı ol." },
+      { "k": "dial", "en": "A: Wait, is Maya married to your college roommate? / B: Yep! I actually introduced them at a noisy housewarming party.", "tr": "A: Dur, Maya senin üniversite ev arkadaşınla mı evli? / B: Evet! Aslında onları gürültülü bir ev partisinde ben tanıştırdım." },
+      { "k": "q", "en": "How long were your grandparents married to each other?", "tr": "Büyükannenle büyükbaban birbirleriyle ne kadar süre evli kaldı?" },
+      { "k": "warn", "l": "Edat tuzağı: married with asla olmaz!", "bad": "He is married with a pediatric nurse from Bursa.", "good": "He is married to a pediatric nurse from Bursa.", "en": "Being married to someone who makes you laugh during hard weeks is priceless.", "tr": "Zor haftalarda seni güldürebilen biriyle evli olmak paha biçilemez.", "n": "Türkçe '...ile evli' yüzünden 'married with' demek en yaygın hatadır; mutlaka 'married to' (veya 'marry + kişi' edatsız) kullanılır." }
+    ]
+  },
+  "ED-269": {
+    "exs": [
+      { "k": "ex", "en": "The plot of the new thriller feels suspiciously similar to a classic Hitchcock movie.", "tr": "Yeni gerilim filminin kurgusu klasik bir Hitchcock filmine şüpheli derecede benziyor." },
+      { "k": "sense", "l": "Dil / kültür benzerliği", "en": "Turkish and Korean share sentence structures that are surprisingly similar to each other.", "tr": "Türkçe ve Korece birbirine şaşırtıcı derecede benzeyen cümle yapılarını paylaşıyor." },
+      { "k": "dial", "en": "A: Have you ever tasted Georgian khachapuri? / B: Yeah, the cheese boat version is actually quite similar to Black Sea pide.", "tr": "A: Gürcü haçapurisini hiç tattın mı? / B: Evet, peynirli kayık versiyonu aslında Karadeniz pidesine epey benziyor." },
+      { "k": "q", "en": "Is the climate in southern Portugal similar to western Turkey?", "tr": "Güney Portekiz'in iklimi Batı Türkiye'ninkine benzer mi?" },
+      { "k": "warn", "l": "Edat tuzağı: similar with değil", "bad": "Your new jacket looks very similar with mine.", "good": "Your new jacket looks very similar to mine.", "en": "Our revised schedule is fairly similar to last spring's, except Fridays end at four.", "tr": "Güncellenen programımız cumaların dörtte bitmesi dışında geçen baharınkine epey benziyor.", "n": "'...ile benzer' için asla 'similar with' denmez; daima 'similar to' kullanılır." }
+    ]
+  },
+  "ED-270": {
+    "exs": [
+      { "k": "ex", "en": "I didn't realize how addicted to short videos I'd become until I checked my screen-time report.", "tr": "Ekran süresi raporumu kontrol edene kadar kısa videolara ne kadar bağımlı hale geldiğimi fark etmemiştim." },
+      { "k": "sense", "l": "Hobi / tat tutkusu", "en": "Ever since our trip to Naples, he's been practically addicted to homemade pizza dough.", "tr": "Napoli gezimizden beri neredeyse ev yapımı pizza hamuruna bağımlı oldu." },
+      { "k": "dial", "en": "A: Are you buying a fourth iced latte today? / B: Don't judge me—I'm completely addicted to their hazelnut syrup.", "tr": "A: Bugün dördüncü buzlu latteyi mi alıyorsun? / B: Beni yargılama—fındık şuruplarına tamamen bağımlı oldum." },
+      { "k": "q", "en": "What daily word puzzle are you secretly addicted to right now?", "tr": "Şu an gizliden gizliye bağımlısı olduğun günlük kelime bulmacası hangisi?" },
+      { "k": "warn", "l": "Edat + '-ing': addicted to + isim / -ing", "bad": "He is addicted with playing mobile chess late at night.", "good": "He is addicted to playing mobile chess late at night.", "en": "Turning off notifications is the fastest step when you feel addicted to checking work email.", "tr": "İş e-postasını kontrol etmeye bağımlı hissettiğinde bildirimleri kapatmak en hızlı adımdır.", "n": "'Addicted' ardından 'with' değil mutlaka 'to' gelir ve fiil gelirse '-ing' alır: 'addicted to checking'." }
+    ]
+  }
+}

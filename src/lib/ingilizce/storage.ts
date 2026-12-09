@@ -1,0 +1,641 @@
+"use client";
+
+import { useCallback, useEffect, useRef, useState } from "react";
+import { mergeProgressMaps } from "./sync";
+import { isThemeMode } from "./theme";
+import {
+  DEFAULT_TTS_ENGINE,
+  DEFAULT_TTS_VOICE,
+  isTtsEngineId,
+  resolveVoiceForEngine,
+} from "./tts-catalog";
+import {
+  DECK_IDS,
+  normalizeMasteryStatus,
+  type DeckCursorMap,
+  type DeckId,
+  type EnglishSettings,
+  type MasteryStatus,
+  type ProgressRecord,
+  type UndoEntry,
+} from "./types";
+
+const DB_NAME = "ingilizce-studyo-v1";
+const DB_VERSION = 1;
+const STORE_NAME = "kv";
+const SNAPSHOT_KEY = "snapshot";
+const LS_FALLBACK_KEY = "ingilizce-studyo-v1:snapshot";
+const PERSIST_DEBOUNCE_MS = 120;
+export const MAX_UNDO_ENTRIES = 20;
+
+export const DEFAULT_ENGLISH_SETTINGS: EnglishSettings = {
+  theme: "dark",
+  accent: "en-US",
+  rate: 1,
+  ttsEngine: DEFAULT_TTS_ENGINE,
+  ttsVoice: DEFAULT_TTS_VOICE,
+  autoSpeak: false,
+  revealImmediate: false,
+  skipKnown: true,
+  direction: "en-tr",
+  order: "sequential",
+  listeningMode: false,
+  listeningPauseSec: 2,
+  listeningSpeakExample: true,
+  exampleLayout: "carousel",
+};
+
+export function createDefaultDeckCursors(): DeckCursorMap {
+  return {
+    A1: 0,
+    A2: 0,
+    B1: 0,
+    B2: 0,
+    C1: 0,
+    C2: 0,
+    PV: 0,
+    GK: 0,
+    ED: 0,
+    WEAK: 0,
+  };
+}
+
+interface PersistedSnapshot {
+  savedAt: number;
+  progress: Record<string, ProgressRecord>;
+  settings: EnglishSettings;
+  deckCursor?: Partial<DeckCursorMap>;
+}
+
+/**
+ * IndexedDB veya localStorage'dan okunan ham ilerleme kayıtlarını
+ * eski durum eşlemesiyle ("emin-degilim" -> "bilmiyorum", "aktif" -> "biliyorum")
+ * yeni modele kayıpsız dönüştürür.
+ */
+export function migrateProgressMap(
+  raw: unknown
+): Record<string, ProgressRecord> {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) {
+    return {};
+  }
+
+  const out: Record<string, ProgressRecord> = {};
+  for (const [key, entry] of Object.entries(raw as Record<string, unknown>)) {
+    if (!entry || typeof entry !== "object" || Array.isArray(entry)) continue;
+    const rec = entry as Record<string, unknown>;
+    const id = typeof rec.id === "string" && rec.id.trim() ? rec.id : key;
+    const status = normalizeMasteryStatus(rec.status);
+    if (!status) continue;
+    const updatedAt =
+      typeof rec.updatedAt === "number" && Number.isFinite(rec.updatedAt)
+        ? rec.updatedAt
+        : 0;
+    const note = typeof rec.note === "string" ? rec.note : undefined;
+    out[id] = {
+      id,
+      status,
+      updatedAt,
+      ...(note !== undefined ? { note } : {}),
+    };
+  }
+  return out;
+}
+
+export function normalizeSettings(
+  raw?: Partial<EnglishSettings>
+): EnglishSettings {
+  if (!raw) return { ...DEFAULT_ENGLISH_SETTINGS };
+  const ttsEngine = isTtsEngineId(raw.ttsEngine)
+    ? raw.ttsEngine
+    : DEFAULT_TTS_ENGINE;
+  const ttsVoice = resolveVoiceForEngine(ttsEngine, raw.ttsVoice);
+  return {
+    theme: isThemeMode(raw.theme) ? raw.theme : DEFAULT_ENGLISH_SETTINGS.theme,
+    accent: raw.accent === "en-GB" ? "en-GB" : "en-US",
+    rate: raw.rate === 0.75 ? 0.75 : 1,
+    ttsEngine,
+    ttsVoice,
+    autoSpeak: Boolean(raw.autoSpeak),
+    revealImmediate: Boolean(raw.revealImmediate),
+    skipKnown: raw.skipKnown === undefined ? true : Boolean(raw.skipKnown),
+    direction: raw.direction === "tr-en" ? "tr-en" : "en-tr",
+    order: raw.order === "shuffle" ? "shuffle" : "sequential",
+    listeningMode: Boolean(raw.listeningMode),
+    listeningPauseSec:
+      raw.listeningPauseSec === 3 || raw.listeningPauseSec === 4
+        ? raw.listeningPauseSec
+        : 2,
+    listeningSpeakExample:
+      raw.listeningSpeakExample === undefined
+        ? true
+        : Boolean(raw.listeningSpeakExample),
+    exampleLayout: raw.exampleLayout === "list" ? "list" : "carousel",
+  };
+}
+
+export function normalizeDeckCursors(
+  raw?: Partial<DeckCursorMap> | Record<string, unknown>
+): DeckCursorMap {
+  const base = createDefaultDeckCursors();
+  if (!raw || typeof raw !== "object") return base;
+  const source = raw as Record<string, unknown>;
+  for (const deckId of DECK_IDS) {
+    const val = source[deckId];
+    if (typeof val === "number" && Number.isFinite(val) && val >= 0) {
+      base[deckId] = Math.floor(val);
+    }
+  }
+  return base;
+}
+
+function openDatabase(): Promise<IDBDatabase | null> {
+  if (typeof window === "undefined" || typeof window.indexedDB === "undefined") {
+    return Promise.resolve(null);
+  }
+
+  return new Promise((resolve) => {
+    try {
+      const request = window.indexedDB.open(DB_NAME, DB_VERSION);
+      request.onupgradeneeded = () => {
+        const db = request.result;
+        if (!db.objectStoreNames.contains(STORE_NAME)) {
+          db.createObjectStore(STORE_NAME);
+        }
+      };
+      request.onsuccess = () => resolve(request.result);
+      request.onerror = () => resolve(null);
+      request.onblocked = () => resolve(null);
+    } catch {
+      resolve(null);
+    }
+  });
+}
+
+async function readIdbSnapshot(): Promise<PersistedSnapshot | null> {
+  const db = await openDatabase();
+  if (!db) return null;
+
+  return new Promise((resolve) => {
+    try {
+      const tx = db.transaction(STORE_NAME, "readonly");
+      const store = tx.objectStore(STORE_NAME);
+      const req = store.get(SNAPSHOT_KEY);
+      req.onsuccess = () => {
+        const result = req.result as PersistedSnapshot | undefined;
+        resolve(result && typeof result === "object" ? result : null);
+      };
+      req.onerror = () => resolve(null);
+      tx.oncomplete = () => db.close();
+      tx.onerror = () => db.close();
+      tx.onabort = () => db.close();
+    } catch {
+      db.close();
+      resolve(null);
+    }
+  });
+}
+
+async function writeIdbSnapshot(snapshot: PersistedSnapshot): Promise<boolean> {
+  const db = await openDatabase();
+  if (!db) return false;
+
+  return new Promise((resolve) => {
+    try {
+      const tx = db.transaction(STORE_NAME, "readwrite");
+      const store = tx.objectStore(STORE_NAME);
+      store.put(snapshot, SNAPSHOT_KEY);
+      tx.oncomplete = () => {
+        db.close();
+        resolve(true);
+      };
+      tx.onerror = () => {
+        db.close();
+        resolve(false);
+      };
+      tx.onabort = () => {
+        db.close();
+        resolve(false);
+      };
+    } catch {
+      db.close();
+      resolve(false);
+    }
+  });
+}
+
+function readLocalStorageSnapshot(): PersistedSnapshot | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const raw = window.localStorage.getItem(LS_FALLBACK_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as PersistedSnapshot;
+    if (!parsed || typeof parsed !== "object") return null;
+    return parsed;
+  } catch {
+    return null;
+  }
+}
+
+function writeLocalStorageSnapshot(snapshot: PersistedSnapshot): void {
+  if (typeof window === "undefined") return;
+  try {
+    window.localStorage.setItem(LS_FALLBACK_KEY, JSON.stringify(snapshot));
+  } catch {
+    // Gizli sekme veya kota sınırında IDB birincil kayıt olarak kalır.
+  }
+}
+
+async function loadBestSnapshot(): Promise<PersistedSnapshot | null> {
+  const [idbSnap, lsSnap] = await Promise.all([
+    readIdbSnapshot(),
+    Promise.resolve(readLocalStorageSnapshot()),
+  ]);
+
+  if (idbSnap && lsSnap) {
+    return (lsSnap.savedAt ?? 0) > (idbSnap.savedAt ?? 0) ? lsSnap : idbSnap;
+  }
+  return idbSnap ?? lsSnap;
+}
+
+async function persistSnapshot(snapshot: PersistedSnapshot): Promise<void> {
+  // Sekme aniden kapansa bile son durumu korumak için senkron yedek önce yazılır.
+  writeLocalStorageSnapshot(snapshot);
+  await writeIdbSnapshot(snapshot);
+}
+
+export interface CursorAdvanceOptions {
+  deckId: DeckId;
+  prevCursor?: number;
+  nextCursor?: number;
+}
+
+export interface ProgressMutationState {
+  progress: Record<string, ProgressRecord>;
+  deckCursor: DeckCursorMap;
+  undoStack: UndoEntry[];
+}
+
+/**
+ * Saf durum ve konum güncelleme yardımcısı (son 20 geri al kaydını korur).
+ */
+export function applyStatusMutation(
+  state: ProgressMutationState,
+  id: string,
+  status: MasteryStatus,
+  cursorAdvance?: CursorAdvanceOptions,
+  now = Date.now()
+): ProgressMutationState {
+  const prev = state.progress[id];
+  const nextRecord: ProgressRecord = {
+    id,
+    status,
+    updatedAt: now,
+    ...(prev?.note !== undefined ? { note: prev.note } : {}),
+  };
+
+  const nextProgress = {
+    ...state.progress,
+    [id]: nextRecord,
+  };
+
+  const nextCursors: DeckCursorMap =
+    cursorAdvance && cursorAdvance.nextCursor !== undefined
+      ? {
+          ...state.deckCursor,
+          [cursorAdvance.deckId]: Math.max(
+            0,
+            Math.floor(cursorAdvance.nextCursor)
+          ),
+        }
+      : state.deckCursor;
+
+  const entry: UndoEntry = {
+    id,
+    prev,
+    next: nextRecord,
+    ...(cursorAdvance
+      ? {
+          deckId: cursorAdvance.deckId,
+          ...(cursorAdvance.prevCursor !== undefined
+            ? { prevCursor: cursorAdvance.prevCursor }
+            : {}),
+        }
+      : {}),
+    timestamp: now,
+  };
+
+  const nextUndo = [...state.undoStack.slice(-(MAX_UNDO_ENTRIES - 1)), entry];
+
+  return {
+    progress: nextProgress,
+    deckCursor: nextCursors,
+    undoStack: nextUndo,
+  };
+}
+
+/**
+ * Son işlemi geri alır; kart durumunu ve varsa deste konumunu önceki haline döndürür.
+ */
+export function applyUndoMutation(
+  state: ProgressMutationState
+): { nextState: ProgressMutationState; undone?: UndoEntry } {
+  if (state.undoStack.length === 0) {
+    return { nextState: state, undone: undefined };
+  }
+
+  const entry = state.undoStack[state.undoStack.length - 1];
+  const nextUndo = state.undoStack.slice(0, -1);
+
+  const nextProgress = { ...state.progress };
+  if (entry.prev) {
+    nextProgress[entry.id] = entry.prev;
+  } else {
+    delete nextProgress[entry.id];
+  }
+
+  const nextCursors: DeckCursorMap =
+    entry.deckId !== undefined && entry.prevCursor !== undefined
+      ? {
+          ...state.deckCursor,
+          [entry.deckId]: Math.max(0, Math.floor(entry.prevCursor)),
+        }
+      : state.deckCursor;
+
+  return {
+    nextState: {
+      progress: nextProgress,
+      deckCursor: nextCursors,
+      undoStack: nextUndo,
+    },
+    undone: entry,
+  };
+}
+
+export interface UseEnglishStoreResult {
+  hydrated: boolean;
+  progress: Record<string, ProgressRecord>;
+  settings: EnglishSettings;
+  deckCursor: DeckCursorMap;
+  undoStack: UndoEntry[];
+  setStatus: (
+    id: string,
+    status: MasteryStatus,
+    cursorAdvance?: CursorAdvanceOptions
+  ) => void;
+  setDeckCursor: (deckId: DeckId, cursor: number) => void;
+  undo: () => UndoEntry | undefined;
+  updateSettings: (patch: Partial<EnglishSettings>) => void;
+  mergeImportedProgress: (
+    incomingProgress: Record<string, ProgressRecord>,
+    incomingSettings?: Partial<EnglishSettings>,
+    incomingCursors?: Partial<DeckCursorMap>
+  ) => { added: number; updated: number };
+  resetAllProgress: () => void;
+}
+
+export function useEnglishStore(): UseEnglishStoreResult {
+  const [hydrated, setHydrated] = useState(false);
+  const [progress, setProgress] = useState<Record<string, ProgressRecord>>({});
+  const [settings, setSettings] = useState<EnglishSettings>(() => ({
+    ...DEFAULT_ENGLISH_SETTINGS,
+  }));
+  const [deckCursor, setDeckCursorState] = useState<DeckCursorMap>(() =>
+    createDefaultDeckCursors()
+  );
+  const [undoStack, setUndoStack] = useState<UndoEntry[]>([]);
+
+  const stateRef = useRef<{
+    progress: Record<string, ProgressRecord>;
+    settings: EnglishSettings;
+    deckCursor: DeckCursorMap;
+  }>({
+    progress: {},
+    settings: { ...DEFAULT_ENGLISH_SETTINGS },
+    deckCursor: createDefaultDeckCursors(),
+  });
+  const undoRef = useRef<UndoEntry[]>([]);
+  const hydratedRef = useRef(false);
+  const dirtyRef = useRef(false);
+  const persistTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const flushPersist = useCallback(() => {
+    if (!hydratedRef.current) return;
+    if (persistTimerRef.current !== null) {
+      clearTimeout(persistTimerRef.current);
+      persistTimerRef.current = null;
+    }
+    dirtyRef.current = false;
+    const snapshot: PersistedSnapshot = {
+      savedAt: Date.now(),
+      progress: stateRef.current.progress,
+      settings: stateRef.current.settings,
+      deckCursor: stateRef.current.deckCursor,
+    };
+    void persistSnapshot(snapshot);
+  }, []);
+
+  const schedulePersist = useCallback(() => {
+    if (!hydratedRef.current) return;
+    dirtyRef.current = true;
+    if (persistTimerRef.current !== null) {
+      clearTimeout(persistTimerRef.current);
+    }
+    persistTimerRef.current = setTimeout(() => {
+      persistTimerRef.current = null;
+      flushPersist();
+    }, PERSIST_DEBOUNCE_MS);
+  }, [flushPersist]);
+
+  useEffect(() => {
+    let cancelled = false;
+    void loadBestSnapshot().then((snap) => {
+      if (cancelled) return;
+      if (snap) {
+        const nextProgress = migrateProgressMap(snap.progress);
+        const nextSettings = normalizeSettings(snap.settings);
+        const nextCursors = normalizeDeckCursors(snap.deckCursor);
+        stateRef.current = {
+          progress: nextProgress,
+          settings: nextSettings,
+          deckCursor: nextCursors,
+        };
+        setProgress(nextProgress);
+        setSettings(nextSettings);
+        setDeckCursorState(nextCursors);
+      }
+      hydratedRef.current = true;
+      setHydrated(true);
+    });
+
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+
+    const handlePageHide = () => {
+      if (dirtyRef.current) {
+        flushPersist();
+      }
+    };
+
+    const handleVisibilityChange = () => {
+      if (document.visibilityState === "hidden" && dirtyRef.current) {
+        flushPersist();
+      }
+    };
+
+    window.addEventListener("pagehide", handlePageHide);
+    document.addEventListener("visibilitychange", handleVisibilityChange);
+
+    return () => {
+      window.removeEventListener("pagehide", handlePageHide);
+      document.removeEventListener("visibilitychange", handleVisibilityChange);
+      if (dirtyRef.current) {
+        flushPersist();
+      }
+    };
+  }, [flushPersist]);
+
+  const setStatus = useCallback(
+    (
+      id: string,
+      status: MasteryStatus,
+      cursorAdvance?: CursorAdvanceOptions
+    ) => {
+      const next = applyStatusMutation(
+        {
+          progress: stateRef.current.progress,
+          deckCursor: stateRef.current.deckCursor,
+          undoStack: undoRef.current,
+        },
+        id,
+        status,
+        cursorAdvance
+      );
+
+      stateRef.current.progress = next.progress;
+      stateRef.current.deckCursor = next.deckCursor;
+      undoRef.current = next.undoStack;
+      setProgress(next.progress);
+      setDeckCursorState(next.deckCursor);
+      setUndoStack(next.undoStack);
+
+      schedulePersist();
+    },
+    [schedulePersist]
+  );
+
+  const setDeckCursor = useCallback(
+    (deckId: DeckId, cursor: number) => {
+      const safe = Math.max(0, Math.floor(cursor));
+      const nextCursors: DeckCursorMap = {
+        ...stateRef.current.deckCursor,
+        [deckId]: safe,
+      };
+      stateRef.current.deckCursor = nextCursors;
+      setDeckCursorState(nextCursors);
+      schedulePersist();
+    },
+    [schedulePersist]
+  );
+
+  const undo = useCallback((): UndoEntry | undefined => {
+    const { nextState, undone } = applyUndoMutation({
+      progress: stateRef.current.progress,
+      deckCursor: stateRef.current.deckCursor,
+      undoStack: undoRef.current,
+    });
+    if (!undone) return undefined;
+
+    stateRef.current.progress = nextState.progress;
+    stateRef.current.deckCursor = nextState.deckCursor;
+    undoRef.current = nextState.undoStack;
+    setProgress(nextState.progress);
+    setDeckCursorState(nextState.deckCursor);
+    setUndoStack(nextState.undoStack);
+
+    schedulePersist();
+    return undone;
+  }, [schedulePersist]);
+
+  const updateSettings = useCallback(
+    (patch: Partial<EnglishSettings>) => {
+      const nextSettings = normalizeSettings({
+        ...stateRef.current.settings,
+        ...patch,
+      });
+      stateRef.current.settings = nextSettings;
+      setSettings(nextSettings);
+      schedulePersist();
+    },
+    [schedulePersist]
+  );
+
+  const mergeImportedProgress = useCallback(
+    (
+      incomingProgress: Record<string, ProgressRecord>,
+      incomingSettings?: Partial<EnglishSettings>,
+      incomingCursors?: Partial<DeckCursorMap>
+    ): { added: number; updated: number } => {
+      const { merged, added, updated } = mergeProgressMaps(
+        stateRef.current.progress,
+        incomingProgress
+      );
+      stateRef.current.progress = merged;
+      setProgress(merged);
+
+      if (incomingSettings) {
+        const nextSettings = normalizeSettings({
+          ...stateRef.current.settings,
+          ...incomingSettings,
+        });
+        stateRef.current.settings = nextSettings;
+        setSettings(nextSettings);
+      }
+
+      if (incomingCursors) {
+        const nextCursors = { ...stateRef.current.deckCursor };
+        for (const deckId of DECK_IDS) {
+          const incomingVal = incomingCursors[deckId];
+          if (typeof incomingVal === "number" && incomingVal > nextCursors[deckId]) {
+            nextCursors[deckId] = Math.floor(incomingVal);
+          }
+        }
+        stateRef.current.deckCursor = nextCursors;
+        setDeckCursorState(nextCursors);
+      }
+
+      flushPersist();
+      return { added, updated };
+    },
+    [flushPersist]
+  );
+
+  const resetAllProgress = useCallback(() => {
+    const emptyCursors = createDefaultDeckCursors();
+    stateRef.current.progress = {};
+    stateRef.current.deckCursor = emptyCursors;
+    undoRef.current = [];
+    setProgress({});
+    setDeckCursorState(emptyCursors);
+    setUndoStack([]);
+    flushPersist();
+  }, [flushPersist]);
+
+  return {
+    hydrated,
+    progress,
+    settings,
+    deckCursor,
+    undoStack,
+    setStatus,
+    setDeckCursor,
+    undo,
+    updateSettings,
+    mergeImportedProgress,
+    resetAllProgress,
+  };
+}

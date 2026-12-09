@@ -1,0 +1,272 @@
+{
+  "ED-211": {
+    "exs": [
+      { "k": "ex", "en": "There's a slight chance my flight gets in early, so I'll text you from the gate.", "tr": "Uçağımın erken inmesi gibi ufak bir ihtimal var, o yüzden kapıdan sana mesaj atarım." },
+      { "k": "sense", "l": "Olumsuzda hiç ihtimal yok", "en": "Without practicing the route first, we wouldn't stand even a slight chance of winning.", "tr": "Rotayı önceden çalışmadan kazanma konusunda ufacık bir şansımız bile olmazdı." },
+      { "k": "dial", "en": "A: Do you think the old café will reopen under new owners? / B: There's a slight chance, though the rent on that block is crazy.", "tr": "A: Sence eski kafe yeni sahipleriyle tekrar açılır mı? / B: Ufak bir ihtimal var ama o sokakta kiralar uçuk." },
+      { "k": "q", "en": "Is there even a slight chance you could swap your Friday shift with mine?", "tr": "Cuma vardiyanı benimkiyle değiştirmen gibi ufak bir ihtimal bile var mı?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: thin/weak chance yerine", "bad": "There is a narrow chance of snow tonight.", "good": "There is a slight chance of snow tonight.", "en": "Even a slight chance of frost is enough for farmers to cover their tomato seedlings.", "tr": "Ufak bir don ihtimali bile çiftçilerin domates fidelerini örtmesi için yeterli.", "n": "'Düşük ihtimal' için 'narrow/thin chance' değil, doğal eşdizim 'a slight chance (of / that)' kullanılır." }
+    ]
+  },
+  "ED-212": {
+    "exs": [
+      { "k": "ex", "en": "Stop running immediately if you feel a sharp pain shooting through your calf.", "tr": "Baldırına saplanan keskin bir ağrı hissedersen koşmayı hemen bırak." },
+      { "k": "sense", "l": "Diş / soğuk hassasiyeti", "en": "Every time he sipped iced water, a sharp pain flared up in his back molar.", "tr": "Her buzlu su yudumladığında arka azı dişinde bıçak gibi bir ağrı parlıyordu." },
+      { "k": "dial", "en": "A: Does your shoulder just ache, or is it worse when you lift it? / B: It's fine at rest, but I get a sharp pain whenever I reach up.", "tr": "A: Omzun sadece sızlıyor mu yoksa kaldırınca daha mı kötü? / B: Dinlenirken iyi ama ne zaman yukarı uzansam keskin bir ağrı giriyor." },
+      { "k": "q", "en": "Did the sharp pain in your ribs start right after you slipped on the stairs?", "tr": "Kaburgalarındaki keskin ağrı merdivenlerde kaydıktan hemen sonra mı başladı?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: cutting/knife pain değil", "bad": "I felt a cutting pain in my left knee.", "good": "I felt a sharp pain in my left knee.", "en": "A sudden sharp pain in the chest is never something you should wait out at home.", "tr": "Göğüste ani ve keskin bir ağrı asla evde geçmesini bekleyeceğin bir şey değildir.", "n": "Türkçe 'bıçak gibi / keskin ağrı' için 'cutting pain' denmez; tıbbi ve günlük doğal eşdizim 'sharp pain'dir (künt ağrı: 'dull ache')." }
+    ]
+  },
+  "ED-213": {
+    "exs": [
+      { "k": "ex", "en": "Volunteers handed out hot lentil soup to commuters braving the bitter cold at dawn.", "tr": "Gönüllüler şafak vakti dondurucu soğuğa göğüs geren yolculara sıcak mercimek çorbası dağıttı." },
+      { "k": "sense", "l": "Sert kış şartları", "en": "Old car batteries almost always give out during the first week of bitter cold.", "tr": "Eski araba aküleri neredeyse her zaman dondurucu soğuğun ilk haftasında biter." },
+      { "k": "dial", "en": "A: Are you seriously walking to the bakery in this bitter cold? / B: Fresh simit is worth five minutes of freezing ears!", "tr": "A: Bu iliklere işleyen soğukta gerçekten fırına yürüyerek mi gidiyorsun? / B: Taze simit beş dakika kulakların donmasına değer!" },
+      { "k": "q", "en": "How do stray cats in your neighborhood stay warm during the bitter cold of January?", "tr": "Ocak ayının dondurucu soğuğunda mahallendeki sokak kedileri nasıl ısınıyor?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: spicy/sour cold değil", "bad": "We walked three blocks in the harsh bitter freeze.", "good": "We walked three blocks in the bitter cold.", "en": "Nothing tastes better after coming inside from the bitter cold than steaming cinnamon tea.", "tr": "Dondurucu soğuktan içeri girdikten sonra hiçbir şey tüten tarçınlı çaydan daha güzel gelmez.", "n": "'Bitter' tat olarak 'acı' olsa da hava durumunda 'iliklere işleyen dondurucu' demektir: 'in the bitter cold'." }
+    ]
+  },
+  "ED-214": {
+    "exs": [
+      { "k": "ex", "en": "Good journalism encourages healthy skepticism rather than blind trust in official statements.", "tr": "İyi gazetecilik resmi açıklamalara körlemesine güven yerine sağlıklı şüpheciliği teşvik eder." },
+      { "k": "sense", "l": "İlişkide aşırı güven", "en": "He placed blind trust in his business partner and never once checked the bank ledger.", "tr": "İş ortağına körü körüne güvendi ve banka defterini bir kez bile kontrol etmedi." },
+      { "k": "dial", "en": "A: Did you read the fine print before signing the gym contract? / B: No—I put blind trust in the salesperson and got stuck with fees.", "tr": "A: Spor salonu sözleşmesini imzalamadan önce küçük yazıları okudun mu? / B: Hayır—satış temsilcisine körlemesine güvendim ve ek ücretlere takıldım." },
+      { "k": "q", "en": "At what point does loyalty turn into unhealthy blind trust?", "tr": "Sadakat hangi noktada sağlıksız bir körlemesine güvene dönüşür?" },
+      { "k": "warn", "l": "Fiil eşdizimi: put/place blind trust in", "bad": "Never give blind trust to an unverified app.", "good": "Never put blind trust in an unverified app.", "en": "Blind trust in GPS once led a delivery van straight down a pedestrian staircase.", "tr": "GPS'e körlemesine güven bir keresinde bir kargo minibüsünü doğruca yaya merdiveninden aşağı soktu.", "n": "'Körlemesine güvenmek' doğal olarak 'put/place blind trust in' veya 'have blind trust in' ile kurulur." }
+    ]
+  },
+  "ED-215": {
+    "exs": [
+      { "k": "ex", "en": "Returning the extra twenty-dollar bill the cashier accidentally gave him left him with a clear conscience.", "tr": "Kasiyerin yanlışlıkla verdiği fazladan yirmi doları iade etmek vicdanını rahatlattı." },
+      { "k": "sense", "l": "İç huzuruyla ayrılmak", "en": "She resigned with a clear conscience knowing she had flagged every safety flaw in writing.", "tr": "Her güvenlik açığını yazılı olarak bildirdiğini bilerek temiz bir vicdanla istifa etti." },
+      { "k": "dial", "en": "A: Do you regret turning down that sketchy sponsorship deal? / B: Not for a second—I'd rather have less cash and a clear conscience.", "tr": "A: O şaibeli sponsorluk anlaşmasını reddettiğine pişman mısın? / B: Bir saniye bile değil—daha az param olsun ama vicdanım rahat olsun." },
+      { "k": "q", "en": "Can you honestly walk away from this project with a clear conscience?", "tr": "Bu projeden gerçekten vicdanın rahat bir şekilde ayrılabilir misin?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: clean/comfortable conscience değil", "bad": "I can sleep tonight with a comfortable conscience.", "good": "I can sleep tonight with a clear conscience.", "en": "Doing the hard, honest thing upfront is the only shortcut to a clear conscience.", "tr": "Zor ama dürüst olanı en baştan yapmak rahat bir vicdana giden tek kısayoldur.", "n": "Türkçe 'rahat vicdan' yüzünden 'comfortable conscience' denmez; kalıplaşmış eşdizim 'a clear conscience'tır." }
+    ]
+  },
+  "ED-216": {
+    "exs": [
+      { "k": "ex", "en": "Studying under a Nobel laureate for a full semester is a golden opportunity you grab with both hands.", "tr": "Tam bir dönem Nobel ödüllü bir bilim insanıyla çalışmak iki elle sarılacağın altın bir fırsattır." },
+      { "k": "sense", "l": "Fırsatı tepmek", "en": "Our striker missed a golden opportunity to seal the match in the eighty-ninth minute.", "tr": "Forvetimiz seksen dokuzuncu dakikada maçı koparmak için altın bir fırsatı harcadı." },
+      { "k": "dial", "en": "A: Should I apply for the six-month residency in Kyoto? / B: Are you kidding? That's a golden opportunity—apply tonight!", "tr": "A: Kyoto'daki altı aylık sanatçı programına başvurmalı mıyım? / B: Şaka mı yapıyorsun? Bu altın bir fırsat—bu gece başvur!" },
+      { "k": "q", "en": "Have you ever turned down a golden opportunity and realized its value only later?", "tr": "Hiç altın bir fırsatı geri çevirip değerini ancak sonradan anladığın oldu mu?" },
+      { "k": "warn", "l": "Sıfat yazımı: gold opportunity değil", "bad": "This internship is a gold opportunity for you.", "good": "This internship is a golden opportunity for you.", "en": "Getting direct feedback from your earliest customers is a golden opportunity to improve.", "tr": "İlk müşterilerinden doğrudan geri bildirim almak gelişmek için kaçırılmayacak bir fırsattır.", "n": "Mecazi 'altın fırsat' için 'gold' değil mutlaka 'golden' kullanılır: 'a golden opportunity'." }
+    ]
+  },
+  "ED-217": {
+    "exs": [
+      { "k": "ex", "en": "Good lighting turned out to be the key factor in why the small apartment felt so spacious.", "tr": "Küçük dairenin bu kadar ferah hissettirmesinde iyi aydınlatma kilit etken çıktı." },
+      { "k": "sense", "l": "Başarı / karar belirleyicisi", "en": "Affordable public transit is a key factor whenever families decide where to live.", "tr": "Aileler nerede yaşayacağına karar verirken uygun fiyatlı toplu taşıma belirleyici bir unsurdur." },
+      { "k": "dial", "en": "A: Why did you choose that university over the closer one? / B: The hands-on lab program was the key factor for me.", "tr": "A: Daha yakın olan yerine neden o üniversiteyi seçtin? / B: Benim için uygulamalı laboratuvar programı kilit etkendi." },
+      { "k": "q", "en": "What was the key factor behind your team's turnaround in the second half?", "tr": "İkinci yarıdaki geri dönüşünüzün arkasındaki belirleyici unsur neydi?" },
+      { "k": "warn", "l": "Edat kuralı: key factor in", "bad": "Trust is a key factor for building a lasting team.", "good": "Trust is a key factor in building a lasting team.", "en": "Sleep quality is often an overlooked key factor in steady memory retention.", "tr": "Uyku kalitesi kalıcı hafıza tutmada çoğu zaman gözden kaçan kilit bir etkendir.", "n": "'Key factor' bir süreçle birleşirken en doğal edatı 'in'dir: 'a key factor in + isim / -ing'." }
+    ]
+  },
+  "ED-218": {
+    "exs": [
+      { "k": "ex", "en": "The main reason people abandon new apps is a cluttered onboarding screen.", "tr": "İnsanların yeni uygulamaları terk etmesinin ana sebebi karmaşık bir başlangıç ekranıdır." },
+      { "k": "sense", "l": "Kişisel tercih sebebi", "en": "Being within walking distance of the sea was the main reason we picked this street.", "tr": "Denize yürüme mesafesinde olmak bu sokağı seçmemizin temel sebebiydi." },
+      { "k": "dial", "en": "A: What's the main reason you switched from driving to cycling? / B: Honestly, I got sick of hunting for parking every evening.", "tr": "A: Arabadan bisiklete geçmenin ana sebebi ne? / B: Açıkçası her akşam park yeri aramaktan bıktım." },
+      { "k": "q", "en": "What is the main reason you decided to sharpen your English this year?", "tr": "Bu yıl İngilizceni keskinleştirmeye karar vermenin temel sebebi nedir?" },
+      { "k": "warn", "l": "Gereksiz 'because' tuzağı: reason ... is that", "bad": "The main reason I called is because I need advice.", "good": "The main reason I called is that I need advice.", "en": "Lack of clear sleep routines is the main reason teenagers feel exhausted on Mondays.", "tr": "Net uyku rutinlerinin eksikliği gençlerin pazartesileri bitkin hissetmesinin ana sebebidir.", "n": "'The main reason ... is because' anlatım bozukluğudur; doğrusu 'The main reason ... is that' (veya 'is + isim') şeklindedir." }
+    ]
+  },
+  "ED-219": {
+    "exs": [
+      { "k": "ex", "en": "We are deeply sorry for the confusion caused by our automated billing error.", "tr": "Otomatik faturalandırma hatamızın yol açtığı karışıklık için içtenlikle üzgünüz." },
+      { "k": "sense", "l": "Başsağlığı / taziye", "en": "I'm deeply sorry to hear about your grandfather—he was such a warm, generous man.", "tr": "Dedenin haberine derinden üzüldüm—ne kadar sıcak ve cömert bir insandı." },
+      { "k": "dial", "en": "A: Thanks for coming by after the misunderstanding yesterday. / B: Of course—I'm deeply sorry for jumping to conclusions so fast.", "tr": "A: Dünkü yanlış anlaşılmanın ardından uğradığın için sağ ol. / B: Elbette—bu kadar çabuk önyargılı davrandığım için derinden üzgünüm." },
+      { "k": "q", "en": "Did the airline say they were deeply sorry, or did they only send a generic coupon?", "tr": "Havayolu içtenlikle üzgün olduğunu mu söyledi yoksa sadece sıradan bir kupon mu yolladı?" },
+      { "k": "warn", "l": "Zarf eşdizimi: heavily/strongly sorry değil", "bad": "I am strongly sorry for missing your ceremony.", "good": "I am deeply sorry for missing your ceremony.", "en": "When you know you hurt a friend, saying you're deeply sorry carries real weight.", "tr": "Bir arkadaşını incittiğini bildiğinde derinden üzgün olduğunu söylemek gerçek bir ağırlık taşır.", "n": "'Çok / içtenlikle üzgün' için 'strongly/heavily sorry' denmez; doğal eşdizim 'deeply sorry' veya 'truly sorry'dir." }
+    ]
+  },
+  "ED-220": {
+    "exs": [
+      { "k": "ex", "en": "If you book a beach hotel in August at the last minute, prices are highly likely to double.", "tr": "Ağustosta sahil otelini son dakikada ayarlarsan fiyatların ikiye katlanması çok muhtemeldir." },
+      { "k": "sense", "l": "Bilimsel / meteorolojik öngörü", "en": "Economists say interest rates are highly likely to stay steady through the spring.", "tr": "Ekonomistler faiz oranlarının bahar boyunca sabit kalmasının yüksek ihtimal olduğunu söylüyor." },
+      { "k": "dial", "en": "A: Do you think Sarah will get the team lead promotion? / B: It's highly likely—she's already been mentoring everyone for a year.", "tr": "A: Sence Sarah ekip liderliği terfisini alır mı? / B: Çok muhtemel—bir yıldır zaten herkese mentorluk yapıyor." },
+      { "k": "q", "en": "Isn't it highly likely that the ferries will stop running if the fog thickens?", "tr": "Sis yoğunlaşırsa vapurların durması yüksek ihtimal değil mi?" },
+      { "k": "warn", "l": "Zarf eşdizimi: strongly/heavily likely değil", "bad": "It is strongly likely to snow before noon.", "good": "It is highly likely to snow before noon.", "en": "Customers who get a fast human reply are highly likely to recommend the brand.", "tr": "Hızlı ve insani bir yanıt alan müşterilerin markayı tavsiye etmesi yüksek ihtimaldir.", "n": "'Likely' ve 'unlikely' sıfatları mutlaka 'highly' zarfıyla güçlendirilir ('strongly likely' yanlıştır)." }
+    ]
+  },
+  "ED-221": {
+    "exs": [
+      { "k": "ex", "en": "Booking museum tickets online in advance is highly recommended during summer weekends.", "tr": "Yaz hafta sonlarında müze biletlerini önceden internetten almak şiddetle tavsiye edilir." },
+      { "k": "sense", "l": "Kitap / mekân tavsiyesi", "en": "Her new travel memoir comes highly recommended by almost every book club I follow.", "tr": "Yeni seyahat anı kitabı takip ettiğim neredeyse tüm kitap kulüpleri tarafından şiddetle tavsiye ediliyor." },
+      { "k": "dial", "en": "A: We only have one evening in Gaziantep—where should we eat? / B: The family kebab spot near the castle is highly recommended by locals.", "tr": "A: Gaziantep'te sadece tek akşamımız var—nerede yemeliyiz? / B: Kale yakınındaki aile kebapçısı yerliler tarafından şiddetle tavsiye ediliyor." },
+      { "k": "q", "en": "Which independent documentary is so good that it comes highly recommended by everyone you know?", "tr": "Tanıdığın herkes tarafından şiddetle tavsiye edilen o kadar iyi bağımsız belgesel hangisi?" },
+      { "k": "warn", "l": "Zarf eşdizimi: violently/heavily recommended değil", "bad": "That dental clinic is violently recommended.", "good": "That dental clinic is highly recommended.", "en": "Bringing comfortable walking shoes is highly recommended if you plan to explore Lisbon on foot.", "tr": "Lizbon'u yürüyerek keşfetmeyi planlıyorsan rahat yürüyüş ayakkabısı getirmen şiddetle tavsiye edilir.", "n": "Türkçe 'şiddetle tavsiye edilen' yüzünden asla 'violently recommended' denmez; doğal eşdizim 'highly recommended'dır." }
+    ]
+  },
+  "ED-222": {
+    "exs": [
+      { "k": "ex", "en": "Even under bright blue skies, a bitterly cold wind swept off the frozen lake.", "tr": "Pırıl pırıl mavi gökyüzünün altında bile donmuş gölden dondurucu soğuk bir rüzgâr esiyordu." },
+      { "k": "sense", "l": "Kış mevsimi tasviri", "en": "Winters on the high plateau are notoriously bitterly cold from November through March.", "tr": "Yüksek yaylada kışlar kasımdan marta kadar meşhur dondurucu soğuklarıyla bilinir." },
+      { "k": "dial", "en": "A: Do I need my heavy parka just to walk the dog? / B: Trust me, yes—it turned bitterly cold after sunset.", "tr": "A: Sadece köpeği gezdirmek için kalın parkama gerek var mı? / B: Güven bana evet—gün batımından sonra hava dondurucu soğuk oldu." },
+      { "k": "q", "en": "What's the most bitterly cold winter morning you've ever had to commute in?", "tr": "İşe gitmek zorunda kaldığın en dondurucu soğuk kış sabahı hangisiydi?" },
+      { "k": "warn", "l": "Zarf + sıfat vs sıfat + isim", "bad": "It was bitter cold outside last night.", "good": "It was bitterly cold outside last night.", "en": "Waiting on an open train platform feels twice as long when it's bitterly cold.", "tr": "Hava dondurucu soğukken açık bir tren peronunda beklemek iki kat daha uzun hissettirir.", "n": "İsimle 'the bitter cold' (sıfat+isim), sıfatla ise 'bitterly cold' (zarf+sıfat) kullanılır!" }
+    ]
+  },
+  "ED-223": {
+    "exs": [
+      { "k": "ex", "en": "Jet lag left me wide awake at four in the morning staring at the hotel ceiling.", "tr": "Saat farkı beni sabaha karşı dörtte otel tavanına bakarken cin gibi uyanık bıraktı." },
+      { "k": "sense", "l": "Aniden uykunun açılması", "en": "One loud thunderclap snapped the entire house wide awake.", "tr": "Tek bir şiddetli gök gürültüsü bütün evi anında tamamen uyandırdı." },
+      { "k": "dial", "en": "A: Why are you still baking cookies at midnight? / B: I had green tea at eight and now I'm wide awake.", "tr": "A: Gece yarısı hâlâ neden kurabiye pişiriyorsun? / B: Saat sekizde yeşil çay içtim ve şu an cin gibi uyanığım." },
+      { "k": "q", "en": "What do you usually do when you find yourself wide awake in the middle of the night?", "tr": "Gecenin bir yarısı kendini cin gibi uyanık bulduğunda genelde ne yaparsın?" },
+      { "k": "warn", "l": "Zarf eşdizimi: fully/completely awake yerine", "bad": "After that cold breeze, I felt open awake.", "good": "After that cold breeze, I felt wide awake.", "en": "Stepping onto the chilly balcony for thirty seconds always makes me wide awake.", "tr": "Otuz saniyeliğine serin balkona çıkmak beni her zaman anında cin gibi uyandırır.", "n": "'Tamamen / cin gibi uyanık' için kalıplaşmış İngilizce eşdizim mutlaka 'wide awake'tir." }
+    ]
+  },
+  "ED-224": {
+    "exs": [
+      { "k": "ex", "en": "Five minutes into the highway drive, the baby was sound asleep in her car seat.", "tr": "Otoyol yolculuğunun beşinci dakikasında bebek oto koltuğunda mışıl mışıl uyuyordu." },
+      { "k": "sense", "l": "Rahatsız etmemek", "en": "I tiptoed past his bedroom door because he was already sound asleep.", "tr": "Çoktan derin uykuda olduğu için yatak odası kapısının önünden parmak ucunda geçtim." },
+      { "k": "dial", "en": "A: Should we call Dad to tell him we landed safely? / B: Just send a text—it's past midnight there, so he's probably sound asleep.", "tr": "A: Sağ salim indiğimizi söylemek için babamı arayalım mı? / B: Sadece mesaj at—orada gece yarısını geçti, muhtemelen mışıl mışıl uyuyordur." },
+      { "k": "q", "en": "How long does it normally take you to be sound asleep once you turn off the lamp?", "tr": "Lambayı kapattıktan sonra mışıl mışıl uykuya dalman normalde ne kadar sürüyor?" },
+      { "k": "warn", "l": "Sıfat/zarf eşdizimi: deeply asleep yerine", "bad": "The cat is heavy asleep on the radiator.", "good": "The cat is sound asleep on the radiator.", "en": "Even the fireworks outside couldn't stir the puppy once he was sound asleep.", "tr": "Yavru köpek bir kez derin uykuya dalınca dışarıdaki havai fişekler bile onu kıpırdatamadı.", "n": "'Mışıl mışıl uykuda' için 'heavy asleep' değil, daima 'sound asleep' (veya 'fast asleep') kullanılır." }
+    ]
+  },
+  "ED-225": {
+    "exs": [
+      { "k": "ex", "en": "The water in that hidden Aegean cove is so crystal clear you can count pebbles ten feet down.", "tr": "O gizli Ege koyundaki su o kadar berrak ki üç metre derindeki çakıl taşlarını bile sayabilirsin." },
+      { "k": "sense", "l": "Anlatım / kural netliği", "en": "Her instructions were crystal clear, so even a first-timer finished assembly in ten minutes.", "tr": "Talimatları cam gibi netti, bu yüzden ilk kez yapan biri bile montajı on dakikada bitirdi." },
+      { "k": "dial", "en": "A: Did everyone understand the new refund policy? / B: Totally—the one-page chart made it crystal clear.", "tr": "A: Yeni iade politikasını herkes anladı mı? / B: Kesinlikle—tek sayfalık tablo her şeyi cam gibi netleştirdi." },
+      { "k": "q", "en": "Was the audio crystal clear on your end during the interview?", "tr": "Mülakat sırasında ses senin tarafında cam gibi net miydi?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: glass clear değil", "bad": "The mountain lake was glass clear this morning.", "good": "The mountain lake was crystal clear this morning.", "en": "Writing down your priorities in three bullets makes your whole week crystal clear.", "tr": "Önceliklerini üç maddede yazmak tüm haftanı son derece net hale getirir.", "n": "Türkçe 'cam gibi net' yüzünden 'glass clear' denmez; İngilizce doğal eşdizim 'crystal clear'dır." }
+    ]
+  },
+  "ED-226": {
+    "exs": [
+      { "k": "ex", "en": "She walked into the rain wearing brand new white canvas sneakers and instantly regretted it.", "tr": "Yepyeni beyaz bez spor ayakkabılarıyla yağmura çıktı ve anında pişman oldu." },
+      { "k": "sense", "l": "Taze başlangıç / yeni deneyim", "en": "Moving to a coastal town felt like starting a brand new chapter of our lives.", "tr": "Bir sahil kasabasına taşınmak hayatımızın yepyeni bir sayfasını açmak gibi hissettirdi." },
+      { "k": "dial", "en": "A: Did you buy that vintage turntable secondhand? / B: No, it's actually brand new—it just has a retro shell.", "tr": "A: O nostaljik pikabı ikinci el mi aldın? / B: Hayır, aslında sıfır yepyeni—sadece retro kasası var." },
+      { "k": "q", "en": "Do you prefer buying a brand new laptop or a certified refurbished one?", "tr": "Sıfır yepyeni bir dizüstü bilgisayar mı yoksa sertifikalı yenilenmiş bir cihaz mı almayı tercih edersin?" },
+      { "k": "warn", "l": "Pekiştirme eşdizimi: very new yerine", "bad": "He just unboxed a completely fresh new guitar.", "good": "He just unboxed a brand new guitar.", "en": "The freshly sanded oak floors made the fifty-year-old apartment look brand new.", "tr": "Yeni zımparalanmış meşe parkeler elli yıllık daireyi sıfır gibi gösterdi.", "n": "'Yepyeni / sıfır' anlamı 'very new' ile değil, doğal pekiştirme kalıbı 'brand new' ile verilir." }
+    ]
+  },
+  "ED-227": {
+    "exs": [
+      { "k": "ex", "en": "Out in the countryside with no streetlights, the lane turns pitch black by seven in winter.", "tr": "Sokak lambası olmayan kırsalda yol kışın saat yedide zifiri karanlık oluyor." },
+      { "k": "sense", "l": "Kapalı ortam / mağara", "en": "When the tour guide switched off his lantern, the underground cave went pitch black.", "tr": "Tur rehberi fenerini kapattığında yeraltı mağarası zifiri karanlığa gömüldü." },
+      { "k": "dial", "en": "A: Should we take the forest shortcut back to camp? / B: Better stick to the main path—it's pitch black under those trees.", "tr": "A: Kampa dönmek için orman kestirmesini mi kullanalım? / B: Ana patikadan şaşmayalım—o ağaçların altı zifiri karanlık." },
+      { "k": "q", "en": "Do you sleep better in a pitch black room, or do you like a sliver of morning light?", "tr": "Zifiri karanlık bir odada mı daha iyi uyursun yoksa biraz sabah ışığı sever misin?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: coal black / deep black farkı", "bad": "It was completely dark black inside the basement.", "good": "It was pitch black inside the basement.", "en": "Without blackout curtains, the streetlamp outside keeps my bedroom from ever being pitch black.", "tr": "Karartma perdeleri olmadan dışarıdaki sokak lambası yatak odamın asla zifiri karanlık olmasına izin vermiyor.", "n": "'Zifiri karanlık' için İngilizcede 'pitch black' (veya 'pitch dark') kullanılır ('dark black' yanlıştır)." }
+    ]
+  },
+  "ED-228": {
+    "exs": [
+      { "k": "ex", "en": "After moving furniture up four flights of stairs all Saturday, we were dead tired.", "tr": "Bütün cumartesi dört kat merdivenden mobilya taşıdıktan sonra ölü gibi yorgunduk." },
+      { "k": "sense", "l": "Zihinsel bitkinlik", "en": "I get dead tired faster from six hours of nonstop meetings than from a ten-kilometer run.", "tr": "Altı saat kesintisiz toplantıdan on kilometrelik bir koşudan daha çabuk bitik düşüyorum." },
+      { "k": "dial", "en": "A: Want to watch another episode before turning in? / B: Rain check—I'm dead tired and my eyes are literally closing.", "tr": "A: Yatmadan bir bölüm daha izleyelim mi? / B: Başka zamana kalsın—ölü gibi yorgunum ve gözlerim resmen kapanıyor." },
+      { "k": "q", "en": "Why do you still stay up scrolling on your phone even when you're dead tired?", "tr": "Ölü gibi yorgunken bile neden hâlâ telefon kaydırarak uyanık kalıyorsun?" },
+      { "k": "warn", "l": "Zarf eşdizimi: deadly tired değil", "bad": "I came home deadly tired from the airport.", "good": "I came home dead tired from the airport.", "en": "Don't drive through the night when you're dead tired—pull over at a rest stop.", "tr": "Ölü gibi yorgunken gece boyu araba sürme—bir dinlenme tesisinde dur.", "n": "'Deadly' = ölümcül demektir! 'Ölü gibi yorgun' günlük dilde 'dead tired' (veya 'bone tired') şeklinde söylenir." }
+    ]
+  },
+  "ED-229": {
+    "exs": [
+      { "k": "ex", "en": "Reading a novel at thirty hits in a completely different way than reading it at eighteen.", "tr": "Bir romanı otuz yaşında okumak on sekizinde okumaktan bambaşka bir etki bırakıyor." },
+      { "k": "sense", "l": "Beklentiden farklı sonuç", "en": "We set out to build a simple note app and ended up with a completely different product.", "tr": "Basit bir not uygulaması yapmaya koyulduk ama bambaşka bir ürünle çıktık." },
+      { "k": "dial", "en": "A: Does the second draft of the script feel any better? / B: Night and day—it reads like a completely different film now.", "tr": "A: Senaryonun ikinci taslağı biraz daha iyi hissettiriyor mu? / B: Geceyle gündüz gibi—artık bambaşka bir film gibi okunuyor." },
+      { "k": "q", "en": "Have you ever visited a city in winter and felt like it was a completely different place?", "tr": "Bir şehri kışın ziyaret edip tamamen farklı bir yermiş gibi hissettiğin oldu mu?" },
+      { "k": "warn", "l": "Edat kuralı: completely different from", "bad": "Her new style is completely different than before.", "good": "Her new style is completely different from before.", "en": "Once the summer crowds vanish, the island takes on a completely different rhythm.", "tr": "Yaz kalabalığı çekilince ada tamamen farklı bir ritme bürünüyor.", "n": "Standart İngilizcede 'different' ardından 'from' tercih edilir (asla 'different with' değil)." }
+    ]
+  },
+  "ED-230": {
+    "exs": [
+      { "k": "ex", "en": "Waking up at five to catch the empty beach at sunrise was totally worth it.", "tr": "Gün doğumunda bomboş plajı yakalamak için beşte uyanmaya kesinlikle değdi." },
+      { "k": "sense", "l": "Büyük çabanın karşılığı", "en": "Restoring that beat-up bicycle took three weekends, and every scraped knuckle was totally worth it.", "tr": "O hırpalanmış bisikleti yenilemek üç hafta sonu sürdü ama her sıyrığa kesinlikle değdi." },
+      { "k": "dial", "en": "A: You stood in line forty minutes just for pistachio baklava? / B: Take one bite and tell me it wasn't totally worth it!", "tr": "A: Sırf fıstıklı baklava için kırk dakika sıra mı bekledin? / B: Bir ısırık al da kesinlikle değmediğini söyle bakalım!" },
+      { "k": "q", "en": "Was upgrading to noise-canceling headphones totally worth it for your daily commute?", "tr": "Günlük yolculuğun için gürültü önleyici kulaklığa geçmeye kesinlikle değdi mi?" },
+      { "k": "warn", "l": "Yapı kuralı: worth it vs worth to do", "bad": "The extra drive was totally worth to see the canyon.", "good": "The extra drive was totally worth it to see the canyon.", "en": "Spending a little more on sturdy winter boots is totally worth it when the snow hits.", "tr": "Kar bastırdığında sağlam kışlık botlara biraz daha fazla harcamaya kesinlikle değer.", "n": "Tek başına övgüde mutlaka 'it' gelir: 'totally worth it' (fiille ise 'worth + -ing', asla 'worth to do' değil)." }
+    ]
+  },
+  "ED-231": {
+    "exs": [
+      { "k": "ex", "en": "He signed the lease fully aware that the apartment sat right above a lively jazz club.", "tr": "Dairenin hareketli bir caz kulübünün tam üstünde olduğunun tamamen farkında olarak kontratı imzaladı." },
+      { "k": "sense", "l": "Sorunun bilincinde olmak", "en": "The engineering team is fully aware of the login delay and is rolling out a fix today.", "tr": "Mühendislik ekibi giriş gecikmesinin tamamen farkında ve bugün bir düzeltme yayınlıyor." },
+      { "k": "dial", "en": "A: Did you warn the new interns about the Friday dress code? / B: Yep, they're fully aware—we covered it during orientation.", "tr": "A: Yeni stajyerleri cuma kıyafet kuralı hakkında uyardın mı? / B: Evet, tamamen farkındalar—oryantasyonda konuştuk." },
+      { "k": "q", "en": "Are you fully aware of how much time this side project is going to demand?", "tr": "Bu yan projenin ne kadar zaman isteyeceğinin tamamen farkında mısın?" },
+      { "k": "warn", "l": "Edat + zarf: fully aware of", "bad": "She is strongly aware about the new rules.", "good": "She is fully aware of the new rules.", "en": "Most drivers are fully aware that texting slows reaction time, yet many still glance down.", "tr": "Çoğu sürücü mesajlaşmanın tepki süresini yavaşlattığının tamamen farkında ama yine de çoğu göz atıyor.", "n": "'Aware' sıfatı 'fully' ile pekiştirilir ve 'about' değil mutlaka 'of' (veya 'that + cümle') alır." }
+    ]
+  },
+  "ED-232": {
+    "exs": [
+      { "k": "ex", "en": "Lighting campfires in the pine forest is strictly forbidden during the dry summer months.", "tr": "Kurak yaz aylarında çam ormanında kamp ateşi yakmak kesinlikle yasaktır." },
+      { "k": "sense", "l": "Sınav / güvenlik kuralı", "en": "Bringing smartwatches into the examination hall is strictly forbidden under the new policy.", "tr": "Yeni kurallar uyarınca sınav salonuna akıllı saat sokmak kesinlikle yasaktır." },
+      { "k": "dial", "en": "A: Can I take a quick video of the ancient frescoes without flash? / B: Sorry, filming of any kind is strictly forbidden in this wing.", "tr": "A: Antik fresklerin flaşsız kısa bir videosunu çekebilir miyim? / B: Üzgünüm, bu kanatta her türlü çekim kesinlikle yasak." },
+      { "k": "q", "en": "Why is feeding the seagulls strictly forbidden along the ferry deck?", "tr": "Vapur güvertesinde martıları beslemek neden kesinlikle yasak?" },
+      { "k": "warn", "l": "Zarf eşdizimi: heavily/strongly forbidden değil", "bad": "Smoking near the fuel tanks is heavily forbidden.", "good": "Smoking near the fuel tanks is strictly forbidden.", "en": "Sharing client passwords over unencrypted chat is strictly forbidden by our security charter.", "tr": "Müşteri şifrelerini şifresiz sohbette paylaşmak güvenlik tüzüğümüz gereği kesinlikle yasaktır.", "n": "'Kesinlikle yasak' için 'heavily/strongly forbidden' değil, resmi ve doğal eşdizim 'strictly forbidden' kullanılır." }
+    ]
+  },
+  "ED-233": {
+    "exs": [
+      { "k": "ex", "en": "I strongly agree that kids learn far more from building real things than memorizing worksheets.", "tr": "Çocukların çalışma kâğıdı ezberlemektense gerçek şeyler üreterek çok daha fazla öğrendiğine kuvvetle katılıyorum." },
+      { "k": "sense", "l": "Anket / fikir beyanı", "en": "Over eighty percent of surveyed employees strongly agreed with keeping flexible work hours.", "tr": "Ankete katılan çalışanların yüzde sekseninden fazlası esnek çalışma saatlerinin korunmasına kesinlikle katıldı." },
+      { "k": "dial", "en": "A: Honestly, shorter meetings make everyone way sharper. / B: I strongly agree—half of our calls could just be a two-line note.", "tr": "A: Açıkçası daha kısa toplantılar herkesi çok daha dinç tutuyor. / B: Kesinlikle katılıyorum—görüşmelerimizin yarısı iki satırlık not olabilir." },
+      { "k": "q", "en": "Do you strongly agree with banning phones in middle schools, or are you on the fence?", "tr": "Ortaokullarda telefonların yasaklanmasına kesinlikle katılıyor musun yoksa kararsız mısın?" },
+      { "k": "warn", "l": "Fiil yapısı: be strongly agree değil", "bad": "I am strongly agree with your last suggestion.", "good": "I strongly agree with your last suggestion.", "en": "While I strongly agree on the goal, we may need a different route to get there.", "tr": "Hedef konusunda kuvvetle hemfikir olsam da oraya ulaşmak için farklı bir yol gerekebilir.", "n": "'Agree' sıfat değil fiildir! Asla 'I am agree' denmez; doğrudan 'I strongly agree (with / that)' kullanılır." }
+    ]
+  },
+  "ED-234": {
+    "exs": [
+      { "k": "ex", "en": "Several coastal piers were badly damaged when record waves slammed the harbor.", "tr": "Rekor dalgalar limana vurduğunda birkaç kıyı iskelesi ağır hasar gördü." },
+      { "k": "sense", "l": "İtibar / güven hasarı", "en": "Covering up the recall badly damaged the automaker's reputation among loyal drivers.", "tr": "Geri çağırmayı örtbas etmek otomobil üreticisinin sadık sürücüler arasındaki itibarını ağır biçimde zedeledi." },
+      { "k": "dial", "en": "A: Did the hailstorm leave marks on your car? / B: Unfortunately yes—the hood and windshield were badly damaged.", "tr": "A: Dolu fırtınası arabanda iz bıraktı mı? / B: Maalesef evet—kaput ve ön cam ağır hasar gördü." },
+      { "k": "q", "en": "Was the vintage violin badly damaged during shipping, or can a luthier restore it?", "tr": "Antika keman kargoda ağır hasar mı gördü yoksa bir lutiye onarabilir mi?" },
+      { "k": "warn", "l": "Zarf eşdizimi: heavily/strongly damaged farkı", "bad": "The stone bridge was strongly damaged by the flood.", "good": "The stone bridge was badly damaged by the flood.", "en": "Water from the upstairs leak badly damaged our hallway floorboards overnight.", "tr": "Üst kattan sızan su bir gecede antre parkelerimize ağır hasar verdi.", "n": "Hasar için en doğal zarf 'badly'dir: 'badly damaged' (veya 'severely damaged'; asla 'strongly damaged' değil)." }
+    ]
+  },
+  "ED-235": {
+    "exs": [
+      { "k": "ex", "en": "Paramedics arrived within four minutes to treat two hikers seriously injured on the rocky ridge.", "tr": "Kayalık sırtta ağır yaralanan iki yürüyüşçüye müdahale etmek için sağlık ekipleri dört dakika içinde ulaştı." },
+      { "k": "sense", "l": "Spor sakatlığı", "en": "The goalkeeper was seriously injured in the semi-final and missed the rest of the season.", "tr": "Kaleci yarı finalde ciddi biçimde sakatlandı ve sezonun geri kalanını kaçırdı." },
+      { "k": "dial", "en": "A: Did you hear about the fender-bender outside the metro? / B: Yes, thank goodness nobody was seriously injured.", "tr": "A: Metro önündeki kazayı duydun mu? / B: Evet, çok şükür kimse ağır yaralanmamış." },
+      { "k": "q", "en": "Were any passengers seriously injured when the tour bus skidded on the icy turn?", "tr": "Tur otobüsü buzlu virajda kaydığında ağır yaralanan yolcu oldu mu?" },
+      { "k": "warn", "l": "Zarf eşdizimi: heavily injured değil", "bad": "Two cyclists were heavily injured in the crash.", "good": "Two cyclists were seriously injured in the crash.", "en": "Wearing a proper helmet dramatically cuts the odds of being seriously injured on a bike.", "tr": "Uygun bir kask takmak bisiklette ağır yaralanma ihtimalini çarpıcı biçimde azaltır.", "n": "Türkçe 'ağır yaralı' yüzünden 'heavily injured' denmez; doğal eşdizim 'seriously injured' (veya 'critically/badly injured') şeklindedir." }
+    ]
+  },
+  "ED-236": {
+    "exs": [
+      { "k": "ex", "en": "Our kitchen menu is heavily influenced by coastal Aegean flavors and wild seasonal herbs.", "tr": "Mutfağımızın menüsü kıyı Ege lezzetlerinden ve mevsimlik yabani otlardan büyük ölçüde etkileniyor." },
+      { "k": "sense", "l": "Sanat / tasarım etkisi", "en": "You can tell immediately that the architect was heavily influenced by traditional Japanese woodwork.", "tr": "Mimarın geleneksel Japon ahşap işçiliğinden büyük ölçüde etkilendiği hemen belli oluyor." },
+      { "k": "dial", "en": "A: Who shaped your photography style the most? / B: I was heavily influenced by street photographers from the nineteen-sixties.", "tr": "A: Fotoğrafçılık tarzını en çok kim şekillendirdi? / B: Altmışlı yılların sokak fotoğrafçılarından büyük ölçüde etkilendim." },
+      { "k": "q", "en": "Do you think buyers' decisions are still heavily influenced by star ratings?", "tr": "Alıcıların kararlarının hâlâ yıldızlı puanlamalardan büyük ölçüde etkilendiğini düşünüyor musun?" },
+      { "k": "warn", "l": "Edat kuralı: heavily influenced by", "bad": "His writing was heavily influenced from Russian novels.", "good": "His writing was heavily influenced by Russian novels.", "en": "Teenagers' slang is often heavily influenced by whichever shows are trending that month.", "tr": "Gençlerin argosu çoğu zaman o ay hangi diziler gündemdeyse ondan büyük ölçüde etkilenir.", "n": "Edilgen 'influenced' ardından 'from' değil mutlaka 'by' gelir: 'heavily influenced by'." }
+    ]
+  },
+  "ED-237": {
+    "exs": [
+      { "k": "ex", "en": "That tiny neighborhood bakery became wildly popular overnight after a food writer posted one reel.", "tr": "Bir yemek yazarının tek bir videosundan sonra o küçük mahalle fırını bir gecede çılgınca popüler oldu." },
+      { "k": "sense", "l": "Kültürel akım", "en": "Board game cafés have grown wildly popular among university students over the past five years.", "tr": "Kutu oyunu kafeleri son beş yılda üniversite öğrencileri arasında inanılmaz popüler hale geldi." },
+      { "k": "dial", "en": "A: Why is there a half-block line outside that matcha bar? / B: Their iced mango latte went wildly popular on social media last week.", "tr": "A: O matcha barının önünde neden yarım sokak sıra var? / B: Buzlu mango latteleri geçen hafta sosyal medyada çılgınca popüler oldu." },
+      { "k": "q", "en": "What wildly popular trend from ten years ago now feels totally bizarre to look back on?", "tr": "On yıl önce çılgınca popüler olup da bugün geriye bakınca tamamen tuhaf gelen trend neydi?" },
+      { "k": "warn", "l": "Zarf eşdizimi: crazily popular yerine", "bad": "The new puzzle game became crazily popular.", "good": "The new puzzle game became wildly popular.", "en": "Her low-budget cooking channel stayed wildly popular because she kept every recipe under twenty minutes.", "tr": "Düşük bütçeli yemek kanalı her tarifi yirmi dakikanın altında tuttuğu için inanılmaz popüler kaldı.", "n": "Doğal İngilizcede 'çılgınca popüler' için 'crazily popular' yerine 'wildly popular' (veya 'hugely popular') kullanılır." }
+    ]
+  },
+  "ED-238": {
+    "exs": [
+      { "k": "ex", "en": "Halfway through his pitch, it became painfully obvious that he had mixed up our company with a rival.", "tr": "Sunumunun yarısında şirketimizi bir rakiple karıştırdığı acı verici derecede aşikâr hale geldi." },
+      { "k": "sense", "l": "Gizlenemeyen duygu", "en": "It was painfully obvious from her stiff smile that she wanted to leave the party early.", "tr": "Gergin gülümsemesinden partiden erken ayrılmak istediği göz göre göre belliydi." },
+      { "k": "dial", "en": "A: Did anyone notice we hadn't rehearsed the demo? / B: Let's be real—it was painfully obvious the second the screen froze.", "tr": "A: Demoyu prova etmediğimizi kimse fark etti mi? / B: Gerçekçi olalım—ekran donduğu saniye acı biçimde belli oldu." },
+      { "k": "q", "en": "Isn't it painfully obvious that the bridge needs an extra bike lane?", "tr": "Köprünün ek bir bisiklet şeridine ihtiyacı olduğu göz göre göre ortada değil mi?" },
+      { "k": "warn", "l": "Yapı: painfully obvious (that)", "bad": "It was hurting obvious he forgot my name.", "good": "It was painfully obvious he forgot my name.", "en": "Once you learn basic design principles, misaligned menus become painfully obvious everywhere.", "tr": "Temel tasarım ilkelerini bir kez öğrenince hizasız menüler her yerde göze batar derecede belirginleşir.", "n": "'Göz göre göre / can sıkıcı derecede aşikâr' için kalıplaşmış ifade 'painfully obvious'tur." }
+    ]
+  },
+  "ED-239": {
+    "exs": [
+      { "k": "ex", "en": "If I'm being brutally honest, nobody is going to read a forty-page manual for a toaster.", "tr": "Acımasızca dürüst olmak gerekirse kimse bir ekmek kızartma makinesi için kırk sayfalık kılavuz okumaz." },
+      { "k": "sense", "l": "Açık sözlü dost", "en": "I love asking my sister for outfit feedback because she's always brutally honest with me.", "tr": "Kız kardeşime kıyafet fikri sormaya bayılıyorum çünkü bana her zaman açık sözlü davranır." },
+      { "k": "dial", "en": "A: Do you want polite encouragement or real feedback on my cover letter? / B: Be brutally honest—I'd rather fix it now than lose the interview.", "tr": "A: Ön yazım için nazik bir cesaretlendirme mi istersin yoksa gerçek geri bildirim mi? / B: Acımasızca dürüst ol—mülakatı kaybetmektense şimdi düzeltmeyi tercih ederim." },
+      { "k": "q", "en": "Do you have a friend who can be brutally honest without making you feel attacked?", "tr": "Sana saldırıyormuş gibi hissettirmeden acımasızca dürüst olabilen bir arkadaşın var mı?" },
+      { "k": "warn", "l": "Zarf eşdizimi: cruelly honest değil", "bad": "To be cruelly honest, the chorus feels flat.", "good": "To be brutally honest, the chorus feels flat.", "en": "A brutally honest post-mortem saved the studio from repeating the same mistake twice.", "tr": "Açık sözlü bir proje değerlendirmesi stüdyoyu aynı hatayı ikinci kez yapmaktan kurtardı.", "n": "'Acımasızca dürüst' için 'cruelly honest' denmez; kalıplaşmış İngilizce ifade 'brutally honest'tır." }
+    ]
+  },
+  "ED-240": {
+    "exs": [
+      { "k": "ex", "en": "Charging a fifteen-dollar printing fee for a digital ticket you download yourself is utterly ridiculous.", "tr": "Kendi indirdiğin dijital bilet için on beş dolar basım ücreti kesmek baştan aşağı saçma." },
+      { "k": "sense", "l": "Mantıksız kural / iddia", "en": "Expecting junior hires to have ten years of experience in a three-year-old tool is utterly ridiculous.", "tr": "Yeni mezunlardan üç yıllık bir araçta on yıl deneyim beklemek tamamen saçmalık." },
+      { "k": "dial", "en": "A: They want us to fax a signed form in 2026! / B: That's utterly ridiculous—who even owns a fax machine anymore?", "tr": "A: 2026 yılında bizden imzalı formu faksla göndermemizi istiyorlar! / B: Bu baştan aşağı saçma—artık kimin faks makinesi var ki?" },
+      { "k": "q", "en": "What utterly ridiculous office rule have you actually had to follow at a past job?", "tr": "Geçmiş bir işinde gerçekten uymak zorunda kaldığın baştan aşağı saçma ofis kuralı neydi?" },
+      { "k": "warn", "l": "Zarf eşdizimi: strongly ridiculous değil", "bad": "His excuse for skipping rehearsal was strongly ridiculous.", "good": "His excuse for skipping rehearsal was utterly ridiculous.", "en": "Looking back at the argument a week later, the whole fight seemed utterly ridiculous.", "tr": "Bir hafta sonra tartışmaya dönüp bakınca tüm kavga baştan aşağı saçma göründü.", "n": "'Ridiculous' gibi güçlü sıfatlar 'very' veya 'strongly' yerine 'utterly / completely / absolutely ridiculous' ile pekiştirilir." }
+    ]
+  }
+}

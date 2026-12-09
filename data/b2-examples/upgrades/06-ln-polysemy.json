@@ -1,0 +1,990 @@
+{
+  "B2-1168": {
+    "ex": "Saying your battery died is a pretty lame excuse for skipping a group deadline.",
+    "ext": "Şarjım bitti demek grup teslim tarihini kaçırmak için epey zayıf bir bahane.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did the racehorse suddenly go lame in its left hind leg?",
+        "tr": "Yarış atı neden aniden sol arka bacağından topallamaya başladı?"
+      },
+      {
+        "k": "sense",
+        "l": "günlük konuşma: bayat, sıkıcı (şaka / gösteri)",
+        "en": "Everyone groaned at the host's lame pun about broken pencils.",
+        "tr": "Sunucunun kırık kalemlerle ilgili bayat esprisine herkes inledi."
+      },
+      {
+        "k": "warn",
+        "l": "kullanım notu: zayıf bahane veya yaralı hayvan",
+        "en": "The vet checked the sheepdog after it came home slightly lame.",
+        "tr": "Çoban köpeği eve hafifçe topallayarak dönünce veteriner kontrol etti.",
+        "n": "KULLANIM NOTU: İnsanların fiziksel engelleri için 'lame' kullanmak kırıcıdır; günümüzde ağırlıklı olarak zayıf bahaneler veya topallayan hayvanlar için kullanılır."
+      }
+    ]
+  },
+  "B2-1172": {
+    "ex": "Heavy monsoon rain triggered a landslide that blocked the mountain highway.",
+    "ext": "Şiddetli muson yağmuru dağ otoyolunu kapatan bir toprak kaymasını tetikledi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the reform party really win the parliamentary election by a landslide?",
+        "tr": "Reform partisi parlamento seçimini gerçekten ezici bir zaferle mi kazandı?"
+      },
+      {
+        "k": "sense",
+        "l": "siyaset: ezici seçim zaferi (landslide victory)",
+        "en": "Early polling pointed toward a landslide victory for the incumbent mayor.",
+        "tr": "İlk anketler mevcut belediye başkanı için ezici bir seçim zaferine işaret ediyordu."
+      },
+      {
+        "k": "warn",
+        "l": "kalıp: win BY a landslide",
+        "en": "The city referendum passed by a landslide with over seventy percent support.",
+        "tr": "Şehir referandumu yüzde yetmişin üzerinde destekle ezici farkla kabul edildi.",
+        "n": "EDAT KURALI: Seçimi veya oylamayı büyük farkla kazanmak için 'win/pass BY a landslide' kalıbı 'by' edatıyla kurulur."
+      }
+    ]
+  },
+  "B2-1173": {
+    "ex": "The cat curled up in my lap as soon as I opened my laptop.",
+    "ext": "Dizüstü bilgisayarımı açar açmaz kedi kucağıma kıvrıldı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How many laps of the indoor pool do you swim before work?",
+        "tr": "İşe gitmeden önce kapalı havuzda kaç tur yüzüyorsun?"
+      },
+      {
+        "k": "sense",
+        "l": "spor: pist / havuz turu",
+        "en": "She overtook two runners on the final lap to claim the silver medal.",
+        "tr": "Gümüş madalyayı almak için son turda iki koşucuyu geride bıraktı."
+      },
+      {
+        "k": "sense",
+        "l": "yolculuk / proje: son etap (last lap)",
+        "en": "The charity cyclists are entering the last lap of their cross-country tour.",
+        "tr": "Yardım bisikletçileri ülke çapındaki turlarının son etabına giriyor."
+      },
+      {
+        "k": "sense",
+        "l": "fiil: su kıyıya usulca vurmak",
+        "en": "Small waves lapped softly against the wooden dock at dusk.",
+        "tr": "Alacakaranlıkta küçük dalgalar ahşap iskeleye usulca vuruyordu."
+      }
+    ]
+  },
+  "B2-1175": {
+    "ex": "A wild lark rose above the grassy meadow singing clearly at sunrise.",
+    "ext": "Gün doğumunda yabani bir tarla kuşu çimenli çayırın üstüne yükselerek berrak bir sesle öttü.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you sign up for the polar plunge seriously or just for a lark?",
+        "tr": "Soğuk suya atlama etkinliğine ciddiyetle mi yoksa sırf eğlencesine mi kaydoldun?"
+      },
+      {
+        "k": "sense",
+        "l": "deyim: erken kalkan kişi (early lark)",
+        "en": "My dad is an early lark who finishes his jog before six every morning.",
+        "tr": "Babam her sabah saat altıdan önce koşusunu bitiren tam bir erken kalkan kuş."
+      },
+      {
+        "k": "warn",
+        "l": "kalıplar: for a lark (eğlencesine) / up with the lark",
+        "en": "They painted the garden bench bright yellow just for a lark.",
+        "tr": "Bahçe bankını sırf eğlencesine parlak sarıya boyadılar.",
+        "n": "KİLİT DEYİMLER: 'for a lark' (sırf şakasına/eğlencesine) ve 'early lark' (gece kuşu 'night owl' zıttı olarak sabah erken kalkan kişi)."
+      }
+    ]
+  },
+  "B2-1179": {
+    "ex": "I still have two baskets of clean laundry waiting to be folded.",
+    "ext": "Katlanmayı bekleyen hâlâ iki sepet temiz çamaşırım var.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does this apartment building have a shared laundry room in the basement?",
+        "tr": "Bu apartmanın bodrum katında ortak bir çamaşır odası var mı?"
+      },
+      {
+        "k": "sense",
+        "l": "işletme: ticari çamaşırhane",
+        "en": "The boutique hotel outsourced its sheets and towels to a commercial laundry.",
+        "tr": "Butik otel çarşaf ve havlularını ticari bir çamaşırhaneye verdi."
+      },
+      {
+        "k": "sense",
+        "l": "deyim: kirli çamaşırları ortaya dökmek (air dirty laundry)",
+        "en": "Avoid airing dirty laundry in public during a sensitive company negotiation.",
+        "tr": "Hassas bir şirket müzakeresi sırasında kirli çamaşırları ortaya dökmekten kaçın."
+      },
+      {
+        "k": "warn",
+        "l": "fiil eşleşmesi: DO the laundry (asla 'make' değil)",
+        "en": "We usually do the laundry on Sunday afternoons while listening to podcasts.",
+        "tr": "Genellikle pazar öğleden sonraları podcast dinlerken çamaşır yıkarız.",
+        "n": "EŞLEŞME VE SAYILABİLİRLİK: Çamaşır yıkamak 'do the laundry' şeklindedir ('make' yanlıştır); çamaşır anlamında sayılamaz."
+      }
+    ]
+  },
+  "B2-1186": {
+    "ex": "A slow leak under the bathroom sink warped the wooden cabinet floor.",
+    "ext": "Banyo lavabosunun altındaki yavaş bir sızıntı ahşap dolap tabanını şişirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did an unreleased smartphone prototype leak onto social media?",
+        "tr": "Henüz piyasaya çıkmamış bir akıllı telefon prototipi sosyal medyaya nasıl sızdı?"
+      },
+      {
+        "k": "sense",
+        "l": "fiil: gizli bilgiyi sızdırmak",
+        "en": "Reporters refused to reveal who leaked the confidential merger memo.",
+        "tr": "Muhabirler gizli birleşme notunu kimin sızdırdığını açıklamayı reddetti."
+      },
+      {
+        "k": "sense",
+        "l": "yazılım: bellek sızıntısı (memory leak)",
+        "en": "Engineers fixed a memory leak that made the browser freeze after an hour.",
+        "tr": "Mühendisler tarayıcının bir saat sonra donmasına yol açan bellek sızıntısını düzeltti."
+      },
+      {
+        "k": "sense",
+        "l": "güvenlik: gaz kaçağı (gas leak)",
+        "en": "Emergency crews evacuated the block immediately after smelling a gas leak.",
+        "tr": "Acil ekipler gaz kaçağı kokusu alır almaz apartmanı derhal tahliye etti."
+      }
+    ]
+  },
+  "B2-1188": {
+    "ex": "We signed a two-year lease on a bright office space near the metro.",
+    "ext": "Metroya yakın aydınlık bir ofis alanı için iki yıllık kira sözleşmesi imzaladık.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Will your landlord let you renew the lease at the same monthly rent?",
+        "tr": "Ev sahibin kira kontratını aynı aylık kira üzerinden yenilemene izin verecek mi?"
+      },
+      {
+        "k": "sense",
+        "l": "deyim: hayata yeniden bağlanmak (a new lease on life)",
+        "en": "A new hip replacement gave my grandmother a new lease on life.",
+        "tr": "Yeni kalça protezi büyükanneme hayata yeniden bağlanma enerjisi verdi."
+      },
+      {
+        "k": "sense",
+        "l": "fiil: uzun vadeli kiralamak",
+        "en": "Many startups lease delivery vans instead of buying them outright.",
+        "tr": "Pek çok girişim teslimat minibüslerini doğrudan satın almak yerine uzun vadeli kiralar."
+      }
+    ]
+  },
+  "B2-1205": {
+    "ex": "The chef added a liberal pinch of smoked paprika to the lentil soup.",
+    "ext": "Şef mercimek çorbasına cömert bir tutam tütsülenmiş kırmızı biber ekledi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do liberal arts colleges require students to study both science and literature?",
+        "tr": "Sosyal ve temel bilimler fakülteleri öğrencilerin hem fen hem edebiyat okumasını mı gerektiriyor?"
+      },
+      {
+        "k": "sense",
+        "l": "açık görüşlü, hoşgörülü, özgürlükçü",
+        "en": "She grew up in a liberal household where open debate was always encouraged.",
+        "tr": "Açık tartışmanın her zaman teşvik edildiği özgürlükçü ve hoşgörülü bir evde büyüdü."
+      },
+      {
+        "k": "sense",
+        "l": "ekonomi / siyaset: serbest, liberal",
+        "en": "Parliament passed more liberal trade regulations to attract small exporters.",
+        "tr": "Parlamento küçük ihracatçıları çekmek için daha serbest ticaret düzenlemeleri kabul etti."
+      }
+    ]
+  },
+  "B2-1207": {
+    "ex": "Keep the lid tightly closed while the brown rice simmers for thirty minutes.",
+    "ext": "Esmer pirinç otuz dakika kısık ateşte pişerken kapağı sıkıca kapalı tut.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can the finance team keep a lid on travel costs this quarter?",
+        "tr": "Finans ekibi bu çeyrekte seyahat giderlerini kontrol altında tutabilir mi?"
+      },
+      {
+        "k": "sense",
+        "l": "anatomi: göz kapağı",
+        "en": "Her heavy lids drooped halfway through the late-night documentary.",
+        "tr": "Gece yarısı belgeselinin ortasında ağırlaşan göz kapakları düştü."
+      },
+      {
+        "k": "sense",
+        "l": "cihaz kapağı (laptop lid)",
+        "en": "He flipped open the laptop lid and connected to the lecture hall projector.",
+        "tr": "Dizüstü bilgisayarın kapağını açıp amfi projektörüne bağlandı."
+      }
+    ]
+  },
+  "B2-1210": {
+    "ex": "Hiring an extra nurse helped lighten the overnight ward's workload.",
+    "ext": "Fazladan bir hemşire işe almak gece servisinin iş yükünü hafifletmeye yardımcı oldu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Will adding a skylight lighten this dark basement hallway?",
+        "tr": "Bir çatı penceresi eklemek bu karanlık bodrum koridorunu aydınlatır mı?"
+      },
+      {
+        "k": "sense",
+        "l": "ortamı / havayı yumuşatmak (lighten the mood)",
+        "en": "She told a quick self-deprecating joke to lighten the tense mood in the room.",
+        "tr": "Odadaki gergin havayı yumuşatmak için kendisiyle dalga geçen kısa bir espri yaptı."
+      },
+      {
+        "k": "sense",
+        "l": "rengini açmak",
+        "en": "Summer sun naturally lightened the tips of his brown hair.",
+        "tr": "Yaz güneşi kahverengi saçlarının uçlarının rengini doğal olarak açtı."
+      },
+      {
+        "k": "warn",
+        "l": "deyimsel fiil: lighten up (rahatla, bu kadar kasma)",
+        "en": "Come on, lighten up a little, it is just a friendly board game.",
+        "tr": "Hadi biraz rahatla, bu sadece dostça bir kutu oyunu.",
+        "n": "DEYİMSEL FİİL: 'lighten up' günlük konuşmada 'biraz gevşe, olayı bu kadar ciddiye alma' anlamında kullanılır."
+      }
+    ]
+  },
+  "B2-1213": {
+    "ex": "Physical therapy helps stroke survivors regain movement in a weakened limb.",
+    "ext": "Fizik tedavi inme geçirenlerin zayıflamış bir uzuvda hareket kazanmasına yardımcı olur.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Should the arborist trim that cracked limb overhanging the garage roof?",
+        "tr": "Ağaç uzmanı garaj çatısının üstüne sarkan o çatlak kalın dalı budamalı mı?"
+      },
+      {
+        "k": "sense",
+        "l": "deyim: riske girmek (go out on a limb)",
+        "en": "She went out on a limb by vouching for an untested graduate candidate.",
+        "tr": "Deneyimsiz bir yeni mezun adaya kefil olarak büyük bir risk aldı."
+      },
+      {
+        "k": "warn",
+        "l": "sessiz harf: sondaki 'b' okunmaz (/lɪm/)",
+        "en": "Heavy wet snow snapped a thick oak limb beside the park trail.",
+        "tr": "Ağır ıslak kar park patikasının yanındaki kalın bir ağaç dalını kırdı.",
+        "n": "TELAFFUZ NOTU: 'limb' sözcüğünde sondaki 'b' harfi sessizdir (/lɪm/); 'climb', 'thumb' ve 'comb' ile aynı kurala uyar."
+      }
+    ]
+  },
+  "B2-1214": {
+    "ex": "A breathable white linen shirt stays cool even on humid August afternoons.",
+    "ext": "Nefes alan beyaz bir keten gömlek nemli ağustos öğleden sonralarında bile serin tutar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Where does the hotel store fresh bed linen for the fourth floor?",
+        "tr": "Otel dördüncü kat için temiz yatak çarşaflarını nerede saklıyor?"
+      },
+      {
+        "k": "sense",
+        "l": "ev tekstili: masa örtüleri (table linen)",
+        "en": "The catering crew pressed crisp ivory table linen before the banquet.",
+        "tr": "İkram ekibi ziyafetten önce fildişi rengi masa örtülerini ütüledi."
+      },
+      {
+        "k": "warn",
+        "l": "sayılamayan isim: bed linen / table linen",
+        "en": "The boutique guest house changes all bed linen every three days.",
+        "tr": "Butik konukevi tüm yatak çarşaflarını üç günde bir değiştiriyor.",
+        "n": "SAYILABİLİRLİK: Kumaş ve ev tekstili anlamında 'linen' genellikle sayılamaz ('bed linen', 'table linen')."
+      }
+    ]
+  },
+  "B2-1215": {
+    "ex": "The vintage ocean liner sailed across the Atlantic in five days.",
+    "ext": "Klasik okyanus yolcu gemisi Atlantik'i beş günde geçti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you put a biodegradable liner inside the kitchen compost bin?",
+        "tr": "Mutfaktaki kompost kutusunun içine doğada çözünür çöp poşeti koydun mu?"
+      },
+      {
+        "k": "sense",
+        "l": "giyim: çıkarılabilir astar",
+        "en": "This ski jacket includes a zip-out fleece liner for milder spring weather.",
+        "tr": "Bu kayak montunda daha ılık bahar havaları için fermuarla çıkan bir polar astar bulunuyor."
+      },
+      {
+        "k": "sense",
+        "l": "makyaj: göz kalemi (eye liner)",
+        "en": "A waterproof eye liner survived both the rehearsal and the outdoor concert.",
+        "tr": "Suya dayanıklı göz kalemi hem provaya hem de açık hava konserine dayandı."
+      }
+    ]
+  },
+  "B2-1217": {
+    "ex": "Friends lingered over mint tea long after the restaurant had cleared the plates.",
+    "ext": "Arkadaşlar restoran tabakları topladıktan çok sonra bile nane çayı eşliğinde oyalandı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How long does the smell of fresh paint linger in a closed apartment?",
+        "tr": "Taze boya kokusu kapalı bir dairede ne kadar süre kalır?"
+      },
+      {
+        "k": "sense",
+        "l": "duygu / şüphe: uzun süre gitmemek",
+        "en": "Doubts about the merger continued to linger despite the CEO's reassuring memo.",
+        "tr": "CEO'nun güven verici notuna rağmen birleşmeyle ilgili şüpheler varlığını sürdürdü."
+      },
+      {
+        "k": "sense",
+        "l": "sağlık: belirti uzun süre geçmemek",
+        "en": "A stubborn cough lingered for two weeks after the fever had already gone.",
+        "tr": "Ateş düştükten sonra inatçı bir öksürük iki hafta daha geçmedi."
+      }
+    ]
+  },
+  "B2-1222": {
+    "ex": "They took out a low-interest business loan to upgrade their espresso roaster.",
+    "ext": "Espresso kavurma makinelerini yenilemek için düşük faizli işletme kredisi çektiler.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is the rare manuscript on permanent display or on loan from Berlin?",
+        "tr": "Nadir el yazması kalıcı sergide mi yoksa Berlin'den ödünç mü getirildi?"
+      },
+      {
+        "k": "sense",
+        "l": "spor: kiralık oyuncu (on loan)",
+        "en": "The young midfielder spent a successful season on loan at a Belgian club.",
+        "tr": "Genç orta saha oyuncusu Belçika kulübünde kiralık olarak başarılı bir sezon geçirdi."
+      },
+      {
+        "k": "sense",
+        "l": "fiil: ödünç vermek",
+        "en": "My neighbor kindly loaned me his torque wrench while I changed the bike pedals.",
+        "tr": "Bisiklet pedallarını değiştirirken komşum tork anahtarını nezaketle bana ödünç verdi."
+      },
+      {
+        "k": "warn",
+        "l": "fiil eşleşmesi: take out a loan / on loan",
+        "en": "They paid off their student loan three years ahead of schedule.",
+        "tr": "Öğrenci kredilerini takvimden üç yıl önce kapattılar.",
+        "n": "KULLANIM KALIPLARI: Kredi çekmek 'take out a loan', ödemek 'pay off a loan', kiralık veya ödünç durumda olmak ise 'on loan' şeklindedir."
+      }
+    ]
+  },
+  "B2-1223": {
+    "ex": "Meet me by the fountain in the hotel lobby at eight sharp.",
+    "ext": "Saat tam sekizde otel lobisindeki fıskiyenin yanında benimle buluş.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How much influence does the renewable energy lobby have on the new bill?",
+        "tr": "Yenilenebilir enerji lobisinin yeni yasa tasarısı üzerinde ne kadar etkisi var?"
+      },
+      {
+        "k": "sense",
+        "l": "fiil: baskı / lobi çalışması yapmak",
+        "en": "Parent groups lobbied the city council to install crosswalk signals near the school.",
+        "tr": "Veli grupları okulun yakınına yaya geçidi sinyali konması için belediye meclisinde lobi yaptı."
+      },
+      {
+        "k": "sense",
+        "l": "oyun: çevrimiçi bekleme odası",
+        "en": "Online gamers waited in the digital lobby until all eight players were ready.",
+        "tr": "Çevrimiçi oyuncular sekiz oyuncu da hazır olana kadar dijital bekleme lobisinde bekledi."
+      }
+    ]
+  },
+  "B2-1244": {
+    "ex": "Scammers often manipulate victims by creating a false sense of panic.",
+    "ext": "Dolandırıcılar kurbanları genellikle sahte bir panik duygusu yaratarak manipüle eder.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the analysts manipulate the chart scale to exaggerate sales growth?",
+        "tr": "Analistler satış artışını abartmak için grafik ölçeğiyle oynadı mı?"
+      },
+      {
+        "k": "sense",
+        "l": "nötr / teknik: aleti ustaca yönlendirmek",
+        "en": "Surgeons manipulate tiny robotic instruments through a high-definition console.",
+        "tr": "Cerrahlar minik robotik aletleri yüksek çözünürlüklü bir konsol aracılığıyla ustaca yönlendirir."
+      },
+      {
+        "k": "sense",
+        "l": "veri işleme: verileri düzenlemek / işlemek",
+        "en": "Spreadsheet shortcuts let you manipulate thousands of rows in seconds.",
+        "tr": "Tablo kısayolları binlerce satırı saniyeler içinde işlemeni sağlar."
+      }
+    ]
+  },
+  "B2-1246": {
+    "ex": "Check the camera manual before formatting the memory card.",
+    "ext": "Hafıza kartını biçimlendirmeden önce kameranın kullanma kılavuzuna bak.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can you drive a manual transmission, or do you only drive automatics?",
+        "tr": "Manuel vitesli araba kullanabiliyor musun, yoksa sadece otomatik mi sürüyorsun?"
+      },
+      {
+        "k": "sense",
+        "l": "sıfat: el/beden emeğiyle yapılan (manual labor)",
+        "en": "Heavy manual labor on construction sites requires strict ergonomic gear.",
+        "tr": "Şantiyelerdeki ağır beden işçiliği sıkı ergonomik ekipman gerektirir."
+      },
+      {
+        "k": "sense",
+        "l": "sıfat: elle ayarlanan (manual focus)",
+        "en": "Switch the lens to manual focus when shooting stars at night.",
+        "tr": "Gece yıldızları çekerken lensi elle odaklama moduna al."
+      }
+    ]
+  },
+  "B2-1247": {
+    "ex": "The plant manufactures precision wind turbine blades for European buyers.",
+    "ext": "Fabrika Avrupalı alıcılar için hassas rüzgâr türbini kanatları üretiyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Has the country shifted away from heavy manufacture toward software services?",
+        "tr": "Ülke ağır imalattan yazılım hizmetlerine doğru mu kaydı?"
+      },
+      {
+        "k": "sense",
+        "l": "mecazi: bahane / kriz uydurmak",
+        "en": "Tabloid editors were accused of manufacturing a feud between the two actors.",
+        "tr": "Magazin editörleri iki oyuncu arasında yapay bir kavga uydurmakla suçlandı."
+      },
+      {
+        "k": "sense",
+        "l": "isim: üretim / imalat (date of manufacture)",
+        "en": "Check the date of manufacture stamped onto the sidewall of each car tire.",
+        "tr": "Her araba lastiğinin yanağına basılı üretim tarihini kontrol et."
+      }
+    ]
+  },
+  "B2-1258": {
+    "ex": "A master watchmaker rebuilt the antique mechanism by hand.",
+    "ext": "Usta bir saatçi antika mekanizmayı elle yeniden kurdu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How long did it take you to master touch typing without looking down?",
+        "tr": "Aşağı bakmadan on parmak yazmada ustalaşman ne kadar sürdü?"
+      },
+      {
+        "k": "sense",
+        "l": "eğitim: yüksek lisans derecesi (master's degree)",
+        "en": "She earned a master's degree in biomedical engineering last June.",
+        "tr": "Geçen haziran ayında biyomedikal mühendisliği alanında yüksek lisans derecesi aldı."
+      },
+      {
+        "k": "sense",
+        "l": "anahtar / kayıt: ana (master key / master tape)",
+        "en": "The hotel manager keeps a master key that opens every suite in emergencies.",
+        "tr": "Otel müdürü acil durumlarda her süiti açan bir ana anahtar tutar."
+      },
+      {
+        "k": "sense",
+        "l": "müzik / prodüksiyon: orijinal ana kayıt",
+        "en": "Sound engineers archived the original studio master tapes in a cool vault.",
+        "tr": "Ses mühendisleri orijinal stüdyo ana kayıt bantlarını serin bir kasada arşivledi."
+      }
+    ]
+  },
+  "B2-1263": {
+    "ex": "She handled the harsh public criticism in a remarkably mature way.",
+    "ext": "Sert kamusal eleştiriyi olağanüstü olgun bir biçimde karşıladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How many years does this cheddar need to mature before it develops a sharp bite?",
+        "tr": "Bu çedar peynirinin keskin bir tat kazanması için kaç yıl olgunlaşması gerekiyor?"
+      },
+      {
+        "k": "sense",
+        "l": "finans / fiil: vadesi dolmak",
+        "en": "Government savings bonds pay out in full once they mature in ten years.",
+        "tr": "Devlet tasarruf tahvilleri on yıl sonra vadeleri dolduğunda tam ödeme yapar."
+      },
+      {
+        "k": "sense",
+        "l": "eğitim: yetişkin öğrenci (mature student)",
+        "en": "Universities offer evening seminars tailored to mature students returning to study.",
+        "tr": "Üniversiteler eğitime geri dönen yetişkin öğrencilere yönelik akşam seminerleri sunuyor."
+      }
+    ]
+  },
+  "B2-1275": {
+    "ex": "The judge showed mercy because it was the teenager's first minor offense.",
+    "ext": "Hâkim gencin ilk küçük suçu olduğu için merhamet gösterdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why should small farmers remain at the mercy of unpredictable broker prices?",
+        "tr": "Küçük çiftçiler neden öngörülemez aracı fiyatlarının insafına kalmalı?"
+      },
+      {
+        "k": "sense",
+        "l": "şans / teselli (a mercy that...)",
+        "en": "It was a real mercy that the power outage happened after the backup saved.",
+        "tr": "Elektrik kesintisinin yedekleme bittikten sonra olması büyük bir şanstı."
+      },
+      {
+        "k": "warn",
+        "l": "sabit kalıp: at the mercy OF someone/something",
+        "en": "Without battery storage, the remote station was left at the mercy of winter storms.",
+        "tr": "Pil depolaması olmadan uzak istasyon kış fırtınalarının insafına kalmıştı.",
+        "n": "SABİT KALIP: 'at the mercy of + isim' bir kişi ya da durumun insafına/kontrolüne kalmış olmak demektir."
+      }
+    ]
+  },
+  "B2-1276": {
+    "ex": "Two regional courier firms agreed to merge to compete with national carriers.",
+    "ext": "İki bölgesel kurye şirketi ulusal taşıyıcılarla rekabet etmek için birleşmeye anlaştı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you check your blind spot before merging onto the fast lane?",
+        "tr": "Hızlı şeride geçmeden önce kör noktanı kontrol ettin mi?"
+      },
+      {
+        "k": "sense",
+        "l": "yazılım: kod dallarını birleştirmek (Git merge)",
+        "en": "The software developer reviewed all unit tests before merging the feature branch.",
+        "tr": "Yazılım geliştirici özellik dalını ana kodla birleştirmeden önce tüm birim testlerini inceledi."
+      },
+      {
+        "k": "sense",
+        "l": "görsel / doğa: birbirine karışıp kaynaşmak",
+        "en": "At dusk, the gray mist merged seamlessly into the dark surface of the lake.",
+        "tr": "Alacakaranlıkta gri sis gölün koyu yüzeyiyle kusursuzca kaynaştı."
+      }
+    ]
+  },
+  "B2-1294": {
+    "ex": "Freshly ground peppercorns from a wooden mill taste far brighter than pre-ground spice.",
+    "ext": "Ahşap bir öğütücüden taze çekilmiş karabiber hazır çekilmiş baharattan çok daha canlı tat verir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Was this brick loft originally a nineteenth-century cotton mill?",
+        "tr": "Bu tuğla çatı katı daire aslında on dokuzuncu yüzyıldan kalma bir pamuk fabrikası mıydı?"
+      },
+      {
+        "k": "sense",
+        "l": "deyim: dedikodu kazanı (rumor mill)",
+        "en": "The office rumor mill went into overdrive as soon as the CFO resigned.",
+        "tr": "Finans direktörü istifa eder etmez ofisteki dedikodu kazanı tam gaz çalışmaya başladı."
+      },
+      {
+        "k": "sense",
+        "l": "sıfat deyimi: sıradan, alelade (run-of-the-mill)",
+        "en": "This café is nothing run-of-the-mill; every pastry is baked from heirloom wheat.",
+        "tr": "Bu kafe hiç sıradan değil; her hamur işi atalık buğdaydan pişiriliyor."
+      },
+      {
+        "k": "sense",
+        "l": "fiil: amaçsızca etrafta gezinmek (mill around)",
+        "en": "Tourists milled around the ticket booth waiting for the gallery doors to open.",
+        "tr": "Turistler galeri kapılarının açılmasını beklerken gişenin etrafında gezindi."
+      }
+    ]
+  },
+  "B2-1299": {
+    "ex": "The transport minister announced funding for three new high-speed rail lines.",
+    "ext": "Ulaştırma bakanı üç yeni yüksek hızlı tren hattı için finansman açıkladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which minister conducted the wedding ceremony at the neighborhood chapel?",
+        "tr": "Mahalle kilisesindeki nikâh törenini hangi din görevlisi yönetti?"
+      },
+      {
+        "k": "sense",
+        "l": "fiil: bakım ve yardım sağlamak (minister to)",
+        "en": "Field medics ministered to injured hikers until the ambulance arrived.",
+        "tr": "Saha sağlık görevlileri ambulans gelene kadar yaralı yürüyüşçülere bakım sağladı."
+      },
+      {
+        "k": "warn",
+        "l": "anlam yelpazesi: bakan / din görevlisi / fiil (minister to)",
+        "en": "The health minister met hospital directors to review winter vaccine stocks.",
+        "tr": "Sağlık bakanı kış aşı stoklarını gözden geçirmek için hastane müdürleriyle görüştü.",
+        "n": "ANLAM AYRIMI: Siyasette kabine üyesi (bakan), Protestan kiliselerde din görevlisi, 'minister to' ise bakım ve yardım sunmak anlamında fiildir."
+      }
+    ]
+  },
+  "B2-1300": {
+    "ex": "Tear a handful of fresh mint leaves into the cold yogurt dip.",
+    "ext": "Soğuk yoğurt sosunun içine bir avuç taze nane yaprağı koparıp ekle.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Would you like a peppermint mint before we head into the client meeting?",
+        "tr": "Müşteri toplantısına girmeden önce bir nane şekeri ister misin?"
+      },
+      {
+        "k": "sense",
+        "l": "kurum: darphane",
+        "en": "The national mint struck commemorative silver coins for the centenary.",
+        "tr": "Ulusal darphane yüzüncü yıl anısına gümüş hatıra paraları bastı."
+      },
+      {
+        "k": "sense",
+        "l": "kalıp: sıfır ayarında, kusursuz (in mint condition)",
+        "en": "Collectors paid top dollar because the vintage comic book was in mint condition.",
+        "tr": "Klasik çizgi roman kusursuz yeni durumda olduğu için koleksiyoncular yüksek fiyat ödedi."
+      },
+      {
+        "k": "sense",
+        "l": "deyim: servet kazanmak (make a mint)",
+        "en": "The startup made a mint after licensing its compression algorithm worldwide.",
+        "tr": "Girişim sıkıştırma algoritmasını dünya çapında lisansladıktan sonra servet kazandı."
+      }
+    ]
+  },
+  "B2-1311": {
+    "ex": "Every medical student sits a timed mock exam before taking the licensing test.",
+    "ext": "Her tıp öğrencisi yeterlilik sınavına girmeden önce süreli bir deneme sınavı olur.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the comedy sketch mock politicians without crossing into personal insults?",
+        "tr": "Komedi skeci kişisel hakarete kaçmadan siyasetçilerle alay etti mi?"
+      },
+      {
+        "k": "sense",
+        "l": "sıfat: şakacı / sahte (mock horror / surprise)",
+        "en": "He gasped in mock horror when he saw the size of the dessert menu.",
+        "tr": "Tatlı menüsünün büyüklüğünü görünce şakacı bir dehşetle nefesini tuttu."
+      },
+      {
+        "k": "sense",
+        "l": "iş / eğitim: deneme mülakatı (mock interview)",
+        "en": "Our career center runs mock interviews so graduates feel calm under pressure.",
+        "tr": "Kariyer merkezimiz mezunların baskı altında sakin kalabilmesi için deneme mülakatları düzenliyor."
+      }
+    ]
+  },
+  "B2-1314": {
+    "ex": "Despite winning two international awards, the architect remains genuinely modest.",
+    "ext": "İki uluslararası ödül kazanmasına rağmen mimar gerçekten mütevazı kalıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can we launch the prototype on a modest budget this spring?",
+        "tr": "Prototipi bu bahar ölçülü bir bütçeyle piyasaya sürebilir miyiz?"
+      },
+      {
+        "k": "sense",
+        "l": "miktar / artış: sınırlı, ölçülü",
+        "en": "The quarterly report showed a modest three percent rise in bookstore visits.",
+        "tr": "Üç aylık rapor kitabevi ziyaretlerinde yüzde üçlük mütevazı bir artış gösterdi."
+      },
+      {
+        "k": "sense",
+        "l": "ev / yaşam tarzı: sade, gösterişsiz",
+        "en": "They rent a modest two-bedroom flat twenty minutes outside the center.",
+        "tr": "Merkezden yirmi dakika dışarıda mütevazı bir iki odalı daire kiralıyorlar."
+      }
+    ]
+  },
+  "B2-1326": {
+    "ex": "Ancient myths often contrast immortal gods with ordinary mortal heroes.",
+    "ext": "Antik mitler genellikle ölümsüz tanrıları sıradan ölümlü kahramanlarla karşılaştırır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Was the hiker in mortal danger before the mountain team located him?",
+        "tr": "Dağ kurtarma ekibi onu bulmadan önce yürüyüşçü ölümcül tehlike altında mıydı?"
+      },
+      {
+        "k": "sense",
+        "l": "mecazi: ölümcül / yıkıcı darbe (mortal blow)",
+        "en": "The whistleblower's leaked documents dealt a mortal blow to the corrupt scheme.",
+        "tr": "İhbarcının sızdırdığı belgeler yolsuz düzene ölümcül bir darbe vurdu."
+      },
+      {
+        "k": "sense",
+        "l": "amansız, can düşmanı (mortal enemies)",
+        "en": "A bitter dispute turned the former business partners into mortal enemies.",
+        "tr": "Sert bir anlaşmazlık eski iş ortaklarını amansız düşmanlara dönüştürdü."
+      }
+    ]
+  },
+  "B2-1341": {
+    "ex": "Speak clearly into the microphone and try not to mumble your closing line.",
+    "ext": "Mikrofona net konuş ve kapanış cümleni ağzında gevelememeye çalış.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you catch the quiet mumble from the back row during attendance?",
+        "tr": "Yoklama sırasında arka sıradan gelen kısık mırıltıyı duydun mu?"
+      },
+      {
+        "k": "sense",
+        "l": "fiil: alçak ve anlaşılmaz sesle mırıldanmak",
+        "en": "Half asleep, he mumbled a quick apology and went straight back to bed.",
+        "tr": "Yarı uykulu halde acele bir özür mırıldanıp doğruca yatağa döndü."
+      },
+      {
+        "k": "warn",
+        "l": "fark: mumble (ağzında gevelemek) vs mutter (homurdanmak)",
+        "en": "Because he tended to mumble during rehearsals, the coach ran breathing drills.",
+        "tr": "Provalarda ağzında geveleme eğilimi olduğu için koç nefes egzersizleri yaptırdı.",
+        "n": "ANLAM FARKI: 'mumble' net duyulmayacak biçimde ağzında gevelemektir; 'mutter' ise çoğunlukla sinir/hoşnutsuzlukla alçak sesle homurdanmayı anlatır."
+      }
+    ]
+  },
+  "B2-1347": {
+    "ex": "Several commuters muttered under their breath when the train halted between stations.",
+    "ext": "Tren istasyonlar arasında durunca birkaç yolcu kendi kendine homurdandı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What was that frustrated mutter when you saw the updated flight gate?",
+        "tr": "Güncellenen uçuş kapısını görünce çıkardığın o sinirli homurtu neydi?"
+      },
+      {
+        "k": "sense",
+        "l": "fiil: söylenmek, kısık sesle mırıldanmak",
+        "en": "He muttered something about bad Wi-Fi and switched his laptop to a hotspot.",
+        "tr": "Kötü kablosuz internet hakkında bir şeyler mırıldanıp bilgisayarını telefon paylaşımına bağladı."
+      }
+    ]
+  },
+  "B2-1354": {
+    "ex": "A nationwide postal strike delayed passport deliveries for nearly ten days.",
+    "ext": "Ülke çapındaki posta grevi pasaport teslimatlarını neredeyse on gün geciktirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Will the new electric charging network expand nationwide before winter?",
+        "tr": "Yeni elektrikli şarj ağı kıştan önce ülke genelinde yaygınlaşacak mı?"
+      },
+      {
+        "k": "sense",
+        "l": "zarf: ülke genelinde, tüm ülkede",
+        "en": "The documentary aired nationwide at prime time and sparked lively school debates.",
+        "tr": "Belgesel ülke genelinde ana yayın kuşağında gösterildi ve okullarda canlı tartışmalar başlattı."
+      },
+      {
+        "k": "warn",
+        "l": "hem sıfat hem zarf (sonuna '-ly' almaz)",
+        "en": "Free flu clinics are now open nationwide for residents over sixty.",
+        "tr": "Ücretsiz grip klinikleri artık altmış yaş üstü sakinler için ülke genelinde açık.",
+        "n": "ZARF KURALI: 'nationwide' ve 'worldwide' hem sıfat hem zarf olarak kullanılır; asla '-ly' eki almazlar ('nationwidely' yanlıştır)."
+      }
+    ]
+  },
+  "B2-1358": {
+    "ex": "Early sailors navigated by tracking stars and measuring ocean currents.",
+    "ext": "Eski denizciler yıldızları takip ederek ve okyanus akıntılarını ölçerek yön bulurdu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is the new tax portal easy for older residents to navigate on a phone?",
+        "tr": "Yeni vergi portalında yaşlı sakinlerin telefonla gezinmesi kolay mı?"
+      },
+      {
+        "k": "sense",
+        "l": "mecazi: zorlu süreci / yasaları aşmak",
+        "en": "Experienced mentors helped the startup navigate complex European privacy laws.",
+        "tr": "Deneyimli mentorlar girişimin karmaşık Avrupa gizlilik yasalarını aşmasına yardımcı oldu."
+      },
+      {
+        "k": "sense",
+        "l": "şehirde / yolda yönünü bulmak",
+        "en": "She navigated the narrow medieval alleyways without glancing once at the map.",
+        "tr": "Haritaya bir kez bile bakmadan dar ortaçağ ara sokaklarında yolunu buldu."
+      }
+    ]
+  },
+  "B2-1360": {
+    "ex": "Her uncle served as a radar technician in the navy for twelve years.",
+    "ext": "Amcası on iki yıl boyunca donanmada radar teknisyeni olarak görev yaptı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does this wool blazer look better in dark charcoal or classic navy?",
+        "tr": "Bu yün ceket koyu antrasitte mi yoksa klasik lacivertte mi daha iyi duruyor?"
+      },
+      {
+        "k": "sense",
+        "l": "renk: lacivert (navy blue)",
+        "en": "She paired a crisp white shirt with tailored navy trousers for the interview.",
+        "tr": "Mülakat için bembeyaz bir gömleği dikimli lacivert pantolonla kombinledi."
+      }
+    ]
+  },
+  "B2-1361": {
+    "ex": "He keeps his workshop remarkably neat, with every screwdriver sorted by size.",
+    "ext": "Her tornavidayı boyutuna göre dizerek atölyesini olağanüstü düzenli tutuyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Would you like your espresso over ice or neat in a warm cup?",
+        "tr": "Espressonu buzlu mu yoksa sıcak fincanda sek mi istersin?"
+      },
+      {
+        "k": "sense",
+        "l": "günlük konuşma: zekice, şık, pratik",
+        "en": "That keyboard shortcut is a really neat trick for renaming fifty files at once.",
+        "tr": "O klavye kısayolu elli dosyayı tek seferde yeniden adlandırmak için çok şık ve pratik bir numara."
+      },
+      {
+        "k": "sense",
+        "l": "özenli, okunaklı (el yazısı)",
+        "en": "Her neat handwriting made the lab notebook effortless for the whole team to read.",
+        "tr": "Özenli el yazısı laboratuvar defterini tüm ekibin zahmetsizce okumasını sağladı."
+      },
+      {
+        "k": "sense",
+        "l": "içecek: sek, su ve buz katılmadan",
+        "en": "The bartender poured the single malt neat without ice or water.",
+        "tr": "Barmen tek malt içkiyi buz ya da su koymadan sek olarak doldurdu."
+      }
+    ]
+  },
+  "B2-1370": {
+    "ex": "A pinched nerve in his lower back kept him off the tennis court for a month.",
+    "ext": "Belindeki sinir sıkışması onu bir ay boyunca tenis kortundan uzak tuttu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Where did he get the nerve to cut straight to the front of the queue?",
+        "tr": "Kuyruğun en önüne geçme cüretini nereden buldu?"
+      },
+      {
+        "k": "sense",
+        "l": "soğukkanlılık / cesaret (keep one's nerve)",
+        "en": "The soloist kept her nerve and finished the concerto flawlessly after a string snapped.",
+        "tr": "Solist soğukkanlılığını korudu ve tel koptuktan sonra bile konçertoyu kusursuz bitirdi."
+      },
+      {
+        "k": "sense",
+        "l": "deyim: sinirini bozmak (get on someone's nerves)",
+        "en": "Constant notifications during dinner really get on my nerves.",
+        "tr": "Akşam yemeği sırasında sürekli gelen bildirimler gerçekten sinirlerimi bozuyor."
+      },
+      {
+        "k": "warn",
+        "l": "tekil 'nerve' (sinir/cüret) vs çoğul 'nerves' (heyecan/gerginlik)",
+        "en": "It takes steady nerve to land a glider cleanly in gusty mountain winds.",
+        "tr": "Hamleli dağ rüzgârlarında planörü temiz indirmek sağlam soğukkanlılık ister.",
+        "n": "TEKİL / ÇOĞUL FARKI: Tekil 'nerve' anatomik sinir veya cüret/cesaret ('have the nerve to'); çoğul 'nerves' ise gerginlik, stres ve heyecan anlamındadır."
+      }
+    ]
+  },
+  "B2-1371": {
+    "ex": "Pre-exam nerves made her hands tremble while she wrote her name on the sheet.",
+    "ext": "Sınav öncesi heyecan ve gerginlik kâğıda adını yazarken ellerinin titremesine yol açtı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How do stage actors calm their nerves right before the curtain rises?",
+        "tr": "Tiyatro oyuncuları perde açılmadan hemen önce heyecanlarını nasıl yatıştırır?"
+      },
+      {
+        "k": "sense",
+        "l": "deyim: çelik gibi sinirler (nerves of steel)",
+        "en": "Landing a glider in crosswinds requires steady hands and nerves of steel.",
+        "tr": "Yan rüzgârda planör indirmek sakin eller ve çelik gibi sinirler gerektirir."
+      },
+      {
+        "k": "sense",
+        "l": "sinirleri yıpranmak (fray one's nerves)",
+        "en": "All the car horns outside were starting to fray everyone's nerves.",
+        "tr": "Dışarıdaki tüm araba kornaları herkesin sinirlerini yıpratmaya başlamıştı."
+      }
+    ]
+  },
+  "B2-1396": {
+    "ex": "Both parents share drop-off duties at the neighborhood day nursery.",
+    "ext": "İki ebeveyn de mahalle kreşine bırakma görevini paylaşıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does the garden nursery carry drought-tolerant lavender seedlings this week?",
+        "tr": "Fidanlıkta bu hafta kuraklığa dayanıklı lavanta fideleri var mı?"
+      },
+      {
+        "k": "sense",
+        "l": "ev: bebek odası",
+        "en": "They painted the spare bedroom soft sage green to set up a baby nursery.",
+        "tr": "Bebek odası hazırlamak için yedek yatak odasını yumuşak adaçayı yeşiline boyadılar."
+      },
+      {
+        "k": "sense",
+        "l": "çocuk tekerlemesi (nursery rhyme)",
+        "en": "Grandma still remembers every verse of her favorite childhood nursery rhyme.",
+        "tr": "Büyükanne en sevdiği çocukluk tekerlemesinin her dizesini hâlâ hatırlıyor."
+      }
+    ]
+  },
+  "B2-1397": {
+    "ex": "Please mention any nut allergy before ordering pastries at the counter.",
+    "ext": "Tezgâhtan hamur işi sipariş etmeden önce herhangi bir kuruyemiş alerjiniz varsa belirtin.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you tighten the hex nut firmly before mounting the bike wheel?",
+        "tr": "Bisiklet tekerleğini takmadan önce altıgen somunu sıkıca sıktın mı?"
+      },
+      {
+        "k": "sense",
+        "l": "günlük konuşma: bir şeyin tutkunu / delisi",
+        "en": "My brother is a total jazz nut who owns over four hundred vinyl records.",
+        "tr": "Kardeşim dört yüzden fazla plağı olan tam bir caz tutkunu."
+      },
+      {
+        "k": "sense",
+        "l": "deyim: zor lokma / çözülmesi güç sorun (a tough nut to crack)",
+        "en": "That legacy database bug turned out to be a tough nut to crack.",
+        "tr": "O eski veritabanı hatasının çözülmesi zor bir sorun olduğu ortaya çıktı."
+      }
+    ]
+  },
+  "B2-1399": {
+    "ex": "Every witness took an oath to tell the complete truth before testifying.",
+    "ext": "Her tanık ifade vermeden önce tüm gerçeği söyleyeceğine dair yemin etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do medical graduates still recite a modern version of the Hippocratic oath?",
+        "tr": "Tıp mezunları hâlâ Hipokrat yemininin modern bir biçimini okuyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "resmi: görev yemini (oath of office)",
+        "en": "The newly elected judges swore an oath of office in a televised ceremony.",
+        "tr": "Yeni seçilen hâkimler televizyonda yayınlanan törende görev yemini etti."
+      },
+      {
+        "k": "sense",
+        "l": "edebi / eski: öfkeyle edilen küfür",
+        "en": "He muttered an angry oath after dropping the wrench onto his toe.",
+        "tr": "İngiliz anahtarını ayak parmağına düşürünce öfkeyle bir küfür mırıldandı."
+      },
+      {
+        "k": "warn",
+        "l": "fiil eşleşmesi: take / swear an oath, under oath",
+        "en": "The former accountant testified under oath for nearly four hours.",
+        "tr": "Eski muhasebeci neredeyse dört saat boyunca yeminli ifade verdi.",
+        "n": "EŞLEŞME KURALI: Yemin etmek için 'make an oath' değil 'take an oath' veya 'swear an oath'; yemin altında ifade vermek için 'under oath' kullanılır."
+      }
+    ]
+  }
+}

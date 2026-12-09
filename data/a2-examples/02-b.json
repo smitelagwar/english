@@ -1,0 +1,568 @@
+{
+  "A2-0091": {
+    "ex": "You can hear birds singing in the background of this audio clip.",
+    "ext": "Bu ses kaydının arka planında öten kuşları duyabilirsin.",
+    "exs": [
+      { "k": "q", "en": "Can you see the snow mountains in the background of the photo?", "tr": "Fotoğrafın arka planındaki karlı dağları görebiliyor musun?" },
+      { "k": "sense", "l": "eğitim / iş geçmişi", "en": "She has a strong background in computer engineering.", "tr": "Bilgisayar mühendisliğinde güçlü bir geçmişe sahip." },
+      { "k": "sense", "l": "aile / kültür geçmişi", "en": "Our English class has students from many different backgrounds.", "tr": "İngilizce sınıfımızda birçok farklı geçmişten öğrenci var." }
+    ]
+  },
+  "A2-0092": {
+    "ex": "Our team played badly in the first half, but won the match in the end.",
+    "ext": "Takımımız ilk yarıda kötü oynadı ama sonunda maçı kazandı.",
+    "exs": [
+      { "k": "q", "en": "Did you sleep badly last night because of the heat?", "tr": "Sıcak yüzünden dün gece kötü mü uyudun?" },
+      { "k": "sense", "l": "çok / ciddi şekilde (want/need badly)", "en": "My old shoes are broken — I badly need a new pair.", "tr": "Eski ayakkabılarım yırtıldı — acilen yeni bir çifte ihtiyacım var." },
+      { "k": "warn", "en": "I feel bad about missing your birthday, and he sang badly.", "tr": "Doğum gününü kaçırdığım için kendimi kötü hissediyorum (bad), o ise kötü şarkı söyledi (badly).", "n": "Eylemi nitelerken 'badly' zarfı kullanılır ('played badly'); 'feel / look / smell / taste' fiilleriyle ise 'bad' sıfatı gelir." }
+    ]
+  },
+  "A2-0093": {
+    "ex": "We played badminton in the park until the sun went down.",
+    "ext": "Güneş batana kadar parkta badminton oynadık.",
+    "exs": [
+      { "k": "q", "en": "Do you prefer playing tennis or badminton?", "tr": "Tenis mi yoksa badminton mu oynamayı tercih edersin?" },
+      { "k": "ex", "l": "spor", "en": "You only need two rackets and a light ball for badminton.", "tr": "Badminton için sadece iki raket ve hafif bir top yeterlidir." }
+    ]
+  },
+  "A2-0094": {
+    "ex": "My grandmother bakes fresh bread every Sunday morning.",
+    "ext": "Anneannem her pazar sabahı taze ekmek pişirir.",
+    "exs": [
+      { "k": "q", "en": "How long should I bake the chocolate cake in the oven?", "tr": "Çikolatalı keki fırında ne kadar süre pişirmeliyim?" },
+      { "k": "warn", "en": "We baked cookies together for the school party.", "tr": "Okul partisi için birlikte kurabiye pişirdik.", "n": "Fırında ekmek/kek/börek pişirmek için 'bake', genel yemek pişirmek için 'cook', yağda kızartmak için 'fry' kullanılır." }
+    ]
+  },
+  "A2-0095": {
+    "ex": "We love drinking morning tea out on the sunny balcony.",
+    "ext": "Güneşli balkonda sabah çayı içmeyi çok seviyoruz.",
+    "exs": [
+      { "k": "q", "en": "Does your apartment have a balcony with a sea view?", "tr": "Dairenin deniz manzaralı bir balkonu var mı?" },
+      { "k": "ex", "l": "ev", "en": "My mother grows small red tomatoes in pots on our balcony.", "tr": "Annem balkonumuzdaki saksılarda küçük kırmızı domatesler yetiştiriyor." }
+    ]
+  },
+  "A2-0096": {
+    "ex": "We hung colorful balloons around the room for her birthday.",
+    "ext": "Doğum günü için odanın etrafına renkli balonlar astık.",
+    "exs": [
+      { "k": "q", "en": "Have you ever seen the hot air balloons in Cappadocia?", "tr": "Kapadokya'daki sıcak hava balonlarını hiç gördün mü?" },
+      { "k": "ex", "l": "çocuk", "en": "The little boy held his red balloon tightly in the wind.", "tr": "Küçük çocuk rüzgârda kırmızı balonunu sıkıca tuttu." }
+    ]
+  },
+  "A2-0097": {
+    "ex": "Online banking makes it easy to pay bills from your phone.",
+    "ext": "Çevrim içi bankacılık faturaları telefonundan ödemeyi kolaylaştırıyor.",
+    "exs": [
+      { "k": "q", "en": "Do you use mobile banking to send money to friends?", "tr": "Arkadaşlarına para göndermek için mobil bankacılık kullanıyor musun?" },
+      { "k": "ex", "l": "kariyer", "en": "My uncle worked in banking for more than twenty years.", "tr": "Amcam yirmi yıldan fazla bankacılık sektöründe çalıştı." }
+    ]
+  },
+  "A2-0098": {
+    "ex": "Let's have a barbecue in the garden if the weather is warm on Sunday.",
+    "ext": "Pazar günü hava sıcak olursa bahçede mangal yapalım.",
+    "exs": [
+      { "k": "q", "en": "What should I bring to your family barbecue?", "tr": "Aile mangalınıza ne getirmeliyim?" },
+      { "k": "ex", "l": "yaz", "en": "We cooked chicken and green peppers on the barbecue.", "tr": "Mangalda tavuk ve yeşil biber pişirdik." }
+    ]
+  },
+  "A2-0099": {
+    "ex": "I need to visit the barber before my sister's wedding.",
+    "ext": "Kız kardeşimin düğününden önce berbere gitmem gerekiyor.",
+    "exs": [
+      { "k": "q", "en": "How often do you go to the barber for a haircut?", "tr": "Saç kestirmek için ne sıklıkla berbere gidersin?" },
+      { "k": "ex", "l": "mahalle", "en": "The friendly barber on our corner always offers customers hot tea.", "tr": "Köşemizdeki samimi berber müşterilere her zaman sıcak çay ikram eder." }
+    ]
+  },
+  "A2-0100": {
+    "ex": "I bought this warm winter coat for half price — what a bargain!",
+    "ext": "Bu sıcak tutan kışlık kabanı yarı fiyatına aldım — ne kelepir ama!",
+    "exs": [
+      { "k": "q", "en": "Did you find any good bargains at the weekend market?", "tr": "Hafta sonu pazarında uygun fiyatlı güzel bir şeyler buldun mu?" },
+      { "k": "ex", "l": "alışveriş", "en": "At ten euros a night, that clean hostel was a real bargain.", "tr": "Geceliği on avroya o temiz pansiyon gerçekten çok uygundu." }
+    ]
+  },
+  "A2-0101": {
+    "ex": "We set up our small tent at the base of the mountain.",
+    "ext": "Küçük çadırımızı dağın eteğine kurduk.",
+    "exs": [
+      { "k": "q", "en": "Is the metal base of this lamp heavy enough?", "tr": "Bu lambanın metal tabanı yeterince ağır mı?" },
+      { "k": "sense", "l": "temel / dayanak", "en": "Good vocabulary is the base of strong English speaking.", "tr": "İyi kelime bilgisi güçlü İngilizce konuşmanın temelidir." },
+      { "k": "sense", "l": "merkez / üs", "en": "We used Izmir as our base to visit nearby beaches.", "tr": "Yakındaki plajları gezmek için İzmir'i merkez olarak kullandık." }
+    ]
+  },
+  "A2-0102": {
+    "ex": "Before traveling to Italy, I learned some basic Italian phrases.",
+    "ext": "İtalya'ya gitmeden önce bazı temel İtalyanca ifadeler öğrendim.",
+    "exs": [
+      { "k": "q", "en": "Does this phone come with a basic charger in the box?", "tr": "Bu telefonun kutusundan temel bir şarj aleti çıkıyor mu?" },
+      { "k": "ex", "l": "ihtiyaç", "en": "Clean water and healthy food are basic human needs.", "tr": "Temiz su ve sağlıklı gıda temel insan ihtiyaçlarıdır." }
+    ]
+  },
+  "A2-0103": {
+    "ex": "The two phones look different, but they are basically the same inside.",
+    "ext": "İki telefon farklı görünüyor ama içleri temelde aynı.",
+    "exs": [
+      { "k": "q", "en": "So, are you basically saying we should start over?", "tr": "Yani temelde baştan başlamamız gerektiğini mi söylüyorsun?" },
+      { "k": "ex", "l": "özet", "en": "Basically, you just tap the card to see the meaning.", "tr": "Esasen anlamı görmek için karta dokunman yeterli." }
+    ]
+  },
+  "A2-0104": {
+    "ex": "Put the apples and bread into the shopping basket.",
+    "ext": "Elmaları ve ekmeği alışveriş sepetine koy.",
+    "exs": [
+      { "k": "q", "en": "Where did you put the empty laundry basket?", "tr": "Boş çamaşır sepetini nereye koydun?" },
+      { "k": "ex", "l": "piknik", "en": "We packed cheese, fruit, and sandwiches in our picnic basket.", "tr": "Piknik sepetimize peynir, meyve ve sandviçler koyduk." }
+    ]
+  },
+  "A2-0105": {
+    "ex": "My mother just took a fresh batch of warm cookies out of the oven.",
+    "ext": "Annem fırından yeni bir tepsi sıcak kurabiye çıkardı.",
+    "exs": [
+      { "k": "q", "en": "When will the next batch of new books arrive at the shop?", "tr": "Yeni kitapların bir sonraki partisi dükkâna ne zaman gelecek?" },
+      { "k": "ex", "l": "çalışma", "en": "I like learning English words in a small batch of twenty a day.", "tr": "İngilizce kelimeleri günde yirmilik küçük gruplar hâlinde öğrenmeyi seviyorum." }
+    ]
+  },
+  "A2-0106": {
+    "ex": "My phone battery is almost dead — can I borrow your charger?",
+    "ext": "Telefonumun bataryası bitmek üzere — şarj aletini ödünç alabilir miyim?",
+    "exs": [
+      { "k": "q", "en": "Does this wall clock take one battery or two?", "tr": "Bu duvar saati tek pil mi yoksa iki pil mi alıyor?" },
+      { "k": "warn", "en": "Always recycle old batteries instead of throwing them in the trash.", "tr": "Eski pilleri çöpe atmak yerine her zaman geri dönüştür.", "n": "'battery' çoğulu: batteries." }
+    ]
+  },
+  "A2-0107": {
+    "ex": "Small white fishing boats floated calmly in the quiet bay.",
+    "ext": "Küçük beyaz balıkçı tekneleri sakin koyda huzurla yüzüyordu.",
+    "exs": [
+      { "k": "q", "en": "Can we swim in the clear blue water of this bay?", "tr": "Bu koyun berrak mavi suyunda yüzebilir miyiz?" },
+      { "k": "ex", "l": "gezi", "en": "The road goes all the way around the bay.", "tr": "Yol körfezin etrafından dolanarak gidiyor." }
+    ]
+  },
+  "A2-0108": {
+    "ex": "Everyone was amazed by the natural beauty of the Black Sea mountains.",
+    "ext": "Karadeniz dağlarının doğal güzelliği herkesi hayran bıraktı.",
+    "exs": [
+      { "k": "q", "en": "What is the most famous place of natural beauty in your country?", "tr": "Ülkendeki en ünlü doğal güzellik yeri neresi?" },
+      { "k": "ex", "l": "günlük", "en": "The real beauty of this app is how simple and fast it is.", "tr": "Bu uygulamanın asıl güzelliği ne kadar sade ve hızlı olması." }
+    ]
+  },
+  "A2-0109": {
+    "ex": "I have been to London twice, and I loved it both times.",
+    "ext": "Londra'da iki kez bulundum ve ikisinde de çok sevdim.",
+    "exs": [
+      { "k": "q", "en": "Have you ever been to Cappadocia in winter?", "tr": "Kışın hiç Kapadokya'da bulundun mu?" },
+      { "k": "sense", "l": "süreç anlatımı (have been + süre)", "en": "She has been a nurse at this hospital for five years.", "tr": "Beş yıldır bu hastanede hemşirelik yapıyor." },
+      { "k": "sense", "l": "nerelerdeydin? (where have you been?)", "en": "Where have you been? We waited for you for twenty minutes!", "tr": "Nerelerdeydin? Seni yirmi dakika bekledik!" },
+      { "k": "warn", "en": "Ali has been to Paris, so he is home now; Zeynep has gone to Paris, so she is still there.", "tr": "Ali Paris'e gidip döndü (has been); Zeynep Paris'e gitti, hâlâ orada (has gone).", "n": "ÇOK ÖNEMLİ A2 FARKI: 'has been to' = gidip döndü; 'has gone to' = gitti ve hâlâ orada!" }
+    ]
+  },
+  "A2-0110": {
+    "ex": "He ordered a cold glass of beer and some fries at the pub.",
+    "ext": "Barda soğuk bir bardak bira ve biraz patates kızartması sipariş etti.",
+    "exs": [
+      { "k": "q", "en": "Does this restaurant serve local beer or only soft drinks?", "tr": "Bu restoran yerel bira mı yoksa sadece alkolsüz içecekler mi sunuyor?" },
+      { "k": "ex", "l": "sipariş", "en": "Two coffees and one apple juice, please — no beer for us.", "tr": "İki kahve ve bir elma suyu lütfen — bize bira olmasın." }
+    ]
+  },
+  "A2-0111": {
+    "ex": "The little boy begged his mother to buy him a puppy.",
+    "ext": "Küçük çocuk annesine kendisine bir köpek yavrusu alması için yalvardı.",
+    "exs": [
+      { "k": "q", "en": "Did your dog beg for food while you were eating dinner?", "tr": "Sen akşam yemeği yerken köpeğin yemek için yalvardı mı?" },
+      { "k": "warn", "en": "I beg your pardon — could you repeat that, please?", "tr": "Affedersiniz — bunu tekrar edebilir misiniz lütfen?", "n": "'beg' geçmiş zamanda 'g' çiftlenir: begged, begging. 'I beg your pardon?' kibar 'Efendim / Affedersiniz?' kalıbıdır." }
+    ]
+  },
+  "A2-0112": {
+    "ex": "This English course is designed for a complete beginner.",
+    "ext": "Bu İngilizce kursu tamamen yeni başlayan bir kişi için tasarlandı.",
+    "exs": [
+      { "k": "q", "en": "Is this guitar book easy enough for a beginner?", "tr": "Bu gitar kitabı yeni başlayan biri için yeterince kolay mı?" },
+      { "k": "ex", "l": "spor", "en": "Don't worry about falling — every swimmer starts as a beginner.", "tr": "Düşmekten endişelenme — her yüzücü yeni başlayan olarak başlar." }
+    ]
+  },
+  "A2-0113": {
+    "ex": "The movie started slowly at the beginning, then got really exciting.",
+    "ext": "Film başlangıçta yavaş başladı, sonra gerçekten heyecanlı oldu.",
+    "exs": [
+      { "k": "q", "en": "Did you read the book from the beginning to the end?", "tr": "Kitabı başından sonuna kadar okudun mu?" },
+      { "k": "ex", "l": "zaman", "en": "Our school year starts at the beginning of September.", "tr": "Okul yılımız eylül ayının başında başlıyor." },
+      { "k": "warn", "en": "At the beginning of the class we review old words; in the beginning I was shy.", "tr": "Dersin başında eski kelimeleri tekrarlarız (at the beginning of); başlarda utangaçtım (in the beginning).", "n": "'at the beginning of + isim' (bir şeyin başı); 'in the beginning' (başlarda/eskiden)." }
+    ]
+  },
+  "A2-0114": {
+    "ex": "The teacher praised the students for their polite behavior.",
+    "ext": "Öğretmen öğrencileri nazik davranışlarından dolayı övdü.",
+    "exs": [
+      { "k": "q", "en": "Why did your dog's behavior change after you moved house?", "tr": "Evinizi taşıdıktan sonra köpeğinin davranışı neden değişti?" },
+      { "k": "warn", "en": "Good behavior in class helps everyone learn better.", "tr": "Sınıfta iyi davranış herkesin daha iyi öğrenmesine yardım eder.", "n": "ABD'de 'behavior', İngiltere'de 'behaviour' yazılır. Genellikle sayılamayan isimdir ('a behavior' yerine 'good behavior')." }
+    ]
+  },
+  "A2-0115": {
+    "ex": "The happy cat rolled onto its back so I could rub its soft belly.",
+    "ext": "Mutlu kedi yumuşak karnını sevebileyim diye sırtüstü yuvarlandı.",
+    "exs": [
+      { "k": "q", "en": "Does your belly hurt after eating so much ice cream?", "tr": "Bu kadar çok dondurma yedikten sonra karnın ağrıyor mu?" },
+      { "k": "ex", "l": "günlük", "en": "I ate a big lunch, and now my belly is completely full.", "tr": "Büyük bir öğle yemeği yedim ve şimdi karnım tamamen tok." }
+    ]
+  },
+  "A2-0116": {
+    "ex": "Excuse me, does this blue umbrella belong to you?",
+    "ext": "Affedersiniz, bu mavi şemsiye size mi ait?",
+    "exs": [
+      { "k": "q", "en": "Who does that silver bicycle outside belong to?", "tr": "Dışarıdaki o gümüş bisiklet kime ait?" },
+      { "k": "sense", "l": "bir kulübe / gruba üye olmak", "en": "She belongs to the university hiking club.", "tr": "Üniversitenin doğa yürüyüşü kulübüne üye." },
+      { "k": "warn", "en": "These books belong on the top shelf, not on the floor.", "tr": "Bu kitaplar yere değil üst rafa ait.", "n": "KRİTİK KURAL: 'belong' daima 'to' ile kullanılır ('belong to me') ve '-ing' almaz ('is belonging' yanlıştır!)." }
+    ]
+  },
+  "A2-0117": {
+    "ex": "Always fasten your seat belt before the car starts moving.",
+    "ext": "Araba hareket etmeden önce her zaman emniyet kemerini tak.",
+    "exs": [
+      { "k": "q", "en": "Does this brown leather belt match my shoes?", "tr": "Bu kahverengi deri kemer ayakkabılarımla uyuyor mu?" },
+      { "k": "ex", "l": "giyim", "en": "These jeans are a little big, so I wear a belt.", "tr": "Bu kot pantolon biraz büyük, bu yüzden kemer takıyorum." }
+    ]
+  },
+  "A2-0118": {
+    "ex": "Let's sit on that wooden bench under the shade of the tree.",
+    "ext": "Hadi ağacın gölgesindeki şu tahta banka oturalım.",
+    "exs": [
+      { "k": "q", "en": "Is anyone sitting on this park bench?", "tr": "Bu park bankında oturan biri var mı?" },
+      { "k": "ex", "l": "spor", "en": "Three tired football players sat on the team bench.", "tr": "Üç yorgun futbolcu yedek kulübesindeki sırada oturdu." }
+    ]
+  },
+  "A2-0119": {
+    "ex": "Bend your knees when you lift a heavy box from the floor.",
+    "ext": "Yerden ağır bir kutu kaldırırken dizlerini bük.",
+    "exs": [
+      { "k": "q", "en": "Can you bend down and pick up my dropped pen?", "tr": "Eğilip düşen kalemimi yerden alabilir misin?" },
+      { "k": "sense", "l": "kıvrılmak (yol / nehir)", "en": "Slow down — the mountain road bends sharply to the right.", "tr": "Yavaşla — dağ yolu sağa doğru keskin bir şekilde kıvrılıyor." },
+      { "k": "warn", "en": "He bent the thin wire into a small circle.", "tr": "İnce teli küçük bir daire şeklinde büktü.", "n": "'bend' düzensiz bir fiildir: bend → bent → bent ('bended' yanlıştır!)." }
+    ]
+  },
+  "A2-0120": {
+    "ex": "I don't want to buy that car — it is too expensive, and besides, it is too old.",
+    "ext": "O arabayı almak istemiyorum — çok pahalı, üstelik çok eski.",
+    "exs": [
+      { "k": "q", "en": "Besides English, what other languages would you like to learn?", "tr": "İngilizcenin yanı sıra başka hangi dilleri öğrenmek istersin?" },
+      { "k": "warn", "en": "Besides Ali, five friends came; he sat beside me.", "tr": "Ali'nin yanı sıra beş arkadaş geldi (besides); yanıma oturdu (beside).", "n": "SIK KARIŞTIRILIR: 'beside' (s yok) = yanında (yer); 'besides' (s var) = ayrıca, üstelik, yanı sıra!" }
+    ]
+  },
+  "A2-0121": {
+    "ex": "You can see the blue sea just beyond those green hills.",
+    "ext": "Şu yeşil tepelerin hemen ötesinde mavi denizi görebilirsin.",
+    "exs": [
+      { "k": "q", "en": "What lies beyond the old bridge at the end of the village?", "tr": "Köyün sonundaki eski köprünün ötesinde ne var?" },
+      { "k": "sense", "l": "aşan / ötesinde (soyut)", "en": "This hard math question is completely beyond me.", "tr": "Bu zor matematik sorusu beni tamamen aşıyor." }
+    ]
+  },
+  "A2-0122": {
+    "ex": "Excuse me, could we have the bill, please?",
+    "ext": "Affedersiniz, hesabı alabilir miyiz lütfen?",
+    "exs": [
+      { "k": "q", "en": "Did you pay the electricity bill this month?", "tr": "Bu ay elektrik faturasını ödedin mi?" },
+      { "k": "sense", "l": "kâğıt para (ABD)", "en": "Do you have change for a twenty-dollar bill?", "tr": "Yirmi dolarlık banknotu bozabilir misin?" },
+      { "k": "warn", "en": "In the UK people ask for 'the bill' at a restaurant, while in the US they often say 'the check'.", "tr": "İngiltere'de restoranda 'the bill', ABD'de ise sıkça 'the check' istenir.", "n": "'bill' hem restoran hesabı hem de elektrik/su/telefon faturası için kullanılır." }
+    ]
+  },
+  "A2-0123": {
+    "ex": "Wait a bit — I just need two minutes to put on my shoes.",
+    "ext": "Biraz bekle — ayakkabılarımı giymek için sadece iki dakikaya ihtiyacım var.",
+    "exs": [
+      { "k": "q", "en": "Are you feeling a bit tired after the long walk?", "tr": "Uzun yürüyüşten sonra kendini biraz yorgun hissediyor musun?" },
+      { "k": "sense", "l": "az miktarda (a bit of + isim)", "en": "Can you give me a bit of help with this heavy suitcase?", "tr": "Bu ağır bavul konusunda bana biraz yardım edebilir misin?" },
+      { "k": "warn", "en": "Today is a bit colder than yesterday.", "tr": "Bugün dünden biraz daha soğuk.", "n": "Sıfatlardan önce 'a bit' ('a bit tired', 'a bit colder'), isimlerden önce ise 'a bit of' ('a bit of water') kullanılır!" }
+    ]
+  },
+  "A2-0124": {
+    "ex": "May I have a small bite of your apple pie?",
+    "ext": "Elmalı turtandan küçük bir lokma alabilir miyim?",
+    "exs": [
+      { "k": "q", "en": "Is that red spot on your arm a mosquito bite?", "tr": "Kolundaki o kırmızı nokta sivrisinek ısırığı mı?" },
+      { "k": "sense", "l": "bir şeyler atıştırmak (a bite to eat)", "en": "Let's stop at a cafe and grab a quick bite to eat.", "tr": "Bir kafede durup hızlıca bir şeyler atıştıralım." }
+    ]
+  },
+  "A2-0125": {
+    "ex": "The teacher wrote ten new English verbs on the blackboard.",
+    "ext": "Öğretmen kara tahtaya on yeni İngilizce fiil yazdı.",
+    "exs": [
+      { "k": "q", "en": "Can you see the words on the blackboard from the back row?", "tr": "Arka sıradan kara tahtadaki kelimeleri görebiliyor musun?" },
+      { "k": "ex", "l": "sınıf", "en": "Please clean the blackboard before the next lesson starts.", "tr": "Bir sonraki ders başlamadan önce lütfen kara tahtayı sil." }
+    ]
+  },
+  "A2-0126": {
+    "ex": "Don't blame me for the traffic — I left the house on time!",
+    "ext": "Trafik için beni suçlama — evden zamanında çıktım!",
+    "exs": [
+      { "k": "q", "en": "Why do people often blame the weather when plans go wrong?", "tr": "Planlar ters gidince insanlar neden sık sık havayı suçlar?" },
+      { "k": "warn", "en": "He blamed his sister for breaking the blue cup.", "tr": "Mavi fincanı kırdığı için kız kardeşini suçladı.", "n": "Kalıp: 'blame someone FOR something' (birini bir şey için suçlamak)." }
+    ]
+  },
+  "A2-0127": {
+    "ex": "It is cold tonight — take an extra blanket for your bed.",
+    "ext": "Bu gece soğuk — yatağın için fazladan bir battaniye al.",
+    "exs": [
+      { "k": "q", "en": "Did you bring a large blanket to sit on at the picnic?", "tr": "Piknikte üstüne oturmak için büyük bir örtü getirdin mi?" },
+      { "k": "ex", "l": "ev", "en": "She sat on the sofa under a warm wool blanket.", "tr": "Sıcak bir yün battaniyenin altında kanepede oturdu." }
+    ]
+  },
+  "A2-0128": {
+    "ex": "My best friend has short blonde hair and bright green eyes.",
+    "ext": "En iyi arkadaşımın kısa sarı saçları ve parlak yeşil gözleri var.",
+    "exs": [
+      { "k": "q", "en": "Who is the tall blonde woman standing near the door?", "tr": "Kapının yanında duran uzun boylu sarışın kadın kim?" },
+      { "k": "ex", "l": "dış görünüş", "en": "Her hair looks even more blonde in the summer sun.", "tr": "Yaz güneşinde saçları daha da sarı görünüyor." }
+    ]
+  },
+  "A2-0129": {
+    "ex": "The nurse took a small sample of blood for my yearly health check.",
+    "ext": "Hemşire yıllık sağlık kontrolüm için küçük bir kan örneği aldı.",
+    "exs": [
+      { "k": "q", "en": "Do you know your blood type?", "tr": "Kan grubunu biliyor musun?" },
+      { "k": "warn", "en": "Giving blood at a clinic can save lives.", "tr": "Klinikte kan vermek hayat kurtarabilir.", "n": "'blood' okunuşu /blʌd/ (tıpkı 'flood' gibi, 'oo' kısa /ʌ/ okunur) ve sayılamayan bir isimdir." }
+    ]
+  },
+  "A2-0130": {
+    "ex": "In April, all the cherry trees in the park are in full bloom.",
+    "ext": "Nisanda parktaki tüm kiraz ağaçları tamamen çiçek açmış olur.",
+    "exs": [
+      { "k": "q", "en": "Look at that pink rose bloom — doesn't it smell wonderful?", "tr": "Şu pembe gül çiçeğine bak — harika kokmuyor mu?" },
+      { "k": "ex", "l": "bahar", "en": "Spring brings bright yellow blooms to the hills.", "tr": "Bahar tepelere parlak sarı çiçekler getirir." }
+    ]
+  },
+  "A2-0131": {
+    "ex": "On rainy Sundays, our whole family plays a fun board game together.",
+    "ext": "Yağmurlu pazar günlerinde bütün ailemiz birlikte eğlenceli bir masa oyunu oynar.",
+    "exs": [
+      { "k": "q", "en": "What is your favorite board game to play with friends?", "tr": "Arkadaşlarınla oynamak için en sevdiğin masa oyunu hangisi?" },
+      { "k": "ex", "l": "sosyal", "en": "Chess is the oldest board game in our house.", "tr": "Satranç evimizdeki en eski masa oyunudur." }
+    ]
+  },
+  "A2-0132": {
+    "ex": "Boil the water first, then add the Turkish tea leaves.",
+    "ext": "Önce suyu kaynat, sonra Türk çayı yapraklarını ekle.",
+    "exs": [
+      { "k": "q", "en": "How many minutes does it take to boil an egg?", "tr": "Bir yumurtayı haşlamak kaç dakika sürer?" },
+      { "k": "ex", "l": "bilim", "en": "Water boils at one hundred degrees Celsius.", "tr": "Su yüz santigrat derecede kaynar." }
+    ]
+  },
+  "A2-0133": {
+    "ex": "I eat a boiled egg, white cheese, and olives for breakfast.",
+    "ext": "Kahvaltıda haşlanmış yumurta, beyaz peynir ve zeytin yerim.",
+    "exs": [
+      { "k": "q", "en": "Would you like boiled potatoes or rice with your chicken?", "tr": "Tavuğunun yanında haşlanmış patates mi yoksa pilav mı istersin?" },
+      { "k": "ex", "l": "sağlık", "en": "Boiled vegetables are light and very healthy.", "tr": "Haşlanmış sebzeler hafif ve çok sağlıklıdır." }
+    ]
+  },
+  "A2-0134": {
+    "ex": "Every worker received a nice year-end bonus in December.",
+    "ext": "Her çalışan aralık ayında güzel bir yıl sonu primi aldı.",
+    "exs": [
+      { "k": "q", "en": "Does this new job include a yearly bonus?", "tr": "Bu yeni iş yıllık prim içeriyor mu?" },
+      { "k": "sense", "l": "ekstra güzel avantaj", "en": "The hotel was cheap, and the free breakfast was a great bonus.", "tr": "Otel ucuzdu, ücretsiz kahvaltı da harika bir artı oldu." }
+    ]
+  },
+  "A2-0135": {
+    "ex": "My tall wooden bookcase is already full of novels and dictionaries.",
+    "ext": "Uzun ahşap kitaplığım şimdiden romanlar ve sözlüklerle doldu.",
+    "exs": [
+      { "k": "q", "en": "Where should we put the new white bookcase in your bedroom?", "tr": "Yeni beyaz kitaplığı yatak odanda nereye koyalım?" },
+      { "k": "ex", "l": "ev", "en": "He organized all his history books neatly in the bookcase.", "tr": "Tüm tarih kitaplarını kitaplığa düzenli şekilde yerleştirdi." }
+    ]
+  },
+  "A2-0136": {
+    "ex": "I put my English dictionary on the top bookshelf.",
+    "ext": "İngilizce sözlüğümü en üst kitap rafına koydum.",
+    "exs": [
+      { "k": "q", "en": "Can you help me hang this small bookshelf on the wall?", "tr": "Bu küçük kitap rafını duvara asmama yardım edebilir misin?" },
+      { "k": "warn", "en": "We built three sturdy bookshelves for our study room.", "tr": "Çalışma odamız için üç sağlam kitap rafı yaptık.", "n": "'bookshelf' çoğulu düzensizdir: bookshelves ('bookshelfs' yanlıştır!)." }
+    ]
+  },
+  "A2-0137": {
+    "ex": "I spent an hour looking at travel guides in the local bookshop.",
+    "ext": "Yerel kitapçıda seyahat rehberlerine bakarak bir saat geçirdim.",
+    "exs": [
+      { "k": "q", "en": "Is there a good English bookshop near the train station?", "tr": "Tren istasyonunun yakınında iyi bir İngilizce kitapçı var mı?" },
+      { "k": "warn", "en": "In the UK people say 'bookshop', and in the US people say 'bookstore'.", "tr": "İngiltere'de 'bookshop', ABD'de ise 'bookstore' denir.", "n": "İkisi de kitapçı demektir; kütüphane için 'library' kullanılır (kitapçı ile karıştırma!)." }
+    ]
+  },
+  "A2-0138": {
+    "ex": "I got bored after ten minutes because I had already seen that movie.",
+    "ext": "O filmi daha önce izlediğim için on dakika sonra sıkıldım.",
+    "exs": [
+      { "k": "q", "en": "What do you usually do when you feel bored at home?", "tr": "Evde sıkıldığında genellikle ne yaparsın?" },
+      { "k": "warn", "en": "I am bored with this game because the game is boring.", "tr": "Bu oyundan sıkıldım (bored) çünkü oyun sıkıcı (boring).", "n": "KLASİK A2 TUZAĞI: 'I am boring' = 'Ben sıkıcı bir insanım' demektir! 'Sıkıldım' demek için mutlaka 'I am bored' (ve 'bored with') kullan!" }
+    ]
+  },
+  "A2-0139": {
+    "ex": "My boss is very fair and always listens to our ideas.",
+    "ext": "Patronum çok adil ve fikirlerimizi her zaman dinler.",
+    "exs": [
+      { "k": "q", "en": "Did you ask your boss for two days off next week?", "tr": "Gelecek hafta iki gün izin için patronunla konuştun mu?" },
+      { "k": "ex", "l": "iş", "en": "She hopes to run her own business and be her own boss.", "tr": "Kendi işini kurup kendi patronu olmayı umuyor." }
+    ]
+  },
+  "A2-0140": {
+    "ex": "Sorry to bother you, but do you have a minute to check this email?",
+    "ext": "Seni rahatsız ettiğim için üzgünüm ama bu e-postaya bakmak için bir dakikan var mı?",
+    "exs": [
+      { "k": "q", "en": "Does the street noise bother you when the window is open?", "tr": "Pencere açıkken sokak gürültüsü seni rahatsız ediyor mu?" },
+      { "k": "sense", "l": "zahmet etmek (don't bother)", "en": "Don't bother cooking tonight — I will order pizza on my way home.", "tr": "Bu akşam yemek yapmaya zahmet etme — eve gelirken pizza sipariş edeceğim." },
+      { "k": "ex", "l": "nezaket", "en": "Please call me anytime — it is never a bother.", "tr": "Lütfen beni istediğin zaman ara — hiç zahmet olmaz." }
+    ]
+  },
+  "A2-0141": {
+    "ex": "She bought a comfortable sports bra for her morning running class.",
+    "ext": "Sabah koşu dersi için rahat bir spor sütyeni aldı.",
+    "exs": [
+      { "k": "q", "en": "Should I wash this cotton bra in cold water?", "tr": "Bu pamuklu sütyeni soğuk suda mı yıkamalıyım?" },
+      { "k": "ex", "l": "alışveriş", "en": "The shop sells soft everyday bras in many sizes.", "tr": "Mağaza birçok bedende yumuşak günlük sütyen satıyor." }
+    ]
+  },
+  "A2-0142": {
+    "ex": "Let's have a quick ten-minute brainstorm for our class project.",
+    "ext": "Sınıf projemiz için hızlıca on dakikalık bir beyin fırtınası yapalım.",
+    "exs": [
+      { "k": "q", "en": "Did the team get any good ideas during the morning brainstorm?", "tr": "Ekip sabahki beyin fırtınasında güzel fikirler buldu mu?" },
+      { "k": "ex", "l": "iş", "en": "Every good idea in our brainstorm goes up on the whiteboard.", "tr": "Beyin fırtınamızdaki her iyi fikir beyaz tahtaya yazılıyor." }
+    ]
+  },
+  "A2-0143": {
+    "ex": "Test the bicycle brake before riding down that steep hill.",
+    "ext": "Şu dik yokuştan aşağı inmeden önce bisikletin frenini kontrol et.",
+    "exs": [
+      { "k": "q", "en": "Why do the car brakes make a quiet noise when you stop?", "tr": "Durduğunda araba frenleri neden hafif bir ses çıkarıyor?" },
+      { "k": "warn", "en": "Press the brake gently, and take a break if you feel tired.", "tr": "Frene (brake) nazikçe bas, yorgun hissedersen mola (break) ver.", "n": "'brake' (fren) ve 'break' (mola/kırmak) birebir aynı okunur (/breɪk/) — yazılışına dikkat et!" }
+    ]
+  },
+  "A2-0144": {
+    "ex": "A small brown bird sat singing on a high tree branch.",
+    "ext": "Küçük kahverengi bir kuş yüksek bir ağaç dalında oturup ötüyordu.",
+    "exs": [
+      { "k": "q", "en": "Is there a branch of your bank near the university?", "tr": "Üniversitenin yakınında bankanın bir şubesi var mı?" },
+      { "k": "sense", "l": "şube (banka / mağaza)", "en": "Our favorite coffee shop just opened a new branch in Kadikoy.", "tr": "En sevdiğimiz kahveci Kadıköy'de yeni bir şube açtı." },
+      { "k": "sense", "l": "bilim / iş dalı", "en": "Physics is an important branch of science.", "tr": "Fizik önemli bir bilim dalıdır." }
+    ]
+  },
+  "A2-0145": {
+    "ex": "Which brand of running shoes lasts the longest?",
+    "ext": "Hangi koşu ayakkabısı markası en uzun süre dayanıyor?",
+    "exs": [
+      { "k": "q", "en": "Do you always buy the same brand of coffee?", "tr": "Her zaman aynı kahve markasını mı alırsın?" },
+      { "k": "sense", "l": "yepyeni (brand new)", "en": "He rode his brand new bicycle to school with a big smile.", "tr": "Büyük bir gülümsemeyle yepyeni bisikletini okula sürdü." }
+    ]
+  },
+  "A2-0146": {
+    "ex": "The brave firefighter rescued a frightened cat from the tall tree.",
+    "ext": "Cesur itfaiyeci korkmuş bir kediyi yüksek ağaçtan kurtardı.",
+    "exs": [
+      { "k": "q", "en": "Would you be brave enough to jump out of a plane?", "tr": "Uçaktan atlayacak kadar cesur olur muydun?" },
+      { "k": "ex", "l": "cesaret", "en": "It was very brave of her to move to a new country alone.", "tr": "Tek başına yeni bir ülkeye taşınması çok cesurcaydı." }
+    ]
+  },
+  "A2-0147": {
+    "ex": "A cool sea breeze blew through the open window in the evening.",
+    "ext": "Akşam açık pencereden serin bir deniz esintisi girdi.",
+    "exs": [
+      { "k": "q", "en": "Can you feel that lovely summer breeze on the balcony?", "tr": "Balkondaki o hoş yaz esintisini hissedebiliyor musun?" },
+      { "k": "ex", "l": "hava", "en": "There was just a light breeze, perfect for sailing.", "tr": "Sadece hafif bir esinti vardı, yelken açmak için mükemmeldi." }
+    ]
+  },
+  "A2-0148": {
+    "ex": "The smiling bride wore a simple white dress and held red roses.",
+    "ext": "Gülümseyen gelin sade bir beyaz elbise giymişti ve kırmızı güller tutuyordu.",
+    "exs": [
+      { "k": "q", "en": "Did you take a photo with the bride and groom at the wedding?", "tr": "Düğünde gelin ve damatla fotoğraf çektirdin mi?" },
+      { "k": "ex", "l": "düğün", "en": "Everyone stood up when the bride entered the garden.", "tr": "Gelin bahçeye girince herkes ayağa kalktı." }
+    ]
+  },
+  "A2-0149": {
+    "ex": "What a brilliant idea — let's try it right away!",
+    "ext": "Ne harika bir fikir — hemen deneyelim!",
+    "exs": [
+      { "k": "q", "en": "Did you watch that brilliant Turkish film last weekend?", "tr": "Geçen hafta sonu o harika Türk filmini izledin mi?" },
+      { "k": "sense", "l": "çok zeki / üstün yetenekli", "en": "She is a brilliant student who solved the puzzle in one minute.", "tr": "Bulmacayı bir dakikada çözen çok zeki bir öğrenci." },
+      { "k": "sense", "l": "parlak (ışık / renk)", "en": "The bright morning sun shone in a brilliant blue sky.", "tr": "Parlak sabah güneşi masmavi, ışıltılı bir gökyüzünde parladı." }
+    ]
+  },
+  "A2-0150": {
+    "ex": "We planned a fun three-day holiday on a small student budget.",
+    "ext": "Küçük bir öğrenci bütçesiyle eğlenceli üç günlük bir tatil planladık.",
+    "exs": [
+      { "k": "q", "en": "What is your monthly budget for groceries and eating out?", "tr": "Market ve dışarıda yemek için aylık bütçen ne kadar?" },
+      { "k": "ex", "l": "finans", "en": "Writing down your expenses helps you stay within your budget.", "tr": "Harcamalarını yazmak bütçenin içinde kalmana yardım eder." }
+    ]
+  },
+  "A2-0151": {
+    "ex": "Look! There is a tiny green bug walking on that leaf.",
+    "ext": "Bak! Şu yaprağın üstünde yürüyen minik yeşil bir böcek var.",
+    "exs": [
+      { "k": "q", "en": "Did the developer fix the bug in the mobile app?", "tr": "Geliştirici mobil uygulamadaki yazılım hatasını düzeltti mi?" },
+      { "k": "sense", "l": "yazılım hatası", "en": "A small software bug stopped the page from loading fresh data.", "tr": "Küçük bir yazılım hatası sayfanın güncel veri yüklemesini engelledi." },
+      { "k": "sense", "l": "hafif hastalık / virüs", "en": "Half the office caught a winter stomach bug this week.", "tr": "Bu hafta ofisin yarısı kış mide virüsüne yakalandı." }
+    ]
+  },
+  "A2-0152": {
+    "ex": "The kitchen light went out, so I need to change the light bulb.",
+    "ext": "Mutfak ışığı söndü, bu yüzden ampulü değiştirmem gerekiyor.",
+    "exs": [
+      { "k": "q", "en": "Do we have any spare LED bulbs in the drawer?", "tr": "Çekmecede yedek LED ampulümüz var mı?" },
+      { "k": "sense", "l": "çiçek soğanı", "en": "We planted tulip bulbs in autumn so they will grow in spring.", "tr": "Baharda büyümeleri için sonbaharda lale soğanları diktik." }
+    ]
+  },
+  "A2-0153": {
+    "ex": "Run cold water over a small kitchen burn for ten minutes.",
+    "ext": "Küçük bir mutfak yanığının üstüne on dakika soğuk su tut.",
+    "exs": [
+      { "k": "q", "en": "How did you get that burn on your finger?", "tr": "Parmağındaki o yanık nasıl oldu?" },
+      { "k": "ex", "l": "sağlık", "en": "Wear sun cream at the beach to avoid a painful sun burn.", "tr": "Acı veren bir güneş yanığından kaçınmak için plajda güneş kremi sür." }
+    ]
+  },
+  "A2-0154": {
+    "ex": "Our dog loves to bury its favorite bone in the back garden.",
+    "ext": "Köpeğimiz en sevdiği kemiği arka bahçeye gömmeye bayılıyor.",
+    "exs": [
+      { "k": "q", "en": "Did the children bury their feet in the warm beach sand?", "tr": "Çocuklar ayaklarını sıcak plaj kumuna gömdü mü?" },
+      { "k": "warn", "en": "The treasure was buried under an old stone wall.", "tr": "Hazine eski bir taş duvarın altına gömülmüştü.", "n": "'bury' telaffuzu /ˈberi/ ('berry' ile aynı okunur!) ve geçmiş zamanı: buried." }
+    ]
+  },
+  "A2-0155": {
+    "ex": "The intercity bus leaves from the main bus station at eight o'clock.",
+    "ext": "Şehirler arası otobüs saat sekizde ana otobüs terminalinden kalkıyor.",
+    "exs": [
+      { "k": "q", "en": "How long does it take to reach the bus station by metro?", "tr": "Metroyla otobüs terminaline ulaşmak ne kadar sürer?" },
+      { "k": "ex", "l": "seyahat", "en": "We arrived at the bus station twenty minutes early to buy water.", "tr": "Su almak için otobüs terminaline yirmi dakika erken vardık." }
+    ]
+  },
+  "A2-0156": {
+    "ex": "Wait for me at the bus stop outside the library.",
+    "ext": "Beni kütüphanenin önündeki otobüs durağında bekle.",
+    "exs": [
+      { "k": "q", "en": "Which bus stop is closest to your house?", "tr": "Evine en yakın otobüs durağı hangisi?" },
+      { "k": "ex", "l": "ulaşım", "en": "Luckily, there is a small roof at the bus stop when it rains.", "tr": "Neyse ki yağmur yağdığında otobüs durağının küçük bir çatısı var." }
+    ]
+  },
+  "A2-0157": {
+    "ex": "A shy little rabbit hid behind the green bush.",
+    "ext": "Utangaç küçük bir tavşan yeşil çalının arkasına saklandı.",
+    "exs": [
+      { "k": "q", "en": "Did our football roll under those rose bushes?", "tr": "Futbol topumuz şu gül çalılarının altına mı yuvarlandı?" },
+      { "k": "ex", "l": "doğa", "en": "Small red berries grew on the wild bushes along the path.", "tr": "Patika boyunca yabani çalılarda küçük kırmızı meyveler yetişti." }
+    ]
+  },
+  "A2-0158": {
+    "ex": "The busy businessman checked his emails while waiting for his flight.",
+    "ext": "Meşgul iş adamı uçuşunu beklerken e-postalarını kontrol etti.",
+    "exs": [
+      { "k": "q", "en": "Does that businessman travel to Germany every month?", "tr": "O iş insanı her ay Almanya'ya seyahat ediyor mu?" },
+      { "k": "warn", "en": "Two businessmen met at the hotel cafe for breakfast.", "tr": "İki iş insanı kahvaltı için otel kafesinde buluştu.", "n": "'businessman' çoğulu düzensizdir: businessmen." }
+    ]
+  },
+  "A2-0159": {
+    "ex": "She became a successful businesswoman by starting an online bookshop.",
+    "ext": "Çevrim içi bir kitapçı açarak başarılı bir iş kadını oldu.",
+    "exs": [
+      { "k": "q", "en": "Did you read the interview with that famous Turkish businesswoman?", "tr": "O ünlü Türk iş kadınıyla yapılan röportajı okudun mu?" },
+      { "k": "warn", "en": "Young businesswomen shared their startup stories at the university.", "tr": "Genç iş kadınları üniversitede girişim hikâyelerini paylaştı.", "n": "'businesswoman' çoğulu düzensizdir: businesswomen." }
+    ]
+  }
+}

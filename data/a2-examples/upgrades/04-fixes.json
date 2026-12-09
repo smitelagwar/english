@@ -1,0 +1,190 @@
+{
+  "A2-0052": {
+    "ex": "The movie was a bit boring, but I liked the ending anyway.",
+    "ext": "Film biraz sıkıcıydı ama sonunu yine de beğendim.",
+    "exs": [
+      { "k": "q", "en": "Even if it rains, are we going to the picnic anyway?", "tr": "Yağmur yağsa bile yine de pikniğe gidiyor muyuz?" },
+      { "k": "sense", "l": "her neyse (konu değiştirme)", "en": "Anyway, let's talk about our weekend plans!", "tr": "Her neyse, hadi hafta sonu planlarımızı konuşalım!" },
+      { "k": "sense", "l": "zaten / nasıl olsa", "en": "Don't worry about the bus; I was going to walk anyway.", "tr": "Otobüsü dert etme; zaten yürüyecektim." }
+    ]
+  },
+  "A2-0106": {
+    "ex": "My phone battery is almost empty, so I need to find a charger.",
+    "ext": "Telefonumun bataryası bitmek üzere; bu yüzden bir şarj aleti bulmam gerekiyor.",
+    "exs": [
+      { "k": "q", "en": "Does this wall clock take one battery or two?", "tr": "Bu duvar saati tek pil mi yoksa iki pil mi alıyor?" },
+      { "k": "warn", "l": "çoğul: batteries", "en": "Always recycle old batteries instead of throwing them in the trash.", "tr": "Eski pilleri çöpe atmak yerine her zaman geri dönüştür.", "n": "'battery' çoğulu: batteries (y → ies)." }
+    ]
+  },
+  "A2-0111": {
+    "ex": "The little boy begged his mother to buy him a puppy.",
+    "ext": "Küçük çocuk annesine kendisine bir köpek yavrusu alması için yalvardı.",
+    "exs": [
+      { "k": "q", "en": "Did your dog beg for food while you were eating dinner?", "tr": "Sen akşam yemeği yerken köpeğin yemek için yalvardı mı?" },
+      { "k": "warn", "l": "kalıp: I beg your pardon & çift 'g'", "en": "I beg your pardon, could you repeat that sentence slowly?", "tr": "Affedersiniz, o cümleyi yavaşça tekrar edebilir misiniz?", "n": "'beg' geçmiş ve -ing biçiminde 'g' çiftlenir: begged, begging. 'I beg your pardon?' kibar 'Efendim / Affedersiniz?' kalıbıdır." }
+    ]
+  },
+  "A2-0130": {
+    "ex": "In April, all the cherry trees in the park are in full bloom.",
+    "ext": "Nisanda parktaki tüm kiraz ağaçları tamamen çiçek açmış olur.",
+    "exs": [
+      { "k": "q", "en": "Doesn't that pink rose bloom smell wonderful?", "tr": "Şu pembe gül çiçeği harika kokmuyor mu?" },
+      { "k": "ex", "l": "bahar", "en": "Spring brings bright yellow blooms to the hills.", "tr": "Bahar tepelere parlak sarı çiçekler getirir." }
+    ]
+  },
+  "A2-0191": {
+    "ex": "My grandmother smiled and kissed me gently on both cheeks.",
+    "ext": "Anneannem gülümsedi ve beni iki yanağımdan nazikçe öptü.",
+    "exs": [
+      { "k": "q", "en": "Why are your cheeks so red after coming inside?", "tr": "İçeri girdikten sonra yanakların neden bu kadar kırmızı?" },
+      { "k": "ex", "l": "duygu", "en": "A happy tear rolled down her cheek at the wedding.", "tr": "Düğünde yanağından mutlu bir gözyaşı süzüldü." }
+    ]
+  },
+  "A2-0200": {
+    "ex": "He rested his chin on his hand while thinking about the question.",
+    "ext": "Soruyu düşünürken çenesini eline dayadı.",
+    "exs": [
+      { "k": "q", "en": "Do I have a tiny bit of chocolate on my chin?", "tr": "Çenemde minicik bir parça çikolata mı var?" },
+      { "k": "sense", "l": "moralini bozma (keep your chin up)", "en": "Keep your chin up, because you will do much better next time!", "tr": "Moralini yüksek tut çünkü bir dahaki sefere çok daha iyisini yapacaksın!" }
+    ]
+  },
+  "A2-0216": {
+    "ex": "The police found an important clue near the open window.",
+    "ext": "Polis açık pencerenin yanında önemli bir ipucu buldu.",
+    "exs": [
+      { "k": "q", "en": "Can you give me a small clue before I guess the answer?", "tr": "Cevabı tahmin etmeden önce bana küçük bir ipucu verebilir misin?" },
+      { "k": "sense", "l": "hiçbir fikrim yok (have no clue)", "en": "Honestly, I have no clue where I put my car keys.", "tr": "Açıkçası araba anahtarlarımı nereye koyduğuma dair hiçbir fikrim yok." }
+    ]
+  },
+  "A2-0293": {
+    "ex": "My phone battery is completely dead, so I cannot check the map.",
+    "ext": "Telefonumun şarjı tamamen bitti; bu yüzden haritaya bakamıyorum.",
+    "exs": [
+      { "k": "q", "en": "Is that potted plant just dry, or is it already dead?", "tr": "Şu saksı bitkisi sadece susuz mu kalmış yoksa çoktan kurumuş mu?" },
+      { "k": "sense", "l": "kurumuş / cansız", "en": "We swept the dead brown leaves off the garden path.", "tr": "Bahçe yolundaki kurumuş kahverengi yaprakları süpürdük." },
+      { "k": "sense", "l": "çıkmaz sokak (dead end)", "en": "Turn around, because this narrow street is a dead end.", "tr": "Geri dön çünkü bu dar sokak çıkmaz sokak." },
+      { "k": "warn", "l": "die (fiil) vs dead (sıfat) vs death (isim)", "en": "The old tree died last winter, so now it is dead.", "tr": "Eski ağaç geçen kış öldü, yani şimdi ölü.", "n": "SIK KARIŞTIRILIR: 'die' fiildir (He died), 'dead' sıfattır (He is dead), 'death' isimdir (his death)." }
+    ]
+  },
+  "A2-0337": {
+    "ex": "I have already done all my English flashcards for today!",
+    "ext": "Bugün için tüm İngilizce kelime kartlarımı çoktan yaptım!",
+    "exs": [
+      { "k": "q", "en": "Have you done the grocery shopping yet?", "tr": "Market alışverişini henüz yaptın mı?" },
+      { "k": "sense", "l": "bitti / tamamlandı (be done)", "en": "Please tell me when you are done with the scissors.", "tr": "Makasla işin bittiğinde lütfen bana haber ver." },
+      { "k": "sense", "l": "aferin! (Well done!)", "en": "You passed the A2 test with ninety-five percent; well done!", "tr": "A2 testini yüzde doksan beşle geçtin; aferin!" }
+    ]
+  },
+  "A2-0354": {
+    "ex": "She wore small silver earrings that matched her necklace.",
+    "ext": "Kolyesine uyan küçük gümüş küpeler taktı.",
+    "exs": [
+      { "k": "q", "en": "Did you lose one of your gold earrings on the bus?", "tr": "Altın küpelerinden birini otobüste mi kaybettin?" },
+      { "k": "ex", "l": "hediye", "en": "He bought his mother a pair of handmade earrings in Bodrum.", "tr": "Bodrum'da annesine bir çift el yapımı küpe aldı." }
+    ]
+  },
+  "A2-0394": {
+    "ex": "The train arrived at exactly nine o'clock, not one minute late.",
+    "ext": "Tren bir dakika bile geç kalmadan tam saat dokuzda geldi.",
+    "exs": [
+      { "k": "q", "en": "Where exactly is the new museum located?", "tr": "Yeni müze tam olarak nerede bulunuyor?" },
+      { "k": "sense", "l": "aynen öyle / tam olarak (onay)", "en": "That is exactly what I wanted to ask our teacher today.", "tr": "Bugün öğretmenimize sormak istediğim şey tam olarak buydu." }
+    ]
+  },
+  "A2-0456": {
+    "ex": "I left my wallet on the bus, but fortunately the driver found it!",
+    "ext": "Cüzdanımı otobüste unuttum ama neyse ki şoför buldu!",
+    "exs": [
+      { "k": "q", "en": "Did the sun fortunately stay out for your outdoor wedding?", "tr": "Açık hava düğünün için güneş neyse ki açmaya devam etti mi?" },
+      { "k": "ex", "l": "kaza", "en": "Fortunately, nobody was hurt in the small traffic accident.", "tr": "Neyse ki küçük trafik kazasında kimse yaralanmadı." }
+    ]
+  },
+  "A2-0470": {
+    "ex": "I ordered a grilled sandwich with a small portion of hot French fries.",
+    "ext": "Küçük bir porsiyon sıcak patates kızartmasıyla ızgara sandviç sipariş ettim.",
+    "exs": [
+      { "k": "q", "en": "Would you like a side salad or French fries with your burger?", "tr": "Burgerinin yanında salata mı yoksa patates kızartması mı istersin?" },
+      { "k": "warn", "l": "ABD 'fries' vs İngiltere 'chips'", "en": "In the US people order fries, while in the UK thick ones are called chips.", "tr": "ABD'de patates kızartmasına 'fries', İngiltere'de ise kalın olanlara 'chips' denir.", "n": "'fry' çoğulu: fries (y → ies). Fiil olarak 'fry' = yağda kızartmak." }
+    ]
+  },
+  "A2-0529": {
+    "ex": "Hey! Wait a second, because you dropped your scarf on the stairs!",
+    "ext": "Hey! Bir saniye bekle, atkını merdivende düşürdün!",
+    "exs": [
+      { "k": "q", "en": "Hey, Ali, are you free for a quick coffee after class?", "tr": "Hey Ali, dersten sonra hızlı bir kahve için müsait misin?" },
+      { "k": "warn", "l": "samimi seslenme: Hey vs Excuse me", "en": "Say hey to close friends, and hello or excuse me to strangers.", "tr": "Yakın arkadaşlarına 'hey', tanımadıklarına ise 'hello' veya 'excuse me' de.", "n": "'Hey' samimi/günlük bir seslenmedir; resmî ortamlarda kullanılmaz." }
+    ]
+  },
+  "A2-0563": {
+    "ex": "The hike up to the castle was tiring, but the view was wonderful indeed!",
+    "ext": "Kaleye çıkış yorucuydu ama manzara gerçekten harikaydı!",
+    "exs": [
+      { "k": "q", "en": "Was today's listening exam really as difficult as everyone said indeed?", "tr": "Bugünkü dinleme sınavı herkesin dediği kadar gerçekten zor muydu?" },
+      { "k": "ex", "l": "resmî teşekkür", "en": "Thank you very much indeed for helping us find the station.", "tr": "İstasyonu bulmamıza yardım ettiğiniz için gerçekten çok teşekkür ederim." }
+    ]
+  },
+  "A2-0619": {
+    "ex": "Turn into the second street on the left-hand side.",
+    "ext": "Sol taraftaki ikinci sokağa dön.",
+    "exs": [
+      { "k": "q", "en": "Can you see the small logo in the top left-hand corner of the page?", "tr": "Sayfanın sol üst köşesindeki küçük logoyu görebiliyor musun?" },
+      { "k": "ex", "l": "yön", "en": "The neighbourhood bakery is right there on your left-hand side.", "tr": "Mahalle fırını hemen sol tarafında." }
+    ]
+  },
+  "A2-0631": {
+    "ex": "Cold winter wind always makes my lips dry, so I carry lip balm.",
+    "ext": "Soğuk kış rüzgârı dudaklarımı hep kurutur; bu yüzden dudak nemlendiricisi taşırım.",
+    "exs": [
+      { "k": "q", "en": "Why are you biting your lip before the interview?", "tr": "İş görüşmesinden önce neden dudağını ısırıyorsun?" },
+      { "k": "sense", "l": "ağzı sıkı olmak (lips are sealed)", "en": "Don't worry, my lips are sealed, and I won't tell anyone your secret!", "tr": "Merak etme, ağzım sıkıdır ve sırrını kimseye söylemem!" }
+    ]
+  },
+  "A2-0644": {
+    "ex": "I forgot my umbrella, but luckily the rain stopped before I left work.",
+    "ext": "Şemsiyemi unuttum ama neyse ki işten çıkmadan önce yağmur durdu.",
+    "exs": [
+      { "k": "q", "en": "Did you luckily get the last two seats on the evening ferry?", "tr": "Akşam vapurundaki son iki koltuğu neyse ki alabildiniz mi?" },
+      { "k": "warn", "l": "yazım: lucky → luckily", "en": "Luckily, nobody missed the early morning bus.", "tr": "Neyse ki kimse sabah erken otobüsünü kaçırmadı.", "n": "'lucky' sıfatı zarf olurken '-y' düşer ve '-ily' gelir: luckily." }
+    ]
+  },
+  "A2-0882": {
+    "ex": "Going to bed at a regular time helps you wake up refreshed.",
+    "ext": "Düzenli bir saatte yatağa gitmek dinlenmiş olarak uyanmana yardımcı olur.",
+    "exs": [
+      { "k": "q", "en": "Are you a regular customer at this corner bakery?", "tr": "Bu köşedeki fırının düzenli bir müşterisi misin?" },
+      { "k": "sense", "l": "normal / orta boy", "en": "I would like a regular coffee with a little milk, please.", "tr": "Az sütlü normal boy bir kahve rica ediyorum, lütfen." }
+    ]
+  },
+  "A2-1043": {
+    "ex": "Fifty thousand fans cheered inside the packed football stadium.",
+    "ext": "Elli bin taraftar tıklım tıklım dolu futbol stadyumunda tezahürat yaptı.",
+    "exs": [
+      { "k": "q", "en": "How long does it take to walk from the metro to the stadium?", "tr": "Metrodan stadyuma yürümek ne kadar sürüyor?" },
+      { "k": "ex", "l": "konser", "en": "The famous rock band will hold a huge summer concert at the stadium.", "tr": "Ünlü rock grubu stadyumda dev bir yaz konseri verecek." }
+    ]
+  },
+  "A2-1165": {
+    "ex": "Eating salty fast food every single day is very unhealthy.",
+    "ext": "Her gün tuzlu fast food yemek çok sağlıksızdır.",
+    "exs": [
+      { "k": "q", "en": "Is sitting at a desk for ten hours without moving unhealthy?", "tr": "Hareket etmeden on saat masa başında oturmak sağlıksız mı?" },
+      { "k": "ex", "l": "alışkanlık", "en": "I am trying to replace my unhealthy late-night snacks with fruit.", "tr": "Gece geç saatteki sağlıksız atıştırmalıklarımı meyveyle değiştirmeye çalışıyorum." }
+    ]
+  },
+  "A2-1176": {
+    "ex": "She was really upset when her favourite ceramic mug broke.",
+    "ext": "En sevdiği seramik kupası kırıldığında gerçekten çok üzüldü.",
+    "exs": [
+      { "k": "q", "en": "Why does he look so upset after coming home from school?", "tr": "Okuldan eve geldikten sonra neden bu kadar canı sıkkın görünüyor?" },
+      { "k": "sense", "l": "mide bozulması (upset stomach)", "en": "Eat plain rice and yogurt if you have an upset stomach.", "tr": "Miden bozulduysa sade pilav ve yoğurt ye." }
+    ]
+  },
+  "A2-1236": {
+    "ex": "Yeah, I would love to grab a coffee after class!",
+    "ext": "Evet, dersten sonra bir kahve içmeyi çok isterim!",
+    "exs": [
+      { "k": "q", "en": "You are still coming to our Saturday dinner, yeah?", "tr": "Cumartesi akşam yemeğimize hâlâ geliyorsun, değil mi?" },
+      { "k": "warn", "l": "gündelik dil: yeah vs yes", "en": "Yeah, that sounds like a great plan for Sunday.", "tr": "Evet, pazar için harika bir plan gibi geliyor.", "n": "'yeah' arkadaşlar arasında çok doğaldır, ancak resmî iş görüşmelerinde veya sınavlarda 'yes' kullan." }
+    ]
+  }
+}

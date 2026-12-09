@@ -1,0 +1,237 @@
+{
+  "B1-0206": {
+    "ex": "When someone sneezes nearby, English speakers politely say 'Bless you!'",
+    "ext": "Yakında biri hapşırdığında İngilizce konuşanlar kibarca 'Çok yaşa!' anlamında 'Bless you!' der.",
+    "exs": [
+      { "k": "q", "en": "How lucky is this town to be blessed with both mountains and the sea?", "tr": "Bu kasabanın hem dağlarla hem denizle donatılmış olması ne büyük şans değil mi?" },
+      { "k": "sense", "l": "şanslı / ayrıcalıklı olmak (be blessed with)", "en": "She is blessed with extraordinary patience and a calm voice.", "tr": "Olağanüstü bir sabra ve sakin bir sese sahip olduğu için çok şanslı." },
+      { "k": "sense", "l": "hayır dua etmek / kutsamak", "en": "The grandparents blessed the young couple before they left for their new home.", "tr": "Büyükanne ve büyükbaba, yeni evlerine doğru yola çıkmadan önce genç çifte hayır dua etti." },
+      { "k": "warn", "l": "kalıp: Bless you! / be blessed with", "en": "Say 'Bless you!' when someone sneezes, and say they are blessed with talent when they have a rare gift.", "tr": "Biri hapşırdığında 'Bless you!' de; nadir bir yeteneğe sahip biri içinse 'be blessed with' kalıbını kullan.", "n": "'Bless you!' hapşıran birine 'Çok yaşa!' anlamında söylenir. 'be blessed with' kalıbı ise 'bir nimete/yeteneğe sahip olmak' demektir." }
+    ]
+  },
+  "B1-0025": {
+    "ex": "According to the latest train timetable, the express leaves at eight fifteen.",
+    "ext": "En son tren tarifesine göre ekspres saat sekiz on beşte kalkıyor.",
+    "exs": [
+      { "k": "q", "en": "Who is expected to win the championship according to sports analysts?", "tr": "Spor yorumcularına göre şampiyonluğu kimin kazanması bekleniyor?" },
+      { "k": "sense", "l": "uyarınca / -e bağlı olarak (plan, kural)", "en": "If everything goes according to plan, we will open the new branch in May.", "tr": "Her şey plana göre giderse yeni şubeyi mayısta açacağız." },
+      { "k": "sense", "l": "ölçüte göre sıralamak / ayırmak", "en": "The library shelves are arranged according to subject and publication year.", "tr": "Kütüphane rafları konuya ve basım yılına göre düzenlenmiştir." },
+      { "k": "warn", "l": "'According to me' YANLIŞTIR!", "en": "According to my supervisor, the updated design saves thirty percent more energy.", "tr": "Amirime göre güncellenen tasarım yüzde otuz daha fazla enerji tasarrufu sağlıyor.", "n": "TÜRKÇE TUZAĞI: 'Bana göre' derken asla 'According to me' deme! Kendi fikrin için 'In my opinion' veya 'I think' kullan; 'according to' yalnızca başkalarının sözleri, raporlar veya veriler içindir." }
+    ]
+  },
+  "B1-0187": {
+    "ex": "Our flight to Izmir was delayed by two hours because of thick morning fog.",
+    "ext": "İzmir uçuşumuz yoğun sabah sisi yüzünden iki saat ertelendi.",
+    "exs": [
+      { "k": "q", "en": "Did the outdoor concert move indoors because of the sudden thunderstorm?", "tr": "Açık hava konseri ani gök gürültülü fırtına yüzünden kapalı alana mı alındı?" },
+      { "k": "sense", "l": "olumlu neden / sayesinde", "en": "We finished the bridge ahead of schedule because of the team's careful planning.", "tr": "Ekibin dikkatli planlaması sayesinde köprüyü takvimden önce bitirdik." },
+      { "k": "sense", "l": "cümle başında vurgu", "en": "Because of rising fuel prices, more commuters are switching to electric buses.", "tr": "Artan yakıt fiyatları yüzünden daha fazla yolcu elektrikli otobüslere geçiyor." },
+      { "k": "warn", "l": "because of + İSİM vs because + CÜMLE", "en": "They cancelled the ferry because of high waves, not because the crew was late.", "tr": "Feribotu mürettebat geç kaldığı için değil, yüksek dalgalar yüzünden iptal ettiler.", "n": "GRAMER KURALI: 'because of' edattır, ardından İSİM veya V-ing gelir ('because of the rain'). 'because' bağlaçtır, ardından ÖZNE + FİİL gelir ('because it rained')." }
+    ]
+  },
+  "B1-0529": {
+    "ex": "Despite the morning rain, hundreds of runners finished the charity race.",
+    "ext": "Sabah yağmuruna rağmen yüzlerce koşucu yardım koşusunu tamamladı.",
+    "exs": [
+      { "k": "q", "en": "Did you still enjoy the hilltop walk despite the chilly autumn wind?", "tr": "Serin sonbahar rüzgârına rağmen tepe yürüyüşünden yine de keyif aldın mı?" },
+      { "k": "sense", "l": "despite + V-ing (fiilimsi)", "en": "Despite feeling nervous before the interview, he spoke clearly and naturally.", "tr": "Mülakattan önce gergin hissetmesine rağmen net ve doğal konuştu." },
+      { "k": "sense", "l": "despite the fact that + tam cümle", "en": "She won the scholarship despite the fact that she had only six months to prepare.", "tr": "Hazırlanmak için yalnızca altı ayı olmasına rağmen bursu kazandı." },
+      { "k": "sense", "l": "kendine / isteğine rağmen (despite oneself)", "en": "He tried to look serious, but he smiled despite himself when the puppy sneezed.", "tr": "Ciddi görünmeye çalıştı ama yavru köpek hapşırınca elinde olmadan gülümsedi." },
+      { "k": "warn", "l": "'despite of' KESİNLİKLE YANLIŞTIR!", "en": "Despite the heavy traffic, our airport bus arrived fifteen minutes early.", "tr": "Yoğun trafiğe rağmen havaalanı otobüsümüz on beş dakika erken vardı.", "n": "EN SIK B1 HATASI: 'despite' tek başına kullanılır — asla 'despite of' yazma! ('in spite of' = 'despite'). Ayrıca 'despite' + İSİM/V-ing gelir; tam cümle için 'although' veya 'despite the fact that' kullan." }
+    ]
+  },
+  "B1-0981": {
+    "ex": "The hotel price is ninety euros per night, including breakfast and parking.",
+    "ext": "Otel fiyatı kahvaltı ve otopark dahil gecelik doksan avro.",
+    "exs": [
+      { "k": "q", "en": "How many people are coming to the dinner, including children?", "tr": "Çocuklar dahil akşam yemeğine kaç kişi geliyor?" },
+      { "k": "sense", "l": "örnek vurgulama (özellikle ... dahil)", "en": "Several European capitals, including Vienna and Prague, have excellent tram networks.", "tr": "Viyana ve Prag dahil birçok Avrupa başkentinin mükemmel tramvay ağları vardır." },
+      { "k": "sense", "l": "kişiyi dahil etme (me/him/us)", "en": "Everyone in the office, including me, voted to start meetings half an hour later.", "tr": "Ben dahil ofisteki herkes toplantıları yarım saat geç başlatma yönünde oy kullandı." },
+      { "k": "warn", "l": "including + nesne zamiri (not 'included')", "en": "Six countries, including Turkey and Greece, signed the marine protection agreement.", "tr": "Türkiye ve Yunanistan dahil altı ülke deniz koruma anlaşmasını imzaladı.", "n": "'including' isimden ÖNCE gelir ('including tax'); 'included' ise isimden SONRA gelir ('tax included'). Ayrıca 'including' ardından 'I' değil 'me' kullanılır." }
+    ]
+  },
+  "B1-1022": {
+    "ex": "We took the train to Eskişehir instead of driving through heavy holiday traffic.",
+    "ext": "Yoğun bayram trafiğinde araba sürmek yerine Eskişehir'e trenle gittik.",
+    "exs": [
+      { "k": "q", "en": "Could we meet on Thursday morning instead of Wednesday afternoon?", "tr": "Çarşamba öğleden sonra yerine perşembe sabahı buluşabilir miyiz?" },
+      { "k": "sense", "l": "instead of + isim", "en": "She asked for sparkling water with lemon instead of a sugary soda.", "tr": "Şekerli gazoz yerine limonlu maden suyu istedi." },
+      { "k": "sense", "l": "cümle başında karşılaştırma", "en": "Instead of complaining about the slow app, they sent helpful feedback to the developers.", "tr": "Yavaş uygulama hakkında şikâyet etmek yerine geliştiricilere faydalı geri bildirim gönderdiler." },
+      { "k": "warn", "l": "instead of + V-ing (asla 'to + fiil' değil!)", "en": "Try walking for twenty minutes instead of scrolling on your phone after lunch.", "tr": "Öğle yemeğinden sonra telefonunda gezinmek yerine yirmi dakika yürümeyi dene.", "n": "GRAMER KURALI: 'instead of' edattır, fiil gelirse mutlaka -ing alır ('instead of waiting', asla 'instead of to wait' değil). Tek başına cümle sonunda 'of' olmadan 'instead' kullanılır." }
+    ]
+  },
+  "B1-1271": {
+    "ex": "I checked three nearby pharmacies, but none of them had that eye drop in stock.",
+    "ext": "Yakındaki üç eczaneye baktım ama hiçbiri o göz damlasını stokta bulundurmuyordu.",
+    "exs": [
+      { "k": "q", "en": "Why did none of the morning ferries leave the harbor before nine o'clock?", "tr": "Sabah feribotlarının hiçbiri saat dokuzdan önce limandan neden ayrılmadı?" },
+      { "k": "sense", "l": "sayılamayan isimle (none of the + tekil)", "en": "None of the tap water was wasted because the garden collects rainwater too.", "tr": "Bahçe yağmur suyunu da topladığı için şebeke suyunun hiçbiri israf edilmedi." },
+      { "k": "sense", "l": "seni ilgilendirmez (none of your business)", "en": "Politely speaking, how much my sister earns is none of anyone's business.", "tr": "Kibarca söylemek gerekirse kız kardeşimin ne kadar kazandığı kimseyi ilgilendirmez." },
+      { "k": "sense", "l": "hiç de değil (none too + sıfat)", "en": "The coach was none too pleased when two players arrived late for warm-ups.", "tr": "İki oyuncu ısınmaya geç kalınca antrenör hiç de memnun olmadı." },
+      { "k": "warn", "l": "none + OLUMLU fiil (çift olumsuzluk yok!)", "en": "None of the passengers noticed the small detour until the bus reached the bridge.", "tr": "Otobüs köprüye ulaşana kadar yolcuların hiçbiri küçük güzergâh değişikliğini fark etmedi.", "n": "GRAMER KURALI: 'none' zaten olumsuzdur; 'None of them didn't come' YANLIŞTIR! Doğrusu: 'None of them came'. İki şey için 'none' yerine 'neither' tercih edilir." }
+    ]
+  },
+  "B1-1272": {
+    "ex": "The hike was steep and muddy; nonetheless, every member of the group reached the top.",
+    "ext": "Yürüyüş dik ve çamurluydu; yine de gruptaki her üye zirveye ulaştı.",
+    "exs": [
+      { "k": "q", "en": "Even with a tight budget, did the community center nonetheless keep classes free?", "tr": "Sıkı bir bütçeye rağmen toplum merkezi dersleri yine de ücretsiz tuttu mu?" },
+      { "k": "sense", "l": "cümle sonunda vurgu", "en": "Her explanation was brief, but it was clear and persuasive nonetheless.", "tr": "Açıklaması kısaydı ama buna rağmen net ve ikna ediciydi." },
+      { "k": "warn", "l": "nonetheless = nevertheless (bağlaç değil zarf)", "en": "The software has a few minor bugs; nonetheless, it saves our team hours every week.", "tr": "Yazılımın birkaç küçük hatası var; yine de ekibimize her hafta saatler kazandırıyor.", "n": "NOKTALAMA KURALI: 'nonetheless' ve 'nevertheless' bağlaç zarfıdır; iki tam cümleyi tek virgülle bağlamaz. Önüne nokta veya noktalı virgül (;) koy, sonrasına virgül getir." }
+    ]
+  },
+  "B1-1274": {
+    "ex": "Neither the hotel manager nor the receptionist could explain the extra charge.",
+    "ext": "Ne otel müdürü ne de resepsiyonist ek ücreti açıklayabildi.",
+    "exs": [
+      { "k": "q", "en": "Why did neither the coach nor the team captain attend the press briefing?", "tr": "Ne antrenör ne de takım kaptanı basın toplantısına neden katıldı?" },
+      { "k": "sense", "l": "devrik yapı: nor + yardımcı fiil + özne", "en": "He didn't answer my messages, nor did he return my voicemail.", "tr": "Mesajlarıma cevap vermedi, sesli mesajıma da dönüş yapmadı." },
+      { "k": "sense", "l": "kısa katılma: Nor do I / Nor can I", "en": "I don't enjoy crowded shopping malls on weekends, and nor does my wife.", "tr": "Hafta sonları kalabalık alışveriş merkezlerinden hoşlanmıyorum, eşim de hoşlanmıyor." },
+      { "k": "warn", "l": "devrik sıra (nor did he) & neither...nor uyumu", "en": "Neither the blueprints nor the revised schedule was ready before Monday morning.", "tr": "Ne teknik çizimler ne de güncellenmiş takvim pazartesi sabahından önce hazırdı.", "n": "GRAMER KURALI: 1) Tek başına cümle bağlarken 'nor' ardından DEVRİK yapı gelir: 'nor did he call' (asla 'nor he called' değil). 2) 'neither A nor B' yapısında fiil kendisine en yakın özneye (B) uyar." }
+    ]
+  },
+  "B1-1314": {
+    "ex": "The cat jumped onto the kitchen counter as soon as I opened a can of tuna.",
+    "ext": "Bir kutu ton balığı açar açmaz kedi mutfak tezgâhının üzerine zıpladı.",
+    "exs": [
+      { "k": "q", "en": "Did you manage to copy all your holiday photos onto the backup drive?", "tr": "Tüm tatil fotoğraflarını yedek diske kopyalamayı başardın mı?" },
+      { "k": "sense", "l": "bir şeyin farkına varmak (be onto something)", "en": "Look at these lab results — I think our research team is really onto something!", "tr": "Şu laboratuvar sonuçlarına bak — bence araştırma ekibimiz gerçekten önemli bir şeyin peşinde!" },
+      { "k": "sense", "l": "ayrı yazım: move on to / hold on to", "en": "Once we finish reviewing chapter four, we will move on to conditional sentences.", "tr": "Dördüncü bölümü gözden geçirmeyi bitirince koşul cümlelerine geçeceğiz." },
+      { "k": "warn", "l": "onto (hareket) vs on (sabit konum) vs on to", "en": "Please lift the heavy box onto the trolley so it doesn't sit on the wet floor.", "tr": "Islak zeminde durmaması için lütfen ağır kutuyu el arabasının üzerine kaldır.", "n": "FARK: 'on' sabit konumu ('The cup is on the table'), 'onto' bir yüzeyin üzerine doğru hareketi ('Jump onto the stage') gösterir. 'move on' gibi phrasal verb + 'to' olduğunda ayrı ('on to') yazılır." }
+    ]
+  },
+  "B1-1331": {
+    "ex": "Leave at least fifteen minutes early; otherwise, you might miss the ferry.",
+    "ext": "En az on beş dakika erken çık; aksi takdirde feribotu kaçırabilirsin.",
+    "exs": [
+      { "k": "q", "en": "Should we book the return seats tonight, or could they otherwise sell out?", "tr": "Dönüş koltuklarını bu gece ayırtalım mı, yoksa aksi hâlde tükenebilirler mi?" },
+      { "k": "sense", "l": "bunun dışında / diğer yönlerden", "en": "The jacket has a tiny scratch near the zipper, but it is otherwise in perfect condition.", "tr": "Ceketin fermuar yanında minicik bir çizik var ama bunun dışında kusursuz durumda." },
+      { "k": "sense", "l": "başka türlü / farklı şekilde", "en": "Don't change your study routine unless your teacher advises you otherwise.", "tr": "Öğretmenin sana aksini tavsiye etmedikçe çalışma düzenini değiştirme." },
+      { "k": "warn", "l": "otherwise = 'if not' (gizli koşul)", "en": "Thanks for lending me your umbrella; otherwise, I would have arrived completely soaked.", "tr": "Şemsiyeni ödünç verdiğin için teşekkürler; yoksa tamamen sırılsıklam varacaktım.", "n": "GRAMER İPUCU: 'otherwise' kendisinden önceki duruma karşı gizli bir 'eğer öyle olmasaydı' koşulu kurar; bu yüzden sıklıkla 'would / would have' ile birlikte kullanılır." }
+    ]
+  },
+  "B1-1332": {
+    "ex": "You ought to back up your thesis files before installing a major system update.",
+    "ext": "Büyük bir sistem güncellemesi kurmadan önce tez dosyalarını yedeklemelisin.",
+    "exs": [
+      { "k": "q", "en": "Ought we to inform the neighbors before the renovation crew starts drilling?", "tr": "Tadilat ekibi matkapla çalışmaya başlamadan önce komşulara haber vermeli miyiz?" },
+      { "k": "sense", "l": "güçlü beklenti / olasılık (olması gerekir)", "en": "The parcel was shipped on Tuesday, so it ought to arrive by Friday afternoon.", "tr": "Koli salı günü kargoya verildi, dolayısıyla cuma öğleden sonraya kadar ulaşmış olmalı." },
+      { "k": "sense", "l": "geçmiş pişmanlık / eleştiri (ought to have + V3)", "en": "We ought to have checked the tyre pressure before driving up the mountain road.", "tr": "Dağ yoluna çıkmadan önce lastik basıncını kontrol etmeliydik." },
+      { "k": "warn", "l": "ought TO + yalın fiil (should'dan farkı!)", "en": "You ought not to skip breakfast when you have a three-hour exam ahead.", "tr": "Önünde üç saatlik bir sınav varken kahvaltıyı atlamamalısın.", "n": "GRAMER KURALI: 'should' doğrudan yalın fiil alır ('should go'), ama 'ought' her zaman 'to' ile kullanılır ('ought to go'). Olumsuzu: 'ought not to' (kısaca 'oughtn't to')." }
+    ]
+  },
+  "B1-1503": {
+    "ex": "You can borrow my bicycle for the weekend provided you lock it inside at night.",
+    "ext": "Gece içeri kilitlemen şartıyla hafta sonu bisikletimi ödünç alabilirsin.",
+    "exs": [
+      { "k": "q", "en": "Will the bank approve the loan provided that we submit both income statements?", "tr": "Her iki gelir belgesini de sunmamız şartıyla banka krediyi onaylayacak mı?" },
+      { "k": "sense", "l": "cümle başında koşul (provided that)", "en": "Provided the weather stays dry, the outdoor cinema starts at nine o'clock.", "tr": "Hava kuru kaldığı sürece açık hava sineması saat dokuzda başlıyor." },
+      { "k": "warn", "l": "provided + GENİŞ ZAMAN (gelecek anlamda 'will' yok!)", "en": "We will finish on time provided everyone sends their slides before noon.", "tr": "Herkes slaytlarını öğleden önce gönderdiği takdirde zamanında bitireceğiz.", "n": "GRAMER KURALI: 'provided (that)' = 'if / on condition that'. Koşul cümlesinde gelecek anlam için 'will' kullanılmaz: 'provided everyone sends' (asla 'provided everyone will send' değil)." }
+    ]
+  },
+  "B1-2020": {
+    "ex": "We will miss the opening scene unless we leave the café right now.",
+    "ext": "Kafeden hemen şimdi çıkmazsak açılış sahnesini kaçıracağız.",
+    "exs": [
+      { "k": "q", "en": "Can you really improve your pronunciation unless you practice speaking aloud?", "tr": "Sesli konuşma pratiği yapmadıkça telaffuzunu gerçekten geliştirebilir misin?" },
+      { "k": "sense", "l": "cümle başında koşul", "en": "Unless the supplier lowers its price, we will look for a local alternative.", "tr": "Tedarikçi fiyatını düşürmedikçe yerel bir alternatif arayacağız." },
+      { "k": "sense", "l": "istisna / aksi belirtilmedikçe", "en": "The museum stays open until seven every day unless it is a public holiday.", "tr": "Resmî tatil olmadığı sürece müze her gün saat yediye kadar açık kalır." },
+      { "k": "warn", "l": "unless = if...not (OLUMLU fiil + will YOK!)", "en": "Don't unplug the server unless the green indicator light turns completely off.", "tr": "Yeşil gösterge ışığı tamamen sönmedikçe sunucunun fişini çekme.", "n": "EN SIK B1 HATASI: 'unless' zaten olumsuzdur ('-medikçe'); ardından 'don't / won't' kullanma! 'Unless it rains' (= If it doesn't rain) doğrudur; 'Unless it doesn't rain' YANLIŞTIR." }
+    ]
+  },
+  "B1-2039": {
+    "ex": "My grandfather used to repair mechanical watches in a tiny shop near the bazaar.",
+    "ext": "Dedem çarşı yakınındaki küçücük bir dükkânda mekanik saatler tamir ederdi.",
+    "exs": [
+      { "k": "q", "en": "Did your family use to spend August by the Black Sea when you were a child?", "tr": "Sen çocukken ailen ağustos ayını Karadeniz kıyısında mı geçirirdi?" },
+      { "k": "sense", "l": "artık olmayan geçmiş durum (be/live/have)", "en": "There used to be an open-air cinema right where the new metro entrance stands.", "tr": "Yeni metro girişinin durduğu yerde eskiden bir açık hava sineması vardı." },
+      { "k": "sense", "l": "olumsuz biçim: didn't use to", "en": "I didn't use to drink coffee at all, but university exams changed that habit.", "tr": "Eskiden hiç kahve içmezdim ama üniversite sınavları bu alışkanlığı değiştirdi." },
+      { "k": "sense", "l": "alışık olmak (be used to + V-ing / isim)", "en": "After two winters in Erzurum, she is used to walking in freezing snow.", "tr": "Erzurum'da iki kış geçirdikten sonra dondurucu karda yürümeye alışkın." },
+      { "k": "sense", "l": "alışmaya başlamak (get used to + V-ing / isim)", "en": "It took me two weeks to get used to waking up before six every morning.", "tr": "Her sabah altıdan önce uyanmaya alışmam iki haftamı aldı." },
+      { "k": "warn", "l": "used to V1 vs be/get used to V-ing & Did you use to", "en": "Did you use to feel shy when speaking English before you started practicing daily?", "tr": "Her gün pratik yapmaya başlamadan önce İngilizce konuşurken çekingen hisseder miydin?", "n": "KRİTİK B1 AYRIMI: 1) 'used to + V1' = eskiden yapardı ('used to live'). Soru/olumsuzda 'd' düşer: 'Did you use to...?', 'didn't use to'. 2) 'be/get used to + V-ing/isim' = alışkın olmak / alışmak ('used to driving')." }
+    ]
+  },
+  "B1-2101": {
+    "ex": "Whenever I hear that old folk song, I immediately remember summer evenings in our village.",
+    "ext": "O eski türküyü ne zaman duysam hemen köyümüzdeki yaz akşamlarını hatırlarım.",
+    "exs": [
+      { "k": "q", "en": "Could you drop by whenever you have ten free minutes this afternoon?", "tr": "Bu öğleden sonra on dakikan ne zaman boş olursa uğrayabilir misin?" },
+      { "k": "sense", "l": "ne zaman olursa olsun (esnek zaman)", "en": "You don't need an appointment; just send the draft whenever you are ready.", "tr": "Randevuya ihtiyacın yok; ne zaman hazır olursan taslağı gönder." },
+      { "k": "warn", "l": "whenever + GENİŞ ZAMAN (gelecek için 'will' yok)", "en": "Please call me whenever your train arrives at the station, even if it is late.", "tr": "Geç olsa bile trenin istasyona ne zaman varırsa lütfen beni ara.", "n": "GRAMER KURALI: Zaman bağlacı olan 'whenever' yan cümlesinde gelecek anlam için 'will' kullanılmaz: 'whenever you arrive' (asla 'whenever you will arrive' değil)." }
+    ]
+  },
+  "B1-2102": {
+    "ex": "Wherever you travel in Turkey, someone will happily offer you a glass of hot tea.",
+    "ext": "Türkiye'de nereye gidersen git, biri sana memnuniyetle bir bardak sıcak çay ikram eder.",
+    "exs": [
+      { "k": "q", "en": "Can you really work remotely from wherever you find a stable internet connection?", "tr": "Sağlam bir internet bağlantısı bulduğun her yerden gerçekten uzaktan çalışabiliyor musun?" },
+      { "k": "sense", "l": "nerede olursa olsun (seçim serbestisi)", "en": "Feel free to sit wherever you like — none of the seats in this row are reserved.", "tr": "Nereye istersen rahatça otur — bu sıradaki koltukların hiçbiri rezerve değil." },
+      { "k": "warn", "l": "wherever + tam cümle (edat ekleme!)", "en": "She takes a small sketchbook wherever she goes so she can draw interesting buildings.", "tr": "İlginç binalar çizebilmek için gittiği her yere küçük bir eskiz defteri götürür.", "n": "DİKKAT: 'wherever' kendi içinde yön/konum taşır; 'wherever to' veya 'to wherever' gibi gereksiz edat ekleme. 'Wherever she goes' tek başına 'gittiği her yere' demektir." }
+    ]
+  },
+  "B1-2103": {
+    "ex": "I haven't decided yet whether I should apply for the Munich or Berlin internship.",
+    "ext": "Münih stajına mı yoksa Berlin stajına mı başvuracağıma henüz karar vermedim.",
+    "exs": [
+      { "k": "q", "en": "Do you know whether the library stays open on Sunday evenings during exam week?", "tr": "Sınav haftasında kütüphanenin pazar akşamları açık kalıp kalmadığını biliyor musun?" },
+      { "k": "sense", "l": "ister ... ister ... (whether ... or ...)", "en": "Whether we win or lose today, the players should feel proud of their effort.", "tr": "Bugün ister kazanalım ister kaybedelim, oyuncular çabalarıyla gurur duymalı." },
+      { "k": "sense", "l": "whether + to-infinitive (yapıp yapmamak)", "en": "He stood at the crossroads wondering whether to turn left or follow the river.", "tr": "Kavşakta durup sola mı döneceğini yoksa nehri mi takip edeceğini düşündü." },
+      { "k": "sense", "l": "edattan sonra yalnızca 'whether'", "en": "Everything depends on whether the spare part arrives before Friday.", "tr": "Her şey yedek parçanın cumadan önce gelip gelmemesine bağlı." },
+      { "k": "warn", "l": "whether vs if (edat + 'or not' + 'to V1')", "en": "Let me know whether or not you need a ride to the airport tomorrow morning.", "tr": "Yarın sabah havaalanına bırakılmaya ihtiyacın olup olmadığını bana haber ver.", "n": "KRİTİK B1 KURALI: 'whether' ve 'if' ikisi de '-ip -mediği' anlamında kullanılır, AMA şu 3 yerde SADECE 'whether' doğrudur: 1) edattan sonra ('depends on whether'), 2) hemen 'or not' önünde ('whether or not'), 3) 'to + fiil' önünde ('whether to go')." }
+    ]
+  },
+  "B1-2104": {
+    "ex": "Take whichever umbrella is closest to the door, because the rain is getting heavier.",
+    "ext": "Yağmur şiddetlendiği için kapıya en yakın hangi şemsiye varsa onu al.",
+    "exs": [
+      { "k": "q", "en": "Will the discount apply to whichever course I choose from the autumn catalog?", "tr": "İndirim güz kataloğundan hangi kursu seçersem seçeyim geçerli olacak mı?" },
+      { "k": "sense", "l": "sınırlı seçenekler arası (whichever of)", "en": "Whichever of the two routes we take, we will reach the coast before sunset.", "tr": "İki rotadan hangisini seçersek seçelim, gün batımından önce kıyıya ulaşacağız." },
+      { "k": "warn", "l": "whichever (sınırlı seçenek) vs whatever (sınırsız)", "en": "Choose whichever seat gives you more legroom on this five-hour train ride.", "tr": "Bu beş saatlik tren yolculuğunda sana daha fazla diz mesafesi veren hangi koltuksa onu seç.", "n": "FARK: Seçenekler belirli ve sınırlıysa 'whichever' ('whichever bus comes first'), seçenekler sınırsızsa 'whatever' ('whatever you want') kullanılır." }
+    ]
+  },
+  "B1-2107": {
+    "ex": "Whoever left their blue notebook in Room 204 can pick it up at the front desk.",
+    "ext": "Mavi defterini 204 numaralı odada kim bıraktıysa danışmadan alabilir.",
+    "exs": [
+      { "k": "q", "en": "Should we give the spare ticket to whoever replies to the group message first?", "tr": "Yedek bileti grup mesajına ilk cevap veren kimse ona mı verelim?" },
+      { "k": "sense", "l": "kim olursa olsun (zıtlık / koşul)", "en": "Whoever calls while I am in the meeting, please ask them to leave a number.", "tr": "Ben toplantıdayken kim ararsa arasın, lütfen bir numara bırakmasını iste." },
+      { "k": "warn", "l": "whoever + TEKİL fiil (is / leaves / calls)", "en": "Whoever finishes the lab exercise early is welcome to help review the charts.", "tr": "Laboratuvar alıştırmasını erken bitiren herkes grafiklerin kontrolüne yardım edebilir.", "n": "GRAMER KURALI: 'whoever' özne olduğunda 3. tekil şahıs fiil alır ('Whoever arrives first wins'). Ayrıca 'whoever' hem 'her kim' hem 'kim ...-sa' anlamında tek kelimedir." }
+    ]
+  },
+  "B1-1928": {
+    "ex": "Live music echoed throughout the old neighborhood during the three-day summer festival.",
+    "ext": "Üç günlük yaz festivali boyunca canlı müzik eski mahallenin her yerinde yankılandı.",
+    "exs": [
+      { "k": "q", "en": "Did the museum remain open throughout the entire winter renovation?", "tr": "Müze tüm kış tadilatı boyunca açık kalmaya devam etti mi?" },
+      { "k": "sense", "l": "yer: her yerinde / dört bir yanında", "en": "The documentary was filmed throughout Anatolia over four different seasons.", "tr": "Belgesel dört farklı mevsim boyunca Anadolu'nun dört bir yanında çekildi." },
+      { "k": "warn", "l": "throughout = başından sonuna / her yerinde (during'den güçlü)", "en": "She kept calm throughout the entire three-hour oral examination.", "tr": "Üç saatlik sözlü sınavın başından sonuna kadar sakinliğini korudu.", "n": "FARK: 'during' bir sürenin herhangi bir anını da gösterebilir ('during the movie'), ama 'throughout' kesintisiz olarak BAŞINDAN SONUNA veya BİR YERİN HER YERİNDE anlamı verir." }
+    ]
+  },
+  "B1-1999": {
+    "ex": "We found the missing key hidden underneath the heavy doormat by the back porch.",
+    "ext": "Kayıp anahtarı arka verandadaki ağır paspasın altına gizlenmiş hâlde bulduk.",
+    "exs": [
+      { "k": "q", "en": "Did you check underneath the car seats before assuming your passport was lost?", "tr": "Pasaportunun kaybolduğunu varsaymadan önce araba koltuklarının altına baktın mı?" },
+      { "k": "sense", "l": "mecazi: yüzeyin / dış görünüşün altında", "en": "Underneath his strict classroom manner, he is a deeply kind and patient mentor.", "tr": "Sert sınıf içi tavrının altında son derece nazik ve sabırlı bir rehber yatıyor." },
+      { "k": "warn", "l": "underneath = doğrudan altında / kaplı (under'dan daha somut)", "en": "Wear a light thermal layer underneath your waterproof jacket in windy weather.", "tr": "Rüzgârlı havada su geçirmez ceketinin altına ince bir termal katman giy.", "n": "FARK: 'underneath' genellikle bir şeyin tamamen örtülü veya doğrudan alt tarafında olduğunu vurgular; günlük konuşmada zarf olarak tek başına da kullanılabilir ('painted blue underneath')." }
+    ]
+  },
+  "B1-2055": {
+    "ex": "We flew from Istanbul to Lisbon via Rome because the direct flight was sold out.",
+    "ext": "Direkt uçuş tükendiği için İstanbul'dan Lizbon'a Roma üzerinden uçtuk.",
+    "exs": [
+      { "k": "q", "en": "Should I send the signed contract via email or through the student portal?", "tr": "İmzalı sözleşmeyi e-posta aracılığıyla mı yoksa öğrenci portalı üzerinden mi göndereyim?" },
+      { "k": "sense", "l": "bir kişi / kanal aracılığıyla", "en": "She heard about the engineering fellowship via a former classmate.", "tr": "Mühendislik bursunu eski bir sınıf arkadaşı aracılığıyla duydu." },
+      { "k": "warn", "l": "via = üzerinden / aracılığıyla (by + ulaşım aracından farklı)", "en": "All course updates are shared automatically via the mobile app.", "tr": "Tüm ders güncellemeleri mobil uygulama aracılığıyla otomatik olarak paylaşılır.", "n": "KULLANIM: 'via' bir güzergâhtaki ara durağı ('via Frankfurt') veya iletişim/iletim kanalını ('via email / via WhatsApp') gösterir. Ulaşım aracı için ise 'by' kullanılır ('by train', asla 'via train' değil)." }
+    ]
+  },
+  "B1-0690": {
+    "ex": "After three unsuccessful prototypes, the students eventually built a reliable solar pump.",
+    "ext": "Üç başarısız prototipten sonra öğrenciler sonunda güvenilir bir güneş enerjili pompa yaptı.",
+    "exs": [
+      { "k": "q", "en": "How long did it take before your team eventually found the bug in the code?", "tr": "Ekibinin koddaki hatayı sonunda bulması ne kadar sürdü?" },
+      { "k": "sense", "l": "eninde sonunda (gelecek)", "en": "Keep reading twenty minutes a day, and new words will eventually feel effortless.", "tr": "Günde yirmi dakika okumaya devam et; yeni kelimeler eninde sonunda çabasız gelecek." },
+      { "k": "warn", "l": "YALANCI EŞDEĞER: 'eventually' = 'olası / belki' DEĞİLDİR!", "en": "We waited almost an hour in the rain, and the night bus eventually arrived.", "tr": "Yağmurda neredeyse bir saat bekledik ve gece otobüsü sonunda geldi.", "n": "SIK YAPILAN HATA: 'eventually' asla 'olasılıkla / muhtemelen' demek değildir! 'uzun süre veya çaba sonunda, nihayet' demektir. 'Olasılıkla' için 'possibly' veya 'perhaps' kullan." }
+    ]
+  }
+}

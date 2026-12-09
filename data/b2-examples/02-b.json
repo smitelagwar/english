@@ -1,0 +1,931 @@
+{
+  "B2-0147": {
+    "ex": "Always keep an encrypted backup of your thesis on an external drive.",
+    "ext": "Tezinin şifreli bir yedeğini her zaman harici bir diskte sakla.",
+    "exs": [
+      { "k": "q", "en": "Do we have a solid backup plan in case the outdoor generator fails?", "tr": "Açık hava jeneratörü arızalanırsa elimizde sağlam bir yedek plan var mı?" },
+      { "k": "sense", "l": "destek ekibi / takviye", "en": "The patrol officer radioed for backup before approaching the blocked warehouse gate.", "tr": "Devriye polisi kapalı depo kapısına yaklaşmadan önce telsizle takviye istedi." },
+      { "k": "warn", "l": "backup (bitişik: isim) vs back up (ayrı: fiil)", "en": "Our cloud backup runs automatically at two in the morning every Sunday.", "tr": "Bulut yedeğimiz her pazar sabah saat ikide otomatik olarak çalışır.", "n": "YAZIM KURALI: İsim veya sıfat olarak bitişik ('a backup plan', 'cloud backup'), fiil olarak ayrı yazılır ('back up your files')." }
+    ]
+  },
+  "B2-0148": {
+    "ex": "Take two steps backward so the entire stone arch fits inside the camera frame.",
+    "ext": "Taş kemerin tamamının kadraja sığması için geriye doğru iki adım at.",
+    "exs": [
+      { "k": "q", "en": "Can you really recite the whole English alphabet backwards without pausing?", "tr": "İngiliz alfabesinin tamamını duraksamadan gerçekten tersten okuyabiliyor musun?" },
+      { "k": "sense", "l": "deyim: elinden gelen her şeyi yapmak (bend over backwards)", "en": "The guesthouse owners bent over backwards to accommodate our late-night arrival.", "tr": "Pansiyon sahipleri gece geç saatteki varışımızı karşılamak için ellerinden geleni ardına koymadı." },
+      { "k": "warn", "l": "ABD: backward vs İng.: backwards (zarf)", "en": "He glanced backwards over his shoulder before merging into the bike lane.", "tr": "Bisiklet şeridine girmeden önce omzunun üzerinden geriye doğru baktı.", "n": "BÖLGE FARKI: Zarf olarak ABD'de genelde 'backward', İngiltere'de 'backwards' tercih edilir. İsimden önce sıfat olarak yalnızca '-s' olmadan kullanılır ('a backward glance')." }
+    ]
+  },
+  "B2-0149": {
+    "ex": "We strung warm fairy lights across the backyard for our grandparents' anniversary dinner.",
+    "ext": "Büyükanne ve büyükbabamızın yıl dönümü yemeği için arka bahçeye sıcak peri ışıkları astık.",
+    "exs": [
+      { "k": "q", "en": "Did your uncle build that wooden greenhouse in the backyard himself?", "tr": "Amcan arka bahçedeki o ahşap serayı kendi başına mı yaptı?" },
+      { "k": "ex", "en": "Growing tomatoes in a small backyard teaches children patience and daily care.", "tr": "Küçük bir arka bahçede domates yetiştirmek çocuklara sabır ve günlük özen öğretir." }
+    ]
+  },
+  "B2-0150": {
+    "ex": "All visitors must clip a temporary security badge onto their jacket at reception.",
+    "ext": "Tüm ziyaretçiler resepsiyonda geçici bir güvenlik kimlik kartını ceketlerine takmalıdır.",
+    "exs": [
+      { "k": "q", "en": "Have you noticed the tiny embroidered mountain badge on her hiking backpack?", "tr": "Yürüyüş sırt çantasındaki minik işlemeli dağ armasını fark ettin mi?" },
+      { "k": "sense", "l": "onur nişanı / gurur kaynağı (badge of honour)", "en": "The veteran baker wears his flour-dusted apron as a badge of honour.", "tr": "Emektar fırıncı un tozlu önlüğünü bir onur nişanı gibi taşır." }
+    ]
+  },
+  "B2-0151": {
+    "ex": "Skip his morning coffee and even the mildest colleague can turn surprisingly bad-tempered.",
+    "ext": "Sabah kahvesini atlasın, en uysal iş arkadaşı bile şaşırtıcı biçimde huysuzlaşabiliyor.",
+    "exs": [
+      { "k": "q", "en": "Why was the ticket inspector so bad-tempered on this morning's commuter train?", "tr": "Bu sabahki banliyö treninde bilet kontrolörü neden bu kadar aksiydi?" },
+      { "k": "ex", "en": "A bad-tempered debate over parking spots soured the neighbourhood meeting.", "tr": "Park yerleri üzerine huysuz bir tartışma mahalle toplantısının tadını kaçırdı." }
+    ]
+  },
+  "B2-0152": {
+    "ex": "A balanced news report presents verified data alongside viewpoints from every affected group.",
+    "ext": "Dengeli bir haber raporu doğrulanmış verileri etkilenen her kesimin görüşleriyle birlikte sunar.",
+    "exs": [
+      { "k": "q", "en": "How do you maintain a balanced diet when travelling on tight work schedules?", "tr": "Sıkışık iş seyahatlerinde dengeli beslenmeyi nasıl sürdürüyorsun?" },
+      { "k": "ex", "en": "Her balanced judgement earned the respect of both engineers and financial managers.", "tr": "Ölçülü yargısı hem mühendislerin hem finans yöneticilerinin saygısını kazandı." }
+    ]
+  },
+  "B2-0153": {
+    "ex": "The balky old diesel engine coughed twice before finally roaring to life in the frost.",
+    "ext": "İnatçı eski dizel motor ayazda sonunda gürleyerek çalışmadan önce iki kez öksürdü.",
+    "exs": [
+      { "k": "q", "en": "How did the riding instructor calm such a balky young horse so patiently?", "tr": "Binicilik eğitmeni bu kadar huysuz genç bir atı nasıl bu kadar sabırla sakinleştirdi?" },
+      { "k": "ex", "en": "A balky zipper forced me to borrow a safety pin before stepping onto the stage.", "tr": "Söz dinlemeyen bir fermuar sahneye çıkmadan önce çengelli iğne ödünç almama neden oldu." }
+    ]
+  },
+  "B2-0154": {
+    "ex": "The folk singer closed her set with a haunting medieval ballad about lost sailors.",
+    "ext": "Halk şarkıcısı konserini kayıp denizciler hakkında hüzünlü bir orta çağ baladıyla kapattı.",
+    "exs": [
+      { "k": "q", "en": "Which slow acoustic ballad always reminds you of late-night road trips?", "tr": "Hangi yavaş akustik balad sana her zaman gece yolculuklarını hatırlatır?" },
+      { "k": "ex", "en": "Traditional ballads passed local history down orally long before printed books existed.", "tr": "Geleneksel öykülü türküler basılı kitaplar yokken bile yerel tarihi sözlü olarak aktardı." }
+    ]
+  },
+  "B2-0155": {
+    "ex": "Tickets for the national ballet's winter performance of Swan Lake sold out in two hours.",
+    "ext": "Ulusal balenin kış dönemi Kuğu Gölü temsili için biletler iki saatte tükendi.",
+    "exs": [
+      { "k": "q", "en": "How many years of daily practice does professional classical ballet demand?", "tr": "Profesyonel klasik bale kaç yıl boyunca günlük çalışma gerektirir?" },
+      { "k": "warn", "l": "telaffuz: sondaki 't' OKUNMAZ (/ˈbæleɪ/)", "en": "She took up adult ballet classes mainly to strengthen her posture and balance.", "tr": "Duruşunu ve dengesini güçlendirmek için yetişkin bale derslerine başladı.", "n": "TELAFFUZ TUZAĞI: Fransızca kökenli 'ballet' kelimesinde sondaki 't' harfi okunmaz: /ˈbæleɪ/ (İng.) veya /bæˈleɪ/ (ABD)." }
+    ]
+  },
+  "B2-0156": {
+    "ex": "Union members voted by secret ballot to accept the revised four-day shift proposal.",
+    "ext": "Sendika üyeleri güncellenen dört günlük vardiya teklifini kabul etmek için gizli oyla oy kullandı.",
+    "exs": [
+      { "k": "q", "en": "How many local candidates appear on the municipal ballot this Sunday?", "tr": "Bu pazar belediye oy pusulasında kaç yerel aday yer alıyor?" },
+      { "k": "sense", "l": "kura / çekilişle bilet seçimi", "en": "Marathon runners enter an online ballot because demand far exceeds race capacity.", "tr": "Talep yarış kapasitesini fazlasıyla aştığı için maraton koşucuları çevrimiçi kuraya katılıyor." }
+    ]
+  },
+  "B2-0157": {
+    "ex": "The municipality introduced a daytime ban on heavy delivery trucks inside the historic bazaar.",
+    "ext": "Belediye, tarihi çarşı içinde ağır nakliye kamyonlarına gündüz yasağı getirdi.",
+    "exs": [
+      { "k": "q", "en": "Should national parks ban single-use plastic bottles across all hiking trails?", "tr": "Milli parklar tüm yürüyüş parkurlarında tek kullanımlık plastik şişeleri yasaklamalı mı?" },
+      { "k": "sense", "l": "fiil: birini bir şeyden men etmek (ban sb from + V-ing)", "en": "Referees banned the coach from attending two league fixtures after his outburst.", "tr": "Hakemler patlamasının ardından antrenörü iki lig maçına katılmaktan men etti." },
+      { "k": "sense", "l": "yasağı kaldırmak / uygulamak (impose / lift a ban)", "en": "Health authorities lifted the swimming ban once water samples returned to safe levels.", "tr": "Su örnekleri güvenli düzeye dönünce sağlık yetkilileri yüzme yasağını kaldırdı." },
+      { "k": "warn", "l": "EDATLAR: a ban ON sth (isim) vs ban sb FROM + V-ing (fiil)", "en": "The library strictly bans visitors from bringing hot drinks near archival manuscripts.", "tr": "Kütüphane, ziyaretçilerin arşiv el yazmalarının yakınına sıcak içecek getirmesini kesinlikle yasaklıyor.", "n": "EDAT KURALI: İsimle 'a ban ON + isim' ('a ban on smoking'), fiille 'ban someone FROM + V-ing' ('ban him from driving') kullanılır; asla 'ban to do' deme!" }
+    ]
+  },
+  "B2-0158": {
+    "ex": "The investment banker explained how interest-rate shifts influence long-term infrastructure bonds.",
+    "ext": "Yatırım bankacısı faiz oranı değişimlerinin uzun vadeli altyapı tahvillerini nasıl etkilediğini açıkladı.",
+    "exs": [
+      { "k": "q", "en": "Did the central banker hint at lower borrowing costs later in the quarter?", "tr": "Merkez bankası yetkilisi çeyreğin ilerleyen dönemlerinde daha düşük borçlanma maliyetine işaret etti mi?" },
+      { "k": "ex", "en": "After a decade as a corporate banker, she left finance to open a coastal vineyard.", "tr": "On yıl kurumsal bankacılık yaptıktan sonra finansı bırakıp kıyıda bir bağ açtı." }
+    ]
+  },
+  "B2-0159": {
+    "ex": "A single uninsured warehouse fire nearly bankrupted the family-owned furniture business.",
+    "ext": "Sigortasız tek bir depo yangını aile şirketi olan mobilya işletmesini neredeyse iflas ettirdi.",
+    "exs": [
+      { "k": "q", "en": "Could prolonged shipping disruptions bankrupt small independent bookshops?", "tr": "Uzun süreli lojistik aksamaları küçük bağımsız kitapçıları iflasa sürükleyebilir mi?" },
+      { "k": "ex", "en": "Endless legal fees would bankrupt any individual trying to challenge the patent alone.", "tr": "Bitmek bilmeyen avukatlık ücretleri patente tek başına itiraz etmeye çalışan herkesi iflas ettirir." }
+    ]
+  },
+  "B2-0160": {
+    "ex": "Rapid expansion funded by expensive debt eventually forced the airline into bankruptcy.",
+    "ext": "Pahalı borçla finanse edilen hızlı büyüme sonunda havayolunu iflasa sürükledi.",
+    "exs": [
+      { "k": "q", "en": "What happens to unpaid employee wages when a retailer files for bankruptcy?", "tr": "Bir perakendeci iflas başvurusunda bulunduğunda ödenmemiş çalışan maaşlarına ne olur?" },
+      { "k": "warn", "l": "kalıplar: file for / declare / face bankruptcy", "en": "Emergency restructuring saved the historic shipyard from bankruptcy.", "tr": "Acil yeniden yapılandırma tarihi tersaneyi iflastan kurtardı.", "n": "EŞDİZİM: 'iflas başvurusu yapmak' = 'file for bankruptcy'; 'iflas ilan etmek' = 'declare bankruptcy' (sıfat olarak 'go bankrupt')." }
+    ]
+  },
+  "B2-0161": {
+    "ex": "Every Friday afternoon, retirees gather at the corner barbershop to chat and play backgammon.",
+    "ext": "Her cuma öğleden sonra emekliler sohbet edip tavla oynamak için köşedeki berberde toplanıyor.",
+    "exs": [
+      { "k": "q", "en": "Does that old-fashioned barbershop near the square still take walk-in customers?", "tr": "Meydanın yanındaki o eski usul berber dükkanı hâlâ randevusuz müşteri alıyor mu?" },
+      { "k": "ex", "en": "The scent of cedar cologne drifted out of the open barbershop door.", "tr": "Açık berber kapısından dışarı sedir kolonyası kokusu yayılıyordu." }
+    ]
+  },
+  "B2-0162": {
+    "ex": "Golden fields of ripe barley rippled across the Anatolian plateau in the June breeze.",
+    "ext": "Olgunlaşmış altın sarısı arpa tarlaları haziran esintisinde Anadolu yaylasında dalgalanıyordu.",
+    "exs": [
+      { "k": "q", "en": "Have you ever tried traditional pearl barley soup with roasted mushrooms?", "tr": "Közlenmiş mantarlı geleneksel aşurelik arpa çorbasını hiç denedin mi?" },
+      { "k": "ex", "en": "Because barley tolerates dry soils well, ancient farmers relied on it heavily.", "tr": "Arpa kurak topraklara iyi dayandığı için antik çiftçiler ona büyük ölçüde güvendi." }
+    ]
+  },
+  "B2-0163": {
+    "ex": "The architects converted a nineteenth-century stone barn into a bright community studio.",
+    "ext": "Mimarlar on dokuzuncu yüzyıldan kalma taş ahırı aydınlık bir topluluk stüdyosuna dönüştürdü.",
+    "exs": [
+      { "k": "q", "en": "Did the farmer stack all the dry hay bales inside the barn before the rain began?", "tr": "Çiftçi yağmur başlamadan önce tüm kuru saman balyalarını samanlığa istifledi mi?" },
+      { "k": "ex", "en": "Barn owls often nest quietly in the high rafters of old wooden barns.", "tr": "Peçeli baykuşlar sık sık eski ahşap ambarların yüksek kirişlerine sessizce yuva yapar." }
+    ]
+  },
+  "B2-0164": {
+    "ex": "When the brass barometer on the cabin wall dropped sharply, the skipper shortened the sails.",
+    "ext": "Kamara duvarındaki pirinç barometre keskin biçimde düşünce kaptan yelkenleri küçülttü.",
+    "exs": [
+      { "k": "q", "en": "Do economists still view housing starts as a reliable barometer of consumer confidence?", "tr": "Ekonomistler yeni konut başlangıçlarını hâlâ tüketici güveninin güvenilir bir göstergesi olarak görüyor mu?" },
+      { "k": "sense", "l": "mecazi: nabız ölçen gösterge (barometer of)", "en": "Small-town cafe foot traffic often acts as an early barometer of local economic health.", "tr": "Küçük kasaba kafelerindeki müşteri yoğunluğu çoğu zaman yerel ekonominin erken bir göstergesi gibi işler." }
+    ]
+  },
+  "B2-0165": {
+    "ex": "Decades of overgrazing turned the once lush hillside into barren, dusty rock.",
+    "ext": "Onlarca yıllık aşırı otlatma bir zamanlar yemyeşil olan yamacı çorak, tozlu kayalığa dönüştürdü.",
+    "exs": [
+      { "k": "q", "en": "How did drip irrigation help farmers revive such barren highland plots?", "tr": "Damla sulama, çiftçilerin bu kadar verimsiz yayla arazilerini canlandırmasına nasıl yardımcı oldu?" },
+      { "k": "sense", "l": "mecazi: ilhamsız / sonuçsuz / kısır", "en": "After a barren spell of six months without a goal, the striker scored twice.", "tr": "Golsüz geçen altı aylık kısır bir dönemin ardından forvet iki gol attı." }
+    ]
+  },
+  "B2-0166": {
+    "ex": "Shared humour quickly broke down the language barrier between the visiting students.",
+    "ext": "Ortak mizah, misafir öğrenciler arasındaki dil engelini hızla yıktı.",
+    "exs": [
+      { "k": "q", "en": "What is the biggest barrier preventing small manufacturers from exporting directly?", "tr": "Küçük üreticilerin doğrudan ihracat yapmasını engelleyen en büyük bariyer nedir?" },
+      { "k": "sense", "l": "fiziksel bariyer / set (crash/ticket barrier)", "en": "Tap your transit card gently against the yellow sensor to open the metro barrier.", "tr": "Metro turnike bariyerini açmak için ulaşım kartını sarı sensöre hafifçe okut." },
+      { "k": "warn", "l": "kalıp: a barrier TO + isim / V-ing", "en": "High upfront fees remain a major barrier to adopting heat pumps in older flats.", "tr": "Yüksek başlangıç ücretleri eski dairelerde ısı pompasına geçişin önündeki en büyük engel olmayı sürdürüyor.", "n": "EDAT KURALI: '... önündeki engel' derken 'barrier TO + isim / V-ing' kullanılır ('a barrier to learning / to entry')." }
+    ]
+  },
+  "B2-0167": {
+    "ex": "The bartender mixed a crisp alcohol-free ginger spritz with fresh rosemary.",
+    "ext": "Barmen taze biberiye ile ferah, alkolsüz bir zencefil kokteyli hazırladı.",
+    "exs": [
+      { "k": "q", "en": "Did the friendly bartender remember our usual table from last summer?", "tr": "Güler yüzlü barmen geçen yazdan her zamanki masamızı hatırladı mı?" },
+      { "k": "ex", "en": "Working weekends as a hotel bartender helped him practise conversational English.", "tr": "Hafta sonları otel barmeni olarak çalışması günlük İngilizce konuşma pratiği yapmasına yardımcı oldu." }
+    ]
+  },
+  "B2-0168": {
+    "ex": "Restorers carefully cleaned the marble dome of the sixteenth-century Ottoman bathhouse.",
+    "ext": "Restoratörler on altıncı yüzyıldan kalma Osmanlı hamamının mermer kubbesini özenle temizledi.",
+    "exs": [
+      { "k": "q", "en": "Is the historic thermal bathhouse in Bursa still open to evening visitors?", "tr": "Bursa'daki tarihi termal hamam akşam ziyaretçilerine hâlâ açık mı?" },
+      { "k": "ex", "en": "After hiking in icy wind, soaking in a traditional Japanese bathhouse felt heavenly.", "tr": "Buz gibi rüzgârda yürüdükten sonra geleneksel bir Japon hamamında ısınmak harika hissettirdi." }
+    ]
+  },
+  "B2-0169": {
+    "ex": "Silent cypress groves now cover the historic Gallipoli battlefield overlooking the strait.",
+    "ext": "Sessiz selvi koruları artık boğaza bakan tarihi Gelibolu savaş alanını kaplıyor.",
+    "exs": [
+      { "k": "q", "en": "How do historians reconstruct troop movements across a centuries-old battlefield?", "tr": "Tarihçiler yüzyıllar öncesinden kalma bir muharebe meydanındaki birlik hareketlerini nasıl yeniden canlandırıyor?" },
+      { "k": "sense", "l": "mecazi: kıyasıya rekabet alanı", "en": "Streaming prices have turned living-room television into a fierce commercial battlefield.", "tr": "Yayın platformu fiyatları salon televizyonunu kıyasıya bir ticari savaş alanına çevirdi." }
+    ]
+  },
+  "B2-0170": {
+    "ex": "Airport customs teams often train beagles because of their gentle temperament and keen nose.",
+    "ext": "Havalimanı gümrük ekipleri uysal mizaçları ve keskin koku alma duyuları nedeniyle sık sık beagle cinsi köpekleri eğitir.",
+    "exs": [
+      { "k": "q", "en": "Does your neighbour's beagle still follow every tempting scent along the park path?", "tr": "Komşunun beagle köpeği park yolundaki her cezbedici kokunun peşine hâlâ takılıyor mu?" },
+      { "k": "ex", "en": "Our energetic beagle needs at least an hour of brisk walking every morning.", "tr": "Enerjik beagle köpeğimizin her sabah en az bir saat tempolu yürüyüşe ihtiyacı var." }
+    ]
+  },
+  "B2-0171": {
+    "ex": "A pelican can scoop several litres of water and fish into the pouch beneath its long beak.",
+    "ext": "Bir pelikan uzun gagasının altındaki keseye birkaç litre su ve balığı tek seferde doldurabilir.",
+    "exs": [
+      { "k": "q", "en": "Why does a woodpecker's sturdy beak not suffer damage when hammering hard bark?", "tr": "Ağaçkakanın sağlam gagası sert ağaç kabuğunu oyarken neden zarar görmez?" },
+      { "k": "ex", "en": "The swallow flew back to the eaves carrying insects in its tiny beak.", "tr": "Kırlangıç minik gagasında böceklerle saçakların altına geri uçtu." }
+    ]
+  },
+  "B2-0172": {
+    "ex": "Exposed cedar beams give the renovated loft apartment a warm, rustic character.",
+    "ext": "Açıkta bırakılan sedir kirişler yenilenmiş çatı katı dairesine sıcak ve rustik bir karakter katıyor.",
+    "exs": [
+      { "k": "q", "en": "Could you aim the torch beam slightly lower so we can read the trail sign?", "tr": "Patika tabelasını okuyabilmemiz için fener ışınını biraz daha aşağı tutabilir misin?" },
+      { "k": "sense", "l": "ışık / lazer ışını (beam of light / laser beam)", "en": "A narrow beam of sunlight broke through the storm clouds and lit up the bay.", "tr": "Dar bir güneş ışını fırtına bulutlarını yarıp koyu aydınlattı." },
+      { "k": "sense", "l": "geniş, ışıltılı gülümseme", "en": "When her name was announced, she walked onto the stage with a radiant beam.", "tr": "Adı anons edildiğinde sahneye yüzünde ışıltılı bir gülümsemeyle yürüdü." },
+      { "k": "sense", "l": "jimnastik denge aleti (balance beam)", "en": "The gymnast held a steady handstand on the narrow balance beam for five seconds.", "tr": "Jimnastikçi dar denge aletinin üzerinde beş saniye boyunca sabit amutta durdu." }
+    ]
+  },
+  "B2-0173": {
+    "ex": "Previous work experience in hospitality has a direct bearing on how smoothly you handle clients.",
+    "ext": "Konaklama sektöründeki önceki iş deneyiminin müşterileri ne kadar rahat yönettiğinle doğrudan ilgisi vardır.",
+    "exs": [
+      { "k": "q", "en": "Did the hikers pause at the ridge to get their bearings with a map and compass?", "tr": "Yürüyüşçüler harita ve pusulayla yönlerini bulmak için sırtta durakladı mı?" },
+      { "k": "sense", "l": "yönünü bulmak / kaybetmek (get/lose one's bearings)", "en": "After emerging from the vast subway station, I needed a minute to get my bearings.", "tr": "Devasa metro istasyonundan çıktıktan sonra yönümü bulmak için bir dakikaya ihtiyacım oldu." },
+      { "k": "sense", "l": "vakur duruş / tavır", "en": "Even in casual clothes, the retired conductor kept an upright, dignified bearing.", "tr": "Günlük kıyafetler içinde bile emekli orkestra şefi dik ve vakur duruşunu korudu." },
+      { "k": "sense", "l": "mekanik rulman / yatak (ball bearing)", "en": "Replacing the worn wheel bearing stopped the metallic hum above seventy kilometres per hour.", "tr": "Aşınmış tekerlek rulmanını değiştirmek saatte yetmiş kilometrenin üzerindeki metalik uğultuyu kesti." }
+    ]
+  },
+  "B2-0174": {
+    "ex": "Volunteers planted olive trees and rosemary beds to beautify the bare concrete plaza.",
+    "ext": "Gönüllüler çıplak beton meydanı güzelleştirmek için zeytin ağaçları ve biberiye tarhları dikti.",
+    "exs": [
+      { "k": "q", "en": "How can small street murals beautify neglected pedestrian underpasses?", "tr": "Küçük sokak duvar resimleri bakımsız yaya alt geçitlerini nasıl güzelleştirebilir?" },
+      { "k": "ex", "en": "The coastal town launched a spring grant scheme to beautify historic shopfronts.", "tr": "Sahil kasabası tarihi dükkân cephelerini süslemek için bahar hibe programı başlattı." }
+    ]
+  },
+  "B2-0175": {
+    "ex": "Across the misty valley, we could hear a stag bellowing to warn off rivals.",
+    "ext": "Sisli vadinin ötesinden bir erkek geyiğin rakiplerini uyarmak için böğürdüğünü duyabiliyorduk.",
+    "exs": [
+      { "k": "q", "en": "Why did the drill sergeant bellow orders across the parade ground instead of using a microphone?", "tr": "Eğitim çavuşu mikrofon kullanmak yerine talim alanında neden avazı çıktığı kadar emir haykırdı?" },
+      { "k": "ex", "en": "The ferryman bellowed a final warning just before raising the wooden gangplank.", "tr": "Feribot görevlisi ahşap iskeleyi kaldırmadan hemen önce son bir uyarı haykırdı." }
+    ]
+  },
+  "B2-0176": {
+    "ex": "Please check the overhead lockers carefully so you leave no personal belongings behind.",
+    "ext": "Hiçbir kişisel eşyanızı geride bırakmamak için lütfen baş üstü dolaplarını dikkatle kontrol edin.",
+    "exs": [
+      { "k": "q", "en": "Did all of your belongings arrive safely when the shipping crate reached Rotterdam?", "tr": "Nakliye sandığı Rotterdam'a ulaştığında tüm eşyaların sağ salim geldi mi?" },
+      { "k": "warn", "l": "DAİMA ÇOĞULDUR ('belongings ARE...', asla 'a belonging' değil)", "en": "Everything she owned fit into two suitcases, and her belongings were already packed.", "tr": "Sahip olduğu her şey iki bavula sığdı ve eşyaları şimdiden toplanmıştı.", "n": "GRAMER KURALI: 'kişisel eşyalar' anlamında 'belongings' her zaman '-s' takısıyla ve çoğul fiille kullanılır ('My belongings are in the locker')." }
+    ]
+  },
+  "B2-0177": {
+    "ex": "Short fifteen-minute walks after meals are surprisingly beneficial to digestion and blood sugar.",
+    "ext": "Yemeklerden sonra on beş dakikalık kısa yürüyüşler sindirim ve kan şekeri için şaşırtıcı derecede faydalıdır.",
+    "exs": [
+      { "k": "q", "en": "How can a mutually beneficial partnership help both local growers and urban cafes?", "tr": "Karşılıklı yarar sağlayan bir ortaklık hem yerel üreticilere hem şehir kafelerine nasıl yardımcı olabilir?" },
+      { "k": "warn", "l": "kalıp: beneficial TO (veya FOR) + isim", "en": "Learning basic touch-typing proved hugely beneficial to her daily productivity.", "tr": "Temel on parmak yazmayı öğrenmek günlük verimliliği açısından son derece yararlı oldu.", "n": "EDAT & YAZIM: 'beneficial TO' en yaygın akademik kalıptır ('for' da kabul edilir). 'beneficent' (hayırsever) ile karıştırma." }
+    ]
+  },
+  "B2-0178": {
+    "ex": "The village school owed its modern science lab to the quiet benevolence of a retired alumnus.",
+    "ext": "Köy okulu modern fen laboratuvarını emekli bir mezunun sessiz hayırseverliğine borçluydu.",
+    "exs": [
+      { "k": "q", "en": "How do historians separate genuine benevolence from political image-building in royal charities?", "tr": "Tarihçiler kraliyet hayır işlerinde gerçek iyilikseverliği siyasi imaj çalışmasından nasıl ayırıyor?" },
+      { "k": "ex", "en": "Her warmth and benevolence turned the cold hospital ward into a welcoming space.", "tr": "Sıcaklığı ve merhameti soğuk hastane servisini huzurlu bir mekâna dönüştürdü." }
+    ]
+  },
+  "B2-0179": {
+    "ex": "Everyone remembered the headmaster as a strict yet deeply benevolent mentor.",
+    "ext": "Herkes okul müdürünü katı ama son derece iyi niyetli bir rehber olarak hatırlıyordu.",
+    "exs": [
+      { "k": "q", "en": "Which benevolent neighbourhood fund covered winter heating bills for elderly residents?", "tr": "Yaşlı sakinlerin kış ısınma faturalarını hangi hayırsever mahalle fonu karşıladı?" },
+      { "k": "ex", "en": "She smiled with a benevolent patience as the nervous intern restarted his slides.", "tr": "Gergin stajyer slaytlarını baştan başlatırken sevecen bir sabırla gülümsedi." }
+    ]
+  },
+  "B2-0180": {
+    "ex": "Wild blackberries and blueberries are packed with antioxidants — every tiny berry counts.",
+    "ext": "Yabani böğürtlen ve yaban mersini antioksidan doludur; her minik meyve önemlidir.",
+    "exs": [
+      { "k": "q", "en": "Which summer berry pairs best with thick strained yoghurt and local pine honey?", "tr": "Hangi yaz meyvesi koyu süzme yoğurt ve yerel çam balıyla en iyi uyumu sağlar?" },
+      { "k": "ex", "en": "Never eat an unfamiliar forest berry unless a trained botanist confirms it is safe.", "tr": "Eğitimli bir botanikçi güvenli olduğunu doğrulamadıkça tanımadığın bir orman meyvesini asla yeme." }
+    ]
+  },
+  "B2-0181": {
+    "ex": "The university bestowed an honorary doctorate on the marine biologist for four decades of research.",
+    "ext": "Üniversite, kırk yıllık araştırmaları nedeniyle deniz biyoloğuna fahri doktora unvanı bahşetti.",
+    "exs": [
+      { "k": "q", "en": "On whom did the academy bestow its lifetime achievement medal this autumn?", "tr": "Akademi bu sonbahar yaşam boyu başarı madalyasını kime layık gördü?" },
+      { "k": "warn", "l": "resmi kalıp: bestow SOMETHING ON / UPON SOMEONE", "en": "Few critics bestow such unreserved praise upon a debut architectural design.", "tr": "Çok az eleştirmen ilk kez yapılan bir mimari tasarıma bu kadar koşulsuz övgü bahşeder.", "n": "EDAT & ÜSLUP: 'bestow' yüksek/resmi üslupludur ve her zaman 'bestow + ödül/onur + ON/UPON + kişi' kalıbıyla kullanılır." }
+    ]
+  },
+  "B2-0182": {
+    "ex": "Her debut historical novel unexpectedly became an international bestseller within six weeks.",
+    "ext": "İlk tarihi romanı altı hafta içinde beklenmedik biçimde uluslararası çok satan bir kitap oldu.",
+    "exs": [
+      { "k": "q", "en": "Do you usually pick up the latest bestseller or prefer quieter backlist classics?", "tr": "Genelde en son çok satan kitabı mı alırsın yoksa daha sakin klasik eserleri mi tercih edersin?" },
+      { "k": "ex", "en": "Our insulated steel flask has been the shop's undisputed bestseller all winter.", "tr": "Yalıtımlı çelik termosumuz tüm kış boyunca mağazanın tartışmasız en çok satan ürünü oldu." }
+    ]
+  },
+  "B2-0183": {
+    "ex": "He promised never to betray his colleague's confidence, even under intense pressure.",
+    "ext": "Yoğun baskı altında bile iş arkadaşının güvenine asla ihanet etmeyeceğine söz verdi.",
+    "exs": [
+      { "k": "q", "en": "How did a tiny hesitation in her voice betray how nervous she really felt?", "tr": "Sesindeki minicik bir tereddüt aslında ne kadar gergin hissettiğini nasıl ele verdi?" },
+      { "k": "sense", "l": "istemsizce belli etmek / ele vermek (duygu, iz)", "en": "His faint smile betrayed his relief when the flight finally cleared the storm.", "tr": "Uçuş sonunda fırtınadan çıkınca hafif gülümsemesi rahatladığını ele verdi." },
+      { "k": "sense", "l": "ilkelerine ters düşmek", "en": "Cutting safety checks just to hit a deadline would betray our core engineering values.", "tr": "Sırf teslim tarihini tutturmak için güvenlik kontrollerini kesmek temel mühendislik değerlerimize ihanet olur." }
+    ]
+  },
+  "B2-0184": {
+    "ex": "The maze of unlabelled bus platforms completely bewildered first-time arrivals at the terminal.",
+    "ext": "Etiketsiz otobüs peronlarından oluşan labirent terminale ilk kez gelenleri tamamen şaşkına çevirdi.",
+    "exs": [
+      { "k": "q", "en": "Why do legal contracts use archaic clauses that bewilder ordinary readers?", "tr": "Yasal sözleşmeler sıradan okuyucuların kafasını karıştıran eskimiş maddeleri neden kullanıyor?" },
+      { "k": "ex", "en": "The sudden reversal of the referee's decision bewildered both players and commentators.", "tr": "Hakemin kararından ani dönüşü hem oyuncuları hem yorumcuları şaşkına çevirdi." }
+    ]
+  },
+  "B2-0185": {
+    "ex": "She stared at the unexpected customs invoice in complete bewilderment.",
+    "ext": "Beklenmedik gümrük faturasına tam bir şaşkınlık içinde baktı.",
+    "exs": [
+      { "k": "q", "en": "Could you sense the audience's bewilderment when the play ended abruptly mid-dialogue?", "tr": "Oyun diyaloğun ortasında aniden bitince seyircilerin yaşadığı kafa karışıklığını hissedebildin mi?" },
+      { "k": "ex", "en": "His initial bewilderment gave way to laughter once he realised it was a surprise party.", "tr": "Bunun bir sürpriz parti olduğunu anlayınca ilk şaşkınlığı yerini kahkahaya bıraktı." }
+    ]
+  },
+  "B2-0186": {
+    "ex": "Three international consortia bid to construct the new high-speed rail tunnel.",
+    "ext": "Üç uluslararası konsorsiyum yeni yüksek hızlı tren tünelini inşa etmek için teklif verdi.",
+    "exs": [
+      { "k": "q", "en": "How high are you willing to bid for that first-edition antique atlas at the auction?", "tr": "Açık artırmada o ilk baskı antika atlas için fiyatı ne kadar artırmaya razısın?" },
+      { "k": "sense", "l": "veda etmek / iyi geceler dilemek (bid farewell / goodnight)", "en": "Neighbours gathered at the harbour to bid farewell to the departing research vessel.", "tr": "Komşular ayrılan araştırma gemisine veda etmek için limanda toplandı." },
+      { "k": "warn", "l": "DÜZENSİZ FİİL: bid – bid – bid (açık artırma/ihale)", "en": "She bid two hundred euros on the vintage camera and won it right before the bell.", "tr": "Eski fotoğraf makinesine iki yüz avro teklif verdi ve zil çalmadan hemen önce kazandı.", "n": "DÜZENSİZ ÇEKİM: İhale/teklif verme anlamında 'bid' geçmiş zamanda değişmez: 'bid - bid - bid' (asla 'bidded' değil!). 'bid farewell' kalıbında bazen 'bade' de görülür." }
+    ]
+  },
+  "B2-0187": {
+    "ex": "Competitive bidding pushed the price of the rare manuscript far above initial estimates.",
+    "ext": "Rekabetçi açık artırma, nadir el yazmasının fiyatını ilk tahminlerin çok üzerine çıkardı.",
+    "exs": [
+      { "k": "q", "en": "At what price did the online bidding start for the restored vintage motorcycle?", "tr": "Restore edilmiş eski motosiklet için çevrimiçi teklif verme hangi fiyattan başladı?" },
+      { "k": "sense", "l": "deyim: birinin emrini/isteğini yerine getirmek (do someone's bidding)", "en": "An independent auditor refuses to do the bidding of any single shareholder.", "tr": "Bağımsız bir denetçi tek bir hissedarın emriyle hareket etmeyi reddeder." }
+    ]
+  },
+  "B2-0188": {
+    "ex": "She packed a quick-drying swimsuit, a striped bikini, and a wide-brimmed sunhat for Bodrum.",
+    "ext": "Bodrum için çabuk kuruyan bir mayo, çizgili bir bikini ve geniş kenarlı bir güneş şapkası koydu.",
+    "exs": [
+      { "k": "q", "en": "Why did the 1946 debut of the two-piece bikini spark such heated newspaper headlines?", "tr": "İki parçalı bikininin 1946'daki ilk çıkışı neden bu kadar hararetli gazete manşetlerine yol açtı?" },
+      { "k": "ex", "en": "Rinsing your bikini in cold fresh water right after swimming helps preserve the elastic.", "tr": "Yüzdükten hemen sonra bikinini soğuk tatlı suyla durulamak lastiğini korumaya yardımcı olur." }
+    ]
+  },
+  "B2-0189": {
+    "ex": "Global solar capacity passed another major milestone after investments topped several billion dollars.",
+    "ext": "Yatırımlar birkaç milyar doları aştıktan sonra küresel güneş enerjisi kapasitesi yeni bir eşiği daha geçti.",
+    "exs": [
+      { "k": "q", "en": "How many billion people worldwide now rely on mobile phones for daily banking?", "tr": "Dünya genelinde kaç milyar insan artık günlük bankacılık için cep telefonlarına güveniyor?" },
+      { "k": "warn", "l": "SAYI + billion (tekil) vs billions OF (çoğul)", "en": "Our galaxy alone contains billions of stars, and this telescope maps two billion of them.", "tr": "Yalnızca bizim galaksimiz milyarlarca yıldız içerir ve bu teleskop bunların iki milyarını haritalar.", "n": "GRAMER KURALI: Önünde kesin sayı varsa '-s' ALMAZ ('three billion euros', asla 'three billions'). Belirsiz çoklukta ise 'billions OF + çoğul isim' olur." }
+    ]
+  },
+  "B2-0190": {
+    "ex": "Traditional bookbinders stitch and bind leather editions by hand so the spine opens flat.",
+    "ext": "Geleneksel ciltçiler sırtı düz açılsın diye deri baskıları elle dikip ciltler.",
+    "exs": [
+      { "k": "q", "en": "Does this preliminary letter legally bind either party before the final contract is signed?", "tr": "Bu ön mektup nihai sözleşme imzalanmadan önce taraflardan herhangi birini hukuken bağlar mı?" },
+      { "k": "sense", "l": "birbirine bağlamak / birleştirmek (ortak bağ)", "en": "Shared memories of those coastal summers still bind the five childhood friends together.", "tr": "O sahil yazlarının ortak anıları beş çocukluk arkadaşını hâlâ birbirine bağlıyor." },
+      { "k": "sense", "l": "bağlamak / sarmak (paket, yara, malzeme)", "en": "Egg yolk helps bind the finely chopped herbs and breadcrumbs into firm patties.", "tr": "Yumurta sarısı ince doğranmış otları ve galeta ununu dağılmayan köfteler hâlinde birbirine bağlamaya yardımcı olur." },
+      { "k": "warn", "l": "DÜZENSİZ FİİL: bind – bound – bound", "en": "The treaty bound all twelve coastal nations to share real-time weather buoy readings.", "tr": "Antlaşma on iki kıyı ülkesinin tamamını anlık hava şamandırası verilerini paylaşmaya mecbur kıldı.", "n": "DÜZENSİZ ÇEKİM: 'bind' geçmiş zamanda 'bound' olur ('bind - bound - bound'). Ayrıca 'be bound to' kalıbı 'kesinlikle olmak' demektir." }
+    ]
+  },
+  "B2-0191": {
+    "ex": "Please email a hundred-word speaker bio and a high-resolution headshot before Friday.",
+    "ext": "Lütfen cumadan önce yüz kelimelik bir konuşmacı biyografisi ve yüksek çözünürlüklü bir portre fotoğrafı e-postayla gönder.",
+    "exs": [
+      { "k": "q", "en": "Did you update your short profile bio after switching to the embedded systems team?", "tr": "Gömülü sistemler ekibine geçtikten sonra kısa profil özgeçmişini güncelledin mi?" },
+      { "k": "ex", "en": "A crisp author bio on the back cover tells readers why the writer knows the subject.", "tr": "Arka kapaktaki özlü bir yazar biyografisi okurlara yazarın konuyu neden iyi bildiğini gösterir." }
+    ]
+  },
+  "B2-0192": {
+    "ex": "Jet lag happens when rapid flight across time zones disrupts your internal biological clock.",
+    "ext": "Jet lag, zaman dilimleri arasındaki hızlı uçuşun iç biyolojik saatini bozmasıyla ortaya çıkar.",
+    "exs": [
+      { "k": "q", "en": "What distinguishes biological diversity within a coral reef from that of an open ocean?", "tr": "Mercan resifindeki biyolojik çeşitliliği açık okyanustakinden ayıran nedir?" },
+      { "k": "ex", "en": "She maintained a warm bond with both her adoptive and biological families.", "tr": "Hem kendisini evlat edinen hem de biyolojik ailesiyle sıcak bir bağ sürdürdü." }
+    ]
+  },
+  "B2-0193": {
+    "ex": "Advances in agricultural biotechnology are producing drought-tolerant wheat varieties.",
+    "ext": "Tarımsal biyoteknolojideki ilerlemeler kuraklığa dayanıklı buğday çeşitleri üretiyor.",
+    "exs": [
+      { "k": "q", "en": "How is medical biotechnology speeding up the development of personalised vaccines?", "tr": "Tıbbi biyoteknoloji kişiselleştirilmiş aşıların geliştirilmesini nasıl hızlandırıyor?" },
+      { "k": "ex", "en": "The university opened a dedicated biotechnology incubator next to its teaching hospital.", "tr": "Üniversite eğitim hastanesinin yanında özel bir biyoteknoloji kuluçka merkezi açtı." }
+    ]
+  },
+  "B2-0194": {
+    "ex": "Grandfather hung the canary's brass birdcage on the shaded balcony every morning.",
+    "ext": "Dedem her sabah kanaryanın pirinç kuş kafesini gölge balkona asardı.",
+    "exs": [
+      { "k": "q", "en": "Shouldn't a pet parrot's birdcage be wide enough for it to stretch both wings comfortably?", "tr": "Evcil bir papağanın kuş kafesi her iki kanadını da rahatça açabileceği kadar geniş olmamalı mı?" },
+      { "k": "ex", "en": "He cleaned the birdcage perch and refilled the ceramic seed cup before breakfast.", "tr": "Kahvaltıdan önce kuş kafesinin tüneğini temizleyip seramik yem kabını doldurdu." }
+    ]
+  },
+  "B2-0195": {
+    "ex": "Miletus on the Aegean coast is celebrated as an early birthplace of Western philosophy.",
+    "ext": "Ege kıyısındaki Milet, Batı felsefesinin erken doğum yerlerinden biri olarak anılır.",
+    "exs": [
+      { "k": "q", "en": "Have you ever visited the small mountain village that was your grandmother's birthplace?", "tr": "Büyükannenin doğum yeri olan küçük dağ köyünü hiç ziyaret ettin mi?" },
+      { "k": "ex", "en": "Fill in your full name, date of birth, and exact birthplace on the passport form.", "tr": "Pasaport formuna tam adını, doğum tarihini ve kesin doğum yerini yaz." }
+    ]
+  },
+  "B2-0196": {
+    "ex": "The wind off the Black Sea felt bitterly cold as we walked along the breakwater.",
+    "ext": "Dalgakıran boyunca yürürken Karadeniz'den esen rüzgâr dondurucu derecede soğuktu.",
+    "exs": [
+      { "k": "q", "en": "Why did the former business partners argue so bitterly over a minor trademark?", "tr": "Eski iş ortakları küçük bir marka hakkı yüzünden neden bu kadar şiddetle tartıştı?" },
+      { "k": "sense", "l": "derinden pişman / hayal kırıklığına uğramış (bitterly disappointed/regret)", "en": "She was bitterly disappointed when an ankle sprain ruled her out of the final.", "tr": "Bilek burkulması onu finalin dışında bırakınca acı bir hayal kırıklığına uğradı." }
+    ]
+  },
+  "B2-0197": {
+    "ex": "A bizarre software glitch briefly priced round-trip flights to Tokyo at twelve euros.",
+    "ext": "Tuhaf bir yazılım hatası Tokyo'ya gidiş-dönüş uçuşları kısa süreliğine on iki avro olarak fiyatlandırdı.",
+    "exs": [
+      { "k": "q", "en": "What is the most bizarre coincidence you have ever experienced while travelling?", "tr": "Seyahat ederken yaşadığın en acayip tesadüf neydi?" },
+      { "k": "warn", "l": "yazım: bi-z-a-rr-e (tek z, çift r) — bazaar (çarşı) ile karıştırma!", "en": "The detective noticed a bizarre detail: all three clocks in the room had stopped at four.", "tr": "Dedektif garip bir ayrıntı fark etti: odadaki üç saatin tamamı dörtte durmuştu.", "n": "YAZIM TUZAĞI: 'bizarre' (tuhaf/garip: tek z, çift r) ile 'bazaar' (çarşı/pazar: tek z, çift a, tek r) sık karıştırılır." }
+    ]
+  },
+  "B2-0198": {
+    "ex": "Keep the chef's knife blade sharp, because a dull edge slips much more easily.",
+    "ext": "Şef bıçağının ağzını keskin tut çünkü kör bir kenar çok daha kolay kayar.",
+    "exs": [
+      { "k": "q", "en": "How long is each fibreglass rotor blade on an offshore wind turbine?", "tr": "Açık deniz rüzgâr türbinindeki her bir fiberglas pervane kanadı kaç metre uzunluğundadır?" },
+      { "k": "sense", "l": "çimen yaprağı (blade of grass)", "en": "Morning dew sparkled on every blade of grass across the meadow.", "tr": "Sabah çiyi çayırdaki her bir çimen yaprağının üzerinde parıldıyordu." },
+      { "k": "sense", "l": "kürek kemiği (shoulder blade)", "en": "Stretching gently relieved the tight knot between my shoulder blades.", "tr": "Nazikçe esnemek kürek kemiklerimin arasındaki gergin düğümlenmeyi rahatlattı." }
+    ]
+  },
+  "B2-0199": {
+    "ex": "Quarry workers sounded a siren five minutes before each controlled rock blast.",
+    "ext": "Taş ocağı işçileri her kontrollü kaya patlatmasından beş dakika önce siren çaldı.",
+    "exs": [
+      { "k": "q", "en": "Did a sudden blast of icy air hit you the moment you stepped off the train?", "tr": "Trenden indiğin anda yüzüne ani bir buz gibi rüzgâr çarptı mı?" },
+      { "k": "sense", "l": "fiil: son ses çalmak / sertçe eleştirmek", "en": "Consumer groups blasted the telecom firm for raising roaming charges without notice.", "tr": "Tüketici dernekleri dolaşım ücretlerini habersiz artırdığı için telekom şirketini sertçe eleştirdi." },
+      { "k": "sense", "l": "günlük deyim: harika vakit geçirmek (have a blast)", "en": "We had an absolute blast kayaking around the sunken ruins in Kekova.", "tr": "Kekova'daki batık kalıntıların etrafında kano yaparken müthiş eğlendik." },
+      { "k": "sense", "l": "tam hızla / son ses (at full blast)", "en": "He drove home with the car heater running at full blast after skiing.", "tr": "Kayak yaptıktan sonra arabanın kaloriferi son ayarda çalışırken eve sürdü." }
+    ]
+  },
+  "B2-0200": {
+    "ex": "Firefighters battled for six hours to stop the warehouse blaze from spreading to nearby pines.",
+    "ext": "İtfaiyeciler depo yangınının yakındaki çam ağaçlarına sıçramasını önlemek için altı saat mücadele etti.",
+    "exs": [
+      { "k": "q", "en": "How quickly did the dry autumn leaves blaze up once a spark landed on them?", "tr": "Kuru sonbahar yapraklarına bir kıvılcım düşünce ne kadar çabuk alev alev yandı?" },
+      { "k": "sense", "l": "fiil: parıldamak / ışıl ışıl yanmak", "en": "Autumn maples blazed with scarlet and gold along the mountain valley.", "tr": "Sonbahar akçaağaçları dağ vadisi boyunca kızıl ve altın renkleriyle ışıldıyordu." },
+      { "k": "sense", "l": "deyim: çığır açmak (blaze a trail)", "en": "Her early work in solar desalination blazed a trail for coastal water engineering.", "tr": "Güneş enerjili su arıtma alanındaki ilk çalışmaları kıyı su mühendisliğinde çığır açtı." }
+    ]
+  },
+  "B2-0201": {
+    "ex": "Never sign a long-term rental lease blindly without checking the maintenance clauses.",
+    "ext": "Bakım maddelerini kontrol etmeden uzun vadeli bir kira sözleşmesini asla gözü kapalı imzalama.",
+    "exs": [
+      { "k": "q", "en": "Why do people sometimes follow online investment tips so blindly?", "tr": "İnsanlar çevrimiçi yatırım tüyolarını bazen neden bu kadar körü körüne takip ediyor?" },
+      { "k": "ex", "en": "In the sudden blackout, he felt blindly along the hallway wall for the flashlight.", "tr": "Ani elektrik kesintisinde el feneri için koridor duvarını el yordamıyla taradı." }
+    ]
+  },
+  "B2-0202": {
+    "ex": "Routine eye exams detect glaucoma early and prevent avoidable blindness.",
+    "ext": "Düzenli göz muayeneleri glokomu erken saptar ve önlenebilir körlüğün önüne geçer.",
+    "exs": [
+      { "k": "q", "en": "How common is red-green colour blindness among adult men?", "tr": "Kırmızı-yeşil renk körlüğü yetişkin erkekler arasında ne kadar yaygındır?" },
+      { "k": "sense", "l": "mecazi: görememe / gaflet", "en": "Stubborn blindness to customer complaints cost the electronics brand half its market share.", "tr": "Müşteri şikâyetlerine karşı inatçı körlük, elektronik markasına pazar payının yarısına mal oldu." }
+    ]
+  },
+  "B2-0203": {
+    "ex": "Staring at bright monitors for hours makes us blink less often, drying out our eyes.",
+    "ext": "Parlak ekranlara saatlerce bakmak daha seyrek göz kırpmamıza yol açarak gözlerimizi kurutur.",
+    "exs": [
+      { "k": "q", "en": "Why is that tiny green warning light on the router blinking so rapidly?", "tr": "Yönlendiricideki o minik yeşil uyarı ışığı neden bu kadar hızlı yanıp sönüyor?" },
+      { "k": "sense", "l": "deyim: gözünü bile kırpmadan (without blinking / not blink an eye)", "en": "She accepted the sudden flight cancellation without even blinking an eye.", "tr": "Ani uçuş iptalini gözünü bile kırpmadan soğukkanlılıkla karşıladı." }
+    ]
+  },
+  "B2-0204": {
+    "ex": "Simple sugars enter the bloodstream much faster than whole grains rich in fibre.",
+    "ext": "Basit şekerler kan dolaşımına lifçe zengin tam tahıllardan çok daha hızlı karışır.",
+    "exs": [
+      { "k": "q", "en": "How does oxygen travel from the lungs into the bloodstream during each breath?", "tr": "Her nefeste oksijen akciğerlerden kan dolaşımına nasıl geçer?" },
+      { "k": "ex", "en": "Doctors injected the pain reliever directly into the bloodstream for rapid relief.", "tr": "Doktorlar hızlı rahatlama sağlamak için ağrı kesiciyi doğrudan kan dolaşımına enjekte etti." }
+    ]
+  },
+  "B2-0205": {
+    "ex": "The documentary recounted the bloody medieval siege with stark historical realism.",
+    "ext": "Belgesel, kanlı orta çağ kuşatmasını çarpıcı bir tarihsel gerçekçilikle anlattı.",
+    "exs": [
+      { "k": "q", "en": "Did the hiker slip on loose gravel and walk back to camp with a bloody knee?", "tr": "Yürüyüşçü gevşek çakılda kayıp kanlı bir dizle mi kampa geri döndü?" },
+      { "k": "warn", "l": "İng. konuşma dilinde pekiştirici argo (resmi ortamda kullanma!)", "en": "In casual British speech, someone might mutter 'That exam was bloody hard!' out of frustration.", "tr": "Günlük İngiliz konuşma dilinde biri bıkkınlıkla 'O sınav fena hâlde zordu!' anlamında 'bloody hard' diye mırıldanabilir.", "n": "ÜSLUP UYARISI: Birleşik Krallık'ta 'bloody' vurgu zarfı olarak çok yaygın olsa da hafif küfür/argo sayılır; resmi yazılarda veya iş görüşmelerinde asla kullanma." }
+    ]
+  },
+  "B2-0206": {
+    "ex": "The sweet fragrance of blooming jasmine drifted through our open bedroom window all June.",
+    "ext": "Çiçek açan yaseminlerin tatlı kokusu tüm haziran boyunca açık yatak odası penceremizden içeri doldu.",
+    "exs": [
+      { "k": "q", "en": "Which coastal towns are famous for their blooming almond orchards in early March?", "tr": "Mart başında çiçek açan badem bahçeleriyle hangi sahil kasabaları ünlüdür?" },
+      { "k": "ex", "en": "Local craft fairs have turned the quiet harbour into a blooming artistic hub.", "tr": "Yerel el sanatları fuarları sakin limanı gelişip serpilen bir sanat merkezine dönüştürdü." }
+    ]
+  },
+  "B2-0207": {
+    "ex": "A gust of spring wind scattered pale pink cherry blossom across the stone steps.",
+    "ext": "Bir bahar rüzgârı soluk pembe kiraz çiçeklerini taş basamakların üzerine savurdu.",
+    "exs": [
+      { "k": "q", "en": "When do the orange trees along the southern boulevard usually burst into blossom?", "tr": "Güney bulvarındaki portakal ağaçları genellikle ne zaman çiçek açar?" },
+      { "k": "warn", "l": "blossom (ağaç çiçeği) vs flower (genel çiçek)", "en": "By mid-April, the entire valley is white with apple and pear blossom.", "tr": "Nisan ortasına gelindiğinde tüm vadi elma ve armut çiçekleriyle bembeyaz olur.", "n": "ANLAM FARKI: 'blossom' özellikle meyve ağaçlarının ve çalıların çiçekleri için kullanılır ve çoğu zaman toplu/sayılamaz biçimde ('in blossom') geçer." }
+    ]
+  },
+  "B2-0208": {
+    "ex": "Raindrops on the windscreen blurred the oncoming headlights into bright streaks.",
+    "ext": "Ön camdaki yağmur damlaları karşıdan gelen farları parlak ışık çizgileri hâlinde bulanıklaştırdı.",
+    "exs": [
+      { "k": "q", "en": "Does working from home sometimes blur the boundary between office hours and rest?", "tr": "Evden çalışmak bazen mesai saatleri ile dinlenme arasındaki sınırı belirsizleştiriyor mu?" },
+      { "k": "sense", "l": "mecazi: sınırı belirsizleştirmek (blur the line between A and B)", "en": "Modern smartphones blur the line between pocket cameras and desktop computers.", "tr": "Modern akıllı telefonlar cep kameraları ile masaüstü bilgisayarlar arasındaki çizgiyi belirsizleştiriyor." }
+    ]
+  },
+  "B2-0209": {
+    "ex": "His unexpected blurt about the surprise bonus made everyone in the break room laugh.",
+    "ext": "Sürpriz ikramiyeyi patavatsızca ağzından kaçırması dinlenme odasındaki herkesi güldürdü.",
+    "exs": [
+      { "k": "q", "en": "Have you ever regretted an impulsive blurt during a tense family dinner?", "tr": "Gergin bir aile yemeğinde ağzından aniden kaçan bir sözden hiç pişman oldun mu?" },
+      { "k": "warn", "l": "yaygın fiil kalıbı: blurt out (pat diye söylemek)", "en": "That awkward blurt revealed the ending of the mystery novel before we finished chapter five.", "tr": "O patavatsız çıkış, beşinci bölümü bile bitirmeden polisiye romanın sonunu açık etti.", "n": "KULLANIM NOTU: 'blurt' kelimesi günlük İngilizcede en çok phrasal verb olarak 'blurt something out' (düşünmeden ağzından kaçırmak) biçiminde görülür." }
+    ]
+  },
+  "B2-0210": {
+    "ex": "Pour boiling water over the loose black tea leaves and let the pot steep for twelve minutes.",
+    "ext": "Dökme siyah çay yapraklarının üzerine kaynar su dök ve demliği on iki dakika demlenmeye bırak.",
+    "exs": [
+      { "k": "q", "en": "How can anyone jog outdoors at noon in this boiling August heat?", "tr": "Bu kavurucu ağustos sıcağında öğlen vakti dışarıda kim koşu yapabilir?" },
+      { "k": "warn", "l": "aşırı sıfat: 'very boiling' YANLIŞ -> 'absolutely boiling'", "en": "Open the kitchen window please — it is absolutely boiling in here!", "tr": "Lütfen mutfak penceresini aç, burası resmen yanıyor!", "n": "DERECE ZARFI: 'boiling' (çok sıcak/kavurucu) aşırı sıfattır; 'very boiling' yerine 'absolutely boiling' veya 'boiling hot' kullan." }
+    ]
+  },
+  "B2-0211": {
+    "ex": "Tighten each steel bolt evenly with a torque wrench before testing the bracket.",
+    "ext": "Destek ayağını test etmeden önce her çelik cıvatayı tork anahtarıyla eşit biçimde sık.",
+    "exs": [
+      { "k": "q", "en": "Did you remember to slide the brass bolt shut on the courtyard gate before bed?", "tr": "Yatmadan önce avlu kapısının pirinç sürgüsünü kapatmayı hatırladın mı?" },
+      { "k": "sense", "l": "şimşek çakması (a bolt of lightning)", "en": "A bright bolt of lightning lit up the distant hills seconds before thunder rolled in.", "tr": "Gök gürültüsü duyulmadan saniyeler önce parlak bir şimşek uzak tepeleri aydınlattı." },
+      { "k": "sense", "l": "fiil: kapıyı sürgülemek / hızla kaçmak", "en": "Startled by the fireworks, the young dog bolted straight back toward the house.", "tr": "Havai fişeklerden ürken genç köpek dosdoğru eve doğru fırlayıp kaçtı." },
+      { "k": "sense", "l": "deyim: ansızın / beklenmedik haber (a bolt from the blue)", "en": "Her sudden resignation came as a bolt from the blue for the whole department.", "tr": "Ani istifası tüm bölüm için gökten düşen bir yıldırım gibi tamamen beklenmedikti." }
+    ]
+  },
+  "B2-0212": {
+    "ex": "The military museum displays a massive fifteenth-century bronze bombard forged for siege warfare.",
+    "ext": "Askerî müze, kuşatma savaşı için dökülmüş on beşinci yüzyıldan kalma devasa bir tunç bombardı sergiliyor.",
+    "exs": [
+      { "k": "q", "en": "How far could a medieval stone-throwing bombard actually fire heavy cannonballs?", "tr": "Orta çağdan kalma taş atan bir ağır bombard topu ağır gülleleri gerçekte ne kadar uzağa atabiliyordu?" },
+      { "k": "ex", "en": "Historians studied iron rings reinforcing the barrel of the historic siege bombard.", "tr": "Tarihçiler tarihi kuşatma topunun namlusunu güçlendiren demir halkaları inceledi." }
+    ]
+  },
+  "B2-0213": {
+    "ex": "Aviation enthusiasts restored a vintage twin-engine bomber for the memorial airshow.",
+    "ext": "Havacılık meraklıları anma hava gösterisi için çift motorlu tarihi bir bombardıman uçağını restore etti.",
+    "exs": [
+      { "k": "q", "en": "Is a classic leather bomber jacket warm enough for windy autumn evenings?", "tr": "Klasik deri pilot ceketi rüzgârlı sonbahar akşamları için yeterince sıcak tutar mı?" },
+      { "k": "sense", "l": "moda: pilot ceketi (bomber jacket)", "en": "He zipped up his olive-green bomber jacket before cycling to the station.", "tr": "İstasyona bisikletle gitmeden önce zeytin yeşili bomber ceketinin fermuarını çekti." }
+    ]
+  },
+  "B2-0214": {
+    "ex": "Rebuilding historic bridges took over a decade after the heavy wartime bombing.",
+    "ext": "Savaş dönemindeki yoğun bombardımanın ardından tarihi köprüleri yeniden inşa etmek on yıldan fazla sürdü.",
+    "exs": [
+      { "k": "q", "en": "Which municipal archive preserves photographs of the city before the 1941 bombing?", "tr": "Hangi belediye arşivi şehrin 1941 bombardımanından önceki fotoğraflarını koruyor?" },
+      { "k": "ex", "en": "Survivors laid white carnations at the plaza monument marking the anniversary of the bombing.", "tr": "Hayatta kalanlar bombalamanın yıl dönümünde meydandaki anıta beyaz karanfiller bıraktı." }
+    ]
+  },
+  "B2-0215": {
+    "ex": "Take small bites with grilled sardines, because small coastal fish can be quite bony.",
+    "ext": "Izgara sardalyayı küçük lokmalarla ye, çünkü küçük kıyı balıkları oldukça kılçıklı olabilir.",
+    "exs": [
+      { "k": "q", "en": "Why did the rescued stray dog look so thin and bony when the shelter found it?", "tr": "Kurtarılan sokak köpeği barınak tarafından bulunduğunda neden bu kadar zayıf ve kemikleri çıkmış görünüyordu?" },
+      { "k": "ex", "en": "He rested his bony elbows on the wooden desk while checking the blueprint.", "tr": "Teknik çizimi incelerken kemikli dirseklerini ahşap masaya dayadı." }
+    ]
+  },
+  "B2-0216": {
+    "ex": "As a quiet, bookish teenager, she spent every lunch break hidden in the school library.",
+    "ext": "Sessiz, kitap kurdu bir genç olarak her öğle arasını okul kütüphanesinde saklanarak geçirirdi.",
+    "exs": [
+      { "k": "q", "en": "Did your bookish cousin finally open the secondhand bookshop she always dreamed of?", "tr": "Kitapsever kuzenin sonunda hep hayalini kurduğu sahaf dükkanını açtı mı?" },
+      { "k": "ex", "en": "Behind his bookish spectacles, he turned out to be an avid mountain marathoner.", "tr": "Kitabi gözlüklerinin arkasından tutkulu bir dağ maratoncusu çıktı." }
+    ]
+  },
+  "B2-0217": {
+    "ex": "Every passenger receives a compact safety booklet tucked inside the seat-back pocket.",
+    "ext": "Her yolcu koltuk arkası cebine yerleştirilmiş küçük bir güvenlik kitapçığı alır.",
+    "exs": [
+      { "k": "q", "en": "Does the museum ticket include an illustrated audio-guide booklet in Turkish?", "tr": "Müze biletine Türkçe resimli sesli rehber kitapçığı dahil mi?" },
+      { "k": "ex", "en": "The appliance warranty booklet lists authorised repair workshops across all provinces.", "tr": "Cihaz garanti kitapçığı tüm illerdeki yetkili servis atölyelerini listeliyor." }
+    ]
+  },
+  "B2-0218": {
+    "ex": "She slipped a woven silk bookmark between the pages instead of folding the corner.",
+    "ext": "Sayfanın köşesini kıvırmak yerine sayfaların arasına dokuma ipek bir kitap ayracı koydu.",
+    "exs": [
+      { "k": "q", "en": "Did you bookmark that interactive grammar chart so you can review it before the test?", "tr": "Sınavdan önce gözden geçirebilmek için o etkileşimli gramer tablosunu yer imlerine ekledin mi?" },
+      { "k": "sense", "l": "fiil: tarayıcıda yer imine kaydetmek", "en": "I bookmarked three coastal campsites we might visit in September.", "tr": "Eylülde gidebileceğimiz üç sahil kamp alanını yer imlerime kaydettim." }
+    ]
+  },
+  "B2-0219": {
+    "ex": "Winning the regional design award gave the young studio a huge boost in confidence.",
+    "ext": "Bölgesel tasarım ödülünü kazanmak genç stüdyoya büyük bir öz güven desteği verdi.",
+    "exs": [
+      { "k": "q", "en": "How can small online cafes boost weekday morning sales without slashing prices?", "tr": "Küçük kafeler fiyatları kırmadan hafta içi sabah satışlarını nasıl artırabilir?" },
+      { "k": "sense", "l": "fiil: artırmak / güçlendirmek (boost morale/efficiency/immunity)", "en": "Adding natural daylight to the workshop noticeably boosted both morale and focus.", "tr": "Atölyeye doğal gün ışığı eklemek hem morali hem odaklanmayı belirgin biçimde artırdı." },
+      { "k": "sense", "l": "yardım / yukarı kaldırma (give sb a boost)", "en": "Could you give me a quick boost so I can reach the top olive branch?", "tr": "En üstteki zeytin dalına uzanabilmem için bana hafifçe destek verip kaldırır mısın?" }
+    ]
+  },
+  "B2-0220": {
+    "ex": "We grabbed a cosy corner booth at the diner so we could review our travel map.",
+    "ext": "Seyahat haritamızı inceleyebilmek için lokantada rahat bir köşe bölmesine oturduk.",
+    "exs": [
+      { "k": "q", "en": "Which exhibition hall is our robotics company's demonstration booth located in?", "tr": "Robotik şirketimizin tanıtım standı hangi fuar salonunda bulunuyor?" },
+      { "k": "sense", "l": "seçim / telefon / gişe kabini (voting/toll/phone booth)", "en": "Step inside the curtained voting booth to mark your ballot in private.", "tr": "Oy pusulanı gizli biçimde işaretlemek için perdeli oy verme kabinine gir." }
+    ]
+  },
+  "B2-0221": {
+    "ex": "Nobody enjoys working with a bossy teammate who orders others around instead of listening.",
+    "ext": "Dinlemek yerine başkalarına emir yağdıran buyurgan bir ekip arkadaşıyla kimse çalışmak istemez.",
+    "exs": [
+      { "k": "q", "en": "Was your older sister a bit bossy when you played board games as children?", "tr": "Çocukken kutu oyunları oynarken ablan biraz patronluk taslar mıydı?" },
+      { "k": "ex", "en": "Try phrasing requests as polite questions so your emails never sound bossy.", "tr": "E-postalarının asla buyurgan durmaması için ricalarını nazik sorular olarak ifade etmeye çalış." }
+    ]
+  },
+  "B2-0222": {
+    "ex": "Her university degree in botany led her to catalogue rare alpine herbs in eastern Turkey.",
+    "ext": "Üniversitedeki botanik eğitimi onu Doğu Anadolu'daki nadir alpin bitkilerini kataloglamaya yöneltti.",
+    "exs": [
+      { "k": "q", "en": "Does the natural history museum offer weekend botany walks for amateur plant lovers?", "tr": "Doğa tarihi müzesi amatör bitki severler için hafta sonu bitki bilimi yürüyüşleri düzenliyor mu?" },
+      { "k": "ex", "en": "Advances in botany help urban planners choose shade trees that survive hotter summers.", "tr": "Botanikteki ilerlemeler şehir plancılarının daha sıcak yazlara dayanan gölge ağaçları seçmesine yardım ediyor." }
+    ]
+  },
+  "B2-0223": {
+    "ex": "He didn't seem remotely bothered by the sudden downpour and kept sketching under the awning.",
+    "ext": "Ani sağanaktan zerre kadar rahatsız olmuş görünmedi ve tentenin altında çizim yapmaya devam etti.",
+    "exs": [
+      { "k": "q", "en": "Can you really be bothered to drive across town just for one loaf of sourdough?", "tr": "Sadece bir somun ekşi mayalı ekmek için şehrin öbür ucuna araba sürmeye gerçekten üşenmeyecek misin?" },
+      { "k": "warn", "l": "İng. kalıbı: can't be bothered (to do sth) = üşenmek / uğraşmak istememek", "en": "After a twelve-hour shift, I honestly couldn't be bothered to cook a full meal.", "tr": "On iki saatlik vardiyadan sonra doğrusu tam bir yemek pişirmeye hiç halim yoktu.", "n": "GÜNLÜK İNGİLİZCE ALTIN KALIP: 'I can't be bothered (to ...)' konuşma dilinde 'üşeniyorum / şimdi onunla uğraşamam' demenin en doğal yoludur!" }
+    ]
+  },
+  "B2-0224": {
+    "ex": "Constant pop-up notifications are the most bothersome distraction while reading long articles.",
+    "ext": "Sürekli açılan bildirimler uzun makaleler okurken en can sıkıcı dikkat dağıtıcıdır.",
+    "exs": [
+      { "k": "q", "en": "Which small household chore do you find the most bothersome to finish?", "tr": "Tamamlaması en zahmetli gelen küçük ev işi senin için hangisi?" },
+      { "k": "ex", "en": "A bothersome cough kept him awake half the night before his morning flight.", "tr": "Rahatsız edici bir öksürük sabah uçuşundan önce onu yarım gece uyanık tuttu." }
+    ]
+  },
+  "B2-0225": {
+    "ex": "Authentic Kentucky bourbon is aged in charred new oak barrels to develop its vanilla notes.",
+    "ext": "Orijinal Kentucky burbonu vanilya notalarını kazanmak için yakılmış yeni meşe fıçılarda olgunlaştırılır.",
+    "exs": [
+      { "k": "q", "en": "What distinguishes American bourbon from Scottish single-malt whisky?", "tr": "Amerikan burbonunu İskoç tek malt viskisinden ayıran nedir?" },
+      { "k": "ex", "en": "The pastry chef added a splash of bourbon vanilla extract to the dark chocolate glaze.", "tr": "Pasta şefi bitter çikolata sosuna bir damla burbon vanilya özütü ekledi." }
+    ]
+  },
+  "B2-0226": {
+    "ex": "The amateur boxer skipped rope for twenty minutes to sharpen his footwork before sparring.",
+    "ext": "Amatör boksör antrenman maçından önce ayak hareketlerini keskinleştirmek için yirmi dakika ip atladı.",
+    "exs": [
+      { "k": "q", "en": "Did your friend adopt that playful brindle boxer puppy from the local rescue?", "tr": "Arkadaşın yerel barınaktan o oyuncu kırçıllı boxer cinsi yavru köpeği sahiplendi mi?" },
+      { "k": "sense", "l": "boxer iç çamaşırı (boxer shorts / boxers)", "en": "Breathable cotton boxers are far more comfortable during long summer flights.", "tr": "Nefes alan pamuklu boxer iç çamaşırları uzun yaz uçuşlarında çok daha rahattır." }
+    ]
+  },
+  "B2-0227": {
+    "ex": "Mount the heavy wooden bookshelf onto solid steel brackets anchored into the brick wall.",
+    "ext": "Ağır ahşap kitaplığı tuğla duvara sabitlenmiş sağlam çelik raf destek ayaklarına monte et.",
+    "exs": [
+      { "k": "q", "en": "Should we put the publication year inside round brackets at the end of the citation?", "tr": "Atfın sonunda basım yılını yuvarlak parantez içine mi koymalıyız?" },
+      { "k": "sense", "l": "gelir / vergi / yaş dilimi (tax/age bracket)", "en": "The new bonus briefly pushed his annual income into a higher tax bracket.", "tr": "Yeni ikramiye yıllık gelirini kısa süreliğine bir üst vergi dilimine taşıdı." },
+      { "k": "warn", "l": "İng.: brackets = ( ) vs ABD: parentheses = ( ), brackets = [ ]", "en": "In British English, explanatory notes often sit inside curved brackets, while square brackets mark edits.", "tr": "İngiliz İngilizcesinde açıklayıcı notlar genelde yuvarlak parantez içinde yer alır, köşeli parantez ise eklemeleri gösterir.", "n": "BÖLGE FARKI: İngiltere'de 'brackets' = ( ) parantez demektir; ABD'de ( ) için 'parentheses', [ ] için 'brackets' kullanılır." }
+    ]
+  },
+  "B2-0228": {
+    "ex": "His loud brag about finishing the code in an hour faded once testers found six crashes.",
+    "ext": "Kodu bir saatte bitirdiğine dair yüksek sesli övünmesi testçiler altı çökme bulunca söndü.",
+    "exs": [
+      { "k": "q", "en": "Was that comment an honest compliment or just a subtle brag about his new car?", "tr": "O yorum samimi bir iltifat mıydı yoksa yeni arabasıyla ilgili üstü kapalı bir böbürlenme miydi?" },
+      { "k": "ex", "en": "Quiet results speak far louder than an empty brag before the project even starts.", "tr": "Sessiz sonuçlar, proje daha başlamadan yapılan boş bir böbürlenmeden çok daha gür konuşur." }
+    ]
+  },
+  "B2-0229": {
+    "ex": "Firefighters were awarded civic medals for their extraordinary bravery during the forest blaze.",
+    "ext": "İtfaiyeciler orman yangını sırasındaki olağanüstü cesaretleri nedeniyle kent madalyasıyla ödüllendirildi.",
+    "exs": [
+      { "k": "q", "en": "Doesn't admitting a serious mistake publicly require real moral bravery?", "tr": "Ciddi bir hatayı herkesin önünde kabul etmek gerçek bir ahlaki cesaret gerektirmez mi?" },
+      { "k": "ex", "en": "Her quiet bravery in speaking up for junior staff changed the entire office culture.", "tr": "Genç çalışanları savunmak için sesini çıkarmadaki sakin yiğitliği tüm ofis kültürünü değiştirdi." }
+    ]
+  },
+  "B2-0230": {
+    "ex": "Wrap every breakable ceramic plate individually in corrugated paper before sealing the moving box.",
+    "ext": "Taşınma kolisini bantlamadan önce kırılabilir her seramik tabağı tek tek oluklu kâğıda sar.",
+    "exs": [
+      { "k": "q", "en": "Did you move all breakable glass ornaments onto higher shelves before the toddlers visited?", "tr": "Küçük çocuklar gelmeden önce tüm kırılabilir cam süsleri üst raflara kaldırdın mı?" },
+      { "k": "ex", "en": "Even seemingly unshakeable world records prove breakable when training science evolves.", "tr": "Görünüşte sarsılmaz dünya rekorları bile antrenman bilimi geliştikçe kırılabilir çıkıyor." }
+    ]
+  },
+  "B2-0231": {
+    "ex": "The finance director prepared a line-by-line breakdown of quarterly energy expenses.",
+    "ext": "Finans direktörü üç aylık enerji giderlerinin kalem kalem ayrıntılı dökümünü hazırladı.",
+    "exs": [
+      { "k": "q", "en": "Do you carry roadside breakdown cover on your car insurance policy?", "tr": "Araç sigortası poliçende yol yardımı ve arıza teminatı bulunuyor mu?" },
+      { "k": "sense", "l": "araç / makine arızası", "en": "A sudden gearbox breakdown left our van stranded on the mountain pass.", "tr": "Ani bir şanzıman arızası minibüsümüzü dağ geçidinde yolda bıraktı." },
+      { "k": "sense", "l": "sinir krizi / ruhsal çöküş (nervous breakdown)", "en": "Working eighty-hour weeks for two years pushed him close to a nervous breakdown.", "tr": "İki yıl boyunca haftada seksen saat çalışmak onu sinir krizinin eşiğine getirdi." },
+      { "k": "sense", "l": "iletişim / görüşme kopukluğu (breakdown in talks/communication)", "en": "A breakdown in communication between the two shifts caused a duplicate order.", "tr": "İki vardiya arasındaki iletişim kopukluğu mükerrer bir siparişe yol açtı." }
+    ]
+  },
+  "B2-0232": {
+    "ex": "Friends rallied around him with home-cooked meals and long walks after the painful breakup.",
+    "ext": "Acı verici ayrılığın ardından arkadaşları ev yemekleri ve uzun yürüyüşlerle ona destek oldu.",
+    "exs": [
+      { "k": "q", "en": "What triggered the sudden breakup of that legendary rock band at the peak of its fame?", "tr": "O efsanevi rock grubunun şöhretinin zirvesindeyken aniden dağılmasını ne tetikledi?" },
+      { "k": "sense", "l": "devlet / kurum bölünmesi", "en": "Historians still examine the economic consequences of the breakup of the old trade union.", "tr": "Tarihçiler eski ticaret birliğinin dağılmasının ekonomik sonuçlarını hâlâ inceliyor." }
+    ]
+  },
+  "B2-0233": {
+    "ex": "At dawn, dozens of hot-air balloons floated across the breathtaking valleys of Cappadocia.",
+    "ext": "Şafak vakti onlarca sıcak hava balonu Kapadokya'nın nefes kesici vadileri üzerinde süzüldü.",
+    "exs": [
+      { "k": "q", "en": "What is the most breathtaking coastal view you have ever seen on a train journey?", "tr": "Bir tren yolculuğunda gördüğün en nefes kesici kıyı manzarası hangisiydi?" },
+      { "k": "ex", "en": "The speed of advances in satellite imaging over the past five years has been breathtaking.", "tr": "Son beş yılda uydu görüntülemesindeki ilerlemelerin hızı büyüleyici düzeyde oldu." }
+    ]
+  },
+  "B2-0234": {
+    "ex": "Even on a bright July afternoon, the shaded stone terrace stays pleasantly breezy.",
+    "ext": "Parlak bir temmuz öğleden sonrasında bile gölge taş teras keyifli biçimde esintili kalıyor.",
+    "exs": [
+      { "k": "q", "en": "Should I bring a light cardigan in case the ferry deck gets breezy after sunset?", "tr": "Gün batımından sonra feribot güvertesi serinler diye yanıma ince bir hırka alayım mı?" },
+      { "k": "sense", "l": "kaygısız / rahat ve neşeli (tavır, yazı dili)", "en": "Her breezy, conversational style makes complex science columns effortless to read.", "tr": "Rahat ve akıcı sohbet tarzı karmaşık bilim köşe yazılarını zahmetsizce okunur kılıyor." }
+    ]
+  },
+  "B2-0235": {
+    "ex": "A small independent brewery in the harbour district offers weekend tours of its copper tanks.",
+    "ext": "Liman bölgesindeki küçük bağımsız bira fabrikası hafta sonları bakır kazanlarının gezildiği turlar düzenliyor.",
+    "exs": [
+      { "k": "q", "en": "How does a craft brewery reuse spent barley grain after fermentation?", "tr": "Bir butik bira fabrikası fermantasyondan sonra kalan arpa posasını nasıl yeniden değerlendiriyor?" },
+      { "k": "ex", "en": "The century-old brick brewery was restored as a cultural centre with an outdoor cinema.", "tr": "Yüz yıllık tuğla bira fabrikası açık hava sinemalı bir kültür merkezi olarak restore edildi." }
+    ]
+  },
+  "B2-0236": {
+    "ex": "She handled every challenging question from the thesis jury brilliantly and without hesitation.",
+    "ext": "Tez jürisinden gelen her zorlayıcı soruyu mükemmel ve tereddütsüz bir şekilde yönetti.",
+    "exs": [
+      { "k": "q", "en": "Didn't the lighting designer illuminate the historic courtyard brilliantly for the concert?", "tr": "Işık tasarımcısı konser için tarihi avluyu harika biçimde aydınlatmamış mı?" },
+      { "k": "ex", "en": "The novel is brilliantly structured so that every early clue pays off in the final chapter.", "tr": "Roman, başlardaki her ipucunun son bölümde karşılığını vereceği şekilde zekice kurgulanmış." }
+    ]
+  },
+  "B2-0237": {
+    "ex": "Installing fibre-optic broadband allowed remote mountain villages to access telemedicine.",
+    "ext": "Fiber optik geniş bant internetin kurulması uzak dağ köylerinin uzaktan sağlık hizmetine erişmesini sağladı.",
+    "exs": [
+      { "k": "q", "en": "What average upload speed do you get on your home broadband connection?", "tr": "Evdeki geniş bant bağlantında ortalama kaç yükleme hızı alıyorsun?" },
+      { "k": "ex", "en": "Reliable high-speed broadband has become as essential as electricity for small rural businesses.", "tr": "Güvenilir yüksek hızlı geniş bant internet kırsaldaki küçük işletmeler için elektrik kadar temel hâle geldi." }
+    ]
+  },
+  "B2-0238": {
+    "ex": "The public broadcaster aired a live concert featuring folk musicians from seven regions.",
+    "ext": "Kamu yayın kuruluşu yedi bölgeden halk müzisyenlerinin yer aldığı canlı bir konser yayımladı.",
+    "exs": [
+      { "k": "q", "en": "Which sports broadcaster holds the live rights for this autumn's European volleyball tournament?", "tr": "Bu sonbahardaki Avrupa voleybol turnuvasının canlı yayın hakları hangi spor yayıncısında?" },
+      { "k": "ex", "en": "As a veteran radio broadcaster, she can interview guests for an hour without glancing at notes.", "tr": "Deneyimli bir radyo yayıncısı olarak notlara bakmadan konuklarla bir saat röportaj yapabiliyor." }
+    ]
+  },
+  "B2-0239": {
+    "ex": "Living abroad for a semester will broaden your perspective far more than any travel guide.",
+    "ext": "Bir dönem yurt dışında yaşamak ufkunu herhangi bir gezi rehberinden çok daha fazla genişletir.",
+    "exs": [
+      { "k": "q", "en": "What new elective courses could broaden engineering students' understanding of ethics?", "tr": "Hangi yeni seçmeli dersler mühendislik öğrencilerinin etik anlayışını genişletebilir?" },
+      { "k": "sense", "l": "fiziksel olarak genişlemek / genişletmek (yol, nehir, gülümseme)", "en": "Her smile broadened the instant she recognised her old university roommate at the gate.", "tr": "Kapıda eski üniversite oda arkadaşını tanıdığı anda gülümsemesi yüzüne yayıldı." }
+    ]
+  },
+  "B2-0240": {
+    "ex": "Broadly speaking, northern coastal towns receive twice as much winter rainfall as the interior.",
+    "ext": "Genel olarak konuşmak gerekirse kuzey kıyı kasabaları iç kesimlerin iki katı kış yağışı alır.",
+    "exs": [
+      { "k": "q", "en": "Do the two engineering reports broadly agree on the bridge's remaining lifespan?", "tr": "İki mühendislik raporu köprünün kalan ömrü konusunda genel hatlarıyla hemfikir mi?" },
+      { "k": "sense", "l": "kocaman / genişçe (gülümsemek)", "en": "The apprentice grinned broadly when the prototype motor spun smoothly on the first try.", "tr": "Prototip motor ilk denemede pürüzsüz dönünce çırak kocaman gülümsedi." }
+    ]
+  },
+  "B2-0241": {
+    "ex": "Pick up a free museum brochure at the front desk for a map of all four floors.",
+    "ext": "Dört katın tamamının haritası için danışmadan ücretsiz bir müze broşürü al.",
+    "exs": [
+      { "k": "q", "en": "Could you email me the digital brochure listing your summer German courses?", "tr": "Yaz dönemindeki Almanca kurslarınızı listeleyen dijital broşürü bana e-postayla gönderebilir misiniz?" },
+      { "k": "warn", "l": "telaffuz: /ˈbrəʊʃə(r)/ (İng.) veya /broʊˈʃʊr/ (ABD) — 'ch' = 'ş'", "en": "The glossy travel brochure promised empty beaches, though August was lively and packed.", "tr": "Parlak gezi broşürü sakin plajlar vadediyordu ama ağustos cıvıl cıvıl ve doluydu.", "n": "TELAFFUZ İPUCU: Fransızca kökenli 'brochure' kelimesindeki 'ch' harfleri 'ç' değil 'ş' sesiyle okunur." }
+    ]
+  },
+  "B2-0242": {
+    "ex": "My brother-in-law restores vintage mechanical watches in a tiny workshop near Karaköy.",
+    "ext": "Kayınbiraderim Karaköy yakınlarında küçücük bir atölyede eski mekanik saatleri onarıyor.",
+    "exs": [
+      { "k": "q", "en": "Did your sister and brother-in-law enjoy the Aegean ferry trip last weekend?", "tr": "Kız kardeşin ve enişten geçen hafta sonu Ege feribot gezisinden keyif aldı mı?" },
+      { "k": "warn", "l": "ÇOĞULU: brothers-in-law (asla 'brother-in-laws' değil!)", "en": "Both of my brothers-in-law helped us carry the oak dining table up three flights of stairs.", "tr": "Her iki eniştem de meşe yemek masasını üç kat merdivenden çıkarmamıza yardım etti.", "n": "ÇOĞUL KURALI: Tireli akrabalık adlarında '-s' takısı ana isme gelir: 'brothers-in-law', 'sisters-in-law', 'mothers-in-law'." }
+    ]
+  },
+  "B2-0243": {
+    "ex": "I love spending rainy Sunday afternoons browsing secondhand bookshops without a shopping list.",
+    "ext": "Yağmurlu pazar öğleden sonralarını alışveriş listesi olmadan sahaflarda gezinerek geçirmeyi seviyorum.",
+    "exs": [
+      { "k": "q", "en": "Do you need help finding a specific size, or are you just browsing today?", "tr": "Belirli bir beden bulmakta yardıma ihtiyacınız var mı, yoksa bugün sadece bakınıyor musunuz?" },
+      { "k": "sense", "l": "internette / katalogda gezinmek", "en": "She browsed three hardware catalogues online before ordering the replacement sensor.", "tr": "Yedek sensörü sipariş etmeden önce internette üç donanım kataloğuna göz attı." }
+    ]
+  },
+  "B2-0244": {
+    "ex": "Clearing your web browser cache often resolves stubborn display glitches after a site update.",
+    "ext": "Web tarayıcının önbelleğini temizlemek site güncellemesinden sonraki inatçı görüntü sorunlarını çoğu zaman çözer.",
+    "exs": [
+      { "k": "q", "en": "Which mobile browser uses the least battery during long commutes?", "tr": "Uzun yolculuklarda en az pil tüketen mobil tarayıcı hangisi?" },
+      { "k": "ex", "en": "Always test responsive layouts across at least two different browsers before deploying.", "tr": "Yayınlamadan önce uyumlu tasarımları her zaman en az iki farklı tarayıcıda test et." }
+    ]
+  },
+  "B2-0245": {
+    "ex": "I bumped my shin against the bed frame in the dark and woke up with a purple bruise.",
+    "ext": "Karanlıkta kaval kemiğimi yatak çerçevesine çarptım ve mor bir çürükle uyandım.",
+    "exs": [
+      { "k": "q", "en": "Did applying an ice pack right away keep the bruise on your elbow from swelling?", "tr": "Hemen buz torbası koymak dirseğindeki morluğun şişmesini önledi mi?" },
+      { "k": "sense", "l": "meyvedeki bere / ezik", "en": "Peaches develop soft brown bruises quickly if you stack them too tightly in a bag.", "tr": "Şeftalileri poşete fazla sıkışık dizersen hızla yumuşak kahverengi bereler oluşur." }
+    ]
+  },
+  "B2-0246": {
+    "ex": "Tiny green leaf buds appeared on the fig tree after three warm February days.",
+    "ext": "Üç ılık şubat gününün ardından incir ağacında minik yeşil yaprak tomurcukları belirdi.",
+    "exs": [
+      { "k": "q", "en": "Can we nip this small scheduling conflict in the bud before the conference begins?", "tr": "Konferans başlamadan önce bu küçük program çakışmasını daha başındayken çözebilir miyiz?" },
+      { "k": "sense", "l": "deyim: tomurcukken/başındayken önlemek (nip sth in the bud)", "en": "Weekly code reviews help teams nip minor security bugs in the bud.", "tr": "Haftalık kod incelemeleri ekiplerin küçük güvenlik hatalarını büyümeden önlemesine yardımcı olur." },
+      { "k": "sense", "l": "tat tomurcuğu (taste bud)", "en": "Fresh mint and sumac wake up your taste buds on a hot summer day.", "tr": "Taze nane ve sumak sıcak bir yaz gününde tat tomurcuklarını canlandırır." }
+    ]
+  },
+  "B2-0247": {
+    "ex": "Early psychological and nutritional support plays a vital role in recovery from bulimia.",
+    "ext": "Erken psikolojik ve beslenme desteği bulimiadan iyileşmede hayati bir rol oynar.",
+    "exs": [
+      { "k": "q", "en": "How can school counsellors spot subtle early warning signs of bulimia?", "tr": "Okul rehber öğretmenleri bulimianın ince erken uyarı işaretlerini nasıl fark edebilir?" },
+      { "k": "ex", "en": "The health guide offers confidential helpline numbers for anyone struggling with bulimia.", "tr": "Sağlık rehberi bulimia ile mücadele eden herkes için gizli destek hattı numaraları sunuyor." }
+    ]
+  },
+  "B2-0248": {
+    "ex": "Schools need clear policies so older pupils never bully younger classmates online or in corridors.",
+    "ext": "Büyük öğrencilerin küçük sınıf arkadaşlarına çevrimiçi ya da koridorlarda asla zorbalık yapmaması için okulların net politikaları olmalıdır.",
+    "exs": [
+      { "k": "q", "en": "Did the larger supplier try to bully the startup into signing an unfair exclusivity clause?", "tr": "Büyük tedarikçi girişimi haksız bir münhasırlık maddesi imzalamaya zorbalıkla mecbur bırakmaya mı çalıştı?" },
+      { "k": "warn", "l": "kalıp: bully sb INTO + V-ing (gözdağı verip zorlamak)", "en": "Never let an aggressive salesperson bully you into buying extended cover you do not need.", "tr": "Israrcı bir satıcının seni ihtiyacın olmayan ek garanti almaya zorlamasına asla izin verme.", "n": "FİİL KALIBI: 'birini gözdağı vererek bir şey yapmaya zorlamak' = 'bully someone INTO + V-ing'." }
+    ]
+  },
+  "B2-0249": {
+    "ex": "After sitting on hard wooden benches for three hours, my bum was completely numb.",
+    "ext": "Üç saat boyunca sert tahta sıralarda oturduktan sonra popom tamamen uyuştu.",
+    "exs": [
+      { "k": "q", "en": "Did the locals jokingly call him a beach bum because he surfed every single sunrise?", "tr": "Yerliler her gün doğumunda sörf yaptığı için ona şakayla 'sahil aylakçısı' mı diyordu?" },
+      { "k": "warn", "l": "bölge farkı: İng. (popo) vs ABD (evsiz/aylak)", "en": "In American slang, 'ski bum' affectionately describes someone who moves to the mountains solely to ski.", "tr": "Amerikan argosunda 'ski bum', sırf kayak yapmak için dağlara taşınan kişi için sevecen biçimde kullanılır.", "n": "BÖLGE & ÜSLUP FARKI: İngiltere'de 'bum' günlük dilde 'popo' demektir; ABD'de ise 'aylak/serseri/evsiz' anlamına gelir. Resmi metinlerde kullanma." }
+    ]
+  },
+  "B2-0250": {
+    "ex": "A low parking bollard left a faint scuff mark on the rear plastic bumper.",
+    "ext": "Alçak bir park dubası arka plastik tamponda hafif bir sürtme izi bıraktı.",
+    "exs": [
+      { "k": "q", "en": "Were morning commuters stuck in bumper-to-bumper traffic across the bridge again?", "tr": "Sabah işe gidenler köprüde yine tampon tampona trafikte mi sıkıştı?" },
+      { "k": "sense", "l": "sıfat: bereketli / rekor büyüklükte (bumper harvest/issue)", "en": "Mild spring rains gave Aegean growers a bumper olive harvest this autumn.", "tr": "Ilıman bahar yağmurları Ege üreticilerine bu sonbahar bereketli bir zeytin hasadı getirdi." }
+    ]
+  },
+  "B2-0251": {
+    "ex": "Toast the sesame burger bun lightly on the griddle so it stays crisp.",
+    "ext": "Çıtır kalması için susamlı hamburger ekmeğini tavada hafifçe kızart.",
+    "exs": [
+      { "k": "q", "en": "Did the bakery already sell out of those warm cinnamon buns?", "tr": "Fırın o sıcak tarçınlı çörekleri şimdiden bitirdi mi?" },
+      { "k": "sense", "l": "saç topuzu (hair in a bun)", "en": "She twisted her long hair into a neat bun before stepping into the chemistry lab.", "tr": "Kimya laboratuvarına girmeden önce uzun saçlarını düzgün bir topuz yaptı." }
+    ]
+  },
+  "B2-0252": {
+    "ex": "Digitising customs declarations removed the most burdensome paperwork for small exporters.",
+    "ext": "Gümrük beyannamelerini dijitalleştirmek küçük ihracatçılar için en külfetli evrak işini ortadan kaldırdı.",
+    "exs": [
+      { "k": "q", "en": "Do you find the new two-step expense approval process unnecessarily burdensome?", "tr": "Yeni iki aşamalı masraf onay sürecini gereksiz yere yorucu buluyor musun?" },
+      { "k": "ex", "en": "High winter heating bills became increasingly burdensome for pensioners living alone.", "tr": "Yüksek kış ısınma faturaları yalnız yaşayan emekliler için giderek daha ağır bir yük hâline geldi." }
+    ]
+  },
+  "B2-0253": {
+    "ex": "Entrepreneurs complained that slow municipal bureaucracy delayed restaurant permits by six months.",
+    "ext": "Girişimciler yavaş belediye bürokrasisinin restoran ruhsatlarını altı ay geciktirdiğinden yakındı.",
+    "exs": [
+      { "k": "q", "en": "How can online citizen portals cut down on unnecessary bureaucracy?", "tr": "Çevrimiçi vatandaş portalları gereksiz kırtasiyeciliği nasıl azaltabilir?" },
+      { "k": "warn", "l": "zor yazım: b-u-r-e-a-u-c-r-a-c-y (sayılamaz)", "en": "Cutting red tape and bureaucracy lets hospital nurses spend more time with patients.", "tr": "Kırtasiyeciliği ve bürokrasiyi azaltmak hastane hemşirelerinin hastalarla daha çok zaman geçirmesini sağlar.", "n": "YAZIM İPUCU: Fransızca 'bureau' (büro/masa) kökünden gelir: bu-reau-cra-cy. Genelde olumsuz anlamda 'gereksiz kırtasiyecilik' için sayılamaz olarak kullanılır." }
+    ]
+  },
+  "B2-0254": {
+    "ex": "Installing motion-activated porch lights significantly lowered the neighbourhood burglary rate.",
+    "ext": "Hareket sensörlü veranda lambaları takmak mahalledeki ev hırsızlığı oranını belirgin biçimde düşürdü.",
+    "exs": [
+      { "k": "q", "en": "Does standard renters' insurance cover laptop theft during a residential burglary?", "tr": "Standart kiracı sigortası ev soygunu sırasında çalınan dizüstü bilgisayarı kapsar mı?" },
+      { "k": "warn", "l": "burglary (haneye/binaya girip çalma) vs robbery (zorla/tehditle soyma)", "en": "Detectives linked three weekend burglaries on the same street to an unlocked side gate.", "tr": "Dedektifler aynı sokaktaki üç hafta sonu hırsızlığını kilitlenmemiş bir yan kapıya bağladı.", "n": "SUÇ TERİMLERİ FARKI: 'burglary' = kimse yokken veya gizlice eve/dükkâna girip çalmak; 'robbery' = şiddet/tehdit kullanarak bir kişiyi veya bankayı soymak; 'theft' = genel hırsızlık." }
+    ]
+  },
+  "B2-0255": {
+    "ex": "Their ground-floor flat was burgled while the whole family was visiting relatives for Bayram.",
+    "ext": "Tüm aile bayram için akraba ziyaretindeyken zemin kattaki daireleri soyuldu.",
+    "exs": [
+      { "k": "q", "en": "Why do statistics show that homes with dark, unlit porches are burgled more often?", "tr": "İstatistikler karanlık, ışıksız verandalı evlerin daha sık soyulduğunu neden gösteriyor?" },
+      { "k": "warn", "l": "burgle A HOUSE (mekân nesnedir, eşya değil!)", "en": "Someone tried to burgle the corner electronics shop through a skylight, but the alarm scared them off.", "tr": "Biri köşedeki elektronik dükkanını çatı penceresinden soymaya çalıştı ama alarm onları kaçırdı.", "n": "FİİL NESNESİ: 'burgle' (İng.) / 'burglarize' (ABD) nesne olarak BİNADIR ('burgle a house/shop'). Çalınan eşya için 'steal' kullanılır ('steal a watch')." }
+    ]
+  },
+  "B2-0256": {
+    "ex": "Archaeologists uncovered an intact Bronze Age burial mound overlooking the river bend.",
+    "ext": "Arkeologlar nehir kıvrımına bakan bozulmamış bir Tunç Çağı mezar tümülüsü ortaya çıkardı.",
+    "exs": [
+      { "k": "q", "en": "Will the family hold the burial at the hilltop cemetery right after noon prayers?", "tr": "Aile defin işlemini öğle namazının hemen ardından tepe mezarlığında mı yapacak?" },
+      { "k": "ex", "en": "Ancient burial chambers often contained pottery jars filled with olive oil and grain.", "tr": "Antik mezar odalarında sık sık zeytinyağı ve tahılla dolu çömlek küpler bulunurdu." }
+    ]
+  },
+  "B2-0257": {
+    "ex": "Waiters bustled between crowded terrace tables carrying trays of hot tea and simit.",
+    "ext": "Garsonlar sıcak çay ve simit tepsileri taşıyarak kalabalık teras masalarının arasında telaşla koşturdu.",
+    "exs": [
+      { "k": "q", "en": "Why does the spice market always bustle with shoppers an hour before closing?", "tr": "Mısır Çarşısı kapanmadan bir saat önce alışveriş yapanlarla neden her zaman kaynaşır?" },
+      { "k": "ex", "en": "Backstage assistants bustled about checking microphones before the curtain rose.", "tr": "Sahne arkası asistanları perde açılmadan önce mikrofonları kontrol ederek harıl harıl koşturdu." }
+    ]
+  },
+  "B2-0258": {
+    "ex": "Kadıköy's fish market is a bustling maze of spice stalls, bakeries, and lively conversation.",
+    "ext": "Kadıköy balık pazarı baharat tezgâhları, fırınlar ve canlı sohbetlerle dolu cıvıl cıvıl bir labirenttir.",
+    "exs": [
+      { "k": "q", "en": "Do you prefer staying in a bustling city centre or a sleepy fishing village?", "tr": "Hareketli bir şehir merkezinde mi yoksa sakin bir balıkçı köyünde mi kalmayı tercih edersin?" },
+      { "k": "ex", "en": "What used to be a quiet ferry landing has grown into a bustling coastal promenade.", "tr": "Eskiden sessiz bir vapur iskelesi olan yer cıvıl cıvıl bir sahil yürüyüş yoluna dönüştü." }
+    ]
+  },
+  "B2-0259": {
+    "ex": "You could feel a genuine buzz of excitement in the auditorium before the robotics demo started.",
+    "ext": "Robotik gösterimi başlamadan önce salonda gerçek bir heyecan uğultusu hissedilebiliyordu.",
+    "exs": [
+      { "k": "q", "en": "Can you hear honeybees buzzing among the lavender bushes beside the porch?", "tr": "Verandanın yanındaki lavanta çalılarının arasında bal arılarının vızıldadığını duyabiliyor musun?" },
+      { "k": "sense", "l": "günlük deyim: telefon açmak (give sb a buzz)", "en": "Give me a quick buzz when your train pulls into the station and I will walk down.", "tr": "Trenin istasyona girdiğinde bana kısaca bir telefon aç, aşağı ineyim." },
+      { "k": "sense", "l": "fiil: hareketlilikle dolup taşmak (be buzzing with)", "en": "The café was buzzing with students celebrating the end of final exams.", "tr": "Kafe final sınavlarının bitişini kutlayan öğrencilerle cıvıl cıvıl kaynıyordu." }
+    ]
+  }
+}

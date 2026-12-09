@@ -1,0 +1,660 @@
+{
+  "B2-1688": {
+    "ex": "A petty quarrel over shared kitchen shelves spoiled their otherwise friendly flat.",
+    "ext": "Ortak mutfak rafları yüzünden çıkan önemsiz bir tartışma aksi halde samimi olan ev ortamlarını bozdu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did the two co-founders quarrel openly in front of the engineering interns?",
+        "tr": "İki kurucu ortak mühendislik stajyerlerinin önünde neden açıkça tartıştı?"
+      },
+      {
+        "k": "sense",
+        "l": "kalıp: itirazı / derdi olmamak (have no quarrel with)",
+        "en": "I have no quarrel with the proposed budget, only with the rushed timeline.",
+        "tr": "Önerilen bütçeyle bir derdim yok, yalnızca aceleye getirilen takvime itirazım var."
+      },
+      {
+        "k": "sense",
+        "l": "fiil: didişmek / tartışmak (quarrel over)",
+        "en": "My cousins used to quarrel over board game rules every winter holiday.",
+        "tr": "Kuzenlerim her kış tatilinde kutu oyunu kuralları yüzünden didişirdi."
+      },
+      {
+        "k": "warn",
+        "l": "edat: quarrel WITH someone OVER/ABOUT something",
+        "en": "The two brothers rarely quarrel with each other over minor expenses.",
+        "tr": "İki kardeş küçük masraflar yüzünden birbiriyle nadiren tartışır.",
+        "n": "EDAT VE YAZIM: 'quarrel WITH someone OVER/ABOUT something' yapısıyla kurulur; geçmiş zaman İngiliz İngilizcesinde 'quarrelled', Amerikan İngilizcesinde 'quarreled' yazılır."
+      }
+    ]
+  },
+  "B2-1691": {
+    "ex": "Our support desk answers every billing query within one business day.",
+    "ext": "Destek masamız her faturalandırma sorusunu bir iş günü içinde yanıtlar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did that SQL database query take six seconds instead of ten milliseconds?",
+        "tr": "O SQL veritabanı sorgusu on milisaniye yerine neden altı saniye sürdü?"
+      },
+      {
+        "k": "sense",
+        "l": "fiil: kuşkulanıp sorgulamak / teyit istemek",
+        "en": "The accountant queried two duplicate hotel charges on the expense sheet.",
+        "tr": "Muhasebeci harcama çizelgesindeki iki mükerrer otel ücretini sorguladı."
+      }
+    ]
+  },
+  "B2-1694": {
+    "ex": "She opened her graduation speech with a brief quote from Marie Curie.",
+    "ext": "Mezuniyet konuşmasını Marie Curie'den kısa bir alıntıyla açtı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did we ask three licensed electricians for a written quote before booking?",
+        "tr": "Randevu almadan önce üç ruhsatlı elektrikçiden yazılı fiyat teklifi istedik mi?"
+      },
+      {
+        "k": "sense",
+        "l": "fiil: kaynak / söz aktarmak",
+        "en": "Reporters must quote witnesses accurately and check every statistic twice.",
+        "tr": "Muhabirler tanıkları doğru biçimde aktarmalı ve her istatistiği iki kez kontrol etmelidir."
+      },
+      {
+        "k": "sense",
+        "l": "fiil: fiyat teklifi vermek",
+        "en": "The moving company quoted us four hundred euros for a Saturday morning move.",
+        "tr": "Nakliye şirketi cumartesi sabahı taşınma için bize dört yüz euro fiyat verdi."
+      }
+    ]
+  },
+  "B2-1697": {
+    "ex": "Lock your commuter bike to the steel rack outside the train station entrance.",
+    "ext": "Şehir bisikletini tren istasyonu girişinin dışındaki çelik bisiklet askılığına kilitle.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does this compact car have roof rails for mounting a ski rack?",
+        "tr": "Bu kompakt arabanın kayak taşıyıcı takmak için tavan rayları var mı?"
+      },
+      {
+        "k": "sense",
+        "l": "mutfak: soğutma tel rafı (cooling rack)",
+        "en": "Place the cooling rack on the counter before taking the muffins out of the oven.",
+        "tr": "Kapkekleri fırından çıkarmadan önce soğutma tel rafını tezgâha koy."
+      },
+      {
+        "k": "sense",
+        "l": "deyim / fiil: kafasını patlatmak (rack one's brains)",
+        "en": "I racked my brains all afternoon trying to remember the name of that documentary.",
+        "tr": "O belgeselin adını hatırlamak için bütün öğleden sonra kafamı patlattım."
+      },
+      {
+        "k": "sense",
+        "l": "bilişim: sunucu kabin rafı (server rack)",
+        "en": "Technicians slid a backup battery unit into the climate-controlled server rack.",
+        "tr": "Teknisyenler iklim kontrollü sunucu kabin rafına yedek bir batarya ünitesi yerleştirdi."
+      }
+    ]
+  },
+  "B2-1699": {
+    "ex": "The cast-iron stove radiated steady warmth across the entire cabin.",
+    "ext": "Dökme demir soba tüm kulübeye dengeli bir sıcaklık yaydı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How do the main commuter avenues radiate outward from the central plaza?",
+        "tr": "Ana ulaşım caddeleri merkez meydandan dışa doğru nasıl ışınsal olarak yayılıyor?"
+      },
+      {
+        "k": "sense",
+        "l": "mecazi: özgüven / neşe saçmak",
+        "en": "Walking off the exam floor, she radiated calm confidence.",
+        "tr": "Sınav salonundan çıkarken sakin bir özgüven saçıyordu."
+      },
+      {
+        "k": "sense",
+        "l": "tıp: ağrının bir bölgeden yayılması",
+        "en": "The patient described a dull ache radiating from his shoulder down his arm.",
+        "tr": "Hasta omzundan koluna doğru yayılan künt bir ağrı tarif etti."
+      }
+    ]
+  },
+  "B2-1710": {
+    "ex": "A national park ranger warned hikers about sudden afternoon thunderstorms.",
+    "ext": "Bir milli park korucusu yürüyüşçüleri ani öğleden sonra fırtınalarına karşı uyardı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do wildlife rangers lead guided dawn walks along the wetland boardwalk?",
+        "tr": "Yaban hayatı korucuları sulak alan tahta yürüyüş yolunda rehberli şafak yürüyüşleri düzenliyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "askeri: komando / özel birlik eri",
+        "en": "The veteran army ranger later trained mountain search-and-rescue volunteers.",
+        "tr": "Kıdemli ordu komandosu sonradan dağ arama kurtarma gönüllülerini eğitti."
+      }
+    ]
+  },
+  "B2-1711": {
+    "ex": "Human rights advocates pushed for stronger legal protections for survivors of rape.",
+    "ext": "İnsan hakları savunucuları cinsel saldırı mağdurları için daha güçlü yasal korumalar talep etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How have updated court procedures improved evidence collection in rape trials?",
+        "tr": "Güncellenen mahkeme usulleri tecavüz davalarında delil toplanmasını nasıl geliştirdi?"
+      },
+      {
+        "k": "sense",
+        "l": "fiil / hukuk: cinsel saldırıda bulunmak",
+        "en": "International war tribunals prosecuted commanders who ordered soldiers to rape civilians.",
+        "tr": "Uluslararası savaş mahkemeleri sivillere cinsel saldırı emri veren komutanları yargıladı."
+      },
+      {
+        "k": "sense",
+        "l": "tarım: kanola / kolza bitkisi (oilseed rape)",
+        "en": "Bright yellow fields of oilseed rape bloom across Britain each May.",
+        "tr": "Her mayıs Britanya'da parlak sarı kolza tarlaları çiçek açar."
+      }
+    ]
+  },
+  "B2-1712": {
+    "ex": "Quitting a steady job without savings would be a rash decision.",
+    "ext": "Birikimin olmadan düzenli bir işi bırakmak düşüncesizce aceleci bir karar olur.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the new laundry detergent cause a mild red rash on your forearms?",
+        "tr": "Yeni çamaşır deterjanı ön kollarında hafif kırmızı bir döküntüye mi yol açtı?"
+      },
+      {
+        "k": "sense",
+        "l": "isim: peş peşe patlak veren olaylar (a rash of)",
+        "en": "A sudden rash of bicycle thefts prompted the campus to install CCTV.",
+        "tr": "Art arda yaşanan bisiklet hırsızlıkları kampüsü güvenlik kamerası kurmaya yöneltti."
+      },
+      {
+        "k": "warn",
+        "l": "iki ayrı tür: sıfat (düşüncesiz) vs isim (cilt döküntüsü)",
+        "en": "Do not make a rash promise before checking the team's workload.",
+        "tr": "Ekibin iş yükünü kontrol etmeden düşüncesizce bir söz verme.",
+        "n": "ANLAM AYRIMI: Sıfat 'rash' aceleci/düşüncesiz; isim 'rash' ise alerjik cilt döküntüsü veya peş peşe yaşanan olaylar dizisidir ('a rash of thefts')."
+      }
+    ]
+  },
+  "B2-1713": {
+    "ex": "The baby giggled every time her brother shook the wooden rattle.",
+    "ext": "Ağabeyi ahşap çıngırağı her salladığında bebek kıkırdadı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Where is that metallic rattle under the passenger seat coming from?",
+        "tr": "Yolcu koltuğunun altındaki o metalik takırtı nereden geliyor?"
+      },
+      {
+        "k": "sense",
+        "l": "fiil: moralini / dengesini bozmak",
+        "en": "Even the noisy stadium crowd could not rattle the rookie free-throw shooter.",
+        "tr": "Gürültülü stadyum kalabalığı bile çaylak serbest atış oyuncusunun dengesini bozamadı."
+      },
+      {
+        "k": "sense",
+        "l": "deyimsel fiil: ezberden peş peşe saymak (rattle off)",
+        "en": "She rattled off all twelve subway stops on the green line from memory.",
+        "tr": "Yeşil hattaki on iki metro durağının tamamını ezberden peş peşe saydı."
+      }
+    ]
+  },
+  "B2-1721": {
+    "ex": "Teenagers often rebel against strict curfews as they seek independence.",
+    "ext": "Gençler bağımsızlık ararken sıkı eve dönüş saatlerine sıkça başkaldırır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the local rebel faction agree to the ceasefire proposed by mediators?",
+        "tr": "Yerel isyancı grup arabulucuların önerdiği ateşkesi kabul etti mi?"
+      },
+      {
+        "k": "sense",
+        "l": "isim: kalıplara başkaldıran asi kişi",
+        "en": "Known as a creative rebel in fashion school, she built coats from recycled sails.",
+        "tr": "Moda okulunda yaratıcı bir asi olarak tanınan tasarımcı geri dönüştürülmüş yelkenlerden paltolar üretti."
+      },
+      {
+        "k": "warn",
+        "l": "vurgu ve edat: REbel (isim) vs reBEL AGAINST (fiil)",
+        "en": "Workers rebelled against the sudden overtime policy without extra pay.",
+        "tr": "Çalışanlar ek ücret ödenmeden getirilen ani fazla mesai politikasına başkaldırdı.",
+        "n": "TELAFFUZ VE EDAT: İsimken ilk hece (RE-bel), fiilken ikinci hece (re-BEL) vurgulanır; fiil daima 'AGAINST' edatıyla kurulur."
+      }
+    ]
+  },
+  "B2-1725": {
+    "ex": "I reckon the express train will reach Lyon just before seven o'clock.",
+    "ext": "Ekspres trenin saat yediden hemen önce Lyon'a varacağını tahmin ediyorum.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How much steel do structural engineers reckon the footbridge will require?",
+        "tr": "İnşaat mühendisleri yaya köprüsünün ne kadar çelik gerektireceğini hesaplıyor?"
+      },
+      {
+        "k": "sense",
+        "l": "deyim: hesaba katılması gereken güç (a force to be reckoned with)",
+        "en": "After six straight wins, the young squad became a force to be reckoned with.",
+        "tr": "Üst üste altı galibiyetin ardından genç kadro hesaba katılması gereken bir güç oldu."
+      },
+      {
+        "k": "sense",
+        "l": "deyimsel fiil: hesaba katmak / beklemek (reckon on)",
+        "en": "We had not reckoned on heavy fog delaying the mountain cable car.",
+        "tr": "Yoğun sisin dağ teleferiğini geciktireceğini hesaba katmamıştık."
+      }
+    ]
+  },
+  "B2-1733": {
+    "ex": "The hospital plans to recruit twenty bilingual nurses before the summer clinic opens.",
+    "ext": "Hastane yaz kliniği açılmadan önce iki dilli yirmi hemşire işe almayı planlıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did the research lab recruit enough volunteers for the sleep study?",
+        "tr": "Araştırma laboratuvarı uyku çalışması için yeterince gönüllüyü nasıl buldu?"
+      },
+      {
+        "k": "sense",
+        "l": "isim: yeni katılan çalışan / üye / asker",
+        "en": "Each new recruit completes three weeks of safety training before going on patrol.",
+        "tr": "Her yeni üye devriyeye çıkmadan önce üç haftalık güvenlik eğitimini tamamlar."
+      }
+    ]
+  },
+  "B2-1738": {
+    "ex": "Your former lab supervisor agreed to provide a written job reference.",
+    "ext": "Eski laboratuvar danışmanın yazılı bir iş referansı vermeyi kabul etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which reference books cannot be checked out overnight from the campus library?",
+        "tr": "Kampüs kütüphanesinden hangi başvuru kaynakları gecelik ödünç alınamıyor?"
+      },
+      {
+        "k": "sense",
+        "l": "gönderme / atıf",
+        "en": "The speech included a subtle reference to last year's banking crisis.",
+        "tr": "Konuşma geçen yılki bankacılık krizine ince bir gönderme içeriyordu."
+      },
+      {
+        "k": "sense",
+        "l": "rezervasyon / işlem referans numarası",
+        "en": "Please quote your six-digit booking reference when calling customer service.",
+        "tr": "Müşteri hizmetlerini ararken lütfen altı haneli rezervasyon referans kodunu belirt."
+      },
+      {
+        "k": "warn",
+        "l": "resmi bağlaç: with / in reference TO",
+        "en": "I am writing with reference to your invoice dated October twelve.",
+        "tr": "On iki Ekim tarihli faturanıza atıfla yazıyorum.",
+        "n": "RESMİ YAZIŞMA: İş e-postalarında bir konuya atıf yaparken 'with reference to' veya 'in reference to' kalıbı 'to' edatıyla kurulur."
+      }
+    ]
+  },
+  "B2-1742": {
+    "ex": "Lawmakers debated sweeping health care reform late into the evening.",
+    "ext": "Milletvekilleri akşam geç saatlere kadar kapsamlı sağlık reformunu tartıştı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can community mentoring programs help young offenders reform after release?",
+        "tr": "Topluluk mentorluk programları genç suçluların tahliye sonrası düzelmesine yardımcı olabilir mi?"
+      },
+      {
+        "k": "sense",
+        "l": "çoğul: kurumsal yenilikler / düzenlemeler",
+        "en": "The university introduced grading reforms to reward hands-on lab projects.",
+        "tr": "Üniversite uygulamalı laboratuvar projelerini ödüllendirmek için notlandırma reformları getirdi."
+      }
+    ]
+  },
+  "B2-1745": {
+    "ex": "Cyclists took refuge under a stone bus shelter until the hailstorm passed.",
+    "ext": "Bisikletçiler dolu fırtınası geçene kadar taş otobüs durağının altına sığındı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does the wetland wildlife refuge close its outer trails during nesting season?",
+        "tr": "Sulak alan yaban hayatı koruma sığınağı kuluçka döneminde dış patikalarını kapatıyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "mecazi: huzurlu kaçış noktası / sığınak",
+        "en": "For stressed students, the quiet top-floor reading room became a daily refuge.",
+        "tr": "Stresli öğrenciler için sessiz en üst kat okuma odası günlük bir sığınak oldu."
+      },
+      {
+        "k": "warn",
+        "l": "karıştırma: refuge (sığınak/yer) vs refugee (mülteci/kişi)",
+        "en": "Families sought refuge in the school gymnasium after the river overflowed.",
+        "tr": "Nehir taştıktan sonra aileler okul spor salonuna sığındı.",
+        "n": "KELİME AYRIMI: 'refuge' güvenli yer veya sığınma (take/seek refuge), 'refugee' ise tehlikeden kaçan kişidir (mülteci)."
+      }
+    ]
+  },
+  "B2-1750": {
+    "ex": "Historians studied how the authoritarian regime controlled radio broadcasts.",
+    "ext": "Tarihçiler otoriter rejimin radyo yayınlarını nasıl kontrol ettiğini inceledi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How strictly do you follow your morning strength-training regime?",
+        "tr": "Sabah kuvvet antrenmanı programına ne kadar sıkı uyuyorsun?"
+      },
+      {
+        "k": "sense",
+        "l": "sağlık / bakım: düzenli rutin / kür",
+        "en": "The dermatologist recommended a simpler skincare regime with fragrance-free lotion.",
+        "tr": "Dermatolog parfümsüz losyon içeren daha sade bir cilt bakım düzeni önerdi."
+      }
+    ]
+  },
+  "B2-1764": {
+    "ex": "She let out a long sigh of relief when her passport turned up inside the backpack.",
+    "ext": "Pasaportu sırt çantasının içinden çıkınca uzun bir rahatlama nefesi verdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How soon will emergency food relief reach the isolated mountain villages?",
+        "tr": "Acil gıda yardımı ulaşımı kesilen dağ köylerine ne kadar çabuk ulaşacak?"
+      },
+      {
+        "k": "sense",
+        "l": "sağlık: ağrı / tutulma hafiflemesi (relief from)",
+        "en": "Stretching for ten minutes gave immediate relief from lower-back stiffness.",
+        "tr": "On dakika esnemek bel tutulmasına anında rahatlama sağladı."
+      },
+      {
+        "k": "sense",
+        "l": "sanat / mimari: rölyef / kabartma",
+        "en": "The museum's carved marble relief depicts musicians playing ancient harps.",
+        "tr": "Müzenin oyma mermer kabartması antik arp çalan müzisyenleri betimliyor."
+      },
+      {
+        "k": "sense",
+        "l": "sinema / tiyatro: mizahi nefes (comic relief)",
+        "en": "The humorous sidekick provided welcome comic relief in an otherwise grim play.",
+        "tr": "Esprili yan karakter aksi halde kasvetli olan oyuna hoş bir mizahi soluk kattı."
+      }
+    ]
+  },
+  "B2-1765": {
+    "ex": "A cold compress helped relieve the throbbing ache behind her eyes.",
+    "ext": "Soğuk kompres gözlerinin arkasındaki zonklayan ağrıyı hafifletmeye yardımcı oldu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What time does the night-shift nurse arrive to relieve you at the desk?",
+        "tr": "Gece vardiyası hemşiresi masada nöbeti senden devralmak için saat kaçta geliyor?"
+      },
+      {
+        "k": "sense",
+        "l": "trafiği / yoğunluğu hafifletmek",
+        "en": "Adding a dedicated bus lane should relieve rush-hour congestion downtown.",
+        "tr": "Ayrılmış bir otobüs şeridi eklemek şehir merkezindeki yoğun saat trafiğini hafifletmeli."
+      },
+      {
+        "k": "sense",
+        "l": "resmi: görevden almak (relieve of duty)",
+        "en": "The board relieved the coach of his duties after nine consecutive losses.",
+        "tr": "Yönetim kurulu üst üste dokuz mağlubiyetin ardından antrenörü görevinden aldı."
+      },
+      {
+        "k": "warn",
+        "l": "edat: relieve someone OF a burden / duty",
+        "en": "Hiring a bookkeeper relieved the clinic owner of hours of weekly paperwork.",
+        "tr": "Bir muhasebeci işe almak klinik sahibini haftalık saatler süren evrak yükünden kurtardı.",
+        "n": "EDAT KURALI: Birini bir yükten, kaygıdan veya görevden kurtarmak/almak için 'relieve someone OF something' kalıbı 'of' ile kurulur."
+      }
+    ]
+  },
+  "B2-1799": {
+    "ex": "Rising river levels forced the expedition to retreat to higher ground.",
+    "ext": "Yükselen nehir seviyesi keşif ekibini daha yüksek bir araziye çekilmeye zorladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Are you joining the three-day silent meditation retreat in the pine hills?",
+        "tr": "Çam tepelerindeki üç günlük sessiz meditasyon inzivasına katılıyor musun?"
+      },
+      {
+        "k": "sense",
+        "l": "isim / askeri: taktik geri çekilme",
+        "en": "After the surprise ambush, the battalion sounded a rapid tactical retreat.",
+        "tr": "Ani pusunun ardından tabur hızlı bir taktik geri çekilme emri verdi."
+      },
+      {
+        "k": "sense",
+        "l": "coğrafya: buzulların / suların geri çekilmesi",
+        "en": "Glaciers across the Alps have retreated measurably over the past thirty years.",
+        "tr": "Alpler'deki buzullar son otuz yılda ölçülebilir biçimde geri çekildi."
+      }
+    ]
+  },
+  "B2-1800": {
+    "ex": "Cloud backups allowed the architect to retrieve every blueprint after the laptop crash.",
+    "ext": "Bulut yedeklemeleri dizüstü bilgisayar çöktükten sonra mimarın tüm planları geri kurtarmasını sağladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the janitor manage to retrieve your house keys from the elevator shaft?",
+        "tr": "Apartman görevlisi ev anahtarlarını asansör boşluğundan çıkarmayı başardı mı?"
+      },
+      {
+        "k": "sense",
+        "l": "köpek / av: fırlatılan nesneyi geri getirmek",
+        "en": "The trained golden retriever bounded across the grass to retrieve the tennis ball.",
+        "tr": "Eğitimli golden retriever tenis topunu geri getirmek için çimenlerde zıplayarak koştu."
+      }
+    ]
+  },
+  "B2-1803": {
+    "ex": "Subscription renewals now account for seventy percent of the software firm's revenue.",
+    "ext": "Abonelik yenilemeleri artık yazılım şirketinin gelirinin yüzde yetmişini oluşturuyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How will lower tourism revenue affect seasonal transit routes this winter?",
+        "tr": "Düşen turizm geliri bu kış mevsimlik ulaşım hatlarını nasıl etkileyecek?"
+      },
+      {
+        "k": "sense",
+        "l": "kamu: gelir idaresi / vergi geliri",
+        "en": "The national revenue service extended the electronic filing deadline by one week.",
+        "tr": "Gelir idaresi elektronik beyanname son tarihini bir hafta uzattı."
+      },
+      {
+        "k": "warn",
+        "l": "finans ayrımı: revenue (hasılat/ciro) vs profit (kâr)",
+        "en": "Annual revenue rose twelve percent, though higher shipping costs trimmed net profit.",
+        "tr": "Artan kargo maliyetleri net kârı kırpsa da yıllık hasılat yüzde on iki arttı.",
+        "n": "FİNANS FARKI: 'revenue' giderler çıkarılmadan önceki toplam hasılat/cirodur; masraflar düşüldükten sonra kalan net kazanç ise 'profit' (kâr) olur."
+      }
+    ]
+  },
+  "B2-1805": {
+    "ex": "Check your side mirrors carefully before you reverse out of the narrow driveway.",
+    "ext": "Dar garaj yolundan geri geri çıkmadan önce yan aynalarını dikkatle kontrol et.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can reforestation programs reverse soil erosion along deforested slopes?",
+        "tr": "Ağaçlandırma programları ormansızlaşmış yamaçlardaki toprak erozyonunu tersine çevirebilir mi?"
+      },
+      {
+        "k": "sense",
+        "l": "kararı / politikayı geri almak",
+        "en": "Public outcry forced the streaming platform to reverse its unpopular price hike.",
+        "tr": "Kamuoyu tepkisi yayın platformunu sevilmeyen fiyat artışını geri almaya zorladı."
+      },
+      {
+        "k": "sense",
+        "l": "sıfat: arka / ters yüz (reverse side)",
+        "en": "Please sign your full name on the reverse side of the delivery slip.",
+        "tr": "Lütfen teslimat fişinin arka yüzüne tam adını imzala."
+      }
+    ]
+  },
+  "B2-1807": {
+    "ex": "A brisk walk and a glass of cold water quickly revived my afternoon focus.",
+    "ext": "Tempolu bir yürüyüş ve bir bardak soğuk su öğleden sonraki odağımı hızla canlandırdı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Are local theaters planning to revive classic silent films with live piano music?",
+        "tr": "Yerel sinemalar canlı piyano eşliğinde klasik sessiz filmleri yeniden canlandırmayı mı planlıyor?"
+      },
+      {
+        "k": "sense",
+        "l": "tıp: bayılan kişiyi ayıltmak / kendine getirmek",
+        "en": "Medics revived the fainted marathon runner with electrolytes and shade.",
+        "tr": "Sağlık ekibi bayılan maraton koşucusunu elektrolit ve gölgeyle kendine getirdi."
+      },
+      {
+        "k": "sense",
+        "l": "ekonomi / şehir: ticari hareketliliği canlandırmak",
+        "en": "New pedestrian plazas helped revive foot traffic for small neighborhood bookshops.",
+        "tr": "Yeni yaya meydanları küçük mahalle kitapçıları için ziyaretçi hareketliliğini yeniden canlandırdı."
+      }
+    ]
+  },
+  "B2-1817": {
+    "ex": "Hikers paused along the windy mountain ridge to photograph both valleys below.",
+    "ext": "Yürüyüşçüler aşağıdaki iki vadiyi de fotoğraflamak için rüzgârlı dağ sırtında mola verdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why do ceramic baking dishes have raised ridges across the bottom?",
+        "tr": "Seramik fırın kaplarının tabanında neden kabarık çıkıntılar bulunur?"
+      },
+      {
+        "k": "sense",
+        "l": "meteoroloji: yüksek basınç sırtı",
+        "en": "A high-pressure ridge kept autumn skies bright and dry for two straight weeks.",
+        "tr": "Yüksek basınç sırtı sonbahar gökyüzünü aralıksız iki hafta boyunca açık ve kuru tuttu."
+      }
+    ]
+  },
+  "B2-1820": {
+    "ex": "The bartender dipped the chilled glass rim into coarse sea salt and lime zest.",
+    "ext": "Barmen soğutulmuş bardağın ağzını iri deniz tuzu ve misket limonu kabuğuna batırdı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did hitting that deep pothole bend your bicycle's front aluminum rim?",
+        "tr": "O derin çukura girmek bisikletinin ön alüminyum jantını mı eğdi?"
+      },
+      {
+        "k": "sense",
+        "l": "coğrafya: kanyon / krater kenarı",
+        "en": "Visitors peered over the canyon rim at the winding turquoise river far below.",
+        "tr": "Ziyaretçiler kanyon kenarından çok aşağıda kıvrılan turkuaz nehre baktı."
+      },
+      {
+        "k": "sense",
+        "l": "basketbol: pota çemberi",
+        "en": "His last-second jump shot bounced twice on the basketball rim before dropping in.",
+        "tr": "Son saniye şutu basketbol çemberinde iki kez sektikten sonra içeri düştü."
+      }
+    ]
+  },
+  "B2-1821": {
+    "ex": "Careful not to rip the thin envelope when tearing off the shipping label.",
+    "ext": "Kargo etiketini sökerken ince zarfı yırtmamaya dikkat et.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did that souvenir kiosk really rip off tourists by charging triple for bottled water?",
+        "tr": "O hediyelik büfesi şişe suya üç katı fiyat isteyerek turistleri gerçekten kazıkladı mı?"
+      },
+      {
+        "k": "sense",
+        "l": "şiddetle söküp koparmak (rip off)",
+        "en": "A sudden gust ripped the canvas awning straight off its metal brackets.",
+        "tr": "Ani bir rüzgâr hamlesi branda tenteyi metal kelepçelerinden söküp kopardı."
+      },
+      {
+        "k": "warn",
+        "l": "günlük deyim: rip off (kazıklamak) / a rip-off (fahiş kazık)",
+        "en": "Charging twenty euros for airport Wi-Fi is a complete rip-off.",
+        "tr": "Havalimanı kablosuz interneti için yirmi euro istemek tam bir kazık.",
+        "n": "GÜNLÜK DEYİM: 'rip someone off' birini fahiş fiyatla kazıklamak, tireli isim hali 'a rip-off' ise apaçık kazık anlamına gelir."
+      }
+    ]
+  },
+  "B2-1829": {
+    "ex": "Sturdy hiking boots protect your ankles on steep, rocky alpine trails.",
+    "ext": "Sağlam yürüyüş botları dik ve kayalık Alp patikalarında ayak bileklerini korur.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the merged studio survive a rocky first year before turning profitable?",
+        "tr": "Birleşen stüdyo kâra geçmeden önce çalkantılı bir ilk yılı atlattı mı?"
+      },
+      {
+        "k": "sense",
+        "l": "mecazi: sarsıntılı / zorlu başlangıç (a rocky start)",
+        "en": "After a rocky start to the semester, her calculus grades climbed steadily.",
+        "tr": "Döneme sarsıntılı bir başlangıç yaptıktan sonra kalkülüs notları istikrarlı biçimde yükseldi."
+      }
+    ]
+  },
+  "B2-1831": {
+    "ex": "Half an hour of skating left the children's cheeks bright and rosy.",
+    "ext": "Yarım saatlik buz pateni çocukların yanaklarını parlak ve pembe yaptı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is the startup's forecast genuinely realistic, or just overly rosy?",
+        "tr": "Girişimin öngörüsü gerçekten gerçekçi mi, yoksa aşırı pembe bir tablo mu çiziyor?"
+      },
+      {
+        "k": "sense",
+        "l": "mecazi: parlak, umut verici (gelecek)",
+        "en": "With three signed contracts, the agency's prospects for next year look decidedly rosy.",
+        "tr": "İmzalanan üç sözleşmeyle ajansın gelecek yıl beklentileri son derece parlak görünüyor."
+      }
+    ]
+  },
+  "B2-1834": {
+    "ex": "Rub the garlic cloves lightly across the toasted baguette before adding tomatoes.",
+    "ext": "Domatesleri eklemeden önce sarımsak dişlerini kızarmış bagetin yüzeyine hafifçe sür.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do your new leather loafers rub against your heels when you walk uphill?",
+        "tr": "Yokuş yukarı yürürken yeni deri makosenlerin topuklarına sürtünüyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "deyimsel fiil: birine geçmek / etkilemek (rub off on)",
+        "en": "Her calm professionalism quickly rubbed off on the rest of the customer desk.",
+        "tr": "Sakin profesyonelliği kısa sürede müşteri masasının geri kalanına da bulaştı."
+      },
+      {
+        "k": "sense",
+        "l": "deyim: yaraya tuz basmak (rub salt in the wound)",
+        "en": "He did not mean to rub salt in the wound by mentioning last season's playoff loss.",
+        "tr": "Geçen sezonun play-off yenilgisinden söz ederek yaraya tuz basmak istemedi."
+      },
+      {
+        "k": "warn",
+        "l": "deyim: rub someone the wrong way (birini tersine gitmek/sinir etmek)",
+        "en": "His habit of interrupting teammates often rubbed new hires the wrong way.",
+        "tr": "Takım arkadaşlarının sözünü kesme huyu yeni başlayanları sıkça rahatsız ediyordu.",
+        "n": "İKİ YAYGIN DEYİM: 'rub off on' (huy/tutum başkasına geçmek) ve 'rub someone the wrong way' (birini istemeden sinir etmek)."
+      }
+    ]
+  }
+}

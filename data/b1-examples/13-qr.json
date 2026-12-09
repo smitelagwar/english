@@ -1,0 +1,2354 @@
+{
+  "B1-1519": {
+    "ex": "A mild quake shook the coastal town just before dawn, waking half the neighborhood.",
+    "ext": "Şafaktan hemen önce hafif bir deprem kıyı kasabasını sarstı ve mahallenin yarısını uyandırdı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you feel the quake last night, or did you sleep right through it?",
+        "tr": "Dün geceki depremi hissettin mi, yoksa deliksiz uyumaya devam mı ettin?"
+      },
+      {
+        "k": "warn",
+        "en": "News headlines often use quake as a shorter word for earthquake.",
+        "tr": "Haber başlıkları genellikle earthquake yerine daha kısa olan quake kelimesini kullanır.",
+        "n": "Quake, 'earthquake' kelimesinin kısa halidir; günlük konuşmada tam hali olan 'earthquake' daha yaygındır."
+      }
+    ]
+  },
+  "B1-1520": {
+    "ex": "She is fully qualified to teach chemistry at the secondary school level.",
+    "ext": "Lise düzeyinde kimya dersi vermek için tüm yeterliliklere sahip.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you think he is qualified for a senior management position yet?",
+        "tr": "Sence üst düzey yöneticilik pozisyonu için şimdiden yeterince nitelikli mi?"
+      },
+      {
+        "k": "warn",
+        "en": "Only qualified electricians should repair the main wiring in an old house.",
+        "tr": "Eski bir evdeki ana elektrik tesisatını yalnızca yetkili elektrikçiler onarmalıdır.",
+        "n": "Edatına dikkat: 'qualified for a job' (bir iş için nitelikli) ve 'qualified to do something' (yapmaya yetkin) şeklinde kullanılır."
+      }
+    ]
+  },
+  "B1-1521": {
+    "ex": "Their national team won three straight matches to qualify for the finals.",
+    "ext": "Milli takımları finallere katılmaya hak kazanmak için art arda üç maç kazandı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How many years of study does it take to qualify as a lawyer here?",
+        "tr": "Burada avukatlık yeterliliği kazanmak kaç yıllık eğitim gerektiriyor?"
+      },
+      {
+        "k": "sense",
+        "l": "indirim / destek için şartları sağlamak",
+        "en": "Families with three or more children qualify for reduced train fares.",
+        "tr": "Üç veya daha fazla çocuğu olan aileler indirimli tren biletlerinden yararlanma hakkı kazanır."
+      },
+      {
+        "k": "sense",
+        "l": "sözünü sınırlamak / nitelemek",
+        "en": "I should qualify my earlier statement by saying that exceptions always exist.",
+        "tr": "İstisnaların her zaman var olduğunu belirterek önceki sözümü biraz sınırlandırmalıyım."
+      }
+    ]
+  },
+  "B1-1522": {
+    "ex": "The bakery buys flour and butter in large quantities to keep costs low.",
+    "ext": "Fırın maliyetleri düşük tutmak için un ve tereyağını büyük miktarlarda alıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What quantity of olive oil should I add to the dough?",
+        "tr": "Hamura ne kadar miktarda zeytinyağı eklemeliyim?"
+      },
+      {
+        "k": "warn",
+        "en": "We prefer quality over quantity when choosing books for the school library.",
+        "tr": "Okul kütüphanesi için kitap seçerken nicelikten ziyade niteliği tercih ediyoruz.",
+        "n": "'Quantity' (miktar/nicelik) ile 'quality' (kalite/nitelik) sık karıştırılır; aradaki 'n' harfine dikkat edin."
+      }
+    ]
+  },
+  "B1-1523": {
+    "ex": "Don't forget to put a question mark at the end of every direct question.",
+    "ext": "Her doğrudan sorunun sonuna soru işareti koymayı unutma.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why is there a red question mark written next to my name on the list?",
+        "tr": "Listedeki adımın yanında neden kırmızı bir soru işareti var?"
+      },
+      {
+        "k": "sense",
+        "l": "belirsizlik / soru işareti (mecazi)",
+        "en": "The sudden budget cut left a big question mark over the future of the clinic.",
+        "tr": "Ani bütçe kesintisi kliniğin geleceği üzerinde büyük bir soru işareti bıraktı."
+      }
+    ]
+  },
+  "B1-1524": {
+    "ex": "Guests were asked to fill in a short questionnaire about their stay at the hotel.",
+    "ext": "Konuklardan oteldeki konaklamaları hakkında kısa bir anket doldurmaları istendi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How long will it take to complete the online questionnaire?",
+        "tr": "Çevrimiçi anketi tamamlamak ne kadar sürer?"
+      },
+      {
+        "k": "warn",
+        "en": "Over four hundred commuters returned the transport questionnaire before the deadline.",
+        "tr": "Dört yüzden fazla yolcu ulaşım anketini son tarihten önce geri gönderdi.",
+        "n": "Yazımına dikkat: 'questionnaire' kelimesi çift 'n' ve sonunda '-aire' ile yazılır; fiil olarak 'fill in / complete a questionnaire' kullanılır."
+      }
+    ]
+  },
+  "B1-1525": {
+    "ex": "We stood in a long queue outside the museum for nearly forty minutes.",
+    "ext": "Müzenin dışında neredeyse kırk dakika boyunca uzun bir kuyrukta bekledik.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is this the queue for the airport shuttle bus?",
+        "tr": "Havalimanı servis otobüsünün sırası burası mı?"
+      },
+      {
+        "k": "warn",
+        "en": "Nobody likes it when someone tries to jump the queue at the ticket counter.",
+        "tr": "Bilet gişesinde birinin sıranın önüne geçmeye çalışmasından kimse hoşlanmaz.",
+        "n": "Telaffuzu yalnızca 'Q' harfi gibidir: /kjuː/. İngiliz İngilizcesinde 'queue', Amerikan İngilizcesinde 'line' yaygındır."
+      }
+    ]
+  },
+  "B1-1526": {
+    "ex": "She trained all winter and finished second in the ten-kilometer race.",
+    "ext": "Bütün kış antrenman yaptı ve on kilometrelik yarışta ikinci oldu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you want to race me to the top of that hill?",
+        "tr": "Şu tepenin başına kadar benimle yarışmak ister misin?"
+      },
+      {
+        "k": "sense",
+        "l": "ırk / köken (isim)",
+        "en": "The law guarantees equal treatment for people of every race and background.",
+        "tr": "Yasa, her ırktan ve kökenden insan için eşit muameleyi güvence altına alır."
+      },
+      {
+        "k": "sense",
+        "l": "hızla koşmak / (kalp) hızla çarpmak (fiil)",
+        "en": "My heart started to race as soon as the announcer called my name.",
+        "tr": "Sunucu adımı söyler söylemez kalbim hızla çarpmaya başladı."
+      }
+    ]
+  },
+  "B1-1527": {
+    "ex": "The city council launched a new program to promote racial equality in schools.",
+    "ext": "Belediye meclisi okullarda ırksal eşitliği teşvik etmek için yeni bir program başlattı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What steps is the organization taking to prevent racial discrimination at work?",
+        "tr": "Kuruluş iş yerinde ırksal ayrımcılığı önlemek için hangi adımları atıyor?"
+      },
+      {
+        "k": "warn",
+        "en": "Community leaders worked together to ease racial tension after the incident.",
+        "tr": "Toplum liderleri olayın ardından ırksal gerilimi azaltmak için birlikte çalıştı.",
+        "n": "'Race' (ırk) isminin sıfat halidir ve genellikle 'racial equality', 'racial discrimination' gibi kalıplarda yer alır."
+      }
+    ]
+  },
+  "B1-1528": {
+    "ex": "High-altitude pilots are exposed to slightly higher levels of cosmic radiation.",
+    "ext": "Yüksek irtifa pilotları biraz daha yüksek düzeyde kozmik radyasyona maruz kalır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does sunscreen protect your skin from both types of ultraviolet radiation?",
+        "tr": "Güneş kremi cildini her iki tür morötesi ışınıma karşı da koruyor mu?"
+      },
+      {
+        "k": "warn",
+        "en": "Doctors carefully measure the dose of radiation used during cancer treatment.",
+        "tr": "Doktorlar kanser tedavisi sırasında kullanılan radyasyon dozunu dikkatle ölçer.",
+        "n": "'Radiation' sayılamayan bir isimdir; çoğul yapılmaz ('radiations' değil) ve 'levels/doses of radiation' şeklinde kullanılır."
+      }
+    ]
+  },
+  "B1-1529": {
+    "ex": "He slammed the door in a sudden burst of rage and walked out into the rain.",
+    "ext": "Ani bir öfke patlamasıyla kapıyı çarptı ve yağmurun içine doğru çıkıp gitti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What made him fly into such a rage over a simple misunderstanding?",
+        "tr": "Basit bir yanlış anlama yüzünden onu bu kadar öfkelendiren ne oldu?"
+      },
+      {
+        "k": "sense",
+        "l": "çok moda olmak (all the rage)",
+        "en": "Retro vinyl records are all the rage among young music fans again.",
+        "tr": "Retro plaklar genç müzikseverler arasında yeniden çok moda."
+      }
+    ]
+  },
+  "B1-1530": {
+    "ex": "Hold onto the wooden rail as you walk down the steep cellar stairs.",
+    "ext": "Dik kiler merdivenlerinden inerken ahşap korkuluğa tutun.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is it cheaper to ship heavy freight by rail or by road?",
+        "tr": "Ağır yükleri demir yoluyla mı yoksa kara yoluyla mı taşımak daha ucuz?"
+      },
+      {
+        "k": "sense",
+        "l": "tren rayı",
+        "en": "Workers replaced a cracked steel rail before the morning express passed.",
+        "tr": "İşçiler sabah ekspresi geçmeden önce çatlamış bir çelik rayı değiştirdi."
+      }
+    ]
+  },
+  "B1-1531": {
+    "ex": "The new railroad connected the mining valley to the nearest port city.",
+    "ext": "Yeni demir yolu maden vadisini en yakın liman kentine bağladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the railroad tracks run right behind your grandparents' farm?",
+        "tr": "Demir yolu rayları büyükannenlerin çiftliğinin hemen arkasından mı geçiyordu?"
+      },
+      {
+        "k": "warn",
+        "en": "Hundreds of laborers built the transcontinental railroad across the mountains.",
+        "tr": "Yüzlerce işçi kıtalararası demir yolunu dağların üzerinden geçerek inşa etti.",
+        "n": "'Railroad' özellikle Amerikan İngilizcesinde kullanılır; İngiliz İngilizcesinde aynı anlam için 'railway' tercih edilir."
+      }
+    ]
+  },
+  "B1-1532": {
+    "ex": "Our cottage is a five-minute walk from the local railway station.",
+    "ext": "Kır evimiz yerel tren istasyonuna beş dakikalık yürüme mesafesinde.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Has the coastal railway line reopened after last week's storm?",
+        "tr": "Kıyı demir yolu hattı geçen haftaki fırtınadan sonra yeniden açıldı mı?"
+      },
+      {
+        "k": "sense",
+        "l": "demir yolu sistemi / şirketi",
+        "en": "The country invested billions in modernizing its national railway network.",
+        "tr": "Ülke ulusal demir yolu ağını modernleştirmek için milyarlarca yatırım yaptı."
+      }
+    ]
+  },
+  "B1-1533": {
+    "ex": "Heavy spring rainfall filled the reservoirs well above their usual seasonal levels.",
+    "ext": "Yoğun bahar yağışı barajları alışılmış mevsim seviyelerinin oldukça üzerine çıkardı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What is the average annual rainfall in the Black Sea region?",
+        "tr": "Karadeniz bölgesinde yıllık ortalama yağış miktarı nedir?"
+      },
+      {
+        "k": "warn",
+        "en": "Low rainfall over two consecutive summers hurt the olive harvest badly.",
+        "tr": "Art arda iki yaz boyunca düşük yağış zeytin hasadına ciddi zarar verdi.",
+        "n": "'Rainfall' sayılamayan bir isimdir; genellikle 'heavy', 'low', 'annual' gibi sıfatlarla tekil olarak kullanılır."
+      }
+    ]
+  },
+  "B1-1534": {
+    "ex": "Thousands of rare plant species grow only inside the tropical rainforest.",
+    "ext": "Binlerce nadir bitki türü yalnızca tropikal yağmur ormanının içinde yetişir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How can everyday consumers help protect the Amazon rainforest?",
+        "tr": "Sıradan tüketiciler Amazon yağmur ormanını korumaya nasıl yardımcı olabilir?"
+      },
+      {
+        "k": "sense",
+        "l": "ekosistem ve iklim",
+        "en": "The dense rainforest canopy blocks most of the direct sunlight from reaching the ground.",
+        "tr": "Yoğun yağmur ormanı örtüsü doğrudan güneş ışığının çoğunun zemine ulaşmasını engeller."
+      }
+    ]
+  },
+  "B1-1535": {
+    "ex": "After twelve years of service, she rose to the rank of captain.",
+    "ext": "On iki yıllık hizmetin ardından yüzbaşı rütbesine yükseldi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What is her current world rank in women's tennis?",
+        "tr": "Kadınlar tenisinde şu anki dünya sıralaması kaç?"
+      },
+      {
+        "k": "sense",
+        "l": "saflar / grup içi konum (ranks)",
+        "en": "New volunteers joined the ranks of the rescue team before winter arrived.",
+        "tr": "Kış gelmeden önce yeni gönüllüler kurtarma ekibinin saflarına katıldı."
+      }
+    ]
+  },
+  "B1-1536": {
+    "ex": "The city has seen rapid growth in public transit use over the past decade.",
+    "ext": "Şehir son on yılda toplu taşıma kullanımında hızlı bir artış gördü.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What caused such a rapid drop in temperature this afternoon?",
+        "tr": "Bu öğleden sonra sıcaklıktaki bu kadar ani düşüşe ne sebep oldu?"
+      },
+      {
+        "k": "warn",
+        "en": "Rapid changes in technology require workers to keep learning new skills.",
+        "tr": "Teknolojideki hızlı değişimler çalışanların yeni beceriler öğrenmeye devam etmesini gerektirir.",
+        "n": "'Rapid' daha çok değişim, artış, nabız gibi süreçler için kullanılır; koşan bir insan ya da araba için genelde 'fast' tercih edilir."
+      }
+    ]
+  },
+  "B1-1537": {
+    "ex": "News of the stadium closure spread rapidly across social media.",
+    "ext": "Stadyumun kapatıldığı haberi sosyal medyada hızla yayıldı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why are housing prices rising so rapidly in this quiet suburb?",
+        "tr": "Bu sakin banliyöde konut fiyatları neden bu kadar hızla artıyor?"
+      },
+      {
+        "k": "sense",
+        "l": "hızla iyileşmek / gelişmek",
+        "en": "With physical therapy, his injured shoulder recovered much more rapidly than expected.",
+        "tr": "Fizik tedaviyle sakatlanan omzu beklenenden çok daha çabuk iyileşti."
+      }
+    ]
+  },
+  "B1-1538": {
+    "ex": "Spotting a snow leopard in the wild is an extremely rare experience.",
+    "ext": "Doğada bir kar leoparı görmek son derece nadir bir deneyimdir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How would you like your steak cooked, rare, medium, or well-done?",
+        "tr": "Bifteğinizin nasıl pişmesini istersiniz; az pişmiş, orta mı, yoksa iyi pişmiş mi?"
+      },
+      {
+        "k": "sense",
+        "l": "az pişmiş et",
+        "en": "He sent the burger back because the center was still too rare for his taste.",
+        "tr": "İçi kendi damak tadına göre hâlâ fazla az pişmiş olduğu için burgeri geri gönderdi."
+      },
+      {
+        "k": "warn",
+        "en": "It is rare for the ferry service to be canceled in the middle of July.",
+        "tr": "Feribot seferinin Temmuz ortasında iptal edilmesi nadir görülen bir durumdur.",
+        "n": "'Rare' hem 'nadir' hem de restoranlarda et için 'az pişmiş' anlamına gelir."
+      }
+    ]
+  },
+  "B1-1539": {
+    "ex": "We rarely eat out on weekdays because everyone gets home tired.",
+    "ext": "Herkes eve yorgun döndüğü için hafta içi nadiren dışarıda yemek yeriz.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why do you so rarely answer your phone during the afternoon?",
+        "tr": "Öğleden sonraları telefonuna neden bu kadar nadiren cevap veriyorsun?"
+      },
+      {
+        "k": "warn",
+        "en": "Rarely have I met a teacher with so much patience and humor.",
+        "tr": "Bu kadar sabırlı ve esprili bir öğretmenle nadiren karşılaştım.",
+        "n": "'Rarely' zaten olumsuz anlam taşır; bu yüzden cümlede ayrıca 'not' kullanılmaz ve cümle başına gelince devrik yapı ('Rarely have I...') gerekir."
+      }
+    ]
+  },
+  "B1-1540": {
+    "ex": "My grandmother made fresh raspberry jam from the bushes behind her shed.",
+    "ext": "Anneannem kulübesinin arkasındaki çalılardan taze ahududu reçeli yaptı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Would you rather have a slice of lemon cake or a raspberry tart?",
+        "tr": "Bir dilim limonlu kek mi yoksa ahududulu tart mı istersin?"
+      },
+      {
+        "k": "warn",
+        "en": "Add a handful of ripe raspberries on top of the yogurt before serving.",
+        "tr": "Servis etmeden önce yoğurdun üzerine bir avuç olgun ahududu ekle.",
+        "n": "Telaffuza dikkat: 'raspberry' içindeki 'p' harfi okunmaz (/ˈrɑːzbəri/)."
+      }
+    ]
+  },
+  "B1-1541": {
+    "ex": "Each hiker carried an emergency food ration in case bad weather delayed them.",
+    "ext": "Her yürüyüşçü kötü hava koşullarının kendilerini geciktirmesi ihtimaline karşı acil durum tayını taşıdı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How long would the crew's daily water ration last on a desert crossing?",
+        "tr": "Ekibin günlük su tayını bir çöl geçişinde ne kadar dayanırdı?"
+      },
+      {
+        "k": "sense",
+        "l": "savaş dönemi karne payı",
+        "en": "During the war, families received a strict weekly ration of sugar and butter.",
+        "tr": "Savaş sırasında aileler sıkı bir haftalık şeker ve tereyağı karne payı alıyordu."
+      }
+    ]
+  },
+  "B1-1542": {
+    "ex": "Let's take a deep breath and make a rational decision instead of panicking.",
+    "ext": "Derin bir nefes alalım ve paniklemek yerine mantıklı bir karar verelim.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is there a rational explanation for why the alarm went off at three in the morning?",
+        "tr": "Alarmın sabah üçte neden çaldığına dair mantıklı bir açıklama var mı?"
+      },
+      {
+        "k": "warn",
+        "en": "Even rational thinkers can lose perspective when they are exhausted.",
+        "tr": "Akılcı düşünen insanlar bile bitkin olduklarında bakış açılarını kaybedebilirler.",
+        "n": "Zıt anlamlısı 'irrational' (mantıksız/akıl dışı) sıfatıdır."
+      }
+    ]
+  },
+  "B1-1543": {
+    "ex": "He packed his toothbrush, shaving cream, and electric razor in a small pouch.",
+    "ext": "Diş fırçasını, tıraş köpüğünü ve elektrikli tıraş makinesini küçük bir çantaya koydu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you have a spare razor blade I could use before the interview?",
+        "tr": "Mülakattan önce kullanabileceğim yedek bir tıraş bıçağın var mı?"
+      },
+      {
+        "k": "sense",
+        "l": "jilet gibi keskin (mecazi)",
+        "en": "The barber used a traditional straight razor to trim the edges neatly.",
+        "tr": "Berber kenarları düzgünce şekillendirmek için geleneksel bir ustura kullandı."
+      }
+    ]
+  },
+  "B1-1544": {
+    "ex": "Nobody expected the audience to react so warmly to the experimental play.",
+    "ext": "Kimse seyircinin bu deneysel oyuna bu kadar sıcak tepki vermesini beklemiyordu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did your parents react when you told them you were moving abroad?",
+        "tr": "Yurt dışına taşınacağını söylediğinde ailen nasıl tepki verdi?"
+      },
+      {
+        "k": "sense",
+        "l": "kimyasal tepkimeye girmek",
+        "en": "Baking soda reacts immediately when you mix it with vinegar.",
+        "tr": "Karbonat sirkeyle karıştırıldığında hemen tepkimeye girer."
+      },
+      {
+        "k": "warn",
+        "en": "Some patients react badly to strong antibiotics.",
+        "tr": "Bazı hastalar güçlü antibiyotiklere kötü tepki verir.",
+        "n": "Edatına dikkat: bir şeye tepki vermek 'react to something' şeklinde kullanılır ('react against' ise karşı tepki gösterip direnmek demektir)."
+      }
+    ]
+  },
+  "B1-1545": {
+    "ex": "Setting realistic study targets keeps you motivated throughout the semester.",
+    "ext": "Gerçekçi çalışma hedefleri koymak dönem boyunca motivasyonunu yüksek tutar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is it realistic to expect the renovations to finish before the end of May?",
+        "tr": "Tadilatın Mayıs sonundan önce bitmesini beklemek gerçekçi mi?"
+      },
+      {
+        "k": "sense",
+        "l": "gerçeğe çok benzeyen",
+        "en": "The flight simulator creates a remarkably realistic landing experience.",
+        "tr": "Uçuş simülatörü son derece gerçekçi bir iniş deneyimi sunuyor."
+      }
+    ]
+  },
+  "B1-1546": {
+    "ex": "The brochure promised a peaceful village, but the reality was a noisy highway.",
+    "ext": "Broşür huzurlu bir köy vaat ediyordu ama gerçek gürültülü bir otoyoldu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How can we turn this rough sketch into a working reality?",
+        "tr": "Bu kaba taslağı çalışan bir gerçekliğe nasıl dönüştürebiliriz?"
+      },
+      {
+        "k": "sense",
+        "l": "aslında / gerçekte (in reality)",
+        "en": "He looks strict at first glance, though in reality he is very kind.",
+        "tr": "İlk bakışta sert görünüyor, oysa gerçekte çok nazik biri."
+      }
+    ]
+  },
+  "B1-1547": {
+    "ex": "We spent Saturday afternoon rearranging the living room furniture for more light.",
+    "ext": "Daha fazla ışık almak için Cumartesi öğleden sonrayı oturma odasındaki mobilyaların yerini değiştirerek geçirdik.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Could we rearrange our dentist appointment for Thursday morning instead?",
+        "tr": "Diş hekimi randevumuzu bunun yerine Perşembe sabahına yeniden ayarlayabilir miyiz?"
+      },
+      {
+        "k": "sense",
+        "l": "sırasını değiştirmek",
+        "en": "The editor rearranged the opening chapters so the story moved faster.",
+        "tr": "Editör hikâyenin daha akıcı ilerlemesi için giriş bölümlerini yeniden düzenledi."
+      }
+    ]
+  },
+  "B1-1548": {
+    "ex": "The cafe serves fresh homemade soup at a very reasonable price.",
+    "ext": "Kafe çok makul bir fiyata taze ev yapımı çorba sunuyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you think a two-week deadline is reasonable for such a detailed report?",
+        "tr": "Böylesine ayrıntılı bir rapor için iki haftalık süre sence makul mü?"
+      },
+      {
+        "k": "sense",
+        "l": "anlayışlı / mantıklı (kişi)",
+        "en": "She is a reasonable manager who always listens before making a judgment.",
+        "tr": "Yargıya varmadan önce her zaman dinleyen makul bir yöneticidir."
+      }
+    ]
+  },
+  "B1-1549": {
+    "ex": "After the fire, local volunteers helped rebuild the historic wooden bridge.",
+    "ext": "Yangından sonra yerel gönüllüler tarihi ahşap köprüyü yeniden inşa etmeye yardım etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How long will it take to rebuild trust between the two partner companies?",
+        "tr": "İki ortak şirket arasındaki güveni yeniden kurmak ne kadar sürecek?"
+      },
+      {
+        "k": "warn",
+        "en": "The entire harbor district was rebuilt with stronger stone foundations in 1998.",
+        "tr": "Tüm liman bölgesi 1998 yılında daha sağlam taş temellerle yeniden inşa edildi.",
+        "n": "Düzensiz fiildir: 'rebuild - rebuilt - rebuilt' ('rebuilded' denmez)."
+      }
+    ]
+  },
+  "B1-1550": {
+    "ex": "I can clearly recall the smell of pine trees from our childhood camping trips.",
+    "ext": "Çocukluğumuzdaki kamp gezilerinden çam ağaçlarının kokusunu net biçimde hatırlayabiliyorum.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you recall meeting anyone from the marketing team at that conference?",
+        "tr": "O konferansta pazarlama ekibinden biriyle tanıştığını hatırlıyor musun?"
+      },
+      {
+        "k": "sense",
+        "l": "kusurlu ürünü geri çağırmak",
+        "en": "The manufacturer decided to recall thousands of bicycles because of faulty brakes.",
+        "tr": "Üretici arızalı frenler nedeniyle binlerce bisikleti geri çağırmaya karar verdi."
+      },
+      {
+        "k": "warn",
+        "en": "She couldn't recall locking the back gate before leaving for work.",
+        "tr": "İşe gitmeden önce arka kapıyı kilitleyip kilitlemediğini hatırlayamadı.",
+        "n": "'Recall' ardından başka bir fiil geldiğinde '-ing' alır ('recall meeting', 'recall locking'); 'recall to do' kullanılmaz."
+      }
+    ]
+  },
+  "B1-1551": {
+    "ex": "Please leave your room key at the front reception before checking out.",
+    "ext": "Çıkış yapmadan önce lütfen oda anahtarınızı ön resepsiyona bırakın.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How many guests are invited to the wedding reception on Saturday evening?",
+        "tr": "Cumartesi akşamı yapılacak düğün davetine kaç misafir davetli?"
+      },
+      {
+        "k": "sense",
+        "l": "telefon / radyo sinyali çekimi",
+        "en": "Phone reception is very weak inside the mountain tunnel.",
+        "tr": "Dağ tünelinin içinde telefon çekimi çok zayıf."
+      },
+      {
+        "k": "sense",
+        "l": "karşılanma biçimi",
+        "en": "Her debut novel received an enthusiastic reception from readers and critics alike.",
+        "tr": "İlk romanı hem okurlardan hem de eleştirmenlerden coşkulu bir karşılama gördü."
+      }
+    ]
+  },
+  "B1-1552": {
+    "ex": "The young actor stepped onto the stage and recited a classic sonnet from memory.",
+    "ext": "Genç oyuncu sahneye çıktı ve klasik bir soneyi ezberden okudu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can you still recite the poems you learned in primary school?",
+        "tr": "İlkokulda öğrendiğin şiirleri hâlâ ezberden okuyabiliyor musun?"
+      },
+      {
+        "k": "sense",
+        "l": "sıralamak / art arda saymak",
+        "en": "He calmly recited a long list of safety rules before handing out the helmets.",
+        "tr": "Kaskları dağıtmadan önce uzun bir güvenlik kuralları listesini sakince sıraladı."
+      }
+    ]
+  },
+  "B1-1553": {
+    "ex": "You can reclaim your lost umbrella from the station office with a valid ID.",
+    "ext": "Kayıp şemsiyenizi geçerli bir kimlikle istasyon ofisinden geri alabilirsiniz.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Will the coastal city reclaim more land from the sea for the new park?",
+        "tr": "Kıyı kenti yeni park için denizden daha fazla arazi mi kazanacak?"
+      },
+      {
+        "k": "sense",
+        "l": "arazi ıslah etmek / geri kazanmak",
+        "en": "Engineers spent years reclaiming fertile farmland from the dry salt marsh.",
+        "tr": "Mühendisler kuru tuz bataklığından verimli tarım arazisi kazanmak için yıllarca çalıştı."
+      }
+    ]
+  },
+  "B1-1554": {
+    "ex": "I almost didn't recognize him after he shaved off his beard and changed his glasses.",
+    "ext": "Sakalını kesip gözlüğünü değiştirdikten sonra onu neredeyse tanıyamıyordum.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you recognize that melody playing in the background?",
+        "tr": "Arka planda çalan o melodiyi tanıdın mı?"
+      },
+      {
+        "k": "sense",
+        "l": "kabul etmek / resmen takdir etmek",
+        "en": "The award recognizes nurses who go above and beyond for their patients.",
+        "tr": "Ödül, hastaları için elinden gelenin fazlasını yapan hemşireleri takdir ediyor."
+      },
+      {
+        "k": "warn",
+        "en": "It is important to recognise the early signs of burnout before it worsens.",
+        "tr": "Tükenmişliğin erken belirtilerini kötüleşmeden fark etmek önemlidir.",
+        "n": "Amerikan İngilizcesinde 'recognize', İngiliz İngilizcesinde ise 'recognise' yazımı yaygındır; ikisi de doğrudur."
+      }
+    ]
+  },
+  "B1-1555": {
+    "ex": "Our neighbor recommended a small family restaurant near the ferry pier.",
+    "ext": "Komşumuz feribot iskelesinin yakınında küçük bir aile lokantası tavsiye etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which podcast would you recommend for improving everyday listening skills?",
+        "tr": "Günlük dinleme becerilerini geliştirmek için hangi podcast'i tavsiye edersin?"
+      },
+      {
+        "k": "warn",
+        "en": "The mechanic recommended replacing the worn brake pads before our long drive.",
+        "tr": "Tamirci uzun yolculuğumuzdan önce aşınmış fren balatalarını değiştirmemizi önerdi.",
+        "n": "Türkçe konuşanların en sık yaptığı hata: 'recommend someone to do' YANLIŞTIR! Doğrusu 'recommend + -ing' veya 'recommend that someone (should) do' yapısıdır."
+      }
+    ]
+  },
+  "B1-1556": {
+    "ex": "She listened back to the audio recording of the lecture to check her notes.",
+    "ext": "Notlarını kontrol etmek için dersin ses kaydını yeniden dinledi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is there a clean recording of last night's orchestra concert online?",
+        "tr": "Dün geceki orkestra konserinin temiz bir kaydı internette var mı?"
+      },
+      {
+        "k": "sense",
+        "l": "kayıt yapma süreci",
+        "en": "A red light outside the studio warns everyone that recording is in progress.",
+        "tr": "Stüdyonun dışındaki kırmızı ışık herkese kaydın devam ettiğini bildirir."
+      }
+    ]
+  },
+  "B1-1557": {
+    "ex": "It took him nearly three weeks to fully recover from the stubborn flu.",
+    "ext": "İnatçı gripten tamamen iyileşmesi neredeyse üç haftasını aldı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the police manage to recover any of the stolen bicycles?",
+        "tr": "Polis çalınan bisikletlerden herhangi birini geri bulmayı başardı mı?"
+      },
+      {
+        "k": "sense",
+        "l": "kayıp veriyi / eşyayı kurtarmak",
+        "en": "A specialist helped us recover the deleted photos from the damaged memory card.",
+        "tr": "Bir uzman hasarlı hafıza kartından silinen fotoğrafları kurtarmamıza yardımcı oldu."
+      },
+      {
+        "k": "warn",
+        "en": "Local tourism is slowly recovering from the quiet winter season.",
+        "tr": "Yerel turizm durgun kış sezonunun ardından yavaş yavaş toparlanıyor.",
+        "n": "Hastalık veya zor bir dönemden iyileşirken her zaman 'recover from' edatı kullanılır."
+      }
+    ]
+  },
+  "B1-1558": {
+    "ex": "Doctors expect her to make a full recovery after a month of rest.",
+    "ext": "Doktorlar bir aylık dinlenmenin ardından tamamen iyileşmesini bekliyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How is your father's recovery going since the knee surgery?",
+        "tr": "Diz ameliyatından bu yana babanın iyileşme süreci nasıl gidiyor?"
+      },
+      {
+        "k": "sense",
+        "l": "ekonomik toparlanma",
+        "en": "Small workshops saw signs of economic recovery in the third quarter.",
+        "tr": "Küçük atölyeler üçüncü çeyrekte ekonomik toparlanma işaretleri gördü."
+      }
+    ]
+  },
+  "B1-1559": {
+    "ex": "Every notebook in this shop is printed on one hundred percent recycled paper.",
+    "ext": "Bu dükkândaki her defter yüzde yüz geri dönüştürülmüş kâğıda basılmış.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Are these running jackets really made from recycled ocean plastic?",
+        "tr": "Bu koşu ceketleri gerçekten geri dönüştürülmüş okyanus plastiğinden mi yapılmış?"
+      },
+      {
+        "k": "sense",
+        "l": "yeniden işlenmiş / tekrar kullanılmış",
+        "en": "The builders used recycled glass tiles to decorate the courtyard wall.",
+        "tr": "Ustalar avlu duvarını süslemek için geri dönüştürülmüş cam karolar kullandı."
+      }
+    ]
+  },
+  "B1-1560": {
+    "ex": "Our apartment building placed separate bins for paper and glass recycling.",
+    "ext": "Apartmanımız kâğıt ve cam geri dönüşümü için ayrı kutular yerleştirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which day of the week does the city truck collect the recycling?",
+        "tr": "Belediye aracı geri dönüşüm atıklarını haftanın hangi günü topluyor?"
+      },
+      {
+        "k": "warn",
+        "en": "Rinsing food containers before recycling keeps the whole batch clean.",
+        "tr": "Geri dönüşüme atmadan önce yemek kaplarını durulamak tüm partiyi temiz tutar.",
+        "n": "'Recycling' sayılamayan bir isimdir; çoğul ('recyclings') yapılmaz."
+      }
+    ]
+  },
+  "B1-1561": {
+    "ex": "Switching to LED bulbs helped us reduce our monthly electricity bill.",
+    "ext": "LED ampullere geçmek aylık elektrik faturamızı azaltmamıza yardımcı oldu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What practical habits can reduce food waste at home?",
+        "tr": "Evde gıda israfını azaltmak için hangi pratik alışkanlıklar işe yarar?"
+      },
+      {
+        "k": "warn",
+        "en": "The store reduced winter coats by thirty percent during the clearance sale.",
+        "tr": "Mağaza sezon sonu indiriminde kışlık kabanları yüzde otuz oranında ucuzlattı.",
+        "n": "Edat farkı kritiktir: 'reduce by 30%' (%30 oranında azaltmak) iken 'reduce to 30%' (%30 seviyesine düşürmek) demektir."
+      }
+    ]
+  },
+  "B1-1562": {
+    "ex": "There has been a noticeable reduction in street noise since traffic was rerouted.",
+    "ext": "Trafik başka yöne aktarıldığından beri sokak gürültüsünde belirgin bir azalma oldu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do students get a reduction on museum entry tickets?",
+        "tr": "Öğrenciler müze giriş biletlerinde indirim alıyor mu?"
+      },
+      {
+        "k": "warn",
+        "en": "The clinic reported a sharp reduction in waiting times this year.",
+        "tr": "Klinik bu yıl bekleme sürelerinde keskin bir düşüş bildirdi.",
+        "n": "Bir şeydeki azalmayı anlatırken 'a reduction in something' kalıbı kullanılır."
+      }
+    ]
+  },
+  "B1-1563": {
+    "ex": "Colorful parrotfish darted along the shallow coral reef beneath our boat.",
+    "ext": "Renkli papağan balıkları teknemizin altındaki sığ mercan resifi boyunca hızla süzüldü.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why are rising ocean temperatures so dangerous to coral reefs?",
+        "tr": "Yükselen okyanus sıcaklıkları mercan resifleri için neden bu kadar tehlikeli?"
+      },
+      {
+        "k": "sense",
+        "l": "sualtı kayalığı",
+        "en": "The lighthouse warns cargo ships to steer clear of the hidden reef.",
+        "tr": "Deniz feneri yük gemilerini gizli kayalıktan uzak durmaları için uyarır."
+      }
+    ]
+  },
+  "B1-1564": {
+    "ex": "The referee blew the final whistle just as the ball crossed the goal line.",
+    "ext": "Top gol çizgisini tam geçtiği anda hakem bitiş düdüğünü çaldı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did the referee show the defender a yellow card?",
+        "tr": "Hakem savunma oyuncusuna neden sarı kart gösterdi?"
+      },
+      {
+        "k": "sense",
+        "l": "referans kişisi (iş başvurusunda)",
+        "en": "She asked her former professor to act as a referee on her job application.",
+        "tr": "Eski profesöründen iş başvurusunda referans kişisi olmasını rica etti."
+      }
+    ]
+  },
+  "B1-1565": {
+    "ex": "The calm lake showed a crisp reflection of the snow-covered peaks.",
+    "ext": "Durgun göl, karla kaplı zirvelerin net bir yansımasını gösteriyordu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you catch your reflection in the shop window as we walked past?",
+        "tr": "Önünden geçerken mağaza vitrininde kendi yansımayı fark ettin mi?"
+      },
+      {
+        "k": "sense",
+        "l": "derin düşünce / yeniden değerlendirme",
+        "en": "On reflection, I realized it was wiser to wait until spring before moving.",
+        "tr": "Üzerine iyice düşününce, taşınmadan önce baharı beklemenin daha akıllıca olduğunu fark ettim."
+      }
+    ]
+  },
+  "B1-1566": {
+    "ex": "Light refreshments will be served in the foyer during the concert interval.",
+    "ext": "Konser arasında fuayede hafif ikramlar sunulacaktır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Are tea, coffee, and refreshments included in the workshop fee?",
+        "tr": "Çay, kahve ve ikramlar atölye ücretine dahil mi?"
+      },
+      {
+        "k": "warn",
+        "en": "Volunteers set up a small table of cold refreshments near the finish line.",
+        "tr": "Gönüllüler bitiş çizgisinin yakınına soğuk ikramlardan oluşan küçük bir masa kurdu.",
+        "n": "Yiyecek ve içecek ikramı anlamında neredeyse her zaman çoğul olarak 'refreshments' şeklinde kullanılır."
+      }
+    ]
+  },
+  "B1-1567": {
+    "ex": "The airline offered a full refund when our connecting flight was canceled.",
+    "ext": "Aktarmalı uçuşumuz iptal edilince hava yolu şirketi tam para iadesi sundu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can I get a refund if I bring the receipt back within fourteen days?",
+        "tr": "Fişi on dört gün içinde geri getirirsem para iadesi alabilir miyim?"
+      },
+      {
+        "k": "sense",
+        "l": "vergi / depozito iadesi",
+        "en": "She used her tax refund to pay off the rest of her laptop.",
+        "tr": "Vergi iadesini dizüstü bilgisayarının kalan borcunu kapatmak için kullandı."
+      }
+    ]
+  },
+  "B1-1568": {
+    "ex": "His polite refusal surprised no one, given how busy his schedule already was.",
+    "ext": "Programının zaten ne kadar yoğun olduğu düşünülürse nazik reddi kimseyi şaşırtmadı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did they give any reason for their refusal to extend the contract?",
+        "tr": "Sözleşmeyi uzatmayı reddetmeleri için herhangi bir gerekçe sundular mı?"
+      },
+      {
+        "k": "warn",
+        "en": "Her refusal to compromise on safety standards earned the team's respect.",
+        "tr": "Güvenlik standartlarından ödün vermeyi reddetmesi ekibin saygısını kazandı.",
+        "n": "'Refusal' sonrası fiil geldiğinde 'to' alır: 'refusal to do something'."
+      }
+    ]
+  },
+  "B1-1569": {
+    "ex": "She politely refused the second cup of espresso because it was already late.",
+    "ext": "Saat zaten geç olduğu için ikinci fincan espressoyu nazikçe reddetti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did the landlord refuse to fix the leaking kitchen tap?",
+        "tr": "Ev sahibi sızdıran mutfak musluğunu tamir etmeyi neden reddetti?"
+      },
+      {
+        "k": "sense",
+        "l": "çöp / atık (isim)",
+        "en": "The municipality collects household refuse every Tuesday morning.",
+        "tr": "Belediye her Salı sabahı evsel atıkları topluyor."
+      },
+      {
+        "k": "warn",
+        "en": "He refused to sign the agreement until he had read every single clause.",
+        "tr": "Her bir maddeyi okuyana kadar sözleşmeyi imzalamayı reddetti.",
+        "n": "Telaffuz ve vurgu tuzağı: fiil 'refuse' /rɪˈfjuːz/ (reddetmek, 'refuse to do') iken isim 'refuse' /ˈrefjuːs/ (çöp/atık) şeklinde okunur."
+      }
+    ]
+  },
+  "B1-1570": {
+    "ex": "Daily walks helped him regain his strength after two months in bed.",
+    "ext": "Günlük yürüyüşler iki ay yatakta kaldıktan sonra gücünü yeniden kazanmasına yardımcı oldu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How quickly did the injured cyclist regain consciousness?",
+        "tr": "Yaralı bisikletçi bilincini ne kadar çabuk geri kazandı?"
+      },
+      {
+        "k": "sense",
+        "l": "kontrolü / liderliği geri almak",
+        "en": "The driver braked gently and managed to regain control on the icy curve.",
+        "tr": "Sürücü hafifçe fren yaptı ve buzlu virajda kontrolü yeniden ele almayı başardı."
+      }
+    ]
+  },
+  "B1-1571": {
+    "ex": "Many readers regard that novel as the finest work of her entire career.",
+    "ext": "Birçok okur o romanı tüm kariyerinin en iyi eseri olarak görüyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you regard working from home as an advantage or a distraction?",
+        "tr": "Evden çalışmayı bir avantaj olarak mı yoksa dikkat dağıtıcı bir unsur olarak mı görüyorsun?"
+      },
+      {
+        "k": "warn",
+        "en": "Local residents regard the old stone fountain as a symbol of the town.",
+        "tr": "Yerel halk eski taş çeşmeyi kasabanın bir simgesi olarak görür.",
+        "n": "Her zaman 'regard someone/something as ...' kalıbıyla kullanılır; 'as' kelimesi düşürülmez."
+      }
+    ]
+  },
+  "B1-1572": {
+    "ex": "I am writing regarding the internship position advertised on your website.",
+    "ext": "Web sitenizde ilan edilen staj pozisyonu hakkında yazıyorum.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have there been any updates regarding the rescheduled departure time?",
+        "tr": "Yeniden planlanan kalkış saatiyle ilgili herhangi bir güncelleme oldu mu?"
+      },
+      {
+        "k": "warn",
+        "en": "Please contact the front desk regarding lost luggage or room changes.",
+        "tr": "Kayıp bagaj veya oda değişiklikleriyle ilgili olarak lütfen resepsiyonla iletişime geçin.",
+        "n": "'Regarding' resmi bir edattır ('about' anlamında); ardından 'to' getirilmez ('regarding to' YANLIŞTIR)."
+      }
+    ]
+  },
+  "B1-1573": {
+    "ex": "This mountainous region is famous for its wildflower honey and cedar forests.",
+    "ext": "Bu dağlık bölge kır çiçeği balı ve sedir ormanlarıyla ünlüdür.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which coastal region of Turkey gets the warmest autumn weather?",
+        "tr": "Türkiye'nin hangi kıyı bölgesi sonbaharda en sıcak havayı yaşar?"
+      },
+      {
+        "k": "sense",
+        "l": "yaklaşık / civarında (in the region of)",
+        "en": "Repairing the roof will cost somewhere in the region of three thousand dollars.",
+        "tr": "Çatıyı onarmak yaklaşık üç bin dolar civarında tutacak."
+      }
+    ]
+  },
+  "B1-1574": {
+    "ex": "You can still hear distinct regional accents when you travel from north to south.",
+    "ext": "Kuzeyden güneye yolculuk yaptığınızda hâlâ belirgin bölgesel aksanlar duyabilirsiniz.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which regional dishes should we try while we are visiting Gaziantep?",
+        "tr": "Gaziantep'i ziyaret ederken hangi yöresel yemekleri denemeliyiz?"
+      },
+      {
+        "k": "sense",
+        "l": "bölge ofisi / turnuvası",
+        "en": "Our school choir won first prize at the regional music festival.",
+        "tr": "Okul koromuz bölgesel müzik festivalinde birincilik ödülünü kazandı."
+      }
+    ]
+  },
+  "B1-1575": {
+    "ex": "Students must register for the elective courses before Friday afternoon.",
+    "ext": "Öğrenciler Cuma öğleden sonradan önce seçmeli derslere kayıt yaptırmalıdır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Where do I register my name for the free Saturday walking tour?",
+        "tr": "Ücretsiz Cumartesi yürüyüş turu için adımı nereye kaydettirebilirim?"
+      },
+      {
+        "k": "sense",
+        "l": "kayıt / yoklama defteri (isim)",
+        "en": "The teacher called out every name from the class register before starting.",
+        "tr": "Öğretmen derse başlamadan önce sınıf yoklama defterinden her ismi okudu."
+      },
+      {
+        "k": "sense",
+        "l": "yazarkasa / kasa (cash register)",
+        "en": "Please take your basket to the cash register near the exit.",
+        "tr": "Lütfen sepetinizi çıkışın yanındaki kasaya götürün."
+      }
+    ]
+  },
+  "B1-1576": {
+    "ex": "Conference registration opens at eight thirty in the main hallway.",
+    "ext": "Konferans kaydı saat sekiz buçukta ana koridorda başlıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you receive a confirmation email after completing your online registration?",
+        "tr": "Çevrimiçi kaydını tamamladıktan sonra bir onay e-postası aldın mı?"
+      },
+      {
+        "k": "sense",
+        "l": "araç ruhsatı / plaka kaydı",
+        "en": "Keep your vehicle registration documents neatly stored in the glove box.",
+        "tr": "Araç tescil belgelerinizi torpido gözünde düzenli biçimde saklayın."
+      }
+    ]
+  },
+  "B1-1577": {
+    "ex": "Every passenger ferry must follow strict marine safety regulations.",
+    "ext": "Her yolcu feribotu sıkı deniz güvenliği yönetmeliklerine uymak zorundadır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do the new building regulations require solar panels on all new roofs?",
+        "tr": "Yeni bina yönetmelikleri tüm yeni çatılarda güneş panelini zorunlu kılıyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "denetleme / düzenleme süreci",
+        "en": "Stronger environmental regulation helped clean up the city's river.",
+        "tr": "Daha güçlü çevre düzenlemesi şehrin nehrinin temizlenmesine yardımcı oldu."
+      }
+    ]
+  },
+  "B1-1578": {
+    "ex": "The committee rejected the proposal because the budget estimates were unclear.",
+    "ext": "Komite, bütçe tahminleri belirsiz olduğu için teklifi reddetti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did the bank reject my card when I tried to pay online?",
+        "tr": "Çevrimiçi ödeme yapmaya çalıştığımda banka kartımı neden reddetti?"
+      },
+      {
+        "k": "warn",
+        "en": "She rejected two generous job offers so she could start her own studio.",
+        "tr": "Kendi stüdyosunu kurabilmek için iki cömert iş teklifini geri çevirdi.",
+        "n": "'Reject' doğrudan nesne (isim) alır ('reject an offer/application'); fiil ile kullanılmaz (fiil için 'refuse to do' kullanılır)."
+      }
+    ]
+  },
+  "B1-1579": {
+    "ex": "Many young readers can easily relate to the main character's doubts and hopes.",
+    "ext": "Birçok genç okur ana karakterin şüpheleri ve umutlarıyla kolayca bağ kurabiliyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How does this chapter relate to the topic we discussed last Monday?",
+        "tr": "Bu bölüm geçen Pazartesi tartıştığımız konuyla nasıl bağlantılı?"
+      },
+      {
+        "k": "sense",
+        "l": "anlatmak / nakletmek",
+        "en": "The sailor related his adventure to a quiet circle of listeners by the fire.",
+        "tr": "Denizci ateşin başındaki sessiz dinleyici çemberine macerasını anlattı."
+      }
+    ]
+  },
+  "B1-1580": {
+    "ex": "The two neighboring cities have maintained warm cultural relations for decades.",
+    "ext": "İki komşu şehir on yıllardır sıcak kültürel ilişkiler sürdürüyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you have any distant relations living in the south of the country?",
+        "tr": "Ülkenin güneyinde yaşayan uzak akrabaların var mı?"
+      },
+      {
+        "k": "sense",
+        "l": "ile kıyaslandığında / konusunda (in relation to)",
+        "en": "Wages have risen very slowly in relation to the cost of rent.",
+        "tr": "Ücretler kira maliyetine kıyasla çok yavaş arttı."
+      }
+    ]
+  },
+  "B1-1581": {
+    "ex": "Honest communication is the foundation of any lasting relationship.",
+    "ext": "Dürüst iletişim, kalıcı her ilişkinin temelidir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have you always had a close relationship with your older sister?",
+        "tr": "Ablanla her zaman yakın bir ilişkin mi oldu?"
+      },
+      {
+        "k": "sense",
+        "l": "iki kavram arasındaki bağlantı",
+        "en": "Researchers studied the relationship between sleep quality and memory retention.",
+        "tr": "Araştırmacılar uyku kalitesi ile hafızada tutma arasındaki ilişkiyi inceledi."
+      }
+    ]
+  },
+  "B1-1582": {
+    "ex": "Nearly thirty relatives gathered at my aunt's house for the holiday dinner.",
+    "ext": "Bayram yemeği için yaklaşık otuz akraba teyzemin evinde toplandı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which of your relatives lives the farthest away from you?",
+        "tr": "Akrabalarından hangisi senden en uzakta yaşıyor?"
+      },
+      {
+        "k": "sense",
+        "l": "göreceli / nispi (sıfat)",
+        "en": "After the noise of the station, the library felt like a place of relative calm.",
+        "tr": "İstasyonun gürültüsünden sonra kütüphane göreceli bir sakinlik yeri gibi geldi."
+      }
+    ]
+  },
+  "B1-1583": {
+    "ex": "The hiking trail is relatively easy, so even beginners enjoy it.",
+    "ext": "Yürüyüş parkuru nispeten kolay, bu yüzden yeni başlayanlar bile keyif alıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why was the airport relatively empty on a Friday afternoon?",
+        "tr": "Havalimanı bir Cuma öğleden sonrası neden nispeten boştu?"
+      },
+      {
+        "k": "sense",
+        "l": "oldukça / görece",
+        "en": "For a central neighborhood, the apartment was surprisingly and relatively quiet.",
+        "tr": "Merkezi bir mahalle için daire şaşırtıcı derecede ve görece sakindi."
+      }
+    ]
+  },
+  "B1-1584": {
+    "ex": "A warm bath and a cup of chamomile tea make for a truly relaxing evening.",
+    "ext": "Sıcak bir banyo ve bir fincan papatya çayı gerçekten dinlendirici bir akşam sağlar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What is the most relaxing way for you to unwind after a busy week?",
+        "tr": "Yoğun bir haftanın ardından gevşemenin senin için en rahatlatıcı yolu nedir?"
+      },
+      {
+        "k": "warn",
+        "en": "Listening to steady rain on the roof is deeply relaxing, and I feel completely relaxed.",
+        "tr": "Çatıdaki düzenli yağmuru dinlemek son derece rahatlatıcı ve kendimi tamamen rahatlamış hissediyorum.",
+        "n": "'-ing / -ed' farkı: 'relaxing' rahatlatıcı olan şeyi/ortamı, 'relaxed' ise rahatlamış hisseden kişiyi anlatır."
+      }
+    ]
+  },
+  "B1-1585": {
+    "ex": "Our old hatchback is not fancy, yet it has been completely reliable for ten years.",
+    "ext": "Eski arabamız gösterişli değil ama on yıldır son derece güvenilir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is that weather app reliable enough to plan a weekend sailing trip?",
+        "tr": "O hava durumu uygulaması hafta sonu yelken gezisi planlamak için yeterince güvenilir mi?"
+      },
+      {
+        "k": "sense",
+        "l": "güvenilir kaynak / kişi",
+        "en": "Always double-check statistics from a reliable academic source before quoting them.",
+        "tr": "Alıntı yapmadan önce istatistikleri her zaman güvenilir bir akademik kaynaktan kontrol edin."
+      }
+    ]
+  },
+  "B1-1586": {
+    "ex": "The history course explores how art and religion shaped medieval architecture.",
+    "ext": "Tarih dersi sanatın ve dinin orta çağ mimarisini nasıl şekillendirdiğini inceliyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How do the world's major religions celebrate the start of a new year?",
+        "tr": "Dünyanın büyük dinleri yeni yılın başlangıcını nasıl kutlar?"
+      },
+      {
+        "k": "sense",
+        "l": "inanç özgürlüğü",
+        "en": "The constitution protects freedom of religion for every citizen.",
+        "tr": "Anayasa her vatandaş için din özgürlüğünü korur."
+      }
+    ]
+  },
+  "B1-1587": {
+    "ex": "Shops close early across the town during major religious holidays.",
+    "ext": "Büyük dini bayramlar sırasında kasabadaki dükkânlar erken kapanır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Are there any ancient religious monuments near the old market square?",
+        "tr": "Eski pazar meydanının yakınında antik dini anıtlar var mı?"
+      },
+      {
+        "k": "sense",
+        "l": "dindar (kişi)",
+        "en": "Her grandfather was a deeply religious man who volunteered at the local charity.",
+        "tr": "Dedesi yerel yardım kuruluşunda gönüllü çalışan son derece dindar bir adamdı."
+      }
+    ]
+  },
+  "B1-1588": {
+    "ex": "Rural villages often rely on a single bus route to reach the nearest hospital.",
+    "ext": "Kırsal köyler en yakın hastaneye ulaşmak için çoğu zaman tek bir otobüs hattına bel bağlar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can we rely on Sam to bring the projector cables tomorrow morning?",
+        "tr": "Yarın sabah projektör kablolarını getirmesi konusunda Sam'e güvenebilir miyiz?"
+      },
+      {
+        "k": "warn",
+        "en": "Try not to rely too heavily on automatic translation for legal documents.",
+        "tr": "Yasal belgeler için otomatik çeviriye fazla bel bağlamamaya çalışın.",
+        "n": "Edatına dikkat: 'rely' fiili her zaman 'on' veya 'upon' ile kullanılır ('rely to/at' YANLIŞTIR)."
+      }
+    ]
+  },
+  "B1-1589": {
+    "ex": "We spent the remainder of the afternoon reading quietly under the olive trees.",
+    "ext": "Öğleden sonranın geri kalanını zeytin ağaçlarının altında sessizce kitap okuyarak geçirdik.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What should we do with the remainder of the leftover paint?",
+        "tr": "Artan boyanın geri kalanıyla ne yapmalıyız?"
+      },
+      {
+        "k": "sense",
+        "l": "matematikte kalan",
+        "en": "When you divide seventeen by five, the remainder is two.",
+        "tr": "On yediyi beşe böldüğünde kalan iki olur."
+      }
+    ]
+  },
+  "B1-1590": {
+    "ex": "Several guests remarked that the courtyard looked even lovelier by candlelight.",
+    "ext": "Birkaç konuk avlunun mum ışığında daha da hoş göründüğünü belirtti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did anyone remark on how quickly the new subway line was completed?",
+        "tr": "Yeni metro hattının ne kadar hızlı tamamlandığına dair yorum yapan oldu mu?"
+      },
+      {
+        "k": "warn",
+        "en": "She casually remarked on the mild winter weather as we waited for the ferry.",
+        "tr": "Feribotu beklerken ılıman kış havası hakkında sohbet edercesine yorum yaptı.",
+        "n": "'Remark' fiil olarak 'remark that + cümle' veya 'remark on + isim' şeklinde kullanılır."
+      }
+    ]
+  },
+  "B1-1591": {
+    "ex": "Finishing a marathon only a year after knee surgery is a remarkable achievement.",
+    "ext": "Diz ameliyatından yalnızca bir yıl sonra maraton bitirmek olağanüstü bir başarıdır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What is the most remarkable place you have ever visited on foot?",
+        "tr": "Yürüyerek ziyaret ettiğin en dikkat çekici yer neresi?"
+      },
+      {
+        "k": "sense",
+        "l": "şaşırtıcı / kayda değer",
+        "en": "By a remarkable coincidence, both cousins booked seats on the exact same train.",
+        "tr": "Olağanüstü bir tesadüfle, iki kuzen de tam olarak aynı trenden yer ayırtmış."
+      }
+    ]
+  },
+  "B1-1592": {
+    "ex": "Warm water with lemon and honey is my mother's favorite remedy for a sore throat.",
+    "ext": "Limonlu ve ballı ılık su annemin boğaz ağrısı için en sevdiği çaredir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you know any effective natural remedy for mosquito bites?",
+        "tr": "Sivrisinek ısırıkları için etkili bir doğal çare biliyor musun?"
+      },
+      {
+        "k": "sense",
+        "l": "soruna çözüm",
+        "en": "Expanding public bus lanes proved to be the best remedy for morning gridlock.",
+        "tr": "Toplu taşıma şeritlerini genişletmek sabah trafiği kilitlenmesine en iyi çözüm oldu."
+      }
+    ]
+  },
+  "B1-1593": {
+    "ex": "People placed white flowers by the monument in remembrance of the fallen firefighters.",
+    "ext": "İnsanlar hayatını kaybeden itfaiyecilerin anısına anıtın yanına beyaz çiçekler bıraktı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "When does the town hold its annual remembrance ceremony?",
+        "tr": "Kasaba yıllık anma törenini ne zaman düzenliyor?"
+      },
+      {
+        "k": "sense",
+        "l": "anma günü / sessizlik",
+        "en": "The crowd observed two minutes of silence as an act of remembrance.",
+        "tr": "Kalabalık anma göstergesi olarak iki dakikalık saygı duruşunda bulundu."
+      }
+    ]
+  },
+  "B1-1594": {
+    "ex": "The television remote control disappeared between the sofa cushions again.",
+    "ext": "Televizyonun uzaktan kumandası yine koltuk minderlerinin arasında kayboldu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have you checked whether the remote control just needs fresh batteries?",
+        "tr": "Uzaktan kumandanın sadece yeni pile ihtiyacı olup olmadığını kontrol ettin mi?"
+      },
+      {
+        "k": "sense",
+        "l": "uzaktan kumandalı cihaz",
+        "en": "She adjusted the air conditioner from across the room with the remote control.",
+        "tr": "Uzaktan kumandayla odanın diğer ucundan klimayı ayarladı."
+      }
+    ]
+  },
+  "B1-1595": {
+    "ex": "Please remove your shoes before stepping onto the woven wool rug.",
+    "ext": "Dokuma yün halıya basmadan önce lütfen ayakkabılarınızı çıkarın.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What is the safest way to remove a coffee stain from a white shirt?",
+        "tr": "Beyaz bir gömlekten kahve lekesini çıkarmanın en güvenli yolu nedir?"
+      },
+      {
+        "k": "sense",
+        "l": "engeli / kaydı kaldırmak",
+        "en": "The administrator removed the expired announcements from the notice board.",
+        "tr": "Yönetici süresi dolmuş duyuruları ilan panosundan kaldırdı."
+      }
+    ]
+  },
+  "B1-1596": {
+    "ex": "I need to renew my passport at least six months before my trip to Japan.",
+    "ext": "Japonya seyahatimden en az altı ay önce pasaportumu yenilemem gerekiyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can I renew my library books online for another two weeks?",
+        "tr": "Kütüphane kitaplarımı internet üzerinden iki hafta daha uzatabilir miyim?"
+      },
+      {
+        "k": "sense",
+        "l": "sözleşme / abonelik yenilemek",
+        "en": "We decided not to renew the gym membership because we prefer running outdoors.",
+        "tr": "Açık havada koşmayı tercih ettiğimiz için spor salonu üyeliğini yenilememeye karar verdik."
+      }
+    ]
+  },
+  "B1-1597": {
+    "ex": "She worked extra shifts all summer to repay her student loan early.",
+    "ext": "Öğrenci kredisini erken geri ödemek için bütün yaz fazladan vardiya çalıştı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How can I ever repay you for looking after my cat all week?",
+        "tr": "Bütün hafta kedime baktığın için sana borcumu nasıl ödeyebilirim?"
+      },
+      {
+        "k": "warn",
+        "en": "He repaid every penny he had borrowed within three months.",
+        "tr": "Ödünç aldığı her kuruşu üç ay içinde geri ödedi.",
+        "n": "Düzensiz fiildir: 'repay - repaid - repaid' ('repayed' yazılmaz)."
+      }
+    ]
+  },
+  "B1-1598": {
+    "ex": "The lifeguard warned swimmers repeatedly not to venture past the buoys.",
+    "ext": "Cankurtaran yüzücüleri şamandıraların ötesine geçmemeleri konusunda defalarca uyardı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why does the printer keep jamming repeatedly on thick paper?",
+        "tr": "Yazıcı kalın kâğıtta neden tekrar tekrar sıkışıp duruyor?"
+      },
+      {
+        "k": "sense",
+        "l": "ısrarla / üst üste",
+        "en": "She practiced the tricky violin passage repeatedly until it sounded effortless.",
+        "tr": "Zor keman pasajını zahmetsizce çalana kadar defalarca çalıştı."
+      }
+    ]
+  },
+  "B1-1599": {
+    "ex": "A customer service representative called back within ten minutes to solve the issue.",
+    "ext": "Bir müşteri hizmetleri temsilcisi sorunu çözmek için on dakika içinde geri aradı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Who will attend the summit as our university's official representative?",
+        "tr": "Zirveye üniversitemizin resmi temsilcisi olarak kim katılacak?"
+      },
+      {
+        "k": "sense",
+        "l": "seçilmiş temsilci / milletvekili",
+        "en": "Voters wrote letters to their local representative about the damaged bridge.",
+        "tr": "Seçmenler hasarlı köprü hakkında yerel temsilcilerine mektup yazdı."
+      }
+    ]
+  },
+  "B1-1600": {
+    "ex": "Sea turtles return to the exact beach where they hatched to reproduce.",
+    "ext": "Deniz kaplumbağaları üremek için yumurtadan çıktıkları tam o kumsala geri dönerler.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can the color printer accurately reproduce the soft greens in this painting?",
+        "tr": "Renkli yazıcı bu tablodaki yumuşak yeşil tonları doğru şekilde yeniden üretebiliyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "kopyalamak / birebir aktarmak",
+        "en": "No part of this textbook may be reproduced without written permission.",
+        "tr": "Bu ders kitabının hiçbir bölümü yazılı izin olmadan çoğaltılamaz."
+      }
+    ]
+  },
+  "B1-1601": {
+    "ex": "The country became an independent republic in October 1923.",
+    "ext": "Ülke Ekim 1923'te bağımsız bir cumhuriyet oldu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What is the main constitutional difference between a kingdom and a republic?",
+        "tr": "Bir krallık ile bir cumhuriyet arasındaki temel anayasal fark nedir?"
+      },
+      {
+        "k": "sense",
+        "l": "resmi devlet adı",
+        "en": "Flags lined every avenue for the anniversary of the republic.",
+        "tr": "Cumhuriyetin yıl dönümü için her cadde bayraklarla süslendi."
+      }
+    ]
+  },
+  "B1-1602": {
+    "ex": "That tiny bakery has a well-earned reputation for the best sourdough bread in town.",
+    "ext": "O küçük fırının şehirdeki en iyi ekşi mayalı ekmeği yapma konusunda haklı bir ünü var.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How long does it take a new repair shop to build a solid reputation?",
+        "tr": "Yeni bir tamir atölyesinin sağlam bir itibar oluşturması ne kadar sürer?"
+      },
+      {
+        "k": "warn",
+        "en": "The college has a strong reputation for engineering and applied sciences.",
+        "tr": "Fakülte mühendislik ve uygulamalı bilimler alanında güçlü bir itibara sahip.",
+        "n": "'Have a reputation for ...' kalıbı 'bir özelliğiyle tanınmak' anlamında çok sık kullanılır."
+      }
+    ]
+  },
+  "B1-1603": {
+    "ex": "Learning to play the cello well requires daily practice and plenty of patience.",
+    "ext": "Çelloyu iyi çalmayı öğrenmek günlük pratik ve bolca sabır gerektirir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does this scholarship require applicants to submit two reference letters?",
+        "tr": "Bu burs başvuru sahiplerinin iki referans mektubu sunmasını gerektiriyor mu?"
+      },
+      {
+        "k": "warn",
+        "en": "All visitors are required to wear safety goggles inside the chemistry lab.",
+        "tr": "Tüm ziyaretçilerin kimya laboratuvarında koruyucu gözlük takması zorunludur.",
+        "n": "Resmi kurallarda edilgen yapı olan 'be required to do' (yapmakla yükümlü olmak) çok yaygındır."
+      }
+    ]
+  },
+  "B1-1604": {
+    "ex": "Check that your portfolio meets every requirement before submitting your application.",
+    "ext": "Başvurunuzu göndermeden önce portfolyonuzun her koşulu karşıladığını kontrol edin.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What is the minimum language requirement for studying at that university?",
+        "tr": "O üniversitede okumak için asgari dil koşulu nedir?"
+      },
+      {
+        "k": "sense",
+        "l": "özel gereksinim",
+        "en": "Please let the catering team know if you have any dietary requirements.",
+        "tr": "Herhangi bir özel beslenme gereksiniminiz varsa lütfen yemek ekibine bildirin."
+      }
+    ]
+  },
+  "B1-1605": {
+    "ex": "Coastguards raced through rough waves to rescue two stranded kayakers.",
+    "ext": "Sahil güvenlik ekipleri mahsur kalan iki kano sporcusunu kurtarmak için dalgaları aşarak yarıştı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did the mountain rescue team locate the lost hikers in thick fog?",
+        "tr": "Dağ kurtarma ekibi yoğun siste kaybolan yürüyüşçülerin yerini nasıl buldu?"
+      },
+      {
+        "k": "sense",
+        "l": "imdadına yetişmek (come to the rescue)",
+        "en": "When my laptop froze right before the talk, a colleague came to the rescue with hers.",
+        "tr": "Konuşmadan hemen önce dizüstü bilgisayarım donunca bir meslektaşım kendi bilgisayarıyla imdadıma yetişti."
+      }
+    ]
+  },
+  "B1-1606": {
+    "ex": "A marine researcher tagged twenty loggerhead turtles along the southern coast.",
+    "ext": "Bir deniz araştırmacısı güney kıyısı boyunca yirmi caretta carettayı işaretledi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What prompted the medical researchers to repeat the clinical study?",
+        "tr": "Tıp araştırmacılarını klinik çalışmayı tekrarlamaya yönelten şey ne oldu?"
+      },
+      {
+        "k": "sense",
+        "l": "akademik araştırma",
+        "en": "She joined the institute as a junior researcher right after graduating.",
+        "tr": "Mezun olur olmaz enstitüye genç araştırmacı olarak katıldı."
+      }
+    ]
+  },
+  "B1-1607": {
+    "ex": "People always say that I closely resemble my grandfather in old photographs.",
+    "ext": "İnsanlar eski fotoğraflarda dedeme çok benzediğimi hep söyler.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does the finished wooden chair really resemble the picture on the box?",
+        "tr": "Tamamlanmış ahşap sandalye gerçekten kutudaki resme benziyor mu?"
+      },
+      {
+        "k": "warn",
+        "en": "The two coastal towns resemble each other in architecture and cuisine.",
+        "tr": "İki kıyı kasabası mimari ve mutfak açısından birbirine benziyor.",
+        "n": "Çok sık yapılan hata: 'resemble' doğrudan nesne alır, ardından 'to' veya 'with' GELMEZ ('resemble to' YANLIŞTIR) ve genelde '-ing' ile kullanılmaz."
+      }
+    ]
+  },
+  "B1-1608": {
+    "ex": "I made a dinner reservation for four under my sister's name at eight o'clock.",
+    "ext": "Saat sekiz için kız kardeşimin adına dört kişilik akşam yemeği rezervasyonu yaptırdım.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do we need a reservation for the rooftop restaurant on a weeknight?",
+        "tr": "Hafta içi bir akşam çatı katı restoranı için rezervasyon gerekiyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "çekince / tereddüt (reservations about)",
+        "en": "I have serious reservations about signing a lease without inspecting the roof.",
+        "tr": "Çatıyı incelemeden kira sözleşmesi imzalamak konusunda ciddi çekincelerim var."
+      }
+    ]
+  },
+  "B1-1609": {
+    "ex": "You should reserve window seats early if you want a view of the coastline.",
+    "ext": "Kıyı şeridini izlemek istiyorsanız pencere kenarı koltukları erkenden ayırtmalısınız.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the guide say this wetland is a protected nature reserve?",
+        "tr": "Rehber bu sulak alanın koruma altındaki bir doğa rezervi olduğunu mu söyledi?"
+      },
+      {
+        "k": "sense",
+        "l": "yedek / stok (in reserve)",
+        "en": "Keep a spare bottle of water in reserve for the final climb.",
+        "tr": "Son tırmanış için yedekte fazladan bir şişe su bulundur."
+      },
+      {
+        "k": "sense",
+        "l": "doğal kaynak rezervi",
+        "en": "Geologists discovered a fresh underground water reserve beneath the valley.",
+        "tr": "Jeologlar vadinin altında yeni bir yeraltı su rezervi keşfetti."
+      }
+    ]
+  },
+  "B1-1610": {
+    "ex": "The theatre welcomed a resident composer to write music for the entire season.",
+    "ext": "Tiyatro tüm sezonun müziklerini yazması için yerleşik bir besteciyi ağırladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Are resident doctors on call throughout the night at this university hospital?",
+        "tr": "Bu üniversite hastanesinde asistan doktorlar gece boyunca nöbette mi?"
+      },
+      {
+        "k": "sense",
+        "l": "bir yerde ikamet eden",
+        "en": "Foreign citizens resident in the city can also apply for a library card.",
+        "tr": "Şehirde ikamet eden yabancı uyruklular da kütüphane kartına başvurabilir."
+      }
+    ]
+  },
+  "B1-1611": {
+    "ex": "Heavy delivery trucks are banned from entering quiet residential streets at night.",
+    "ext": "Ağır nakliye kamyonlarının geceleri sakin konut sokaklarına girmesi yasaktır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is that neighborhood mostly residential, or are there cafes and shops nearby?",
+        "tr": "O mahalle çoğunlukla konut bölgesi mi, yoksa yakında kafeler ve dükkânlar var mı?"
+      },
+      {
+        "k": "sense",
+        "l": "yatılı kurs / okul",
+        "en": "The language institute runs a two-week residential summer camp by the lake.",
+        "tr": "Dil enstitüsü göl kenarında iki haftalık yatılı yaz kampı düzenliyor."
+      }
+    ]
+  },
+  "B1-1612": {
+    "ex": "I passed the warm bakery window and simply couldn't resist buying a sesame bagel.",
+    "ext": "Sıcak fırın vitrininin önünden geçtim ve susamlı simit almaya hiç karşı koyamadım.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How do you resist checking your phone every five minutes while studying?",
+        "tr": "Ders çalışırken her beş dakikada bir telefonuna bakma dürtüsüne nasıl direniyorsun?"
+      },
+      {
+        "k": "warn",
+        "en": "The old oak door resisted every gust of the winter gale.",
+        "tr": "Eski meşe kapı kış fırtınasının her sert esintisine direndi.",
+        "n": "'Resist' ardından fiil geldiğinde mutlaka '-ing' alır ('resist buying/checking'); 'resist to do' kullanılmaz."
+      }
+    ]
+  },
+  "B1-1613": {
+    "ex": "A calm ten-minute phone call was enough to resolve the billing mistake.",
+    "ext": "Fatura hatasını çözüme kavuşturmak için sakin bir on dakikalık telefon görüşmesi yeterli oldu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have the two neighbors finally managed to resolve their parking dispute?",
+        "tr": "İki komşu sonunda park yeri anlaşmazlığını çözmeyi başardı mı?"
+      },
+      {
+        "k": "sense",
+        "l": "kesin karar vermek (resolve to do)",
+        "en": "After missing the train twice, he resolved to leave home fifteen minutes earlier.",
+        "tr": "Treni iki kez kaçırdıktan sonra evden on beş dakika erken çıkmaya kesin karar verdi."
+      }
+    ]
+  },
+  "B1-1614": {
+    "ex": "The coastal resort becomes wonderfully peaceful once the August crowds leave.",
+    "ext": "Ağustos kalabalığı gidince kıyıdaki tatil beldesi harika bir sakinliğe kavuşuyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which mountain ski resort is easiest to reach by train?",
+        "tr": "Trenle ulaşılması en kolay dağ kayak merkezi hangisi?"
+      },
+      {
+        "k": "sense",
+        "l": "son çare (as a last resort)",
+        "en": "Only use the emergency credit card as a last resort.",
+        "tr": "Acil durum kredi kartını yalnızca son çare olarak kullan."
+      }
+    ]
+  },
+  "B1-1615": {
+    "ex": "Fresh water is a precious natural resource that no community can afford to waste.",
+    "ext": "Tatlı su, hiçbir toplumun israf etme lüksü olmayan değerli bir doğal kaynaktır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which free online resources helped you most when preparing for the exam?",
+        "tr": "Sınava hazırlanırken hangi ücretsiz çevrimiçi kaynaklar sana en çok yardımcı oldu?"
+      },
+      {
+        "k": "sense",
+        "l": "insan / mali kaynaklar",
+        "en": "The human resources department schedules all new employee interviews.",
+        "tr": "İnsan kaynakları departmanı tüm yeni çalışan mülakatlarını planlar."
+      }
+    ]
+  },
+  "B1-1616": {
+    "ex": "Good teammates always respect each other's time and honest opinions.",
+    "ext": "İyi takım arkadaşları her zaman birbirlerinin zamanına ve samimi görüşlerine saygı duyar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why do people respect a leader who admits mistakes openly?",
+        "tr": "İnsanlar hatalarını açıkça kabul eden bir lidere neden saygı duyar?"
+      },
+      {
+        "k": "sense",
+        "l": "husus / bakımdan (in this respect)",
+        "en": "The two laptops are almost identical, except in one important respect: battery life.",
+        "tr": "İki dizüstü bilgisayar önemli bir husus dışında neredeyse aynı: pil ömrü."
+      },
+      {
+        "k": "sense",
+        "l": "saygı (isim)",
+        "en": "Out of respect for the sleeping neighbors, we lowered the music after ten.",
+        "tr": "Uyuyan komşulara saygıdan dolayı saat ondan sonra müziğin sesini kıstık."
+      }
+    ]
+  },
+  "B1-1617": {
+    "ex": "The neighborhood has a quiet, respectable atmosphere with tree-lined avenues.",
+    "ext": "Mahallenin ağaçlı bulvarlarıyla sakin ve saygın bir havası var.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you think seventy-eight percent is a respectable score for a first attempt?",
+        "tr": "Sence ilk deneme için yüzde yetmiş sekiz hatırı sayılır bir puan mı?"
+      },
+      {
+        "k": "warn",
+        "en": "Her new business earned a very respectable profit in its very first year.",
+        "tr": "Yeni işletmesi daha ilk yılında oldukça iyi bir kâr elde etti.",
+        "n": "'Respectable' (saygın / hatırı sayılır) ile 'respectful' (başkalarına saygılı davranan) sıfatlarını karıştırmayın!"
+      }
+    ]
+  },
+  "B1-1618": {
+    "ex": "The clinic usually responds to appointment emails within one working day.",
+    "ext": "Klinik randevu e-postalarına genellikle bir iş günü içinde yanıt verir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did the audience respond to the surprise acoustic encore?",
+        "tr": "Seyirci sürpriz akustik bis performansına nasıl tepki verdi?"
+      },
+      {
+        "k": "warn",
+        "en": "The patient responded well to the gentler physiotherapy exercises.",
+        "tr": "Hasta daha hafif fizik tedavi egzersizlerine olumlu yanıt verdi.",
+        "n": "Bir mesaja, tedaviye veya duruma karşılık verirken her zaman 'respond to' kullanılır."
+      }
+    ]
+  },
+  "B1-1619": {
+    "ex": "Adopting a puppy brings daily joy as well as a serious long-term responsibility.",
+    "ext": "Bir yavru köpek sahiplenmek günlük neşenin yanı sıra ciddi ve uzun vadeli bir sorumluluk getirir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Who takes responsibility for locking the workshop at the end of the shift?",
+        "tr": "Vardiya sonunda atölyeyi kilitleme sorumluluğunu kim üstleniyor?"
+      },
+      {
+        "k": "warn",
+        "en": "She accepted full responsibility for the delayed shipment and fixed it immediately.",
+        "tr": "Geciken sevkiyatın tüm sorumluluğunu üstlendi ve hemen düzeltti.",
+        "n": "Sorumluluk almak için 'take/accept responsibility for something' kalıbı kullanılır."
+      }
+    ]
+  },
+  "B1-1620": {
+    "ex": "The site engineer is directly responsible for safety inspections every morning.",
+    "ext": "Şantiye mühendisi her sabah yapılan güvenlik denetimlerinden doğrudan sorumludur.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which airline department is responsible for tracking delayed baggage?",
+        "tr": "Geciken bagajların takibinden hangi hava yolu departmanı sorumlu?"
+      },
+      {
+        "k": "sense",
+        "l": "sorumluluk sahibi / güvenilir",
+        "en": "She is a remarkably responsible teenager who always keeps her promises.",
+        "tr": "Verdiği sözleri her zaman tutan son derece sorumluluk sahibi bir genç."
+      },
+      {
+        "k": "warn",
+        "en": "Heavy autumn rain was responsible for the minor landslide along the hill road.",
+        "tr": "Dağ yolundaki küçük toprak kaymasının sorumlusu yoğun sonbahar yağmuruydu.",
+        "n": "Edatına dikkat: bir şeyden sorumlu olmak her zaman 'be responsible for' ile ifade edilir ('responsible of' YANLIŞTIR)."
+      }
+    ]
+  },
+  "B1-1621": {
+    "ex": "After four hours on the trail, we stopped by a stream for a short rest.",
+    "ext": "Parkurda dört saat geçirdikten sonra kısa bir dinlenme için bir derenin yanında durduk.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What are you planning to do with the rest of your afternoon?",
+        "tr": "Öğleden sonranın geri kalanında ne yapmayı planlıyorsun?"
+      },
+      {
+        "k": "sense",
+        "l": "dinlenmek (fiil)",
+        "en": "The doctor told him to stay home and rest his sprained ankle for three days.",
+        "tr": "Doktor ona evde kalmasını ve burkulan bileğini üç gün dinlendirmesini söyledi."
+      },
+      {
+        "k": "sense",
+        "l": "yaslanmak / dayamak (fiil)",
+        "en": "She rested her chin on her hand and watched the harbor ferries glide past.",
+        "tr": "Çenesini eline dayadı ve liman vapurlarının süzülerek geçişini izledi."
+      }
+    ]
+  },
+  "B1-1622": {
+    "ex": "Craftsmen spent three years restoring the painted wooden ceiling of the old inn.",
+    "ext": "Zanaatkârlar eski hanın boyalı ahşap tavanını restore etmek için üç yıl çalıştı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How soon did the utility crew restore electricity to the neighborhood?",
+        "tr": "Elektrik ekibi mahalleye elektriği ne kadar sürede yeniden verdi?"
+      },
+      {
+        "k": "sense",
+        "l": "güveni / huzuru yeniden tesis etmek",
+        "en": "Clear weekly updates quickly restored public confidence in the transit project.",
+        "tr": "Net haftalık bilgilendirmeler ulaşım projesine duyulan kamu güvenini hızla geri getirdi."
+      }
+    ]
+  },
+  "B1-1623": {
+    "ex": "The park authority decided to restrict car entry to protect the nesting birds.",
+    "ext": "Park yönetimi yuva yapan kuşları korumak için araç girişini kısıtlamaya karar verdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does the airline restrict carry-on luggage to eight kilograms per passenger?",
+        "tr": "Hava yolu kabin bagajını yolcu başına sekiz kilogramla mı sınırlandırıyor?"
+      },
+      {
+        "k": "warn",
+        "en": "Access to the archive room is restricted to registered researchers.",
+        "tr": "Arşiv odasına erişim yalnızca kayıtlı araştırmacılarla sınırlandırılmıştır.",
+        "n": "Edatına dikkat: bir şeyi belli bir sınırda tutmak 'restrict something to ...' kalıbıyla ifade edilir."
+      }
+    ]
+  },
+  "B1-1624": {
+    "ex": "She worked in fashion retail for five years before opening her online store.",
+    "ext": "Çevrimiçi mağazasını açmadan önce beş yıl moda perakendeciliğinde çalıştı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What is the recommended retail price of the new noise-canceling headphones?",
+        "tr": "Yeni gürültü engelleyici kulaklıkların tavsiye edilen perakende satış fiyatı nedir?"
+      },
+      {
+        "k": "warn",
+        "en": "Retail sales usually climb steeply in the final two weeks of December.",
+        "tr": "Perakende satışlar genellikle Aralık ayının son iki haftasında hızla yükselir.",
+        "n": "'Retail' perakende (tüketiciye tek tek satış), zıt kavramı ise 'wholesale' (toptan satış) demektir."
+      }
+    ]
+  },
+  "B1-1625": {
+    "ex": "Thick stone walls help traditional Mediterranean houses retain cool air in summer.",
+    "ext": "Kalın taş duvarlar geleneksel Akdeniz evlerinin yazın serin havayı korumasına yardımcı olur.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which study techniques help you retain new vocabulary over the long term?",
+        "tr": "Yeni kelimeleri uzun vadede aklında tutmana hangi çalışma teknikleri yardımcı oluyor?"
+      },
+      {
+        "k": "sense",
+        "l": "unvanını / çalışanını elinde tutmak",
+        "en": "The studio offered flexible hours to retain its most experienced designers.",
+        "tr": "Stüdyo en deneyimli tasarımcılarını elinde tutmak için esnek çalışma saatleri sundu."
+      }
+    ]
+  },
+  "B1-1626": {
+    "ex": "The children begged their grandfather to retell the story of his first sea voyage.",
+    "ext": "Çocuklar dedelerinden ilk deniz yolculuğunun hikâyesini yeniden anlatmasını rica etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can you retell the main plot of the film in just three sentences?",
+        "tr": "Filmin ana konusunu sadece üç cümleyle yeniden anlatabilir misin?"
+      },
+      {
+        "k": "warn",
+        "en": "The novelist retold an ancient folk legend from a modern perspective.",
+        "tr": "Romancı eski bir halk efsanesini modern bir bakış açısıyla yeniden anlattı.",
+        "n": "Düzensiz fiildir: 'retell - retold - retold' ('retelled' denmez)."
+      }
+    ]
+  },
+  "B1-1627": {
+    "ex": "In retrospect, turning down that stressful job was the best choice I ever made.",
+    "ext": "Geriye dönüp bakıldığında, o stresli işi reddetmek yaptığım en iyi tercihti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Looking back in retrospect, would you have studied a different major?",
+        "tr": "Geriye dönüp baktığında farklı bir bölüm okur muydun?"
+      },
+      {
+        "k": "warn",
+        "en": "The mistake seems obvious in retrospect, though nobody noticed it at the time.",
+        "tr": "O an kimse fark etmese de geriye dönüp bakıldığında hata apaçık görünüyor.",
+        "n": "Neredeyse her zaman 'in retrospect' (geriye dönüp bakıldığında) kalıbıyla kullanılır."
+      }
+    ]
+  },
+  "B1-1628": {
+    "ex": "The documentary traces the emotional reunification of families separated for decades.",
+    "ext": "Belgesel, on yıllarca ayrı kalmış ailelerin duygusal yeniden birleşmesini anlatıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "In which year did the historic reunification of East and West Germany take place?",
+        "tr": "Doğu ve Batı Almanya'nın tarihi yeniden birleşmesi hangi yılda gerçekleşti?"
+      },
+      {
+        "k": "sense",
+        "l": "ulusal / bölgesel bütünleşme",
+        "en": "New bridges and rail links accelerated the economic reunification of the two regions.",
+        "tr": "Yeni köprüler ve tren hatları iki bölgenin ekonomik olarak yeniden bütünleşmesini hızlandırdı."
+      }
+    ]
+  },
+  "B1-1629": {
+    "ex": "Relief agencies worked tirelessly to reunify missing children with their parents.",
+    "ext": "Yardım kuruluşları kayıp çocukları ebeveynleriyle yeniden birleştirmek için yorulmadan çalıştı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did the treaty help reunify the divided border towns?",
+        "tr": "Antlaşma bölünmüş sınır kasabalarının yeniden birleşmesine nasıl yardımcı oldu?"
+      },
+      {
+        "k": "sense",
+        "l": "tekrar tek çatı altında toplamak",
+        "en": "The merger aims to reunify two sister branches under one management team.",
+        "tr": "Birleşme, iki kardeş şubeyi tek bir yönetim ekibi altında yeniden birleştirmeyi amaçlıyor."
+      }
+    ]
+  },
+  "B1-1630": {
+    "ex": "She spent the whole weekend revising her biology notes before Monday's exam.",
+    "ext": "Pazartesi günkü sınavdan önce bütün hafta sonunu biyoloji notlarını tekrar ederek geçirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have you revised the opening paragraph of your essay yet?",
+        "tr": "Kompozisyonunun giriş paragrafını henüz gözden geçirip düzelttin mi?"
+      },
+      {
+        "k": "sense",
+        "l": "tahmini / planı güncellemek",
+        "en": "Economists revised their annual growth forecast slightly upward.",
+        "tr": "Ekonomistler yıllık büyüme tahminlerini hafifçe yukarı yönlü güncelledi."
+      },
+      {
+        "k": "warn",
+        "en": "It is much easier to revise for an exam when your notes are organized.",
+        "tr": "Notların düzenli olduğunda sınava çalışıp tekrar yapmak çok daha kolaydır.",
+        "n": "İngiliz İngilizcesinde 'revise for an exam' (sınava tekrar çalışmak) çok yaygındır; Amerikan İngilizcesinde bunun yerine 'review / study for an exam' denir."
+      }
+    ]
+  },
+  "B1-1631": {
+    "ex": "The architect sent over a quick revision of the kitchen floor plan.",
+    "ext": "Mimar mutfak kat planının hızlı bir düzeltilmiş halini gönderdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have you set up a quiet desk for your final exam revision?",
+        "tr": "Final sınavı tekrarı için kendine sessiz bir çalışma masası hazırladın mı?"
+      },
+      {
+        "k": "sense",
+        "l": "ders tekrarı (İngiliz İngilizcesi)",
+        "en": "Short daily revision sessions work far better than cramming the night before.",
+        "tr": "Kısa günlük tekrar seansları son gece sabaha kadar çalışmaktan çok daha iyi sonuç verir."
+      }
+    ]
+  },
+  "B1-1632": {
+    "ex": "The café owner offered a generous reward for the safe return of his lost dog.",
+    "ext": "Kafe sahibi kayıp köpeğinin sağ salim getirilmesi için cömert bir ödül teklif etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What is the greatest reward of teaching children how to swim?",
+        "tr": "Çocuklara yüzmeyi öğretmenin en büyük karşılığı nedir?"
+      },
+      {
+        "k": "sense",
+        "l": "emeğin karşılığı (as a reward for)",
+        "en": "She bought herself a vintage camera as a reward for finishing her thesis.",
+        "tr": "Tezini bitirmenin ödülü olarak kendine eski model bir fotoğraf makinesi aldı."
+      }
+    ]
+  },
+  "B1-1633": {
+    "ex": "The playwright had to rewrite the final scene three times before opening night.",
+    "ext": "Oyun yazarı prömiyer gecesinden önce son sahneyi üç kez yeniden yazmak zorunda kaldı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Would it be faster to fix this paragraph or rewrite it from scratch?",
+        "tr": "Bu paragrafı düzeltmek mi yoksa baştan yeniden yazmak mı daha hızlı olur?"
+      },
+      {
+        "k": "warn",
+        "en": "He rewrote his resume carefully to highlight his internship experience.",
+        "tr": "Staj deneyimini öne çıkarmak için öz geçmişini özenle yeniden yazdı.",
+        "n": "Düzensiz fiildir: 'rewrite - rewrote - rewritten' ('rewrited' denmez)."
+      }
+    ]
+  },
+  "B1-1634": {
+    "ex": "Opening all the windows finally helped us get rid of the strong paint smell.",
+    "ext": "Tüm pencereleri açmak sonunda keskin boya kokusundan kurtulmamıza yardımcı oldu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did you manage to get rid of those stubborn weeds in the garden?",
+        "tr": "Bahçedeki o inatçı yabani otlardan kurtulmayı nasıl başardın?"
+      },
+      {
+        "k": "warn",
+        "en": "The charity works to rid rural communities of unsafe drinking water.",
+        "tr": "Yardım kuruluşu kırsal toplulukları güvensiz içme suyundan kurtarmak için çalışıyor.",
+        "n": "Günlük İngilizcede neredeyse her zaman 'get rid of something' (bir şeyden kurtulmak/atmak) kalıbıyla kullanılır; resmi dilde 'rid X of Y' görülür."
+      }
+    ]
+  },
+  "B1-1635": {
+    "ex": "The first draft of the report was riddled with spelling mistakes and missing dates.",
+    "ext": "Raporun ilk taslağı yazım hataları ve eksik tarihlerle doluydu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why was the old wooden pier riddled with tiny holes near the waterline?",
+        "tr": "Eski ahşap iskele su çizgisinin yakınında neden küçücük deliklerle delik deşik olmuştu?"
+      },
+      {
+        "k": "warn",
+        "en": "Their financial plan turned out to be riddled with unrealistic assumptions.",
+        "tr": "Mali planlarının gerçekçi olmayan varsayımlarla dolu olduğu ortaya çıktı.",
+        "n": "Fiil olarak 'riddle' genelde edilgen 'be riddled with ...' (hatalarla/sorunlarla/deliklerle dolu olmak) kalıbında kullanılır; isim olan 'riddle' (bilmece) ile karıştırmayın."
+      }
+    ]
+  },
+  "B1-1636": {
+    "ex": "Charging twenty dollars for a tiny bottle of airport water is completely ridiculous.",
+    "ext": "Havalimanında küçücük bir şişe su için yirmi dolar istemek tamamen saçma.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Don't you think it looks ridiculous to wear a wool coat in August?",
+        "tr": "Ağustos ayında yün palto giymek sence de gülünç görünmüyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "akıl almaz / absürt",
+        "en": "We laughed at how ridiculous our old school uniforms looked in the photo.",
+        "tr": "Fotoğrafta eski okul üniformalarımızın ne kadar komik göründüğüne güldük."
+      }
+    ]
+  },
+  "B1-1637": {
+    "ex": "Wait a couple of days until the peaches are soft and ripe before making the tart.",
+    "ext": "Tartı yapmadan önce şeftaliler yumuşayıp olgunlaşana kadar birkaç gün bekle.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How can you tell if an avocado is ripe without squeezing it too hard?",
+        "tr": "Bir avokadoyu fazla sıkmadan olgun olup olmadığını nasıl anlarsın?"
+      },
+      {
+        "k": "sense",
+        "l": "zamanı gelmiş / hazır (mecazi)",
+        "en": "With fresh investment coming in, the town is ripe for a cultural revival.",
+        "tr": "Yeni yatırımların gelmesiyle kasaba kültürel bir canlanma için tam kıvamında."
+      }
+    ]
+  },
+  "B1-1638": {
+    "ex": "Warm air naturally rises toward the ceiling while cooler air stays near the floor.",
+    "ext": "Sıcak hava doğal olarak tavana doğru yükselirken daha serin hava zemine yakın kalır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the sun rise before six o'clock this morning?",
+        "tr": "Bu sabah güneş saat altıdan önce mi doğdu?"
+      },
+      {
+        "k": "sense",
+        "l": "artış / maaş zammı (isim)",
+        "en": "Consumers noticed a sharp rise in olive oil prices over the winter.",
+        "tr": "Tüketiciler kış boyunca zeytinyağı fiyatlarında keskin bir artış fark etti."
+      },
+      {
+        "k": "warn",
+        "en": "Sea levels have risen steadily over the past century.",
+        "tr": "Deniz seviyeleri son yüzyılda istikrarlı biçimde yükseldi.",
+        "n": "Kritik fark: 'rise - rose - risen' nesne ALMAZ (kendi kendine yükselir); bir şeyi yukarı kaldırmak/artırmak için nesne alan 'raise - raised - raised' kullanılır!"
+      }
+    ]
+  },
+  "B1-1639": {
+    "ex": "Wearing a bright cycling vest lowers the risk of accidents on foggy mornings.",
+    "ext": "Parlak bir bisiklet yeleği giymek sisli sabahlarda kaza riskini azaltır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Are you willing to take a financial risk to launch your own business?",
+        "tr": "Kendi işini kurmak için mali bir risk almaya hazır mısın?"
+      },
+      {
+        "k": "sense",
+        "l": "tehlike altında (at risk)",
+        "en": "Several coastal wetlands are at risk because of unregulated construction.",
+        "tr": "Denetimsiz yapılaşma nedeniyle birçok kıyı sulak alanı tehlike altında."
+      }
+    ]
+  },
+  "B1-1640": {
+    "ex": "We pulled over at a quiet roadside stand to buy fresh figs and cold water.",
+    "ext": "Taze incir ve soğuk su almak için sakin bir yol kenarı tezgâhında durduk.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does your car insurance include twenty-four-hour roadside assistance?",
+        "tr": "Araç sigortan yirmi dört saat yol kenarı yardımını kapsıyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "yol kenarı manzarası",
+        "en": "Bright red poppies grew wild all along the dusty roadside.",
+        "tr": "Tozlu yol kenarı boyunca kıpkırmızı gelincikler kendiliğinden açmıştı."
+      }
+    ]
+  },
+  "B1-1641": {
+    "ex": "Automated factory robots assemble the car doors with millimeter precision.",
+    "ext": "Otomatik fabrika robotları araba kapılarını milimetrik hassasiyetle monte ediyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does your robot vacuum clean corners properly, or do you still sweep by hand?",
+        "tr": "Robot süpürgen köşeleri düzgün temizliyor mu, yoksa hâlâ elle süpürüyor musun?"
+      },
+      {
+        "k": "sense",
+        "l": "robot gibi / duygusuzca",
+        "en": "The students built a small rescue robot that can climb stairs.",
+        "tr": "Öğrenciler merdiven çıkabilen küçük bir kurtarma robotu yaptı."
+      }
+    ]
+  },
+  "B1-1642": {
+    "ex": "The train glided past rolling green hills dotted with white stone farmhouses.",
+    "ext": "Tren, beyaz taş çiftlik evleriyle bezeli inişli çıkışlı yeşil tepelerin yanından süzülüp geçti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you have a wooden rolling pin so we can flatten the pastry dough?",
+        "tr": "Hamuru açabilmemiz için ahşap bir merdanen var mı?"
+      },
+      {
+        "k": "sense",
+        "l": "aralıksız süren / dönüşümlü",
+        "en": "The channel provides rolling weather updates throughout the storm.",
+        "tr": "Kanal fırtına boyunca aralıksız hava durumu güncellemeleri sunuyor."
+      }
+    ]
+  },
+  "B1-1643": {
+    "ex": "Throw away that rotten apple before it spoils the rest of the fruit bowl.",
+    "ext": "Meyve tabağındaki diğer meyveleri bozmadan önce o çürük elmayı at.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the carpenter replace all the rotten floorboards on the balcony?",
+        "tr": "Marangoz balkondaki tüm çürük döşeme tahtalarını değiştirdi mi?"
+      },
+      {
+        "k": "sense",
+        "l": "berbat / çok kötü (günlük dil)",
+        "en": "We had rotten luck with the weather and it poured every single day of our trip.",
+        "tr": "Hava konusunda berbat bir şansımız vardı ve gezimizin her günü sağanak yağdı."
+      }
+    ]
+  },
+  "B1-1644": {
+    "ex": "Sand the rough edges of the pine shelf until the wood feels completely smooth.",
+    "ext": "Ahşap tamamen pürüzsüz hissedilene kadar çam rafın pürüzlü kenarlarını zımparala.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can you give me a rough estimate of how much the kitchen tiles will cost?",
+        "tr": "Mutfak fayanslarının ne kadar tutacağına dair yaklaşık bir tahmin verebilir misin?"
+      },
+      {
+        "k": "sense",
+        "l": "dalgalı (deniz) / çalkantılı (dönem)",
+        "en": "The ferry crossing was quite rough because of strong southerly winds.",
+        "tr": "Şiddetli güney rüzgârları yüzünden feribot geçişi oldukça dalgalıydı."
+      },
+      {
+        "k": "sense",
+        "l": "kaba taslak",
+        "en": "She drew a rough map on a napkin to show us where the trail began.",
+        "tr": "Parkurun nereden başladığını göstermek için bir peçeteye kabaca bir harita çizdi."
+      }
+    ]
+  },
+  "B1-1645": {
+    "ex": "A simple morning routine of stretching and coffee keeps my day on track.",
+    "ext": "Esneme ve kahveden oluşan basit bir sabah rutini günümü düzende tutuyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How long did it take you to settle into a new routine after changing jobs?",
+        "tr": "İş değiştirdikten sonra yeni bir rutine alışman ne kadar sürdü?"
+      },
+      {
+        "k": "sense",
+        "l": "olağan / rutin (sıfatlaşmış kullanım)",
+        "en": "The dentist recommended a routine checkup every six months.",
+        "tr": "Diş hekimi altı ayda bir rutin kontrol önerdi."
+      }
+    ]
+  },
+  "B1-1646": {
+    "ex": "Wear thick rubber gloves when cleaning the oven with strong detergent.",
+    "ext": "Fırını güçlü deterjanla temizlerken kalın lastik eldiven giy.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do these hiking boots have non-slip rubber soles for wet rocks?",
+        "tr": "Bu yürüyüş botlarının ıslak kayalar için kaymaz kauçuk tabanları var mı?"
+      },
+      {
+        "k": "warn",
+        "en": "Could I borrow your rubber for a second to fix this pencil sketch?",
+        "tr": "Bu kurşun kalem çizimini düzeltmek için silgini bir saniye ödünç alabilir miyim?",
+        "n": "İngiliz İngilizcesinde 'rubber' aynı zamanda 'silgi' demektir; Amerikan İngilizcesinde silgi için mutlaka 'eraser' kullanılır (yanlış anlaşılmayı önlemek için dikkat edin!)."
+      }
+    ]
+  },
+  "B1-1647": {
+    "ex": "Please take the kitchen rubbish out before the collection truck arrives.",
+    "ext": "Çöp kamyonu gelmeden önce lütfen mutfak çöpünü dışarı çıkar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why is there still so much plastic rubbish left along the picnic area?",
+        "tr": "Piknik alanı boyunca neden hâlâ bu kadar çok plastik çöp bırakılmış?"
+      },
+      {
+        "k": "sense",
+        "l": "saçmalık (talk rubbish)",
+        "en": "Don't listen to that rumor; it is complete rubbish.",
+        "tr": "O söylentiye kulak asma; tamamen saçmalık."
+      },
+      {
+        "k": "warn",
+        "en": "Remember to sort paper and bottles separately from general household rubbish.",
+        "tr": "Kâğıt ve şişeleri genel ev çöpünden ayrı ayırmayı unutmayın.",
+        "n": "'Rubbish' sayılamayan bir İngiliz İngilizcesi kelimesidir ('a rubbish' veya 'rubbishes' denmez); Amerikan İngilizcesinde 'trash' veya 'garbage' kullanılır."
+      }
+    ]
+  },
+  "B1-1648": {
+    "ex": "The waiter was surprisingly calm even when an impatient customer spoke rudely to him.",
+    "ext": "Sabırsız bir müşteri kendisine kabaca konuştuğunda bile garson şaşırtıcı derecede sakindi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did he interrupt her so rudely in the middle of her presentation?",
+        "tr": "Sunumunun ortasında sözünü neden o kadar kabaca kesti?"
+      },
+      {
+        "k": "sense",
+        "l": "kabaca davranmak",
+        "en": "She apologized afterward for replying so rudely when she was stressed.",
+        "tr": "Stresliyken o kadar kabaca yanıt verdiği için sonradan özür diledi."
+      }
+    ]
+  },
+  "B1-1649": {
+    "ex": "A local youth shelter provides warm meals and counseling for teenage runaways.",
+    "ext": "Yerel bir gençlik sığınma evi evden kaçan gençlere sıcak yemek ve danışmanlık sağlıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the volunteers help the young runaway get back in touch with his family?",
+        "tr": "Gönüllüler evden kaçan gencin ailesiyle yeniden iletişim kurmasına yardım etti mi?"
+      },
+      {
+        "k": "sense",
+        "l": "kontrolden çıkmış / hızla kaçan",
+        "en": "The novel tells the moving story of a runaway who finds friendship on a cargo train.",
+        "tr": "Roman, bir yük treninde dostluk bulan bir kaçağın dokunaklı hikâyesini anlatıyor."
+      }
+    ]
+  },
+  "B1-1650": {
+    "ex": "The plane taxied slowly onto the wet runway and waited for takeoff clearance.",
+    "ext": "Uçak ıslak piste doğru yavaşça ilerledi ve kalkış iznini bekledi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How long is the main runway at the new international airport?",
+        "tr": "Yeni uluslararası havalimanındaki ana uçak pisti ne kadar uzunlukta?"
+      },
+      {
+        "k": "sense",
+        "l": "moda podyumu",
+        "en": "Young designers showcased their sustainable linen outfits on the autumn runway.",
+        "tr": "Genç tasarımcılar sürdürülebilir keten kıyafetlerini sonbahar podyumunda sergiledi."
+      }
+    ]
+  }
+}

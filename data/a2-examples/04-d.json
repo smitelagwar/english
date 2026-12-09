@@ -1,0 +1,537 @@
+{
+  "A2-0287": {
+    "ex": "Ten minutes of daily English reading makes a huge difference.",
+    "ext": "Her gün on dakikalık İngilizce okuma çok büyük bir fark yaratır.",
+    "exs": [
+      { "k": "q", "en": "What does your daily routine look like on weekdays?", "tr": "Hafta içi günlük rutinin nasıl geçiyor?" },
+      { "k": "sense", "l": "her gün (zarf)", "en": "Fresh bread is baked daily at our neighborhood bakery.", "tr": "Mahalle fırınımızda her gün taze ekmek pişirilir." }
+    ]
+  },
+  "A2-0288": {
+    "ex": "The large concrete dam supplies clean electricity and water to the city.",
+    "ext": "Büyük beton baraj şehre temiz elektrik ve su sağlıyor.",
+    "exs": [
+      { "k": "q", "en": "Have you ever visited the huge Ataturk Dam in southeast Turkey?", "tr": "Güneydoğu Türkiye'deki dev Atatürk Barajı'nı hiç gördün mü?" },
+      { "k": "ex", "l": "mühendislik", "en": "Engineers built a strong dam across the fast river.", "tr": "Mühendisler hızlı akan nehrin üzerine güçlü bir baraj inşa etti." }
+    ]
+  },
+  "A2-0289": {
+    "ex": "She started ballet at five and grew up to become a professional dancer.",
+    "ext": "Beş yaşında baleye başladı ve büyüyünce profesyonel bir dansçı oldu.",
+    "exs": [
+      { "k": "q", "en": "Did you watch the traditional folk dancers at the festival?", "tr": "Festivaldeki geleneksel halk dansçılarını izledin mi?" },
+      { "k": "ex", "l": "eğlence", "en": "I am not a great dancer, but I still love dancing at weddings.", "tr": "Harika bir dansçı değilim ama yine de düğünlerde dans etmeyi seviyorum." }
+    ]
+  },
+  "A2-0290": {
+    "ex": "The red sign warns swimmers about the danger of strong waves.",
+    "ext": "Kırmızı tabela yüzücüleri güçlü dalgaların tehlikesi konusunda uyarıyor.",
+    "exs": [
+      { "k": "q", "en": "Are sea turtles in danger because of plastic waste?", "tr": "Deniz kaplumbağaları plastik atıklar yüzünden tehlikede mi?" },
+      { "k": "warn", "en": "Don't worry — the puppy is safe and out of danger now.", "tr": "Endişelenme — köpek yavrusu şimdi güvende ve tehlikeyi atlattı.", "n": "'tehlikede' = 'in danger', 'tehlikeyi atlatmış' = 'out of danger'." }
+    ]
+  },
+  "A2-0291": {
+    "ex": "It is very dangerous to text on your phone while driving.",
+    "ext": "Araba sürerken telefonla mesajlaşmak çok tehlikelidir.",
+    "exs": [
+      { "k": "q", "en": "Is it dangerous to hike alone in the mountains during winter?", "tr": "Kışın dağlarda tek başına yürüyüş yapmak tehlikeli midir?" },
+      { "k": "ex", "l": "doğa", "en": "Icy sidewalks can be dangerous for older people.", "tr": "Buzlu kaldırımlar yaşlı insanlar için tehlikeli olabilir." }
+    ]
+  },
+  "A2-0292": {
+    "ex": "In summer, we enjoy almost fifteen hours of bright daylight.",
+    "ext": "Yazın neredeyse on beş saat parlak gün ışığının tadını çıkarırız.",
+    "exs": [
+      { "k": "q", "en": "Should we leave early so we arrive before daylight ends?", "tr": "Gün ışığı bitmeden varmak için erken mi çıkmalıyız?" },
+      { "k": "ex", "l": "ev", "en": "Open the curtains to let some natural daylight into the room.", "tr": "Odaya biraz doğal gün ışığı girmesi için perdeleri aç." }
+    ]
+  },
+  "A2-0293": {
+    "ex": "Oh no, my phone battery is completely dead — can I borrow yours?",
+    "ext": "Eyvah, telefonumun şarjı tamamen bitti — seninkini ödünç alabilir miyim?",
+    "exs": [
+      { "k": "q", "en": "Look at that potted plant — is it dry or already dead?", "tr": "Şu saksı bitkisine bak — susuz mu kalmış yoksa çoktan kurumuş mu?" },
+      { "k": "sense", "l": "hayatta olmayan (canlılar)", "en": "We swept the dead brown leaves off the garden path.", "tr": "Bahçe yolundaki kurumuş kahverengi yaprakları süpürdük." },
+      { "k": "warn", "en": "The old tree died last winter, so now it is dead.", "tr": "Eski ağaç geçen kış öldü (died — fiil), yani şimdi ölü (dead — sıfat).", "n": "SIK KARIŞTIRILIR: 'die' fiildir ('He died'), 'dead' sıfattır ('He is dead'), 'death' isimdir ('his death')!" }
+    ]
+  },
+  "A2-0294": {
+    "ex": "I got a great deal on this laptop during the November sale.",
+    "ext": "Kasım indiriminde bu dizüstü bilgisayarda harika bir fırsat yakaladım.",
+    "exs": [
+      { "k": "q", "en": "If I cook dinner, will you wash the dishes? Do we have a deal?", "tr": "Akşam yemeğini ben pişirirsem bulaşıkları sen yıkar mısın? Anlaştık mı?" },
+      { "k": "sense", "l": "büyük mesele (no big deal)", "en": "Don't worry about spilling water — it is no big deal!", "tr": "Su döktüğün için endişelenme — büyütülecek bir şey değil!" },
+      { "k": "sense", "l": "çok fazla (a great deal of)", "en": "Building a strong vocabulary takes a great deal of practice.", "tr": "Güçlü bir kelime dağarcığı kurmak çok fazla pratik gerektirir." }
+    ]
+  },
+  "A2-0295": {
+    "ex": "Everyone was deeply sad after the death of the famous writer.",
+    "ext": "Ünlü yazarın ölümünün ardından herkes derinden üzüldü.",
+    "exs": [
+      { "k": "q", "en": "Does this history museum tell the story of the king's life and death?", "tr": "Bu tarih müzesi kralın yaşamını ve ölümünü mü anlatıyor?" },
+      { "k": "ex", "l": "deyim", "en": "That sudden loud thunder scared me to death!", "tr": "O ani yüksek gök gürültüsü beni korkudan öldürdü!" }
+    ]
+  },
+  "A2-0296": {
+    "ex": "Our university class had a lively debate about using phones in school.",
+    "ext": "Üniversite sınıfımız okulda telefon kullanımı hakkında canlı bir münazara yaptı.",
+    "exs": [
+      { "k": "q", "en": "Did you watch the live television debate last night?", "tr": "Dün gece televizyondaki canlı tartışma programını izledin mi?" },
+      { "k": "ex", "l": "fikir", "en": "There is still a lot of debate about the best way to reduce traffic.", "tr": "Trafiği azaltmanın en iyi yolu konusunda hâlâ çok tartışma var." }
+    ]
+  },
+  "A2-0297": {
+    "ex": "We decided to stay at home because of the heavy storm.",
+    "ext": "Şiddetli fırtına yüzünden evde kalmaya karar verdik.",
+    "exs": [
+      { "k": "q", "en": "Have you decided where to go for your summer holiday yet?", "tr": "Yaz tatilin için nereye gideceğine henüz karar verdin mi?" },
+      { "k": "sense", "l": "kararını vermek (decide on)", "en": "It took us twenty minutes to decide on a restaurant.", "tr": "Bir restorana karar vermemiz yirmi dakika sürdü." },
+      { "k": "warn", "en": "She decided to study computer science.", "tr": "Bilgisayar bilimi okumaya karar verdi.", "n": "'decide' arkasından fiil gelirse daima 'to + yalın fiil' alır ('decide to go'; 'decide going' yanlıştır!)." }
+    ]
+  },
+  "A2-0298": {
+    "ex": "The diver swam deep under the clear blue water.",
+    "ext": "Dalgıç berrak mavi suyun çok derinlerine yüzdü.",
+    "exs": [
+      { "k": "q", "en": "How deep can tree roots grow into the soil?", "tr": "Ağaç kökleri toprağın ne kadar derinine uzanabilir?" },
+      { "k": "ex", "l": "doğa", "en": "We walked deep into the quiet pine forest.", "tr": "Sakin çam ormanının derinliklerine doğru yürüdük." }
+    ]
+  },
+  "A2-0299": {
+    "ex": "Close your eyes and breathe deeply to feel calmer.",
+    "ext": "Daha sakin hissetmek için gözlerini kapat ve derinden nefes al.",
+    "exs": [
+      { "k": "q", "en": "Are you deeply interested in Turkish history?", "tr": "Türk tarihine derinden ilgi duyuyor musun?" },
+      { "k": "ex", "l": "duygu", "en": "We are deeply grateful for all your help this week.", "tr": "Bu haftaki tüm yardımınız için derinden minnettarız." }
+    ]
+  },
+  "A2-0300": {
+    "ex": "It is thirty-five degrees outside today — remember to drink water!",
+    "ext": "Bugün dışarısı otuz beş derece — su içmeyi unutma!",
+    "exs": [
+      { "k": "q", "en": "What university degree is your older sister studying for?", "tr": "Ablan hangi üniversite bölümü/derecesi için okuyor?" },
+      { "k": "sense", "l": "üniversite diploması / derecesi", "en": "He has a university degree in mechanical engineering.", "tr": "Makine mühendisliği alanında üniversite diplomasına sahip." },
+      { "k": "sense", "l": "açı derecesi (geometri)", "en": "A right angle is always exactly ninety degrees.", "tr": "Dik açı her zaman tam doksan derecedir." }
+    ]
+  },
+  "A2-0301": {
+    "ex": "We apologize for the thirty-minute delay on flight 204.",
+    "ext": "204 numaralı uçuştaki otuz dakikalık gecikme için özür dileriz.",
+    "exs": [
+      { "k": "q", "en": "Why was there such a long delay at the train station?", "tr": "Tren istasyonunda neden bu kadar uzun bir gecikme oldu?" },
+      { "k": "ex", "l": "hızlı", "en": "Please send the signed form without delay.", "tr": "Lütfen imzalı formu gecikmeden gönderin." }
+    ]
+  },
+  "A2-0302": {
+    "ex": "I visit my dentist twice a year for a quick check-up.",
+    "ext": "Hızlı bir kontrol için yılda iki kez diş hekimime giderim.",
+    "exs": [
+      { "k": "q", "en": "Do you feel nervous when you go to the dentist?", "tr": "Diş hekimine giderken gergin hissediyor musun?" },
+      { "k": "ex", "l": "sağlık", "en": "The friendly dentist told me to brush my teeth more gently.", "tr": "Güler yüzlü diş hekimi dişlerimi daha nazik fırçalamamı söyledi." }
+    ]
+  },
+  "A2-0303": {
+    "ex": "You can buy clothes, shoes, and kitchen items in one big department store.",
+    "ext": "Tek bir büyük çok katlı mağazada kıyafet, ayakkabı ve mutfak eşyası alabilirsin.",
+    "exs": [
+      { "k": "q", "en": "Is there a famous historic department store in London?", "tr": "Londra'da ünlü tarihî bir çok katlı mağaza var mı?" },
+      { "k": "ex", "l": "alışveriş", "en": "We met near the main entrance of the department store.", "tr": "Çok katlı mağazanın ana girişinin yanında buluştuk." }
+    ]
+  },
+  "A2-0304": {
+    "ex": "Whether we go to the beach depends on the weather tomorrow.",
+    "ext": "Plaja gidip gitmeyeceğimiz yarınki havaya bağlı.",
+    "exs": [
+      { "k": "q", "en": "Will you buy a new car this year? — It depends on the price!", "tr": "Bu yıl yeni bir araba alacak mısın? — Fiyatına bağlı!" },
+      { "k": "sense", "l": "güvenmek / bel bağlamak (depend on)", "en": "Good friends are people you can always depend on.", "tr": "İyi arkadaşlar her zaman güvenebileceğin insanlardır." },
+      { "k": "warn", "en": "My weekend plan depends on my exam schedule.", "tr": "Hafta sonu planım sınav takvimime bağlı.", "n": "KRİTİK KURAL: 'depend' daima 'on' edatıyla kullanılır ('depend on'; 'depend of/from' yanlıştır!). Kısa cevap olarak 'It depends!' çok doğaldır." }
+    ]
+  },
+  "A2-0305": {
+    "ex": "Read the short description before you choose a hotel room.",
+    "ext": "Bir otel odası seçmeden önce kısa açıklamayı oku.",
+    "exs": [
+      { "k": "q", "en": "Can you give the police a clear description of the lost bike?", "tr": "Polise kayıp bisikletin net bir tarifini verebilir misin?" },
+      { "k": "ex", "l": "yazma", "en": "Our English homework is to write a description of our hometown.", "tr": "İngilizce ödevimiz memleketimizin bir betimlemesini yazmak." }
+    ]
+  },
+  "A2-0306": {
+    "ex": "Very little rain falls in the hot Sahara Desert.",
+    "ext": "Sıcak Sahra Çölü'ne çok az yağmur yağar.",
+    "exs": [
+      { "k": "q", "en": "Why does the desert get so cold at night?", "tr": "Çöl gece neden bu kadar soğuk oluyor?" },
+      { "k": "warn", "en": "Camels walk across the dry desert, and we ate sweet cake for dessert.", "tr": "Develer kuru çölde (desert — tek 's') yürür, biz ise tatlı (dessert — çift 's') olarak kek yedik.", "n": "KLASİK YAZIM TUZAĞI: 'desert' (tek s) = çöl (/ˈdezət/); 'dessert' (çift s) = yemek sonu tatlısı (/dɪˈzɜːt/)!" }
+    ]
+  },
+  "A2-0307": {
+    "ex": "We shared a plate of warm baklava for dessert after dinner.",
+    "ext": "Akşam yemeğinden sonra tatlı olarak bir tabak sıcak baklava paylaştık.",
+    "exs": [
+      { "k": "q", "en": "What is your favorite Turkish dessert?", "tr": "En sevdiğin Türk tatlısı hangisi?" },
+      { "k": "ex", "l": "restoran", "en": "No dessert for me, thank you — I am already completely full.", "tr": "Ben tatlı almayayım teşekkürler — zaten tamamen doydum." }
+    ]
+  },
+  "A2-0308": {
+    "ex": "The forest fire destroyed hundreds of old pine trees.",
+    "ext": "Orman yangını yüzlerce yaşlı çam ağacını yok etti.",
+    "exs": [
+      { "k": "q", "en": "Did the strong storm destroy any roofs in the village?", "tr": "Şiddetli fırtına köyde hiç çatıya zarar verip yıktı mı?" },
+      { "k": "ex", "l": "tarih", "en": "An ancient earthquake destroyed part of the old city wall.", "tr": "Eski bir deprem tarihî şehir surlarının bir kısmını yıktı." }
+    ]
+  },
+  "A2-0309": {
+    "ex": "Tell me every single detail about your trip to Rome!",
+    "ext": "Roma gezinin her bir ayrıntısını bana anlat!",
+    "exs": [
+      { "k": "q", "en": "Could you send me your contact details by message?", "tr": "İletişim bilgilerini bana mesajla gönderebilir misin?" },
+      { "k": "sense", "l": "ayrıntılı olarak (in detail)", "en": "The teacher explained the grammar rule in detail.", "tr": "Öğretmen dil bilgisi kuralını ayrıntılı olarak açıkladı." }
+    ]
+  },
+  "A2-0310": {
+    "ex": "Reading every day helps you develop a strong English vocabulary.",
+    "ext": "Her gün okumak güçlü bir İngilizce kelime dağarcığı geliştirmene yardım eder.",
+    "exs": [
+      { "k": "q", "en": "How long did it take your team to develop this mobile app?", "tr": "Ekibinizin bu mobil uygulamayı geliştirmesi ne kadar sürdü?" },
+      { "k": "sense", "l": "kendiliğinden gelişmek / büyümek", "en": "That small seaside village developed into a busy town.", "tr": "O küçük sahil köyü büyüyüp hareketli bir kasabaya dönüştü." }
+    ]
+  },
+  "A2-0311": {
+    "ex": "The city has a very well-developed metro and tram network.",
+    "ext": "Şehrin çok iyi gelişmiş bir metro ve tramvay ağı var.",
+    "exs": [
+      { "k": "q", "en": "Why do developed countries invest so much in clean energy?", "tr": "Gelişmiş ülkeler temiz enerjiye neden bu kadar çok yatırım yapıyor?" },
+      { "k": "ex", "l": "ekonomi", "en": "Public transport is fast and reliable in most developed cities.", "tr": "Çoğu gelişmiş şehirde toplu taşıma hızlı ve güvenilirdir." }
+    ]
+  },
+  "A2-0312": {
+    "ex": "Diamond is the hardest natural stone on Earth.",
+    "ext": "Elmas Dünya'daki en sert doğal taştır.",
+    "exs": [
+      { "k": "q", "en": "Did he give her a simple gold band or a diamond ring?", "tr": "Ona sade bir altın alyans mı yoksa pırlanta yüzük mü verdi?" },
+      { "k": "ex", "l": "şekil", "en": "That yellow road sign has a diamond shape.", "tr": "O sarı yol tabelasının eşkenar dörtgen şekli var." }
+    ]
+  },
+  "A2-0313": {
+    "ex": "Writing three sentences in an English diary every night is great practice.",
+    "ext": "Her gece İngilizce bir günlüğe üç cümle yazmak harika bir pratiktir.",
+    "exs": [
+      { "k": "q", "en": "Do you keep a paper diary or write notes on your phone?", "tr": "Kâğıt bir ajanda mı tutuyorsun yoksa telefonuna mı not alıyorsun?" },
+      { "k": "warn", "en": "Write the meeting in your diary, and buy milk from the dairy section.", "tr": "Toplantıyı ajandana (diary) yaz, sütü de süt ürünleri (dairy) reyonundan al.", "n": "'diary' (günlük/ajanda, çoğulu: diaries) ile 'dairy' (süt ürünleri) harf sırası çok karıştırılır!" }
+    ]
+  },
+  "A2-0314": {
+    "ex": "Plants will die quickly if you forget to water them in summer.",
+    "ext": "Yazın sulamayı unutursan bitkiler çabucak ölür.",
+    "exs": [
+      { "k": "q", "en": "Did your phone die before you could call me?", "tr": "Beni aramadan önce telefonunun şarjı mı bitti?" },
+      { "k": "warn", "en": "The flowers are dying because there is no water in the vase.", "tr": "Vazoda su olmadığı için çiçekler soluyor (dying).", "n": "'die' fiiline '-ing' gelirken 'ie' harfleri 'y'ye dönüşür: dying ('dieing' yanlıştır!)." }
+    ]
+  },
+  "A2-0315": {
+    "ex": "A balanced diet with fruit, vegetables, and protein gives you energy.",
+    "ext": "Meyve, sebze ve protein içeren dengeli bir beslenme düzeni sana enerji verir.",
+    "exs": [
+      { "k": "q", "en": "Have you ever tried going on a sugar-free diet?", "tr": "Hiç şekersiz bir diyete girmeyi denedin mi?" },
+      { "k": "warn", "en": "My uncle is on a healthy diet recommended by his doctor.", "tr": "Amcam doktorunun önerdiği sağlıklı bir diyette.", "n": "Diyet yapmak: 'be ON a diet' / 'go ON a diet' ('make a diet' değil!)." }
+    ]
+  },
+  "A2-0316": {
+    "ex": "British and American speakers sometimes spell the same word differently.",
+    "ext": "İngiliz ve Amerikalı konuşmacılar bazen aynı kelimeyi farklı yazar.",
+    "exs": [
+      { "k": "q", "en": "Would you do anything differently if you started learning English again?", "tr": "İngilizce öğrenmeye baştan başlasan bir şeyi farklı yapar mıydın?" },
+      { "k": "ex", "l": "bakış açısı", "en": "Everyone remembers the same story slightly differently.", "tr": "Herkes aynı hikâyeyi biraz farklı hatırlar." }
+    ]
+  },
+  "A2-0317": {
+    "ex": "I had no difficulty finding the hotel with the map on my phone.",
+    "ext": "Telefonumdaki haritayla oteli bulmakta hiç zorluk çekmedim.",
+    "exs": [
+      { "k": "q", "en": "Do you have any difficulty understanding fast English speakers?", "tr": "Hızlı İngilizce konuşanları anlamakta zorluk çekiyor musun?" },
+      { "k": "warn", "en": "She solved all the technical difficulties in ten minutes.", "tr": "Tüm teknik zorlukları on dakikada çözdü.", "n": "'difficulty' çoğulu: difficulties. Bir şeyde zorlanmak: 'have difficulty (in) + fiil-ing'." }
+    ]
+  },
+  "A2-0318": {
+    "ex": "He brought his digital camera to take sharp photos of the mountains.",
+    "ext": "Dağların net fotoğraflarını çekmek için dijital fotoğraf makinesini getirdi.",
+    "exs": [
+      { "k": "q", "en": "Do you still use a digital camera, or just your smartphone?", "tr": "Hâlâ dijital fotoğraf makinesi mi yoksa sadece akıllı telefonunu mu kullanıyorsun?" },
+      { "k": "ex", "l": "gezi", "en": "You can transfer photos from a digital camera to a laptop easily.", "tr": "Dijital fotoğraf makinesinden dizüstü bilgisayara fotoğrafları kolayca aktarabilirsin." }
+    ]
+  },
+  "A2-0319": {
+    "ex": "Huge dinosaur bones are the most popular display in the science museum.",
+    "ext": "Devasa dinozor kemikleri bilim müzesindeki en popüler sergi.",
+    "exs": [
+      { "k": "q", "en": "Why did dinosaurs disappear from Earth millions of years ago?", "tr": "Dinozorlar milyonlarca yıl önce Dünya'dan neden yok oldu?" },
+      { "k": "ex", "l": "çocuk", "en": "My six-year-old nephew knows the names of ten different dinosaurs.", "tr": "Altı yaşındaki yeğenim on farklı dinozorun adını biliyor." }
+    ]
+  },
+  "A2-0320": {
+    "ex": "We booked a direct flight from Istanbul to Madrid so we don't have to wait.",
+    "ext": "Beklememek için İstanbul'dan Madrid'e aktarmasız bir uçuş ayırttık.",
+    "exs": [
+      { "k": "q", "en": "Is there a direct bus from this street to the airport?", "tr": "Bu caddeden havaalanına direkt otobüs var mı?" },
+      { "k": "sense", "l": "açık sözlü / dolaysız", "en": "I like her because she is honest and gives direct answers.", "tr": "Onu seviyorum çünkü dürüst ve dolaysız cevaplar veriyor." }
+    ]
+  },
+  "A2-0321": {
+    "ex": "Wait — I think we are walking in the wrong direction!",
+    "ext": "Dur — sanırım yanlış yöne yürüyoruz!",
+    "exs": [
+      { "k": "q", "en": "Could you give me directions to the nearest pharmacy?", "tr": "Bana en yakın eczaneye yol tarifi verebilir misiniz?" },
+      { "k": "sense", "l": "yol tarifi / talimat (directions — çoğul)", "en": "Follow the simple directions on the back of the box.", "tr": "Kutunun arkasındaki basit talimatları izle." }
+    ]
+  },
+  "A2-0322": {
+    "ex": "Nuri Bilge Ceylan is an internationally famous Turkish film director.",
+    "ext": "Nuri Bilge Ceylan uluslararası üne sahip bir Türk film yönetmenidir.",
+    "exs": [
+      { "k": "q", "en": "Who is the director of your favorite movie?", "tr": "En sevdiğin filmin yönetmeni kim?" },
+      { "k": "sense", "l": "müdür / yönetici (kurum)", "en": "The company director congratulated the whole engineering team.", "tr": "Şirket müdürü tüm mühendislik ekibini tebrik etti." }
+    ]
+  },
+  "A2-0323": {
+    "ex": "The only disadvantage of this flat is that there is no elevator.",
+    "ext": "Bu dairenin tek dezavantajı asansörünün olmaması.",
+    "exs": [
+      { "k": "q", "en": "What are the main disadvantages of living in a very big city?", "tr": "Çok büyük bir şehirde yaşamanın başlıca dezavantajları neler?" },
+      { "k": "ex", "l": "karşılaştırma", "en": "Every choice has both advantages and disadvantages.", "tr": "Her seçimin hem avantajları hem de dezavantajları vardır." }
+    ]
+  },
+  "A2-0324": {
+    "ex": "We are good friends even when we disagree about football.",
+    "ext": "Futbol konusunda aynı fikirde olmasak bile iyi arkadaşız.",
+    "exs": [
+      { "k": "q", "en": "Why did you disagree with his plan during the meeting?", "tr": "Toplantıda onun planına neden katılmadın?" },
+      { "k": "warn", "en": "I completely disagree with that idea.", "tr": "O fikre kesinlikle katılmıyorum.", "n": "'disagree' bir fiildir! 'I am disagree' KESİNLİKLE yanlıştır — doğrudan 'I disagree (with ...)' denir!" }
+    ]
+  },
+  "A2-0325": {
+    "ex": "The thick morning fog disappeared as soon as the warm sun came out.",
+    "ext": "Sıcak güneş çıkar çıkmaz yoğun sabah sisi gözden kayboldu.",
+    "exs": [
+      { "k": "q", "en": "Where did my blue pen disappear to? It was right here!", "tr": "Mavi kalemim nereye kayboldu? Tam buradaydı!" },
+      { "k": "warn", "en": "The cat suddenly disappeared behind the garden wall.", "tr": "Kedi aniden bahçe duvarının arkasında kayboldu.", "n": "'disappear' edilgen kullanılmaz! 'was disappeared' yanlıştır — doğrudan 'disappeared' denir." }
+    ]
+  },
+  "A2-0326": {
+    "ex": "She was really disappointed when the outdoor concert was canceled.",
+    "ext": "Açık hava konseri iptal edilince gerçekten hayal kırıklığına uğradı.",
+    "exs": [
+      { "k": "q", "en": "Were you disappointed with the ending of that series?", "tr": "O dizinin sonundan hayal kırıklığına uğradın mı?" },
+      { "k": "warn", "en": "He felt disappointed about missing the train.", "tr": "Treni kaçırdığı için hayal kırıklığı hissetti.", "n": "Bir şeyden hayal kırıklığına uğrayan insan için '-ed' ('disappointed with / about / in') kullanılır." }
+    ]
+  },
+  "A2-0327": {
+    "ex": "Our team's performance in the second half was quite disappointing.",
+    "ext": "Takımımızın ikinci yarıdaki performansı oldukça hayal kırıklığı yaratıcıydı.",
+    "exs": [
+      { "k": "q", "en": "Wasn't the cold rainy weather on our holiday a bit disappointing?", "tr": "Tatilimizdeki soğuk yağmurlu hava biraz hayal kırıklığı yaratmadı mı?" },
+      { "k": "warn", "en": "The exam result was disappointing, so I was disappointed.", "tr": "Sınav sonucu hayal kırıklığı yaratıcıydı (disappointing), bu yüzden hayal kırıklığına uğradım (disappointed).", "n": "Hayal kırıklığı yaratan şey/sonuç için '-ing' (disappointing), bunu hisseden kişi için '-ed' (disappointed) kullanılır." }
+    ]
+  },
+  "A2-0328": {
+    "ex": "The beach hotel had an open-air disco where guests danced at night.",
+    "ext": "Plaj otelinde misafirlerin gece dans ettiği açık hava bir diskosu vardı.",
+    "exs": [
+      { "k": "q", "en": "Do you like old 1970s disco music?", "tr": "Eski 1970'ler disko müziğini sever misin?" },
+      { "k": "ex", "l": "eğlence", "en": "They played upbeat disco songs at the summer party.", "tr": "Yaz partisinde hareketli disko şarkıları çaldılar." }
+    ]
+  },
+  "A2-0329": {
+    "ex": "We discovered a tiny, quiet cafe hidden behind the old bookshop.",
+    "ext": "Eski kitapçının arkasına gizlenmiş minik, sakin bir kafe keşfettik.",
+    "exs": [
+      { "k": "q", "en": "Who discovered penicillin in 1928?", "tr": "1928'de penisilini kim keşfetti?" },
+      { "k": "warn", "en": "Scientists discover things in nature; engineers invent new machines.", "tr": "Bilim insanları doğada var olanı keşfeder (discover); mühendisler yeni makineler icat eder (invent).", "n": "'discover' (var olanı bulmak/keşfetmek) ile 'invent' (yoktan icat etmek) farkına dikkat!" }
+    ]
+  },
+  "A2-0330": {
+    "ex": "We had a very helpful discussion about how to improve the app.",
+    "ext": "Uygulamayı nasıl geliştireceğimiz hakkında çok faydalı bir görüşme yaptık.",
+    "exs": [
+      { "k": "q", "en": "Did everyone share their ideas during the class discussion?", "tr": "Sınıf tartışması sırasında herkes fikrini paylaştı mı?" },
+      { "k": "warn", "en": "Let's have a short discussion about the travel budget.", "tr": "Seyahat bütçesi hakkında kısa bir görüşme yapalım.", "n": "'discuss' fiili 'about' ALMAZ ('discuss the plan'), ama isim olan 'discussion' arkasından 'about' alır ('a discussion about the plan')!" }
+    ]
+  },
+  "A2-0331": {
+    "ex": "It is dishonest to copy another student's homework.",
+    "ext": "Başka bir öğrencinin ödevini kopyalamak dürüstlüğe aykırıdır.",
+    "exs": [
+      { "k": "q", "en": "Why would a seller be dishonest about a car's real age?", "tr": "Bir satıcı arabanın gerçek yaşı konusunda neden dürüst olmasın?" },
+      { "k": "warn", "en": "Everyone trusts honest people and avoids dishonest ones.", "tr": "Herkes dürüst insanlara güvenir ve dürüst olmayanlardan uzak durur.", "n": "'honest' ve 'dishonest' telaffuzunda 'h' harfi okunmaz: /dɪsˈɒnɪst/." }
+    ]
+  },
+  "A2-0332": {
+    "ex": "He has a strong dislike of waking up before seven in the morning.",
+    "ext": "Sabah yediden önce uyanmaktan hiç hoşlanmıyor.",
+    "exs": [
+      { "k": "q", "en": "Do you have any special likes or dislikes when it comes to food?", "tr": "Yemek konusunda özellikle sevdiğin veya sevmediğin şeyler var mı?" },
+      { "k": "ex", "l": "sosyal", "en": "We talked about our hobbies, likes, and dislikes on the train.", "tr": "Trende hobilerimiz, sevdiklerimiz ve sevmediklerimiz hakkında konuştuk." }
+    ]
+  },
+  "A2-0333": {
+    "ex": "The bright phone display is easy to read even in sunny weather.",
+    "ext": "Parlak telefon ekranı güneşli havada bile kolayca okunuyor.",
+    "exs": [
+      { "k": "q", "en": "Did you see the beautiful firework display over the Bosphorus?", "tr": "Boğaz üzerindeki güzel havai fişek gösterisini gördün mü?" },
+      { "k": "sense", "l": "sergi / vitrin (on display)", "en": "Ancient Roman coins are now on display at the city museum.", "tr": "Antik Roma sikkeleri şu an şehir müzesinde sergileniyor." }
+    ]
+  },
+  "A2-0334": {
+    "ex": "Please don't disturb your sister — she is taking an online exam.",
+    "ext": "Lütfen kız kardeşini rahatsız etme — çevrim içi bir sınava giriyor.",
+    "exs": [
+      { "k": "q", "en": "Did the early morning street noise disturb your sleep?", "tr": "Sabahın erken saatindeki sokak gürültüsü uykunu böldü mü?" },
+      { "k": "ex", "l": "otel", "en": "We hung the 'Do Not Disturb' sign on our hotel room door.", "tr": "Otel odamızın kapısına 'Rahatsız Etmeyin' kartını astık." }
+    ]
+  },
+  "A2-0335": {
+    "ex": "If you divide twenty by four, you get five.",
+    "ext": "Yirmiyi dörde bölersen beş bulursun.",
+    "exs": [
+      { "k": "q", "en": "How should we divide the restaurant bill between the four of us?", "tr": "Restoran hesabını dördümüz arasında nasıl bölelim?" },
+      { "k": "warn", "en": "The teacher divided the class into four small teams.", "tr": "Öğretmen sınıfı dört küçük takıma böldü.", "n": "Matematikte 'divide A BY B', gruplara ayırmakta 'divide A INTO parts' kullanılır." }
+    ]
+  },
+  "A2-0336": {
+    "ex": "Sit down and drink some water if you feel dizzy in the heat.",
+    "ext": "Sıcakta başın dönüyorsa otur ve biraz su iç.",
+    "exs": [
+      { "k": "q", "en": "Do you ever get dizzy when you look down from a very tall tower?", "tr": "Çok yüksek bir kuleden aşağı bakınca hiç başın döner mi?" },
+      { "k": "ex", "l": "sağlık", "en": "Standing up too quickly made me feel dizzy for a second.", "tr": "Çok hızlı ayağa kalkmak bir saniyeliğine başımı döndürdü." }
+    ]
+  },
+  "A2-0337": {
+    "ex": "I have already done all my English flashcards for today!",
+    "ext": "Bugün için tüm İngilizce kelime kartlarımı çoktan yaptım!",
+    "exs": [
+      { "k": "q", "en": "Have you done the grocery shopping yet?", "tr": "Market alışverişini henüz yaptın mı?" },
+      { "k": "sense", "l": "bitti / tamamlandı (be done)", "en": "Are you done with the scissors? May I borrow them?", "tr": "Makasla işin bitti mi? Ödünç alabilir miyim?" },
+      { "k": "sense", "l": "aferin! (Well done!)", "en": "You passed the A2 test with ninety-five percent — well done!", "tr": "A2 testini yüzde doksan beşle geçtin — aferin!" }
+    ]
+  },
+  "A2-0338": {
+    "ex": "We booked a quiet double room overlooking the hotel garden.",
+    "ext": "Otel bahçesine bakan sakin bir çift kişilik oda ayırttık.",
+    "exs": [
+      { "k": "q", "en": "Would you like a single espresso or a double espresso?", "tr": "Tekli espresso mu yoksa duble espresso mu istersin?" },
+      { "k": "sense", "l": "iki katı / çift harf", "en": "The word 'coffee' has a double 'f' and a double 'e'.", "tr": "'Coffee' kelimesinde çift 'f' ve çift 'e' vardır." }
+    ]
+  },
+  "A2-0339": {
+    "ex": "Without a doubt, this is the best lentil soup in town.",
+    "ext": "Şüphesiz bu şehirdeki en iyi mercimek çorbası.",
+    "exs": [
+      { "k": "q", "en": "Do you have any doubt that she will pass the exam?", "tr": "Onun sınavı geçeceğinden herhangi bir şüphen var mı?" },
+      { "k": "warn", "en": "There is no doubt about his honesty.", "tr": "Onun dürüstlüğü konusunda hiç şüphe yok.", "n": "TELAFFUZ İPUCU: 'doubt' içindeki 'b' harfi okunmaz: /daʊt/!" }
+    ]
+  },
+  "A2-0340": {
+    "ex": "You can download the train map to your phone for offline use.",
+    "ext": "Çevrim dışı kullanım için tren haritasını telefonuna indirebilirsin.",
+    "exs": [
+      { "k": "q", "en": "How long does it take to download a two-hour movie on this Wi-Fi?", "tr": "Bu Wi-Fi ile iki saatlik bir filmi indirmek ne kadar sürer?" },
+      { "k": "ex", "l": "teknoloji", "en": "Only download apps from official, trusted stores.", "tr": "Uygulamaları yalnızca resmî ve güvenilir mağazalardan indir." }
+    ]
+  },
+  "A2-0341": {
+    "ex": "Come downstairs — breakfast is hot and ready on the table!",
+    "ext": "Alt kata gel — kahvaltı sıcak ve masada hazır!",
+    "exs": [
+      { "k": "q", "en": "Is there a small bathroom downstairs near the front door?", "tr": "Alt katta ön kapının yanında küçük bir banyo var mı?" },
+      { "k": "warn", "en": "Our friendly downstairs neighbor brought us warm soup.", "tr": "Samimi alt kat komşumuz bize sıcak çorba getirdi.", "n": "'downstairs' önüne 'to' veya 'in' almaz ('go downstairs', 'wait downstairs' — 'go to downstairs' yanlıştır!)." }
+    ]
+  },
+  "A2-0342": {
+    "ex": "Let's take the tram downtown to meet our friends for dinner.",
+    "ext": "Akşam yemeğinde arkadaşlarımızla buluşmak için tramvayla şehir merkezine gidelim.",
+    "exs": [
+      { "k": "q", "en": "How long does it take you to get downtown by bus?", "tr": "Otobüsle şehir merkezine gitmen ne kadar sürüyor?" },
+      { "k": "warn", "en": "She works downtown, near the main square.", "tr": "Şehir merkezinde, ana meydanın yakınında çalışıyor.", "n": "'downtown' zarf olarak önüne 'to' veya 'in' almaz ('go downtown', 'live downtown')." }
+    ]
+  },
+  "A2-0343": {
+    "ex": "Check the top desk drawer — I think the spare keys are in there.",
+    "ext": "En üst masa çekmecesine bak — sanırım yedek anahtarlar orada.",
+    "exs": [
+      { "k": "q", "en": "Which kitchen drawer has the spoons and forks?", "tr": "Kaşık ve çatallar hangi mutfak çekmecesinde?" },
+      { "k": "warn", "en": "Please close the drawer gently so it doesn't slam.", "tr": "Çarpmaması için lütfen çekmeceyi nazikçe kapat.", "n": "'drawer' tek hece okunur: /drɔː/ (İngiltere) veya /drɔːr/ (ABD) — 'draw-er' diye ikiye bölünmez!" }
+    ]
+  },
+  "A2-0344": {
+    "ex": "My little sister made a colorful pencil drawing of our cat.",
+    "ext": "Küçük kız kardeşim kedimizin renkli bir kurşun kalem çizimini yaptı.",
+    "exs": [
+      { "k": "q", "en": "Have you always been good at drawing?", "tr": "Çizim konusunda her zaman iyi miydin?" },
+      { "k": "ex", "l": "sanat", "en": "The engineer showed us a clear technical drawing of the bridge.", "tr": "Mühendis bize köprünün anlaşılır bir teknik çizimini gösterdi." }
+    ]
+  },
+  "A2-0345": {
+    "ex": "Hurry up and get dressed — the school bus arrives in ten minutes!",
+    "ext": "Acele et ve giyin — okul otobüsü on dakika içinde geliyor!",
+    "exs": [
+      { "k": "q", "en": "Are you already dressed and ready to leave?", "tr": "Çoktan giyindin ve çıkmaya hazır mısın?" },
+      { "k": "warn", "en": "Everyone was nicely dressed for the graduation ceremony.", "tr": "Mezuniyet töreni için herkes şık giyinmişti.", "n": "'giyinmek' için günlük İngilizcede en doğal kalıp 'get dressed'tir." }
+    ]
+  },
+  "A2-0346": {
+    "ex": "We borrowed an electric drill from our neighbor to hang the bookshelf.",
+    "ext": "Kitap rafını asmak için komşumuzdan elektrikli matkap ödünç aldık.",
+    "exs": [
+      { "k": "q", "en": "Did your school have a quick fire drill this month?", "tr": "Okulunuzda bu ay hızlı bir yangın tatbikatı yapıldı mı?" },
+      { "k": "sense", "l": "tatbikat / tekrarlı alıştırma", "en": "Short pronunciation drills every morning really help your accent.", "tr": "Her sabah yapılan kısa telaffuz alıştırmaları aksanına gerçekten yardım eder." }
+    ]
+  },
+  "A2-0347": {
+    "ex": "Always carry your driver's license when you drive a car.",
+    "ext": "Araba sürerken ehliyetini her zaman yanında taşı.",
+    "exs": [
+      { "k": "q", "en": "At what age did you get your driving licence?", "tr": "Ehliyetini kaç yaşında aldın?" },
+      { "k": "warn", "en": "In the US people say 'driver's license', and in the UK 'driving licence'.", "tr": "ABD'de 'driver's license', İngiltere'de ise 'driving licence' kullanılır.", "n": "İki kalıp da 'sürücü belgesi / ehliyet' demektir." }
+    ]
+  },
+  "A2-0348": {
+    "ex": "Scientists are testing a new life-saving drug at the hospital.",
+    "ext": "Bilim insanları hastanede hayat kurtaran yeni bir ilacı test ediyor.",
+    "exs": [
+      { "k": "q", "en": "Does this strong pain drug make you feel sleepy?", "tr": "Bu güçlü ağrı kesici ilaç seni uykulu hissettiriyor mu?" },
+      { "k": "sense", "l": "yasadışı uyuşturucu", "en": "Schools teach young people about the serious dangers of illegal drugs.", "tr": "Okullar gençlere yasadışı uyuşturucuların ciddi tehlikelerini öğretiyor." }
+    ]
+  },
+  "A2-0349": {
+    "ex": "I stopped at the corner drugstore to buy shampoo and pain medicine.",
+    "ext": "Şampuan ve ağrı kesici almak için köşedeki eczaneye uğradım.",
+    "exs": [
+      { "k": "q", "en": "Is there a twenty-four-hour drugstore open nearby?", "tr": "Yakınlarda yirmi dört saat açık bir eczane var mı?" },
+      { "k": "warn", "en": "In the US a 'drugstore' sells medicine and daily items; in the UK people say 'chemist' or 'pharmacy'.", "tr": "ABD'de 'drugstore', İngiltere'de ise 'chemist' veya 'pharmacy' kullanılır.", "n": "Uluslararası olarak 'pharmacy' her ülkede anlaşılır." }
+    ]
+  },
+  "A2-0350": {
+    "ex": "The children threw small pieces of bread to the ducks in the pond.",
+    "ext": "Çocuklar göletteki ördeklere küçük ekmek parçaları attı.",
+    "exs": [
+      { "k": "q", "en": "Look! Can you see the mother duck with five little ducklings?", "tr": "Bak! Beş minik yavru ördekle yüzen anne ördeği görebiliyor musun?" },
+      { "k": "ex", "l": "doğa", "en": "Two white ducks swam calmly across the quiet lake.", "tr": "İki beyaz ördek sakin gölün karşısına huzurla yüzdü." }
+    ]
+  },
+  "A2-0351": {
+    "ex": "Please turn off your mobile phone during the movie.",
+    "ext": "Lütfen film sırasında cep telefonunu kapat.",
+    "exs": [
+      { "k": "q", "en": "Where did you stay during your trip to Cappadocia?", "tr": "Kapadokya gezin sırasında nerede kaldın?" },
+      { "k": "ex", "l": "zaman", "en": "I learned over five hundred new words during the summer holiday.", "tr": "Yaz tatili boyunca beş yüzden fazla yeni kelime öğrendim." },
+      { "k": "warn", "en": "I fell asleep during the flight, and I read a book while we waited.", "tr": "Uçuş sırasında (during + isim) uyuyakaldım, beklerken (while + cümle) kitap okudum.", "n": "KRİTİK A2 KURALI: 'during' arkasından İSİM alır ('during the meeting'), fiilli cümle için 'while' kullanılır ('while we were meeting')!" }
+    ]
+  },
+  "A2-0352": {
+    "ex": "There was a thin layer of dust on top of the old bookcase.",
+    "ext": "Eski kitaplığın üstünde ince bir toz tabakası vardı.",
+    "exs": [
+      { "k": "q", "en": "Does house dust make you sneeze in spring?", "tr": "Ev tozu baharda hapşırmana neden oluyor mu?" },
+      { "k": "warn", "en": "Wipe the dust off the desk with a clean cloth.", "tr": "Temiz bir bezle masadaki tozu sil.", "n": "'dust' (toz) sayılamayan bir isimdir; 'a dust' veya 'dusts' denmez." }
+    ]
+  }
+}

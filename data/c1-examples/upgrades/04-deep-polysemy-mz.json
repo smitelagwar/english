@@ -1,0 +1,590 @@
+{
+  "C1-0485": {
+    "ex": "The driver carefully maneuvered the wide delivery van down the narrow cobbled lane.",
+    "ext": "Şoför, geniş teslimat kamyonetini dar Arnavut kaldırımlı sokaktan dikkatlice manevra yaparak geçirdi.",
+    "exs": [
+      {
+        "k": "sense",
+        "l": "fiil · stratejik yönlendirme",
+        "en": "Within two years, she skillfully maneuvered her main rivals out of key board committees.",
+        "tr": "İki yıl içinde başlıca rakiplerini kilit yönetim kurulu komitelerinden ustaca uzaklaştırdı."
+      },
+      {
+        "k": "sense",
+        "l": "isim · askeri/taktik manevra",
+        "en": "The pilot executed a daring mid-air maneuver to avoid the sudden wind shear.",
+        "tr": "Pilot, ani rüzgâr kaymasından kaçınmak için havada cesur bir manevra gerçekleştirdi."
+      },
+      {
+        "k": "sense",
+        "l": "isim · siyasi hamle",
+        "en": "Analysts dismissed the surprise cabinet reshuffle as a transparent political manoeuvre.",
+        "tr": "Analistler, sürpriz kabine değişikliğini apaçık bir siyasi hamle olarak değerlendirdi."
+      },
+      {
+        "k": "sense",
+        "l": "kalıp · room for maneuver",
+        "en": "High public debt left the finance ministry with very little room for maneuver.",
+        "tr": "Yüksek kamu borcu, maliye bakanlığına çok az manevra alanı bıraktı."
+      },
+      {
+        "k": "warn",
+        "l": "Yazım (US/UK) ve maneuver sb into kalıbı",
+        "n": "Amerikan İngilizcesinde 'maneuver', İngiliz İngilizcesinde 'manoeuvre' yazılır. 'Maneuver somebody into + V-ing' birini kurnazca bir şey yapmaya sürüklemek demektir; 'room for maneuver' kalıbında isimdir.",
+        "en": "The cunning negotiator maneuvered the supplier into accepting a much lower rate.",
+        "tr": "Kurnaz müzakereci, tedarikçiyi çok daha düşük bir fiyatı kabul etmeye ustaca sürükledi."
+      },
+      {
+        "k": "q",
+        "en": "How did the captain manage to maneuver such a huge cargo vessel through the thick fog?",
+        "tr": "Kaptan, bu kadar devasa bir yük gemisini yoğun sisin içinden nasıl manevra yaptırarak geçirmeyi başardı?"
+      }
+    ]
+  },
+  "C1-0530": {
+    "ex": "Dense coastal fog quickly obscured the lighthouse from the approaching ferry.",
+    "ext": "Yoğun kıyı sisi, yaklaşan feribotun görüş açısından deniz fenerini hızla gizledi.",
+    "exs": [
+      {
+        "k": "sense",
+        "l": "fiil · gerçeği perdelemek",
+        "en": "Complex financial jargon should never obscure the true lifetime cost of a loan.",
+        "tr": "Karmaşık finansal jargon, bir kredinin ömür boyu gerçek maliyetini asla perdelememelidir."
+      },
+      {
+        "k": "sense",
+        "l": "sıfat · az bilinen",
+        "en": "She wrote her doctoral thesis on an obscure nineteenth-century Anatolian poet.",
+        "tr": "Doktora tezini az bilinen on dokuzuncu yüzyıl Anadolulu bir şair üzerine yazdı."
+      },
+      {
+        "k": "sense",
+        "l": "sıfat · anlaşılması güç, muğlak",
+        "en": "The court rejected the claim because several key contract clauses remained obscure.",
+        "tr": "Mahkeme, birkaç kilit sözleşme maddesi muğlak kaldığı için talebi reddetti."
+      },
+      {
+        "k": "warn",
+        "l": "Fiil ve sıfat ayrımı + obscurity",
+        "n": "Fiil olarak 'görüşü/gerçeği kapatmak', sıfat olarak 'az bilinen' veya 'anlaşılması zor' anlamındadır. İsim hali 'obscurity' özellikle 'fade into obscurity' (unutulup gitmek) kalıbında çok sık görülür.",
+        "en": "Critics complained that the footnotes were far too obscure for general readers.",
+        "tr": "Eleştirmenler, dipnotların genel okurlar için fazlasıyla anlaşılması güç olduğundan yakındı."
+      },
+      {
+        "k": "q",
+        "en": "Why did the holding company rely on an obscure tax clause to delay the filing?",
+        "tr": "Holding şirketi, beyannameyi ertelemek için neden az bilinen bir vergi maddesine dayandı?"
+      }
+    ]
+  },
+  "C1-0579": {
+    "ex": "Chunks of old lime plaster began flaking off the damp hallway ceiling.",
+    "ext": "Nemli koridor tavanından eski kireç sıva parçaları dökülmeye başladı.",
+    "exs": [
+      {
+        "k": "sense",
+        "l": "fiil · sıva yapmak",
+        "en": "The crew will plaster the brick walls smoothly before painting them next Friday.",
+        "tr": "Ekip, gelecek cuma boyamadan önce tuğla duvarları pürüzsüzce sıvayacak."
+      },
+      {
+        "k": "sense",
+        "l": "isim · alçı (UK: in plaster)",
+        "en": "After twisting his ankle on the ski slope, he spent six weeks with his leg in plaster.",
+        "tr": "Kayak pistinde bileğini burktuktan sonra altı hafta bacağı alçıda kaldı."
+      },
+      {
+        "k": "sense",
+        "l": "isim · yara bandı (UK)",
+        "en": "She pressed a waterproof plaster gently over the paper cut on her thumb.",
+        "tr": "Başparmağındaki kâğıt kesiğinin üzerine su geçirmez bir yara bandını nazikçe yapıştırdı."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · her yere yapıştırmak",
+        "en": "Volunteers plastered concert posters across every empty shopfront along the avenue.",
+        "tr": "Gönüllüler, cadde boyunca her boş dükkân vitrinine konser afişleri yapıştırdı."
+      },
+      {
+        "k": "warn",
+        "l": "UK / US farkı ve argo 'plastered'",
+        "n": "İngiliz İngilizcesinde 'plaster' yara bandı (US: Band-Aid) ve 'in plaster' alçıda (US: in a cast) demektir. Konuşma dilinde 'plastered' ise 'aşırı sarhoş' anlamına gelir.",
+        "en": "By midnight, half the wedding guests were completely plastered on cheap champagne.",
+        "tr": "Gece yarısına doğru düğün davetlilerinin yarısı ucuz şampanyadan zil zurna sarhoş olmuştu."
+      },
+      {
+        "k": "q",
+        "en": "How many coats of plaster does a rough stone wall need before it looks even?",
+        "tr": "Pürüzlü bir taş duvarın düzgün görünmesi için kaç kat sıva gerekir?"
+      }
+    ]
+  },
+  "C1-0587": {
+    "ex": "Swimmers plunged into the icy mountain lake straight after stepping out of the sauna.",
+    "ext": "Yüzücüler, saunadan çıkar çıkmaz buz gibi dağ gölüne daldılar.",
+    "exs": [
+      {
+        "k": "sense",
+        "l": "fiil · aniden çakılmak",
+        "en": "Airline shares plunged by eighteen percent following the sudden fuel surcharge.",
+        "tr": "Ani yakıt ek ücretinin ardından havayolu hisseleri yüzde on sekiz çakıldı."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · kaosa/karanlığa sürüklemek",
+        "en": "A substation explosion plunged three downtown districts into total darkness.",
+        "tr": "Bir trafo patlaması, şehir merkezindeki üç semti zifiri karanlığa gömdü."
+      },
+      {
+        "k": "sense",
+        "l": "isim · sert düşüş",
+        "en": "Economists blamed the sharp plunge in retail sales on stubbornly high rents.",
+        "tr": "Ekonomistler, perakende satışlardaki sert düşüşü inatla yüksek kalan kiralara bağladı."
+      },
+      {
+        "k": "sense",
+        "l": "deyim · take the plunge",
+        "en": "After years of hesitating, they finally took the plunge and opened their own bakery.",
+        "tr": "Yıllarca tereddüt ettikten sonra sonunda gözlerini karartıp kendi fırınlarını açtılar."
+      },
+      {
+        "k": "warn",
+        "l": "Geçişli kullanım: plunge sth into sth",
+        "n": "'Plunge' hem geçişsiz (düşmek/dalmak) hem geçişli ('bir şeyi hızla daldırmak/saplamak/sürüklemek') kullanılır. 'Take the plunge' ise uzun tereddütten sonra cesur bir adım atmak demektir.",
+        "en": "The chef plunged the blanched spinach into ice water to keep its bright green color.",
+        "tr": "Şef, parlak yeşil rengini korumak için haşlanmış ıspanağı hızla buzlu suya daldırdı."
+      },
+      {
+        "k": "q",
+        "en": "What caused the coastal temperature to plunge ten degrees in less than an hour?",
+        "tr": "Kıyıdaki sıcaklığın bir saatten kısa sürede on derece birden düşmesine ne sebep oldu?"
+      }
+    ]
+  },
+  "C1-0616": {
+    "ex": "The stage manager inspected every Victorian prop carefully before the curtain rose.",
+    "ext": "Sahne amiri, perde açılmadan önce Viktorya dönemine ait her dekor parçasını dikkatle kontrol etti.",
+    "exs": [
+      {
+        "k": "sense",
+        "l": "isim · destek direği",
+        "en": "Engineers installed heavy steel props beneath the sagging timber ceiling overnight.",
+        "tr": "Mühendisler, gece boyunca sarkan ahşap tavanın altına ağır çelik destek direkleri yerleştirdi."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · yaslamak (prop against)",
+        "en": "She propped her muddy mountain bike against the garden wall and unlocked the gate.",
+        "tr": "Çamurlu dağ bisikletini bahçe duvarına yasladı ve kapının kilidini açtı."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · ayakta tutmak (prop up)",
+        "en": "Emergency central bank loans helped prop up the struggling regional lender.",
+        "tr": "Acil merkez bankası kredileri, zor durumdaki bölgesel bankayı ayakta tutmaya yardımcı oldu."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · destekleyerek doğrulmak",
+        "en": "He propped himself up on two extra pillows so he could read comfortably in bed.",
+        "tr": "Yatakta rahatça okuyabilmek için iki ekstra yastığa yaslanıp doğruldu."
+      },
+      {
+        "k": "warn",
+        "l": "Yazım (propped) ve argo 'give props'",
+        "n": "Fiil çekiminde son 'p' çiftlenir: 'propped / propping'. 'Prop up' yapay destekle ayakta tutmak demektir. Amerikan konuşma dilinde çoğul 'give sb props' ise birinin hakkını teslim etmek anlamındadır.",
+        "en": "You have to give her props for finishing the marathon despite the torrential rain.",
+        "tr": "Sağanak yağmura rağmen maratonu bitirdiği için hakkını teslim etmek zorundasın."
+      },
+      {
+        "k": "q",
+        "en": "Could you prop the heavy fire door open while we carry these archive boxes inside?",
+        "tr": "Bu arşiv kutularını içeri taşırken ağır yangın kapısını açık tutacak şekilde dayayabilir misin?"
+      }
+    ]
+  },
+  "C1-0669": {
+    "ex": "A single corrupted update rendered the entire ticketing network temporarily useless.",
+    "ext": "Tek bir bozuk güncelleme, tüm biletleme ağını geçici olarak kullanılmaz hale getirdi.",
+    "exs": [
+      {
+        "k": "sense",
+        "l": "fiil · yardım/hizmet sunmak",
+        "en": "Passing motorists stopped immediately to render first aid at the roadside crash.",
+        "tr": "Yoldan geçen sürücüler, yol kenarındaki kazada ilk yardım sunmak için hemen durdu."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · başka dile aktarmak",
+        "en": "The literary translator struggled to render the dry wordplay into natural Turkish.",
+        "tr": "Edebi çevirmen, o ince kelime oyununu doğal bir Türkçeye aktarmakta zorlandı."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · 3B görüntü işlemek",
+        "en": "The studio servers took fourteen hours to render a single water-simulation scene.",
+        "tr": "Stüdyo sunucularının tek bir su simülasyonu sahnesini işlemesi on dört saat sürdü."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · karar/hüküm vermek",
+        "en": "After three days of tense deliberation, the jury finally rendered a unanimous verdict.",
+        "tr": "Üç günlük gergin müzakerenin ardından jüri sonunda oybirliğiyle kararını açıkladı."
+      },
+      {
+        "k": "warn",
+        "l": "Resmi yapı: render + nesne + sıfat",
+        "n": "'Render' resmi İngilizcede 'make' yerine 'render + nesne + sıfat' (render useless/speechless/invalid) yapısıyla kullanılır; araya 'to be' konmaz. Mutfakta 'yağ eritmek', inşaatta ise 'dış sıva atmak' anlamı da vardır.",
+        "en": "The unexpected courtroom confession rendered the veteran prosecutor completely speechless.",
+        "tr": "Beklenmedik mahkeme itirafı, deneyimli savcıyı tamamen nutku tutulmuş hale getirdi."
+      },
+      {
+        "k": "q",
+        "en": "Does the new data-privacy ruling render older customer consent forms legally invalid?",
+        "tr": "Yeni veri gizliliği kararı, eski müşteri onay formlarını hukuken geçersiz mi kılıyor?"
+      }
+    ]
+  },
+  "C1-0699": {
+    "ex": "Her parents made enormous financial sacrifices so she could study medicine abroad.",
+    "ext": "Ailesi, yurtdışında tıp okuyabilmesi için çok büyük maddi fedakârlıklar yaptı.",
+    "exs": [
+      {
+        "k": "sense",
+        "l": "fiil · ödün vermek, feda etmek",
+        "en": "The aircraft manufacturer refused to sacrifice safety margins just to cut unit costs.",
+        "tr": "Uçak üreticisi, sırf birim maliyetleri düşürmek için güvenlik paylarından ödün vermeyi reddetti."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · X uğruna Y'yi feda etmek",
+        "en": "He sacrificed every weekend for a full year to finish renovating the family bakery.",
+        "tr": "Aile fırınının tadilatını bitirmek için tam bir yıl boyunca her hafta sonunu feda etti."
+      },
+      {
+        "k": "sense",
+        "l": "isim · kurban ritüeli",
+        "en": "Ancient coastal civilizations often performed a harvest sacrifice to honor the sea gods.",
+        "tr": "Antik kıyı uygarlıkları, deniz tanrılarını onurlandırmak için sık sık hasat kurbanı ritüeli yapardı."
+      },
+      {
+        "k": "warn",
+        "l": "Kalıp: make sacrifices & sacrifice X for Y",
+        "n": "İsim olarak 'do sacrifice' değil her zaman 'make a sacrifice / make sacrifices' kullanılır. Fiil olarak 'sacrifice sth for sth/sb' kalıbını alır; 'at the sacrifice of' ise 'pahasına' demektir.",
+        "en": "Few Olympic athletes regret sacrificing casual social outings for a shot at the podium.",
+        "tr": "Çok az olimpiyat sporcusu, kürsü şansı uğruna gündelik sosyal buluşmalardan vazgeçtiğine pişman olur."
+      },
+      {
+        "k": "q",
+        "en": "Would you be willing to sacrifice a higher salary for a much shorter daily commute?",
+        "tr": "Çok daha kısa bir günlük işe gidiş geliş süresi için daha yüksek bir maaştan vazgeçmeye razı olur muydun?"
+      }
+    ]
+  },
+  "C1-0739": {
+    "ex": "Make sure the climbing rope never goes slack while your partner is ascending.",
+    "ext": "Partnerin tırmanırken tırmanış ipinin asla gevşemediğinden emin ol.",
+    "exs": [
+      {
+        "k": "sense",
+        "l": "sıfat · durgun, sakin dönem",
+        "en": "Coastal hotels cut their room rates sharply during the slack winter months.",
+        "tr": "Kıyı otelleri, durgun kış aylarında oda fiyatlarını sert biçimde düşürür."
+      },
+      {
+        "k": "sense",
+        "l": "sıfat · gevşek, özensiz",
+        "en": "Inspectors fined the warehouse for its slack approach to electrical safety checks.",
+        "tr": "Müfettişler, elektrik güvenliği kontrollerine yönelik gevşek yaklaşımı nedeniyle depoya ceza kesti."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · kaytarmak (slack off)",
+        "en": "Once the supervisor stepped out, two summer interns began to slack off at their desks.",
+        "tr": "Şef dışarı çıkar çıkmaz iki yaz stajyeri masalarında kaytarmaya başladı."
+      },
+      {
+        "k": "sense",
+        "l": "deyim · pick up the slack",
+        "en": "When two senior nurses called in sick, the night shift had to pick up the slack.",
+        "tr": "İki kıdemli hemşire hastalık izni alınca gece vardiyası açığı kapatmak zorunda kaldı."
+      },
+      {
+        "k": "sense",
+        "l": "deyim · cut sb some slack",
+        "en": "Cut him some slack because this is his first week running the live broadcast desk.",
+        "tr": "Ona biraz anlayış göster çünkü canlı yayın masasını yönettiği ilk hafta bu."
+      },
+      {
+        "k": "warn",
+        "l": "İsim kullanımı: take up the slack",
+        "n": "'Slack' isim olarak 'ipteki gevşeklik' veya 'boşluk/açık' demektir. 'Pick up / take up the slack' eksik işi üstlenmek, 'cut sb some slack' ise birine fazla yüklenmemek anlamına gelir; 'slacks' çoğul olarak kumaş pantolon demektir.",
+        "en": "Seasonal couriers were hired quickly to take up the slack during the holiday rush.",
+        "tr": "Tatil yoğunluğundaki açığı kapatmak için hızla mevsimlik kuryeler işe alındı."
+      },
+      {
+        "k": "q",
+        "en": "Why did the shipping department allow quality control to become so slack this quarter?",
+        "tr": "Sevkiyat departmanı, bu çeyrekte kalite kontrolün neden bu kadar gevşemesine izin verdi?"
+      }
+    ]
+  },
+  "C1-0760": {
+    "ex": "Unchecked urban sprawl has swallowed thousands of acres of fertile valley farmland.",
+    "ext": "Denetimsiz kentsel yayılma, binlerce dönümlük verimli vadi tarım arazisini yuttu.",
+    "exs": [
+      {
+        "k": "sense",
+        "l": "fiil · yayılarak uzanmak",
+        "en": "Exhausted after the steep mountain hike, he sprawled across the cool wooden porch.",
+        "tr": "Dik dağ yürüyüşünden bitkin düşmüş halde serin ahşap verandaya boylu boyunca yayıldı."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · geniş alana yayılmak",
+        "en": "The historic university campus sprawls over three wooded hills above the river.",
+        "tr": "Tarihi üniversite kampüsü, nehrin üzerindeki üç ormanlık tepeye genişçe yayılıyor."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · dağınık biçimde uzanmak",
+        "en": "Her bold cursive signature sprawled freely across the bottom half of the postcard.",
+        "tr": "Onun iri el yazısı imzası, kartpostalın alt yarısına gelişigüzel yayılıyordu."
+      },
+      {
+        "k": "warn",
+        "l": "Akademik kalıp: urban sprawl & sprawling",
+        "n": "C1 ve IELTS yazılarında 'urban sprawl' (plansız kentsel büyüme) ve 'sprawling suburbs/metropolis' (uçsuz bucaksız yayılan banliyö/metropol) en yaygın eşdizimlerdir.",
+        "en": "Daily commuters spend hours crossing the sprawling suburbs on the edge of the capital.",
+        "tr": "Her gün işe gidip gelenler, başkentin çeperindeki uçsuz bucaksız banliyöleri aşmak için saatler harcıyor."
+      },
+      {
+        "k": "q",
+        "en": "How can fast-growing cities curb urban sprawl without driving up inner-city rents?",
+        "tr": "Hızla büyüyen şehirler, şehir içi kiraları uçurmadan plansız kentsel yayılmayı nasıl dizginleyebilir?"
+      }
+    ]
+  },
+  "C1-0773": {
+    "ex": "The worn leather strap on my overnight bag snapped right at the boarding gate.",
+    "ext": "Seyahat çantamın yıpranmış deri askısı tam biniş kapısında koptu.",
+    "exs": [
+      {
+        "k": "sense",
+        "l": "isim · emniyet kayışı",
+        "en": "Check that the child's shoulder strap sits flat and snugly across the collarbone.",
+        "tr": "Çocuğun omuz kayışının köprücük kemiği üzerinde düz ve sıkıca durduğunu kontrol et."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · kayışla sabitlemek",
+        "en": "We strapped two fiberglass kayaks tightly onto the roof rack before hitting the highway.",
+        "tr": "Otoyola çıkmadan önce iki fiberglas kanoyu tavan bagajına sıkıca kayışladık."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · kemer bağlamak (strap in)",
+        "en": "The cabin crew asked everyone to strap in promptly as turbulence rattled the overhead bins.",
+        "tr": "Türbülans baş üstü dolaplarını sarsarken kabin ekibi herkesten kemerlerini hemen bağlamasını istedi."
+      },
+      {
+        "k": "warn",
+        "l": "Deyim: be strapped for cash / time",
+        "n": "Fiil çekiminde son 'p' çiftlenir: 'strapped / strapping'. 'Be strapped for cash/time' kalıbı 'parası veya zamanı çok kısıtlı/sıkışık olmak' anlamına gelen çok yaygın bir C1 deyimidir.",
+        "en": "Many recent graduates are too strapped for cash to afford a two-month rental deposit.",
+        "tr": "Birçok yeni mezun, iki aylık kira depozitosunu karşılayamayacak kadar maddi açıdan sıkışık."
+      },
+      {
+        "k": "q",
+        "en": "Did you strap your cycling helmet securely under your chin before riding downhill?",
+        "tr": "Yokuş aşağı sürmeden önce bisiklet kaskını çenenin altından sağlamca bağladın mı?"
+      }
+    ]
+  },
+  "C1-0775": {
+    "ex": "The keynote speaker strayed far from the conference agenda during the Q&A session.",
+    "ext": "Ana konuşmacı, soru-cevap bölümünde konferans gündeminden fazlasıyla saptı.",
+    "exs": [
+      {
+        "k": "sense",
+        "l": "fiil · uzaklaşmak, yolunu şaşırmak",
+        "en": "Two curious lambs strayed through a gap in the stone wall onto the quiet lane.",
+        "tr": "İki meraklı kuzu, taş duvardaki bir açıklıktan geçip sakin köy yoluna çıktı."
+      },
+      {
+        "k": "sense",
+        "l": "sıfat · başıboş (sokak hayvanı)",
+        "en": "Neighborhood volunteers built insulated wooden shelters for the stray cats every winter.",
+        "tr": "Mahalle gönüllüleri her kış sokak kedileri için yalıtımlı ahşap yuvalar yaptı."
+      },
+      {
+        "k": "sense",
+        "l": "sıfat · serseri, rastgele",
+        "en": "A stray golf ball shattered the greenhouse glass near the seventh fairway.",
+        "tr": "Başıboş bir golf topu, yedinci parkurun yakınındaki sera camını paramparça etti."
+      },
+      {
+        "k": "sense",
+        "l": "isim · sokak hayvanı",
+        "en": "The municipal clinic vaccinated and rehomed forty strays during the spring campaign.",
+        "tr": "Belediye kliniği, bahar kampanyası boyunca kırk sokak hayvanını aşılayıp sahiplendirdi."
+      },
+      {
+        "k": "warn",
+        "l": "Karıştırılanlar: stray vs go astray",
+        "n": "'Stray' fiil olarak 'stray from/into' alır; sıfat ve isim olarak sokak hayvanı veya alakasız nesne anlatır. 'Astray' ise zarftır ve sadece 'go astray' (kaybolmak/yoldan çıkmak) ya da 'lead sb astray' (yanlış yola sürüklemek) kalıplarında geçer.",
+        "en": "Stay on the marked forest trail so you do not stray into the protected nesting zone.",
+        "tr": "Koruma altındaki yuvalama alanına sapmamak için işaretli orman patikasında kal."
+      },
+      {
+        "k": "q",
+        "en": "Why did the hiring meeting suddenly stray into a debate about office wall colors?",
+        "tr": "İşe alım toplantısı neden bir anda ofis duvar renkleri tartışmasına saptı?"
+      }
+    ]
+  },
+  "C1-0810": {
+    "ex": "A skilled master tailor measured his shoulders twice before cutting the charcoal wool.",
+    "ext": "Usta bir terzi, antrasit yün kumaşı kesmeden önce omuzlarını iki kez ölçtü.",
+    "exs": [
+      {
+        "k": "sense",
+        "l": "fiil · ihtiyaca göre uyarlamak",
+        "en": "Language instructors tailor each syllabus to match the learners' professional goals.",
+        "tr": "Dil eğitmenleri, her müfredatı öğrencilerin mesleki hedeflerine uyacak şekilde uyarlar."
+      },
+      {
+        "k": "sense",
+        "l": "sıfat · özel dikim (tailored)",
+        "en": "She wore a sharply tailored navy blazer to the parliamentary committee hearing.",
+        "tr": "Meclis komisyonu oturumuna kusursuz dikilmiş lacivert bir blazer ceketle katıldı."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · kişiselleştirmek",
+        "en": "Streaming platforms tailor their homepage recommendations for every individual viewer.",
+        "tr": "Yayın platformları, ana sayfa önerilerini her bir izleyici için kişiselleştirir."
+      },
+      {
+        "k": "warn",
+        "l": "Edat: tailor sth to / for",
+        "n": "Fiil anlamında 'tailor something to/for somebody' bir şeyi özel ihtiyaçlara göre şekillendirmek demektir. Birleşik sıfat hali 'tailor-made' ise 'biçilmiş kaftan / tam uygun' anlamında çok sık kullanılır.",
+        "en": "Our coaches tailor every weekly training block to each runner's recovery metrics.",
+        "tr": "Antrenörlerimiz her haftalık antrenman bloğunu her koşucunun toparlanma verilerine göre uyarlıyor."
+      },
+      {
+        "k": "q",
+        "en": "Can your agency tailor the onboarding workshop to fit a fully remote engineering team?",
+        "tr": "Ajansınız, oryantasyon atölyesini tamamen uzaktan çalışan bir mühendislik ekibine göre uyarlayabilir mi?"
+      }
+    ]
+  },
+  "C1-0811": {
+    "ex": "Strong coastal gusts tangled the kite string around the highest oak branches.",
+    "ext": "Şiddetli kıyı rüzgârları, uçurtma ipini en yüksek meşe dallarına doladı.",
+    "exs": [
+      {
+        "k": "sense",
+        "l": "isim · karmaşık yumak (a tangle of)",
+        "en": "Behind the studio desk lay a dusty tangle of unlabeled audio cables.",
+        "tr": "Stüdyo masasının arkasında etiketsiz ses kablolarından oluşan tozlu bir yumak duruyordu."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · takışmak, kapışmak (tangle with)",
+        "en": "Few rival attorneys were eager to tangle with such a seasoned courtroom litigator.",
+        "tr": "Çok az rakip avukat, böylesine deneyimli bir duruşma avukatıyla kapışmaya hevesliydi."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · bulaşmak (get tangled up in)",
+        "en": "The small aid group got tangled up in months of customs red tape at the port.",
+        "tr": "Küçük yardım kuruluşu, limanda aylarca süren gümrük bürokrasisine dolanıp kaldı."
+      },
+      {
+        "k": "warn",
+        "l": "Üç kalıp: a tangle of / tangled up in / tangle with",
+        "n": "'A tangle of + çoğul isim' karmakarışık yığın demektir. 'Get tangled up in' zorlu bir soruna bulaşmayı, 'tangle with somebody' ise biriyle çatışmaya/tartışmaya girmeyi anlatır.",
+        "en": "Hikers carefully worked their way around a dense tangle of wild blackberry vines.",
+        "tr": "Yürüyüşçüler, yabani böğürtlen sarmaşıklarından oluşan sık bir karmaşanın etrafından dikkatlice dolaştı."
+      },
+      {
+        "k": "q",
+        "en": "How do wired earbuds always manage to tangle themselves inside an empty coat pocket?",
+        "tr": "Kablolu kulaklıklar boş bir palto cebinin içinde kendilerini düğümlemeyi her seferinde nasıl başarıyor?"
+      }
+    ]
+  },
+  "C1-0829": {
+    "ex": "My grandfather loved spending rainy Sunday afternoons tinkering with broken mechanical watches.",
+    "ext": "Dedem, yağmurlu pazar öğleden sonralarını bozuk mekanik saatlerle uğraşarak geçirmeye bayılırdı.",
+    "exs": [
+      {
+        "k": "sense",
+        "l": "fiil · üstünkörü kurcalamak",
+        "en": "Economists warned lawmakers not to tinker with the pension formula right before elections.",
+        "tr": "Ekonomistler, milletvekillerini seçimden hemen önce emeklilik formülünü üstünkörü kurcalamamaları konusunda uyardı."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · ufak ayarlamalar yapmak",
+        "en": "She kept tinkering with the sourdough hydration ratio until the crust blistered evenly.",
+        "tr": "Kabuk eşit şekilde kabarcıklanana kadar ekşi mayalı hamurun su oranıyla ufak denemeler yapmaya devam etti."
+      },
+      {
+        "k": "sense",
+        "l": "isim · gezgin kalaycı (tarihsel)",
+        "en": "Centuries ago, a traveling tinker would mend tin pots and copper kettles from village to village.",
+        "tr": "Yüzyıllar önce gezgin bir kalaycı, köyden köye dolaşıp teneke tencereleri ve bakır güğümleri onarırdı."
+      },
+      {
+        "k": "warn",
+        "l": "Edat: daima tinker with + eleştirel nüans",
+        "n": "'Tinker' neredeyse her zaman 'with' edatıyla kullanılır. Hobi amaçlı tamirde nötr olsa da politika ve yasalar söz konusu olduğunda 'köklü çözüm yerine yüzeysel kurcalama' eleştirisi taşır.",
+        "en": "Analysts argued that tinkering with minor tax bands will never fix the structural deficit.",
+        "tr": "Analistler, küçük vergi dilimlerini kurcalamanın yapısal açığı asla çözmeyeceğini savundu."
+      },
+      {
+        "k": "q",
+        "en": "Why do software engineers still tinker with prototype settings weeks after passing inspection?",
+        "tr": "Yazılım mühendisleri, denetimi geçtikten haftalar sonra bile neden prototip ayarlarını kurcalamaya devam ediyor?"
+      }
+    ]
+  },
+  "C1-0830": {
+    "ex": "Unanswered questions about the disappearance tormented the family for nearly two decades.",
+    "ext": "Kayboluşa dair yanıtsız kalan sorular, aileye neredeyse yirmi yıl boyunca azap çektirdi.",
+    "exs": [
+      {
+        "k": "sense",
+        "l": "fiil · fiziksel olarak bunaltmak",
+        "en": "Swarms of hungry coastal mosquitoes tormented the campers throughout the humid night.",
+        "tr": "Aç kıyı sivrisineği sürüleri, nemli gece boyunca kampçılara göz açtırmadı."
+      },
+      {
+        "k": "sense",
+        "l": "isim · büyük ızdırap, azap",
+        "en": "Waiting three endless weeks for the biopsy results was pure emotional torment.",
+        "tr": "Biyopsi sonuçları için bitmek bilmeyen üç hafta beklemek tam bir duygusal ızdıraptı."
+      },
+      {
+        "k": "sense",
+        "l": "fiil · alay/sözle eziyet etmek",
+        "en": "Older schoolmates used to torment him with cruel nicknames in the locker corridor.",
+        "tr": "Üst sınıftaki öğrenciler, dolap koridorunda acımasız lakaplarla ona eziyet ederdi."
+      },
+      {
+        "k": "warn",
+        "l": "Vurgu farkı: TOR-ment (isim) vs tor-MENT (fiil)",
+        "n": "İsim olarak vurgu ilk hecededir (/ˈtɔː.ment/, genellikle sayılamaz: 'mental torment'), fiil olarak ikinci hecededir (/tɔːˈment/). 'Be in torment' (büyük acı içinde olmak) sık kullanılan bir kalıptır.",
+        "en": "In her memoir, she wrote candidly about the quiet torment of chronic insomnia.",
+        "tr": "Anı kitabında, kronik uykusuzluğun sessiz azabını bütün açıklığıyla yazdı."
+      },
+      {
+        "k": "q",
+        "en": "What finally quieted the self-doubt that had tormented the composer for so many years?",
+        "tr": "Besteciye bunca yıl boyunca azap çektiren özgüven şüphesini sonunda ne dindirdi?"
+      }
+    ]
+  }
+}

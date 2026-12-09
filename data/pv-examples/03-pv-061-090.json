@@ -1,0 +1,1115 @@
+{
+  "PV-061": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Birini evinde ağırlamak / geceletmek",
+        "en": "My aunt happily put us up in her spare room for the entire holiday week.",
+        "tr": "Teyzem tüm tatil haftası boyunca bizi memnuniyetle misafir odasında ağırladı."
+      },
+      {
+        "k": "sense",
+        "l": "Birinin otel/konaklama masrafını üstlenmek",
+        "en": "When the snowstorm grounded the plane, the airline put all the passengers up at a nearby hotel.",
+        "tr": "Kar fırtınası uçağı indirince havayolu tüm yolcuları yakındaki bir otele yerleştirdi."
+      },
+      {
+        "k": "dial",
+        "l": "Şehre gelen arkadaşla",
+        "en": "A: Hotels are ridiculously expensive during the festival. / B: Don't book anything — I can put you up on my sofa bed.",
+        "tr": "A: Festival sırasında oteller akıl almaz derecede pahalı. / B: Hiç yer ayırtma — seni çekyatımda misafir edebilirim."
+      },
+      {
+        "k": "q",
+        "en": "Would your cousins be able to put you up for two nights in Lyon?",
+        "tr": "Kuzenlerin Lyon'da seni iki gece misafir edebilir mi?"
+      },
+      {
+        "k": "warn",
+        "l": "Kişi zamiri her zaman araya girer ('put you up')",
+        "bad": "put up you",
+        "good": "put you up",
+        "en": "Thank you so much for putting me up on such short notice.",
+        "tr": "Bu kadar kısa sürede haber vermeme rağmen beni misafir ettiğin için çok teşekkürler.",
+        "n": "Kişiyi ağırlamak anlamında 'put someone up' her zaman ayrılır; 'put up with' (katlanmak) ile karıştırma."
+      }
+    ]
+  },
+  "PV-062": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir fikri veya duyguyu net biçimde aktarmak",
+        "en": "Good teachers know how to put difficult concepts across without using heavy jargon.",
+        "tr": "İyi öğretmenler zor kavramları ağır terimlere boğmadan nasıl aktaracaklarını bilir."
+      },
+      {
+        "k": "ex",
+        "en": "I tried to put across my concerns politely, yet he still took it personally.",
+        "tr": "Endişelerimi kibarca dile getirmeye çalıştım ama yine de kişisel algıladı."
+      },
+      {
+        "k": "dial",
+        "l": "Sunum provası sonrası",
+        "en": "A: Did I put my main argument across clearly? / B: Very clearly, especially once you showed the chart.",
+        "tr": "A: Ana argümanımı net biçimde aktarabilmiş miyim? / B: Çok netti, özellikle grafiği gösterdiğin anda."
+      },
+      {
+        "k": "q",
+        "en": "How can we put this message across so that teenagers actually care?",
+        "tr": "Bu mesajı gençlerin gerçekten umursayacağı şekilde nasıl aktarabiliriz?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — zamir araya girer ('put it across')",
+        "bad": "put across it",
+        "good": "put it across",
+        "en": "You have a solid point, you just need to put it across with more confidence.",
+        "tr": "Haklı bir noktan var, sadece bunu daha özgüvenli bir şekilde aktarman gerekiyor.",
+        "n": "'get across' ile neredeyse eş anlamlıdır; fikir, mesaj veya duyguyu karşı tarafa ulaştırmayı anlatır."
+      }
+    ]
+  },
+  "PV-063": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Zaman veya emek harcamak / katmak",
+        "en": "The volunteers put hundreds of hours into restoring the historic wooden pier.",
+        "tr": "Gönüllüler tarihi ahşap iskeleyi yenilemek için yüzlerce saat emek harcadı."
+      },
+      {
+        "k": "sense",
+        "l": "Bir projeye veya birikime para yatırmak",
+        "en": "She put half of her annual bonus into a low-cost index fund.",
+        "tr": "Yıllık ikramiyesinin yarısını düşük maliyetli bir endeks fonuna yatırdı."
+      },
+      {
+        "k": "dial",
+        "l": "Yeni açılan fırında",
+        "en": "A: This sourdough tastes unreal. / B: Thanks, we put months of trial and error into perfecting the starter.",
+        "tr": "A: Bu ekşi mayalı ekmek inanılmaz lezzetli. / B: Teşekkürler, mayayı mükemmelleştirmek için aylarca deneme yanılma yaptık."
+      },
+      {
+        "k": "q",
+        "en": "How much effort are you genuinely willing to put into learning Japanese?",
+        "tr": "Japonca öğrenmeye gerçekten ne kadar emek yatırmaya hazırsın?"
+      },
+      {
+        "k": "warn",
+        "l": "Yatırılan kaynak 'put' ile 'into' arasına girer",
+        "bad": "put into a lot of effort this project",
+        "good": "put a lot of effort into this project",
+        "en": "You get out of a language exactly what you put into it.",
+        "tr": "Bir dilden tam olarak ona yatırdığın kadar karşılık alırsın.",
+        "n": "'put [time/money/effort] into [something]' düzeni sabittir; kaynak ilk, hedef 'into'dan sonra gelir."
+      }
+    ]
+  },
+  "PV-064": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Saat ve emek harcamak",
+        "en": "He has been putting in ten-hour shifts all month to save for his tuition.",
+        "tr": "Okul harcı için para biriktirmek adına bütün ay on saatlik vardiyalar çıkarıyor."
+      },
+      {
+        "k": "sense",
+        "l": "Resmi başvuru, talep veya izin isteği iletmek",
+        "en": "Remember to put in your vacation request at least three weeks ahead of time.",
+        "tr": "Yıllık izin talebini en az üç hafta önceden iletmeyi unutma."
+      },
+      {
+        "k": "sense",
+        "l": "Yeni bir cihaz veya donanım taktırmak",
+        "en": "We finally had the landlord put in double-glazed windows before winter arrived.",
+        "tr": "Kış gelmeden ev sahibine sonunda çift camlı pencereler taktırdık."
+      },
+      {
+        "k": "dial",
+        "l": "Ofis mutfağında",
+        "en": "A: Did you put in a good word for Nora with the hiring team? / B: Of course, I sent them a glowing email this morning.",
+        "tr": "A: İşe alım ekibine Nora için iyi bir referans verdin mi? / B: Tabii ki, bu sabah övgü dolu bir e-posta gönderdim."
+      },
+      {
+        "k": "q",
+        "en": "Have you already put in an application for the summer fellowship?",
+        "tr": "Yaz bursu için şimdiden başvurunu yaptın mı?"
+      },
+      {
+        "k": "warn",
+        "l": "'put in' ile 'put into' farkı",
+        "bad": "put into a request for leave",
+        "good": "put in a request for leave",
+        "en": "You have to put in the work quietly before anyone notices the results.",
+        "tr": "Kimse sonuçları fark etmeden önce sessizce emeğini ortaya koymalısın.",
+        "n": "Hedef belirtmeden 'saat/emek harcamak', 'başvuru yapmak' veya 'cihaz takmak' için 'put in' kullanılır; hedef eklenecekse 'put ... into ...' olur."
+      }
+    ]
+  },
+  "PV-065": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Şirket, sistem veya kuruluş kurmak",
+        "en": "Two college roommates set up an indie game studio in a tiny basement.",
+        "tr": "İki üniversite oda arkadaşı küçücük bir bodrum katında bağımsız oyun stüdyosu kurdu."
+      },
+      {
+        "k": "sense",
+        "l": "Toplantı, randevu veya görüşme ayarlamak",
+        "en": "I'll set up a quick video call with the designers for Tuesday morning.",
+        "tr": "Tasarımcılarla salı sabahı için hızlı bir görüntülü görüşme ayarlayacağım."
+      },
+      {
+        "k": "sense",
+        "l": "Cihaz veya hesap kurulumunu yapmak",
+        "en": "It only took five minutes to set up automatic payments on the banking app.",
+        "tr": "Bankacılık uygulamasında otomatik ödemeleri kurmak sadece beş dakika sürdü."
+      },
+      {
+        "k": "dial",
+        "l": "Kamp alanında",
+        "en": "A: Should we set up the tent near the pine trees? / B: Good call, it'll block the wind tonight.",
+        "tr": "A: Çadırı çam ağaçlarının yakınına mı kuralım? / B: İyi fikir, bu gece rüzgârı keser."
+      },
+      {
+        "k": "q",
+        "en": "Could you help me set up the new router when you get home?",
+        "tr": "Eve gelince yeni modemi kurmama yardım edebilir misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Fiil 'set up' ayrı, isim 'setup' bitişik yazılır",
+        "bad": "Let's setup a meeting tomorrow.",
+        "good": "Let's set up a meeting tomorrow.",
+        "en": "Once you set it up properly, the backup runs automatically every midnight.",
+        "tr": "Bir kez düzgün kurduğunda yedekleme her gece yarısı otomatik çalışır.",
+        "n": "Eylem bildirirken her zaman iki kelime ('set up') yazılır; 'a clean desk setup' gibi isim olduğunda bitişiktir."
+      }
+    ]
+  },
+  "PV-066": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Yolculuğa çıkmak / hareket etmek",
+        "en": "We set off just after sunrise to catch the morning ferry to the island.",
+        "tr": "Adaya giden sabah feribotunu yakalamak için gün doğumundan hemen sonra yola çıktık."
+      },
+      {
+        "k": "sense",
+        "l": "Alarmı, havai fişeği veya zincirleme tepkiyi tetiklemek",
+        "en": "A single stray spark set off the fireworks stored inside the shed.",
+        "tr": "Tek bir başıboş kıvılcım kulübede saklanan havai fişekleri ateşledi."
+      },
+      {
+        "k": "sense",
+        "l": "Birini güldürmek veya sinirlendirip başlatmak",
+        "en": "Whatever you do, don't mention parking tickets or you'll set him off again.",
+        "tr": "Ne yaparsan yap park cezalarından söz etme yoksa onu yine ateşlersin."
+      },
+      {
+        "k": "dial",
+        "l": "Yolculuk sabahı",
+        "en": "A: What time are you planning to set off for Ankara? / B: Around six, before the highway gets jammed.",
+        "tr": "A: Ankara için saat kaçta yola çıkmayı planlıyorsun? / B: Altı gibi, otoyol tıkanmadan önce."
+      },
+      {
+        "k": "q",
+        "en": "Do you know what accidentally set off the building's fire alarm?",
+        "tr": "Binanın yangın alarmını kazara neyin çaldırdığını biliyor musun?"
+      },
+      {
+        "k": "warn",
+        "l": "Tetiklemek anlamında ayrılabilir ('set it off')",
+        "bad": "set off it",
+        "good": "set it off",
+        "en": "Be careful opening that emergency exit — pushing the bar will set it off.",
+        "tr": "O acil çıkış kapısını açarken dikkatli ol — kola basmak alarmı çalıştırır.",
+        "n": "'yola çıkmak' anlamında nesnesizdir; 'alarmı/bombayı tetiklemek' anlamında nesne alır ve zamir araya girer."
+      }
+    ]
+  },
+  "PV-067": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Belirli bir amaçla işe koyulmak ('set out to')",
+        "en": "She set out to prove that affordable housing can also be beautifully designed.",
+        "tr": "Uygun fiyatlı konutların da estetik tasarlanabileceğini kanıtlamak için yola çıktı."
+      },
+      {
+        "k": "sense",
+        "l": "Uzun bir yolculuğa koyulmak",
+        "en": "The hikers set out across the valley with enough water for three days.",
+        "tr": "Yürüyüşçüler üç günlük suyla vadi boyunca yola koyuldu."
+      },
+      {
+        "k": "sense",
+        "l": "Kuralları veya planı düzenli şekilde ortaya koymak",
+        "en": "The handbook clearly sets out what employees can expect during probation.",
+        "tr": "El kitabı çalışanların deneme süresinde neler bekleyebileceğini açıkça ortaya koyuyor."
+      },
+      {
+        "k": "dial",
+        "l": "Kitap imza gününde",
+        "en": "A: Did you originally set out to write a trilogy? / B: Not at all — the story just refused to end in one book.",
+        "tr": "A: Başlangıçta bir üçleme yazmak amacıyla mı yola çıktın? / B: Hiç değil — hikâye tek kitapta bitmeyi reddetti."
+      },
+      {
+        "k": "q",
+        "en": "Have you accomplished everything you set out to do this year?",
+        "tr": "Bu yıl yapmak için yola çıktığın her şeyi başarabildin mi?"
+      },
+      {
+        "k": "warn",
+        "l": "Amaç belirtirken ardından 'to + yalın fiil' gelir",
+        "bad": "He set out building a small bakery.",
+        "good": "He set out to build a small bakery.",
+        "en": "They never set out to become internet famous; they just filmed their recipes.",
+        "tr": "İnternette meşhur olmak amacıyla yola çıkmadılar; sadece tariflerini çektiler.",
+        "n": "'set out + to + fiil' niyet ve hedef vurgular; yola çıkmak anlamında 'set off'tan daha uzun/amaçlı bir yolculuk hissi taşır."
+      }
+    ]
+  },
+  "PV-068": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Para veya kaynak ayırmak",
+        "en": "Every payday, I automatically set aside ten percent for emergency expenses.",
+        "tr": "Her maaş gününde acil durum masrafları için otomatik olarak yüzde on ayırıyorum."
+      },
+      {
+        "k": "sense",
+        "l": "Kişisel farklılıkları veya gururu bir kenara bırakmak",
+        "en": "The two rivals set aside their differences to save the community theater.",
+        "tr": "İki rakip mahalle tiyatrosunu kurtarmak için aralarındaki anlaşmazlıkları bir kenara bıraktı."
+      },
+      {
+        "k": "dial",
+        "l": "Proje planlamasında",
+        "en": "A: Did you set aside enough budget for user testing? / B: Yes, I kept three thousand dollars untouched just for that.",
+        "tr": "A: Kullanıcı testleri için yeterli bütçe ayırdın mı? / B: Evet, sırf bunun için üç bin doları hiç dokunmadan kenarda tuttum."
+      },
+      {
+        "k": "q",
+        "en": "Can you set aside an hour on Thursday afternoon to review the contract?",
+        "tr": "Sözleşmeyi incelemek için perşembe öğleden sonra bir saat ayırabilir misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Zamir araya girer ('set it aside')",
+        "bad": "set aside it",
+        "good": "set it aside",
+        "en": "If that leftover soup is still warm, set it aside to cool before refrigerating.",
+        "tr": "Kalan çorba hâlâ sıcaksa dolaba koymadan önce soğuması için kenara ayır.",
+        "n": "Hem somut olarak para/zaman ayırmak hem de soyut olarak öfkeyi/önyargıyı bir kenara bırakmak için kullanılır."
+      }
+    ]
+  },
+  "PV-069": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "İlerlemeyi geciktirmek / geriye atmak",
+        "en": "Heavy rains set the bridge construction back by nearly six weeks.",
+        "tr": "Şiddetli yağmurlar köprü inşaatını neredeyse altı hafta geciktirdi."
+      },
+      {
+        "k": "sense",
+        "l": "Birine yüklü bir miktara mal olmak",
+        "en": "Replacing the cracked laptop screen set me back almost four hundred euros.",
+        "tr": "Çatlak dizüstü bilgisayar ekranını değiştirmek bana neredeyse dört yüz euroya patladı."
+      },
+      {
+        "k": "dial",
+        "l": "Yeni bisikleti görünce",
+        "en": "A: That carbon frame looks sleek — how much did it set you back? / B: Too much to admit out loud, honestly.",
+        "tr": "A: O karbon kadro çok şık duruyor — sana kaça patladı? / B: Dürüst olmak gerekirse sesli itiraf edemeyeceğim kadar çok."
+      },
+      {
+        "k": "q",
+        "en": "How far did that ankle injury set your marathon training back?",
+        "tr": "O ayak bileği sakatlığı maraton antrenmanlarını ne kadar geriye attı?"
+      },
+      {
+        "k": "warn",
+        "l": "Maliyet anlamında kişi her zaman araya girer ('set me back')",
+        "bad": "It set back me a fortune.",
+        "good": "It set me back a fortune.",
+        "en": "The supply shortage set us back two months, but we still hit the launch date.",
+        "tr": "Tedarik sıkıntısı bizi iki ay geriye attı ama yine de lansman tarihine yetiştik.",
+        "n": "'set someone back + [tutar]' günlük konuşmada 'bana şuna patladı' demenin en doğal yoludur; isim hali 'a setback' (aksilik) bitişiktir."
+      }
+    ]
+  },
+  "PV-070": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Hava durumu veya mevsimin bastırması",
+        "en": "Once November arrives, the damp coastal chill really starts to set in.",
+        "tr": "Kasım gelince o nemli sahil soğuğu iyice bastırmaya başlar."
+      },
+      {
+        "k": "sense",
+        "l": "Panik, yorgunluk veya gerçeğin yavaşça çökmesi",
+        "en": "After the initial shock faded, real exhaustion began to set in.",
+        "tr": "İlk şok geçtikten sonra gerçek yorgunluk çökmeye başladı."
+      },
+      {
+        "k": "sense",
+        "l": "Çürüme, enfeksiyon veya olumsuz durumun yerleşmesi",
+        "en": "Clean the scrape properly so an infection doesn't set in.",
+        "tr": "Enfeksiyon kapmaması için sıyrığı düzgünce temizle."
+      },
+      {
+        "k": "dial",
+        "l": "Dağ yürüyüşünde",
+        "en": "A: Should we turn back before darkness sets in? / B: Definitely — I didn't pack a headlamp.",
+        "tr": "A: Karanlık bastırmadan geri dönelim mi? / B: Kesinlikle — kafa lambası almadım."
+      },
+      {
+        "k": "q",
+        "en": "When did the reality of moving to another country finally set in for you?",
+        "tr": "Başka bir ülkeye taşınma gerçeği senin için ne zaman tam olarak dank etti?"
+      },
+      {
+        "k": "warn",
+        "l": "Genellikle olumsuz veya kalıcı durumlar için kullanılır ve nesne almaz",
+        "bad": "The winter set in the city.",
+        "good": "Winter set in early across the city.",
+        "en": "Boredom quickly set in once the power went out and the Wi-Fi died.",
+        "tr": "Elektrik kesilip internet gidince can sıkıntısı hızla çöktü.",
+        "n": "'set in' geçişsizdir (nesne almaz) ve neredeyse her zaman uzun sürecek karanlık, soğuk, panik veya alışkanlıkların başlamasını anlatır."
+      }
+    ]
+  },
+  "PV-071": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Taşıdığı şeyi yere veya masaya bırakmak",
+        "en": "She set her teacup down carefully before opening the envelope.",
+        "tr": "Zarfı açmadan önce çay fincanını dikkatlice masaya bıraktı."
+      },
+      {
+        "k": "sense",
+        "l": "Kuralları veya ilkeleri yazılı olarak belirlemek",
+        "en": "The safety standards were set down in the treaty more than thirty years ago.",
+        "tr": "Güvenlik standartları otuz yılı aşkın bir süre önce antlaşmada yazılı olarak belirlendi."
+      },
+      {
+        "k": "dial",
+        "l": "Taşınma gününde",
+        "en": "A: Where should I set down this box of vinyl records? / B: Right by the bookshelf, just don't stack anything on top.",
+        "tr": "A: Bu plak kutusunu nereye bırakayım? / B: Hemen kitaplığın yanına, sadece üstüne bir şey yığma."
+      },
+      {
+        "k": "q",
+        "en": "Did the committee set down any clear guidelines for remote overtime?",
+        "tr": "Komite uzaktan fazla mesai için net kurallar koydu mu?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — zamir araya girer ('set it down')",
+        "bad": "set down it gently",
+        "good": "set it down gently",
+        "en": "That ceramic bowl is fragile, so please set it down gently.",
+        "tr": "O seramik kâse kırılgan, lütfen nazikçe yere bırak.",
+        "n": "'put down' ile eş anlamlıdır ama 'set down' biraz daha özenli bırakma veya resmi kural belirleme tonu taşır."
+      }
+    ]
+  },
+  "PV-072": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Birini veya bir ürünü diğerlerinden farklı ve üstün kılmak",
+        "en": "Its hand-stitched leather sole sets this brand apart from mass-produced shoes.",
+        "tr": "El dikişli deri tabanı bu markayı seri üretim ayakkabılardan ayırıyor."
+      },
+      {
+        "k": "ex",
+        "en": "Her curiosity and empathy immediately set her apart from the other candidates.",
+        "tr": "Merakı ve empatisi onu diğer adaylardan hemen ayırdı."
+      },
+      {
+        "k": "dial",
+        "l": "Kafe önerirken",
+        "en": "A: What sets that little roastery apart from the big chains? / B: They roast in small batches every single morning.",
+        "tr": "A: O küçük kahvecinin büyük zincirlerden farkı ne? / B: Her sabah küçük partiler halinde taze kavuruyorlar."
+      },
+      {
+        "k": "q",
+        "en": "In such a crowded market, what truly sets your app apart?",
+        "tr": "Böylesine kalabalık bir pazarda uygulamanı gerçekten öne çıkaran ne?"
+      },
+      {
+        "k": "warn",
+        "l": "Karşılaştırma yaparken 'from' edatı ile devam eder",
+        "bad": "What sets him apart than everyone else?",
+        "good": "What sets him apart from everyone else?",
+        "en": "Attention to tiny details is what sets great craftspeople apart from average ones.",
+        "tr": "Küçük ayrıntılara gösterilen özen, büyük ustaları sıradan olanlardan ayırır.",
+        "n": "Neredeyse her zaman 'set [someone/something] apart from [others]' kalıbıyla kullanılır ve nesne genellikle araya girer."
+      }
+    ]
+  },
+  "PV-073": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Suçu birinin üstüne yıkmak / tuzak kurmak",
+        "en": "He swore the forged documents were planted in his drawer to set him up.",
+        "tr": "Sahte belgelerin kendisine tuzak kurmak için çekmecesine yerleştirildiğine yemin etti."
+      },
+      {
+        "k": "sense",
+        "l": "İki kişiyi randevu için tanıştırmak ('set someone up with')",
+        "en": "My sister tried to set me up with her coworker from the architecture firm.",
+        "tr": "Ablam beni mimarlık ofisindeki iş arkadaşıyla tanıştırmaya çalıştı."
+      },
+      {
+        "k": "dial",
+        "l": "Arkadaş sohbetinde",
+        "en": "A: Didn't Maya set you up with that jazz pianist last fall? / B: Yeah, and we've been inseparable ever since.",
+        "tr": "A: Geçen sonbahar Maya seni o caz piyanistiyle tanıştırmamış mıydı? / B: Evet, o günden beri hiç ayrılmadık."
+      },
+      {
+        "k": "q",
+        "en": "Why would anyone go to such lengths to set you up like that?",
+        "tr": "Birisi sana böyle bir tuzak kurmak için neden bu kadar uğraşsın ki?"
+      },
+      {
+        "k": "warn",
+        "l": "Kişi zamiri mutlaka araya girer ('set him up')",
+        "bad": "They set up him for a crime.",
+        "good": "They set him up for a crime.",
+        "en": "Stop trying to set me up with your gym buddies — I'm happy being single.",
+        "tr": "Beni spor salonu arkadaşlarınla tanıştırmaya çalışmayı bırak — bekâr halimden memnunum.",
+        "n": "Bağlam anlamı tamamen belirler: 'set someone up with someone' çöpçatanlık, tek başına 'set someone up' çoğu zaman komplo/tuzak demektir."
+      }
+    ]
+  },
+  "PV-074": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Zorlu bir işe kolları sıvayıp başlamak",
+        "en": "With the leak fixed, we immediately set about drying the soaked carpets.",
+        "tr": "Sızıntı tamir edilince hemen sırılsıklam halıları kurutmaya koyulduk."
+      },
+      {
+        "k": "ex",
+        "en": "She set about redesigning the entire onboarding flow from scratch.",
+        "tr": "Tüm başlangıç akışını sıfırdan yeniden tasarlamaya koyuldu."
+      },
+      {
+        "k": "dial",
+        "l": "Eski evi yenilerken",
+        "en": "A: How did you even set about restoring a century-old ceiling? / B: We started by photographing every single crack.",
+        "tr": "A: Yüzyıllık bir tavanı restore etmeye nereden başladınız ki? / B: Her bir çatlağı tek tek fotoğraflayarak başladık."
+      },
+      {
+        "k": "q",
+        "en": "How should a small team set about building trust with enterprise clients?",
+        "tr": "Küçük bir ekip kurumsal müşterilerle güven inşa etmeye nasıl koyulmalı?"
+      },
+      {
+        "k": "warn",
+        "l": "'set about' ardından fiil gelirse her zaman '-ing' alır",
+        "bad": "They set about to paint the fence.",
+        "good": "They set about painting the fence.",
+        "en": "Early the next morning, the crew set about rebuilding the damaged stage.",
+        "tr": "Ertesi sabah erkenden ekip hasarlı sahneyi yeniden inşa etmeye koyuldu.",
+        "n": "'about' edat olduğu için ardından 'to + fiil' değil isim veya '-ing' gelir ('set out to do' ile karıştırma)."
+      }
+    ]
+  },
+  "PV-075": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Hikâye veya bahane uydurmak",
+        "en": "My uncle loves making up wild legends to entertain the kids around the campfire.",
+        "tr": "Amcam kamp ateşi etrafındaki çocukları eğlendirmek için çılgın efsaneler uydurmaya bayılır."
+      },
+      {
+        "k": "sense",
+        "l": "Kavga sonrası barışmak",
+        "en": "They argue like siblings every week, yet they always make up before dinner.",
+        "tr": "Her hafta kardeş gibi kavga ederler ama akşam yemeğinden önce mutlaka barışırlar."
+      },
+      {
+        "k": "sense",
+        "l": "Bir bütünü oluşturmak / yüzde kaçını teşkil etmek",
+        "en": "Renewable sources now make up nearly half of the region's electricity supply.",
+        "tr": "Yenilenebilir kaynaklar artık bölgenin elektrik arzının neredeyse yarısını oluşturuyor."
+      },
+      {
+        "k": "dial",
+        "l": "Ders kaçırdıktan sonra",
+        "en": "A: Can I make up the missed lab session next Wednesday? / B: Sure, just sign up on the afternoon sheet.",
+        "tr": "A: Kaçırdığım laboratuvar dersini gelecek çarşamba telafi edebilir miyim? / B: Elbette, sadece öğleden sonraki listeye adını yaz."
+      },
+      {
+        "k": "q",
+        "en": "Did you seriously make that story up on the spot?",
+        "tr": "O hikâyeyi ciddi ciddi oracıkta mı uydurdun?"
+      },
+      {
+        "k": "warn",
+        "l": "Uydurmak anlamında ayrılabilir; barışmak anlamında geçişsizdir",
+        "bad": "She made up it completely.",
+        "good": "She made it up completely.",
+        "en": "I swear I'm not making this up — a peacock actually walked into the bakery.",
+        "tr": "Yemin ederim bunu uydurmuyorum — fırına gerçekten bir tavus kuşu girdi.",
+        "n": "İsim olarak 'makeup' (makyaj) bitişik yazılır; fiil olarak 'make up' her zaman ayrıdır ve bağlama göre dört ana anlam taşır."
+      }
+    ]
+  },
+  "PV-076": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Kötü bir durumu veya eksikliği telafi etmek",
+        "en": "The breathtaking mountain view completely made up for the bumpy bus ride.",
+        "tr": "Nefes kesici dağ manzarası o sarsıntılı otobüs yolculuğunu tamamen telafi etti."
+      },
+      {
+        "k": "sense",
+        "l": "Kaybedilen zamanı kapatmak ('make up for lost time')",
+        "en": "After two quiet years, the band toured nonstop to make up for lost time.",
+        "tr": "İki sessiz yılın ardından grup kaybedilen zamanı telafi etmek için durmaksızın turneye çıktı."
+      },
+      {
+        "k": "dial",
+        "l": "Geç kalan arkadaşla",
+        "en": "A: I feel terrible about ruining Friday's plans. / B: Cook me your famous pasta this Sunday and you'll make up for it.",
+        "tr": "A: Cuma planlarını mahvettiğim için kendimi berbat hissediyorum. / B: Bu pazar bana meşhur makarnandan yap, ödeşelim."
+      },
+      {
+        "k": "q",
+        "en": "How could a quick apology ever make up for breaking my trust?",
+        "tr": "Hızlı bir özür güvenimi kırmanı nasıl telafi edebilir ki?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz üçlü yapı — nesne her zaman 'for'dan sonra gelir",
+        "bad": "I'll make it up for.",
+        "good": "I'll make up for it.",
+        "en": "Nothing can make up for the lack of sleep during exam week.",
+        "tr": "Sınav haftasındaki uykusuzluğu hiçbir şey telafi edemez.",
+        "n": "Kişiye gönül alma anlamında 'make it up to someone' (sana telafi edeceğim), bir açığı/hatayı kapatma anlamında 'make up for something' kullanılır."
+      }
+    ]
+  },
+  "PV-077": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Güçlükle görmek, duymak veya okumak",
+        "en": "The handwriting on the old postcard was so faded I couldn't make out the signature.",
+        "tr": "Eski kartpostaldaki el yazısı o kadar solmuştu ki imzayı seçemedim."
+      },
+      {
+        "k": "sense",
+        "l": "Çek veya fatura düzenlemek",
+        "en": "Who should I make the check out to — your company or your personal name?",
+        "tr": "Çeki kimin adına düzenleyeyim — şirketinin mi yoksa kendi adının mı?"
+      },
+      {
+        "k": "sense",
+        "l": "Öpüşmek (günlük konuşma)",
+        "en": "The couple in the back row of the cinema spent the whole movie making out.",
+        "tr": "Sinemanın arka sırasındaki çift tüm filmi öpüşerek geçirdi."
+      },
+      {
+        "k": "dial",
+        "l": "Sisli sahilde",
+        "en": "A: Can you make out the lighthouse through this fog? / B: Barely — just a tiny flicker on the left.",
+        "tr": "A: Bu sisin içinde deniz fenerini seçebiliyor musun? / B: Zar zor — sadece solda minik bir parıltı var."
+      },
+      {
+        "k": "q",
+        "en": "Could you make out what the announcer just said over the noisy speakers?",
+        "tr": "Anonsçunun o cızırtılı hoparlörden az önce ne dediğini anlayabildin mi?"
+      },
+      {
+        "k": "warn",
+        "l": "Seçmek anlamında genellikle 'can/could/barely' ile kullanılır",
+        "bad": "I couldn't make out it in the rain.",
+        "good": "I couldn't make it out in the rain.",
+        "en": "The street sign was covered in ivy, so we couldn't make it out from the car.",
+        "tr": "Sokak tabelası sarmaşıkla kaplıydı, bu yüzden arabadan seçemedik.",
+        "n": "Duyusal olarak zar zor seçmek anlamında ayrılabilir ('make it out'); öpüşmek anlamında ise nesnesiz kullanılır."
+      }
+    ]
+  },
+  "PV-078": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir olay veya kişi hakkında kanaat / anlam çıkarmak",
+        "en": "Honestly, I didn't know what to make of his sudden resignation.",
+        "tr": "Dürüst olmak gerekirse ani istifasına ne anlam vereceğimi bilemedim."
+      },
+      {
+        "k": "ex",
+        "en": "Critics aren't sure what to make of the director's shift from comedy to horror.",
+        "tr": "Eleştirmenler yönetmenin komediden korkuya geçişini nasıl yorumlayacaklarından emin değil."
+      },
+      {
+        "k": "dial",
+        "l": "Toplantı çıkışı",
+        "en": "A: What did you make of the client's silence at the end? / B: I think they loved the idea, they just wanted to discuss the price privately.",
+        "tr": "A: Müşterinin sondaki sessizliğinden ne anlam çıkardın? / B: Bence fikre bayıldılar, sadece fiyatı kendi aralarında konuşmak istediler."
+      },
+      {
+        "k": "q",
+        "en": "What do you make of the rumors about the neighborhood bookstore closing?",
+        "tr": "Mahalle kitapçısının kapanacağına dair söylentiler hakkında ne düşünüyorsun?"
+      },
+      {
+        "k": "warn",
+        "l": "Neredeyse her zaman 'what' veya 'nothing/much' ile kurulur",
+        "bad": "I make of this movie that it is strange.",
+        "good": "I don't know what to make of this movie.",
+        "en": "She spoke so cryptically that nobody could make much of her warning.",
+        "tr": "O kadar şifreli konuştu ki uyarısından kimse pek bir anlam çıkaramadı.",
+        "n": "Düz olumlu cümlede tek başına kullanılmaz; 'What do you make of...?' (Bundan ne anlıyorsun?) kalıbı doğal İngilizcede çok değerlidir."
+      }
+    ]
+  },
+  "PV-079": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Tereddüdü bırakıp kesin karar vermek",
+        "en": "Take your time looking at both apartments before you make up your mind.",
+        "tr": "Kararını vermeden önce iki daireye de acele etmeden bak."
+      },
+      {
+        "k": "ex",
+        "en": "Once she makes up her mind about something, nothing can talk her out of it.",
+        "tr": "Bir konuda kararını verdi mi hiçbir şey onu vazgeçiremez."
+      },
+      {
+        "k": "dial",
+        "l": "Dondurmacıda",
+        "en": "A: Have you made up your mind yet? / B: Almost — I'm torn between pistachio and dark cherry.",
+        "tr": "A: Henüz kararını verdin mi? / B: Neredeyse — Antep fıstığı ile vişne arasında kaldım."
+      },
+      {
+        "k": "q",
+        "en": "How long did it take him to make up his mind about moving abroad?",
+        "tr": "Yurt dışına taşınma konusunda kararını vermesi ne kadar sürdü?"
+      },
+      {
+        "k": "warn",
+        "l": "Özneyle uyumlu iyelik zamiri şarttır ('my/your/her/their mind')",
+        "bad": "I can't make up the mind.",
+        "good": "I can't make up my mind.",
+        "en": "The weather can't seem to make up its mind between sunshine and hail today.",
+        "tr": "Hava bugün güneşle dolu arasında bir türlü karar veremiyor gibi.",
+        "n": "'the mind' denmez; özneye göre 'my/your/his/her/its/our/their mind' kullanılır ve çoğul öznede 'minds' olur."
+      }
+    ]
+  },
+  "PV-080": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Çalıp hızla kaçmak",
+        "en": "A bold seagull swooped down and made off with my entire sandwich.",
+        "tr": "Cüretkâr bir martı pike yapıp tüm sandviçimi kapıp kaçtı."
+      },
+      {
+        "k": "ex",
+        "en": "The fraudster made off with millions in investor funds before anyone checked the books.",
+        "tr": "Kimse defterleri kontrol etmeden dolandırıcı milyonlarca yatırımcı parasıyla sıvıştı."
+      },
+      {
+        "k": "dial",
+        "l": "Polis ifadesinde",
+        "en": "A: Did the burglar make off with anything besides the laptops? / B: Yes, he grabbed the petty cash box from the front desk too.",
+        "tr": "A: Hırsız dizüstü bilgisayarlar dışında başka bir şey alıp kaçtı mı? / B: Evet, resepsiyondaki küçük kasa kutusunu da kapmış."
+      },
+      {
+        "k": "q",
+        "en": "How did the suspect manage to make off with a painting in broad daylight?",
+        "tr": "Şüpheli güpegündüz bir tabloyu çalıp kaçmayı nasıl başardı?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz üçlü yapı — çalınan şey 'with'ten sonra gelir",
+        "bad": "They made the jewelry off with.",
+        "good": "They made off with the jewelry.",
+        "en": "My brother made off with the last slice of cheesecake while I was answering the door.",
+        "tr": "Ben kapıya bakarken kardeşim son dilim cheesecake'i kapıp kaçmış.",
+        "n": "Haber dilinde ciddi hırsızlıklar için, günlük konuşmada ise yiyecek veya eşya kapıp kaçan şakacı durumlar için kullanılır."
+      }
+    ]
+  },
+  "PV-081": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir şeyi bambaşka bir şeye dönüştürmek",
+        "en": "The city made the abandoned railway line into an elevated public park.",
+        "tr": "Belediye terk edilmiş tren hattını yükseltilmiş bir halk parkına dönüştürdü."
+      },
+      {
+        "k": "ex",
+        "en": "She somehow made a tiny hallway closet into a bright reading nook.",
+        "tr": "Bir şekilde küçücük bir koridor dolabını aydınlık bir okuma köşesine çevirdi."
+      },
+      {
+        "k": "dial",
+        "l": "Eski fabrika gezisinde",
+        "en": "A: What are they making this brick warehouse into? / B: Half design studios, half an indoor food market.",
+        "tr": "A: Bu tuğla depoyu neye dönüştürüyorlar? / B: Yarısı tasarım stüdyosu, yarısı kapalı yemek pazarı olacak."
+      },
+      {
+        "k": "q",
+        "en": "Could you make these leftover roasted vegetables into a creamy soup?",
+        "tr": "Artan bu fırınlanmış sebzeleri kremalı bir çorbaya dönüştürebilir misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Dönüştürülen ilk nesne mutlaka 'make' ile 'into' arasına girer",
+        "bad": "They made into a museum the old bank.",
+        "good": "They made the old bank into a museum.",
+        "en": "Good editing can make rough footage into a compelling documentary.",
+        "tr": "İyi bir kurgu, ham görüntüleri sürükleyici bir belgesele dönüştürebilir.",
+        "n": "'make A into B' yapısı bilinçli ve yaratıcı bir dönüştürmeyi anlatır ('turn A into B' ile eş anlamlıdır)."
+      }
+    ]
+  },
+  "PV-082": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir mekânı veya görünümü baştan yenilemek",
+        "en": "The show's crew spent seventy-two hours making over the family's outdated kitchen.",
+        "tr": "Programın ekibi ailenin modası geçmiş mutfağını yenilemek için yetmiş iki saat harcadı."
+      },
+      {
+        "k": "sense",
+        "l": "Mülkü veya hisseleri yasal olarak devretmek",
+        "en": "Before retiring, the founder made the family vineyard over to his two daughters.",
+        "tr": "Emekli olmadan önce kurucu aile bağını yasal olarak iki kızına devretti."
+      },
+      {
+        "k": "dial",
+        "l": "Dekorasyon sohbetinde",
+        "en": "A: Did you really make over the entire balcony on a weekend budget? / B: Yep, just cedar tiles, string lights, and fresh paint.",
+        "tr": "A: Tüm balkonu gerçekten hafta sonu bütçesiyle mi baştan yarattın? / B: Evet, sadece sedir karolar, peri ışıkları ve taze boya."
+      },
+      {
+        "k": "q",
+        "en": "If you could make over one room in your home, which one would you pick first?",
+        "tr": "Evindeki tek bir odayı baştan yaratabilsen ilk hangisini seçerdin?"
+      },
+      {
+        "k": "warn",
+        "l": "Fiil 'make over' ayrı, isim 'makeover' bitişiktir",
+        "bad": "They want to makeover the lobby.",
+        "good": "They want to make over the lobby.",
+        "en": "With new upholstery and warm lamps, they made it over completely.",
+        "tr": "Yeni döşemeler ve sıcak lambalarla orayı tamamen baştan yarattılar.",
+        "n": "'give the room a makeover' isimdir ve bitişik yazılır; fiil olarak kullanıldığında 'make over' ayrıdır ve zamir araya girer."
+      }
+    ]
+  },
+  "PV-083": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Doğrudan bir yere yönelmek / yürümek",
+        "en": "After the final bell rang, the students immediately made for the exits.",
+        "tr": "Son zil çalar çalmaz öğrenciler hemen çıkışlara yöneldi."
+      },
+      {
+        "k": "sense",
+        "l": "Belirli bir sonuç veya atmosfer doğurmak",
+        "en": "Honest communication and shared humor make for a lasting partnership.",
+        "tr": "Dürüst iletişim ve ortak mizah anlayışı kalıcı bir ortaklık sağlar."
+      },
+      {
+        "k": "dial",
+        "l": "Konser bitiminde",
+        "en": "A: Should we make for the metro before the crowd floods the street? / B: Smart idea, let's slip out the side gate.",
+        "tr": "A: Kalabalık sokağı doldurmadan metroya doğru yönelim mi? / B: Akıllıca fikir, yan kapıdan sıyrılalım."
+      },
+      {
+        "k": "q",
+        "en": "Doesn't an unexpected snow day always make for the coziest kind of morning?",
+        "tr": "Beklenmedik bir kar tatili her zaman en huzurlu sabahı yaratmaz mı?"
+      },
+      {
+        "k": "warn",
+        "l": "İki anlamında da ayrılmazdır",
+        "bad": "We made the door for quickly.",
+        "good": "We made for the door quickly.",
+        "en": "Mixing weak coffee with a three-hour meeting makes for a very sluggish afternoon.",
+        "tr": "Zayıf kahveyle üç saatlik bir toplantıyı birleştirmek çok ağır bir öğleden sonraya yol açar.",
+        "n": "Hem fiziksel yönelme ('make for the shore') hem de sonuç üretme ('make for great reading') anlamında nesne her zaman 'for'dan sonra gelir."
+      }
+    ]
+  },
+  "PV-084": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "İdeal olan olmayınca eldekiyle idare etmek",
+        "en": "Our suitcase got delayed, so we had to make do with T-shirts bought at the airport.",
+        "tr": "Bavulumuz gecikince havaalanından aldığımız tişörtlerle idare etmek zorunda kaldık."
+      },
+      {
+        "k": "ex",
+        "en": "Until the new monitors arrive, I'll make do with my old tablet as a second screen.",
+        "tr": "Yeni monitörler gelene kadar eski tabletimi ikinci ekran yaparak idare edeceğim."
+      },
+      {
+        "k": "dial",
+        "l": "Mutfakta yemek yaparken",
+        "en": "A: Uh-oh, we're completely out of fresh basil. / B: No worries, we can make do with dried oregano tonight.",
+        "tr": "A: Eyvah, taze fesleğen tamamen bitmiş. / B: Sorun değil, bu akşam kuru kekikle idare edebiliriz."
+      },
+      {
+        "k": "q",
+        "en": "Can you make do with a smaller desk until we renovate the studio?",
+        "tr": "Stüdyoyu yenileyene kadar daha küçük bir masayla idare edebilir misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Sabit deyimsel kalıp — 'do' değişmez, sadece 'make' çekimlenir",
+        "bad": "We made did with whatever we found.",
+        "good": "We made do with whatever we found.",
+        "en": "Early filmmakers had to make do with natural daylight and cardboard sets.",
+        "tr": "İlk dönem sinemacılar doğal gün ışığı ve karton dekorlarla idare etmek zorundaydı.",
+        "n": "Geçmiş zamanda bile 'made do with' olur; 'do' asla çekimlenmez."
+      }
+    ]
+  },
+  "PV-085": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir şey olmadan hayatını sürdürmek / vazgeçebilmek",
+        "en": "When money was tight in college, we learned to do without eating out.",
+        "tr": "Üniversitede paramız sıkışıkken dışarıda yemek yemeden idare etmeyi öğrendik."
+      },
+      {
+        "k": "sense",
+        "l": "İstenmeyen bir şeye hiç ihtiyacım yok ('could do without')",
+        "en": "I'm already behind schedule, so I could really do without another surprise meeting.",
+        "tr": "Zaten programın gerisindeyim, bir sürpriz toplantıya daha hiç ihtiyacım yok."
+      },
+      {
+        "k": "dial",
+        "l": "Hafta sonu kaçamağında",
+        "en": "A: There's zero cell reception up at the cabin. / B: Honestly, I can happily do without notifications for two days.",
+        "tr": "A: Dağ evinde telefon hiç çekmiyor. / B: Açıkçası iki günlüğüne bildirimler olmadan keyifle idare edebilirim."
+      },
+      {
+        "k": "q",
+        "en": "What is one daily habit you genuinely couldn't do without?",
+        "tr": "Onsuz gerçekten yapamayacağın günlük alışkanlık nedir?"
+      },
+      {
+        "k": "warn",
+        "l": "Önceki bağlam belliyse nesnesiz de bitebilir",
+        "bad": "If there's no butter, we'll do without of it.",
+        "good": "If there's no butter, we'll just do without.",
+        "en": "You don't need fancy gear to start running — beginners can easily do without it.",
+        "tr": "Koşuya başlamak için süslü ekipmana gerek yok — yeni başlayanlar onsuz da rahatça yapabilir.",
+        "n": "'without' tek başına edattır, sonuna 'of' eklenmez; 'can't do without' vazgeçilmezliği, 'could do without' ise rahatsız edici bir şeyden kurtulma isteğini anlatır."
+      }
+    ]
+  },
+  "PV-086": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Hatalı bir işi sil baştan yapmak",
+        "en": "My file corrupted before I hit save, so I had to do the whole spreadsheet over.",
+        "tr": "Kaydete basmadan dosyam bozuldu, bu yüzden tüm tabloyu baştan yapmak zorunda kaldım."
+      },
+      {
+        "k": "sense",
+        "l": "Bir odayı yeniden dekore etmek",
+        "en": "They did the guest bedroom over in warm sage green and pale oak.",
+        "tr": "Misafir yatak odasını sıcak adaçayı yeşili ve açık meşe tonlarında yeniden dekore ettiler."
+      },
+      {
+        "k": "dial",
+        "l": "Kayıt stüdyosunda",
+        "en": "A: Should we keep that vocal take or do it over? / B: Let's do it over — you sounded way more relaxed in rehearsal.",
+        "tr": "A: O vokal kaydını tutalım mı yoksa baştan mı alalım? / B: Baştan alalım — provada çok daha rahat çıkıyordu sesin."
+      },
+      {
+        "k": "q",
+        "en": "If you could do one decision in your twenties over, would you change anything?",
+        "tr": "Yirmili yaşlarındaki tek bir kararını baştan yaşayabilsen bir şeyi değiştirir miydin?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — zamir araya girer ('do it over')",
+        "bad": "Let's do over it from the start.",
+        "good": "Let's do it over from the start.",
+        "en": "The frosting melted on the warm cake, so she had to do it over.",
+        "tr": "Krema sıcak kekin üstünde eriyince baştan yapmak zorunda kaldı.",
+        "n": "Özellikle Amerikan İngilizcesinde çok yaygındır; isim hali 'a do-over' (bir kez daha deneme şansı) şeklindedir."
+      }
+    ]
+  },
+  "PV-087": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Eski bir kuralı, uygulamayı veya sistemi tamamen kaldırmak",
+        "en": "Several European cities have done away with paper metro tickets in favor of contactless cards.",
+        "tr": "Birçok Avrupa şehri temassız kartlar lehine kâğıt metro biletlerini tamamen kaldırdı."
+      },
+      {
+        "k": "ex",
+        "en": "The university decided to do away with late-night paper drop boxes.",
+        "tr": "Üniversite gece geç saatte kâğıt teslim kutularını yürürlükten kaldırmaya karar verdi."
+      },
+      {
+        "k": "dial",
+        "l": "İş yeri sohbetinde",
+        "en": "A: Did management really do away with Friday status reports? / B: Yes, everyone cheered when the memo went out.",
+        "tr": "A: Yönetim cuma durum raporlarını gerçekten kaldırdı mı? / B: Evet, duyuru çıkınca herkes sevinç çığlığı attı."
+      },
+      {
+        "k": "q",
+        "en": "Which outdated office tradition do you think companies should do away with next?",
+        "tr": "Şirketlerin sıradaki olarak hangi modası geçmiş ofis geleneğini kaldırması gerektiğini düşünüyorsun?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz üçlü yapı — kaldırılan şey 'with'ten sonra gelir",
+        "bad": "They did the old fee away with.",
+        "good": "They did away with the old fee.",
+        "en": "Modern streaming platforms have practically done away with waiting a week between episodes.",
+        "tr": "Modern yayın platformları bölümler arasında bir hafta beklemeyi neredeyse tamamen ortadan kaldırdı.",
+        "n": "Resmi 'abolish' fiilinin doğal ve akıcı günlük karşılığıdır."
+      }
+    ]
+  },
+  "PV-088": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Fermuar, düğme veya ayakkabı bağcığını bağlamak",
+        "en": "Wait a second — your shoelaces are untied, stop and do them up before you trip.",
+        "tr": "Bir saniye bekle — ayakkabı bağcıkların çözülmüş, takılıp düşmeden durup bağla."
+      },
+      {
+        "k": "sense",
+        "l": "Eski bir evi veya binayı tamir edip yenilemek",
+        "en": "They bought a rundown farmhouse in Portugal and spent two summers doing it up.",
+        "tr": "Portekiz'de bakımsız bir çiftlik evi aldılar ve iki yaz boyunca orayı yenilediler."
+      },
+      {
+        "k": "dial",
+        "l": "Evden çıkarken",
+        "en": "A: Can you help me do up the clasp on this bracelet? / B: Hold still for two seconds — there, all set.",
+        "tr": "A: Bu bilekliğin klipsini takmama yardım eder misin? / B: İki saniye kıpırdama — işte tamam."
+      },
+      {
+        "k": "q",
+        "en": "Did you remember to do up the top button before stepping onto the stage?",
+        "tr": "Sahneye çıkmadan önce üst düğmeni iliklemeyi hatırladın mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — zıddı 'undo'dur",
+        "bad": "Do up it carefully.",
+        "good": "Do it up carefully.",
+        "en": "My collar won't stay flat unless I do it up all the way.",
+        "tr": "Yakayı sonuna kadar iliklemezsem düz durmuyor.",
+        "n": "'do up' hem bağlamak/iliklemek hem de eski bir mülkü yenilemek (özellikle Britanya İngilizcesinde) anlamında zamiri araya alır."
+      }
+    ]
+  },
+  "PV-089": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Alakalı olmak ('have something/nothing to do with')",
+        "en": "The delay had everything to do with the missing customs stamp.",
+        "tr": "Gecikmenin tamamı eksik gümrük damgasıyla ilgiliydi."
+      },
+      {
+        "k": "sense",
+        "l": "Bir şeyi ne yapacağını veya nereye koyacağını sormak",
+        "en": "What did you do with the spare keys I left on the kitchen counter?",
+        "tr": "Mutfak tezgâhında bıraktığım yedek anahtarları ne yaptın?"
+      },
+      {
+        "k": "dial",
+        "l": "Evde arama yaparken",
+        "en": "A: What should we do with all these empty glass jars? / B: Wash them out — we can store dry beans and spices in them.",
+        "tr": "A: Bütün bu boş cam kavanozları ne yapalım? / B: Yıkayalım — içine kuru bakliyat ve baharat koyabiliriz."
+      },
+      {
+        "k": "q",
+        "en": "Does his sudden move to Berlin have anything to do with that design offer?",
+        "tr": "Berlin'e ani taşınmasının o tasarım teklifiyle bir ilgisi var mı?"
+      },
+      {
+        "k": "warn",
+        "l": "'have nothing to do with' ilişkisi olmamak demektir",
+        "bad": "It has nothing to do about me.",
+        "good": "It has nothing to do with me.",
+        "en": "Please leave me out of it — I want nothing to do with office gossip.",
+        "tr": "Lütfen beni bunun dışında bırak — ofis dedikodularıyla hiçbir işim olsun istemiyorum.",
+        "n": "'about' değil her zaman 'with' kullanılır; 'What did you do with...?' ise 'Onu nereye koydun / ne yaptın?' sorusunun en doğal biçimidir."
+      }
+    ]
+  },
+  "PV-090": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir şeye fena halde ihtiyaç duymak / çok iyi gitmek",
+        "en": "After six hours on the road, we could all do with a hot shower and a nap.",
+        "tr": "Yolda altı saatin ardından hepimize sıcak bir duş ve kısa bir uyku çok iyi giderdi."
+      },
+      {
+        "k": "sense",
+        "l": "Bir nesnenin bakıma veya yenilenmeye ihtiyacı olması",
+        "en": "The front porch is still sturdy, though it could do with a fresh coat of paint.",
+        "tr": "Ön veranda hâlâ sağlam ama taze bir kat boya hiç fena olmazdı."
+      },
+      {
+        "k": "dial",
+        "l": "Öğleden sonra ofiste",
+        "en": "A: You look completely drained today. / B: Yeah, I could really do with an iced espresso right about now.",
+        "tr": "A: Bugün tamamen tükenmiş görünüyorsun. / B: Evet, şu an buzlu bir espressoya fena halde ihtiyacım var."
+      },
+      {
+        "k": "q",
+        "en": "Couldn't this whole apartment do with a good spring cleaning this weekend?",
+        "tr": "Bu hafta sonu tüm daireye sağlam bir bahar temizliği çok iyi gitmez miydi?"
+      },
+      {
+        "k": "warn",
+        "l": "Her zaman 'could' ile kullanılır — geçmiş zaman değildir",
+        "bad": "I can do with a break right now.",
+        "good": "I could do with a break right now.",
+        "en": "Our budget is tight, so the team could definitely do with an extra volunteer.",
+        "tr": "Bütçemiz kısıtlı, bu yüzden ekibe fazladan bir gönüllü kesinlikle çok iyi gelirdi.",
+        "n": "Buradaki 'could' geçmiş zaman değil, şimdiki zamanda kibar ve doğal bir ihtiyaç/istek vurgusudur ('really/definitely' sıkça araya girer)."
+      }
+    ]
+  }
+}

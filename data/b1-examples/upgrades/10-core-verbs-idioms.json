@@ -1,0 +1,174 @@
+{
+  "B1-0030": {
+    "ex": "The store manager wrongly accused the delivery driver of breaking the glass door.",
+    "ext": "Mağaza müdürü kargo sürücüsünü cam kapıyı kırmakla haksız yere suçladı.",
+    "exs": [
+      { "k": "q", "en": "Why did the referee accuse the visiting coach of wasting time near the end?", "tr": "Hakem deplasman antrenörünü sona doğru vakit geçirmekle neden suçladı?" },
+      { "k": "sense", "l": "resmî / hukuki suçlama (be accused of)", "en": "Nobody should be accused of cheating without clear, verified evidence.", "tr": "Net ve doğrulanmış kanıt olmadan kimse kopya çekmekle suçlanmamalıdır." },
+      { "k": "warn", "l": "accuse sb OF + V-ing (asla 'accuse FOR' değil!) vs blame sb FOR", "en": "They accused him of copying the report, while they blamed the software for the crash.", "tr": "Onu raporu kopyalamakla suçladılar, çökme için ise yazılımı sorumlu tuttular.", "n": "EDAT KURALI: 'accuse' her zaman 'OF + isim/V-ing' alır ('accuse sb of lying', asla 'accuse for' değil!). 'FOR' alan fiil 'blame'dir ('blame sb for the delay')." }
+    ]
+  },
+  "B1-0045": {
+    "ex": "Museum admission is free for everyone under eighteen on national holidays.",
+    "ext": "Millî bayramlarda on sekiz yaş altındaki herkes için müzeye giriş ücretsizdir.",
+    "exs": [
+      { "k": "q", "en": "How competitive is admission to the computer engineering department this year?", "tr": "Bu yıl bilgisayar mühendisliği bölümüne kabul edilmek ne kadar rekabetçi?" },
+      { "k": "sense", "l": "üniversiteye / hastaneye kabul", "en": "She received her official letter of admission from Delft University in March!", "tr": "Mart ayında Delft Üniversitesi'nden resmî kabul mektubunu aldı!" },
+      { "k": "sense", "l": "itiraf / kabullenme (an admission of guilt/failure)", "en": "Asking for help during a difficult lab is a sign of wisdom, not an admission of failure.", "tr": "Zor bir laboratuvarda yardım istemek başarısızlık itirafı değil, akıllılık göstergesidir." },
+      { "k": "sense", "l": "kendi itirafıyla (by one's own admission)", "en": "By his own admission, he hadn't practiced listening nearly enough before the mock exam.", "tr": "Kendi itirafına göre deneme sınavından önce dinleme pratiğini yeterince yapmamıştı." }
+    ]
+  },
+  "B1-0129": {
+    "ex": "Step aside for a second so the paramedics can push the stretcher through.",
+    "ext": "Sağlık görevlileri sedyeyi geçirebilsin diye bir saniye kenara çekil.",
+    "exs": [
+      { "k": "q", "en": "How much money do you try to set aside from your monthly paycheck?", "tr": "Aylık maaşından ne kadar parayı kenara ayırmaya çalışıyorsun?" },
+      { "k": "sense", "l": "bir kenara ayırmak (set/put aside — para, zaman)", "en": "Set aside twenty quiet minutes every morning just to review yesterday's flashcards.", "tr": "Sadece dünkü kelime kartlarını tekrar etmek için her sabah yirmi sakin dakika ayır." },
+      { "k": "sense", "l": "hariç / bir yana (aside from = apart from)", "en": "Aside from a brief afternoon shower, the weather stayed bright all weekend.", "tr": "Kısa bir öğleden sonra sağanağı dışında hava tüm hafta sonu parlak kaldı." },
+      { "k": "sense", "l": "şaka bir yana (joking aside)", "en": "Joking aside, we really do need to finish testing the brakes before Friday.", "tr": "Şaka bir yana, cumadan önce frenleri test etmeyi gerçekten bitirmemiz gerekiyor." }
+    ]
+  },
+  "B1-0173": {
+    "ex": "The mountain cabin was so misty that we could barely see the path ahead.",
+    "ext": "Dağ kulübesi o kadar sisliydi ki önümüzdeki patikayı zar zor görebiliyorduk.",
+    "exs": [
+      { "k": "q", "en": "How did you manage to catch the train when you barely had three minutes left?", "tr": "Neredeyse sadece üç dakikan kalmışken trene nasıl yetişmeyi başardın?" },
+      { "k": "sense", "l": "henüz / ancak (barely + zaman/yaş)", "en": "She had barely sat down with her tea when the delivery doorbell rang.", "tr": "Çayıyla henüz oturmuştu ki kargo kapı zili çaldı." },
+      { "k": "warn", "l": "barely zaten OLUMSUZ anlamlıdır (asla 'couldn't barely' yok!)", "en": "He barely slept four hours last night, so he could barely keep his eyes open in class.", "tr": "Dün gece zar zor dört saat uyudu, bu yüzden derste gözlerini neredeyse açık tutamadı.", "n": "GRAMER TUZAĞI: 'barely' ve 'hardly' olumsuz zarflardır — yanlarına asla 'not' gelmez! 'I could barely hear' doğrudur; 'I couldn't barely hear' YANLIŞTIR! Soru takısı da olumlu olur ('He barely tried, did he?')." }
+    ]
+  },
+  "B1-0196": {
+    "ex": "I bet you forgot your umbrella at the office again, didn't you?",
+    "ext": "Bahse girerim şemsiyeni yine ofiste unuttun, değil mi?",
+    "exs": [
+      { "k": "q", "en": "Would you ever bet real money on the outcome of a friendly football match?", "tr": "Bir dostluk futbol maçının sonucuna hiç gerçek para yatırır mıydın?" },
+      { "k": "sense", "l": "günlük: eminim / elbette (I bet / You bet!)", "en": "You bet I'll be there on Saturday — I wouldn't miss your graduation concert!", "tr": "Elbette cumartesi orada olacağım — mezuniyet konserini kaçırmam!" },
+      { "k": "sense", "l": "en güvenli seçenek (isim: your best bet)", "en": "During rush hour, taking the underground metro is your best bet for arriving on time.", "tr": "Yoğun saatlerde zamanında varmak için yer altı metrosuna binmek en güvenli seçeneğin." },
+      { "k": "warn", "l": "düzensiz fiil: bet – bet – bet (asla 'betted' gerekmez!)", "en": "My brother bet me a plate of baklava that I couldn't run five kilometers under twenty-five minutes.", "tr": "Erkek kardeşim beş kilometreyi yirmi beş dakikanın altında koşamayacağıma dair bir tabak baklavasına iddiaya girdi.", "n": "DÜZENSİZ FİİL: 'bet – bet – bet' üç hâlinde aynıdır ('put / cut / set' gibi). Günlük İngilizcede 'I bet (that)...' = 'Eminim ki / Bahse girerim...' anlamında çok sık kullanılır." }
+    ]
+  },
+  "B1-0213": {
+    "ex": "Switching careers at thirty-five was a bold move that eventually paid off.",
+    "ext": "Otuz beş yaşında kariyer değiştirmek sonunda karşılığını veren cesur bir adımdı.",
+    "exs": [
+      { "k": "q", "en": "Should we highlight the key dates in bold type so readers notice them right away?", "tr": "Okuyucular hemen fark etsin diye önemli tarihleri kalın yazı tipinde mi vurgulayalım?" },
+      { "k": "sense", "l": "kalın yazı tipi (in bold)", "en": "Notice how the target word appears in bold inside every single flashcard sentence.", "tr": "Hedef kelimenin her bir kelime kartı cümlesinde kalın olarak nasıl göründüğüne dikkat et." },
+      { "k": "sense", "l": "canlı / çarpıcı (renk, desen, tat)", "en": "The architect paired quiet white walls with bold turquoise ceramic tiles.", "tr": "Mimar sakin beyaz duvarları çarpıcı turkuaz seramik karolarla eşleştirdi." },
+      { "k": "warn", "l": "bold (cesur/kalın yazı) vs bald (kel — telaffuz farkı!)", "en": "Use bold letters for the heading so nobody confuses bold with bald in pronunciation.", "tr": "Başlık için kalın harfler kullan ki kimse telaffuzda 'bold' ile 'bald'ı karıştırmasın.", "n": "TELAFFUZ TUZAĞI: 'bold' (/boʊld/, 'o' sesi = cesur / kalın yazı) ile 'bald' (/bɔːld/, 'a/o' sesi = kel) çok sık karışır!" }
+    ]
+  },
+  "B1-0219": {
+    "ex": "Put the folded camping chairs in the car boot before we leave for the lake.",
+    "ext": "Göle doğru yola çıkmadan önce katlanır kamp sandalyelerini arabanın bagajına koy.",
+    "exs": [
+      { "k": "q", "en": "Are those waterproof leather boots comfortable enough for a ten-kilometer hike?", "tr": "O su geçirmez deri botlar on kilometrelik bir yürüyüş için yeterince rahat mı?" },
+      { "k": "sense", "l": "araba bagajı (UK: boot vs ABD: trunk)", "en": "Our rental hatchback has a surprisingly spacious boot for three large suitcases.", "tr": "Kiralık hatchback arabamızın üç büyük bavul için şaşırtıcı derecede geniş bir bagajı var." },
+      { "k": "sense", "l": "bilgisayar başlatmak (boot up / reboot)", "en": "With the new solid-state drive, my old laptop boots up in under eight seconds.", "tr": "Yeni SSD ile eski dizüstü bilgisayarım sekiz saniyenin altında açılıyor." },
+      { "k": "sense", "l": "futbol ayakkabısı / krampon (football boots)", "en": "Rinse the mud off your football boots right after training so the leather stays soft.", "tr": "Deri yumuşak kalsın diye antrenmandan hemen sonra kramponlarının çamurunu yıka." }
+    ]
+  },
+  "B1-0281": {
+    "ex": "She is more than capable of leading the software release on her own.",
+    "ext": "Yazılım sürümüne tek başına liderlik edecek yetkinlikte fazlasıyla sahip.",
+    "exs": [
+      { "k": "q", "en": "Is this compact electric motor capable of climbing steep hills smoothly?", "tr": "Bu kompakt elektrik motoru dik yokuşları sorunsuzca tırmanma kapasitesine sahip mi?" },
+      { "k": "sense", "l": "yetkin / becerikli (sıfat: a capable engineer/leader)", "en": "Leaving the workshop in such capable hands gave the founder peace of mind.", "tr": "Atölyeyi bu kadar yetkin ellere bırakmak kurucuya gönül rahatlığı verdi." },
+      { "k": "warn", "l": "capable OF + V-ing vs able TO + V1 (ASLA karıştırma!)", "en": "He is able to solve complex integrals quickly and is capable of explaining them clearly.", "tr": "Karmaşık integralleri hızla çözebiliyor ve onları anlaşılır biçimde açıklayabiliyor.", "n": "EN SIK B1 GRAMER KURALI: 'able' + TO V1 ('able to drive'), AMA 'capable' + OF + V-ing ('capable of driving' — asla 'capable to drive' değil!)." }
+    ]
+  },
+  "B1-0386": {
+    "ex": "Every lab member must read and sign the university's code of conduct.",
+    "ext": "Her laboratuvar üyesi üniversitenin davranış kurallarını okuyup imzalamalıdır.",
+    "exs": [
+      { "k": "q", "en": "How did the research team conduct its air-quality survey across twelve districts?", "tr": "Araştırma ekibi on iki ilçede hava kalitesi anketini nasıl yürüttü?" },
+      { "k": "sense", "l": "fiil: yürütmek / yapmak (conduct a survey/experiment/interview)", "en": "Students will conduct three short interviews with local shopkeepers next week.", "tr": "Öğrenciler gelecek hafta yerel esnafla üç kısa röportaj gerçekleştirecek." },
+      { "k": "sense", "l": "fizik / müzik: iletmek (ısı, elektrik) & orkestra yönetmek", "en": "Copper wires conduct electricity efficiently without overheating easily.", "tr": "Bakır teller kolayca aşırı ısınmadan elektriği verimli biçimde iletir." },
+      { "k": "warn", "l": "CON-duct (isim: davranış, sayılamaz) vs con-DUCT (fiil: yürütmek/iletmek)", "en": "Her calm conduct during the crisis impressed everyone as she conducted the safety drill.", "tr": "Güvenlik tatbikatını yönetirken kriz sırasındaki sakin tutumu herkesi etkiledi.", "n": "VURGU FARKI: İlk hece vurgulu 'CON-duct' = davranış, tutum (isim, sayılamaz: 'code of conduct'). İkinci hece vurgulu 'con-DUCT' = anket/deney yürütmek, orkestra yönetmek veya elektrik/ısı iletmek (fiil)." }
+    ]
+  },
+  "B1-0419": {
+    "ex": "Every volunteer contributed at least two hours to cleaning the coastal park.",
+    "ext": "Her gönüllü kıyı parkını temizlemeye en az iki saat katkıda bulundu.",
+    "exs": [
+      { "k": "q", "en": "Which everyday habits contribute most to better sleep quality?", "tr": "Hangi gündelik alışkanlıklar daha iyi uyku kalitesine en çok katkıda bulunur?" },
+      { "k": "sense", "l": "sebep / etken olmak (olumsuz sonuçta da: contribute to)", "en": "Heavy traffic and old heating systems both contribute to winter air pollution.", "tr": "Yoğun trafik ve eski ısıtma sistemlerinin ikisi de kış hava kirliliğine yol açıyor." },
+      { "k": "sense", "l": "yazı / bağış / fikir katkısı sunmak", "en": "Three undergraduate students contributed articles to the department's autumn magazine.", "tr": "Üç lisans öğrencisi bölümün güz dergisine makale katkısı sundu." },
+      { "k": "warn", "l": "contribute TO + İSİM / V-ing ('to' burada EDATTIR!)", "en": "Daily reading contributes directly to expanding your active B1 vocabulary.", "tr": "Günlük okuma aktif B1 kelime dağarcığını genişletmeye doğrudan katkıda bulunur.", "n": "GRAMER TUZAĞI: 'contribute to' yapısındaki 'to' mastar değil EDATTIR! Ardından fiil gelirse -ing alır: 'contribute to solving / to reducing' (asla 'contribute to solve' değil)." }
+    ]
+  },
+  "B1-0423": {
+    "ex": "His clear prototype demo convinced the jury that the design could work at scale.",
+    "ext": "Net prototip demosu jüriyi tasarımın büyük ölçekte çalışabileceğine ikna etti.",
+    "exs": [
+      { "k": "q", "en": "Are you completely convinced that taking the night bus is faster than the morning train?", "tr": "Gece otobüsüne binmenin sabah treninden daha hızlı olduğuna tamamen ikna oldun mu?" },
+      { "k": "sense", "l": "birini ikna etmek (convince sb to do / of sth)", "en": "It took one taste of fresh simit to convince my foreign friends to wake up early.", "tr": "Yabancı arkadaşlarımı erken uyanmaya ikna etmek için bir lokma taze simit yetti." },
+      { "k": "sense", "l": "sıfat: ikna olmuş (be convinced of/that)", "en": "She remained convinced that consistent effort beats last-minute panic every time.", "tr": "İstikrarlı çabanın son dakika paniğini her seferinde yeneceğine kesinlikle ikna olmuştu." },
+      { "k": "warn", "l": "convince (fikre/gerçeğe inandırmak) vs persuade (eyleme ikna etmek)", "en": "The doctor's charts convinced him of the risk and persuaded him to quit smoking.", "tr": "Doktorun grafikleri onu riske inandırdı ve sigarayı bırakmaya ikna etti.", "n": "YAPI: 'convince sb THAT...' veya 'convince sb OF sth' (fikre inandırmak). 'be convinced' = kesinlikle inanmak, emin olmak." }
+    ]
+  },
+  "B1-0452": {
+    "ex": "Researchers are getting closer to finding a lasting cure for several rare eye diseases.",
+    "ext": "Araştırmacılar birkaç nadir göz hastalığı için kalıcı bir tedavi bulmaya giderek yaklaşıyor.",
+    "exs": [
+      { "k": "q", "en": "Is there any simple natural cure for hiccups that actually works?", "tr": "Hıçkırık için gerçekten işe yarayan basit ve doğal bir çare var mı?" },
+      { "k": "sense", "l": "atasözü: önlem tedaviden iyidir (prevention is better than cure)", "en": "Checking your brakes every spring proves that prevention is better than cure.", "tr": "Her bahar frenlerini kontrol ettirmek önlemin tedaviden iyi olduğunu kanıtlar." },
+      { "k": "sense", "l": "fiil: iyileştirmek / tedavi etmek (cure sb of)", "en": "A two-week course of antibiotics completely cured the bacterial throat infection.", "tr": "İki haftalık antibiyotik kürü bakteriyel boğaz enfeksiyonunu tamamen iyileştirdi." },
+      { "k": "warn", "l": "isim: a cure FOR (hastalık) vs fiil: cure sb OF (hastalık)", "en": "Doctors searched for a cure for the fever and cured hundreds of patients of it.", "tr": "Doktorlar ateş için bir çare aradı ve yüzlerce hastayı bu rahatsızlıktan kurtardı.", "n": "EDAT KURALI: İsimle 'a cure FOR cancer/a cold', fiille 'cure someone OF an illness' kullanılır. Yara/kesik kapanması için 'cure' değil 'heal' kullanılır!" }
+    ]
+  },
+  "B1-0517": {
+    "ex": "Most landlords ask for a security deposit equal to one month's rent.",
+    "ext": "Ev sahiplerinin çoğu bir aylık kiraya eşit bir güvence depozitosu ister.",
+    "exs": [
+      { "k": "q", "en": "Will the car rental company refund our deposit as soon as we return the keys?", "tr": "Araç kiralama şirketi anahtarları teslim eder etmez depozitomuzu iade edecek mi?" },
+      { "k": "sense", "l": "banka mevduatı / para yatırmak (make a deposit)", "en": "You can make a cash deposit at the ATM outside the bank at any hour.", "tr": "Bankanın dışındaki ATM'den günün her saatinde nakit para yatırabilirsin." },
+      { "k": "sense", "l": "jeoloji / doğa: maden yatağı / tortu", "en": "Geologists mapped rich lithium and boron deposits across western Anatolia.", "tr": "Jeologlar Batı Anadolu boyunca zengin lityum ve bor yataklarını haritalandırdı." },
+      { "k": "sense", "l": "kapora / ön ödeme (pay a deposit)", "en": "We paid a ten-percent deposit to hold the summer wedding venue.", "tr": "Yaz düğün mekânını ayırtmak için yüzde on kapora ödedik." }
+    ]
+  },
+  "B1-0681": {
+    "ex": "The new robotics lab is stocked with modern testing equipment and 3D printers.",
+    "ext": "Yeni robotik laboratuvarı modern test ekipmanları ve 3D yazıcılarla donatılmış.",
+    "exs": [
+      { "k": "q", "en": "Do we need to bring our own camping equipment, or does the club lend tents?", "tr": "Kendi kamp ekipmanımızı mı getirmeliyiz yoksa kulüp çadır ödünç veriyor mu?" },
+      { "k": "sense", "l": "tek bir parça: a piece of equipment", "en": "That digital microscope is the most delicate piece of equipment in the whole school.", "tr": "O dijital mikroskop tüm okuldaki en hassas ekipman parçasıdır." },
+      { "k": "warn", "l": "equipment ASLA ÇOĞUL OLMAZ ('equipments' YANLIŞ!)", "en": "Good safety equipment saves lives on construction sites every single day.", "tr": "İyi güvenlik ekipmanı şantiyelerde her gün hayat kurtarır.", "n": "EN SIK TÜRKÇE SAYILABİLİRLİK HATASI: 'equipment' sayılamaz! Asla 'an equipment' veya 'equipments' deme! Saymak için 'a piece of equipment / two pieces of equipment' kullan." }
+    ]
+  },
+  "B1-0706": {
+    "ex": "Keeping track of small daily expenses helps students stay comfortably within budget.",
+    "ext": "Küçük günlük harcamaların kaydını tutmak öğrencilerin rahatça bütçe içinde kalmasına yardımcı olur.",
+    "exs": [
+      { "k": "q", "en": "Does the company cover travel and hotel expenses when you attend an overseas conference?", "tr": "Yurt dışı bir konferansa katıldığında şirket ulaşım ve otel masraflarını karşılıyor mu?" },
+      { "k": "sense", "l": "kalıp: pahasına / zararına (at the expense of)", "en": "Never chase higher grades at the expense of your sleep and mental health.", "tr": "Uykunun ve ruh sağlığının pahasına asla daha yüksek notların peşinden koşma." },
+      { "k": "sense", "l": "masrafı birine ait olmak (at sb's expense / spare no expense)", "en": "The city spared no expense in restoring the centuries-old stone library.", "tr": "Şehir, asırlık taş kütüphaneyi restore ederken hiçbir masraftan kaçınmadı." }
+    ]
+  },
+  "B1-0722": {
+    "ex": "The upgraded sports center offers modern swimming, gym, and indoor tennis facilities.",
+    "ext": "Yenilenen spor merkezi modern yüzme, fitness ve kapalı tenis tesisleri sunuyor.",
+    "exs": [
+      { "k": "q", "en": "Does the campus dormitory have shared laundry and quiet study facilities?", "tr": "Kampüs yurdunda ortak çamaşırhane ve sessiz çalışma olanakları var mı?" },
+      { "k": "sense", "l": "üretim / araştırma tesisi (tekil: a facility)", "en": "A solar-powered recycling facility opened just outside the industrial zone.", "tr": "Sanayi bölgesinin hemen dışında güneş enerjili bir geri dönüşüm tesisi açıldı." },
+      { "k": "sense", "l": "doğal yatkınlık / kolaylık (facility for languages)", "en": "She has an enviable facility for picking up regional accents within weeks.", "tr": "Bölgesel aksanları haftalar içinde kapma konusunda kıskanılacak bir yatkınlığı var." }
+    ]
+  },
+  "B1-0745": {
+    "ex": "Wait right here by the entrance while I fetch our umbrellas from the car.",
+    "ext": "Ben arabadan şemsiyelerimizi gidip getirirken sen tam burada girişin yanında bekle.",
+    "exs": [
+      { "k": "q", "en": "Could you fetch a fresh box of chalk from the supply closet downstairs?", "tr": "Aşağıdaki malzeme dolabından yeni bir kutu tebeşir gidip getirebilir misin?" },
+      { "k": "sense", "l": "köpeğe at-getir oynatmak (play fetch)", "en": "Our golden retriever happily plays fetch along the beach until sunset.", "tr": "Golden retriever köpeğimiz gün batımına kadar sahilde mutlulukla at-getir oynar." },
+      { "k": "warn", "l": "fetch (gidip alıp gelmek) vs bring (bulunduğun yerden getirmek) vs take (götürmek)", "en": "Please bring your notebook tomorrow, and I'll go fetch two extra chairs from the next room now.", "tr": "Yarın lütfen defterini getir; ben de şimdi yan odadan gidip iki ekstra sandalye getireyim.", "n": "ÜÇ FİİL FARKI: 'fetch' = başka yere GİDİP bir şeyi/birini ALIP GERİ GETİRMEK (çift yönlü hareket!). 'bring' = konuşmacıya doğru getirmek; 'take' = konuşmacıdan uzağa götürmek." }
+    ]
+  },
+  "B1-0774": {
+    "ex": "I have always been very fond of quiet autumn walks by the sea.",
+    "ext": "Deniz kenarındaki sakin sonbahar yürüyüşlerine her zaman çok düşkünümdür.",
+    "exs": [
+      { "k": "q", "en": "Which childhood holiday place do you still have fond memories of?", "tr": "Çocukluğundaki hangi tatil yerine dair hâlâ sevgi dolu anıların var?" },
+      { "k": "sense", "l": "sevgi dolu / sıcak (fond memories / fond farewell)", "en": "We bid a fond farewell to our exchange classmates at the airport departure hall.", "tr": "Havaalanı gidiş salonunda değişim sınıf arkadaşlarımıza sevgi dolu bir veda ettik." },
+      { "k": "warn", "l": "be fond OF + İSİM / V-ing (asla 'fond to' veya 'fond with' değil!)", "en": "My grandfather is especially fond of solving wooden puzzles after dinner.", "tr": "Dedem akşam yemeğinden sonra ahşap bulmacalar çözmeye özellikle düşkündür.", "n": "EDAT KURALI: 'fond' her zaman 'OF' ile kullanılır ('be fond of + isim/V-ing'). 'love' kadar güçlü olmadan sıcak bir sevgi/düşkünlük anlatır." }
+    ]
+  }
+}

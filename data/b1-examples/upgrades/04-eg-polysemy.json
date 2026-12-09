@@ -1,0 +1,223 @@
+{
+  "B1-0623": {
+    "ex": "Don't place your hot teacup right on the edge of the glass coffee table.",
+    "ext": "Sıcak çay fincanını cam sehpanın tam kenarına koyma.",
+    "exs": [
+      { "k": "q", "en": "How far is the campsite from the edge of the pine forest?", "tr": "Kamp alanı çam ormanının sınırından ne kadar uzakta?" },
+      { "k": "sense", "l": "bıçak ağzı / keskin kenar", "en": "A sharp kitchen knife edge makes slicing tomatoes safer and cleaner.", "tr": "Keskin bir mutfak bıçağı ağzı domates doğramayı daha güvenli ve temiz kılar." },
+      { "k": "sense", "l": "rekabet avantajı / üstünlük (have an edge over)", "en": "Speaking both English and German gave her a clear edge over other applicants.", "tr": "Hem İngilizce hem Almanca konuşması ona diğer adaylara karşı belirgin bir avantaj sağladı." },
+      { "k": "sense", "l": "gergin / diken üstünde (on edge)", "en": "Everyone in the studio felt on edge during the five minutes before going live.", "tr": "Canlı yayına çıkmadan önceki beş dakikada stüdyodaki herkes diken üstündeydi." },
+      { "k": "sense", "l": "en ileri teknoloji (cutting-edge)", "en": "The university lab develops cutting-edge sensors for early earthquake warning.", "tr": "Üniversite laboratuvarı erken deprem uyarısı için son teknoloji sensörler geliştiriyor." },
+      { "k": "warn", "l": "edge (fiziksel kenar/uç) vs border (ülke sınırı) vs side (yan taraf)", "en": "We sat on the edge of the pier and watched the evening ferry arrive.", "tr": "İskelenin kenarına oturup akşam feribotunun gelişini izledik.", "n": "FARK: 'edge' bir yüzeyin bittiği ince kenar/uçtur ('edge of a cliff/table'); 'border' ülke/bölge sınırıdır; 'on edge' deyimi ise 'gergin/huzursuz' demektir." }
+    ]
+  },
+  "B1-0626": {
+    "ex": "Short daily review sessions are far more effective than cramming the night before an exam.",
+    "ext": "Kısa günlük tekrar seansları, sınavdan önceki gece son dakika ezberinden çok daha etkilidir.",
+    "exs": [
+      { "k": "q", "en": "Which study habit has been most effective for improving your listening skills?", "tr": "Dinleme becerilerini geliştirmede hangi çalışma alışkanlığı en etkili oldu?" },
+      { "k": "sense", "l": "yürürlükte / geçerli (effective from)", "en": "The updated student bus discount is effective from the first of October.", "tr": "Güncellenen öğrenci otobüs indirimi bir Ekim itibarıyla yürürlükte." },
+      { "k": "warn", "l": "effective (etkili - işe yarayan) vs efficient (verimli - az emek/zamanla)", "en": "The old heater is effective at warming the room, but the new heat pump is far more efficient.", "tr": "Eski ısıtıcı odayı ısıtmada etkili ama yeni ısı pompası çok daha verimli.", "n": "KLASİK B1 AYRIMI: 'effective' = istenen sonucu veren (etkili). 'efficient' = zaman, para veya enerji israf etmeden çalışan (verimli)." }
+    ]
+  },
+  "B1-0659": {
+    "ex": "A great speaker engages the audience with real stories instead of reading slides.",
+    "ext": "Harika bir konuşmacı slayt okumak yerine gerçek hikâyelerle dinleyicilerin ilgisini çeker.",
+    "exs": [
+      { "k": "q", "en": "How do teachers keep young learners engaged during online afternoon classes?", "tr": "Öğretmenler öğleden sonraki çevrimiçi derslerde genç öğrencilerin ilgisini nasıl canlı tutuyor?" },
+      { "k": "sense", "l": "katılmak / meşgul olmak (engage in)", "en": "Students are encouraged to engage in polite debate during history seminars.", "tr": "Öğrenciler tarih seminerlerinde nazik tartışmalara katılmaya teşvik edilir." },
+      { "k": "sense", "l": "uzman tutmak / görevlendirmek (resmî)", "en": "The museum engaged a specialist architect to strengthen the historic roof.", "tr": "Müze, tarihî çatıyı güçlendirmek için uzman bir mimar görevlendirdi." },
+      { "k": "sense", "l": "vites / mekanizma kavramak (teknik)", "en": "Press the clutch pedal all the way down before engaging first gear.", "tr": "Birinci vitese geçmeden önce debriyaj pedalına sonuna kadar bas." }
+    ]
+  },
+  "B1-0660": {
+    "ex": "My older sister got engaged to her college classmate during a trip to Cappadocia!",
+    "ext": "Ablam Kapadokya gezisi sırasında üniversite sınıf arkadaşıyla nişanlandı!",
+    "exs": [
+      { "k": "q", "en": "How long were they engaged before setting a date for the summer wedding?", "tr": "Yaz düğünü için tarih belirlemeden önce ne kadar süre nişanlı kaldılar?" },
+      { "k": "sense", "l": "meşgul (telefon hattı / tuvalet — İng.)", "en": "I tried calling the clinic twice, but the reception line was still engaged.", "tr": "Kliniği iki kez aramayı denedim ama danışma hattı hâlâ meşguldü." },
+      { "k": "sense", "l": "ilgili / aktif katılımlı (engaged in)", "en": "Our department stays deeply engaged in local clean-energy research.", "tr": "Bölümümüz yerel temiz enerji araştırmalarına derin biçimde dâhil olmaya devam ediyor." },
+      { "k": "warn", "l": "engaged TO sb (biriyle nişanlı — asla 'engaged with sb' değil!)", "en": "She has been happily engaged to a civil engineer since last spring.", "tr": "Geçen bahardan beri bir inşaat mühendisiyle mutlu bir şekilde nişanlı.", "n": "TÜRKÇE TUZAĞI: Türkçede 'biriyle nişanlı' dediğimiz için 'engaged with him' demek YANLIŞTIR! Doğrusu her zaman 'engaged TO someone' ('get engaged to')." }
+    ]
+  },
+  "B1-0667": {
+    "ex": "Please check your passport expiry date to ensure a smooth airport check-in.",
+    "ext": "Sorunsuz bir havaalanı giriş işlemi sağlamak için lütfen pasaportunun son kullanma tarihini kontrol et.",
+    "exs": [
+      { "k": "q", "en": "What steps should we take to ensure that every student receives the study guide?", "tr": "Her öğrencinin çalışma kılavuzunu almasını sağlamak için hangi adımları atmalıyız?" },
+      { "k": "sense", "l": "sağlamak / garanti altına almak (ensure that)", "en": "Double-locking the bicycle frame ensures that it stays safe outside the station.", "tr": "Bisiklet kadrosunu çift kilitlemek istasyon dışında güvende kalmasını sağlar." },
+      { "k": "warn", "l": "ensure (emin olmak/sağlamak) vs insure (sigortalamak) vs assure (birine güvence vermek)", "en": "Always ensure the gas valve is closed before you leave for a long holiday.", "tr": "Uzun bir tatile çıkmadan önce gaz vanasının kapalı olduğundan daima emin ol.", "n": "ÜÇLÜ KARIŞTIRMA: 'ensure' = bir şeyin olmasını sağlamak/garantilemek ('ensure safety'). 'insure' = sigorta yaptırmak ('insure a car'). 'assure' = bir KİŞİYE güvence vermek ('I assure you')." }
+    ]
+  },
+  "B1-0674": {
+    "ex": "The final decision about which university to choose is entirely up to you.",
+    "ext": "Hangi üniversiteyi seçeceğine dair son karar tamamen sana kalmış.",
+    "exs": [
+      { "k": "q", "en": "Are you entirely sure that we locked the balcony door before leaving?", "tr": "Çıkmadan önce balkon kapısını kilitlediğimizden tamamen emin misin?" },
+      { "k": "sense", "l": "bütünüyle farklı / bağımsız", "en": "Working in a small startup is an entirely different experience from a large bank.", "tr": "Küçük bir girişimde çalışmak büyük bir bankadakinden bütünüyle farklı bir deneyimdir." },
+      { "k": "warn", "l": "entirely = completely = totally (derece zarfı, fiil ve sıfatla)", "en": "The delay wasn't entirely the airline's fault because winter storms closed two runways.", "tr": "Kış fırtınaları iki pisti kapattığı için gecikme tamamen havayolunun hatası değildi.", "n": "İPUCU: 'entirely' özellikle 'not entirely' (= tam olarak değil), 'entirely up to you' (= tamamen sana kalmış) ve 'entirely different' kalıplarında çok doğal durur." }
+    ]
+  },
+  "B1-0675": {
+    "ex": "Museum entry is completely free for students with a valid university card.",
+    "ext": "Geçerli bir üniversite kartı olan öğrenciler için müzeye giriş tamamen ücretsizdir.",
+    "exs": [
+      { "k": "q", "en": "How many competition entries did the photo club receive before the deadline?", "tr": "Fotoğraf kulübü son başvuru tarihinden önce kaç yarışma başvurusu aldı?" },
+      { "k": "sense", "l": "sözlük / günlük / kayıt maddesi", "en": "Each dictionary entry shows pronunciation, part of speech, and real example sentences.", "tr": "Her sözlük maddesi telaffuzu, sözcük türünü ve gerçek örnek cümleleri gösterir." },
+      { "k": "sense", "l": "giriş kapısı / antre", "en": "Leave your muddy hiking boots near the back entry so the hallway stays dry.", "tr": "Koridor kuru kalsın diye çamurlu yürüyüş botlarını arka girişin yanına bırak." },
+      { "k": "sense", "l": "yarışmaya katılım / eser", "en": "Her watercolor painting won first prize out of four hundred entries.", "tr": "Suluboya tablosu dört yüz eser arasından birincilik ödülünü kazandı." }
+    ]
+  },
+  "B1-0704": {
+    "ex": "Follow the glowing green signs to the nearest emergency exit.",
+    "ext": "En yakın acil çıkışa ulaşmak için parlayan yeşil işaretleri takip et.",
+    "exs": [
+      { "k": "q", "en": "Which highway exit should we take to reach the botanical garden?", "tr": "Botanik bahçesine ulaşmak için hangi otoyol çıkışından sapmalıyız?" },
+      { "k": "sense", "l": "fiil: çıkmak / programdan çıkmak", "en": "Save your edited spreadsheet before you exit the application.", "tr": "Uygulamadan çıkmadan önce düzenlediğin e-tabloyu kaydet." },
+      { "k": "sense", "l": "otoyol çıkışı / kavşak", "en": "Take Exit 14 and turn right at the first roundabout.", "tr": "14 numaralı çıkıştan sap ve ilk döner kavşaktan sağa dön." },
+      { "k": "sense", "l": "sahne çıkışı / ayrılış", "en": "The speaker made a quiet exit through the side door after answering questions.", "tr": "Konuşmacı soruları yanıtladıktan sonra yan kapıdan sessizce ayrıldı." }
+    ]
+  },
+  "B1-0711": {
+    "ex": "Avoid exposing sensitive skin to direct midday sunlight without sunscreen.",
+    "ext": "Hassas cildi güneş kremi olmadan doğrudan öğle güneşine maruz bırakmaktan kaçın.",
+    "exs": [
+      { "k": "q", "en": "How did investigative reporters expose the unsafe food-storage practices?", "tr": "Araştırmacı gazeteciler güvensiz gıda saklama uygulamalarını nasıl ortaya çıkardı?" },
+      { "k": "sense", "l": "açığa çıkarmak / ifşa etmek (gerçek, hile)", "en": "The independent audit exposed several errors in the contractor's billing records.", "tr": "Bağımsız denetim, yüklenicinin faturalama kayıtlarındaki birkaç hatayı açığa çıkardı." },
+      { "k": "sense", "l": "yeni bir deneyime/dile maruz kalmak (be exposed to)", "en": "Children learn accents naturally when they are exposed to two languages early.", "tr": "Çocuklar iki dile erken yaşta maruz kaldıklarında aksanları doğal olarak öğrenir." },
+      { "k": "warn", "l": "expose sb/sth TO sth (daima 'to' edatıyla!)", "en": "Living abroad exposed him to new cooking styles and different ways of thinking.", "tr": "Yurt dışında yaşamak onu yeni yemek tarzlarıyla ve farklı düşünme biçimleriyle tanıştırdı.", "n": "EDAT KURALI: 'expose' her zaman 'TO' edatı alır: 'be exposed to cold/risk/English'. Olumlu anlamda 'yeni bir dil veya kültürle bolca karşılaşmak' için de çok kullanılır!" }
+    ]
+  },
+  "B1-0712": {
+    "ex": "The library agreed to extend my book loan by another two weeks.",
+    "ext": "Kütüphane kitap ödünç alma süremi iki hafta daha uzatmayı kabul etti.",
+    "exs": [
+      { "k": "q", "en": "Did the city extend the metro line all the way to the new airport terminal?", "tr": "Şehir metro hattını yeni havaalanı terminaline kadar uzattı mı?" },
+      { "k": "sense", "l": "genişletmek / yaymak (hizmet, bina)", "en": "They plan to extend the bicycle path along the entire southern coastline.", "tr": "Bisiklet yolunu tüm güney sahil şeridi boyunca uzatmayı planlıyorlar." },
+      { "k": "sense", "l": "uzanmak / kapsamak (extend from ... to)", "en": "The historic stone wall extends for nearly three kilometers along the ridge.", "tr": "Tarihî taş duvar sırt boyunca neredeyse üç kilometre uzanıyor." },
+      { "k": "sense", "l": "davet / teşekkür sunmak (resmî: extend an invitation)", "en": "We would like to extend a warm welcome to all our visiting exchange students.", "tr": "Misafir değişim öğrencilerimizin tamamına sıcak bir hoş geldiniz demek isteriz." }
+    ]
+  },
+  "B1-0714": {
+    "ex": "Inspectors won't know the full extent of the storm damage until morning.",
+    "ext": "Müfettişler fırtına hasarının tam boyutunu sabaha kadar bilemeyecek.",
+    "exs": [
+      { "k": "q", "en": "To what extent do you agree with switching university textbooks to digital formats?", "tr": "Üniversite ders kitaplarının dijital biçime geçmesine ne ölçüde katılıyorsun?" },
+      { "k": "sense", "l": "bir dereceye kadar (to some/a certain extent)", "en": "I agree with your proposal to a certain extent, though the budget still looks tight.", "tr": "Bütçe hâlâ sıkı görünse de önerine bir dereceye kadar katılıyorum." },
+      { "k": "sense", "l": "büyük ölçüde (to a large/great extent)", "en": "A team's success depends to a large extent on how openly members share feedback.", "tr": "Bir ekibin başarısı büyük ölçüde üyelerin geri bildirimi ne kadar açık paylaştığına bağlıdır." },
+      { "k": "warn", "l": "kalıp: TO some/a large extent (asla 'in some extent' değil!)", "en": "To a great extent, daily reading builds grammar intuition without boring drills.", "tr": "Büyük ölçüde günlük okuma, sıkıcı alıştırmalar olmadan gramer sezgisi kazandırır.", "n": "SINAV VE YAZMA ALTINI: 'extent' neredeyse her zaman 'TO' edatıyla kalıplaşır: 'to some extent' (bir ölçüde), 'to a large extent' (büyük ölçüde), 'to what extent' (ne ölçüde)." }
+    ]
+  },
+  "B1-0758": {
+    "ex": "She started her career at a small architecture firm in Izmir before opening her own studio.",
+    "ext": "Kendi stüdyosunu açmadan önce kariyerine İzmir'deki küçük bir mimarlık firmasında başladı.",
+    "exs": [
+      { "k": "q", "en": "Do you prefer a soft pillow or a firm mattress when sleeping in hotels?", "tr": "Otellerde uyurken yumuşak bir yastığı mı yoksa sert bir yatağı mı tercih edersin?" },
+      { "k": "sense", "l": "sıfat: sert / sıkı (meyve, yatak, el sıkışma)", "en": "Choose firm tomatoes for this salad so they hold their shape when sliced.", "tr": "Dilimlendiğinde şeklini koruması için bu salataya sert domatesler seç." },
+      { "k": "sense", "l": "sıfat: kararlı / kesin (firm decision / stand firm)", "en": "Our coach was polite but firm about starting every morning practice on time.", "tr": "Antrenörümüz her sabah antrenmanına zamanında başlama konusunda nazik ama kararlıydı." },
+      { "k": "sense", "l": "isim: hukuk / danışmanlık / mühendislik firması", "en": "Two local engineering firms partnered to design the solar charging stations.", "tr": "İki yerel mühendislik firması güneş enerjili şarj istasyonlarını tasarlamak için ortaklık kurdu." },
+      { "k": "sense", "l": "sıfat: sağlam / güçlü inanç (firm belief)", "en": "She holds a firm belief that free public libraries transform neighborhoods.", "tr": "Ücretsiz halk kütüphanelerinin mahalleleri dönüştürdüğüne dair sağlam bir inancı var." }
+    ]
+  },
+  "B1-0766": {
+    "ex": "Melting snow makes the mountain stream flow much faster in late April.",
+    "ext": "Eriyen kar nisan sonunda dağ deresinin çok daha hızlı akmasını sağlar.",
+    "exs": [
+      { "k": "q", "en": "Does traffic usually flow smoothly over the bridge before seven in the morning?", "tr": "Sabah yediden önce köprüde trafik genellikle akıcı biçimde akar mı?" },
+      { "k": "sense", "l": "isim: akış (trafik, bilgi, nakit akışı)", "en": "Clear road signs help maintain a steady flow of traffic around the stadium.", "tr": "Net yol tabelaları stadyum çevresinde düzenli bir trafik akışının korunmasına yardımcı olur." },
+      { "k": "sense", "l": "sohbet / yazı akıcı akmak", "en": "Once everyone relaxed over tea, the conversation began to flow naturally.", "tr": "Herkes çay eşliğinde rahatlayınca sohbet doğal bir şekilde akmaya başladı." },
+      { "k": "sense", "l": "deyim: akışına bırakmak (go with the flow)", "en": "When travel plans change unexpectedly, it is less stressful to just go with the flow.", "tr": "Seyahat planları beklenmedik şekilde değiştiğinde akışına bırakmak daha az streslidir." },
+      { "k": "warn", "l": "flow – flowed – flowed (DÜZENLİ!) vs fly – flew – flown", "en": "The river has flowed through this fertile valley for thousands of years.", "tr": "Nehir binlerce yıldır bu verimli vadiden akıyor.", "n": "EN SIK DÜZENSİZ FİİL TUZAĞI: 'flow' (akmak) DÜZENLİDİR: flow – flowed – flowed! Asla 'flew / flown' deme — onlar 'fly' (uçmak) fiilinin biçimleridir." }
+    ]
+  },
+  "B1-0772": {
+    "ex": "Could you fold the clean towels neatly and put them in the hall cupboard?",
+    "ext": "Temiz havluları düzgünce katlayıp koridor dolabına koyabilir misin?",
+    "exs": [
+      { "k": "q", "en": "Does this lightweight stroller fold flat enough to fit inside a small trunk?", "tr": "Bu hafif bebek arabası küçük bir bagaja sığacak kadar düz katlanıyor mu?" },
+      { "k": "sense", "l": "kollarını kavuşturmak (fold one's arms)", "en": "He folded his arms and listened quietly until the whole explanation finished.", "tr": "Kollarını kavuşturdu ve tüm açıklama bitene kadar sessizce dinledi." },
+      { "k": "sense", "l": "isim: kat yeri / kıvrım (kumaş, kâğıt)", "en": "Iron along the neat folds of the curtain before hanging it back up.", "tr": "Perdeyi tekrar asmadan önce düzgün kıvrımları boyunca ütüle." },
+      { "k": "sense", "l": "şirket / işletme kapanmak (günlük)", "en": "Several small video rental shops folded once online streaming became popular.", "tr": "Çevrimiçi yayın popülerleşince birkaç küçük video kiralama dükkânı kapandı." }
+    ]
+  },
+  "B1-0777": {
+    "ex": "We rested at the foot of the mountain before starting the final steep climb.",
+    "ext": "Son dik tırmanışa başlamadan önce dağın eteğinde dinlendik.",
+    "exs": [
+      { "k": "q", "en": "Is it quicker to reach the old castle on foot or by the coastal shuttle?", "tr": "Eski kaleye yürüyerek mi yoksa kıyı servisiyle mi ulaşmak daha hızlı?" },
+      { "k": "sense", "l": "uzunluk birimi: fit (1 foot ≈ 30,5 cm)", "en": "The ceiling in the renovated studio is more than twelve feet high.", "tr": "Yenilenen stüdyonun tavanı on iki fitten fazla yüksekliğe sahip." },
+      { "k": "sense", "l": "kalıp: yürüyerek (on foot — asla 'by foot' değil!)", "en": "Everything in the historic center is close enough to explore comfortably on foot.", "tr": "Tarihî merkezdeki her yer rahatça yürüyerek keşfedilebilecek kadar yakın." },
+      { "k": "sense", "l": "kalıp: hesabı ödemek (foot the bill)", "en": "The company agreed to foot the bill for all conference flights and hotel rooms.", "tr": "Şirket tüm konferans uçuşlarının ve otel odalarının masrafını karşılamayı kabul etti." },
+      { "k": "warn", "l": "düzensiz çoğul: foot → feet & 'on foot' (asla 'by foot' değil!)", "en": "After walking six miles on foot, both of my feet felt wonderfully tired.", "tr": "Yürüyerek altı mil yürüdükten sonra iki ayağım da tatlı bir yorgunluk hissetti.", "n": "İKİ KURAL: 1) Çoğulu düzensizdir: one foot → two feet. 2) 'by bus / by car' ama yürüyerek derken her zaman 'ON foot' (asla 'by foot' değil)!" }
+    ]
+  },
+  "B1-0781": {
+    "ex": "It takes real strength to forgive someone who let you down during a hard week.",
+    "ext": "Zor bir haftada seni hayal kırıklığına uğratan birini affetmek gerçek güç ister.",
+    "exs": [
+      { "k": "q", "en": "Will she ever forgive me for forgetting her birthday dinner last month?", "tr": "Geçen ayki doğum günü yemeğini unuttuğum için beni hiç affedecek mi?" },
+      { "k": "sense", "l": "kibar özür: kusura bakma (forgive me for)", "en": "Please forgive me for interrupting, but your taxi has just pulled up outside.", "tr": "Sözünü kestiğim için lütfen kusura bakma ama taksin az önce dışarıya yanaştı." },
+      { "k": "warn", "l": "forgive sb FOR + V-ing & düzensiz: forgive – forgave – forgiven", "en": "He forgave his brother for losing the borrowed camera as soon as he apologized.", "tr": "Ödünç aldığı kamerayı kaybettiği için özür diler dilemez erkek kardeşini affetti.", "n": "GRAMER KURALI: Düzensiz fiil: forgive – forgave – forgiven. Edatı mutlaka 'FOR'dur: 'forgive sb for + isim/V-ing' ('forgive me for being late')." }
+    ]
+  },
+  "B1-0793": {
+    "ex": "Feel free to speak freely during our feedback session — honest ideas help everyone.",
+    "ext": "Geri bildirim oturumumuzda özgürce konuşmaktan çekinme — dürüst fikirler herkese yardımcı olur.",
+    "exs": [
+      { "k": "q", "en": "Can visitors walk freely around the botanical park without joining a guided group?", "tr": "Ziyaretçiler rehberli bir gruba katılmadan botanik parkında serbestçe dolaşabilir mi?" },
+      { "k": "sense", "l": "bolca / rahatça (akmak, dolaşmak)", "en": "Open both opposite windows so fresh evening air can circulate freely.", "tr": "Taze akşam havasının rahatça dolaşabilmesi için karşılıklı iki pencereyi de aç." },
+      { "k": "warn", "l": "freely (özgürce / engelsizce) vs free (ücretsiz!)", "en": "Public museum guides are offered free of charge, so students can explore freely.", "tr": "Halk müzesi rehberleri ücretsiz sunuluyor, böylece öğrenciler özgürce gezebiliyor.", "n": "SIK YAPILAN HATA: 'Ücretsiz olarak' demek için 'freely' KULLANILMAZ! 'Ücretsiz' = 'free' veya 'for free' ('kids enter free'). 'freely' yalnızca 'özgürce, kısıtlamasız, rahatça' demektir." }
+    ]
+  },
+  "B1-0810": {
+    "ex": "Our university set up an emergency scholarship fund for students affected by the storm.",
+    "ext": "Üniversitemiz fırtınadan etkilenen öğrenciler için acil bir burs fonu kurdu.",
+    "exs": [
+      { "k": "q", "en": "Which public agencies fund renewable-energy research at Turkish universities?", "tr": "Türk üniversitelerindeki yenilenebilir enerji araştırmalarını hangi kamu kurumları finanse ediyor?" },
+      { "k": "sense", "l": "fiil: finanse etmek / kaynak sağlamak", "en": "Ticket sales and local sponsors fully funded the community theater festival.", "tr": "Bilet satışları ve yerel sponsorlar mahalle tiyatro festivalini tamamen finanse etti." },
+      { "k": "sense", "l": "çoğul: mali kaynak / nakit (funds)", "en": "We had to pause the playground renovation when the neighborhood ran short of funds.", "tr": "Mahallenin mali kaynağı azalınca oyun parkı yenilemesine ara vermek zorunda kaldık." },
+      { "k": "sense", "l": "emeklilik / yatırım fonu (pension/trust fund)", "en": "Starting a small retirement fund in your twenties makes a huge difference later.", "tr": "Yirmili yaşlarda küçük bir emeklilik fonu başlatmak ileride çok büyük fark yaratır." }
+    ]
+  },
+  "B1-0817": {
+    "ex": "Working as a summer intern helped him gain real confidence in technical meetings.",
+    "ext": "Yaz stajyeri olarak çalışmak teknik toplantılarda gerçek özgüven kazanmasına yardımcı oldu.",
+    "exs": [
+      { "k": "q", "en": "How much practical experience did you gain from your volunteer semester abroad?", "tr": "Yurt dışındaki gönüllü döneminden ne kadar pratik deneyim kazandın?" },
+      { "k": "sense", "l": "kilo almak / hız kazanmak (gain weight / speed)", "en": "The train slowly gained speed as it left the coastal suburbs behind.", "tr": "Tren kıyı banliyölerini geride bırakırken yavaşça hız kazandı." },
+      { "k": "sense", "l": "isim: kazanç / artış / kazanım", "en": "Even a ten-percent gain in battery efficiency makes laptops last hours longer.", "tr": "Pil verimliliğindeki yüzde onluk bir artış bile dizüstü bilgisayarların saatlerce daha uzun dayanmasını sağlar." },
+      { "k": "sense", "l": "atasözü: emek olmadan yemek olmaz (no pain, no gain)", "en": "My legs ache after hill training, but as runners say, no pain, no gain.", "tr": "Yokuş antrenmanından sonra bacaklarım ağrıyor ama koşucuların dediği gibi emek olmadan yemek olmaz." },
+      { "k": "warn", "l": "gain (deneyim/kilo/hız kazanmak) vs earn (maaş/para) vs win (ödül/maç)", "en": "You earn a salary, win a prize, and gain valuable experience along the way.", "tr": "Maaş kazanırsın, ödül kazanırsın ve bu yolda değerli deneyim edinirsin.", "n": "ÜÇ 'KAZANMAK' FARKI: 'earn' = çalışarak para/saygı kazanmak; 'win' = yarışma/maç/ödül kazanmak; 'gain' = deneyim, güven, hız, kilo veya avantaj kazanmak." }
+    ]
+  },
+  "B1-0826": {
+    "ex": "In general, spring is the most comfortable season to hike along the Lycian Way.",
+    "ext": "Genel olarak ilkbahar, Likya Yolu boyunca yürüyüş yapmak için en rahat mevsimdir.",
+    "exs": [
+      { "k": "q", "en": "Could you give us a general overview of the project before diving into the charts?", "tr": "Grafiklere geçmeden önce bize projenin genel bir özetini verebilir misin?" },
+      { "k": "sense", "l": "kamuoyu / sıradan halk (the general public)", "en": "The restored palace gardens finally opened to the general public last weekend.", "tr": "Restore edilen saray bahçeleri geçen hafta sonu nihayet halka açıldı." },
+      { "k": "sense", "l": "isim: general (askeri rütbe)", "en": "The retired general wrote a widely read memoir about peacekeeping missions.", "tr": "Emekli general barışı koruma görevleri hakkında çok okunan bir anı kitabı yazdı." },
+      { "k": "sense", "l": "genel olarak (in general)", "en": "Public transport here is punctual in general, except during heavy snowstorms.", "tr": "Yoğun kar fırtınaları dışında buradaki toplu taşıma genel olarak dakiktir." }
+    ]
+  },
+  "B1-0864": {
+    "ex": "Our university lab received a government grant to study clean ocean energy.",
+    "ext": "Üniversite laboratuvarımız temiz okyanus enerjisini araştırmak için bir devlet hibesi aldı.",
+    "exs": [
+      { "k": "q", "en": "Did the city council grant permission to hold the outdoor book fair in the square?", "tr": "Belediye meclisi meydanda açık hava kitap fuarı düzenlemek için izin verdi mi?" },
+      { "k": "sense", "l": "fiil: onaylamak / vermek (izin, hak, vize)", "en": "The committee granted her a six-month extension to complete her field study.", "tr": "Komite saha çalışmasını tamamlaması için ona altı aylık bir uzatma verdi." },
+      { "k": "sense", "l": "deyim: değerini bilmemek / çantada keklik görmek (take for granted)", "en": "We often take clean running tap water for granted until a pipe breaks.", "tr": "Bir boru patlayana kadar musluktan akan temiz suyun değerini çoğu zaman bilmeyiz." },
+      { "k": "sense", "l": "varsaymak / doğru kabul etmek (take it for granted that)", "en": "Don't take it for granted that the last bus waits after midnight.", "tr": "Son otobüsün gece yarısından sonra bekleyeceğini kesin sanma." }
+    ]
+  },
+  "B1-0880": {
+    "ex": "A local guide showed us hidden courtyards in the old town that tourists rarely find.",
+    "ext": "Yerel bir rehber bize eski şehirde turistlerin nadiren bulduğu gizli avluları gösterdi.",
+    "exs": [
+      { "k": "q", "en": "Could you recommend a clear online guide for learning Python from scratch?", "tr": "Python'ı sıfırdan öğrenmek için anlaşılır bir çevrimiçi kılavuz önerebilir misin?" },
+      { "k": "sense", "l": "fiil: yol göstermek / rehberlik etmek", "en": "Her internship mentor patiently guided her through her first structural analysis.", "tr": "Staj rehberi ilk yapısal analizinde ona sabırla yol gösterdi." },
+      { "k": "sense", "l": "kılavuz kitap / el kitabı (study/travel guide)", "en": "Pack a compact pocket travel guide in case your phone loses signal in the mountains.", "tr": "Dağlarda telefonunun çekmemesi ihtimaline karşı küçük bir cep seyahat rehberi al." },
+      { "k": "sense", "l": "ölçüt / gösterge (as a rough guide)", "en": "As a rough guide, plan about fifteen minutes per page when reading academic articles.", "tr": "Kabaca bir ölçüt olarak akademik makale okurken sayfa başına yaklaşık on beş dakika planla." }
+    ]
+  }
+}

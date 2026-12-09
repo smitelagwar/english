@@ -1,0 +1,193 @@
+{
+  "B1-0854": {
+    "ex": "Fresh local goods like olive oil, honey, and cheese fill the Saturday market.",
+    "ext": "Zeytinyağı, bal ve peynir gibi taze yerel ürünler cumartesi pazarını dolduruyor.",
+    "exs": [
+      { "k": "q", "en": "How long does it take to ship fragile glass goods from Bursa to Munich by rail?", "tr": "Kırılgan cam malları Bursa'dan Münih'e trenle göndermek ne kadar sürer?" },
+      { "k": "sense", "l": "mal ve hizmetler (goods and services)", "en": "Inflation measures how fast the prices of everyday goods and services rise.", "tr": "Enflasyon günlük mal ve hizmet fiyatlarının ne kadar hızlı arttığını ölçer." },
+      { "k": "warn", "l": "goods DAİMA ÇOĞULDUR (çoğul fiil alır — 'a good' yok!)", "en": "All damaged goods are replaced free of charge within fourteen days.", "tr": "Tüm hasarlı mallar on dört gün içinde ücretsiz olarak değiştirilir.", "n": "GRAMER KURALI: Ticari 'mal/ürün' anlamındaki 'goods' her zaman '-s' ile yazılır ve çoğul fiil alır ('These goods are exported', asla 'This good is' değil!)." }
+    ]
+  },
+  "B1-0911": {
+    "ex": "Protect your hearing by lowering headphone volume on noisy subway rides.",
+    "ext": "Gürültülü metro yolculuklarında kulaklık sesini kısarak işitmeni koru.",
+    "exs": [
+      { "k": "q", "en": "When is the public court hearing scheduled to begin next week?", "tr": "Gelecek hafta halka açık mahkeme duruşmasının ne zaman başlaması planlanıyor?" },
+      { "k": "sense", "l": "mahkeme duruşması / resmî oturum (court/public hearing)", "en": "Residents attended the municipal hearing to voice their views on the new tram route.", "tr": "Mahalle sakinleri yeni tramvay güzergâhı hakkındaki görüşlerini dile getirmek için belediye oturumuna katıldı." },
+      { "k": "sense", "l": "işitme cihazı / duyma mesafesi (hearing aid / within hearing)", "en": "My uncle's modern digital hearing aid connects directly to his smartphone.", "tr": "Amcamın modern dijital işitme cihazı doğrudan akıllı telefonuna bağlanıyor." }
+    ]
+  },
+  "B1-1021": {
+    "ex": "For instance, learning verbs together with their prepositions prevents common B1 errors.",
+    "ext": "Örneğin fiilleri edatlarıyla birlikte öğrenmek yaygın B1 hatalarını önler.",
+    "exs": [
+      { "k": "q", "en": "Can you give one concrete instance where a backup plan saved a project?", "tr": "Yedek bir planın bir projeyi kurtardığı somut bir örnek verebilir misin?" },
+      { "k": "sense", "l": "ilk aşamada / öncelikle (in the first instance)", "en": "If your card stops working, contact the student help desk in the first instance.", "tr": "Kartın çalışmayı durdurursa ilk aşamada öğrenci yardım masasıyla iletişime geç." },
+      { "k": "warn", "l": "for instance = for example (asla 'by instance' değil!)", "en": "Several coastal cities, for instance Izmir and Mersin, have expanded their bike networks.", "tr": "Örneğin İzmir ve Mersin gibi birkaç kıyı şehri bisiklet ağlarını genişletti.", "n": "KALIP: 'for instance' bire bir 'for example' demektir ve yazıda tekrardan kaçınmak için harika bir eş anlamlıdır. 'in this instance' = 'bu durumda / bu vakada'." }
+    ]
+  },
+  "B1-1128": {
+    "ex": "We stacked dry oak logs beside the fireplace before the winter storm arrived.",
+    "ext": "Kış fırtınası gelmeden şöminenin yanına kuru meşe kütükleri istifledik.",
+    "exs": [
+      { "k": "q", "en": "Did you remember to log out of your university email on the shared lab computer?", "tr": "Ortak laboratuvar bilgisayarında üniversite e-postandan çıkış yapmayı hatırladın mı?" },
+      { "k": "sense", "l": "kayıt defteri / sistem günlüğü (travel/error log)", "en": "The engineer checked the server error log to see why the app restarted at midnight.", "tr": "Mühendis uygulamanın gece yarısı neden yeniden başladığını görmek için sunucu hata günlüğünü inceledi." },
+      { "k": "sense", "l": "oturum açmak / kapatmak (log in / log out)", "en": "Students log in with their ID number to download lecture slides and exam dates.", "tr": "Öğrenciler ders slaytlarını ve sınav tarihlerini indirmek için kimlik numaralarıyla giriş yapar." },
+      { "k": "sense", "l": "deyim: deliksiz uyumak (sleep like a log)", "en": "After hiking fifteen kilometers in fresh mountain air, I slept like a log!", "tr": "Temiz dağ havasında on beş kilometre yürüdükten sonra kütük gibi uyudum!" }
+    ]
+  },
+  "B1-1315": {
+    "ex": "The grand opening of the renovated city library drew hundreds of eager readers.",
+    "ext": "Yenilenen şehir kütüphanesinin büyük açılışı yüzlerce hevesli okuru çekti.",
+    "exs": [
+      { "k": "q", "en": "What are the weekend opening hours of the neighborhood post office?", "tr": "Mahalle postanesinin hafta sonu çalışma saatleri nedir?" },
+      { "k": "sense", "l": "açık iş pozisyonu / kadro (job opening)", "en": "Our robotics startup currently has an opening for a junior frontend developer.", "tr": "Robotik girişimimizde şu anda yeni mezun bir ön yüz geliştiricisi için açık bir pozisyon var." },
+      { "k": "sense", "l": "duvardaki açıklık / aralık", "en": "Sunlight poured through a narrow opening in the stone ceiling of the old bazaar.", "tr": "Eski çarşının taş tavanındaki dar bir açıklıktan gün ışığı içeri doldu." },
+      { "k": "sense", "l": "açılış saatleri / başlangıç (opening hours / opening ceremony)", "en": "The museum's opening ceremony featured live classical guitar in the courtyard.", "tr": "Müzenin açılış töreninde avluda canlı klasik gitar performansı yer aldı." }
+    ]
+  },
+  "B1-1316": {
+    "ex": "Her knee operation went smoothly, and she was already walking slowly the next afternoon.",
+    "ext": "Diz ameliyatı sorunsuz geçti ve ertesi öğleden sonra şimdiden yavaşça yürüyordu.",
+    "exs": [
+      { "k": "q", "en": "When will the newly built tram line officially go into operation?", "tr": "Yeni yapılan tramvay hattı resmen ne zaman işletmeye girecek?" },
+      { "k": "sense", "l": "işletme / çalışma hâlinde (in operation)", "en": "Three wind turbines on the ridge have been in continuous operation since 2021.", "tr": "Sırttaki üç rüzgâr türbini 2021'den beri kesintisiz olarak çalışıyor." },
+      { "k": "sense", "l": "kurtarma / lojistik operasyonu", "en": "Coast guard teams launched a coordinated rescue operation before sunrise.", "tr": "Sahil güvenlik ekipleri gün doğumundan önce koordineli bir kurtarma operasyonu başlattı." },
+      { "k": "sense", "l": "matematiksel işlem (basic arithmetic operations)", "en": "Pocket calculators perform complex mathematical operations in a fraction of a second.", "tr": "Cep hesap makineleri karmaşık matematiksel işlemleri saniyenin kesri içinde yapar." }
+    ]
+  },
+  "B1-1339": {
+    "ex": "She received a scholarship for her outstanding academic performance and community work.",
+    "ext": "Olağanüstü akademik başarısı ve topluluk çalışmaları nedeniyle burs aldı.",
+    "exs": [
+      { "k": "q", "en": "Which teacher made the most outstanding difference during your high school years?", "tr": "Lise yıllarında en olağanüstü farkı hangi öğretmen yarattı?" },
+      { "k": "sense", "l": "ödenmemiş / bekleyen (borç, fatura, iş — finans/resmî)", "en": "Please settle any outstanding library fines before requesting your graduation transcript.", "tr": "Mezuniyet transkriptini istemeden önce ödenmemiş kütüphane cezalarını lütfen kapat." },
+      { "k": "sense", "l": "henüz çözülmemiş (outstanding issues)", "en": "Only two minor outstanding tasks remain before we publish the mobile app.", "tr": "Mobil uygulamayı yayınlamadan önce yalnızca çözülmemiş iki küçük görev kaldı." }
+    ]
+  },
+  "B1-1351": {
+    "ex": "Start your morning run at an easy pace so you still have energy for the final hill.",
+    "ext": "Son yokuş için hâlâ enerjin kalsın diye sabah koşuna rahat bir tempoyla başla.",
+    "exs": [
+      { "k": "q", "en": "Do you prefer learning at your own pace with flashcards or in a fast-paced class?", "tr": "Kelime kartlarıyla kendi hızında mı yoksa hızlı tempolu bir sınıfta mı öğrenmeyi tercih edersin?" },
+      { "k": "sense", "l": "ayak uydurmak (keep pace with)", "en": "Textbooks sometimes struggle to keep pace with how rapidly software tools evolve.", "tr": "Ders kitapları bazen yazılım araçlarının ne kadar hızla geliştiğine ayak uydurmakta zorlanır." },
+      { "k": "sense", "l": "adım (ölçü: a few paces away)", "en": "The quiet bakery sits just a few paces from the main tram stop.", "tr": "Sakin fırın ana tramvay durağından yalnızca birkaç adım ötede bulunuyor." },
+      { "k": "sense", "l": "temposunu / hızını ayarlamak (at one's own pace)", "en": "Self-study works best when you move at your own pace without comparing yourself to others.", "tr": "Bireysel çalışma, kendini başkalarıyla kıyaslamadan kendi hızında ilerlediğinde en iyi sonucu verir." }
+    ]
+  },
+  "B1-1412": {
+    "ex": "The high-speed train to Konya departs from Platform 4 in ten minutes.",
+    "ext": "Konya'ya giden hızlı tren on dakika içinde 4 numaralı perondan kalkıyor.",
+    "exs": [
+      { "k": "q", "en": "Which online learning platform do you find easiest to use on your phone?", "tr": "Telefonunda kullanması en kolay hangi çevrimiçi öğrenme platformunu buluyorsun?" },
+      { "k": "sense", "l": "dijital platform (streaming/social/learning platform)", "en": "Millions of independent designers share open-source fonts on that platform.", "tr": "Milyonlarca bağımsız tasarımcı o platformda açık kaynaklı yazı tipleri paylaşıyor." },
+      { "k": "sense", "l": "kürsü / yükseltilmiş sahne", "en": "The guest speaker stepped onto the wooden platform and adjusted the microphone.", "tr": "Konuk konuşmacı ahşap kürsüye çıktı ve mikrofonu ayarladı." },
+      { "k": "sense", "l": "siyasi program / görüş zemini", "en": "The candidate ran on a practical platform focused on cleaner public transport.", "tr": "Aday daha temiz toplu taşımaya odaklanan pratik bir programla seçime girdi." }
+    ]
+  },
+  "B1-1551": {
+    "ex": "Please leave your room key at the hotel reception before heading to the beach.",
+    "ext": "Plaja gitmeden önce lütfen oda anahtarını otel resepsiyonuna bırak.",
+    "exs": [
+      { "k": "q", "en": "How is the mobile phone reception up in the mountain villages?", "tr": "Yukarıdaki dağ köylerinde cep telefonu çekimi nasıl?" },
+      { "k": "sense", "l": "düğün / resmî davet resepsiyonu (wedding reception)", "en": "After the afternoon ceremony, guests gathered in the olive garden for the wedding reception.", "tr": "Öğleden sonraki nikâhtan sonra davetliler düğün resepsiyonu için zeytin bahçesinde toplandı." },
+      { "k": "sense", "l": "telefon / radyo çekim gücü (signal reception)", "en": "We lost mobile reception inside the long mountain tunnel for about four minutes.", "tr": "Uzun dağ tünelinin içinde yaklaşık dört dakika boyunca cep telefonu çekimini kaybettik." },
+      { "k": "sense", "l": "karşılama / tepki (warm/enthusiastic reception)", "en": "Her debut short film received a warm reception from both students and critics.", "tr": "İlk kısa filmi hem öğrencilerden hem eleştirmenlerden sıcak bir karşılama gördü." }
+    ]
+  },
+  "B1-1607": {
+    "ex": "The two twin sisters resemble each other so closely that teachers still mix up their names.",
+    "ext": "İki ikiz kız kardeş birbirine o kadar çok benziyor ki öğretmenler hâlâ isimlerini karıştırıyor.",
+    "exs": [
+      { "k": "q", "en": "Who in your family do you resemble most in personality rather than appearance?", "tr": "Ailende dış görünüşten çok kişilik olarak en çok kime benziyorsun?" },
+      { "k": "warn", "l": "resemble EDATSIZDIR (asla 'resemble TO/WITH' değil!) & '-ing' almaz!", "en": "That cloud clearly resembles a sailing ship drifting across the sky.", "tr": "Şu bulut gökyüzünde süzülen bir yelkenli gemiyi açıkça andırıyor.", "n": "EN SIK TÜRKÇE TUZAĞI: Türkçede '-e benzemek' dediğimiz için 'resemble to my father' veya 'resemble with' KESİNLİKLE YANLIŞTIR! Doğrudan nesne alır: 'resemble my father'. Ayrıca durum fiilidir ('is resembling' yok!)." }
+    ]
+  },
+  "B1-1612": {
+    "ex": "I tried to eat light, but I simply couldn't resist the smell of warm sesame simit.",
+    "ext": "Hafif yemeye çalıştım ama sıcak susamlı simit kokusuna gerçekten karşı koyamadım.",
+    "exs": [
+      { "k": "q", "en": "How do you resist checking social media every five minutes while studying?", "tr": "Ders çalışırken her beş dakikada bir sosyal medyaya bakma isteğine nasıl direniyorsun?" },
+      { "k": "sense", "l": "dayanmak / direnç göstermek (ısı, darbe, hastalık)", "en": "Stainless steel resists rust even in salty coastal humidity.", "tr": "Paslanmaz çelik tuzlu kıyı neminde bile paslanmaya karşı direnç gösterir." },
+      { "k": "warn", "l": "resist + V-ing (asla 'resist to do' değil!)", "en": "She couldn't resist smiling when her little nephew pronounced 'earthquake' perfectly.", "tr": "Küçük yeğeni 'earthquake' kelimesini kusursuz telaffuz edince gülümsemeden edemedi.", "n": "GRAMER KURALI: 'resist' ardından fiil geldiğinde mutlaka -ing alır ('can't resist buying / eating', asla 'resist to buy' değil!). Ayrıca 'resist temptation' çok yaygın bir eşdizimdir." }
+    ]
+  },
+  "B1-1614": {
+    "ex": "Bodrum and Fethiye turn into lively seaside resorts from May through October.",
+    "ext": "Bodrum ve Fethiye mayıstan ekime kadar hareketli sahil tatil beldelerine dönüşür.",
+    "exs": [
+      { "k": "q", "en": "Do you prefer staying at a large beach resort or a quiet family guesthouse?", "tr": "Büyük bir sahil tatil köyünde mi yoksa sakin bir aile pansiyonunda mı kalmayı tercih edersin?" },
+      { "k": "sense", "l": "son çare (as a last resort)", "en": "Try restarting the router first, and reset it to factory settings only as a last resort.", "tr": "Önce modemi yeniden başlatmayı dene; fabrika ayarlarına yalnızca son çare olarak sıfırla." },
+      { "k": "sense", "l": "fiil: başvurmak / mecbur kalmak (resort to + V-ing/isim)", "en": "When polite reminders failed, the building committee had to resort to written warnings.", "tr": "Nazik hatırlatmalar işe yaramayınca bina yönetimi yazılı uyarılara başvurmak zorunda kaldı." }
+    ]
+  },
+  "B1-1634": {
+    "ex": "Opening all the windows for ten minutes quickly got rid of the fried-fish smell.",
+    "ext": "Tüm pencereleri on dakikalığına açmak kızarmış balık kokusundan hızla kurtulmayı sağladı.",
+    "exs": [
+      { "k": "q", "en": "What is the easiest way to get rid of old electronics responsibly in your city?", "tr": "Şehrinde eski elektronik eşyalardan sorumlu biçimde kurtulmanın en kolay yolu nedir?" },
+      { "k": "sense", "l": "kurtulmuş olmak (be rid of)", "en": "After two weeks of coughing, I am so relieved to finally be rid of that winter cold!", "tr": "İki hafta öksürdükten sonra o kış nezlesinden nihayet kurtulduğum için çok rahatladım!" },
+      { "k": "warn", "l": "get rid OF + İSİM/V-ing (daima 'of'!) & rid – rid – rid", "en": "Sorting through my closet helped me get rid of coats I hadn't worn in five years.", "tr": "Dolabımı ayıklamak beş yıldır giymediğim montlardan kurtulmama yardımcı oldu.", "n": "KALIP: Günlük İngilizcede neredeyse her zaman 'get rid OF' (= bir şeyden/birinden kurtulmak) veya 'be rid OF' şeklinde kullanılır — 'of' edatını sakın unutma!" }
+    ]
+  },
+  "B1-1717": {
+    "ex": "Spread a crisp cotton sheet over the mattress before tucking in the corners.",
+    "ext": "Köşeleri sıkıştırmadan önce yatağın üzerine tertemiz pamuklu bir çarşaf ser.",
+    "exs": [
+      { "k": "q", "en": "Could you hand me a blank sheet of graph paper for this geometry sketch?", "tr": "Bu geometri çizimi için bana boş bir milimetrik kâğıt yaprağı uzatabilir misin?" },
+      { "k": "sense", "l": "tek yaprak kâğıt (a sheet of paper)", "en": "Write your student ID clearly at the top of every exam answer sheet.", "tr": "Her sınav cevap kâğıdının üstüne öğrenci numaranı açıkça yaz." },
+      { "k": "sense", "l": "ince metal / cam / buz tabakası (a sheet of ice/metal)", "en": "Overnight rain froze into a thin sheet of ice across the bridge deck.", "tr": "Gece yağan yağmur köprü tabliyesinin üzerinde ince bir buz tabakasına dönüştü." },
+      { "k": "sense", "l": "e-tablo / veri çizelgesi (spreadsheet / balance sheet)", "en": "Check the monthly expense sheet before ordering extra lab supplies.", "tr": "Ek laboratuvar malzemesi sipariş etmeden önce aylık gider çizelgesini kontrol et." }
+    ]
+  },
+  "B1-1807": {
+    "ex": "Most of his pronunciation mistakes stem from translating directly from Turkish.",
+    "ext": "Telaffuz hatalarının çoğu doğrudan Türkçeden çeviri yapmaktan kaynaklanıyor.",
+    "exs": [
+      { "k": "q", "en": "Did the sudden project delay stem from late parts or a software bug?", "tr": "Ani proje gecikmesi geç gelen parçalardan mı yoksa bir yazılım hatasından mı kaynaklandı?" },
+      { "k": "sense", "l": "isim: bitki sapı / kadeh sapı", "en": "Trim two centimeters off each rose stem at an angle before placing them in water.", "tr": "Gülleri suya koymadan önce her sapın ucundan iki santimetreyi çapraz kes." },
+      { "k": "sense", "l": "fiil: akışı / yayılımı durdurmak (stem the flow/tide)", "en": "Quick temporary repairs helped stem the leak until the plumber arrived.", "tr": "Hızlı geçici onarımlar tesisatçı gelene kadar sızıntıyı durdurmaya yardımcı oldu." },
+      { "k": "warn", "l": "stem FROM (bir nedenden doğmak) & çift 'm': stemmed, stemming", "en": "Her passion for marine biology stemmed from childhood summers spent snorkeling.", "tr": "Deniz biyolojisine olan tutkusu şnorkelle yüzerek geçen çocukluk yazlarından doğdu.", "n": "EDAT & YAZIM: 'kaynaklanmak' anlamında mutlaka 'stem FROM' kullanılır. Geçmişte 'm' çiftlenir: stemmed, stemming." }
+    ]
+  },
+  "B1-1822": {
+    "ex": "Short breathing breaks and brisk walks really help lower exam stress.",
+    "ext": "Kısa nefes molaları ve tempolu yürüyüşler sınav stresini düşürmeye gerçekten yardımcı oluyor.",
+    "exs": [
+      { "k": "q", "en": "On which syllable do you put the word stress in 'photograph' versus 'photography'?", "tr": "'Photograph' ile 'photography' kelimelerinde kelime vurgusunu hangi heceye koyarsın?" },
+      { "k": "sense", "l": "dil bilgisinde hece / kelime vurgusu (word stress)", "en": "Shifting the stress from the first to the second syllable changes 'REcord' into 'reCORD'.", "tr": "Vurguyu birinci heceden ikinci heceye kaydırmak isim olan 'REcord'ı fiil 'reCORD'a dönüştürür." },
+      { "k": "sense", "l": "mühendislik: mekanik gerilme / zorlanma", "en": "Civil engineers calculate how much wind stress a suspension bridge cable can safely carry.", "tr": "İnşaat mühendisleri bir asma köprü kablosunun ne kadar rüzgâr gerilmesini güvenle taşıyabileceğini hesaplar." },
+      { "k": "sense", "l": "kalıp: baskı/stres altında (under stress)", "en": "Even under heavy deadline stress, she stayed remarkably polite to everyone.", "tr": "Yoğun teslim tarihi stresi altında bile herkese karşı dikkate değer biçimde nazik kaldı." }
+    ]
+  },
+  "B1-1880": {
+    "ex": "Everyone at the office expressed deep sympathy when they heard about his grandfather's passing.",
+    "ext": "Dedesinin vefatını duyduklarında ofisteki herkes derin başsağlığı ve anlayışını iletti.",
+    "exs": [
+      { "k": "q", "en": "Why did the audience feel immediate sympathy for the struggling young musician?", "tr": "İzleyiciler zorlanan genç müzisyene karşı neden anında bir empati ve şefkat hissetti?" },
+      { "k": "sense", "l": "destek / anlayış göstermek (in sympathy with / have no sympathy for)", "en": "I have no sympathy for drivers who block bicycle lanes just to buy coffee.", "tr": "Sırf kahve almak için bisiklet yollarını kapatan sürücülere hiç anlayış göstermiyorum." },
+      { "k": "warn", "l": "YALANCI EŞDEĞER: 'sympathy' = 'sempatik / sevimli' DEĞİLDİR!", "en": "She sent a warm card of sympathy after our friend broke his arm on the ski slope.", "tr": "Arkadaşımız kayak pistinde kolunu kırdıktan sonra sıcak bir geçmiş olsun kartı gönderdi.", "n": "BÜYÜK TÜRKÇE TUZAĞI: Türkçede 'sempati' = hoşlanma/sevimlilik demektir, ama İngilizcede 'sympathy' = ACIYI PAYLAŞMA, HALDEN ANLAMA, BAŞSAĞLIĞI demektir! 'Sempatik biri' için asla 'sympathetic' deme; 'likeable / friendly / charming' kullan!" }
+    ]
+  },
+  "B1-2074": {
+    "ex": "Please turn down the television volume slightly — the baby just fell asleep.",
+    "ext": "Lütfen televizyonun ses seviyesini biraz kıs — bebek az önce uykuya daldı.",
+    "exs": [
+      { "k": "q", "en": "How do you calculate the exact volume of a cylindrical water tank?", "tr": "Silindirik bir su deposunun kesin hacmini nasıl hesaplarsın?" },
+      { "k": "sense", "l": "fizik / matematik: hacim (volume = length × width × height)", "en": "Water expands slightly in volume when it freezes into solid ice.", "tr": "Su katı buza donduğunda hacim olarak hafifçe genleşir." },
+      { "k": "sense", "l": "kitap cildi (Volume 1 / a three-volume encyclopedia)", "en": "I borrowed the second volume of the world history encyclopedia from the campus library.", "tr": "Kampüs kütüphanesinden dünya tarihi ansiklopedisinin ikinci cildini ödünç aldım." },
+      { "k": "sense", "l": "miktar / yoğunluk (high volume of traffic/orders)", "en": "Online bookstores handle a massive volume of orders during the first week of university.", "tr": "Çevrimiçi kitapçılar üniversitenin ilk haftasında çok büyük bir sipariş hacmini yönetir." },
+      { "k": "sense", "l": "deyim: çok şey anlatmak (speak volumes)", "en": "Her calm, prepared answers spoke volumes about how seriously she took the internship.", "tr": "Sakin ve hazırlıklı yanıtları stajı ne kadar ciddiye aldığını açıkça ortaya koydu." }
+    ]
+  },
+  "B1-2083": {
+    "ex": "Weather alerts warned coastal drivers about sudden gusts and slippery roads.",
+    "ext": "Hava durumu uyarıları kıyı sürücülerini ani rüzgâr hamleleri ve kaygan yollar konusunda uyardı.",
+    "exs": [
+      { "k": "q", "en": "Did the tour guide warn everyone not to feed the wild deer in the park?", "tr": "Tur rehberi herkesi parktaki yaban geyiklerini beslememeleri konusunda uyardı mı?" },
+      { "k": "sense", "l": "yapmaması için uyarmak (warn sb NOT to + V1)", "en": "My doctor warned me not to lift heavy boxes for at least two weeks.", "tr": "Doktorum bana en az iki hafta boyunca ağır kutular kaldırmamamı tembihledi." },
+      { "k": "sense", "l": "tehlikeye karşı uyarmak (warn sb against + V-ing)", "en": "Cybersecurity experts warn users against clicking unknown shortened links.", "tr": "Siber güvenlik uzmanları kullanıcıları bilinmeyen kısaltılmış bağlantılara tıklamaya karşı uyarıyor." },
+      { "k": "warn", "l": "warn sb ABOUT/OF sth — warn sb NOT TO do (asla 'warn to not' değil!)", "en": "The lifeguard warned swimmers about the strong current and warned them not to swim past the red flags.", "tr": "Cankurtaran yüzücüleri güçlü akıntı konusunda uyardı ve kırmızı bayrakların ötesine yüzmemeleri için ikaz etti.", "n": "GRAMER KURALI: Olumsuz uyarıda 'not' mutlaka 'to'dan ÖNCE gelir: 'warn sb NOT to touch' (asla 'to not' değil). Edatları: 'warn sb about/of danger' ve 'warn sb against + V-ing'." }
+    ]
+  }
+}

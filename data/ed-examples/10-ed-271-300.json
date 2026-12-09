@@ -1,0 +1,272 @@
+{
+  "ED-271": {
+    "exs": [
+      { "k": "ex", "en": "Always mention at the bakery if anyone at your table is allergic to tree nuts.", "tr": "Masanızda kuruyemişlere alerjisi olan biri varsa fırında mutlaka belirtin." },
+      { "k": "sense", "l": "Mevsimsel / evcil hayvan alerjisi", "en": "He adores cats, even though he's terribly allergic to pet dander.", "tr": "Evcil hayvan tüyüne fena halde alerjisi olmasına rağmen kedilere bayılıyor." },
+      { "k": "dial", "en": "A: Can I offer you some homemade strawberry jam? / B: Looks amazing, though I'm actually allergic to strawberries.", "tr": "A: Sana ev yapımı çilek reçeli ikram edebilir miyim? / B: Harika görünüyor ama aslında çileğe alerjim var." },
+      { "k": "q", "en": "Did the nurse ask whether you're allergic to any common antibiotics?", "tr": "Hemşire yaygın antibiyotiklerden herhangi birine alerjin olup olmadığını sordu mu?" },
+      { "k": "warn", "l": "Edat tuzağı: allergic for / against değil", "bad": "My brother is allergic against spring pollen.", "good": "My brother is allergic to spring pollen.", "en": "More cafés now offer oat milk for guests who are allergic to dairy.", "tr": "Artık daha fazla kafe süt ürünlerine alerjisi olan misafirler için yulaf sütü sunuyor.", "n": "'...e alerjisi olmak' için 'against' veya 'for' değil daima 'allergic to' kullanılır." }
+    ]
+  },
+  "ED-272": {
+    "exs": [
+      { "k": "ex", "en": "A single casual conversation at that workshop led to a five-year creative partnership.", "tr": "O atölyedeki tek bir ayaküstü sohbet beş yıllık yaratıcı bir ortaklığa yol açtı." },
+      { "k": "sense", "l": "Fiziksel yön: ...e çıkmak", "en": "Follow the narrow cobblestone alley behind the mosque—it leads straight to the harbor.", "tr": "Caminin arkasındaki dar Arnavut kaldırımlı sokağı izle—doğruca limana çıkar." },
+      { "k": "dial", "en": "A: Why are you so strict about writing down meeting notes? / B: Because vague verbal promises always lead to messy misunderstandings.", "tr": "A: Toplantı notlarını yazma konusunda neden bu kadar katısın? / B: Çünkü muğlak sözlü vaatler her zaman karmaşık yanlış anlaşılmalara yol açar." },
+      { "k": "q", "en": "What unexpected detour in your life led to something you're now deeply grateful for?", "tr": "Hayatındaki hangi beklenmedik sapma bugün derinden minnettar olduğun bir şeye yol açtı?" },
+      { "k": "warn", "l": "Zaman çekimi + '-ing': led (lead değil)", "bad": "Too much sugar can lead to gain weight.", "good": "Too much sugar can lead to gaining weight.", "en": "Chronic dehydration can quietly lead to afternoon fatigue and dull headaches.", "tr": "Kronik susuzluk sessizce öğleden sonra yorgunluğuna ve künt baş ağrılarına yol açabilir.", "n": "'Lead' geçmiş zamanı 'led'dir ('leaded' değil) ve 'lead to' sonrası fiil gelirse '-ing' alır ('lead to gaining')." }
+    ]
+  },
+  "ED-273": {
+    "exs": [
+      { "k": "ex", "en": "Locals still refer to the bridge by its old nineteenth-century nickname.", "tr": "Yerliler köprüden hâlâ on dokuzuncu yüzyıldaki eski lakabıyla söz ediyor." },
+      { "k": "sense", "l": "Kaynak / nota başvurmak", "en": "She spoke for forty minutes without once referring to her index cards.", "tr": "Not kartlarına bir kez bile bakmadan kırk dakika boyunca konuştu." },
+      { "k": "dial", "en": "A: You mentioned a shortcut through the park earlier. / B: Oh, I was referring to the paved bike path behind the tennis courts.", "tr": "A: Az önce parkın içinden bir kestirmeden bahsettin. / B: Ha, tenis kortlarının arkasındaki asfalt bisiklet yolunu kastediyordum." },
+      { "k": "q", "en": "Which clause in the rental contract are you referring to right now?", "tr": "Şu an kira sözleşmesindeki hangi maddeye atıfta bulunuyorsun?" },
+      { "k": "warn", "l": "Edat + yazım: referred / referring (çift r)", "bad": "What chapter were you refering about?", "good": "What chapter were you referring to?", "en": "In academic papers, always cite the exact study you're referring to.", "tr": "Akademik makalelerde atıfta bulunduğun çalışmayı her zaman tam olarak kaynak göster.", "n": "'Refer' daima 'to' alır (asla 'about' değil) ve '-ed / -ing' ekinde 'r' çiftlenir: 'referred', 'referring'." }
+    ]
+  },
+  "ED-274": {
+    "exs": [
+      { "k": "ex", "en": "The pharmacist patiently explained the dosage schedule to my grandmother twice.", "tr": "Eczacı dozaj takvimini anneanneme sabırla iki kez açıkladı." },
+      { "k": "sense", "l": "Karmaşık konuyu sadeleştirmek", "en": "If you can't explain an idea simply to a ten-year-old, you probably need to refine it.", "tr": "Bir fikri on yaşındaki bir çocuğa sade biçimde açıklayamıyorsan muhtemelen üzerinde biraz daha çalışman gerekir." },
+      { "k": "dial", "en": "A: I'm still confused about how compound interest works. / B: Grab a napkin—I'll explain it to you in sixty seconds.", "tr": "A: Bileşik faizin nasıl işlediği konusunda hâlâ kafam karışık. / B: Bir peçete al—sana altmış saniyede açıklayayım." },
+      { "k": "q", "en": "How did you explain the sudden change of plans to the rest of the family?", "tr": "Ani plan değişikliğini ailenin geri kalanına nasıl açıkladın?" },
+      { "k": "warn", "l": "Klasik 1 numaralı tuzak: explain me ASLA olmaz!", "bad": "Can you explain me how this button works?", "good": "Can you explain to me how this button works?", "en": "He explained the whole billing mix-up to the customer and waived the late fee.", "tr": "Tüm fatura karışıklığını müşteriye açıkladı ve gecikme ücretini sildi.", "n": "'Tell me' doğrudur ama 'explain me' ASLA doğru değildir! Kişi mutlaka 'to' ile bağlanır: 'explain (something) to (someone)'." }
+    ]
+  },
+  "ED-275": {
+    "exs": [
+      { "k": "ex", "en": "The airline emailed every passenger to apologize to them for the six-hour runway delay.", "tr": "Havayolu altı saatlik pist gecikmesi için tüm yolculardan özür dilemek üzere e-posta gönderdi." },
+      { "k": "sense", "l": "Kişisel hata sonrası özür", "en": "I called Deniz right away to apologize to him for snapping during a stressful morning.", "tr": "Stresli bir sabahta terslediğim için ondan özür dilemek üzere Deniz'i hemen aradım." },
+      { "k": "dial", "en": "A: Did Marco ever clear the air with Sofia? / B: Yeah, he brought flowers and apologized to her for forgetting their anniversary.", "tr": "A: Marco sonunda Sofia'yla arayı düzeltti mi? / B: Evet, çiçek getirdi ve yıldönümlerini unuttuğu için ondan özür diledi." },
+      { "k": "q", "en": "Have you apologized to your neighbor for leaving the porch light shining into their window?", "tr": "Veranda ışığını onların penceresine vuracak şekilde açık bıraktığın için komşundan özür diledin mi?" },
+      { "k": "warn", "l": "Çift edat tuzağı: apologize someone değil", "bad": "He apologized his teacher about arriving late.", "good": "He apologized to his teacher for arriving late.", "en": "A real leader apologizes to the team for a bad call instead of pointing fingers.", "tr": "Gerçek bir lider başkalarını suçlamak yerine kötü bir karar için ekipten özür diler.", "n": "Kişiden özür dilerken 'to', sebep için 'for' şarttır: 'apologize to (someone) for (something / -ing)'." }
+    ]
+  },
+  "ED-276": {
+    "exs": [
+      { "k": "ex", "en": "Fans reacted to the surprise album drop with an instant wave of midnight listening parties.", "tr": "Hayranlar sürpriz albüm çıkışına anında gece yarısı dinleme partileriyle tepki verdi." },
+      { "k": "sense", "l": "Biyolojik / kimyasal tepki", "en": "Sensitive skin often reacts badly to heavily scented laundry detergents.", "tr": "Hassas ciltler çoğu zaman yoğun parfümlü çamaşır deterjanlarına kötü tepki verir." },
+      { "k": "dial", "en": "A: How did your parents react to the news about your transfer to Madrid? / B: Mostly excited, though Mom immediately started checking flight prices.", "tr": "A: Anne baban Madrid'e tayin haberine nasıl tepki verdi? / B: Çoğunlukla heyecanlandılar ama annem hemen uçak biletlerine bakmaya başladı." },
+      { "k": "q", "en": "How did regular customers react to the café switching to reusable glass cups?", "tr": "Müdavim müşteriler kafenin tekrar kullanılabilir cam bardaklara geçmesine nasıl tepki verdi?" },
+      { "k": "warn", "l": "Edat tuzağı: react against / on yerine", "bad": "Nobody knew how the market would react against the hike.", "good": "Nobody knew how the market would react to the hike.", "en": "You can't always control what happens, only how thoughtfully you react to it.", "tr": "Ne olacağını her zaman kontrol edemezsin, yalnızca ona ne kadar sağduyulu tepki vereceğini seçebilirsin.", "n": "'...e tepki vermek' için temel ve en doğal kalıp 'react to'dur ('react against' sadece bilinçli isyan/karşı duruş içindir)." }
+    ]
+  },
+  "ED-277": {
+    "exs": [
+      { "k": "ex", "en": "Growing up near train tracks meant I was totally used to the rumble of passing freight cars.", "tr": "Tren raylarının yanında büyümek geçen yük vagonlarının uğultusuna tamamen alışkın olmam demekti." },
+      { "k": "sense", "l": "İklime / tempoya alışkınlık", "en": "Locals are used to sudden afternoon showers and never leave home without a tiny umbrella.", "tr": "Yerliler ani öğleden sonra sağanaklarına alışkındır ve evden minik şemsiye olmadan hiç çıkmazlar." },
+      { "k": "dial", "en": "A: Doesn't the six a.m. rooster next door drive you crazy? / B: At first it did, though I'm completely used to it now.", "tr": "A: Yan komşunun sabah altı horozu seni çıldırtmıyor mu? / B: Başta öyleydi ama şimdi tamamen alıştım." },
+      { "k": "q", "en": "Are you used to the dry winter air here yet, or do you still need a humidifier?", "tr": "Buradaki kuru kış havasına alıştın mı yoksa hâlâ hava nemlendiriciye ihtiyacın oluyor mu?" },
+      { "k": "warn", "l": "Anlam farkı: 'used to do' vs 'be used to + isim'", "bad": "I am used to the cold weather since I lived in Erzurum.", "good": "I am used to cold weather because I lived in Erzurum.", "en": "Once you're used to keyboard shortcuts, clicking through five menus feels painfully slow.", "tr": "Klavye kısayollarına bir kez alışınca beş menüye tek tek tıklamak dayanılmaz derecede yavaş geliyor.", "n": "'I used to live...' = eskiden yaşardım; 'I am used to + isim/-ing' = şu an alışkınım! Önündeki 'be / get' anlamı tamamen değiştirir." }
+    ]
+  },
+  "ED-278": {
+    "exs": [
+      { "k": "ex", "en": "Even seasoned hikers admit they're slightly afraid of crossing narrow suspension bridges.", "tr": "Tecrübeli yürüyüşçüler bile dar asma köprülerden geçmekten hafifçe korktuklarını itiraf ediyor." },
+      { "k": "sense", "l": "Çekinmek / cesaret edememek", "en": "Never be afraid of asking a basic question in class—half the room is wondering the exact same thing.", "tr": "Derste temel bir soru sormaktan asla korkma—sınıfın yarısı tam olarak aynı şeyi merak ediyor." },
+      { "k": "dial", "en": "A: Why won't you get in the kayak with us? / B: Don't laugh, I've been afraid of deep water ever since I was a kid.", "tr": "A: Bizimle kanoya neden binmiyorsun? / B: Gülme ama çocukluğumdan beri derin sudan korkarım." },
+      { "k": "q", "en": "What were you terrified of as a child that you aren't afraid of at all today?", "tr": "Çocukken ödünü koparan ama bugün hiç korkmadığın şey neydi?" },
+      { "k": "warn", "l": "Edat tuzağı: afraid from asla olmaz!", "bad": "My little dog is afraid from loud fireworks.", "good": "My little dog is afraid of loud fireworks.", "en": "She's not afraid of starting over in a brand-new field at thirty-five.", "tr": "Otuz beş yaşında yepyeni bir alanda sıfırdan başlamaktan korkmuyor.", "n": "Türkçe '...den korkmak' yüzünden 'afraid from' demek çok yaygın bir hatadır; doğrusu her zaman 'afraid of'tur." }
+    ]
+  },
+  "ED-279": {
+    "exs": [
+      { "k": "ex", "en": "Her parents beamed from the front row, clearly proud of every late night she had put in.", "tr": "Anne babası ön sıradan ışıl ışıl gülümsüyordu; geç saatlere kadar verdiği her emekten gurur duydukları belliydi." },
+      { "k": "sense", "l": "Eserinden / emeğinden gurur duymak", "en": "Even though the wooden bench is slightly lopsided, I'm still ridiculously proud of building it myself.", "tr": "Ahşap bank hafifçe yamuk olsa da onu kendi başıma yaptığım için hâlâ acayip gururluyum." },
+      { "k": "dial", "en": "A: I finally finished my first five-kilometer run without walking! / B: That's huge—I'm so proud of you!", "tr": "A: Sonunda yürümeden ilk beş kilometrelik koşumu bitirdim! / B: Bu muazzam—seninle çok gurur duyuyorum!" },
+      { "k": "q", "en": "What quiet accomplishment from this past year are you most proud of?", "tr": "Geçtiğimiz yılda sessiz sedasız başardığın ve en çok gurur duyduğun şey ne?" },
+      { "k": "warn", "l": "Edat tuzağı: proud with / from değil", "bad": "We are all very proud with your hard work.", "good": "We are all very proud of your hard work.", "en": "The town is fiercely proud of its centuries-old stone pottery tradition.", "tr": "Kasaba yüzyıllık taş çömlekçilik geleneğiyle tutkuyla gurur duyuyor.", "n": "Türkçe '...ile gurur duymak' yüzünden 'proud with' denmez; daima 'proud of' kullanılır." }
+    ]
+  },
+  "ED-280": {
+    "exs": [
+      { "k": "ex", "en": "Half the neighborhood is tired of construction trucks blocking the corner every morning.", "tr": "Mahallenin yarısı her sabah köşeyi kapatan inşaat kamyonlarından bıkmış durumda." },
+      { "k": "sense", "l": "Aynı rutinden usanmak", "en": "After six years of gray winters, he grew tired of scraping ice off his windshield.", "tr": "Altı yıllık gri kıştan sonra ön camdan buz kazımaktan usandı." },
+      { "k": "dial", "en": "A: Why did you finally delete that social app? / B: I just got tired of seeing endless ads and zero posts from real friends.", "tr": "A: O sosyal uygulamayı sonunda neden sildin? / B: Bitmeyen reklamlar görüp gerçek arkadaşlardan sıfır paylaşım görmekten bıktım sadece." },
+      { "k": "q", "en": "What everyday annoyance are you completely tired of dealing with?", "tr": "Uğraşmaktan tamamen bıktığın günlük sıkıntı hangisi?" },
+      { "k": "warn", "l": "Edat tuzağı: tired from vs tired of", "bad": "I'm really tired from listening to constant complaints.", "good": "I'm really tired of listening to constant complaints.", "en": "Honestly, I'm tired of pretending I understand crypto charts when I clearly don't.", "tr": "Açıkçası kripto grafiklerini hiç anlamadığım halde anlıyormuş gibi yapmaktan bıktım.", "n": "'Tired from' = fiziksel yorgunluk ('tired from running'); 'tired of + isim/-ing' = bir şeyden bıkmak, usanmak!" }
+    ]
+  },
+  "ED-281": {
+    "exs": [
+      { "k": "ex", "en": "Many renters aren't even aware of their legal right to get their security deposit back with interest.", "tr": "Birçok kiracı depozitosunu faiziyle geri alma yasal hakkının farkında bile değil." },
+      { "k": "sense", "l": "Bilinçlenmek / farkına varmak", "en": "Once you become aware of filler words in your speech, you start catching them automatically.", "tr": "Konuşmandaki dolgu kelimelerin farkına bir kez vardığında onları otomatik olarak yakalamaya başlarsın." },
+      { "k": "dial", "en": "A: Did anyone tell the catering team about the vegan guests? / B: Yes, the chef is aware of it and prepped a separate menu.", "tr": "A: İkram ekibine vegan misafirlerden bahseden oldu mu? / B: Evet, şef bunun farkında ve ayrı bir menü hazırladı." },
+      { "k": "q", "en": "Were you aware of the shortcut through the pedestrian tunnel behind the museum?", "tr": "Müzenin arkasındaki yaya tünelinden geçen kestirmenin farkında mıydın?" },
+      { "k": "warn", "l": "Edat tuzağı: aware about / from değil", "bad": "Please make sure everyone is aware about the new gate.", "good": "Please make sure everyone is aware of the new gate.", "en": "Being quietly aware of how your tone lands in a tense room is an underrated leadership skill.", "tr": "Gergin bir odada ses tonunun nasıl algılandığının sessizce farkında olmak değeri az bilinen bir liderlik becerisidir.", "n": "'...in farkında olmak' için 'about' değil mutlaka 'of' kullanılır: 'aware of something' (veya 'aware that + cümle')." }
+    ]
+  },
+  "ED-282": {
+    "exs": [
+      { "k": "ex", "en": "You rarely discover what you're truly capable of until a comfortable backup plan disappears.", "tr": "Rahat bir B planı ortadan kalkana kadar gerçekten neler yapabileceğini nadiren keşfedersin." },
+      { "k": "sense", "l": "Teknik kapasite", "en": "This pocket-sized battery pack is capable of charging a laptop twice on a single hike.", "tr": "Bu cep boyutundaki pil paketi tek bir yürüyüşte bir dizüstü bilgisayarı iki kez şarj etme kapasitesine sahip." },
+      { "k": "dial", "en": "A: Do you think the new intern can run Friday's client demo solo? / B: Easily—she's more than capable of handling every question.", "tr": "A: Sence yeni stajyer cuma günkü müşteri demosunu tek başına yürütebilir mi? / B: Rahatlıkla—her sorunun altından kalkacak kapasiteden fazlasına sahip." },
+      { "k": "q", "en": "Is that tiny electric scooter really capable of climbing the hill up to your street?", "tr": "O minik elektrikli scooter gerçekten sokağına çıkan yokuşu tırmanabilecek güçte mi?" },
+      { "k": "warn", "l": "Edat + '-ing': capable of + -ing (capable to değil)", "bad": "He is capable to design the whole website alone.", "good": "He is capable of designing the whole website alone.", "en": "Even older smartphones are capable of shooting surprisingly crisp night photos with a tripod.", "tr": "Eski akıllı telefonlar bile bir tripodla şaşırtıcı derecede net gece fotoğrafları çekebilir.", "n": "'Able to do' iken 'capable' ASLA 'to' almaz; mutlaka 'capable of + isim / -ing' kullanılır!" }
+    ]
+  },
+  "ED-283": {
+    "exs": [
+      { "k": "ex", "en": "A traditional Turkish breakfast consists of olives, fresh tomatoes, cheeses, honey, and endless tea.", "tr": "Geleneksel bir Türk kahvaltısı zeytin, taze domates, peynirler, bal ve bitmeyen çaydan oluşur." },
+      { "k": "sense", "l": "Sınav / program içeriği", "en": "The certification exam consists of three timed writing tasks and a brief oral interview.", "tr": "Sertifika sınavı üç süreli yazma görevi ve kısa bir sözlü mülakattan oluşuyor." },
+      { "k": "dial", "en": "A: What does the starter toolkit actually consist of? / B: Just a solid wrench set, six drill bits, and a sturdy canvas bag.", "tr": "A: Başlangıç alet çantası aslında nelerden oluşuyor? / B: Sadece sağlam bir anahtar takımı, altı matkap ucu ve dayanıklı bir bez çanta." },
+      { "k": "q", "en": "How many modules does the online data-analysis course consist of?", "tr": "Çevrimiçi veri analizi kursu kaç modülden oluşuyor?" },
+      { "k": "warn", "l": "Etken fiil + edat: is consisted of / consist from değil!", "bad": "The committee is consisted of five engineers.", "good": "The committee consists of five engineers.", "en": "Her morning routine consists of twenty minutes of stretching and a quiet cup of black coffee.", "tr": "Sabah rutini yirmi dakikalık esneme ve sessiz bir fincan sade kahveden oluşuyor.", "n": "'Consist of' ASLA edilgen yapılmaz ('is consisted of' yanlıştır) ve 'from' almaz; doğrudan 'consists of' kullanılır." }
+    ]
+  },
+  "ED-284": {
+    "exs": [
+      { "k": "ex", "en": "The smell of roasted chestnuts on a rainy evening always reminds me of childhood walks in Beyoğlu.", "tr": "Yağmurlu bir akşamda kavrulmuş kestane kokusu bana hep çocukluğumdaki Beyoğlu yürüyüşlerini anımsatır." },
+      { "k": "sense", "l": "Benzerlik çağrışımı", "en": "Your laugh reminds me so much of my younger cousin—you even tilt your head the same way.", "tr": "Gülüşün bana küçük kuzenimi o kadar hatırlatıyor ki—başını bile aynı şekilde eğiyorsun." },
+      { "k": "dial", "en": "A: Why did you stop and stare at that blue wooden shutter? / B: It reminds me of the old summer house my grandparents sold years ago.", "tr": "A: O mavi ahşap panjura neden durup daldın? / B: Büyükannemlerin yıllar önce sattığı eski yazlığı anımsattı." },
+      { "k": "q", "en": "Which song instantly reminds you of your favorite summer vacation?", "tr": "Hangi şarkı sana anında en sevdiğin yaz tatilini çağrıştırıyor?" },
+      { "k": "warn", "l": "Nesne şart: remind of yerine remind someone of", "bad": "This spice reminds of my mom's kitchen.", "good": "This spice reminds me of my mom's kitchen.", "en": "That old sepia photo reminds us of how quickly the skyline has changed.", "tr": "O eski sepya fotoğraf bize şehir siluetinin ne kadar çabuk değiştiğini hatırlatıyor.", "n": "'Remind' tek başına 'remind of' olmaz; araya kime hatırlattığı mutlaka girer: 'remind + kişi + of + şey'." }
+    ]
+  },
+  "ED-285": {
+    "exs": [
+      { "k": "ex", "en": "I'm honestly a little jealous of anyone who can fall asleep within two minutes on a plane.", "tr": "Uçakta iki dakika içinde uykuya dalabilen herkese açıkçası biraz imreniyorum." },
+      { "k": "sense", "l": "Kardeş / başarı kıskançlığı", "en": "Instead of feeling jealous of her promotion, her closest friend threw her a dinner party.", "tr": "Terfisini kıskanmak yerine en yakın arkadaşı ona bir akşam yemeği partisi düzenledi." },
+      { "k": "dial", "en": "A: You're working from a sunlit balcony in Bodrum all week?! / B: Guilty—I knew you'd be jealous of my temporary office.", "tr": "A: Bütün hafta Bodrum'da güneşli bir balkondan mı çalışıyorsun?! / B: Suçluyum—geçici ofisimi kıskanacağını biliyordum." },
+      { "k": "q", "en": "Have you ever felt quietly jealous of a friend's talent and used it as motivation?", "tr": "Hiç bir arkadaşının yeteneğini içten içe kıskanıp bunu motivasyona çevirdin mi?" },
+      { "k": "warn", "l": "Edat tuzağı: jealous from / to değil", "bad": "He was secretly jealous from his brother's guitar skills.", "good": "He was secretly jealous of his brother's guitar skills.", "en": "Our cat gets hilariously jealous of the laptop whenever I spend too long typing.", "tr": "Kedimiz ne zaman bilgisayarda fazla uzun yazsam dizüstü bilgisayarı komik biçimde kıskanıyor.", "n": "'...i / ...den kıskanmak' için 'from' veya 'about' değil mutlaka 'jealous of' kullanılır." }
+    ]
+  },
+  "ED-286": {
+    "exs": [
+      { "k": "ex", "en": "The attic was full of dusty photo albums, vinyl records, and postcards from the nineteen-eighties.", "tr": "Tavan arası tozlu fotoğraf albümleri, plaklar ve seksenlerden kalma kartpostallarla doluydu." },
+      { "k": "sense", "l": "Duygu / enerji dolu", "en": "Even after a ten-hour shift, our barista is somehow always full of warmth and jokes.", "tr": "On saatlik vardiyadan sonra bile baristamız bir şekilde hep sıcaklık ve espri dolu." },
+      { "k": "dial", "en": "A: How's the new indie bookshop downtown? / B: Incredible—it's full of rare architecture books you can't find anywhere else.", "tr": "A: Şehir merkezindeki yeni bağımsız kitapçı nasıl? / B: Harika—başka hiçbir yerde bulamayacağın nadir mimarlık kitaplarıyla dolu." },
+      { "k": "q", "en": "Why is my kitchen junk drawer still full of mystery keys nobody recognizes?", "tr": "Mutfağımdaki ıvır zıvır çekmecesi neden hâlâ kimsenin tanımadığı gizemli anahtarlarla dolu?" },
+      { "k": "warn", "l": "Edat tuzağı: full with asla olmaz!", "bad": "The basket was full with freshly picked figs.", "good": "The basket was full of freshly picked figs.", "en": "Life is full of tiny turning points that only make sense when you glance backward.", "tr": "Hayat yalnızca geriye dönüp baktığında anlam kazanan küçük dönüm noktalarıyla doludur.", "n": "'Filled with' doğrudur ama 'full' ASLA 'with' almaz! Mutlaka 'full of' kullanılır." }
+    ]
+  },
+  "ED-287": {
+    "exs": [
+      { "k": "ex", "en": "Critics accused the stadium owners of quietly doubling ticket prices right before the finals.", "tr": "Eleştirmenler stadyum sahiplerini finallerden hemen önce bilet fiyatlarını sessizce ikiye katlamakla suçladı." },
+      { "k": "sense", "l": "Haksız suçlama", "en": "You can't accuse someone of cutting corners without looking at the actual inspection logs.", "tr": "Gerçek denetim kayıtlarına bakmadan birini işten kaytarmakla suçlayamazsın." },
+      { "k": "dial", "en": "A: Why did Nadia storm out of the budget meeting? / B: Because someone accused her of hiding the vendor quotes.", "tr": "A: Nadia bütçe toplantısından neden hışımla çıktı? / B: Çünkü birisi onu tedarikçi tekliflerini gizlemekle suçladı." },
+      { "k": "q", "en": "Has anyone ever unfairly accused you of something you didn't even know about?", "tr": "Birisi seni haberin bile olmayan bir şeyle haksız yere suçladı mı hiç?" },
+      { "k": "warn", "l": "Edat tuzağı: accuse with / for değil", "bad": "They accused the driver with speeding through the zone.", "good": "They accused the driver of speeding through the zone.", "en": "Nobody could ever accuse him of lacking enthusiasm—he shows up an hour early every day.", "tr": "Kimse onu heves eksikliğiyle suçlayamaz—her gün bir saat erken geliyor.", "n": "Türkçe '...ile suçlamak' yüzünden 'accuse with' demek çok yaygındır ama yanlıştır; doğrusu 'accuse someone of + isim / -ing'." }
+    ]
+  },
+  "ED-288": {
+    "exs": [
+      { "k": "ex", "en": "Not everyone in the neighborhood approved of turning the quiet corner lot into a late-night bar.", "tr": "Mahalledeki herkes sakin köşe arsayı gece geç saatlere kadar açık bir bara dönüştürmeyi onaylamadı." },
+      { "k": "sense", "l": "Aile / kişisel onay", "en": "You don't need every relative to approve of your career switch for it to be the right move.", "tr": "Kariyer değişikliğinin doğru adım olması için her akrabanın onu onaylamasına gerek yok." },
+      { "k": "dial", "en": "A: Did the building committee approve of installing rooftop solar panels? / B: Surprisingly, yes—every single resident voted in favor.", "tr": "A: Bina yönetimi çatıya güneş paneli takılmasını onayladı mı? / B: Şaşırtıcı biçimde evet—tek tek her sakin lehte oy kullandı." },
+      { "k": "q", "en": "Do your parents approve of your plan to take a gap year before graduate school?", "tr": "Anne baban yüksek lisanstan önce bir yıl ara verme planını onaylıyor mu?" },
+      { "k": "warn", "l": "Anlam farkı: approve (resmi) vs approve of (tasvip)", "bad": "I don't approve about letting kids drink energy drinks.", "good": "I don't approve of letting kids drink energy drinks.", "en": "Even strict art teachers approved of how playfully she mixed collage with watercolor.", "tr": "Katı sanat öğretmenleri bile kolajla suluboyayı ne kadar eğlenceli harmanladığını tasvip etti.", "n": "'Approve + belge/bütçe' = resmi imzayla onaylamak; 'approve of + davranış/karar' = uygun bulmak, tasvip etmektir." }
+    ]
+  },
+  "ED-289": {
+    "exs": [
+      { "k": "ex", "en": "We stood under the awning for twenty minutes waiting for the summer downpour to ease up.", "tr": "Yaz sağanağının dinmesini bekleyerek tentenin altında yirmi dakika durduk." },
+      { "k": "sense", "l": "Haber / onay beklemek", "en": "She's still waiting for official confirmation from the embassy before booking her flight.", "tr": "Uçağını ayırtmadan önce hâlâ büyükelçilikten resmi onay bekliyor." },
+      { "k": "dial", "en": "A: Should we start eating while the soup is hot? / B: Let's wait for Kerem—he just texted that he's parking outside.", "tr": "A: Çorba sıcakken yemeğe başlayalım mı? / B: Kerem'i bekleyelim—az önce dışarıda park ettiğini yazdı." },
+      { "k": "q", "en": "What upcoming album or film have you been waiting for all year?", "tr": "Bütün yıl beklediğin yaklaşan albüm veya film hangisi?" },
+      { "k": "warn", "l": "Edat tuzağı: wait + nesne (for'suz) olmaz!", "bad": "I have been waiting the bus since seven.", "good": "I have been waiting for the bus since seven.", "en": "Stop waiting for the perfect Monday and start with ten messy minutes tonight.", "tr": "Mükemmel pazartesiyi beklemeyi bırak ve bu gece dağınık on dakikayla başla.", "n": "Türkçede 'otobüsü beklemek' edatsız olduğu için 'for' sık unutulur; nesne varsa mutlaka 'wait for' gerekir!" }
+    ]
+  },
+  "ED-290": {
+    "exs": [
+      { "k": "ex", "en": "She applied for three overseas fellowships and somehow got invited to interview for all three.", "tr": "Yurt dışında üç bursa başvurdu ve bir şekilde üçü için de mülakata davet edildi." },
+      { "k": "sense", "l": "Vize / pasaport başvurusu", "en": "Apply for your Schengen visa at least six weeks ahead during peak travel season.", "tr": "Yoğun seyahat sezonunda Schengen vizene en az altı hafta önceden başvur." },
+      { "k": "dial", "en": "A: Did you end up applying for that product designer opening? / B: Yep, I sent my portfolio last night—fingers crossed!", "tr": "A: Sonunda o ürün tasarımcısı ilanına başvurdun mu? / B: Evet, portfolyomu dün gece gönderdim—şans dileyin!" },
+      { "k": "q", "en": "How many jobs did you apply for before landing your current role?", "tr": "Şu anki pozisyonunu kapmadan önce kaç işe başvurdun?" },
+      { "k": "warn", "l": "Edat ayrımı: apply for (iş/burs) vs apply to (kurum)", "bad": "He applied to a scholarship in Vienna.", "good": "He applied for a scholarship in Vienna.", "en": "Even if you only meet seventy percent of the checklist, go ahead and apply for the role.", "tr": "Listenin sadece yüzde yetmişini karşılasan bile çekinme ve pozisyona başvur.", "n": "İstediğin şey (iş, vize, burs) = 'apply for'; başvurduğun kurum/üniversite = 'apply to' ('apply to a university for a grant')." }
+    ]
+  },
+  "ED-291": {
+    "exs": [
+      { "k": "ex", "en": "Don't hesitate to ask for directions—locals here love pointing travelers to hidden shortcuts.", "tr": "Yol sormaktan çekinme—buradaki yerliler gezginlere gizli kestirmeleri göstermeye bayılıyor." },
+      { "k": "sense", "l": "Zam / esneklik istemek", "en": "She prepared a clear list of her achievements before asking for a raise.", "tr": "Zam istemeden önce başarılarının net bir listesini hazırladı." },
+      { "k": "dial", "en": "A: Excuse me, could we ask for the check whenever you have a second? / B: Right away—would you like to pay together or split it?", "tr": "A: Affedersiniz, bir saniyeniz olunca hesabı isteyebilir miyiz? / B: Hemen—birlikte mi yoksa ayrı ayrı mı ödemek istersiniz?" },
+      { "k": "q", "en": "Why do so many people find it awkward to ask for help even when they're overwhelmed?", "tr": "Neden bu kadar çok insan bunalmışken bile yardım istemeyi tuhaf buluyor?" },
+      { "k": "warn", "l": "Edat tuzağı: ask + şey (for'suz) olmaz!", "bad": "Can I ask a glass of warm water please?", "good": "Can I ask for a glass of warm water please?", "en": "He asked for a window seat at check-in and got lucky on a nearly full flight.", "tr": "Check-in sırasında pencere kenarı koltuk istedi ve neredeyse dolu uçakta şansı yaver gitti.", "n": "Bir şey rica etmek/istemek için mutlaka 'ask for' kullanılır ('ask a question' hariç; soru sorarken 'for' konmaz!)." }
+    ]
+  },
+  "ED-292": {
+    "exs": [
+      { "k": "ex", "en": "Each shift supervisor is responsible for double-checking the cold-storage temperatures before closing.", "tr": "Her vardiya amiri kapanıştan önce soğuk hava deposu sıcaklıklarını iki kez kontrol etmekten sorumludur." },
+      { "k": "sense", "l": "Sebep / kaynak olmak", "en": "Experts believe a tiny software bug was responsible for the nationwide payment outage.", "tr": "Uzmanlar ülke çapındaki ödeme kesintisinden küçücük bir yazılım hatasının sorumlu olduğuna inanıyor." },
+      { "k": "dial", "en": "A: Who's responsible for ordering snacks for Thursday's workshop? / B: That's on me—I'm picking up fresh pastries at eight.", "tr": "A: Perşembe atölyesi için atıştırmalık siparişinden kim sorumlu? / B: O bende—saat sekizde taze hamur işlerini alacağım." },
+      { "k": "q", "en": "Which team is responsible for reviewing user feedback after every release?", "tr": "Her sürümden sonra kullanıcı geri bildirimlerini incelemekten hangi ekip sorumlu?" },
+      { "k": "warn", "l": "Edat tuzağı: responsible from / of değil!", "bad": "She is responsible from the entire Asia region.", "good": "She is responsible for the entire Asia region.", "en": "When everyone is supposedly responsible for a task, somehow nobody actually does it.", "tr": "Sözde herkes bir işten sorumlu olduğunda nedense kimse gerçekten yapmıyor.", "n": "Türkçe '...den sorumlu' yüzünden 'responsible from' demek çok yaygın bir hatadır; doğrusu her zaman 'responsible for'dur." }
+    ]
+  },
+  "ED-293": {
+    "exs": [
+      { "k": "ex", "en": "Gaziantep is famous for its pistachio baklava, copper crafts, and centuries-old spice bazaars.", "tr": "Gaziantep fıstıklı baklavası, bakır işçiliği ve yüzyıllık baharat çarşılarıyla meşhurdur." },
+      { "k": "sense", "l": "İnsan / yazar ünü", "en": "The director became famous for shooting entire scenes in a single unbroken camera take.", "tr": "Yönetmen tüm sahneleri tek bir kesintisiz kamera çekimiyle çekmesiyle ünlendi." },
+      { "k": "dial", "en": "A: What's that little coastal village famous for? / B: Fresh lavender honey and the narrowest stone harbor on the peninsula.", "tr": "A: O küçük sahil köyü neyiyle meşhur? / B: Taze lavanta balı ve yarımadadaki en dar taş limanıyla." },
+      { "k": "q", "en": "What local dish is your hometown most famous for?", "tr": "Memleketin en çok hangi yöresel yemeğiyle ünlü?" },
+      { "k": "warn", "l": "Edat tuzağı: famous with değil!", "bad": "Bursa is famous with its thermal springs and silk.", "good": "Bursa is famous for its thermal springs and silk.", "en": "Even tiny bakeries can get famous for doing one single recipe better than anyone else.", "tr": "Küçücük fırınlar bile tek bir tarifi herkesten iyi yaparak meşhur olabilir.", "n": "Türkçe '...ile ünlü' yüzünden 'famous with' demek çok sık görülür ama yanlıştır; doğrusu daima 'famous for'dur." }
+    ]
+  },
+  "ED-294": {
+    "exs": [
+      { "k": "ex", "en": "After six weeks of rehearsal, the orchestra finally feels ready for opening night.", "tr": "Altı haftalık provanın ardından orkestra sonunda açılış gecesine hazır hissediyor." },
+      { "k": "sense", "l": "Değişime / dinlenmeye hazır", "en": "By five o'clock on Friday, everybody in the building is more than ready for the weekend.", "tr": "Cuma saat beşe doğru binadaki herkes hafta sonuna fazlasıyla hazır oluyor." },
+      { "k": "dial", "en": "A: Are you ready for the big presentation tomorrow? / B: Almost—one last run-through of the charts and I'm set.", "tr": "A: Yarınki büyük sunuma hazır mısın? / B: Neredeyse—grafiklerin üzerinden son bir kez geçince hazırım." },
+      { "k": "q", "en": "Do you ever feel completely ready for a major life move, or do you just leap?", "tr": "Büyük bir hayat adımı için hiç tamamen hazır hissediyor musun, yoksa sadece atlıyor musun?" },
+      { "k": "warn", "l": "Edat ayrımı: ready for + isim vs ready to + fiil", "bad": "We are ready to the winter storm this year.", "good": "We are ready for the winter storm this year.", "en": "Packing your gym bag the night before makes you instantly ready for an early workout.", "tr": "Spor çantanı bir gece önceden hazırlamak seni erken bir antrenmana anında hazır kılar.", "n": "İsimle 'ready for + isim', fiille ise 'ready to + yalın fiil' kullanılır ('ready for dinner' / 'ready to eat')." }
+    ]
+  },
+  "ED-295": {
+    "exs": [
+      { "k": "ex", "en": "I'm deeply grateful for the patience my mentors showed during my messy first year.", "tr": "Dağınık geçen ilk yılımda mentorlarımın gösterdiği sabır için derinden minnettarım." },
+      { "k": "sense", "l": "Birine bir şey için minnettar olmak", "en": "We're so grateful to our neighbors for watering the balcony herbs while we were away.", "tr": "Biz yokken balkon otlarını suladıkları için komşularımıza çok minnettarız." },
+      { "k": "dial", "en": "A: Thanks again for driving me to the station at dawn. / B: Anytime—I'm just grateful for friends who'd do the same for me.", "tr": "A: Şafak vakti beni istasyona bıraktığın için tekrar sağ ol. / B: Her zaman—benim için aynısını yapacak dostlara sahip olduğum için minnettarım." },
+      { "k": "q", "en": "What small everyday comfort are you unexpectedly grateful for this week?", "tr": "Bu hafta beklemediğin halde minnettar olduğun küçük günlük konfor ne?" },
+      { "k": "warn", "l": "Edat + yazım: grateful (greatful değil!)", "bad": "I am very greatful about your quick reply.", "good": "I am very grateful for your quick reply.", "en": "Jotting down three things you're grateful for before bed quietly resets a stressful day.", "tr": "Yatmadan önce minnettar olduğun üç şeyi not etmek stresli bir günü sessizce sıfırlar.", "n": "İki tuzak birden: yazımı 'greatful' değil 'grateful'dır ve şey için 'for', kişi için 'to' kullanılır ('grateful to you for your help')." }
+    ]
+  },
+  "ED-296": {
+    "exs": [
+      { "k": "ex", "en": "Let me pay for coffee today—you covered lunch twice last week!", "tr": "Bugün kahveleri ben ödeyeyim—geçen hafta öğle yemeğini iki kez sen ısmarladın!" },
+      { "k": "sense", "l": "Mecazi: hatasının bedelini ödemek", "en": "They skipped a proper foundation inspection and paid dearly for that shortcut later.", "tr": "Düzgün bir temel denetimini atladılar ve o kestirmenin bedelini sonradan ağır ödediler." },
+      { "k": "dial", "en": "A: How much did you end up paying for that vintage desk lamp? / B: Only thirty euros at a Sunday flea market—total steal!", "tr": "A: O antika masa lambasına sonunda ne kadar ödedin? / B: Pazar bitpazarında sadece otuz avro—tam bir kelepir!" },
+      { "k": "q", "en": "Do you think it's worth paying extra for an aisle seat on an eight-hour flight?", "tr": "Sekiz saatlik bir uçuşta koridor koltuğu için ekstra ödeme yapmaya değer mi sence?" },
+      { "k": "warn", "l": "Edat kuralı: pay for + ürün vs pay + fatura/kişi", "bad": "I already paid the movie tickets online.", "good": "I already paid for the movie tickets online.", "en": "We saved up for six months to pay for our kitchen tiles without using a credit card.", "tr": "Kredi kartı kullanmadan mutfak fayanslarının parasını ödemek için altı ay biriktirdik.", "n": "Satın alınan ürün/hizmet için mutlaka 'pay for' gerekir ('pay for dinner/tickets'); sadece 'bill, rent, fine, tax' ve kişi adları edatsız kullanılır ('pay the bill')." }
+    ]
+  },
+  "ED-297": {
+    "exs": [
+      { "k": "ex", "en": "She spent an hour searching for her spare house key before finding it inside her coat lining.", "tr": "Yedek ev anahtarını montunun astarının içinde bulmadan önce bir saat boyunca aradı." },
+      { "k": "sense", "l": "Çözüm / bilgi aramak", "en": "Researchers are still searching for a cleaner, cheaper way to store solar power overnight.", "tr": "Araştırmacılar güneş enerjisini gece boyunca depolamanın daha temiz ve ucuz bir yolunu hâlâ arıyor." },
+      { "k": "dial", "en": "A: What are you searching for under the car seat with a flashlight? / B: My wireless earbud popped out right when I slammed the door.", "tr": "A: El feneriyle araba koltuğunun altında ne arıyorsun? / B: Kapıyı kapattığım anda kablosuz kulaklığım fırlayıp düştü." },
+      { "k": "q", "en": "Which filters do you turn on first when you're searching for a place to rent?", "tr": "Kiralık ev ararken ilk hangi filtreleri açıyorsun?" },
+      { "k": "warn", "l": "Edat farkı: search for (aranan şey) vs search (aranan yer)", "bad": "I'm searching a quiet café with good Wi-Fi.", "good": "I'm searching for a quiet café with good Wi-Fi.", "en": "Rescue teams searched for the missing hiker all night until he spotted their flares at dawn.", "tr": "Arama kurtarma ekipleri kayıp yürüyüşçüyü şafakta işaret fişeklerini görene dek bütün gece aradı.", "n": "'Search a bag/room' = bir yeri/çantayı aramak; bir şeyi bulmaya çalışmak ise mutlaka 'search for'dur!" }
+    ]
+  },
+  "ED-298": {
+    "exs": [
+      { "k": "ex", "en": "I completely agree with your point about trimming the intro—it grabs attention much faster now.", "tr": "Girişi kısaltma konusundaki noktana tamamen katılıyorum—artık dikkati çok daha hızlı çekiyor." },
+      { "k": "sense", "l": "Bir konuda ortak karara varmak (agree on)", "en": "After an hour of debate, the whole family finally agreed on a destination for August.", "tr": "Bir saatlik tartışmanın ardından tüm aile sonunda ağustos tatili için bir yer konusunda uzlaştı." },
+      { "k": "dial", "en": "A: Can we at least agree on a six o'clock departure tomorrow? / B: Deal—I agree with you that beating bridge traffic is worth waking up early.", "tr": "A: Yarın en azından saat altıda yola çıkma konusunda anlaşabilir miyiz? / B: Anlaştık—köprü trafiğini aşmanın erken kalkmaya değdiği konusunda sana katılıyorum." },
+      { "k": "q", "en": "Do you and your coworkers usually agree on music volume in the studio?", "tr": "İş arkadaşlarınla stüdyodaki müzik sesi konusunda genelde anlaşabiliyor musunuz?" },
+      { "k": "warn", "l": "Çift tuzak: 'I am agree' olmaz + with/on ayrımı", "bad": "I am agree to you on this plan.", "good": "I agree with you on this plan.", "en": "You don't have to agree with every opinion someone holds to work smoothly together.", "tr": "Uyumlu çalışmak için birinin her görüşüne katılmak zorunda değilsin.", "n": "Asla 'I am agree' denmez! Kişi/fikir = 'agree with', ortak karar/konu = 'agree on', teklifi kabul = 'agree to'." }
+    ]
+  },
+  "ED-299": {
+    "exs": [
+      { "k": "ex", "en": "Customer support agents have to deal with frustrated callers calmly all day long.", "tr": "Müşteri destek temsilcileri gün boyu öfkeli arayanlarla sakince ilgilenmek zorunda." },
+      { "k": "sense", "l": "Sorunu / işi halletmek", "en": "Put that invoice on my desk—I'll deal with it right after my morning coffee.", "tr": "O faturayı masama bırak—sabah kahvemden hemen sonra halledeceğim." },
+      { "k": "dial", "en": "A: How do you deal with pre-flight nerves? / B: Noise-canceling headphones and a really absorbing mystery novel.", "tr": "A: Uçuş öncesi gerginliğiyle nasıl başa çıkıyorsun? / B: Gürültü önleyici kulaklık ve gerçekten sürükleyici bir polisiye romanla." },
+      { "k": "q", "en": "What's the healthiest way you've found to deal with work stress after hours?", "tr": "Mesai sonrası iş stresiyle başa çıkmak için bulduğun en sağlıklı yol ne?" },
+      { "k": "warn", "l": "Edat kuralı: deal + nesne (with'siz) olmaz!", "bad": "I'll deal the broken lock this weekend.", "good": "I'll deal with the broken lock this weekend.", "en": "The second chapter deals with how sleep habits directly reshape daily mood.", "tr": "İkinci bölüm uyku alışkanlıklarının günlük ruh halini doğrudan nasıl şekillendirdiğini ele alıyor.", "n": "'Başa çıkmak / ilgilenmek / ele almak' anlamında 'deal' tek başına nesne almaz; mutlaka 'deal with' kullanılır." }
+    ]
+  },
+  "ED-300": {
+    "exs": [
+      { "k": "ex", "en": "Most buyers were genuinely satisfied with how quickly the repair technician arrived.", "tr": "Alıcıların çoğu tamir teknisyeninin ne kadar hızlı geldiğinden içtenlikle memnundu." },
+      { "k": "sense", "l": "Yüksek standart / yetinmemek", "en": "She's never satisfied with a rough draft until every sentence reads effortlessly.", "tr": "Her cümle zahmetsizce okunana kadar hiçbir taslakla yetinmez." },
+      { "k": "dial", "en": "A: Are you satisfied with how the kitchen tiles turned out? / B: More than satisfied—they completely brightened the whole room.", "tr": "A: Mutfak fayanslarının nasıl çıktığından memnun musun? / B: Memnuniyetin de ötesinde—tüm odayı tamamen aydınlattılar." },
+      { "k": "q", "en": "Were you satisfied with the audio quality after switching microphones?", "tr": "Mikrofonu değiştirdikten sonra ses kalitesinden memnun kaldın mı?" },
+      { "k": "warn", "l": "Edat tuzağı: satisfied from değil!", "bad": "Customers were very satisfied from the fast shipping.", "good": "Customers were very satisfied with the fast shipping.", "en": "If you're not completely satisfied with your order, we'll replace it free of charge.", "tr": "Siparişinizden tamamen memnun kalmazsanız ücretsiz olarak yenisiyle değiştiririz.", "n": "Türkçe '...den memnun' yüzünden 'satisfied from' demek çok yaygın bir hatadır; doğrusu her zaman 'satisfied with'dir." }
+    ]
+  }
+}

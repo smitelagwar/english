@@ -1,0 +1,1151 @@
+{
+  "PV-181": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Geciktirmek / trafikte veya işlemde bekletmek",
+        "en": "A stalled delivery truck held up commuter traffic along the coastal avenue for forty minutes.",
+        "tr": "Arızalanan bir kamyonet sahil caddesindeki trafiği kırk dakika boyunca bekletti."
+      },
+      {
+        "k": "sense",
+        "l": "Zamanla veya baskı altında sağlam dayanmak",
+        "en": "I bought this canvas backpack six years ago, and the zippers are still holding up great.",
+        "tr": "Bu kanvas sırt çantasını altı yıl önce aldım ve fermuarları hâlâ harika dayanıyor."
+      },
+      {
+        "k": "sense",
+        "l": "Birinin zor bir süreçte nasıl dayandığını sormak ('How are you holding up?')",
+        "en": "Even after three sleepless nights on call, the resident doctor was holding up remarkably well.",
+        "tr": "Üç uykusuz nöbet gecesinden sonra bile asistan doktor şaşırtıcı derecede iyi dayanıyordu."
+      },
+      {
+        "k": "dial",
+        "l": "Zor bir haftanın ardından arkadaşa hal hatır sorarken",
+        "en": "A: Hey, how are you holding up with the apartment move? / B: Tired, covered in cardboard dust, yet somehow still smiling.",
+        "tr": "A: Selam, taşınma telaşıyla nasıl gidiyor, dayanabiliyor musun? / B: Yorgunum, her yerim karton tozu ama bir şekilde hâlâ gülümsüyorum."
+      },
+      {
+        "k": "q",
+        "en": "What's holding up the final invoice approval from the accounting department?",
+        "tr": "Muhasebe departmanından son fatura onayını ne geciktiriyor?"
+      },
+      {
+        "k": "warn",
+        "l": "Gecikmeye takılmak için 'get held up' çok doğaldır; silahlı soygun anlamında da kullanılır",
+        "bad": "Sorry, I held up at customs for an hour.",
+        "good": "Sorry, I got held up at customs for an hour.",
+        "en": "Two masked robbers tried to hold up the corner pharmacy right before closing time.",
+        "tr": "İki maskeli soyguncu tam kapanış saatinden önce köşedeki eczaneyi soymaya kalkıştı.",
+        "n": "Kendin gecikmeye maruz kaldıysan edilgen olarak 'I got held up' de; aktif 'I held up' trafiği senin kestiğin anlamına gelir."
+      }
+    ]
+  },
+  "PV-182": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Daha iyi bir teklif veya koşul gelene kadar beklemek ('hold out for')",
+        "en": "Instead of taking the first lowball offer, they held out for a fairer buyout price.",
+        "tr": "İlk düşük teklifi kabul etmek yerine daha adil bir satın alma fiyatı için beklediler."
+      },
+      {
+        "k": "sense",
+        "l": "Stokun, gücün veya hava durumunun dayanması",
+        "en": "Let's hope the clear weather holds out until we finish the outdoor shoot.",
+        "tr": "Umarım açık hava dış mekân çekimini bitirene kadar dayanır."
+      },
+      {
+        "k": "sense",
+        "l": "Elini uzatmak veya umut beslemek ('hold out hope')",
+        "en": "Even after the train left, I still held out hope that my suitcase would arrive on the next one.",
+        "tr": "Tren gittikten sonra bile bavulumun bir sonraki seferle geleceğine dair umudumu korudum."
+      },
+      {
+        "k": "dial",
+        "l": "Daire pazarlığında",
+        "en": "A: Should we accept the landlord's counteroffer or hold out for a two-year lease? / B: Hold out — winter is slow and they want reliable tenants.",
+        "tr": "A: Ev sahibinin karşı teklifini kabul mü edelim yoksa iki yıllık kontrat için bekleyelim mi? / B: Bekle — kış sakin geçer, güvenilir kiracı istiyorlar."
+      },
+      {
+        "k": "q",
+        "en": "Do you think our phone batteries will hold out through the entire concert?",
+        "tr": "Sence telefon pillerimiz tüm konser boyunca dayanır mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Daha iyisini beklerken 'for' eklenir ('hold out for'); birinden bilgi saklamak ise 'hold out on'dur",
+        "bad": "She held out a better salary before signing.",
+        "good": "She held out for a better salary before signing.",
+        "en": "Wait, you already finished the prototype and didn't tell us? Stop holding out on us!",
+        "tr": "Dur, prototipi çoktan bitirdin ve bize söylemedin mi? Bizden saklamayı bırak!",
+        "n": "'hold out for' daha iyisini beklemek, 'hold out on someone' ise birinden bilgi/iyi bir şeyi esirgemek demektir."
+      }
+    ]
+  },
+  "PV-183": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir eşyayı atmadan veya kaybetmeden saklamak",
+        "en": "I still hold onto the handwritten postcards my sister sent from Japan.",
+        "tr": "Kız kardeşimin Japonya'dan gönderdiği el yazması kartpostalları hâlâ saklıyorum."
+      },
+      {
+        "k": "sense",
+        "l": "Fiziksel olarak sıkı tutunmak veya bir şeyi geçici olarak tutmak",
+        "en": "Could you hold onto my umbrella while I dig out my metro card?",
+        "tr": "Metro kartımı çıkarırken şemsiyemi tutabilir misin?"
+      },
+      {
+        "k": "sense",
+        "l": "Eski bir öfkeyi, umudu veya liderliği bırakmamak",
+        "en": "Holding onto old grudges only drains your own energy.",
+        "tr": "Eski kinleri içinde tutmak sadece kendi enerjini tüketir."
+      },
+      {
+        "k": "dial",
+        "l": "Kargo kutusu açarken",
+        "en": "A: Should I toss this padded laptop box in the recycling? / B: Hold onto it for thirty days just in case we need to claim the warranty.",
+        "tr": "A: Bu süngerli bilgisayar kutusunu geri dönüşüme atayım mı? / B: Garantiye göndermemiz gerekirse diye otuz gün sakla."
+      },
+      {
+        "k": "q",
+        "en": "Why do you still hold onto that concert ticket stub from ten years ago?",
+        "tr": "On yıl öncesinden kalma o konser bileti koçanını neden hâlâ saklıyorsun?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz yapı — 'hold on to' (iki kelime) ve 'hold onto' (bitişik) her ikisi de geçerlidir",
+        "bad": "Hold it onto tightly in the wind.",
+        "good": "Hold onto it tightly in the wind.",
+        "en": "The home team barely held onto their one-goal lead in stoppage time.",
+        "tr": "Ev sahibi takım uzatma dakikalarında tek gollük üstünlüğünü zar zor korudu.",
+        "n": "Nesne daima 'onto'dan sonra gelir; 'keep' yerine duygusal veya pratik bir saklama/koruma vurgusu katar."
+      }
+    ]
+  },
+  "PV-184": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Birinin yürüyüş, çalışma veya öğrenme hızına yetişmek",
+        "en": "Slow down a second — I can't keep up with your pace going uphill!",
+        "tr": "Bir saniye yavaşla — yokuş yukarı senin hızına yetişemiyorum!"
+      },
+      {
+        "k": "sense",
+        "l": "Güncel gelişmeleri, haberleri veya dersleri düzenli takip etmek",
+        "en": "She reads two trade journals a week to keep up with battery research.",
+        "tr": "Pil araştırmalarındaki gelişmeleri takip etmek için haftada iki sektör dergisi okuyor."
+      },
+      {
+        "k": "sense",
+        "l": "Eski dostlarla iletişimi koparmamak",
+        "en": "Even across three time zones, we still keep up with each other through voice notes.",
+        "tr": "Üç saat dilimi ötede olsak da sesli mesajlarla birbirimizden hâlâ haber alıyoruz."
+      },
+      {
+        "k": "dial",
+        "l": "Yoğun iş haftasında",
+        "en": "A: Are you managing to keep up with all the incoming support tickets? / B: Barely — we've had twice the normal volume since the update launched.",
+        "tr": "A: Gelen tüm destek taleplerine yetişebiliyor musun? / B: Zar zor — güncelleme çıktığından beri normalin iki katı yoğunluk var."
+      },
+      {
+        "k": "q",
+        "en": "Which podcasts help you keep up with world news without feeling overwhelmed?",
+        "tr": "Bunaltmadan dünya haberlerini takip etmeni sağlayan podcastler hangileri?"
+      },
+      {
+        "k": "warn",
+        "l": "Nesne varsa 'with' şarttır; nesne yoksa sadece 'keep up' yeterlidir",
+        "bad": "It's hard to keep up all the new tools.",
+        "good": "It's hard to keep up with all the new tools.",
+        "en": "Speak a touch slower, please — I'm trying to keep up with your directions.",
+        "tr": "Lütfen biraz daha yavaş konuş — verdiğin yol tarifini yakalamaya çalışıyorum.",
+        "n": "Karşılaştır: 'I can't keep up!' (Yetişemiyorum!) vs. 'I can't keep up with him!' (Ona yetişemiyorum!)."
+      }
+    ]
+  },
+  "PV-185": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Durmadan, ısrarla veya sabırla devam etmek ('keep on + -ing')",
+        "en": "Even after three rejections, she kept on refining her manuscript until a publisher bit.",
+        "tr": "Üç reddin ardından bile bir yayınevi ilgilenene kadar dosyasını geliştirmeye devam etti."
+      },
+      {
+        "k": "sense",
+        "l": "Kıyafeti çıkarmamak veya ışığı açık bırakmak",
+        "en": "Keep your coat on for a few minutes — the radiator is just starting to warm up.",
+        "tr": "Paltonu birkaç dakika üstünde tut — kalorifer yeni yeni ısınmaya başlıyor."
+      },
+      {
+        "k": "dial",
+        "l": "Yol tarifi alırken",
+        "en": "A: Do I turn left at the fountain? / B: No, keep on walking two more blocks until you spot the green awning.",
+        "tr": "A: Çeşmeden sola mı dönüyorum? / B: Hayır, yeşil tenteyi görene kadar iki blok daha düz yürümeye devam et."
+      },
+      {
+        "k": "q",
+        "en": "Why does the kitchen faucet keep on dripping even after we replaced the washer?",
+        "tr": "Contayı değiştirmemize rağmen mutfak musluğu neden hâlâ damlatmaya devam ediyor?"
+      },
+      {
+        "k": "warn",
+        "l": "'keep on' ardından fiil her zaman '-ing' alır — asla 'to + fiil' gelmez",
+        "bad": "He kept on to interrupt the speaker.",
+        "good": "He kept on interrupting the speaker.",
+        "en": "If you keep on practicing fifteen minutes a day, you'll shock yourself by June.",
+        "tr": "Günde on beş dakika pratik yapmaya devam edersen hazirana kadar kendini bile şaşırtırsın.",
+        "n": "Düz 'keep + -ing' ile eş anlamlıdır; 'on' eklemek özellikle ısrar, tekrar veya bıktırıcı süreklilik vurgusu katar."
+      }
+    ]
+  },
+  "PV-186": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Soğuğu, gürültüyü veya istenmeyen kişileri dışarıda tutmak",
+        "en": "Heavy velvet curtains do a surprisingly good job of keeping out winter drafts.",
+        "tr": "Kalın kadife perdeler kış cereyanını dışarıda tutmakta şaşırtıcı derecede iyi iş çıkarıyor."
+      },
+      {
+        "k": "sense",
+        "l": "Bir alana girmemek / uyarı levhası ('Keep out!')",
+        "en": "The bright yellow sign on the transformer gate read: 'Authorized Personnel Only — Keep Out.'",
+        "tr": "Trafo kapısındaki parlak sarı tabelada şöyle yazıyordu: 'Sadece Yetkili Personel — Girilmez.'"
+      },
+      {
+        "k": "sense",
+        "l": "Başkalarının meselesine karışmamak ('keep out of')",
+        "en": "I learned long ago to keep out of my neighbors' parking disputes.",
+        "tr": "Komşularımın park yeri kavgalarına karışmamayı çok uzun zaman önce öğrendim."
+      },
+      {
+        "k": "dial",
+        "l": "Kamp çadırında",
+        "en": "A: Zip the mesh screen all the way down to keep the bugs out! / B: Done — not a single mosquito is getting in tonight.",
+        "tr": "A: Böcekleri dışarıda tutmak için sineklik fermuarını sonuna kadar çek! / B: Tamam — bu gece tek bir sivrisinek bile giremez."
+      },
+      {
+        "k": "q",
+        "en": "Do those foam earplugs really keep out the street noise at night?",
+        "tr": "O köpük kulak tıkaçları gece gerçekten sokak gürültüsünü dışarıda tutuyor mu?"
+      },
+      {
+        "k": "warn",
+        "l": "Dışarıda tutmak ayrılabilir ('keep it out'); 'uzak dur' derken 'keep out of' kullanılır",
+        "bad": "Please keep out my room while I'm on a call.",
+        "good": "Please keep out of my room while I'm on a call.",
+        "en": "This waterproof membrane keeps rainwater out while letting the fabric breathe.",
+        "tr": "Bu su geçirmez zar kumaşın nefes almasını sağlarken yağmur suyunu dışarıda tutar.",
+        "n": "Kapalı bir alana/tartışmaya girmemek için 'of' eklenir ('keep out of trouble' = beladan uzak durmak)."
+      }
+    ]
+  },
+  "PV-187": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Tehlikeli veya zararlı bir yerden/kişiden uzak durmak ('keep away from')",
+        "en": "The lifeguard warned swimmers to keep away from the rocky breakwater during high tide.",
+        "tr": "Cankurtaran yüzücüleri gelgit yükselirken kayalık dalgakırandan uzak durmaları konusunda uyardı."
+      },
+      {
+        "k": "sense",
+        "l": "Bir eşyayı ulaşamayacağı yere koyup uzak tutmak ('keep X away from Y')",
+        "en": "Keep all cleaning sprays away from curious toddlers and pets.",
+        "tr": "Tüm temizlik spreylerini meraklı küçük çocuklardan ve evcil hayvanlardan uzak tut."
+      },
+      {
+        "k": "dial",
+        "l": "Fırından yeni çıkmış tepsiyle",
+        "en": "A: Whoa, that smells incredible — can I sneak a piece? / B: Keep away from the baking tray until it cools or you'll burn your fingers!",
+        "tr": "A: Vay, harika kokuyor — bir parça tırtıklayabilir miyim? / B: Soğuyana kadar fırın tepsisinden uzak dur yoksa parmaklarını yakarsın!"
+      },
+      {
+        "k": "q",
+        "en": "Does planting lavender on the balcony actually keep mosquitoes away?",
+        "tr": "Balkona lavanta dikmek sivrisinekleri gerçekten uzak tutuyor mu?"
+      },
+      {
+        "k": "warn",
+        "l": "Bir şeyden uzak dururken mutlaka 'from' eklenir",
+        "bad": "Keep away the hot stove!",
+        "good": "Keep away from the hot stove!",
+        "en": "If you want to sleep before midnight, keep away from caffeine after three o'clock.",
+        "tr": "Gece yarısından önce uyumak istiyorsan saat üçten sonra kafeinden uzak dur.",
+        "n": "Hem kendin uzak durmak ('keep away from X') hem bir şeyi uzak tutmak ('keep X away from Y') için temel yapıdır."
+      }
+    ]
+  },
+  "PV-188": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Birinden bir gerçeği veya sırrı gizlemek ('keep X from someone')",
+        "en": "We somehow managed to keep the surprise party from her for an entire month.",
+        "tr": "Bir şekilde sürpriz partiyi tam bir ay boyunca ondan gizlemeyi başardık."
+      },
+      {
+        "k": "sense",
+        "l": "Birinin bir şey yapmasını engellemek / kendini tutmak ('keep someone from + -ing')",
+        "en": "I could hardly keep myself from grinning when the plot twist landed.",
+        "tr": "Hikâyedeki ters köşe gelince sırıtıp durmamak için kendimi zor tuttum."
+      },
+      {
+        "k": "dial",
+        "l": "Ofiste fısıldaşırken",
+        "en": "A: Why does everyone stop talking when I walk in — what are you keeping from me? / B: Relax, we're just picking out your farewell gift!",
+        "tr": "A: Ben içeri girince herkes neden susuyor — benden ne saklıyorsunuz? / B: Rahat ol, sadece veda hediyeni seçiyoruz!"
+      },
+      {
+        "k": "q",
+        "en": "What's keeping you from booking that solo trip to Lisbon this autumn?",
+        "tr": "Bu sonbahar Lizbon'a tek başına o seyahati ayırtmanı engelleyen ne?"
+      },
+      {
+        "k": "warn",
+        "l": "Engelleme anlamında 'keep [kişi] from + fiil-ing' kalıbı 'to' almaz",
+        "bad": "The fog kept the ferry from to leave on time.",
+        "good": "The fog kept the ferry from leaving on time.",
+        "en": "Double-glazed windows keep the street tram from waking us up at dawn.",
+        "tr": "Çift camlı pencereler sokaktaki tramvayın bizi şafakta uyandırmasını engelliyor.",
+        "n": "'prevent someone from doing' resmiyetine gerek kalmadan, günlük konuşmada 'keep someone from doing' çok akıcıdır."
+      }
+    ]
+  },
+  "PV-189": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Kendi halinde ve içine kapanık olmak ('keep to yourself')",
+        "en": "The writer rented a cottage by the lake and mostly kept to herself all winter.",
+        "tr": "Yazar göl kenarında bir kulübe kiraladı ve bütün kış çoğunlukla kendi halinde yaşadı."
+      },
+      {
+        "k": "sense",
+        "l": "Belli bir plana, bütçeye, şeride veya programa sadık kalmak",
+        "en": "If we keep to the marked trail, we should reach the ridge cabin before four.",
+        "tr": "İşaretli patikadan ayrılmazsak saat dörtten önce sırt kulübesine ulaşırız."
+      },
+      {
+        "k": "sense",
+        "l": "Bir sırrı veya fikri kendine saklamak ('keep it to yourself')",
+        "en": "They haven't announced the merger publicly yet, so please keep this to yourself.",
+        "tr": "Birleşmeyi henüz kamuoyuna açıklamadılar, o yüzden lütfen bunu aramızda tut."
+      },
+      {
+        "k": "dial",
+        "l": "Sır paylaşırken",
+        "en": "A: Can I tell you something huge if you promise to keep it to yourself? / B: My lips are sealed — spill it.",
+        "tr": "A: Kendine saklayacağına söz verirsen sana çok büyük bir şey söyleyebilir miyim? / B: Ağzım sıkıdır — dökül bakalım."
+      },
+      {
+        "k": "q",
+        "en": "How do you manage to keep to such a strict weekly grocery budget?",
+        "tr": "Bu kadar sıkı bir haftalık market bütçesine nasıl sadık kalabiliyorsun?"
+      },
+      {
+        "k": "warn",
+        "l": "'keep it to yourself' = 'aramızda kalsın / kimseye söyleme' demektir",
+        "bad": "Keep your rude opinions for yourself!",
+        "good": "Keep your rude opinions to yourself!",
+        "en": "Drivers in the UK have to keep to the left at every roundabout.",
+        "tr": "Birleşik Krallık'taki sürücüler her kavşakta soldan gitmek zorundadır.",
+        "n": "Türkçedeki 'kendine sakla' mantığıyla 'for yourself' deme hatasına düşme; İngilizcede her zaman 'keep [it] TO yourself' kullanılır."
+      }
+    ]
+  },
+  "PV-190": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Düzenli spor / egzersiz yapmak",
+        "en": "I feel way sharper at work on mornings when I work out for thirty minutes.",
+        "tr": "Otuz dakika spor yaptığım sabahlarda işte kendimi çok daha zinde hissediyorum."
+      },
+      {
+        "k": "sense",
+        "l": "İşlerin sonunda yoluna girmesi / iyi sonuçlanması",
+        "en": "Their long-distance relationship worked out wonderfully once she transferred to Berlin.",
+        "tr": "Berlin'e transfer olduktan sonra uzak mesafe ilişkileri harika şekilde yoluna girdi."
+      },
+      {
+        "k": "sense",
+        "l": "Hesaplamak veya bir anlaşmayı/çözümü netleştirmek",
+        "en": "Let's sit down tonight and work out how much each person owes for the villa.",
+        "tr": "Bu akşam oturup villa için kişi başı ne kadar düştüğünü hesaplayalım."
+      },
+      {
+        "k": "dial",
+        "l": "Plan aksayınca teselli ederken",
+        "en": "A: What if the new studio lease falls through? / B: Take a breath — even if it does, something better will work out.",
+        "tr": "A: Ya yeni stüdyo kira sözleşmesi yatarsa? / B: Bir nefes al — yatsa bile daha iyisi bir şekilde yoluna girer."
+      },
+      {
+        "k": "q",
+        "en": "How many times a week do you usually work out when work gets busy?",
+        "tr": "İşler yoğunlaştığında haftada genelde kaç kez spor yapıyorsun?"
+      },
+      {
+        "k": "warn",
+        "l": "Fiil 'work out' ayrı, isim 'a workout' (antrenman) bitişik yazılır",
+        "bad": "I try to workout four mornings a week.",
+        "good": "I try to work out four mornings a week.",
+        "en": "The two departments finally worked out a fair schedule for sharing the editing suite.",
+        "tr": "İki departman kurgu odasını paylaşmak için sonunda adil bir program çıkardı.",
+        "n": "Hesaplama/çözme anlamında ayrılabilir ('work it out'); spor yapmak ve işlerin yoluna girmesi anlamlarında nesnesizdir."
+      }
+    ]
+  },
+  "PV-191": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir proje, eser veya görev üzerinde çalışmak",
+        "en": "She has been quietly working on an illustrated cookbook for the past year.",
+        "tr": "Geçen yıldan beri sessizce resimli bir yemek kitabı üzerinde çalışıyor."
+      },
+      {
+        "k": "sense",
+        "l": "Kendi becerisini, alışkanlığını veya ilişkisini geliştirmeye uğraşmak",
+        "en": "I'm really working on saying no without feeling guilty afterward.",
+        "tr": "Sonrasında suçluluk duymadan hayır diyebilme konusunda gerçekten kendimi geliştirmeye çalışıyorum."
+      },
+      {
+        "k": "dial",
+        "l": "Kafede eski arkadaşla",
+        "en": "A: So what are you working on these days? / B: A tiny mobile app that helps travelers track local ferry times.",
+        "tr": "A: Eee bu aralar ne üzerinde çalışıyorsun? / B: Gezginlerin yerel feribot saatlerini takip etmesine yarayan minik bir mobil uygulama."
+      },
+      {
+        "k": "q",
+        "en": "Which part of your spoken English are you working on most right now?",
+        "tr": "Şu an konuşma İngilizcenin en çok hangi yönü üzerinde çalışıyorsun?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz yapı — ardından fiil gelirse '-ing' alır ('working on improving')",
+        "bad": "I'm working on to fix my sleep routine.",
+        "good": "I'm working on fixing my sleep routine.",
+        "en": "Don't worry about the draft being rough — we're still working on it.",
+        "tr": "Taslağın kaba olmasını dert etme — hâlâ üzerinde çalışıyoruz.",
+        "n": "'I'm working on it!' (Üzerinde çalışıyorum / hallediyorum!) iş hayatında en sık duyulan güvence cümlesidir."
+      }
+    ]
+  },
+  "PV-192": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir kısıtın, programın veya teknik engelin etrafından dolaşıp çözüm üretmek",
+        "en": "Because the main hall was booked, we worked around the issue by hosting the panel in the courtyard.",
+        "tr": "Ana salon dolu olduğu için paneli avluda düzenleyerek sorunun etrafından dolaştık."
+      },
+      {
+        "k": "ex",
+        "en": "Freelancers often have to work around clients living in completely opposite time zones.",
+        "tr": "Serbest çalışanlar sık sık tamamen zıt saat dilimlerinde yaşayan müşterilere göre programlarını uydurmak zorunda kalır."
+      },
+      {
+        "k": "dial",
+        "l": "Randevu ayarlarken",
+        "en": "A: My Tuesday mornings are packed until eleven. / B: Totally fine — I can work around that and book our session for noon.",
+        "tr": "A: Salı sabahlarım saat on bire kadar tamamen dolu. / B: Hiç sorun değil — ona göre ayarlayıp görüşmemizi öğlene koyabilirim."
+      },
+      {
+        "k": "q",
+        "en": "How did the engineering team work around the broken payment gateway over the weekend?",
+        "tr": "Mühendislik ekibi hafta sonu bozulan ödeme ağ geçidini nasıl etrafından dolaşarak aştı?"
+      },
+      {
+        "k": "warn",
+        "l": "Fiil 'work around' ayrı, isim 'a workaround' (geçici pratik çözüm) bitişiktir",
+        "bad": "We found a quick work around for the bug.",
+        "good": "We found a quick workaround for the bug.",
+        "en": "Every chef learns how to work around a missing ingredient without panicking.",
+        "tr": "Her şef eksik bir malzeme olduğunda paniklemeden işi nasıl kurtaracağını öğrenir.",
+        "n": "Ayrılmazdır; özellikle teknoloji, proje yönetimi ve zaman planlamasında çok sık kullanılır."
+      }
+    ]
+  },
+  "PV-193": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Zorlu bir duygusal süreci, krizi veya anlaşmazlığı aşama aşama çözmek",
+        "en": "Journaling every morning helped him work through the grief of losing his father.",
+        "tr": "Her sabah günlük tutmak babasını kaybetmenin yasını aşama aşama işlemesine yardımcı oldu."
+      },
+      {
+        "k": "sense",
+        "l": "Uzun bir listeyi, kitabı veya görev yığınını sırayla bitirmek",
+        "en": "I'm steadily working through the eighty unread emails that piled up during my vacation.",
+        "tr": "Tatilim sırasında biriken seksen okunmamış e-postayı sırayla temizleyip ilerliyorum."
+      },
+      {
+        "k": "dial",
+        "l": "Ders çalışırken",
+        "en": "A: Did you finish the entire grammar workbook already? / B: Not yet, I'm still working through the phrasal verb chapters.",
+        "tr": "A: Tüm gramer çalışma kitabını şimdiden bitirdin mi? / B: Henüz değil, hâlâ deyimsel fiil bölümlerini sırayla bitiriyorum."
+      },
+      {
+        "k": "q",
+        "en": "How do healthy teams work through strong creative disagreements?",
+        "tr": "Sağlıklı ekipler güçlü yaratıcı anlaşmazlıkları nasıl aşama aşama çözüme kavuşturur?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz yapı — hızlı çözüm değil, sabırlı ve adım adım ilerleme hissi verir",
+        "bad": "We'll work the backlog through by Friday.",
+        "good": "We'll work through the backlog by Friday.",
+        "en": "Sometimes you just have to sit down and work through the hard numbers line by line.",
+        "tr": "Bazen sadece oturup zor rakamların üzerinden satır satır geçmen gerekir.",
+        "n": "Hem duygusal iyileşme ('work through anxiety') hem de yoğun iş/ders listesini sırayla eritme anlamında çok güçlüdür."
+      }
+    ]
+  },
+  "PV-194": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Birini araçla bir yerden almak veya sipariş/kargo teslim almak",
+        "en": "I'll pick up the dry cleaning on my way back from the dentist.",
+        "tr": "Dişçiden dönerken kuru temizlemedeki kıyafetleri de alacağım."
+      },
+      {
+        "k": "sense",
+        "l": "Dili, beceriyi veya aksanı kulaktan/pratikle hızla kapmak",
+        "en": "Kids pick up a second language effortlessly when they hear it every day.",
+        "tr": "Çocuklar her gün duyduklarında ikinci bir dili zahmetsizce kaparlar."
+      },
+      {
+        "k": "sense",
+        "l": "Yerden almak, telefonu açmak veya rüzgârın/işlerin hızlanması",
+        "en": "Sales really picked up once the weather turned warm in May.",
+        "tr": "Mayısta havalar ısınınca satışlar gerçekten hızlandı."
+      },
+      {
+        "k": "dial",
+        "l": "Havaalanı karşılama mesajında",
+        "en": "A: Just landed! Should I grab a cab? / B: No way — walk out to arrivals gate B, I'm already parked outside to pick you up.",
+        "tr": "A: Az önce indim! Taksiye mi bineyim? / B: Olur mu öyle şey — B geliş kapısına çık, seni almak için dışarıda bekliyorum bile."
+      },
+      {
+        "k": "q",
+        "en": "Did anyone pick up when you called the landlord's office earlier?",
+        "tr": "Az önce ev sahibinin ofisini aradığında telefonu açan oldu mu?"
+      },
+      {
+        "k": "warn",
+        "l": "Kişiyi veya eşyayı almak anlamında zamir mutlaka araya girer ('pick me up')",
+        "bad": "Can you pick up me at eight?",
+        "good": "Can you pick me up at eight?",
+        "en": "The wind is starting to pick up — let's fold the patio umbrella.",
+        "tr": "Rüzgâr şiddetlenmeye başlıyor — teras şemsiyesini kapatalım.",
+        "n": "İngilizcenin en çok yönlü phrasal verb'lerinden biridir: araçla almak, yerden almak, telefon açmak, dil kapmak ve ivmelenmek!"
+      }
+    ]
+  },
+  "PV-195": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Seçenekler arasından beğenip seçmek",
+        "en": "We spent half an hour at the nursery picking out herbs for the kitchen windowsill.",
+        "tr": "Mutfak penceresinin önü için fidanlıkta yarım saat taze otlar seçtik."
+      },
+      {
+        "k": "sense",
+        "l": "Kalabalıkta veya gürültü içinde bir kişiyi/sesi ayırt etmek",
+        "en": "Even from the back balcony, I could easily pick out my sister's bright yellow scarf.",
+        "tr": "Arka balkondan bile kız kardeşimin parlak sarı atkısını kolayca seçebildim."
+      },
+      {
+        "k": "dial",
+        "l": "Hediye alırken",
+        "en": "A: Thanks for helping me pick out a housewarming gift for Leo. / B: That olive-wood cutting board is a total winner.",
+        "tr": "A: Leo için yeni ev hediyesi seçmeme yardım ettiğin için sağ ol. / B: O zeytin ağacı kesme tahtası kesin isabet oldu."
+      },
+      {
+        "k": "q",
+        "en": "Have you already picked out the playlist for Friday's dinner party?",
+        "tr": "Cuma akşamki yemek daveti için çalma listesini şimdiden seçtin mi?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — zamir araya girer ('pick it out')",
+        "bad": "That mug is adorable — did you pick out it yourself?",
+        "good": "That mug is adorable — did you pick it out yourself?",
+        "en": "Let the kids pick out one new storybook each before we leave the bookshop.",
+        "tr": "Kitapçıdan çıkmadan önce çocukların her biri kendine bir yeni hikâye kitabı seçsin.",
+        "n": "'choose' yerine günlük konuşmada özellikle kıyafet, hediye ve eşya seçerken 'pick out' çok daha doğal tınlar."
+      }
+    ]
+  },
+  "PV-196": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Birine haksızca sataşmak, takmak veya zorbalık etmek",
+        "en": "Older kids used to pick on him for wearing thick glasses until he joined the wrestling team.",
+        "tr": "Güreş takımına katılana kadar büyük çocuklar kalın gözlük taktığı için ona sataşırdı."
+      },
+      {
+        "k": "ex",
+        "en": "Don't feel like the coach is picking on you — she gives tough notes to everyone she believes in.",
+        "tr": "Antrenörün sana taktığını düşünme — inandığı herkese sert notlar verir."
+      },
+      {
+        "k": "dial",
+        "l": "Kardeş tartışmasında",
+        "en": "A: Stop picking on your brother just because he beat you at chess! / B: I'm not picking on him, I'm demanding a rematch!",
+        "tr": "A: Satrançta seni yendi diye kardeşine sataşmayı bırak! / B: Sataşmıyorum, rövanş istiyorum!"
+      },
+      {
+        "k": "q",
+        "en": "Why do insecure managers so often pick on the quietest person on the team?",
+        "tr": "Özgüvensiz yöneticiler neden bu kadar sık ekipteki en sessiz kişiye takar?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz yapı — kişi daima 'on'dan sonra gelir ('pick on someone')",
+        "bad": "Stop picking him on right now.",
+        "good": "Stop picking on him right now.",
+        "en": "Pick on someone your own size instead of teasing a first-grader.",
+        "tr": "Birinci sınıf öğrencisiyle dalga geçmek yerine kendi boyunda birine sataş.",
+        "n": "Tek başına 'pick' (seçmek) ile karıştırma; 'pick on' her zaman hedef alıp sataşmak veya haksızca eleştirmektir."
+      }
+    ]
+  },
+  "PV-197": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Zor veya riskli bir işi ustalıkla başarmak",
+        "en": "Organizing a three-day film festival with only four volunteers seemed impossible, yet they pulled it off.",
+        "tr": "Sadece dört gönüllüyle üç günlük bir film festivali düzenlemek imkânsız görünüyordu ama başardılar."
+      },
+      {
+        "k": "sense",
+        "l": "İddialı bir kıyafeti, saç stilini veya rengi kendine yakıştırmak",
+        "en": "I could never wear mustard velvet, yet she somehow pulls it off effortlessly.",
+        "tr": "Ben asla hardal rengi kadife giyemem ama ona bir şekilde zahmetsizce yakışıyor."
+      },
+      {
+        "k": "dial",
+        "l": "Canlı yayın sonrası",
+        "en": "A: We actually pulled off a two-hour live launch with zero crashes! / B: I'm still shaking — let's celebrate with real coffee.",
+        "tr": "A: Tek bir çökme olmadan iki saatlik canlı lansmanı gerçekten başardık! / B: Hâlâ elim ayağım titriyor — gerçek bir kahveyle kutlayalım."
+      },
+      {
+        "k": "q",
+        "en": "How did the kitchen manage to pull off a surprise six-course dinner in ninety minutes?",
+        "tr": "Mutfak doksan dakikada sürpriz altı aşamalı bir akşam yemeğini çıkarmayı nasıl başardı?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — neredeyse her zaman 'pull it off' şeklinde zamir ortadadır",
+        "bad": "Do you think we can pull off it by Friday?",
+        "good": "Do you think we can pull it off by Friday?",
+        "en": "It's a bold haircut, yet you totally pull it off.",
+        "tr": "Cesur bir saç kesimi ama sana kesinlikle çok yakışmış.",
+        "n": "Zor bir başarıyı kutlarken veya iddialı bir tarza iltifat ederken ('You pull it off!') aşırı doğal ve havalı bir ifadedir."
+      }
+    ]
+  },
+  "PV-198": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Sürücünün aracı yol kenarına / sağa çekmesi",
+        "en": "Let's pull over at the next scenic overlook so we can stretch our legs and snap a photo.",
+        "tr": "Bacaklarımızı esnetip fotoğraf çekebilmek için bir sonraki manzara cebinde sağa çekelim."
+      },
+      {
+        "k": "sense",
+        "l": "Polisin bir sürücüyü durdurup kenara çekmesi ('pull someone over')",
+        "en": "A traffic patrol officer pulled him over because his rear brake light was out.",
+        "tr": "Arka fren lambası yanmadığı için trafik polisi onu kenara çekip durdurdu."
+      },
+      {
+        "k": "dial",
+        "l": "Uzun yolda arabada",
+        "en": "A: Is that a strange rattling sound coming from the back tire? / B: Good ear — I'm going to pull over at that gas station and check.",
+        "tr": "A: Arka lastikten tuhaf bir tıkırtı sesi mi geliyor? / B: İyi duydun — şu benzinlikte kenara çekip bakacağım."
+      },
+      {
+        "k": "q",
+        "en": "Have you ever been pulled over for driving slightly over the speed limit?",
+        "tr": "Hız sınırını azıcık aştığın için hiç polis tarafından kenara çekildin mi?"
+      },
+      {
+        "k": "warn",
+        "l": "Kendi durman geçişsiz ('pull over'); polisin seni durdurması ayrılabilir ('pulled me over')",
+        "bad": "The officer pulled over me near the bridge.",
+        "good": "The officer pulled me over near the bridge.",
+        "en": "If you ever feel drowsy on a night drive, pull over immediately and take a quick nap.",
+        "tr": "Gece sürüşünde uykun geldiğini hissedersen hemen kenara çek ve kısa bir kestirme yap.",
+        "n": "İsim hali 'a pullover' (kazak) bitişik yazılır; araç sürerken 'pull over' her zaman iki kelimedir."
+      }
+    ]
+  },
+  "PV-199": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Ağır bir hastalık, ameliyat veya kazadan sağ salim kurtulmak",
+        "en": "The next forty-eight hours were critical, yet the stray kitten pulled through.",
+        "tr": "Sonraki kırk sekiz saat kritikti ama sokak kedisi yavrusu hayata tutundu."
+      },
+      {
+        "k": "sense",
+        "l": "Büyük bir mali veya kurumsal krizi atlatmak",
+        "en": "Thanks to loyal local regulars, the neighborhood cinema pulled through a brutal winter.",
+        "tr": "Sadık mahalle müdavimleri sayesinde semt sineması zorlu kışı atlatmayı başardı."
+      },
+      {
+        "k": "dial",
+        "l": "Hastane bekleme odasında",
+        "en": "A: Did the surgeon say how your uncle is doing? / B: Yes, the operation went well and she's confident he'll pull through.",
+        "tr": "A: Cerrah amcanın nasıl olduğunu söyledi mi? / B: Evet, ameliyat iyi geçmiş ve atlatacağından emin."
+      },
+      {
+        "k": "q",
+        "en": "How did such a small family bookstore manage to pull through the recession?",
+        "tr": "Bu kadar küçük bir aile kitapçısı ekonomik durgunluktan nasıl sağ çıkmayı başardı?"
+      },
+      {
+        "k": "warn",
+        "l": "Genellikle nesnesiz kullanılır ('pull through'); ciddiyeti yüksek krizler içindir",
+        "bad": "He pulled through from the fever.",
+        "good": "He pulled through the illness.",
+        "en": "When everyone thought the orchard wouldn't survive the frost, half the trees pulled through.",
+        "tr": "Herkes meyve bahçesinin dondan sağ çıkamayacağını düşünürken ağaçların yarısı kurtuldu.",
+        "n": "Hafif bir nezle için 'get over a cold', hayati/ciddi bir ameliyat veya ağır kriz için 'pull through' kullanılır."
+      }
+    ]
+  },
+  "PV-200": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Panik veya üzüntü sonrası kendini toparlamak ('pull yourself together')",
+        "en": "She splashed cold water on her face, pulled herself together, and walked back onstage.",
+        "tr": "Yüzüne soğuk su çarptı, kendini toparladı ve tekrar sahneye yürüdü."
+      },
+      {
+        "k": "sense",
+        "l": "Zor bir anda ekipçe kenetlenip güç birliği yapmak",
+        "en": "After the flood damaged the library, the whole neighborhood pulled together to dry the books.",
+        "tr": "Sel kütüphaneye zarar verince tüm mahalle kitapları kurutmak için el birliği yaptı."
+      },
+      {
+        "k": "sense",
+        "l": "Kısa sürede bir sunumu, yemeği veya etkinliği toparlayıp hazırlamak",
+        "en": "Give me twenty minutes and I'll pull together a quick dinner from whatever's in the fridge.",
+        "tr": "Bana yirmi dakika ver, dolapta ne varsa hızlıca bir akşam yemeği toparlayayım."
+      },
+      {
+        "k": "dial",
+        "l": "Toplantı öncesi acil hazırlıkta",
+        "en": "A: Can we pull together a clean summary deck before four o'clock? / B: If you send me the charts, I'll handle the copy and layout.",
+        "tr": "A: Saat dörtten önce derli toplu bir özet sunum toparlayabilir miyiz? / B: Sen grafikleri atarsan metni ve düzeni ben hallederim."
+      },
+      {
+        "k": "q",
+        "en": "How did the volunteers pull together an entire charity concert in less than a week?",
+        "tr": "Gönüllüler bir haftadan kısa sürede koca bir yardım konserini nasıl toparlayıp düzenledi?"
+      },
+      {
+        "k": "warn",
+        "l": "Kendini toparlama kalıbında dönüşlü zamir ('myself/yourself/herself') her zaman araya girer",
+        "bad": "Pull together yourself, we need a clear head!",
+        "good": "Pull yourself together, we need a clear head!",
+        "en": "If everyone pulls together this afternoon, we can still ship before sunset.",
+        "tr": "Bu öğleden sonra herkes el birliği yaparsa gün batmadan hâlâ teslim edebiliriz.",
+        "n": "Üç kullanımın ortak mantığı 'dağınık parçaları bir araya getirip güç oluşturmak'tır."
+      }
+    ]
+  },
+  "PV-201": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Anlaşmadan, projeden veya yarıştan son anda çekilmek ('pull out of')",
+        "en": "The star striker had to pull out of the tournament with a hamstring strain.",
+        "tr": "Yıldız forvet arka adale zorlanması yüzünden turnuvadan çekilmek zorunda kaldı."
+      },
+      {
+        "k": "sense",
+        "l": "Aracın park yerinden veya trenin istasyondan hareket etmesi",
+        "en": "Check your blind spot twice before pulling out into fast-moving traffic.",
+        "tr": "Hızlı akan trafiğe çıkmadan önce kör noktanı iki kez kontrol et."
+      },
+      {
+        "k": "sense",
+        "l": "Bir eşyayı cebinden veya çekmeceden çekip çıkarmak",
+        "en": "He pulled out a folded paper map because his phone had no signal in the mountains.",
+        "tr": "Dağda telefonu çekmediği için katlanmış bir kâğıt harita çıkardı."
+      },
+      {
+        "k": "dial",
+        "l": "Ev satın alma sürecinde",
+        "en": "A: Wait, why did the buyer suddenly pull out of the purchase? / B: The building inspection revealed a roof leak they didn't want to fix.",
+        "tr": "A: Dur, alıcı satın almadan neden aniden çekildi? / B: Bina incelemesinde tamir etmek istemedikleri bir çatı sızıntısı çıktı."
+      },
+      {
+        "k": "q",
+        "en": "Did the express train already pull out of platform three?",
+        "tr": "Ekspres tren üçüncü perondan çoktan hareket etti mi?"
+      },
+      {
+        "k": "warn",
+        "l": "Bir anlaşmadan çekilirken 'of' eklenir ('pull out of the deal')",
+        "bad": "The sponsor pulled out the festival.",
+        "good": "The sponsor pulled out of the festival.",
+        "en": "We reached the platform just as the evening train was pulling out.",
+        "tr": "Tam akşam treni hareket ederken perona yetiştik.",
+        "n": "Eşya çıkarmak anlamında ayrılabilir ('pull it out'), anlaşmadan/yarıştan çekilmek anlamında 'pull out of' olarak kullanılır."
+      }
+    ]
+  },
+  "PV-202": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir yere, filme, kafeye veya detaya göz atmak / incelemek",
+        "en": "You really have to check out that tiny vinyl shop tucked behind the post office.",
+        "tr": "Postanenin arkasına gizlenmiş o minik plak dükkânına mutlaka bir göz atmalısın."
+      },
+      {
+        "k": "sense",
+        "l": "Otelden çıkış yapmak veya market kasasında ödeme yapmak",
+        "en": "We have to check out of the hotel by eleven, though they'll store our bags for free.",
+        "tr": "Saat on birde otelden çıkış yapmamız gerekiyor ama bavullarımızı ücretsiz emanet alıyorlar."
+      },
+      {
+        "k": "sense",
+        "l": "Bir bilginin veya hikâyenin doğru çıkması ('check out')",
+        "en": "His alibi checked out once the hotel clerk confirmed the timestamp.",
+        "tr": "Otel görevlisi saat kaydını doğrulayınca mazereti doğru çıktı."
+      },
+      {
+        "k": "dial",
+        "l": "Yeni bir uygulama gösterirken",
+        "en": "A: Hey, check out how fast this offline map loads! / B: Whoa, that's way smoother than the one we used last trip.",
+        "tr": "A: Hey, bu çevrimdışı haritanın ne kadar hızlı yüklendiğine bir bak! / B: Vay, geçen gezide kullandığımızdan çok daha akıcı."
+      },
+      {
+        "k": "q",
+        "en": "What time do guests need to check out on Sunday mornings?",
+        "tr": "Pazar sabahları misafirlerin otelden saat kaçta çıkış yapması gerekiyor?"
+      },
+      {
+        "k": "warn",
+        "l": "Bir şeye bakmak anlamında zamir araya girer ('check it out'); otelden çıkışta 'check out of' olur",
+        "bad": "That mural is wild — check out it!",
+        "good": "That mural is wild — check it out!",
+        "en": "Remember to check out the library books at the self-service kiosk before leaving.",
+        "tr": "Çıkmadan önce kütüphane kitaplarını self-servis cihazdan ödünç kaydına almayı unutma.",
+        "n": "E-ticarette ve markette isim hali 'checkout' (ödeme/kasa) bitişik yazılır; fiil olarak 'check out' her zaman ayrıdır."
+      }
+    ]
+  },
+  "PV-203": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Otele veya uçuşa kayıt / giriş yaptırmak",
+        "en": "We checked in online twenty-four hours early so we could pick window seats.",
+        "tr": "Cam kenarı koltuk seçebilmek için yirmi dört saat önceden çevrimiçi check-in yaptık."
+      },
+      {
+        "k": "sense",
+        "l": "Birine ulaşıp hal hatır sormak veya güncel durumu konuşmak ('check in with')",
+        "en": "Let's check in with the client on Wednesday to make sure the prototypes arrived safely.",
+        "tr": "Prototiplerin sağ salim ulaştığından emin olmak için çarşamba günü müşteriyle iletişime geçip durumu soralım."
+      },
+      {
+        "k": "dial",
+        "l": "Havaalanı kontuarında",
+        "en": "A: Have you checked in your big suitcase yet? / B: Just did — now we only have carry-ons for the gate.",
+        "tr": "A: Büyük bavulunu henüz bagaja teslim ettin mi? / B: Az önce verdim — şimdi kapı için sadece el bagajlarımız var."
+      },
+      {
+        "k": "q",
+        "en": "Could you text me to check in once your late-night bus pulls into Bursa?",
+        "tr": "Gece otobüsün Bursa'ya vardığında haber vermek için bana mesaj atabilir misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Otel/havaalanı girişinde 'check in at', biriyle durum konuşurken 'check in with' kullanılır",
+        "bad": "I'll check in to my mentor this afternoon.",
+        "good": "I'll check in with my mentor this afternoon.",
+        "en": "Every Friday at three, our remote team has a ten-minute casual check-in, and everyone checks in with one highlight.",
+        "tr": "Her cuma saat üçte uzaktan çalışan ekibimizin on dakikalık rahat bir yoklaması oluyor ve herkes haftanın bir öne çıkanını paylaşıyor.",
+        "n": "Fiil 'check in' ayrı, isim 'check-in' (otel girişi / kısa durum görüşmesi) tirelidir."
+      }
+    ]
+  },
+  "PV-204": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Birinin iyi olup olmadığını sevgiyle/özenle kontrol etmek",
+        "en": "I texted my sister to check up on her after she walked home in that storm.",
+        "tr": "O fırtınada eve yürüdükten sonra iyi mi diye kız kardeşime mesaj atıp sordum."
+      },
+      {
+        "k": "sense",
+        "l": "Bir işin ilerleyişini veya bir iddianın doğruluğunu denetlemek",
+        "en": "The site supervisor swung by at noon to check up on the electrical wiring.",
+        "tr": "Şantiye şefi elektrik tesisatını kontrol etmek için öğlen uğradı."
+      },
+      {
+        "k": "dial",
+        "l": "Komşuyu merak ederken",
+        "en": "A: Have you seen Mr. Kemal out in his garden this week? / B: Not since Monday — let's bring over some fresh bread and check up on him.",
+        "tr": "A: Bu hafta Kemal Bey'i bahçesinde gördün mü? / B: Pazartesiden beri görmedim — biraz taze ekmek götürüp nasıl olduğuna bakalım."
+      },
+      {
+        "k": "q",
+        "en": "Could you check up on the sourdough dough in twenty minutes to see if it has doubled?",
+        "tr": "İki katına çıkmış mı diye yirmi dakika sonra ekşi mayalı hamuru kontrol edebilir misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz üçlü yapı — sağlık muayenesi ise isim olarak 'a checkup'tır",
+        "bad": "I'm going to check up my aunt on.",
+        "good": "I'm going to check up on my aunt.",
+        "en": "It means a lot when friends check up on you during a tough month.",
+        "tr": "Zor bir ayda arkadaşların iyi misin diye seni arayıp sorması çok kıymetlidir.",
+        "n": "'check in with' karşılıklı haberleşme, 'check up on' ise özellikle iyi mi / işler yolunda mı diye kontrol etme tonudur."
+      }
+    ]
+  },
+  "PV-205": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Yapılacaklar listesindeki bir maddeye tik atıp bitirmek",
+        "en": "Nothing beats the satisfaction of checking off the hardest errand before nine a.m.",
+        "tr": "Sabah dokuzdan önce en zor işe tik atıp bitirmenin tatminini hiçbir şey geçemez."
+      },
+      {
+        "k": "ex",
+        "en": "The customs agent checked off each crate on his clipboard as it rolled off the ramp.",
+        "tr": "Gümrük memuru rampadan inen her kasayı panosundaki listeden işaretleyip kontrol etti."
+      },
+      {
+        "k": "dial",
+        "l": "Seyahat hazırlığında",
+        "en": "A: Did we check off travel insurance and plug adapters on the packing list? / B: Insurance is checked off, adapters are going in the pouch right now.",
+        "tr": "A: Bavul listesinde seyahat sigortası ve priz adaptörlerine tik attık mı? / B: Sigorta tamam, adaptörler şu an çantaya giriyor."
+      },
+      {
+        "k": "q",
+        "en": "Which destination are you most excited to check off your bucket list next?",
+        "tr": "Hayat boyu gezilecekler listenden sıradaki olarak hangi rotaya tik atmak için en çok heyecanlanıyorsun?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — zamir araya girer ('check it off'); Britanya'da 'tick off' da yaygındır",
+        "bad": "Once you finish a task, check off it immediately.",
+        "good": "Once you finish a task, check it off immediately.",
+        "en": "By Friday noon, she had checked every single item off her weekly tracker.",
+        "tr": "Cuma öğlene kadar haftalık takip listesindeki her bir maddeye tik atmıştı.",
+        "n": "Özellikle Amerikan İngilizcesinde görev listeleri ve hedefler için 'check off' çok yaygındır."
+      }
+    ]
+  },
+  "PV-206": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Düşünerek veya araştırarak bir sorunu çözmek / sırrını anlamak",
+        "en": "After twenty minutes with a flashlight, I finally figured out why the breaker kept tripping.",
+        "tr": "El feneriyle yirmi dakika uğraştıktan sonra sigortanın neden atıp durduğunu sonunda çözdüm."
+      },
+      {
+        "k": "sense",
+        "l": "Bir insanın niyetini veya karakterini çözmek",
+        "en": "I've worked beside him for two years and I still can't quite figure him out.",
+        "tr": "İki yıldır yanında çalışıyorum ama onu hâlâ tam olarak çözemedim."
+      },
+      {
+        "k": "sense",
+        "l": "Maliyeti, zamanı veya planı hesaplayıp netleştirmek",
+        "en": "We still need to figure out the cheapest way to ship three boxes to Munich.",
+        "tr": "Münih'e üç koli göndermenin en ucuz yolunu hâlâ hesaplayıp bulmamız gerekiyor."
+      },
+      {
+        "k": "dial",
+        "l": "Yeni yazılım öğrenirken",
+        "en": "A: Did you figure out how to export the audio without losing stereo? / B: Yeah, there was a tiny checkbox buried in the advanced tab!",
+        "tr": "A: Sesi stereoyu kaybetmeden nasıl dışa aktaracağını çözdün mü? / B: Evet, gelişmiş sekmesinin dibinde küçücük bir onay kutusu saklıymış!"
+      },
+      {
+        "k": "q",
+        "en": "How long did it take you to figure out the Tokyo subway transfer system?",
+        "tr": "Tokyo metro aktarma sistemini çözmen ne kadar sürdü?"
+      },
+      {
+        "k": "warn",
+        "l": "'figure out' = kafa yorup çözmek; 'find out' = yeni bir bilgiyi öğrenmek!",
+        "bad": "I need to figure out what time the pharmacy closes.",
+        "good": "I need to find out what time the pharmacy closes.",
+        "en": "Don't stress over every detail right now — we'll figure it out together.",
+        "tr": "Şu an her ayrıntıyı dert etme — birlikte çözeriz.",
+        "n": "Bu ayrım çok değerlidir: eczanenin kapanış saatini sormak 'find out', karmaşık bir hatayı/bulmacayı çözmek 'figure out'tur (zamir ortaya girer: 'figure it out')."
+      }
+    ]
+  },
+  "PV-207": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bilmediği bir gerçeği, bilgiyi veya haberi öğrenmek",
+        "en": "I just found out that our favorite neighborhood bakery is opening a second branch.",
+        "tr": "En sevdiğimiz mahalle fırınının ikinci bir şube açtığını az önce öğrendim."
+      },
+      {
+        "k": "sense",
+        "l": "Gizli bir sırrı veya yalanı açığa çıkarmak",
+        "en": "She found out about the surprise trip when she saw the boarding pass on the table.",
+        "tr": "Masanın üstündeki biniş kartını görünce sürpriz geziyi öğrendi."
+      },
+      {
+        "k": "dial",
+        "l": "Havaalanı kapısında",
+        "en": "A: Any idea why boarding hasn't started yet? / B: No clue — let me walk up to the desk and find out.",
+        "tr": "A: Uçağa binişin neden hâlâ başlamadığına dair bir fikrin var mı? / B: Hiçbir fikrim yok — bankoya gidip öğreneyim."
+      },
+      {
+        "k": "q",
+        "en": "When will you find out whether your grant proposal was accepted?",
+        "tr": "Hibe başvurunun kabul edilip edilmediğini ne zaman öğreneceksin?"
+      },
+      {
+        "k": "warn",
+        "l": "Türkçedeki 'öğrendim' için 'I learned that he quit' yerine 'I found out that he quit' kullanılır!",
+        "bad": "I learned yesterday that the concert was canceled.",
+        "good": "I found out yesterday that the concert was canceled.",
+        "en": "Call the clinic before noon to find out if your lab results are ready.",
+        "tr": "Tahlil sonuçlarının çıkıp çıkmadığını öğrenmek için öğleden önce kliniği ara.",
+        "n": "En klasik Türk İngilizcesi düzeltmesi: ders/beceri öğrenmek 'learn', bir haber/gerçek öğrenmek her zaman 'find out'tur."
+      }
+    ]
+  },
+  "PV-208": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Planlanandan farklı olarak sonunda bir durumun içinde bulmak ('end up + -ing')",
+        "en": "We only meant to browse the antique stalls, yet we ended up buying a brass floor lamp.",
+        "tr": "Sadece antika tezgâhlarına bakıp geçecektik ama sonunda pirinç bir lambader aldık."
+      },
+      {
+        "k": "sense",
+        "l": "Beklenmedik bir yerde veya rolde sonuçlanmak ('end up + yer/isim')",
+        "en": "After missing the connecting ferry, they ended up in a cozy fishing village for the night.",
+        "tr": "Aktarma feribotunu kaçırınca geceyi şirin bir balıkçı köyünde geçirmek durumunda kaldılar."
+      },
+      {
+        "k": "dial",
+        "l": "Pazar günü planı sorarken",
+        "en": "A: What did you guys end up doing yesterday after it started pouring? / B: We stayed indoors, brewed Turkish coffee, and played cards for four hours.",
+        "tr": "A: Dün sağanak başlayınca sonunda ne yaptınız? / B: İçeride kalıp Türk kahvesi yaptık ve dört saat iskambil oynadık."
+      },
+      {
+        "k": "q",
+        "en": "How did a marine biologist from Izmir end up running a coffee roastery in Oslo?",
+        "tr": "İzmirli bir deniz biyoloğu kendini nasıl Oslo'da kahve kavurma atölyesi işletirken buldu?"
+      },
+      {
+        "k": "warn",
+        "l": "'end up' ardından fiil gelirse HER ZAMAN '-ing' alır — asla 'to + fiil' değil",
+        "bad": "We ended up to take a taxi home.",
+        "good": "We ended up taking a taxi home.",
+        "en": "If you skip breakfast, you'll just end up snacking on junk food by eleven.",
+        "tr": "Kahvaltıyı atlarsan saat on birde kendini abur cubur yerken bulursun.",
+        "n": "Doğal İngilizcede hikâye anlatmanın altın anahtarıdır: 'end up + -ing' planlanmayan ama gerçekte olan sonu verir."
+      }
+    ]
+  },
+  "PV-209": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir sorunu, anlaşmazlığı veya karmaşayı çözüme kavuşturmak",
+        "en": "Give HR two days to sort out the payroll glitch — your full overtime will be paid.",
+        "tr": "İK'ya bordro aksaklığını halletmesi için iki gün ver — tüm fazla mesain ödenecek."
+      },
+      {
+        "k": "sense",
+        "l": "Dağınık eşyaları, dosyaları veya kıyafetleri ayıklayıp düzene sokmak",
+        "en": "I spent rainy Saturday afternoon sorting out the hall closet and donating old coats.",
+        "tr": "Yağmurlu cumartesi öğleden sonramı antre dolabını ayıklayıp eski paltoları bağışlayarak geçirdim."
+      },
+      {
+        "k": "dial",
+        "l": "Rezervasyon hatasında",
+        "en": "A: The hotel says they only have us down for one night instead of three. / B: Hand me the confirmation email — I'll go to the desk and sort it out.",
+        "tr": "A: Otel kaydımızın üç gece yerine sadece bir gece göründüğünü söylüyor. / B: Onay e-postasını bana ver — resepsiyona gidip halledeyim."
+      },
+      {
+        "k": "q",
+        "en": "Did you manage to sort out your travel visas before the embassy closed for the holiday?",
+        "tr": "Büyükelçilik tatile girmeden seyahat vizelerini halletmeyi başardın mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — zamir araya girer ('sort it out'); 'get sorted out' da çok yaygındır",
+        "bad": "Don't worry, we'll sort out it in five minutes.",
+        "good": "Don't worry, we'll sort it out in five minutes.",
+        "en": "Once we sort out the shipping labels, all thirty orders can leave today.",
+        "tr": "Kargo etiketlerini hallettiğimiz anda otuz siparişin hepsi bugün çıkabilir.",
+        "n": "Britanya ve Avustralya İngilizcesinde günlük hayatın en temel fiilidir; Amerikan İngilizcesinde de sorun çözmek için çok yaygındır."
+      }
+    ]
+  },
+  "PV-210": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Gözden kaçabilecek bir hataya, detaya veya gerçeğe dikkat çekmek",
+        "en": "The editor gently pointed out that the timeline in chapter five didn't match chapter two.",
+        "tr": "Editör beşinci bölümdeki zaman akışının ikinci bölümle uyuşmadığını kibarca belirtti."
+      },
+      {
+        "k": "sense",
+        "l": "Fiziksel olarak eliyle bir yeri, binayı veya kişiyi göstermek",
+        "en": "Our guide pointed out the tiny stone owl carved high up on the cathedral wall.",
+        "tr": "Rehberimiz katedral duvarının yükseklerine oyulmuş minik taş baykuşu gösterdi."
+      },
+      {
+        "k": "dial",
+        "l": "Kod incelemesinde",
+        "en": "A: Good eye — thanks for pointing out that missing null check! / B: Anytime, I tripped over the exact same bug last sprint.",
+        "tr": "A: Keskin göz — o eksik boş değer kontrolüne dikkat çektiğin için sağ ol! / B: Ne demek, geçen turda ben de tam aynı hataya takılmıştım."
+      },
+      {
+        "k": "q",
+        "en": "Could you point out on the map where the trail splits toward the waterfall?",
+        "tr": "Patikanın şelaleye doğru ayrıldığı yeri haritada gösterebilir misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — zamir araya girer ('point it out'); 'that' cümlesi sıkça takip eder",
+        "bad": "Thank you for pointing out it before launch.",
+        "good": "Thank you for pointing it out before launch.",
+        "en": "As my colleague rightly pointed out, lowering quality to save a week costs us more later.",
+        "tr": "Meslektaşımın haklı olarak belirttiği gibi, bir hafta kazanmak için kaliteyi düşürmek sonradan bize daha pahalıya patlar.",
+        "n": "Resmi 'indicate' veya 'mention' yerine çok daha canlı, net ve doğal bir sunum/toplantı fiilidir."
+      }
+    ]
+  }
+}

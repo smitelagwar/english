@@ -1,0 +1,324 @@
+import { TRACK_META } from "./lexicon-loader";
+import {
+  LEXICON_TRACKS,
+  type DeckId,
+  type DeckOrder,
+  type LexiconBundle,
+  type LexiconItem,
+  type LexiconTrack,
+  type ProgressRecord,
+} from "./types";
+
+export interface DeckMeta {
+  id: DeckId;
+  label: string;
+  shortLabel: string;
+}
+
+export interface DeckSummary {
+  id: DeckId;
+  label: string;
+  shortLabel: string;
+  knownCount: number;
+  unknownCount: number;
+  totalCount: number;
+}
+
+export interface DeckQueueItem {
+  item: LexiconItem;
+  /** Destenin kod sıralı tam listesindeki 0-tabanlı sıra numarası. */
+  deckIndex: number;
+}
+
+export interface DeckSession {
+  deckId: DeckId;
+  order: DeckOrder;
+  totalInDeck: number;
+  queue: DeckQueueItem[];
+  startIndex: number;
+}
+
+/**
+ * Deterministik 32-bit PRNG (Mulberry32). Aynı tohum aynı karıştırma sırasını üretir.
+ */
+function createSeededRandom(seed: number): () => number {
+  let state = (Math.floor(seed) >>> 0) || 1;
+  return () => {
+    state = (state + 0x6d2b79f5) >>> 0;
+    let t = Math.imul(state ^ (state >>> 15), 1 | state);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/**
+ * Her yeni karıştırma isteğinde öncekinden farklı pozitif bir tohum üretir.
+ */
+export function nextShuffleSeed(prevSeed = 0): number {
+  const randomPart = Math.floor(Math.random() * 0x7fffffff) + 1;
+  const candidate = ((Date.now() ^ randomPart) >>> 0) || 1;
+  if (candidate === (prevSeed >>> 0)) {
+    return ((candidate + 1) >>> 0) || 1;
+  }
+  return candidate;
+}
+
+/**
+ * Fisher-Yates karıştırması; orijinal diziyi bozmaz.
+ * 2+ elemanlı listelerde rastgele tohum kazara birebir aynı sırayı üretirse
+ * ilk iki elemanı değiştirerek karıştırmanın görsel olarak hissedilmesini sağlar.
+ */
+export function shuffleQueueItems(
+  items: readonly DeckQueueItem[],
+  seed: number
+): DeckQueueItem[] {
+  const out = items.slice();
+  if (out.length <= 1) return out;
+
+  const rand = createSeededRandom(seed);
+  for (let i = out.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(rand() * (i + 1));
+    const tmp = out[i];
+    out[i] = out[j];
+    out[j] = tmp;
+  }
+
+  const unchanged = out.every((entry, idx) => entry.item.id === items[idx].item.id);
+  if (unchanged) {
+    const first = out[0];
+    out[0] = out[1];
+    out[1] = first;
+  }
+
+  return out;
+}
+
+export function isDeckId(value: string | null | undefined): value is DeckId {
+  if (!value) return false;
+  if (value === "WEAK") return true;
+  return (LEXICON_TRACKS as readonly string[]).includes(value);
+}
+
+export function getDeckMeta(deckId: DeckId): DeckMeta {
+  if (deckId === "WEAK") {
+    return {
+      id: "WEAK",
+      label: "Bilmediklerim",
+      shortLabel: "Bilmediklerim",
+    };
+  }
+  const meta = TRACK_META[deckId];
+  return {
+    id: deckId,
+    label: meta.label,
+    shortLabel: meta.shortLabel,
+  };
+}
+
+/**
+ * Tüm desteler için "biliyorum / toplam" ve "bilmediklerim" sayılarını hesaplar.
+ */
+export function computeDeckSummaries(
+  bundle: LexiconBundle,
+  progress: Record<string, ProgressRecord>
+): { decks: DeckSummary[]; weakCount: number } {
+  const knownByTrack = {} as Record<LexiconTrack, number>;
+  const unknownByTrack = {} as Record<LexiconTrack, number>;
+  const totalByTrack = {} as Record<LexiconTrack, number>;
+
+  for (const track of LEXICON_TRACKS) {
+    knownByTrack[track] = 0;
+    unknownByTrack[track] = 0;
+    totalByTrack[track] = 0;
+  }
+
+  let weakCount = 0;
+
+  for (let i = 0; i < bundle.items.length; i += 1) {
+    const item = bundle.items[i];
+    totalByTrack[item.t] += 1;
+    const status = progress[item.id]?.status;
+    if (status === "biliyorum") {
+      knownByTrack[item.t] += 1;
+    } else if (status === "bilmiyorum") {
+      unknownByTrack[item.t] += 1;
+      weakCount += 1;
+    }
+  }
+
+  const decks: DeckSummary[] = LEXICON_TRACKS.map((track) => ({
+    id: track,
+    label: TRACK_META[track].label,
+    shortLabel: TRACK_META[track].shortLabel,
+    knownCount: knownByTrack[track],
+    unknownCount: unknownByTrack[track],
+    totalCount: totalByTrack[track],
+  }));
+
+  return { decks, weakCount };
+}
+
+/**
+ * Belirli bir destenin sıralı veya karışık kuyruğunu ve başlangıç konumunu tek seferde kurar.
+ * Oturum boyunca kuyruk yeniden hesaplanmaz; karışık mod sıralı konumu (savedCursor) ezmez.
+ */
+export function buildDeckSession(
+  bundle: LexiconBundle,
+  progress: Record<string, ProgressRecord>,
+  deckId: DeckId,
+  savedCursor: number,
+  skipKnown: boolean,
+  order: DeckOrder = "sequential",
+  shuffleSeed = 1
+): DeckSession {
+  const safeCursor =
+    Number.isFinite(savedCursor) && savedCursor > 0
+      ? Math.floor(savedCursor)
+      : 0;
+
+  if (deckId === "WEAK") {
+    const rawQueue: DeckQueueItem[] = [];
+    for (let i = 0; i < bundle.items.length; i += 1) {
+      const item = bundle.items[i];
+      if (progress[item.id]?.status === "bilmiyorum") {
+        rawQueue.push({ item, deckIndex: rawQueue.length });
+      }
+    }
+
+    if (order === "shuffle") {
+      const shuffled = shuffleQueueItems(rawQueue, shuffleSeed);
+      return {
+        deckId,
+        order,
+        totalInDeck: shuffled.length,
+        queue: shuffled,
+        startIndex: 0,
+      };
+    }
+
+    const startIndex =
+      rawQueue.length === 0 ? 0 : Math.min(safeCursor, rawQueue.length);
+    return {
+      deckId,
+      order,
+      totalInDeck: rawQueue.length,
+      queue: rawQueue,
+      startIndex,
+    };
+  }
+
+  const allDeckItems: LexiconItem[] = [];
+  for (let i = 0; i < bundle.items.length; i += 1) {
+    const item = bundle.items[i];
+    if (item.t === deckId) {
+      allDeckItems.push(item);
+    }
+  }
+
+  const totalInDeck = allDeckItems.length;
+  const rawQueue: DeckQueueItem[] = [];
+
+  for (let i = 0; i < totalInDeck; i += 1) {
+    const item = allDeckItems[i];
+    if (skipKnown && progress[item.id]?.status === "biliyorum") {
+      continue;
+    }
+    rawQueue.push({ item, deckIndex: i });
+  }
+
+  if (order === "shuffle") {
+    const shuffled = shuffleQueueItems(rawQueue, shuffleSeed);
+    return {
+      deckId,
+      order,
+      totalInDeck,
+      queue: shuffled,
+      startIndex: 0,
+    };
+  }
+
+  if (rawQueue.length === 0 || safeCursor >= totalInDeck) {
+    return {
+      deckId,
+      order,
+      totalInDeck,
+      queue: rawQueue,
+      startIndex: rawQueue.length,
+    };
+  }
+
+  let startIndex = rawQueue.findIndex((entry) => entry.deckIndex >= safeCursor);
+  if (startIndex === -1) {
+    startIndex = rawQueue.length;
+  }
+
+  return {
+    deckId,
+    order,
+    totalInDeck,
+    queue: rawQueue,
+    startIndex,
+  };
+}
+
+/**
+ * A1-C2'de harf (A..Z), PV/GK/ED'de bölüm başlığına karşılık gelen ilk kartın
+ * deste içi 0-tabanlı sıra numarasını döndürür.
+ */
+export function findSectionStartCursor(
+  bundle: LexiconBundle,
+  deckId: DeckId,
+  section: string
+): number {
+  if (deckId === "WEAK" || !section) return 0;
+
+  let deckIndex = 0;
+  for (let i = 0; i < bundle.items.length; i += 1) {
+    const item = bundle.items[i];
+    if (item.t !== deckId) continue;
+    if (item.s === section) {
+      return deckIndex;
+    }
+    deckIndex += 1;
+  }
+  return 0;
+}
+
+export function getDeckSections(
+  bundle: LexiconBundle,
+  deckId: DeckId
+): string[] {
+  if (deckId === "WEAK") return [];
+  return bundle.sections[deckId] ?? [];
+}
+
+/**
+ * Bir destenin güncel biliyorum/bilmiyorum sayılarını verir (deste sonu özeti için).
+ */
+export function computeSingleDeckCounts(
+  bundle: LexiconBundle,
+  progress: Record<string, ProgressRecord>,
+  deckId: DeckId
+): { known: number; unknown: number; total: number } {
+  let known = 0;
+  let unknown = 0;
+  let total = 0;
+
+  for (let i = 0; i < bundle.items.length; i += 1) {
+    const item = bundle.items[i];
+    if (deckId !== "WEAK" && item.t !== deckId) continue;
+    const status = progress[item.id]?.status;
+    if (deckId === "WEAK") {
+      if (status === "bilmiyorum") {
+        unknown += 1;
+        total += 1;
+      }
+      continue;
+    }
+    total += 1;
+    if (status === "biliyorum") known += 1;
+    else if (status === "bilmiyorum") unknown += 1;
+  }
+
+  return { known, unknown, total };
+}

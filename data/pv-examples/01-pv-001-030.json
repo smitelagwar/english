@@ -1,0 +1,1136 @@
+{
+  "PV-001": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Ayağa kalkmak (sandalyeden / yerden)",
+        "en": "Everyone got up to applaud when the orchestra finished the encore.",
+        "tr": "Orkestra bis parçasını bitirince herkes alkışlamak için ayağa kalktı."
+      },
+      {
+        "k": "sense",
+        "l": "Ayrılabilir kullanım: birini uyandırmak ('get someone up')",
+        "en": "Could you get me up at six tomorrow so I don't miss the ferry?",
+        "tr": "Feribotu kaçırmamam için yarın sabah altıda beni kaldırabilir misin?"
+      },
+      {
+        "k": "dial",
+        "l": "Sabah sohbeti",
+        "en": "A: You look half asleep. What time did you get up? / B: Barely twenty minutes ago — my phone died overnight.",
+        "tr": "A: Yarı uykulu görünüyorsun. Saat kaçta kalktın? / B: Henüz yirmi dakika önce — telefonum gece kapanmış."
+      },
+      {
+        "k": "q",
+        "en": "Do you find it harder to get up early in the middle of winter?",
+        "tr": "Kış ortasında erken kalkmak sana daha mı zor geliyor?"
+      },
+      {
+        "k": "warn",
+        "l": "'wake up' vs 'get up' ayrımı ve zamir sırası",
+        "bad": "get up him",
+        "good": "get him up",
+        "en": "I woke up at seven, scrolled on my phone, and didn't actually get up until eight.",
+        "tr": "Yedide uyandım, telefonda gezindim ve saat sekize kadar yataktan gerçekten kalkmadım.",
+        "n": "'wake up' gözünü açmak, 'get up' yataktan doğrulup çıkmaktır. Birini uyandırmak anlamında kişi zamiri mutlaka araya girer."
+      }
+    ]
+  },
+  "PV-002": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Hastalık veya şoku atlatmak",
+        "en": "It took her nearly two weeks to fully get over that stubborn winter cold.",
+        "tr": "O inatçı kış soğuk algınlığını tamamen atlatması neredeyse iki haftasını aldı."
+      },
+      {
+        "k": "sense",
+        "l": "Şaşkınlıktan çıkamamak ('can't get over')",
+        "en": "I still can't get over how much the coastal town has changed in ten years.",
+        "tr": "Sahil kasabasının on yılda bu kadar değişmesine hâlâ inanamıyorum."
+      },
+      {
+        "k": "dial",
+        "l": "Arkadaş desteği",
+        "en": "A: Is Leo still upset about losing the final? / B: A little, yeah, but he'll get over it once the new season starts.",
+        "tr": "A: Leo finali kaybettiği için hâlâ üzgün mü? / B: Biraz evet, ama yeni sezon başlayınca atlatır."
+      },
+      {
+        "k": "q",
+        "en": "What helped you get over your fear of speaking in front of large crowds?",
+        "tr": "Büyük kalabalıklar önünde konuşma korkunu yenmene ne yardımcı oldu?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz yapı — nesne araya giremez!",
+        "bad": "get it over",
+        "good": "get over it",
+        "en": "You have to get over the setback and focus on the next interview.",
+        "tr": "Aksiliği atlatıp bir sonraki mülakata odaklanmalısın.",
+        "n": "'get over' ayrılmazdır; zamir her zaman 'over'dan sonra gelir. 'get it over with' ise tamamen başka bir kalıptır ('bitsin de kurtulayım')."
+      }
+    ]
+  },
+  "PV-003": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "İş ortamında",
+        "en": "She gets along with everyone on the engineering team, even under tight deadlines.",
+        "tr": "Sıkı teslim tarihleri altında bile mühendislik ekibindeki herkesle iyi geçinir."
+      },
+      {
+        "k": "sense",
+        "l": "Karşılıklı anlaşma vurgusu ('with each other')",
+        "en": "Our two dogs didn't get along with each other at first, but now they share the same rug.",
+        "tr": "İki köpeğimiz başta birbirleriyle anlaşamıyordu ama artık aynı halıyı paylaşıyorlar."
+      },
+      {
+        "k": "dial",
+        "l": "Yeni iş sohbeti",
+        "en": "A: How are you getting along with your new manager? / B: Really well — she gives clear feedback without micromanaging.",
+        "tr": "A: Yeni yöneticinle aran nasıl? / B: Çok iyi — aşırı müdahale etmeden net geri bildirim veriyor."
+      },
+      {
+        "k": "q",
+        "en": "Did your parents get along with your partner right from the first dinner?",
+        "tr": "Ailen partnerinle ilk akşam yemeğinden itibaren iyi anlaştı mı?"
+      },
+      {
+        "k": "warn",
+        "l": "3 parçalı yapı ve Britanya karşılığı ('get on with')",
+        "bad": "get along him with",
+        "good": "get along with him",
+        "en": "Even when we disagree on music, I still get along with my cousin.",
+        "tr": "Müzik konusunda anlaşamasak da kuzenimle yine de iyi geçinirim.",
+        "n": "3 parçalı fiil kesinlikle ayrılmaz. Britanya İngilizcesinde aynı anlamda 'get on with' de çok sık duyulur."
+      }
+    ]
+  },
+  "PV-004": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Günlük konuşma",
+        "en": "He skipped three rehearsals and somehow got away with just a mild warning.",
+        "tr": "Üç provayı astı ve bir şekilde sadece hafif bir uyarıyla sıyırdı."
+      },
+      {
+        "k": "sense",
+        "l": "Hafifletilmiş standartla idare edebilmek ('can get away with')",
+        "en": "Because the room is naturally bright, you can get away with just one floor lamp.",
+        "tr": "Oda doğal olarak aydınlık olduğu için tek bir lambaderle rahatça idare edebilirsin."
+      },
+      {
+        "k": "dial",
+        "l": "Ofiste fısıldaşma",
+        "en": "A: Do you think I can get away with wearing sneakers to the client lunch? / B: Better wear loafers — the director is pretty old-school.",
+        "tr": "A: Müşteri yemeğine spor ayakkabıyla gitsem kurtarır mı sence? / B: Makosen giysen daha iyi — direktör epey eski kafalıdır."
+      },
+      {
+        "k": "q",
+        "en": "How did the company get away with hiding those safety reports for so long?",
+        "tr": "Şirket o güvenlik raporlarını bu kadar uzun süre gizleyip nasıl cezasız kaldı?"
+      },
+      {
+        "k": "warn",
+        "l": "'with' edatından sonra fiil gelirse '-ing' alır!",
+        "bad": "get away with lie",
+        "good": "get away with lying",
+        "en": "Nobody gets away with cutting corners on an aviation inspection.",
+        "tr": "Havacılık denetiminde işten kaçmak kimsenin yanına kâr kalmaz.",
+        "n": "3 parçalı ayrılmaz yapıdır; 'with' bir edat olduğu için arkasından isim ya da '-ing'li fiil gelir."
+      }
+    ]
+  },
+  "PV-005": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Ev düzeni",
+        "en": "We spent Saturday sorting the closet and getting rid of coats we never wear.",
+        "tr": "Cumartesi gününü dolabı ayıklayıp hiç giymediğimiz paltolardan kurtularak geçirdik."
+      },
+      {
+        "k": "sense",
+        "l": "Alışkanlık, leke veya rahatsızlıktan kurtulmak",
+        "en": "Drinking warm ginger tea finally helped me get rid of that persistent cough.",
+        "tr": "Ilık zencefil çayı içmek sonunda o geçmeyen öksürükten kurtulmamı sağladı."
+      },
+      {
+        "k": "dial",
+        "l": "Taşınma hazırlığı",
+        "en": "A: Are we keeping this wobbly bookshelf? / B: No, let's get rid of it before the movers arrive.",
+        "tr": "A: Bu sallanan kitaplığı tutuyor muyuz? / B: Hayır, nakliyeciler gelmeden elden çıkaralım."
+      },
+      {
+        "k": "q",
+        "en": "What is the safest way to get rid of old lithium batteries in this neighbourhood?",
+        "tr": "Bu mahallede eski lityum pillerden kurtulmanın en güvenli yolu nedir?"
+      },
+      {
+        "k": "warn",
+        "l": "'from' değil her zaman 'of' edatı kullanılır!",
+        "bad": "get rid from this habit",
+        "good": "get rid of this habit",
+        "en": "It takes patience to get rid of a habit you've kept for ten years.",
+        "tr": "On yıldır sürdürdüğün bir alışkanlıktan kurtulmak sabır ister.",
+        "n": "Türkçedeki '-den kurtulmak' eki yüzünden 'from' tuzağına düşme; bu kalıp istisnasız 'get rid of' ile kurulur."
+      }
+    ]
+  },
+  "PV-006": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Yeni ortama alışma",
+        "en": "It took a few months to get used to driving on the left side of the road.",
+        "tr": "Yolun sol şeridinden araba sürmeye alışmak birkaç ay sürdü."
+      },
+      {
+        "k": "sense",
+        "l": "İsimle kullanım ('get used to + isim')",
+        "en": "Once you get used to the humid coastal air, summer evenings feel wonderful.",
+        "tr": "Nemli kıyı havasına bir kez alıştığında yaz akşamları harika hissettirir."
+      },
+      {
+        "k": "dial",
+        "l": "Yeni şehirde",
+        "en": "A: Are you getting used to the early sunsets here? / B: Slowly! Buying a warm desk lamp made a huge difference.",
+        "tr": "A: Buradaki erken gün batımlarına alışıyor musun? / B: Yavaş yavaş! Sıcak ışıklı bir masa lambası almak çok fark etti."
+      },
+      {
+        "k": "q",
+        "en": "How long did it take you to get used to working remotely full time?",
+        "tr": "Tam zamanlı uzaktan çalışmaya alışman ne kadar sürdü?"
+      },
+      {
+        "k": "warn",
+        "l": "'to' burada edattır — arkasından yalın fiil değil '-ing' gelir!",
+        "bad": "get used to wake up early",
+        "good": "get used to waking up early",
+        "en": "My ears quickly got used to hearing trains rumble past the station.",
+        "tr": "Kulaklarım trenlerin istasyondan gürleyerek geçmesine çabucak alıştı.",
+        "n": "'used to do' geçmiş alışkanlıktır; 'get used to + isim/-ing' ise yeni bir duruma alışma sürecini anlatır."
+      }
+    ]
+  },
+  "PV-007": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Dil veya beceriyle idare etmek",
+        "en": "My Spanish isn't fluent, but I know enough to get by while travelling.",
+        "tr": "İspanyolcam akıcı değil ama seyahat ederken idare edecek kadar biliyorum."
+      },
+      {
+        "k": "ex",
+        "l": "Bütçe ve geçim ('get by on')",
+        "en": "While paying off student loans, they had to get by on a single modest salary.",
+        "tr": "Öğrenim kredilerini öderken tek bir mütevazı maaşla geçinmek zorunda kaldılar."
+      },
+      {
+        "k": "dial",
+        "l": "Kamp hazırlığı",
+        "en": "A: Do we need a full stove for a one-night hike? / B: Not really, we can easily get by with sandwiches and a thermos.",
+        "tr": "A: Tek gecelik yürüyüş için tam bir ocak gerekir mi? / B: Pek sayılmaz, sandviç ve termosla rahatça idare ederiz."
+      },
+      {
+        "k": "q",
+        "en": "How do local bakery owners get by when flour prices jump twice in one year?",
+        "tr": "Un fiyatları bir yılda iki kez sıçradığında mahalle fırıncıları nasıl geçiniyor?"
+      },
+      {
+        "k": "warn",
+        "l": "Edat seçimi: miktarla 'get by on', araç/imkânla 'get by with'",
+        "bad": "get by from little sleep",
+        "good": "get by on little sleep",
+        "en": "Doctors on night rotations rarely get by on fewer than six hours of sleep for long.",
+        "tr": "Gece nöbetindeki doktorlar altı saatten az uykuyla uzun süre idare edemez.",
+        "n": "Geçişsizdir; bütçe/uyku/maaş miktarı belirtirken 'on', eldeki imkân veya eşyayı belirtirken 'with' edatı alır."
+      }
+    ]
+  },
+  "PV-008": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir hobiye veya alana merak salmak",
+        "en": "During the rainy winter, she really got into sourdough baking.",
+        "tr": "Yağmurlu kış boyunca ekşi mayalı ekmek yapımına fena hâlde merak sardı."
+      },
+      {
+        "k": "sense",
+        "l": "Okula / üniversiteye kabul edilmek",
+        "en": "He worked all year to get into his top-choice architecture program.",
+        "tr": "İlk tercihi olan mimarlık programına kabul edilmek için bütün yıl çalıştı."
+      },
+      {
+        "k": "sense",
+        "l": "Taksiye / küçük araca binmek",
+        "en": "Grab your umbrella and get into the cab before the rain pours down.",
+        "tr": "Yağmur boşalmadan şemsiyeni kap ve taksiye bin."
+      },
+      {
+        "k": "dial",
+        "l": "Müzik sohbeti",
+        "en": "A: How did you first get into analog photography? / B: My uncle gave me his old film camera when I turned eighteen.",
+        "tr": "A: Analog fotoğrafçılığa ilk nasıl merak sardın? / B: On sekiz yaşıma girdiğimde amcam eski filmli makinesini verdi."
+      },
+      {
+        "k": "q",
+        "en": "Why do so many tourists accidentally get into trouble over local parking signs?",
+        "tr": "Neden bu kadar çok turist yerel park tabelaları yüzünden yanlışlıkla başını derde sokuyor?"
+      },
+      {
+        "k": "warn",
+        "l": "Ulaşım kuralı: araba/taksi = 'get into', otobüs/tren/uçak = 'get on'",
+        "bad": "get on the taxi",
+        "good": "get into the taxi",
+        "en": "We barely got into the taxi before the sudden hailstorm started.",
+        "tr": "Ani dolu fırtınası başlamadan taksiye zar zor bindik.",
+        "n": "İçinde ayakta yürüyemediğin küçük araçlarda (car, taxi, van) 'get into / get out of'; içinde yürüyebildiğin büyük araçlarda (bus, train, plane) 'get on / get off' kullanılır."
+      }
+    ]
+  },
+  "PV-009": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Sorumluluktan veya angaryadan sıyrılmak ('get out of + -ing')",
+        "en": "He claimed a sudden migraine to get out of giving the Friday status report.",
+        "tr": "Cuma durum raporunu sunmaktan sıyrılmak için aniden migreni tuttuğunu söyledi."
+      },
+      {
+        "k": "sense",
+        "l": "Arabadan / taksiden inmek",
+        "en": "Check the bike lane in the mirror before you get out of the car.",
+        "tr": "Arabadan inmeden önce aynadan bisiklet şeridini kontrol et."
+      },
+      {
+        "k": "dial",
+        "l": "Hafta sonu kaçamağı",
+        "en": "A: We really need to get out of the city this weekend. / B: Agreed — let's drive up to the pine lake on Saturday morning.",
+        "tr": "A: Bu hafta sonu gerçekten şehirden çıkmamız lazım. / B: Katılıyorum — cumartesi sabahı çam gölüne sürelim."
+      },
+      {
+        "k": "q",
+        "en": "How did she manage to get out of paying that unfair cancellation fee?",
+        "tr": "O haksız iptal ücretini ödemekten nasıl sıyrılmayı başardı?"
+      },
+      {
+        "k": "warn",
+        "l": "'get out of' sonrasında fiil gelirse mutlaka '-ing' alır!",
+        "bad": "get out of to clean",
+        "good": "get out of cleaning",
+        "en": "You can't get out of washing the dishes just because you cooked yesterday.",
+        "tr": "Dün yemek yaptın diye bulaşık yıkamaktan kurtulamazsın.",
+        "n": "'of' edatı yüzünden arkasından her zaman isim veya '-ing' gelir. Ayrıca 'What did you get out of the workshop?' = 'Atölyeden ne kazandın?' anlamında da sık kullanılır."
+      }
+    ]
+  },
+  "PV-010": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Telefonla ulaşmak ('get through to')",
+        "en": "I called the airline support line four times before I finally got through to an agent.",
+        "tr": "Sonunda bir temsilciye ulaşmadan önce hava yolu destek hattını dört kez aradım."
+      },
+      {
+        "k": "sense",
+        "l": "Yoğun bir işi veya kitabı bitirmek",
+        "en": "With three cups of espresso, I got through all sixty essays before midnight.",
+        "tr": "Üç fincan espressoyla gece yarısından önce altmış makalenin tamamını bitirdim."
+      },
+      {
+        "k": "dial",
+        "l": "Zorlu hafta",
+        "en": "A: How are you holding up with exams and your part-time shift? / B: Just trying to get through this week — after Friday I'm free.",
+        "tr": "A: Sınavlar ve yarı zamanlı vardiyayla nasıl dayanıyorsun? / B: Sadece şu haftayı atlatmaya çalışıyorum — cumadan sonra boştayım."
+      },
+      {
+        "k": "q",
+        "en": "Did your message about the rescheduled meeting get through to the whole design team?",
+        "tr": "Ertelenen toplantıyla ilgili mesajın tüm tasarım ekibine ulaştı mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Bir kişiye ulaşmak / laf anlatmak için 'to' eklenir: 'get through to'",
+        "bad": "get through him on the phone",
+        "good": "get through to him on the phone",
+        "en": "No matter how calmly I explained the risk, I just couldn't get through to him.",
+        "tr": "Riski ne kadar sakin anlatsam da ona bir türlü laf anlatamadım.",
+        "n": "Tek başına 'get through a week/exam' = zor dönemi atlatmak; bir insana telefonla veya zihnen ulaşmak için ise 'get through to someone' gerekir."
+      }
+    ]
+  },
+  "PV-011": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "İş e-postası / mesajı",
+        "en": "Let me confirm the shipping dates with the warehouse and get back to you by noon.",
+        "tr": "Depoyla kargo tarihlerini teyit edip öğlene kadar sana geri döneyim."
+      },
+      {
+        "k": "sense",
+        "l": "Yarım kalan iş veya rutine geri dönmek",
+        "en": "After a brief coffee break, the architects got back to revising the floor plan.",
+        "tr": "Kısa bir kahve molasından sonra mimarlar kat planını düzeltmeye geri döndü."
+      },
+      {
+        "k": "dial",
+        "l": "Telefon görüşmesi",
+        "en": "A: Can we discuss the venue quote right now? / B: I'm stepping into a lift — can I get back to you in ten minutes?",
+        "tr": "A: Mekân teklifini şimdi konuşabilir miyiz? / B: Asansöre biniyorum — on dakika içinde sana geri dönsem olur mu?"
+      },
+      {
+        "k": "q",
+        "en": "Has the hiring team got back to you about the second-round interview yet?",
+        "tr": "İşe alım ekibi ikinci tur mülakatla ilgili sana hâlâ geri dönüş yapmadı mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz 3 parçalı kalıp — 'back' ile 'to' arasına nesne konmaz",
+        "bad": "get back you",
+        "good": "get back to you",
+        "en": "Thanks for your patience — I'll get back to you as soon as the lab results arrive.",
+        "tr": "Sabrınız için teşekkürler — laboratuvar sonuçları gelir gelmez size dönüş yapacağım.",
+        "n": "İş İngilizcesinin en kibar 'sana döneceğim' kalıbıdır; 'return to you' ❌ yerine her zaman 'get back to you' ✅ kullan."
+      }
+    ]
+  },
+  "PV-012": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Sunum ve iletişim (ayrılmış nesneyle)",
+        "en": "A single clear diagram got her entire argument across faster than ten slides.",
+        "tr": "Tek bir net şema, onun tüm savını on slayttan daha hızlı biçimde karşı tarafa aktardı."
+      },
+      {
+        "k": "sense",
+        "l": "Geçişsiz kullanım: mesajın karşıya geçmesi",
+        "en": "Did my main point get across clearly, or did I rush the ending?",
+        "tr": "Ana fikrim net biçimde karşıya geçti mi, yoksa sonunu çok mu aceleye getirdim?"
+      },
+      {
+        "k": "dial",
+        "l": "Sunum sonrası değerlendirme",
+        "en": "A: I was worried the budget numbers sounded too dry. / B: Not at all — you really got the urgency across to the board.",
+        "tr": "A: Bütçe rakamlarının fazla kuru gelmesinden endişeleniyordum. / B: Hiç de değil — aciliyeti yönetim kuruluna harika aktardın."
+      },
+      {
+        "k": "q",
+        "en": "How do great science writers get complex ideas across without losing accuracy?",
+        "tr": "İyi bilim yazarları doğruluktan ödün vermeden karmaşık fikirleri nasıl anlaşılır biçimde aktarır?"
+      },
+      {
+        "k": "warn",
+        "l": "Zamir mutlaka araya girer + alıcıyı eklemek için 'to' kullanılır",
+        "bad": "get across it to them",
+        "good": "get it across to them",
+        "en": "I tried three metaphors before I finally got it across to the trainees.",
+        "tr": "Stajyerlere meramımı sonunda anlatana kadar üç farklı benzetme denedim.",
+        "n": "'get your message/point across (to someone)' kalıbında zamir ('it/this') kesinlikle araya girer."
+      }
+    ]
+  },
+  "PV-013": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Arkadaş buluşması",
+        "en": "Our old university choir still gets together every December for dinner.",
+        "tr": "Eski üniversite koromuz her aralık ayında hâlâ akşam yemeği için bir araya gelir."
+      },
+      {
+        "k": "sense",
+        "l": "İş birliği için toplanmak",
+        "en": "Let's get together on Monday morning to map out the launch timeline.",
+        "tr": "Lansman takvimini çıkarmak için pazartesi sabahı bir araya gelelim."
+      },
+      {
+        "k": "dial",
+        "l": "Plan yaparken",
+        "en": "A: It's been ages since we caught up! / B: I know — we should definitely get together for coffee next week.",
+        "tr": "A: Görüşmeyeli asırlar oldu! / B: Biliyorum — gelecek hafta kesinlikle bir kahve için buluşmalıyız."
+      },
+      {
+        "k": "q",
+        "en": "When was the last time your whole extended family got together under one roof?",
+        "tr": "Tüm geniş ailenin tek çatı altında en son ne zaman bir araya geldiniz?"
+      },
+      {
+        "k": "warn",
+        "l": "Fiil 'get together' (ayrı) vs isim 'a get-together' (tireli = samimi buluşma)",
+        "bad": "we will make a get together",
+        "good": "we're having a small get-together",
+        "en": "They're hosting a casual Friday get-together on the terrace for the new neighbours.",
+        "tr": "Yeni komşular için terasta samimi bir cuma buluşması düzenliyorlar.",
+        "n": "Fiil olarak nesne almadan 'get together' kullanılır; tireli isim 'a get-together' ise resmî olmayan küçük davet/toplanma demektir."
+      }
+    ]
+  },
+  "PV-014": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Toplu taşımadan inmek",
+        "en": "Don't forget to press the stop button before we get off at the harbour.",
+        "tr": "Limanda inmeden önce durak düğmesine basmayı unutma."
+      },
+      {
+        "k": "sense",
+        "l": "Mesaiyi bitirip işten çıkmak ('get off work')",
+        "en": "I usually get off work around six, so I can meet you by the bookstore at six-thirty.",
+        "tr": "Genellikle altı civarı işten çıkıyorum, bu yüzden altı buçukta kitapçının orada buluşabiliriz."
+      },
+      {
+        "k": "sense",
+        "l": "Hafif cezayla / ucuz kurtulmak ('get off lightly')",
+        "en": "Considering how fast he was driving, he got off with a surprisingly small fine.",
+        "tr": "Ne kadar hızlı sürdüğü düşünülürse şaşırtıcı derecede küçük bir cezayla ucuz kurtuldu."
+      },
+      {
+        "k": "dial",
+        "l": "Metroda yol tarifi",
+        "en": "A: Excuse me, where should I get off for the modern art museum? / B: Stay on for two more stops and get off at Central Square.",
+        "tr": "A: Affedersiniz, modern sanat müzesi için nerede inmeliyim? / B: İki durak daha devam edin ve Merkez Meydan'da inin."
+      },
+      {
+        "k": "q",
+        "en": "What time do you get off your shift on Thursday evenings?",
+        "tr": "Perşembe akşamları vardiyandan saat kaçta çıkıyorsun?"
+      },
+      {
+        "k": "warn",
+        "l": "Ulaşım ayrımı: otobüs/tren/uçak = 'get off' vs araba/taksi = 'get out of'",
+        "bad": "get down from the bus",
+        "good": "get off the bus",
+        "en": "She grabbed her suitcase and got off the train just before the whistle blew.",
+        "tr": "Düdük çalmadan hemen önce valizini kapıp trenden indi.",
+        "n": "Türkçedeki 'inmek' yüzünden 'get down from the bus' ❌ deme; toplu taşıma ve bisikletten inmek her zaman 'get off'tur."
+      }
+    ]
+  },
+  "PV-015": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Otobüs, tren, uçak veya vapura binmek",
+        "en": "We got on the wrong tram and didn't notice until it crossed the bridge.",
+        "tr": "Yanlış tramvaya bindik ve köprüyü geçene kadar fark etmedik."
+      },
+      {
+        "k": "sense",
+        "l": "İyi geçinmek (özellikle Britanya İngilizcesi: 'get on well')",
+        "en": "The two co-founders have got on brilliantly since their very first meeting.",
+        "tr": "İki kurucu ortak en ilk toplantılarından beri harika anlaşıyor."
+      },
+      {
+        "k": "sense",
+        "l": "İşin veya çalışmanın gidişatı ('How are you getting on?')",
+        "en": "How are you getting on with the kitchen renovation now that the tiles arrived?",
+        "tr": "Fayanslar geldiğine göre mutfak tadilatı nasıl ilerliyor?"
+      },
+      {
+        "k": "dial",
+        "l": "İstasyonda telaş",
+        "en": "A: Hurry, the doors are beeping! / B: Wait, let the passengers get off first before we get on.",
+        "tr": "A: Çabuk, kapılar ötüyor! / B: Dur, biz binmeden önce yolcuların inmesine izin ver."
+      },
+      {
+        "k": "q",
+        "en": "Have you got on the ferry yet, or are you still waiting at the ticket barrier?",
+        "tr": "Vapura bindin mi, yoksa hâlâ turnikede mi bekliyorsun?"
+      },
+      {
+        "k": "warn",
+        "l": "Binmek için 'get on' + devam etmek için 'get on with'",
+        "bad": "ride on the train",
+        "good": "get on the train",
+        "en": "Stop checking notifications and get on with finishing the lab summary.",
+        "tr": "Bildirimlere bakmayı bırak da laboratuvar özetini bitirmeye koyul.",
+        "n": "'get on the bus/plane/ferry' binmek demektir; 'get on with something' ise oyalanmadan işe koyulup devam etmek anlamına gelir."
+      }
+    ]
+  },
+  "PV-016": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Ertelenen işler",
+        "en": "I've been meaning to back up my photos for months, and I finally got around to it today.",
+        "tr": "Aylardır fotoğraflarımı yedeklemeyi düşünüyordum, bugün nihayet vakit bulup hallettim."
+      },
+      {
+        "k": "sense",
+        "l": "Olumsuz kullanım: bir türlü fırsat bulamamak",
+        "en": "Sorry for the delay — I haven't got around to reading your draft yet.",
+        "tr": "Gecikme için kusura bakma — taslağını okumaya henüz fırsat bulamadım."
+      },
+      {
+        "k": "dial",
+        "l": "Ev işleri sohbeti",
+        "en": "A: Did you fix that squeaky hinge on the balcony door? / B: Not yet, I promise I'll get around to it this Sunday.",
+        "tr": "A: Balkon kapısındaki o gıcırdayan menteşeyi tamir ettin mi? / B: Henüz değil, söz bu pazar mutlaka bakacağım."
+      },
+      {
+        "k": "q",
+        "en": "When do you think you'll get around to organising all those travel receipts?",
+        "tr": "Tüm o seyahat fişlerini düzenlemeye ne zaman vakit bulursun sence?"
+      },
+      {
+        "k": "warn",
+        "l": "'to' edattır — arkasından yalın fiil değil '-ing' gelir!",
+        "bad": "get around to call him",
+        "good": "get around to calling him",
+        "en": "She never got around to framing the prints she bought in Lisbon.",
+        "tr": "Lizbon'dan aldığı baskıları çerçeveletmeye bir türlü fırsat bulamadı.",
+        "n": "Britanya İngilizcesinde 'get round to' biçiminde de yazılır; her iki biçimde de ardından isim veya '-ing'li fiil gelir."
+      }
+    ]
+  },
+  "PV-017": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Kariyer ve rekabet",
+        "en": "In a crowded design field, continuous learning is the clearest way to get ahead.",
+        "tr": "Kalabalık bir tasarım alanında sürekli öğrenme, öne geçmenin en net yoludur."
+      },
+      {
+        "k": "sense",
+        "l": "İşte veya planda önden gitmek ('get ahead of schedule')",
+        "en": "By prepping ingredients on Sunday, we managed to get ahead for the busy week.",
+        "tr": "Malzemeleri pazardan hazırlayarak yoğun hafta için önden avantaj sağladık."
+      },
+      {
+        "k": "dial",
+        "l": "Kariyer tavsiyesi",
+        "en": "A: What really helped you get ahead early in your career? / B: Asking honest questions and volunteering for messy projects nobody wanted.",
+        "tr": "A: Kariyerinin başında öne geçmene gerçekten ne yardımcı oldu? / B: Dürüst sorular sormak ve kimsenin istemediği karmaşık projelere gönüllü olmak."
+      },
+      {
+        "k": "q",
+        "en": "Do you think working longer hours actually helps people get ahead, or just burns them out?",
+        "tr": "Daha uzun saatler çalışmak insanları gerçekten öne mi geçirir, yoksa sadece tüketir mi sence?"
+      },
+      {
+        "k": "warn",
+        "l": "Deyim uyarısı: 'get ahead of yourself' = acele edip erken sonuca varmak",
+        "bad": "don't get forward yourself",
+        "good": "don't get ahead of yourself",
+        "en": "Let's not get ahead of ourselves — we haven't signed the contract yet.",
+        "tr": "Kendimizi hemen kaptırmayalım — sözleşmeyi henüz imzalamadık.",
+        "n": "'get ahead' = hayatta/kariyerde ilerlemek; 'get ahead of yourself' ise henüz erkenken fazla heyecanlanıp acele etmek demektir."
+      }
+    ]
+  },
+  "PV-018": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Ders ve iş takibi ('get behind with/on')",
+        "en": "Missing just one week of lectures made it tough to avoid getting behind on assignments.",
+        "tr": "Sadece bir hafta ders kaçırmak, ödevlerde geride kalmamayı zorlaştırdı."
+      },
+      {
+        "k": "sense",
+        "l": "Tamamen farklı anlam: birine veya bir fikre tam destek vermek ('get behind someone/an idea')",
+        "en": "Local shopkeepers quickly got behind the plan to turn the alley into a pedestrian zone.",
+        "tr": "Yerel esnaf, ara sokağı yaya bölgesine dönüştürme planına hızla arka çıktı."
+      },
+      {
+        "k": "dial",
+        "l": "Proje takibi",
+        "en": "A: Are we still on track for the Tuesday demo? / B: We got slightly behind after the server outage, so we'll work late tonight.",
+        "tr": "A: Salı günkü demo için hâlâ takvime uygun muyuz? / B: Sunucu kesintisinden sonra biraz geride kaldık, o yüzden bu akşam geç saatlere kadar çalışacağız."
+      },
+      {
+        "k": "q",
+        "en": "Why did so few council members get behind the proposal for free night buses?",
+        "tr": "Ücretsiz gece otobüsleri önerisine neden bu kadar az meclis üyesi destek verdi?"
+      },
+      {
+        "k": "warn",
+        "l": "İki zıt görünümlü anlam: 'geride kalmak' vs 'desteklemek'",
+        "bad": "get behind from payments",
+        "good": "get behind with payments",
+        "en": "If you get behind with your rent, talk to the landlord immediately rather than going silent.",
+        "tr": "Kira ödemelerinde geride kalırsan sessiz kalmak yerine ev sahibiyle hemen konuş.",
+        "n": "'get behind with/on + iş/ödeme' = aksatıp geride kalmak; 'get behind + kişi/proje' (edatsız!) = birinin/bir planın arkasında durup desteklemek demektir."
+      }
+    ]
+  },
+  "PV-019": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Toplantı başlangıcı ('get down to business')",
+        "en": "Now that everyone has coffee, let's get down to business and review the Q3 targets.",
+        "tr": "Herkes kahvesini aldığına göre asıl işe koyulalım ve üçüncü çeyrek hedeflerini gözden geçirelim."
+      },
+      {
+        "k": "sense",
+        "l": "Oyalayıcı şeyleri bırakıp ciddi çalışmaya oturmak",
+        "en": "I wasted half the morning tidying my desk before finally getting down to writing.",
+        "tr": "Sonunda yazmaya oturmadan önce sabahın yarısını masamı toplayarak harcadım."
+      },
+      {
+        "k": "dial",
+        "l": "Sınav haftası",
+        "en": "A: Have you started the statistics problem set yet? / B: Honestly no, I'm shutting my phone off now to get down to it.",
+        "tr": "A: İstatistik soru setine başladın mı? / B: Dürüst olmak gerekirse hayır, şimdi telefonumu kapatıp ciddi ciddi başına oturacağım."
+      },
+      {
+        "k": "q",
+        "en": "What routine helps you get down to deep work without checking your messages?",
+        "tr": "Mesajlarını kontrol etmeden derin çalışmaya odaklanmana hangi rutin yardımcı oluyor?"
+      },
+      {
+        "k": "warn",
+        "l": "'to' edattır — arkasından isim ya da '-ing' gelir!",
+        "bad": "get down to study",
+        "good": "get down to studying",
+        "en": "Once the guests left, we got down to planning the summer road trip.",
+        "tr": "Misafirler gidince yaz yolculuğunu planlamaya ciddi biçimde koyulduk.",
+        "n": "3 parçalı ayrılmaz yapıdır; 'get down to business' (asıl konuya/işe girmek) ve 'get down to + -ing' çok doğal akıcı kalıplardır."
+      }
+    ]
+  },
+  "PV-020": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Eve / bir yere geri dönmek (geçişsiz)",
+        "en": "Text me when you get back so I know you made it safely.",
+        "tr": "Sağ salim vardığını bilmem için geri döndüğünde bana mesaj at."
+      },
+      {
+        "k": "sense",
+        "l": "Ayrılabilir: kaybedilen veya ödünç verilen bir şeyi geri almak ('get X back')",
+        "en": "After two weeks of emails, she finally got her security deposit back.",
+        "tr": "İki hafta süren e-postaların ardından sonunda depozitosunu geri aldı."
+      },
+      {
+        "k": "dial",
+        "l": "Tatil dönüşü",
+        "en": "A: Wait, when did you get back from Kyoto? / B: Late last night — I'm still completely jet-lagged.",
+        "tr": "A: Bir dakika, Kyoto'dan ne zaman döndün? / B: Dün gece geç saatte — hâlâ tamamen saat farkı sersemiyim."
+      },
+      {
+        "k": "q",
+        "en": "Did you ever get your camping lantern back from your brother?",
+        "tr": "Kamp fenerini kardeşinden geri alabildin mi hiç?"
+      },
+      {
+        "k": "warn",
+        "l": "Geri almak anlamında zamir araya girer + 'get back at' (intikam almak) ile karıştırma!",
+        "bad": "get back it",
+        "good": "get it back",
+        "en": "Once you lose a client's trust, it is painfully hard to get it back.",
+        "tr": "Bir müşterinin güvenini bir kez kaybettin mi geri kazanmak acı verecek kadar zordur.",
+        "n": "'get something back' = geri almak (zamir mutlaka arada: 'get it back'); 'get back at someone' ise birinden öç almak demektir."
+      }
+    ]
+  },
+  "PV-021": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Kısa bir mola / tatil için uzaklaşmak",
+        "en": "We're hoping to get away to the coast for three quiet days in October.",
+        "tr": "Ekim ayında üç sakin günlüğüne kıyıya kaçmayı umuyoruz."
+      },
+      {
+        "k": "sense",
+        "l": "Kaçıp kurtulmak (suçlu / yakalanmaktan)",
+        "en": "The pickpocket slipped into the subway crowd and got away before security arrived.",
+        "tr": "Yankesici güvenlik gelmeden metro kalabalığına karışıp kaçtı."
+      },
+      {
+        "k": "dial",
+        "l": "Ofisten ayrılırken",
+        "en": "A: Are you still stuck at your desk? / B: Just sending one last invoice, then I can finally get away.",
+        "tr": "A: Hâlâ masana mı çakıldın? / B: Son bir faturayı yolluyorum, sonra nihayet çıkabileceğim."
+      },
+      {
+        "k": "q",
+        "en": "Where do you love to go whenever you get a chance to get away for a long weekend?",
+        "tr": "Uzun bir hafta sonu kaçamağı fırsatı bulduğunda nereye gitmeyi seversin?"
+      },
+      {
+        "k": "warn",
+        "l": "Fiil 'get away' (ayrı) vs isim 'a getaway' (bitişik = kaçamak tatil / kaçış aracı)",
+        "bad": "a weekend get away",
+        "good": "a weekend getaway",
+        "en": "Sometimes you just need to get away from screens and walk under real trees.",
+        "tr": "Bazen sadece ekranlardan uzaklaşıp gerçek ağaçların altında yürümeye ihtiyaç duyarsın.",
+        "n": "Fiil olarak ayrı yazılır ('get away from work'); isim olarak bitişik yazıldığında 'a weekend getaway' (hafta sonu kaçamağı) veya 'getaway car' (kaçış aracı) anlamındadır."
+      }
+    ]
+  },
+  "PV-022": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Kıyafet, ayakkabı veya gözlük çıkarmak (ayrılabilir!)",
+        "en": "Please take off your muddy boots on the porch before coming inside.",
+        "tr": "İçeri girmeden önce lütfen çamurlu botlarını verandada çıkar."
+      },
+      {
+        "k": "sense",
+        "l": "Bir işin, uygulamanın veya kariyerin aniden patlama yapıp yükselmesi",
+        "en": "Her handmade ceramics shop really took off after a short clip went viral.",
+        "tr": "El yapımı seramik dükkânı kısa bir video viral olduktan sonra müthiş bir çıkış yakaladı."
+      },
+      {
+        "k": "sense",
+        "l": "İzin almak ('take time off')",
+        "en": "I'm taking Friday off to help my sister move into her new flat.",
+        "tr": "Kız kardeşimin yeni dairesine taşınmasına yardım etmek için cuma günü izin alıyorum."
+      },
+      {
+        "k": "dial",
+        "l": "Havaalanında",
+        "en": "A: Is our flight still taking off on time despite the fog? / B: The board just updated — we're boarding in twenty minutes.",
+        "tr": "A: Sise rağmen uçağımız hâlâ zamanında mı kalkıyor? / B: Pano az önce güncellendi — yirmi dakikaya biniyoruz."
+      },
+      {
+        "k": "q",
+        "en": "Why did electric cargo bikes suddenly take off across European cities?",
+        "tr": "Elektrikli kargo bisikletleri Avrupa şehirlerinde neden aniden bu kadar patlama yaptı?"
+      },
+      {
+        "k": "warn",
+        "l": "Kıyafet çıkarırken zamir mutlaka araya girer!",
+        "bad": "take off it",
+        "good": "take it off",
+        "en": "Your coat is soaking wet — take it off and hang it near the radiator.",
+        "tr": "Palton sırılsıklam olmuş — çıkar da kaloriferin yanına as.",
+        "n": "Uçak kalkması ve işin patlama yapması geçişsizdir; kıyafet/ayakkabı çıkarmak ve izin almak ise ayrılabilir: 'take it off', 'take two days off'."
+      }
+    ]
+  },
+  "PV-023": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Yeni bir hobiye, spora veya beceriye başlamak",
+        "en": "After retiring from teaching, my dad took up woodworking in the garage.",
+        "tr": "Öğretmenlikten emekli olduktan sonra babam garajda ahşap işçiliğine başladı."
+      },
+      {
+        "k": "sense",
+        "l": "Yer, zaman veya enerji kaplamak",
+        "en": "Answering routine support emails used to take up half of my morning.",
+        "tr": "Rutin destek e-postalarını yanıtlamak eskiden sabahımın yarısını alırdı."
+      },
+      {
+        "k": "sense",
+        "l": "Yeni bir görevi veya teklifi kabul edip devralmak",
+        "en": "She took up a visiting fellowship in Vienna for the autumn term.",
+        "tr": "Güz dönemi için Viyana'da misafir araştırmacı bursunu kabul etti."
+      },
+      {
+        "k": "dial",
+        "l": "Oda düzenlerken",
+        "en": "A: Should we keep the treadmill in the spare room? / B: Honestly, it takes up way too much space and nobody uses it.",
+        "tr": "A: Koşu bandını misafir odasında mı tutalım? / B: Açıkçası gereğinden fazla yer kaplıyor ve kimse kullanmıyor."
+      },
+      {
+        "k": "q",
+        "en": "If you had five extra free hours every week, what skill would you take up?",
+        "tr": "Her hafta beş ekstra boş saatin olsaydı hangi beceriye başlardın?"
+      },
+      {
+        "k": "warn",
+        "l": "Zamir araya girer + 'take up with' (bir konuyu yetkiliyle görüşmek)",
+        "bad": "take up it",
+        "good": "take it up",
+        "en": "If the invoice looks wrong, take it up with the billing desk right away.",
+        "tr": "Fatura hatalı görünüyorsa konuyu hemen faturalama birimiyle görüş.",
+        "n": "Hem hobiye başlamak ('take up cycling') hem yer/zaman kaplamak ('take up room/time') en sık kullanılan iki anlamıdır. Zamir daima arada: 'take it up'."
+      }
+    ]
+  },
+  "PV-024": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "İş ve yönetim (devralmak)",
+        "en": "Nadia will take over as head of product while Marco is on parental leave.",
+        "tr": "Marco ebeveyn iznindeyken ürün müdürlüğünü Nadia devralacak."
+      },
+      {
+        "k": "sense",
+        "l": "Bir şirketi satın alıp kontrolünü ele geçirmek",
+        "en": "A regional cooperative offered to take over the historic flour mill and keep staff on.",
+        "tr": "Bölgesel bir kooperatif tarihî un değirmenini devralıp çalışanları korumayı teklif etti."
+      },
+      {
+        "k": "sense",
+        "l": "Bir duygunun veya alışkanlığın kontrolü ele geçirmesi",
+        "en": "Don't let constant work messages take over your evenings.",
+        "tr": "Sürekli gelen iş mesajlarının akşamlarını ele geçirmesine izin verme."
+      },
+      {
+        "k": "dial",
+        "l": "Uzun yolculukta",
+        "en": "A: You've been driving for four hours straight — want me to take over? / B: Yes please, let's switch at the next rest stop.",
+        "tr": "A: Dört saattir aralıksız sürüyorsun — direksiyonu devralayım mı? / B: Evet lütfen, bir sonraki dinlenme tesisinde değişelim."
+      },
+      {
+        "k": "q",
+        "en": "Who is going to take over the neighbourhood bookshop once the founders retire?",
+        "tr": "Kurucular emekli olunca mahalle kitapçısını kim devralacak?"
+      },
+      {
+        "k": "warn",
+        "l": "Birinden devralırken 'from' kullanılır: 'take over from someone'",
+        "bad": "take over to the former coach",
+        "good": "take over from the former coach",
+        "en": "She took over from the outgoing director without missing a single deadline.",
+        "tr": "Görevi ayrılan müdürden tek bir teslim tarihini bile aksatmadan devraldı.",
+        "n": "İsimleştiğinde bitişik yazılır: 'a corporate takeover' (şirket devralma). Fiil olarak 'take over from someone' veya ayrılabilir 'take it over' kullanılır."
+      }
+    ]
+  },
+  "PV-025": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Birine veya bir canlıya bakmak / göz kulak olmak",
+        "en": "Our neighbour kindly offered to take care of our plants while we're in Izmir.",
+        "tr": "Komşumuz biz İzmir'deyken bitkilerimize göz kulak olmayı nezaketle teklif etti."
+      },
+      {
+        "k": "sense",
+        "l": "Bir işi, ödemeyi veya sorunu halletmek",
+        "en": "Don't worry about the airport transfer — I've already taken care of it.",
+        "tr": "Havaalanı transferini dert etme — ben onu çoktan hallettim."
+      },
+      {
+        "k": "dial",
+        "l": "Vedalaşırken",
+        "en": "A: Thanks again for dinner, and take care of yourself! / B: You too — text me once your train pulls in.",
+        "tr": "A: Akşam yemeği için tekrar teşekkürler, kendine iyi bak! / B: Sen de — trenin varınca mesaj at."
+      },
+      {
+        "k": "q",
+        "en": "Who usually takes care of the monthly building maintenance bills here?",
+        "tr": "Burada aylık bina bakım faturalarıyla genelde kim ilgileniyor?"
+      },
+      {
+        "k": "warn",
+        "l": "'care about' (önemsemek) vs 'take care of' (ilgilenmek / halletmek)",
+        "bad": "take care about the dog",
+        "good": "take care of the dog",
+        "en": "She takes great care of her instruments, wiping the strings after every concert.",
+        "tr": "Enstrümanlarına çok özen gösterir, her konserden sonra telleri siler.",
+        "n": "3 parçalı kalıptır ve her zaman 'of' edatı alır. Vedalaşırken tek başına 'Take care!' ('Kendine iyi bak!') şeklinde de kullanılır."
+      }
+    ]
+  },
+  "PV-026": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Söylediği bir sözü geri almak",
+        "en": "I take back what I said about this film — the second half is genuinely gripping.",
+        "tr": "Bu film hakkında söylediklerimi geri alıyorum — ikinci yarısı gerçekten sürükleyici."
+      },
+      {
+        "k": "sense",
+        "l": "Aldığı bir ürünü mağazaya iade etmek",
+        "en": "The kettle leaked on the first boil, so I took it back for a refund.",
+        "tr": "Su ısıtıcısı ilk kaynatmada sızdırdı, ben de para iadesi için geri götürdüm."
+      },
+      {
+        "k": "sense",
+        "l": "Bir koku veya şarkının insanı geçmişe götürmesi ('take someone back to')",
+        "en": "The smell of roasted chestnuts always takes me back to winter walks with my grandfather.",
+        "tr": "Közlenmiş kestane kokusu beni hep büyükbabamla yaptığımız kış yürüyüşlerine götürür."
+      },
+      {
+        "k": "dial",
+        "l": "Tartışma sonrası",
+        "en": "A: That comment was pretty harsh, you know. / B: You're right, I shouldn't have said it — I take it back.",
+        "tr": "A: O yorumun epey sertti, biliyorsun. / B: Haklısın, söylememeliydim — sözümü geri alıyorum."
+      },
+      {
+        "k": "q",
+        "en": "Do I still need the paper receipt to take these running shoes back?",
+        "tr": "Bu koşu ayakkabılarını iade etmek için hâlâ kâğıt fişe ihtiyacım var mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — zamir araya girer ('take it back', 'take me back')",
+        "bad": "take back it",
+        "good": "take it back",
+        "en": "If the jacket doesn't fit right, you can take it back within thirty days.",
+        "tr": "Ceket tam oturmazsa otuz gün içinde iade edebilirsin.",
+        "n": "İade etmek, sözü geri almak ve eski anılara götürmek anlamlarının hepsinde zamir mutlaka araya girer: 'take it back', 'take me back'."
+      }
+    ]
+  },
+  "PV-027": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bilgiyi veya manzarayı sindirip kavramak",
+        "en": "We stood quietly at the cliff edge for five minutes just taking in the view.",
+        "tr": "Uçurum kenarında beş dakika sessizce durup sadece manzarayı içimize sindirdik."
+      },
+      {
+        "k": "sense",
+        "l": "Birini veya bir hayvanı evine alıp barındırmak",
+        "en": "Last winter they took in a stray ginger cat that kept sleeping on their doorstep.",
+        "tr": "Geçen kış kapı eşiklerinde uyuyup duran sokak kedisi bir tekiri evlerine aldılar."
+      },
+      {
+        "k": "sense",
+        "l": "Edilgen kullanım ('be taken in by'): kandırılmak, aldanmak",
+        "en": "Even careful shoppers were taken in by the fake discount website.",
+        "tr": "Dikkatli alışveriş yapanlar bile sahte indirim sitesine kandı."
+      },
+      {
+        "k": "dial",
+        "l": "Yeni işe başlarken",
+        "en": "A: How was your first day of onboarding? / B: Great, though there was so much information that I could barely take it all in.",
+        "tr": "A: İlk oryantasyon günün nasıldı? / B: Harika, ama o kadar çok bilgi vardı ki hepsini zar zor sindirebildim."
+      },
+      {
+        "k": "q",
+        "en": "Did the tailor have time to take in the waist of your linen trousers?",
+        "tr": "Terzinin keten pantolonunun belini daraltmaya vakti oldu mu?"
+      },
+      {
+        "k": "warn",
+        "l": "Çok anlamlılık + ayrılabilirlik ('take it in' vs 'be taken in by')",
+        "bad": "I couldn't take in it",
+        "good": "I couldn't take it in",
+        "en": "Read the contract slowly so you actually take it in before signing.",
+        "tr": "İmzalamadan önce gerçekten kavramak için sözleşmeyi yavaşça oku.",
+        "n": "'take in' 4 güçlü anlam taşır: (1) sindirmek/kavramak, (2) eve almak, (3) terzide kıyafet daraltmak, (4) pasif hâlde 'be taken in by' = kandırılmak."
+      }
+    ]
+  },
+  "PV-028": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Birini yemeğe / dışarı çıkarmak",
+        "en": "He took his parents out for seafood to celebrate his first paycheque.",
+        "tr": "İlk maaşını kutlamak için anne babasını deniz ürünleri yemeğine çıkardı."
+      },
+      {
+        "k": "sense",
+        "l": "Bankadan para çekmek / kredi veya sigorta yaptırmak",
+        "en": "Remember to take out some local cash before heading to the mountain market.",
+        "tr": "Dağ pazarına gitmeden önce biraz yerel nakit çekmeyi unutma."
+      },
+      {
+        "k": "sense",
+        "l": "Çöpü çıkarmak / bir şeyi yerinden çıkarmak",
+        "en": "I promised to take the recycling out before the truck comes at seven.",
+        "tr": "Kamyon yedide gelmeden geri dönüşümü dışarı çıkaracağıma söz verdim."
+      },
+      {
+        "k": "dial",
+        "l": "Akşam yemeği planı",
+        "en": "A: Are we cooking tonight or should I take you out for Thai food? / B: Let's go out — I'm way too tired to chop anything.",
+        "tr": "A: Bu akşam yemek mi yapıyoruz yoksa seni Tayland yemeğine dışarı mı çıkarayım? / B: Dışarı çıkalım — bir şey doğramak için fazla yorgunum."
+      },
+      {
+        "k": "q",
+        "en": "Did you take out travel insurance before booking the non-refundable flights?",
+        "tr": "İadesiz uçak biletlerini almadan önce seyahat sigortası yaptırdın mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Zamir araya girer + sigorta/kredi için 'take out' kullanılır ('make insurance' ❌)",
+        "bad": "take out it",
+        "good": "take it out",
+        "en": "The bin is overflowing — could you please take it out on your way downstairs?",
+        "tr": "Çöp kutusu taşıyor — aşağı inerken onu dışarı çıkarabilir misin lütfen?",
+        "n": "Kredi ('take out a loan') ve sigorta ('take out insurance') için doğal fiil 'take out'tur. Zamir mutlaka araya girer: 'take her out', 'take it out'."
+      }
+    ]
+  },
+  "PV-029": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Kişilik / huy benzerliği",
+        "en": "Everyone says I take after my grandmother because I'm stubborn and love gardening.",
+        "tr": "İnatçı olduğum ve bahçe işlerini sevdiğim için herkes anneanneme çektiğimi söyler."
+      },
+      {
+        "k": "sense",
+        "l": "Dış görünüş veya yetenek olarak çekmek",
+        "en": "Neither of my brothers takes after our father in height, though both share his dry humour.",
+        "tr": "İki erkek kardeşim de boy olarak babamıza çekmemiş ama ikisi de onun ince mizahını almış."
+      },
+      {
+        "k": "dial",
+        "l": "Aile sohbeti",
+        "en": "A: Your daughter already sketches for hours every afternoon! / B: She definitely takes after her aunt, who's an illustrator.",
+        "tr": "A: Kızın şimdiden her öğleden sonra saatlerce çizim yapıyor! / B: Kesinlikle illüstratör olan halasına çekmiş."
+      },
+      {
+        "k": "q",
+        "en": "In terms of personality, do you take after your mother or your father more?",
+        "tr": "Kişilik açısından annene mi yoksa babana mı daha çok çekmişsin?"
+      },
+      {
+        "k": "warn",
+        "l": "Yalnızca aile büyükleri için kullanılır ve şimdiki zaman (-ing) almaz!",
+        "bad": "she is taking after her mom",
+        "good": "she takes after her mom",
+        "en": "Look at how calm he stays in a crisis — he really takes after his dad.",
+        "tr": "Kriz anında ne kadar sakin kaldığına bak — gerçekten babasına çekmiş.",
+        "n": "Ayrılmazdır ('take after her' ✅) ve kalıcı bir özelliği anlattığı için 'taking after' şeklinde kullanılmaz. Arkadaş benzerliği için değil, soy/aile büyükleri için kullanılır."
+      }
+    ]
+  },
+  "PV-030": {
+    "exs": [
+      {
+        "k": "ex",
+        "l": "Tamir / mekanik sökme",
+        "en": "He took the old espresso machine apart on the kitchen table to replace a tiny seal.",
+        "tr": "Minik bir contayı değiştirmek için eski espresso makinesini mutfak masasında parçalarına ayırdı."
+      },
+      {
+        "k": "sense",
+        "l": "Mecazi: bir argümanı veya rakibi tamamen dağıtıp çürütmek",
+        "en": "During cross-examination, the lawyer calmly took the witness's alibi apart.",
+        "tr": "Çapraz sorgu sırasında avukat tanığın mazeretini sakin sakin yerle bir etti."
+      },
+      {
+        "k": "dial",
+        "l": "Taşınma günü",
+        "en": "A: There's no way this wardrobe fits down the narrow staircase. / B: Grab the hex key — we'll have to take it apart.",
+        "tr": "A: Bu gardırobun dar merdivenden inmesine imkân yok. / B: Alyan anahtarını kap — onu sökmemiz gerekecek."
+      },
+      {
+        "k": "q",
+        "en": "Have you ever taken a laptop apart just to clean the cooling fan yourself?",
+        "tr": "Sadece soğutma fanını kendin temizlemek için hiç dizüstü bilgisayar söktün mü?"
+      },
+      {
+        "k": "warn",
+        "l": "'take apart' (sen sökersin — geçişli) vs 'come apart' (kendiliğinden dağılır — geçişsiz)",
+        "bad": "take apart it",
+        "good": "take it apart",
+        "en": "Label every screw before you take it apart, or reassembly will take all weekend.",
+        "tr": "Onu sökmeden önce her vidayı etiketle, yoksa tekrar toplamak bütün hafta sonunu alır.",
+        "n": "Ayrılabilir fiildir; zamir mutlaka ortada yer alır ('take it apart'). Eşya kendiliğinden dağılıyorsa 'come apart' veya 'fall apart' kullanılır."
+      }
+    ]
+  }
+}

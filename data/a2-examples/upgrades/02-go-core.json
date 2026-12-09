@@ -1,0 +1,345 @@
+{
+  "A2-0478": {
+    "ex": "Our kitchen stove and home heating both run on natural gas.",
+    "ext": "Mutfak ocağımız ve ev ısıtmamızın ikisi de doğal gazla çalışıyor.",
+    "exs": [
+      { "k": "q", "en": "Do we need to stop for gas before entering the highway?", "tr": "Otoyola girmeden önce benzin almak için durmamız gerekiyor mu?" },
+      { "k": "sense", "l": "benzin (Amerikan İngilizcesi)", "en": "Gas stations along the coast stay open twenty-four hours a day.", "tr": "Sahil boyunca benzin istasyonları günde yirmi dört saat açık kalır." },
+      { "k": "sense", "l": "maddenin gaz hâli", "en": "When water boils, it turns from a liquid into a gas called steam.", "tr": "Su kaynadığında sıvıdan buhar adı verilen bir gaza dönüşür." },
+      { "k": "warn", "l": "gas (ABD) vs petrol (BK)", "en": "Please fill the tank with regular gas.", "tr": "Lütfen depoyu normal benzinle doldurun.", "n": "'benzin' için Amerika'da 'gas', İngiltere'de 'petrol' kullanılır." }
+    ]
+  },
+  "A2-0480": {
+    "ex": "Every Sunday, our whole family gathers around the big kitchen table.",
+    "ext": "Her pazar tüm ailemiz büyük mutfak masasının etrafında toplanır.",
+    "exs": [
+      { "k": "q", "en": "Why did such a large crowd gather in the town square?", "tr": "Şehir meydanında neden bu kadar büyük bir kalabalık toplandı?" },
+      { "k": "sense", "l": "toplamak / bir araya getirmek", "en": "Let's gather all the exam notes and organize them by topic.", "tr": "Tüm sınav notlarını toplayalım ve konuya göre düzenleyelim." },
+      { "k": "sense", "l": "bulutların toplanması", "en": "Dark rain clouds are gathering quickly over the mountains.", "tr": "Dağların üzerinde koyu yağmur bulutları hızla toplanıyor." }
+    ]
+  },
+  "A2-0493": {
+    "ex": "My younger sister will graduate from university in June.",
+    "ext": "Küçük kız kardeşim haziranda üniversiteden mezun olacak.",
+    "exs": [
+      { "k": "q", "en": "Which high school did you graduate from?", "tr": "Hangi liseden mezun oldun?" },
+      { "k": "sense", "l": "bölümle birlikte (graduate in)", "en": "He graduated in computer engineering with top honors.", "tr": "Bilgisayar mühendisliğinden yüksek dereceyle mezun oldu." },
+      { "k": "warn", "l": "kalıp: graduate FROM + okul", "en": "She graduated from Istanbul Technical University three years ago.", "tr": "Üç yıl önce İstanbul Teknik Üniversitesi'nden mezun oldu.", "n": "Mezun olunan okuldan önce 'from' kullanılır: 'graduate university' değil, 'graduate FROM university'!" }
+    ]
+  },
+  "A2-0520": {
+    "ex": "I really hate waking up early on dark, freezing winter mornings.",
+    "ext": "Karanlık ve dondurucu kış sabahlarında erken uyanmaktan gerçekten nefret ediyorum.",
+    "exs": [
+      { "k": "q", "en": "Is there any household chore that you absolutely hate doing?", "tr": "Yapmaktan kesinlikle nefret ettiğin bir ev işi var mı?" },
+      { "k": "sense", "l": "kibar giriş (I hate to ...)", "en": "I hate to interrupt, but your taxi has just arrived outside.", "tr": "Sözünü kesmekten hiç hoşlanmıyorum ama taksin az önce dışarıya geldi." },
+      { "k": "warn", "l": "hate + -ing / hate to", "en": "She hates waiting in long lines at the airport.", "tr": "Havaalanında uzun kuyruklarda beklemekten nefret eder.", "n": "Genel olarak bir şeyden nefret ederken 'hate + -ing' (hate waiting), belirli bir anda kibarlık için 'hate to + V1' (I hate to say this) kullanılır." }
+    ]
+  },
+  "A2-0536": {
+    "ex": "Be careful not to hit your head on the low doorway.",
+    "ext": "Başını alçak kapı eşiğine çarpmamaya dikkat et.",
+    "exs": [
+      { "k": "q", "en": "Did the sudden hailstorm hit the northern coast yesterday?", "tr": "Ani dolu fırtınası dün kuzey kıyısını vurdu mu?" },
+      { "k": "sense", "l": "fırtına / kriz vurmak", "en": "Heavy snow hit Ankara overnight and covered all the parks.", "tr": "Gece boyunca yoğun kar Ankara'yı vurdu ve tüm parkları kapladı." },
+      { "k": "sense", "l": "yola koyulmak (hit the road)", "en": "Let's finish our coffee and hit the road before traffic gets bad.", "tr": "Kahvemizi bitirelim ve trafik yoğunlaşmadan yola çıkalım." },
+      { "k": "warn", "l": "düzensiz fiil: hit - hit - hit", "en": "She hit the tennis ball cleanly right across the net.", "tr": "Tenis topuna tam filenin üzerinden temiz bir şekilde vurdu.", "n": "'hit' düzensizdir: 3 hâli de aynıdır (hit - hit - hit; 'hitted' değil!)." }
+    ]
+  },
+  "A2-0541": {
+    "ex": "Our kind host welcomed us with hot tea and homemade cherry cake.",
+    "ext": "Nazik ev sahibimiz bizi sıcak çay ve ev yapımı vişneli kekle karşıladı.",
+    "exs": [
+      { "k": "q", "en": "Who is the host of your favorite Sunday night quiz show?", "tr": "En sevdiğin pazar gecesi bilgi yarışmasının sunucusu kim?" },
+      { "k": "sense", "l": "TV / radyo / podcast sunucusu", "en": "The radio host interviewed two young Turkish musicians this morning.", "tr": "Radyo sunucusu bu sabah iki genç Türk müzisyenle röportaj yaptı." },
+      { "k": "sense", "l": "ev sahibi şehir / ülke", "en": "Which city will be the host of the next Olympic Games?", "tr": "Gelecek Olimpiyat Oyunları'nın ev sahibi şehri hangisi olacak?" }
+    ]
+  },
+  "A2-0542": {
+    "ex": "The hike was steep and tiring; however, the view from the top was worth it.",
+    "ext": "Yürüyüş dik ve yorucuydu; ancak zirvedeki manzara buna değdi.",
+    "exs": [
+      { "k": "q", "en": "The hotel is outside the center; however, does it offer a free bus to the beach?", "tr": "Otel merkezin dışında; ancak plaja ücretsiz servis sunuyor mu?" },
+      { "k": "sense", "l": "yeni cümle başında (However, ...)", "en": "He studied French for three years. However, he still feels shy speaking it.", "tr": "Üç yıl Fransızca çalıştı. Ancak konuşurken hâlâ utangaç hissediyor." },
+      { "k": "sense", "l": "ne kadar ... olursa olsun (however + sıfat)", "en": "However busy I am, I always read for ten minutes before bed.", "tr": "Ne kadar yoğun olursam olayım, yatmadan önce her zaman on dakika okurum." },
+      { "k": "warn", "l": "noktalama: '; however,' veya '. However,'", "en": "I wanted to buy the blue coat; however, they did not have my size.", "tr": "Mavi paltoyu almak istedim; ancak benim bedenim yoktu.", "n": "'however' iki tam cümleyi tek başına virgülle bağlamaz! Önünde nokta veya noktalı virgül, sonrasında mutlaka virgül bulunur." }
+    ]
+  },
+  "A2-0559": {
+    "ex": "Listening to short stories every day really improved my English.",
+    "ext": "Her gün kısa hikâyeler dinlemek İngilizcemi gerçekten geliştirdi.",
+    "exs": [
+      { "k": "q", "en": "Has your sleep quality improved since you stopped using your phone in bed?", "tr": "Yatakta telefon kullanmayı bıraktığından beri uyku kaliten iyileşti mi?" },
+      { "k": "sense", "l": "kendi kendine iyileşmek (geçişsiz)", "en": "The weather should improve by Saturday afternoon.", "tr": "Hava cumartesi öğleden sonraya kadar düzelmeli." },
+      { "k": "sense", "l": "hizmeti / koşulları geliştirmek", "en": "The city plans to improve public bus routes this autumn.", "tr": "Şehir bu sonbahar belediye otobüsü hatlarını iyileştirmeyi planlıyor." }
+    ]
+  },
+  "A2-0561": {
+    "ex": "Does the hotel room price include breakfast and free parking?",
+    "ext": "Otel oda fiyatına kahvaltı ve ücretsiz otopark dâhil mi?",
+    "exs": [
+      { "k": "q", "en": "Which historical sites does the city walking tour include?", "tr": "Şehir yürüyüş turu hangi tarihî yerleri içeriyor?" },
+      { "k": "sense", "l": "birini gruba dâhil etmek", "en": "Make sure to include all the new students in our weekend picnic.", "tr": "Hafta sonu pikniğimize tüm yeni öğrencileri de dâhil ettiğinden emin ol." },
+      { "k": "sense", "l": "dâhil olmak üzere (including)", "en": "Twelve people came to dinner, including my aunt from Izmir.", "tr": "İzmir'den teyzem de dâhil olmak üzere akşam yemeğine on iki kişi geldi." }
+    ]
+  },
+  "A2-0562": {
+    "ex": "The number of cyclists in our city has increased rapidly this year.",
+    "ext": "Şehrimizdeki bisikletçi sayısı bu yıl hızla arttı.",
+    "exs": [
+      { "k": "q", "en": "Did the ferry company increase ticket prices for the summer season?", "tr": "Feribot şirketi yaz sezonu için bilet fiyatlarını artırdı mı?" },
+      { "k": "sense", "l": "oranla artmak (increase by ...)", "en": "Solar electricity production increased by fifteen percent last year.", "tr": "Güneş enerjisiyle elektrik üretimi geçen yıl yüzde on beş arttı." },
+      { "k": "warn", "l": "'increase up' KULLANMA!", "en": "Reading aloud helps increase your confidence when speaking.", "tr": "Yüksek sesle okumak konuşurken özgüvenini artırmaya yardımcı olur.", "n": "'increase' zaten 'yukarı doğru artmak' demektir; 'increase up' gereksiz tekrardır, sadece 'increase' kullanılır!" }
+    ]
+  },
+  "A2-0574": {
+    "ex": "We were too tired to cook, so we ordered warm soup instead.",
+    "ext": "Yemek pişiremeyecek kadar yorgunduk, bu yüzden onun yerine sıcak çorba sipariş ettik.",
+    "exs": [
+      { "k": "q", "en": "Can we meet on Thursday instead of Wednesday this week?", "tr": "Bu hafta çarşamba yerine perşembe buluşabilir miyiz?" },
+      { "k": "sense", "l": "kalıp: instead of + İSİM", "en": "I drank herbal tea instead of coffee after dinner.", "tr": "Akşam yemeğinden sonra kahve yerine bitki çayı içtim." },
+      { "k": "sense", "l": "kalıp: instead of + FİİL-ING", "en": "Instead of taking a taxi, let's walk through the park.", "tr": "Taksiye binmek yerine parkın içinden yürüyelim." },
+      { "k": "warn", "l": "instead vs instead of", "en": "The museum was closed, so we visited the botanical garden instead.", "tr": "Müze kapalıydı, o yüzden onun yerine botanik bahçesini gezdik.", "n": "Arkasından isim veya fiil-ing geliyorsa 'instead OF' kullanılır; cümle sonunda tek başına ise sadece 'instead'!" }
+    ]
+  },
+  "A2-0584": {
+    "ex": "Clean drinking water is a critical issue for cities around the world.",
+    "ext": "Temiz içme suyu dünya genelindeki şehirler için kritik bir konudur.",
+    "exs": [
+      { "k": "q", "en": "Are you still having an issue connecting to the office Wi-Fi?", "tr": "Ofis Wi-Fi ağına bağlanmakta hâlâ bir sorun mu yaşıyorsun?" },
+      { "k": "sense", "l": "dergi / gazete sayısı", "en": "Have you read the latest issue of the science magazine?", "tr": "Bilim dergisinin son sayısını okudun mu?" },
+      { "k": "sense", "l": "teknik / günlük sorun", "en": "The mechanic fixed the brake issue in less than thirty minutes.", "tr": "Tamirci fren sorununu otuz dakikadan kısa sürede çözdü." }
+    ]
+  },
+  "A2-0586": {
+    "ex": "My grandmother makes sweet strawberry jam every June.",
+    "ext": "Anneannem her haziran tatlı çilek reçeli yapar.",
+    "exs": [
+      { "k": "q", "en": "Were you stuck in a traffic jam on the bridge this morning?", "tr": "Bu sabah köprüde trafik sıkışıklığına mı takıldın?" },
+      { "k": "sense", "l": "trafik sıkışıklığı (traffic jam)", "en": "Take the metro today because there is a huge traffic jam on the highway.", "tr": "Bugün metroya bin çünkü otoyolda dev bir trafik sıkışıklığı var." },
+      { "k": "sense", "l": "yazıcı / kâğıt sıkışması", "en": "We had to clear a paper jam before printing the final report.", "tr": "Son raporu yazdırmadan önce kâğıt sıkışmasını gidermemiz gerekti." }
+    ]
+  },
+  "A2-0606": {
+    "ex": "Our flight from Izmir landed smoothly ten minutes ahead of schedule.",
+    "ext": "İzmir uçuşumuz planlanandan on dakika önce yumuşakça iniş yaptı.",
+    "exs": [
+      { "k": "q", "en": "What time does your evening plane land in Ankara?", "tr": "Akşam uçağın Ankara'ya saat kaçta iniyor?" },
+      { "k": "sense", "l": "kuşun / nesnenin konması", "en": "A bright blue butterfly landed gently on my backpack.", "tr": "Parlak mavi bir kelebek sırt çantama usulca kondu." },
+      { "k": "sense", "l": "harika bir iş kapmak (land a job)", "en": "After three interviews, she finally landed her dream job in design.", "tr": "Üç mülakatın ardından sonunda tasarımda hayalindeki işi kaptı." }
+    ]
+  },
+  "A2-0609": {
+    "ex": "We visited my grandparents in Eskişehir last weekend.",
+    "ext": "Geçen hafta sonu Eskişehir'deki büyükanne ve büyükbabamı ziyaret ettik.",
+    "exs": [
+      { "k": "q", "en": "What time does the last ferry leave Kadikoy tonight?", "tr": "Bu akşam Kadıköy'den son vapur saat kaçta kalkıyor?" },
+      { "k": "sense", "l": "sonuncusu (zamir)", "en": "Everyone left early, and I was the last to lock the office door.", "tr": "Herkes erken çıktı ve ofis kapısını kilitleyen son kişi bendim." },
+      { "k": "sense", "l": "nihayet / sonunda (at last)", "en": "At last, the rain stopped and the sun came out!", "tr": "Sonunda yağmur durdu ve güneş çıktı!" },
+      { "k": "sense", "l": "sürmek (fiil kullanımı)", "en": "The live jazz concert lasted nearly two hours.", "tr": "Canlı caz konseri neredeyse iki saat sürdü." },
+      { "k": "warn", "l": "'in last week' KULLANMA!", "en": "I finished reading that mystery novel last night.", "tr": "O polisiye romanı dün gece okuyup bitirdim.", "n": "'last week / last year / last night' ifadelerinin önüne 'in / on / at' EDATI GELMEZ! ('on last Monday' YANLIŞ → 'last Monday' DOĞRU!)" }
+    ]
+  },
+  "A2-0611": {
+    "ex": "We can take either the bus or the ferry, and I prefer the latter.",
+    "ext": "Hem otobüse hem vapura binebiliriz, ben ikincisini tercih ederim.",
+    "exs": [
+      { "k": "q", "en": "Between morning study and evening study, does the latter work better for you?", "tr": "Sabah çalışma ile akşam çalışma arasında ikincisi senin için daha mı iyi işliyor?" },
+      { "k": "sense", "l": "dönemin son yarısı (sıfat)", "en": "Tourism usually slows down in the latter half of October.", "tr": "Turizm genellikle ekim ayının ikinci yarısında yavaşlar." },
+      { "k": "warn", "l": "latter vs later", "en": "Of the two hotels we saw, the latter had a much quieter garden.", "tr": "Gördüğümüz iki otelden ikincisinin çok daha sessiz bir bahçesi vardı.", "n": "'latter' (çift t) = bahsedilen iki şeyden ikincisi; 'later' (tek t) = daha sonra!" }
+    ]
+  },
+  "A2-0617": {
+    "ex": "Try to drink at least two liters of fresh water every day.",
+    "ext": "Her gün en az iki litre temiz su içmeye çalış.",
+    "exs": [
+      { "k": "q", "en": "Which day of the week is the gym least crowded?", "tr": "Haftanın hangi günü spor salonu en az kalabalık oluyor?" },
+      { "k": "sense", "l": "en az ... (the least + sıfat)", "en": "This quiet street is the least noisy area near the university.", "tr": "Bu sakin sokak üniversiteye yakın en az gürültülü bölgedir." },
+      { "k": "sense", "l": "en düşük miktar", "en": "He spent the least money of anyone on our weekend trip.", "tr": "Hafta sonu gezimizde herkes arasında en az parayı o harcadı." }
+    ]
+  },
+  "A2-0623": {
+    "ex": "Could you lend me your umbrella until tomorrow morning?",
+    "ext": "Yarın sabaha kadar şemsiyeni bana ödünç verebilir misin?",
+    "exs": [
+      { "k": "q", "en": "Would you mind lending me a pen to sign this form?", "tr": "Bu formu imzalamam için bana bir kalem ödünç vermenin sakıncası var mı?" },
+      { "k": "sense", "l": "kalıp: lend sth TO sb", "en": "I lent my favorite travel guidebook to my cousin last summer.", "tr": "Geçen yaz en sevdiğim seyahat rehberini kuzenime ödünç verdim." },
+      { "k": "sense", "l": "banka kredi vermek", "en": "The local bank agreed to lend money to small family businesses.", "tr": "Yerel banka küçük aile işletmelerine kredi vermeyi kabul etti." },
+      { "k": "warn", "l": "lend (vermek) vs borrow (almak) — lent", "en": "He kindly lent me his spare phone charger on the train.", "tr": "Trende yedek telefon şarj aletini nezaketle bana ödünç verdi.", "n": "En büyük A2 karışıklığı! 'lend' = ödünç VERMEK (lend me your pen), 'borrow' = ödünç ALMAK (borrow your pen). Geçmişi düzensizdir: lend - lent - lent!" }
+    ]
+  },
+  "A2-0624": {
+    "ex": "I am trying to drink less sugar and more plain water every day.",
+    "ext": "Her gün daha az şeker ve daha çok sade su tüketmeye çalışıyorum.",
+    "exs": [
+      { "k": "q", "en": "Does this express train take less time than the highway bus?", "tr": "Bu hızlı tren otoyol otobüsünden daha mı az zaman alıyor?" },
+      { "k": "sense", "l": "sıfatla (less + uzun sıfat)", "en": "The museum is much less crowded on Tuesday mornings.", "tr": "Müze salı sabahları çok daha az kalabalık oluyor." },
+      { "k": "sense", "l": "zamir (daha azı) & kalıp: more or less", "en": "The house painting is more or less finished now.", "tr": "Evin boyanması aşağı yukarı bitti sayılır." },
+      { "k": "sense", "l": "zaman / mesafe (less than)", "en": "The ferry pier is less than ten minutes away on foot.", "tr": "Vapur iskelesi yürüyerek on dakikadan daha kısa mesafede." },
+      { "k": "warn", "l": "less (sayılamaz) vs fewer (sayılabilen)", "en": "Spending less money on snacks helped me save for a new bike.", "tr": "Atıştırmalıklara daha az para harcamak yeni bir bisiklet için biriktirmeme yardım etti.", "n": "'less' sayılamayan isimlerle (less time, less water), 'fewer' sayılabilen çoğullarla (fewer mistakes, fewer cars) kullanılır." }
+    ]
+  },
+  "A2-0628": {
+    "ex": "Never lie to your close friends, because trust is hard to rebuild.",
+    "ext": "Yakın arkadaşlarına asla yalan söyleme, çünkü güveni yeniden kurmak zordur.",
+    "exs": [
+      { "k": "q", "en": "Do you like to lie on the warm sand and read at the beach?", "tr": "Plajda sıcak kumun üzerine uzanıp kitap okumayı sever misin?" },
+      { "k": "sense", "l": "uzanmak (lie down)", "en": "I have a slight headache, so I am going to lie down for twenty minutes.", "tr": "Hafif bir baş ağrım var, o yüzden yirmi dakika uzanacağım." },
+      { "k": "sense", "l": "bulunmak / yer almak (coğrafya)", "en": "The historic town lies in a green valley between two rivers.", "tr": "Tarihî kasaba iki nehir arasındaki yeşil bir vadide yer alıyor." },
+      { "k": "warn", "l": "ÇİFT ÇEKİM TUZAĞI: lie (yalan) vs lie (uzanmak)!", "en": "He lied about breaking the cup, while the cat lay quietly on the sofa.", "tr": "Kedi kanepede sessizce uzanırken o kupayı kırdığı konusunda yalan söyledi.", "n": "Yalan söylemek DÜZENLİDİR: lie - lied - lied! Uzanmak DÜZENSİZDİR: lie - lay - lain (şimdiki zaman ikisinde de 'lying')!" }
+    ]
+  },
+  "A2-0638": {
+    "ex": "One of the buttons on my winter coat is getting loose.",
+    "ext": "Kışlık paltomun düğmelerinden biri gevşemeye başlıyor.",
+    "exs": [
+      { "k": "q", "en": "Do you prefer wearing loose cotton shirts in hot weather?", "tr": "Sıcak havalarda bol pamuklu gömlekler giymeyi mi tercih edersin?" },
+      { "k": "sense", "l": "bol / rahat kıyafet", "en": "Wear loose, comfortable trousers for the long overnight flight.", "tr": "Uzun gece uçuşu için bol ve rahat pantolon giy." },
+      { "k": "warn", "l": "loose (gevşek/bol) vs lose (kaybetmek)", "en": "Tie your shoelaces tightly so they do not come loose while running.", "tr": "Koşarken açılmamaları için ayakkabı bağcıklarını sıkıca bağla.", "n": "Çift 'o' olan 'loose' (/luːs/) sıfattır (gevşek/bol); tek 'o' olan 'lose' (/luːz/) fiildir (kaybetmek)!" }
+    ]
+  },
+  "A2-0639": {
+    "ex": "Put your passport in a zipped pocket so you do not lose it.",
+    "ext": "Kaybetmemek için pasaportunu fermuarlı bir cebe koy.",
+    "exs": [
+      { "k": "q", "en": "How did our team lose the match after leading by two goals?", "tr": "Takımımız iki gol öndeyken maçı nasıl kaybetti?" },
+      { "k": "sense", "l": "kilo vermek (lose weight)", "en": "Walking every evening helped him lose five kilograms safely.", "tr": "Her akşam yürümek sağlıklı bir şekilde beş kilo vermesine yardımcı oldu." },
+      { "k": "sense", "l": "yolunu / bağlantıyı kaybetmek", "en": "We lost our internet connection briefly during the storm.", "tr": "Fırtına sırasında internet bağlantımızı kısa süreliğine kaybettik." },
+      { "k": "warn", "l": "düzensiz fiil: lose - lost - lost", "en": "I lost my bus card yesterday and had to buy a new one.", "tr": "Dün otobüs kartımı kaybettim ve yenisini almak zorunda kaldım.", "n": "'lose' düzensizdir: lose - lost - lost. Telaffuzu /luːz/ şeklindedir." }
+    ]
+  },
+  "A2-0643": {
+    "ex": "My phone battery is very low, with only five percent left.",
+    "ext": "Telefonumun şarjı çok düşük, sadece yüzde beş kaldı.",
+    "exs": [
+      { "k": "q", "en": "Why are flight prices so low in November compared to July?", "tr": "Uçak bileti fiyatları temmuza kıyasla kasımda neden bu kadar düşük?" },
+      { "k": "sense", "l": "alçak (fiziksel yükseklik)", "en": "Duck your head slightly when walking through the low stone arch.", "tr": "Alçak taş kemerden geçerken başını hafifçe eğ." },
+      { "k": "sense", "l": "alçak sesle / alçaktan (zarf)", "en": "The plane flew very low over the sea before landing.", "tr": "Uçak inmeden önce denizin üzerinden çok alçaktan uçtu." },
+      { "k": "sense", "l": "morali / enerjisi düşük", "en": "Whenever I feel low, a sunny walk by the water helps.", "tr": "Ne zaman moralim düşük hissetsem, su kenarında güneşli bir yürüyüş iyi gelir." }
+    ]
+  },
+  "A2-0651": {
+    "ex": "Traffic congestion is a major challenge in every giant city.",
+    "ext": "Trafik sıkışıklığı her dev şehirde büyük bir sorundur.",
+    "exs": [
+      { "k": "q", "en": "Which major airports in Turkey have direct flights to London?", "tr": "Türkiye'deki hangi büyük havaalanlarından Londra'ya direkt uçuş var?" },
+      { "k": "sense", "l": "üniversite ana dalı / bölümü (ABD)", "en": "She chose mechanical engineering as her university major.", "tr": "Üniversite ana dalı olarak makine mühendisliğini seçti." },
+      { "k": "sense", "l": "önemli rol (major role)", "en": "Daily reading played a major role in improving her vocabulary.", "tr": "Günlük okuma kelime dağarcığını geliştirmede büyük bir rol oynadı." }
+    ]
+  },
+  "A2-0656": {
+    "ex": "She manages a busy team of twelve engineers in Ankara.",
+    "ext": "Ankara'da on iki mühendisten oluşan yoğun bir ekibi yönetiyor.",
+    "exs": [
+      { "k": "q", "en": "How did you manage to finish that long report in one afternoon?", "tr": "O uzun raporu tek bir öğleden sonrada bitirmeyi nasıl başardın?" },
+      { "k": "sense", "l": "zorlanarak da olsa başarmak (manage to)", "en": "Traffic was awful, yet we still managed to catch our train.", "tr": "Trafik berbattı ama yine de trenimizi yakalamayı başardık." },
+      { "k": "sense", "l": "idare etmek / üstesinden gelmek", "en": "Thank you for offering to help, but I can manage with this light bag.", "tr": "Yardım teklifin için teşekkürler ama bu hafif çantayı kendim halledebilirim." },
+      { "k": "warn", "l": "kalıp: manage TO + V1", "en": "He managed to fix the leaking tap without calling a plumber.", "tr": "Tesisatçı çağırmadan damlatan musluğu tamir etmeyi başardı.", "n": "Bir şeyi zorlukla/çabayla başarmak için 'manage + TO + yalın fiil' kullanılır ('manage fixing' değil!)." }
+    ]
+  },
+  "A2-0659": {
+    "ex": "She got the highest mark in the class on the physics exam.",
+    "ext": "Fizik sınavında sınıftaki en yüksek notu aldı.",
+    "exs": [
+      { "k": "q", "en": "Did the teacher finish marking our English essays yet?", "tr": "Öğretmen İngilizce makalelerimize not vermeyi bitirdi mi henüz?" },
+      { "k": "sense", "l": "leke / iz (isim)", "en": "Wet glasses can leave white marks on a polished wooden table.", "tr": "Islak bardaklar cilalı ahşap masada beyaz izler bırakabilir." },
+      { "k": "sense", "l": "işaretlemek (fiil)", "en": "Mark the exam date clearly on your wall calendar.", "tr": "Sınav tarihini duvar takviminde net bir şekilde işaretle." },
+      { "k": "sense", "l": "önemli bir günü kutlamak", "en": "They held a small family dinner to mark their twentieth anniversary.", "tr": "Yirminci yıl dönümlerini kutlamak için küçük bir aile yemeği düzenlediler." }
+    ]
+  },
+  "A2-0662": {
+    "ex": "My older cousin is going to marry his university sweetheart next summer.",
+    "ext": "Büyük kuzenim gelecek yaz üniversite sevgilisiyle evlenecek.",
+    "exs": [
+      { "k": "q", "en": "At what age do people usually marry in your hometown?", "tr": "Memleketinde insanlar genellikle kaç yaşında evlenir?" },
+      { "k": "sense", "l": "kalıp: get married to", "en": "My parents got married in Izmir thirty years ago.", "tr": "Anne ve babam otuz yıl önce İzmir'de evlendi." },
+      { "k": "warn", "l": "ASLA 'marry with someone' deme!", "en": "He married Zeynep in a quiet seaside ceremony.", "tr": "Sakin bir sahil töreninde Zeynep ile evlendi.", "n": "Türkçe'deki 'ile evlenmek' tuzağı! Fiil 'marry' EDAT ALMAZ ('marry WITH her' YANLIŞ → 'marry her' DOĞRU; sıfat olarak 'be/get married TO her')." }
+    ]
+  },
+  "A2-0678": {
+    "ex": "Take a light jacket because it might get cool by the sea tonight.",
+    "ext": "Yanına ince bir ceket al çünkü bu akşam deniz kenarı serinleyebilir.",
+    "exs": [
+      { "k": "q", "en": "Might I ask where you bought that sturdy travel backpack?", "tr": "O sağlam seyahat sırt çantasını nereden aldığınızı sorabilir miyim?" },
+      { "k": "sense", "l": "olumsuz olasılık (might not)", "en": "He is stuck in a meeting, so he might not arrive in time for dinner.", "tr": "Toplantıda kaldı, bu yüzden akşam yemeğine zamanında yetişemeyebilir." },
+      { "k": "sense", "l": "nazik öneri (you might want to)", "en": "You might want to book a seat early for the holiday weekend.", "tr": "Bayram hafta sonu için koltuğunu erken ayırtmak isteyebilirsin." },
+      { "k": "warn", "l": "kip fiili: '-s' ve 'to' ALMAZ!", "en": "She might join us for coffee after her dentist appointment.", "tr": "Diş hekimi randevusundan sonra kahve için bize katılabilir.", "n": "'might' tüm öznelerle aynıdır ve doğrudan yalın fiil alır ('she mights' veya 'might to go' YANLIŞ!)." }
+    ]
+  },
+  "A2-0699": {
+    "ex": "I taught myself how to play basic chords on the guitar using online videos.",
+    "ext": "Çevrim içi videolar kullanarak kendi kendime gitarda temel akorları çalmayı öğrettim.",
+    "exs": [
+      { "k": "q", "en": "Should I repair this dripping tap myself, or should I call a plumber?", "tr": "Bu damlatan musluğu kendim mi tamir etmeliyim yoksa tesisatçı mı çağırmalıyım?" },
+      { "k": "sense", "l": "tek başına / yardımsız (by myself)", "en": "I love going to the quiet morning cinema by myself sometimes.", "tr": "Bazen sabahki sakin sinemaya tek başıma gitmeyi seviyorum." },
+      { "k": "sense", "l": "vurgu (bizzat ben)", "en": "I baked this walnut bread myself from scratch!", "tr": "Bu cevizli ekmeği sıfırdan bizzat kendim pişirdim!" }
+    ]
+  },
+  "A2-0713": {
+    "ex": "Let's visit the botanical garden next Saturday morning.",
+    "ext": "Gelecek cumartesi sabahı botanik bahçesini ziyaret edelim.",
+    "exs": [
+      { "k": "q", "en": "What should we cook next after the onions turn golden?", "tr": "Soğanlar altın rengini aldıktan sonra sırada neyi pişirmeliyiz?" },
+      { "k": "sense", "l": "sıradaki / bir sonraki", "en": "If we miss this bus, the next one arrives in ten minutes.", "tr": "Bu otobüsü kaçırırsak bir sonraki on dakika içinde geliyor." },
+      { "k": "sense", "l": "hemen yanında (next to)", "en": "My desk is right next to the sunny balcony window.", "tr": "Çalışma masam hemen güneşli balkon penceresinin yanında." },
+      { "k": "warn", "l": "'in next week' KULLANMA!", "en": "My aunt is flying to Berlin next month.", "tr": "Teyzem gelecek ay Berlin'e uçuyor.", "n": "'next week / next Monday / next year' önüne 'in/on/at' gelmez ('on next Saturday' YANLIŞ → 'next Saturday' DOĞRU!)." }
+    ]
+  },
+  "A2-0715": {
+    "ex": "No one knew the correct answer to the final bonus question.",
+    "ext": "Son bonus sorunun doğru cevabını hiç kimse bilmiyordu.",
+    "exs": [
+      { "k": "q", "en": "Is no one sitting in this corner seat by the window?", "tr": "Pencere kenarındaki bu köşe koltukta kimse oturmuyor mu?" },
+      { "k": "warn", "l": "tekil fiil + çift olumsuzluk YOK!", "en": "No one is perfect, and everyone learns from small mistakes.", "tr": "Hiç kimse mükemmel değildir ve herkes küçük hatalardan öğrenir.", "n": "'no one' her zaman ayrı yazılır, tekil fiil alır ('No one is') ve 'not' ile birlikte kullanılmaz ('No one didn't come' YANLIŞ → 'No one came' DOĞRU!)." }
+    ]
+  },
+  "A2-0721": {
+    "ex": "The building manager pinned a notice about tomorrow's water cut in the elevator.",
+    "ext": "Bina yöneticisi asansöre yarınki su kesintisi hakkında bir duyuru astı.",
+    "exs": [
+      { "k": "q", "en": "Did you read the new exam notice on the department board?", "tr": "Bölüm panosundaki yeni sınav duyurusunu okudun mu?" },
+      { "k": "sense", "l": "önceden haber verme (short notice)", "en": "Thank you for agreeing to meet at such short notice.", "tr": "Bu kadar kısa süre önceden haber vermeme rağmen buluşmayı kabul ettiğin için teşekkürler." },
+      { "k": "sense", "l": "uyarı / ihbar süresi (give notice)", "en": "Employees usually give two weeks' notice before leaving a job.", "tr": "Çalışanlar bir işten ayrılmadan önce genellikle iki hafta önceden bildirimde bulunur." }
+    ]
+  },
+  "A2-0727": {
+    "ex": "He kindly offered to drive us to the train station in the rain.",
+    "ext": "Yağmurda bizi tren istasyonuna arabayla bırakmayı nezaketle teklif etti.",
+    "exs": [
+      { "k": "q", "en": "Does this cozy hotel offer free bicycles for its guests?", "tr": "Bu sıcak otel misafirlerine ücretsiz bisiklet sunuyor mu?" },
+      { "k": "sense", "l": "iş / fiyat teklifi (isim)", "en": "She accepted a generous job offer in Munich.", "tr": "Münih'te cömert bir iş teklifini kabul etti." },
+      { "k": "sense", "l": "indirim / kampanya (on special offer)", "en": "Fresh strawberries are on special offer at the corner market today.", "tr": "Bugün köşedeki markette taze çilekler özel indirimde." },
+      { "k": "warn", "l": "kalıp: offer TO + V1", "en": "My neighbor offered to water our plants while we were away.", "tr": "Komşum biz yokken bitkilerimizi sulamayı teklif etti.", "n": "Bir şey yapmayı teklif ederken 'offer + TO + fiil' kullanılır ('offer helping' değil, 'offer to help'!)." }
+    ]
+  },
+  "A2-0735": {
+    "ex": "Do you know how to operate this new digital coffee grinder?",
+    "ext": "Bu yeni dijital kahve öğütücüsünü nasıl çalıştıracağını biliyor musun?",
+    "exs": [
+      { "k": "q", "en": "Do city ferries still operate when the sea is very foggy?", "tr": "Deniz çok sisliyken şehir hatları vapurları yine de çalışıyor mu?" },
+      { "k": "sense", "l": "ameliyat etmek (operate on)", "en": "The skilled surgeon operated on his injured knee this morning.", "tr": "Yetenekli cerrah bu sabah onun sakatlanan dizini ameliyat etti." },
+      { "k": "sense", "l": "işletmek / faaliyet göstermek", "en": "The local airline operates direct flights to thirty European cities.", "tr": "Yerel hava yolu otuz Avrupa şehrine direkt uçuşlar düzenliyor." }
+    ]
+  },
+  "A2-0739": {
+    "ex": "The bakery is directly opposite the old stone post office.",
+    "ext": "Fırın eski taş postanenin tam karşısında.",
+    "exs": [
+      { "k": "q", "en": "Did we accidentally get on the bus going in the opposite direction?", "tr": "Yanlışlıkla ters yöne giden otobüse mi bindik?" },
+      { "k": "sense", "l": "zıt / karşıt (sıfat)", "en": "The two brothers have completely opposite tastes in music.", "tr": "İki erkek kardeşin müzik konusunda tamamen zıt zevkleri var." },
+      { "k": "sense", "l": "karşıt anlamlısı (the opposite of)", "en": "The opposite of 'noisy' is 'quiet'.", "tr": "'Noisy' kelimesinin zıt anlamlısı 'quiet'tir." },
+      { "k": "warn", "l": "ASLA 'opposite to the bank' deme!", "en": "We sat opposite each other across the small cafe table.", "tr": "Küçük kafe masasında birbirimizin karşısına oturduk.", "n": "Yer bildiren edat olarak 'opposite' doğrudan nesne alır ('opposite OF' veya 'opposite TO the bank' yanlış → 'opposite the bank' DOĞRU!)." }
+    ]
+  },
+  "A2-0745": {
+    "ex": "The cat jumped straight out of the cardboard box.",
+    "ext": "Kedi karton kutunun içinden doğruca dışarı atladı.",
+    "exs": [
+      { "k": "q", "en": "Are we already out of milk and fresh eggs?", "tr": "Sütümüz ve taze yumurtamız şimdiden bitti mi?" },
+      { "k": "sense", "l": "bir malzemeden yapılmış (made out of)", "en": "My grandfather carved this little boat out of pine wood.", "tr": "Büyükbabam bu küçük tekneyi çam ağacından oydu." },
+      { "k": "sense", "l": "puan / oran (nine out of ten)", "en": "She scored nine out of ten on today's grammar quiz.", "tr": "Bugünkü gramer kısa sınavında on üzerinden dokuz aldı." },
+      { "k": "sense", "l": "bozuk / çalışmıyor (out of order)", "en": "The station elevator is out of order today, so let's take the stairs.", "tr": "İstasyon asansörü bugün arızalı, o yüzden merdivenleri kullanalım." },
+      { "k": "sense", "l": "meraktan / nezaketten (duygu sebebi)", "en": "He asked about the old photograph purely out of curiosity.", "tr": "Eski fotoğrafı tamamen meraktan sordu." }
+    ]
+  }
+}

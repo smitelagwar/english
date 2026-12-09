@@ -1,0 +1,546 @@
+{
+  "B2-0656": {
+    "ex": "She switched from Turkish to English mid-sentence with effortless ease.",
+    "ext": "Cümle ortasında zahmetsiz bir rahatlıkla Türkçeden İngilizceye geçti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did adding two extra express buses actually ease morning congestion along the ring road?",
+        "tr": "İki ek ekspres otobüs eklemek çevre yolundaki sabah yoğunluğunu gerçekten hafifletti mi?"
+      },
+      {
+        "k": "sense",
+        "l": "fiil: ağrıyı / stresi / trafiği hafifletmek",
+        "en": "A warm mug of ginger tea and ten quiet minutes eased her tension headache.",
+        "tr": "Bir kupa sıcak zencefil çayı ve on sakin dakika gerilim baş ağrısını hafifletti."
+      },
+      {
+        "k": "sense",
+        "l": "deyim: kendini rahat hissetmek (at ease / put someone at ease)",
+        "en": "The pediatric dentist's gentle humor immediately put the nervous six-year-old at ease.",
+        "tr": "Çocuk diş hekiminin nazik esprileri gergin altı yaşındaki çocuğu anında rahatlattı."
+      },
+      {
+        "k": "sense",
+        "l": "yavaşça / dikkatlice kaydırmak (ease into)",
+        "en": "After six months away from running, ease back into long distances gradually.",
+        "tr": "Koşudan altı ay uzak kaldıktan sonra uzun mesafelere yavaş yavaş alışarak dön."
+      }
+    ]
+  },
+  "B2-0663": {
+    "ex": "Always read your cover letter aloud once before you edit the final paragraph.",
+    "ext": "Son paragrafı düzenlemeden önce ön yazını her zaman bir kez sesli oku.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How many hours did it take to edit forty gigabytes of raw documentary footage down to twenty minutes?",
+        "tr": "Kırk gigabayt ham belgesel çekimini yirmi dakikaya kurgulamak kaç saat sürdü?"
+      },
+      {
+        "k": "sense",
+        "l": "isim: yapılan düzenleme / kurgu sürümü (a quick edit)",
+        "en": "Thank you for catching that typo; I just pushed a quick edit to the live handbook.",
+        "tr": "O yazım hatasını yakaladığın için teşekkürler; canlı el kitabına hemen küçük bir düzenleme gönderdim."
+      },
+      {
+        "k": "sense",
+        "l": "dergi / gazete yayın yönetmenliği yapmak (edit a journal)",
+        "en": "Professor Demir edited the quarterly linguistics journal for nearly twelve years.",
+        "tr": "Profesör Demir üç aylık dilbilim dergisinin editörlüğünü neredeyse on iki yıl yürüttü."
+      }
+    ]
+  },
+  "B2-0683": {
+    "ex": "After two years studying abroad, the sisters greeted each other at arrivals with a long embrace.",
+    "ext": "Yurt dışında geçen iki yıllık eğitimin ardından kız kardeşler gelen yolcu salonunda uzun bir kucaklaşmayla selamlaştı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did older librarians embrace digital catalog search so enthusiastically once they tried it?",
+        "tr": "Kıdemli kütüphaneciler bir kez denedikten sonra dijital katalog aramasını neden bu kadar coşkuyla benimsedi?"
+      },
+      {
+        "k": "sense",
+        "l": "fiil: yeni bir fikri / değişimi / fırsatı gönülden benimsemek",
+        "en": "Small neighborhood bakeries embraced zero-waste paper packaging well before regulations required it.",
+        "tr": "Küçük mahalle fırınları yönetmelikler zorunlu kılmadan çok önce sıfır atık kâğıt ambalajı benimsedi."
+      },
+      {
+        "k": "sense",
+        "l": "resmî fiil: kapsamak / içine almak (embrace a range of topics)",
+        "en": "The interdisciplinary degree embraces urban architecture, transport economics, and climate law.",
+        "tr": "Disiplinlerarası lisans programı kentsel mimariyi, ulaşım ekonomisini ve iklim hukukunu kapsıyor."
+      }
+    ]
+  },
+  "B2-0691": {
+    "ex": "Twelve independent nutritionists endorsed the school district's fresh-fruit lunch program.",
+    "ext": "On iki bağımsız beslenme uzmanı, okul bölgesinin taze meyveli öğle yemeği programını resmen destekledi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do consumers still trust products simply because a famous athlete endorses them on television?",
+        "tr": "Tüketiciler sırf ünlü bir sporcu televizyonda reklamını yaptığı için ürünlere hâlâ güveniyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "reklam / marka yüzü olarak desteklemek (celebrity endorsement)",
+        "en": "The marathon champion refused to endorse sugary energy drinks despite a huge offer.",
+        "tr": "Maraton şampiyonu dev teklife rağmen şekerli enerji içeceklerinin reklam yüzü olmayı reddetti."
+      },
+      {
+        "k": "sense",
+        "l": "bankacılık: çekin arkasını imzalayıp ciro etmek (endorse a cheque)",
+        "en": "Don't forget to endorse the back of the refund check before depositing it at the counter.",
+        "tr": "İade çekini gişeden yatırmadan önce arkasını imzalayıp ciro etmeyi unutma."
+      }
+    ]
+  },
+  "B2-0710": {
+    "ex": "Fair scholarship funding promotes genuine educational equity across rural and urban schools.",
+    "ext": "Adil burs finansmanı, kırsal ve kentsel okullar arasında gerçek eğitim hakkaniyetini güçlendirir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How much startup equity did the early software engineers receive alongside their base salary?",
+        "tr": "İlk yazılım mühendisleri temel maaşlarının yanı sıra ne kadar girişim hissesi aldı?"
+      },
+      {
+        "k": "sense",
+        "l": "finans: şirket hissesi / öz sermaye (private equity / home equity)",
+        "en": "Paying down your mortgage steadily builds long-term equity in your own apartment.",
+        "tr": "Konut kredini düzenli ödemek kendi dairende uzun vadeli öz sermaye biriktirmeni sağlar."
+      },
+      {
+        "k": "warn",
+        "l": "equity (hakkaniyet/öz sermaye) vs equality (eşitlik)!",
+        "en": "Equality gives everyone the same bike, whereas equity adjusts each frame so everyone can ride.",
+        "tr": "Eşitlik herkese aynı bisikleti verir, oysa hakkaniyet herkesin sürebilmesi için her kadroyu boyuna göre ayarlar.",
+        "n": "B2 KAVRAM FARKI: 'equality' = herkese bire bir aynı şeyin verilmesi (eşitlik). 'equity' = ihtiyaca göre adil denge sağlanması (hakkaniyet) — ayrıca finansta 'hisse / öz sermaye'!"
+      }
+    ]
+  },
+  "B2-0716": {
+    "ex": "Commercial real estate prices near the new suburban train station doubled within four years.",
+    "ext": "Yeni banliyö tren istasyonu yakınındaki ticari gayrimenkul fiyatları dört yıl içinde ikiye katlandı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Who manages the literary estate and translation rights of that twentieth-century poet?",
+        "tr": "O yirminci yüzyıl şairinin edebî mirasını ve çeviri haklarını kim yönetiyor?"
+      },
+      {
+        "k": "sense",
+        "l": "hukuk: miras / tereke (leave an estate)",
+        "en": "The childless botanist left her entire estate to fund undergraduate ecology fellowships.",
+        "tr": "Çocuğu olmayan botanikçi tüm terekesini lisans ekoloji burslarını finanse etmeye bıraktı."
+      },
+      {
+        "k": "sense",
+        "l": "İngiltere: toplu konut / sanayi sitesi (housing/industrial estate) & malikâne",
+        "en": "Three robotics workshops moved into the renovated industrial estate east of the airport.",
+        "tr": "Üç robotik atölyesi havalimanının doğusundaki yenilenen sanayi sitesine taşındı."
+      },
+      {
+        "k": "sense",
+        "l": "İngiltere otomotiv: station wagon araba (estate car)",
+        "en": "A spacious estate car easily fits two folding bicycles and four weekend suitcases.",
+        "tr": "Geniş bir station wagon araba iki katlanır bisikleti ve dört hafta sonu valizini kolayca alır."
+      }
+    ]
+  },
+  "B2-0747": {
+    "ex": "Even a brilliant marketing strategy fails if a team cannot execute the daily details cleanly.",
+    "ext": "Bir ekip günlük ayrıntıları temiz biçimde hayata geçiremezse en parlak pazarlama stratejisi bile başarısız olur.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did the young gymnast execute such a spotless double twist under bright arena lights?",
+        "tr": "Genç jimnastikçi parlak salon ışıkları altında böylesine kusursuz bir çift burguyu nasıl icra etti?"
+      },
+      {
+        "k": "sense",
+        "l": "bilgisayar: komut / program çalıştırmak (execute code)",
+        "en": "The browser executes JavaScript code locally inside a secure sandbox.",
+        "tr": "Tarayıcı JavaScript kodunu güvenli bir yalıtılmış ortam içinde yerel olarak çalıştırır."
+      },
+      {
+        "k": "sense",
+        "l": "hukuk / tarih: idam etmek & vasiyet/emri infaz etmek",
+        "en": "Most European democracies abolished laws allowing courts to execute prisoners decades ago.",
+        "tr": "Avrupa demokrasilerinin çoğu mahkemelerin mahkûmları idam etmesine izin veren yasaları on yıllar önce kaldırdı."
+      }
+    ]
+  },
+  "B2-0749": {
+    "ex": "Two senior airline executives resigned after the automated scheduling crash stranded thousands.",
+    "ext": "Otomatik çizelgeleme çökmesi binlerce yolcuyu mağdur edince iki kıdemli hava yolu yöneticisi istifa etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How does a country's constitution balance power between the executive branch and parliament?",
+        "tr": "Bir ülkenin anayasası yürütme erki ile parlamento arasındaki gücü nasıl dengeler?"
+      },
+      {
+        "k": "sense",
+        "l": "sıfat: yürütme yetkisine sahip / idari (executive decision/branch)",
+        "en": "The chief executive officer holds ultimate responsibility for company-wide safety culture.",
+        "tr": "İcra kurulu başkanı şirket genelindeki güvenlik kültüründen nihai olarak sorumludur."
+      },
+      {
+        "k": "sense",
+        "l": "seyahat/iş: üst sınıf / yönetici (executive lounge/suite)",
+        "en": "Quiet desks inside the airport executive lounge let travelers join video calls comfortably.",
+        "tr": "Havalimanı yönetici bekleme salonundaki sessiz masalar yolcuların görüntülü görüşmelere rahatça katılmasını sağlıyor."
+      }
+    ]
+  },
+  "B2-0750": {
+    "ex": "Replacing diesel delivery vans with electric models immediately clears toxic exhaust fumes from narrow streets.",
+    "ext": "Dizel teslimat minibüslerini elektrikli modellerle değiştirmek, dar sokaklardaki zehirli egzoz gazlarını anında temizliyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did climbing twelve hundred meters in August heat completely exhaust even the seasoned hikers?",
+        "tr": "Ağustos sıcağında bin iki yüz metre tırmanmak deneyimli yürüyüşçüleri bile tamamen bitkin düşürdü mü?"
+      },
+      {
+        "k": "sense",
+        "l": "fiil: tamamen yormak / bitkin düşürmek (exhaust someone)",
+        "en": "Four consecutive days of simultaneous interpreting would exhaust even a veteran translator.",
+        "tr": "Üst üste dört gün eş zamanlı çeviri yapmak en kıdemli tercümanı bile tüketir."
+      },
+      {
+        "k": "sense",
+        "l": "fiil: tüm kaynakları / seçenekleri tüketmek (exhaust all options)",
+        "en": "The two sides agreed to arbitration only after exhausting every direct negotiation option.",
+        "tr": "İki taraf doğrudan müzakere seçeneklerinin tamamını tükettikten sonra tahkime gitmeyi kabul etti."
+      }
+    ]
+  },
+  "B2-0762": {
+    "ex": "Stricter labor inspections prevent seasonal subcontractors from exploiting migrant farmworkers.",
+    "ext": "Daha sıkı iş denetimleri, mevsimlik taşeronların göçmen tarım işçilerini sömürmesini önlüyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How can coastal towns sustainably exploit geothermal heat without harming local groundwater?",
+        "tr": "Yerleşimler yerel yer altı sularına zarar vermeden jeotermal ısıdan sürdürülebilir biçimde nasıl yararlanabilir?"
+      },
+      {
+        "k": "sense",
+        "l": "olumlu/nötr: bir fırsattan / zayıflıktan akıllıca yararlanmak",
+        "en": "Our chess club captain swiftly exploited the tiny gap in his rival's kingside defense.",
+        "tr": "Satranç kulübü kaptanımız rakibinin şah kanadı savunmasındaki minik boşluktan hızla yararlandı."
+      },
+      {
+        "k": "sense",
+        "l": "isim (çoğul: exploits /ˈeksplɔɪts/): cesur serüvenler / maceralar",
+        "en": "Her grandfather loved recounting his youthful mountaineering exploits across the Alps.",
+        "tr": "Dedesi Alplerdeki gençlik dağcılık serüvenlerini anlatmaya bayılırdı."
+      },
+      {
+        "k": "warn",
+        "l": "İKİ TON: İnsan için OLUMSUZ (sömürmek), fırsat/kaynak için NÖTR (yararlanmak)!",
+        "en": "Ethical tech startups must never exploit children's attention spans with addictive reward loops.",
+        "tr": "Etik teknoloji girişimleri bağımlılık yapan ödül döngüleriyle çocukların dikkat sürelerini asla istismar etmemelidir.",
+        "n": "ANLAM TONU: 'exploit workers / exploit a weakness' = kötüye kullanmak/sömürmek. 'exploit solar energy / exploit a market opportunity' = verimli değerlendirmek/yararlanmak!"
+      }
+    ]
+  },
+  "B2-0765": {
+    "ex": "Precision medical devices have become one of Germany's fastest-growing high-tech exports.",
+    "ext": "Hassas tıbbi cihazlar Almanya'nın en hızlı büyüyen yüksek teknoloji ihracat kalemlerinden biri hâline geldi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can this video editor export clean subtitles directly into a standard text file?",
+        "tr": "Bu video düzenleyici temiz alt yazıları doğrudan standart bir metin dosyasına dışa aktarabiliyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "fiil: yurt dışına ihraç etmek (/ɪkˈspɔːt/)",
+        "en": "Turkey exports hazelnuts, textiles, and electric buses to dozens of European countries.",
+        "tr": "Türkiye onlarca Avrupa ülkesine fındık, tekstil ürünleri ve elektrikli otobüs ihraç ediyor."
+      },
+      {
+        "k": "sense",
+        "l": "teknoloji: dosyayı başka biçimde dışa aktarmak (export as PDF)",
+        "en": "Before sending your portfolio, export every slide deck as a lightweight PDF.",
+        "tr": "Portföyünü göndermeden önce her sunum dosyasını hafif bir PDF olarak dışa aktar."
+      },
+      {
+        "k": "warn",
+        "l": "VURGU FARKI: İsim EX-port (/ˈekspɔːt/) vs Fiil ex-PORT (/ɪkˈspɔːt/)!",
+        "en": "Local farmers formed a cooperative to export organic dried figs directly to Vienna.",
+        "tr": "Yerel çiftçiler organik kuru inciri doğrudan Viyana'ya ihraç etmek için bir kooperatif kurdu.",
+        "n": "TELAFFUZ KURALI: İsim olarak ilk hece vurgulu: EX-port ('an export market'). Fiil olarak ikinci hece vurgulu: ex-PORT ('export goods'). 'import' ve 'record' ile aynı kural!"
+      }
+    ]
+  },
+  "B2-0771": {
+    "ex": "Literature students read a short extract from a classic novel and analyzed its narrative voice.",
+    "ext": "Edebiyat öğrencileri klasik bir romandan kısa bir alıntı okuyup anlatıcı sesini inceledi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How do perfumers extract delicate rose oil without scorching the fresh petals?",
+        "tr": "Parfümcüler taze yaprakları yakmadan narin gül yağını nasıl özütleyip çıkarıyor?"
+      },
+      {
+        "k": "sense",
+        "l": "mutfak/bitki: doğal özüt / aroma (vanilla extract)",
+        "en": "Half a teaspoon of pure vanilla extract elevates homemade rice pudding immediately.",
+        "tr": "Yarım çay kaşığı saf vanilya özütü ev yapımı sütlacı anında bambaşka bir seviyeye taşır."
+      },
+      {
+        "k": "sense",
+        "l": "tıp/bilgi: diş çekmek / zorla bilgi/itiraf almak (extract a tooth/promise)",
+        "en": "The oral surgeon extracted my impacted wisdom tooth painlessly in twenty minutes.",
+        "tr": "Çene cerrahı gömülü yirmilik dişimi yirmi dakikada acısız biçimde çekti."
+      },
+      {
+        "k": "warn",
+        "l": "VURGU FARKI: İsim EX-tract (/ˈekstrækt/ alıntı, özüt) vs Fiil ex-TRACT (/ɪkˈstrækt/ çıkarmak)!",
+        "en": "Software engineers wrote a small parser to extract dates cleanly from scanned PDF receipts.",
+        "tr": "Yazılım mühendisleri taranmış PDF fişlerden tarihleri temizce çekmek için küçük bir ayrıştırıcı yazdı.",
+        "n": "TELAFFUZ KURALI: İsim ('alıntı / özüt') → ilk hece vurgulu: EX-tract. Fiil ('çıkarmak / çekip almak') → ikinci hece vurgulu: ex-TRACT!"
+      }
+    ]
+  },
+  "B2-0777": {
+    "ex": "Breathable cotton fabric keeps summer hiking shirts far cooler than heavy synthetic blends.",
+    "ext": "Nefes alan pamuklu kumaş, yaz yürüyüş gömleklerini ağır sentetik karışımlardan çok daha serin tutar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How do neighborhood libraries strengthen the social fabric of rapidly growing suburbs?",
+        "tr": "Mahalle kütüphaneleri hızla büyüyen banliyölerin toplumsal dokusunu nasıl güçlendiriyor?"
+      },
+      {
+        "k": "sense",
+        "l": "mecazi: toplumsal doku / yapı (the fabric of society)",
+        "en": "Long-term housing insecurity slowly tears at the social fabric of tight-knit towns.",
+        "tr": "Uzun süreli barınma güvencesizliği sıkı bağlı kasabaların toplumsal dokusunu yavaşça yıpratır."
+      },
+      {
+        "k": "warn",
+        "l": "YALANCI EŞDEĞER: 'fabric' = KUMAŞ / DOKU (asla 'fabrika' DEĞİL!)",
+        "en": "Inspect the sofa fabric in natural daylight before choosing a color swatch.",
+        "tr": "Renk kartelası seçmeden önce koltuk kumaşını doğal gün ışığında incele.",
+        "n": "BÜYÜK TÜRKÇE TUZAĞI: Türkçedeki 'fabrika' kelimesiyle karıştırıp 'fabric' deme! 'Fabrika' = 'factory' veya 'plant'. 'fabric' = KUMAŞ (ve mecazi 'toplumsal doku')."
+      }
+    ]
+  },
+  "B2-0782": {
+    "ex": "The Faculty of Architecture moved into a sunlit glass studio on the north campus.",
+    "ext": "Mimarlık Fakültesi kuzey kampüsteki güneş alan cam bir stüdyoya taşındı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which faculty members are supervising undergraduate robotics theses this semester?",
+        "tr": "Bu dönem lisans robotik tezlerine hangi öğretim üyeleri danışmanlık yapıyor?"
+      },
+      {
+        "k": "sense",
+        "l": "ABD üniversite dili: tüm öğretim kadrosu (faculty and staff)",
+        "en": "Both students and faculty gathered on the quad to welcome the incoming dean.",
+        "tr": "Hem öğrenciler hem öğretim kadrosu yeni dekanı karşılamak için kampüs avlusunda toplandı."
+      },
+      {
+        "k": "sense",
+        "l": "zihinsel / duyusal yeti, meleke (mental faculties)",
+        "en": "Even at ninety-four, our retired neighbor kept all her sharp mental faculties intact.",
+        "tr": "Doksan dört yaşında bile emekli komşumuz tüm keskin zihinsel yetilerini eksiksiz korudu."
+      }
+    ]
+  },
+  "B2-0783": {
+    "ex": "Transparent financial reporting restored public faith in the neighborhood credit union.",
+    "ext": "Şeffaf mali raporlama, mahalle kredi kooperatifine duyulan kamu güvenini yeniden tesis etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How do diverse communities build mutual respect among neighbors of every faith?",
+        "tr": "Farklı kültürlerden topluluklar her inançtan komşu arasında karşılıklı saygıyı nasıl inşa eder?"
+      },
+      {
+        "k": "sense",
+        "l": "din / inanç sistemi (people of all faiths)",
+        "en": "The interfaith chorus brought together singers of four different faiths for a charity concert.",
+        "tr": "İnançlararası koro bir yardım konseri için dört farklı inançtan şarkıcıları bir araya getirdi."
+      },
+      {
+        "k": "sense",
+        "l": "hukuk / iş dili: iyi niyetle (in good faith — zıddı: in bad faith)",
+        "en": "Both union negotiators came to the table in good faith to avoid a transit strike.",
+        "tr": "Her iki sendika müzakerecisi de ulaşım grevini önlemek için masaya iyi niyetle oturdu."
+      },
+      {
+        "k": "warn",
+        "l": "have faith IN + 'leap of faith' (gözü kara güven adımı)!",
+        "en": "Quitting a steady salary to open a neighborhood bookshop felt like a genuine leap of faith.",
+        "tr": "Düzenli bir maaşı bırakıp mahalle kitapçısı açmak gerçek bir güven sıçraması gibi hissettirdi.",
+        "n": "EDAT & DEYİMLER: 'have / lose faith IN someone' (daima 'IN'). Yaygın B2 kalıpları: 'in good faith' (iyi niyetle) ve 'a leap of faith' (sonucu belirsiz ama inançla atılan cesur adım)."
+      }
+    ]
+  },
+  "B2-0825": {
+    "ex": "Slice the ripe avocado open carefully to reveal its creamy pale-green flesh.",
+    "ext": "Kremamsı açık yeşil etli kısmını ortaya çıkarmak için olgun avokadoyu dikkatle kes.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have you ever met one of your favorite authors in the flesh at a book signing?",
+        "tr": "En sevdiğin yazarlardan biriyle bir imza gününde hiç kanlı canlı yüz yüze tanıştın mı?"
+      },
+      {
+        "k": "sense",
+        "l": "deyim: kanlı canlı / bizzat (in the flesh)",
+        "en": "Seeing the giant dinosaur skeleton in the flesh felt completely different from textbook photos.",
+        "tr": "Dev dinozor iskeletini bizzat yerinde görmek ders kitabı fotoğraflarından bambaşka hissettirdi."
+      },
+      {
+        "k": "sense",
+        "l": "deyim: etten kemikten / öz akrabası (own flesh and blood)",
+        "en": "Even after fierce sibling arguments, they never forget they are each other's flesh and blood.",
+        "tr": "Sert kardeş tartışmalarından sonra bile birbirlerinin canı kanı olduklarını asla unutmazlar."
+      },
+      {
+        "k": "sense",
+        "l": "phrasal verb: bir taslağı ayrıntılandırmak (flesh out)",
+        "en": "Let's meet tomorrow morning to flesh out your rough outline into a full budget proposal.",
+        "tr": "Kabataslak taslağını tam bir bütçe teklifine dönüştürüp ete kemiğe büründürmek için yarın sabah buluşalım."
+      }
+    ]
+  },
+  "B2-0829": {
+    "ex": "Flip the flatbread gently with a wooden spatula as soon as golden bubbles appear.",
+    "ext": "Altın rengi kabarcıklar belirir belirmez bazlamayı tahta spatulayla nazikçe çevir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Should we flip a coin to decide who gets the window seat on the night train?",
+        "tr": "Gece treninde pencere kenarını kimin alacağına karar vermek için yazı tura atalım mı?"
+      },
+      {
+        "k": "sense",
+        "l": "yazı tura atmak (flip a coin) & sayfaları hızla karıştırmak (flip through)",
+        "en": "I flipped quickly through the glossy travel magazine while waiting at the dentist's office.",
+        "tr": "Dişçi muayenehanesinde beklerken kuşe gezi dergisinin sayfalarını hızla karıştırdım."
+      },
+      {
+        "k": "sense",
+        "l": "duygusal tepki (günlük): çileden çıkmak / çok şaşırmak (flip out)",
+        "en": "My roommate nearly flipped out when he discovered his concert ticket had won a backstage pass.",
+        "tr": "Ev arkadaşım konser biletinin kulis geçişi kazandığını öğrenince neredeyse havalara uçtu."
+      },
+      {
+        "k": "sense",
+        "l": "madalyonun öteki yüzü (the flip side)",
+        "en": "Flexible remote work saves commuting time, though the flip side is feeling isolated at home.",
+        "tr": "Esnek uzaktan çalışma yol süresinden tasarruf sağlar ama madalyonun öteki yüzü evde yalnız hissetmektir."
+      }
+    ]
+  },
+  "B2-0831": {
+    "ex": "Flu doctors always remind feverish patients to drink plenty of clear fluids throughout the day.",
+    "ext": "Doktorlar ateşli hastalara gün boyunca bol berrak sıvı tüketmelerini her zaman hatırlatır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why do diplomats say the ceasefire talks remain too fluid for an official announcement?",
+        "tr": "Diplomatlar ateşkes görüşmelerinin resmî bir duyuru için hâlâ fazla değişken olduğunu neden söylüyor?"
+      },
+      {
+        "k": "sense",
+        "l": "sıfat: akıcı, zarif (fluid movement/style)",
+        "en": "Her fluid handwriting looked as graceful as calligraphy even when she took rapid lecture notes.",
+        "tr": "Hızlı ders notu alırken bile akıcı el yazısı hat sanatı kadar zarif görünüyordu."
+      },
+      {
+        "k": "sense",
+        "l": "sıfat: sürekli değişen, sabit olmayan (a fluid situation)",
+        "en": "Because storm tracks remain fluid, mountain hikers should recheck alerts every two hours.",
+        "tr": "Fırtına rotaları değişken kaldığı için dağ yürüyüşçüleri uyarıları iki saatte bir yeniden kontrol etmelidir."
+      }
+    ]
+  },
+  "B2-0845": {
+    "ex": "Our university press has just announced three forthcoming books on urban climate design.",
+    "ext": "Üniversite yayınevimiz kentsel iklim tasarımı üzerine yakında çıkacak üç yeni kitap duyurdu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Was the vendor forthcoming about how long battery replacements usually take?",
+        "tr": "Satıcı pil değişimlerinin genellikle ne kadar sürdüğü konusunda açık ve bilgi paylaşmaya istekli miydi?"
+      },
+      {
+        "k": "sense",
+        "l": "açık sözlü / bilgi paylaşmaya gönüllü (be forthcoming about)",
+        "en": "Inspectors praised the factory manager for being completely forthcoming with maintenance logs.",
+        "tr": "Müfettişler fabrika müdürünü bakım kayıtlarını tamamen açık biçimde paylaştığı için takdir etti."
+      },
+      {
+        "k": "sense",
+        "l": "sağlanan / elde edilebilen (support/funding was not forthcoming)",
+        "en": "When promised sponsor funding was not forthcoming, students crowdfunded the solar car themselves.",
+        "tr": "Vaat edilen sponsor desteği gelmeyince öğrenciler güneş arabasını kitle fonlamasıyla kendileri finanse etti."
+      }
+    ]
+  },
+  "B2-0846": {
+    "ex": "A foul sulfur smell warned plumbers immediately that the basement drain trap had dried out.",
+    "ext": "İğrenç bir kükürt kokusu tesisatçıları bodrum gider sifonunun kuruduğu konusunda anında uyardı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the referee really miss that blatant foul right inside the penalty box?",
+        "tr": "Hakem ceza sahasının tam içindeki o apaçık faulü gerçekten görmedi mi?"
+      },
+      {
+        "k": "sense",
+        "l": "spor: faul / kural dışı hareket (commit a foul)",
+        "en": "Picking up a fifth personal foul forced our starting center to sit out the final quarter.",
+        "tr": "Beşinci bireysel faulü almak ilk beş pivotumuzun son çeyrekte kenarda oturmasına yol açtı."
+      },
+      {
+        "k": "sense",
+        "l": "kötü ruh hâli / berbat hava / argo dil (foul mood / foul weather / foul language)",
+        "en": "Skipping lunch left him in a foul mood until someone brought over warm cheese borek.",
+        "tr": "Öğle yemeğini atlamak, biri sıcak peynirli börek getirene kadar onu berbat bir ruh hâlinde bıraktı."
+      },
+      {
+        "k": "warn",
+        "l": "foul (pis/faul) vs fowl (kümes hayvanı) — aynı okunur (/faʊl/)!",
+        "en": "No player deserves to hear foul language shouted from the stands during a youth match.",
+        "tr": "Hiçbir oyuncu bir gençlik maçında tribünlerden kaba küfürlü sözler duymayı hak etmez.",
+        "n": "EŞ SESLİ & DEYİM: 'foul' ve 'fowl' (tavuk/hindi gibi kümes hayvanı) aynı okunur! Ayrıca 'fair or foul' = haklı ya da haksız, 'foul play' = cinayet/şike/hileli iş."
+      }
+    ]
+  },
+  "B2-0856": {
+    "ex": "Border officers stamped our passports smoothly at the quiet alpine frontier post.",
+    "ext": "Sınır görevlileri sakin alp sınır kapısında pasaportlarımızı sorunsuzca damgaladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why do oceanographers still call the deep-sea floor Earth's last unexplored frontier?",
+        "tr": "Okyanus bilimciler derin deniz tabanına neden hâlâ Dünya'nın keşfedilmemiş son sınırı diyor?"
+      },
+      {
+        "k": "sense",
+        "l": "bilim / teknolojide en ileri sınır (push back the frontiers of science)",
+        "en": "Quantum sensors are steadily pushing back the frontiers of early medical imaging.",
+        "tr": "Kuantum sensörleri erken tıbbi görüntülemenin sınırlarını istikrarlı biçimde ileri taşıyor."
+      },
+      {
+        "k": "sense",
+        "l": "tarih: yerleşim sınırı / uç bölge (the American frontier)",
+        "en": "Nineteenth-century frontier towns sprang up overnight wherever new rail tracks ended.",
+        "tr": "On dokuzuncu yüzyıl uç kasabaları, yeni tren raylarının bittiği her yerde bir gecede kuruluverirdi."
+      }
+    ]
+  }
+}

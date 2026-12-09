@@ -1,0 +1,272 @@
+{
+  "ED-121": {
+    "exs": [
+      { "k": "ex", "en": "Keep an eye on the sauce while I chop the garlic so it doesn't burn.", "tr": "Ben sarımsağı doğrarken sos yanmasın diye gözün üstünde olsun." },
+      { "k": "sense", "l": "Fiyat / durum takip etmek", "en": "I've been keeping an eye on flight prices to Rome all week.", "tr": "Bütün hafta Roma uçak bilet fiyatlarını göz ucuyla takip ediyorum." },
+      { "k": "dial", "en": "A: I need to run to the restroom before boarding. / B: Go ahead, I'll keep an eye on your suitcase.", "tr": "A: Uçağa binmeden tuvalete koşmam lazım. / B: Git sen, ben valizine göz kulak olurum." },
+      { "k": "q", "en": "Could you keep an eye on the kids in the yard while I answer this call?", "tr": "Ben bu telefona bakarken bahçedeki çocuklara göz kulak olabilir misin?" },
+      { "k": "warn", "l": "Tekil isim: keep eyes on yerine", "bad": "Please keep your eyes on my laptop for a minute.", "good": "Please keep an eye on my laptop for a minute.", "en": "The coach keeps a close eye on how much sleep his players get before a match.", "tr": "Antrenör maçtan önce oyuncularının ne kadar uyuduğunu yakından takip ediyor.", "n": "'Göz kulak olmak' deyimi tekil 'an eye' ile kurulur: 'keep an eye on something/someone'." }
+    ]
+  },
+  "ED-122": {
+    "exs": [
+      { "k": "ex", "en": "The dentist kept me waiting in the lobby for forty-five minutes past my appointment.", "tr": "Dişçi randevu saatimden kırk beş dakika sonrasına kadar beni lobide bekletti." },
+      { "k": "sense", "l": "Nazikçe bekletmemek", "en": "I won't keep you waiting long—just give me two minutes to print the receipt.", "tr": "Seni fazla bekletmeyeceğim—fişi yazdırmam için iki dakika ver yeter." },
+      { "k": "dial", "en": "A: Sorry to keep you waiting out here in the cold! / B: No worries, I just got here two minutes ago.", "tr": "A: Seni burada soğukta beklettiğim için kusura bakma! / B: Sorun değil, ben de iki dakika önce geldim." },
+      { "k": "q", "en": "How long do you usually wait before leaving if a restaurant keeps you waiting?", "tr": "Bir restoran seni bekletirse çıkıp gitmeden önce genelde ne kadar beklersin?" },
+      { "k": "warn", "l": "Fiil eşdizimi: make someone wait vs keep someone waiting", "bad": "Sorry to keep you wait so long.", "good": "Sorry to keep you waiting so long.", "en": "Sending a quick text is basic courtesy whenever you're going to keep someone waiting.", "tr": "Birini bekleteceğin zaman kısa bir mesaj atmak temel nezaket kuralıdır.", "n": "'Keep + kişi' yapısından sonra yalın fiil ('wait') değil mutlaka '-ing' ('waiting') gelir." }
+    ]
+  },
+  "ED-123": {
+    "exs": [
+      { "k": "ex", "en": "Half the students stopped paying attention the moment the projector flickered out.", "tr": "Projektör söndüğü anda öğrencilerin yarısı dikkatini vermeyi bıraktı." },
+      { "k": "sense", "l": "Detaylara özen göstermek", "en": "What sets that bakery apart is how closely they pay attention to every tiny detail.", "tr": "O fırını farklı kılan şey her ufak detaya ne kadar dikkat etmeleri." },
+      { "k": "dial", "en": "A: Wait, what did the pilot just announce? / B: No idea—I wasn't paying attention because of my headphones.", "tr": "A: Dur, pilot az önce ne anons etti? / B: Hiç fikrim yok—kulaklığım yüzünden dikkat etmiyordum." },
+      { "k": "q", "en": "Do you actually pay attention to the safety video every time you fly?", "tr": "Her uçuşta güvenlik videosuna gerçekten dikkat ediyor musun?" },
+      { "k": "warn", "l": "Fiil eşdizimi: give/make attention değil", "bad": "You should give attention to the road signs.", "good": "You should pay attention to the road signs.", "en": "Pay close attention to the wording of question five before choosing an answer.", "tr": "Cevabı seçmeden önce beşinci sorunun ifade şekline iyice dikkat et.", "n": "İngilizcede 'dikkat etmek / dikkatini vermek' için 'make/give attention' değil, 'pay attention (to)' kullanılır." }
+    ]
+  },
+  "ED-124": {
+    "exs": [
+      { "k": "ex", "en": "Whenever I'm in Izmir for work, I make sure to pay a visit to my old professor.", "tr": "İş için ne zaman İzmir'de olsam eski hocama mutlaka bir ziyarette bulunurum." },
+      { "k": "sense", "l": "Bir yeri gezmek / uğramak", "en": "If you love jazz, you should definitely pay a visit to that tiny club near the harbor.", "tr": "Caz seviyorsan liman yakınındaki o küçük kulübe mutlaka uğramalısın." },
+      { "k": "dial", "en": "A: Have you seen Grandma since she got back from the coast? / B: Not yet—we're planning to pay her a visit this Sunday.", "tr": "A: Anneannem sahilden döndüğünden beri onu gördün mü? / B: Henüz değil—bu pazar ona bir ziyarette bulunmayı planlıyoruz." },
+      { "k": "q", "en": "Which old friend have you been meaning to pay a visit to for months?", "tr": "Aylardır ziyarette bulunmayı planladığın eski arkadaşın kim?" },
+      { "k": "warn", "l": "Fiil eşdizimi: make/do a visit değil", "bad": "Let's do a visit to the new art gallery.", "good": "Let's pay a visit to the new art gallery.", "en": "Health inspectors paid a surprise visit to the kitchen right before lunch rush.", "tr": "Sağlık müfettişleri tam öğle yoğunluğu öncesi mutfağa sürpriz bir ziyaret yaptı.", "n": "'Ziyarette bulunmak' için 'do/make a visit' yerine 'pay a visit to' veya 'pay someone a visit' kullanılır." }
+    ]
+  },
+  "ED-125": {
+    "exs": [
+      { "k": "ex", "en": "She forgot to return two library books for six months and had to pay a fine.", "tr": "İki kütüphane kitabını altı ay boyunca iade etmeyi unuttu ve para cezası ödemek zorunda kaldı." },
+      { "k": "sense", "l": "Kurumsal ceza", "en": "The factory was ordered to pay a heavy fine for dumping waste into the river.", "tr": "Fabrika nehre atık döktüğü için ağır bir para cezası ödemeye mahkûm edildi." },
+      { "k": "dial", "en": "A: Did the speed camera flash when we passed the tunnel? / B: Yeah, I think I'm going to have to pay a fine.", "tr": "A: Tüneli geçerken hız kamerası flaş patlattı mı? / B: Evet, sanırım para cezası ödemem gerekecek." },
+      { "k": "q", "en": "If you pay a traffic fine within fifteen days, do you still get a discount?", "tr": "Trafik cezasını on beş gün içinde ödersen hâlâ indirim oluyor mu?" },
+      { "k": "warn", "l": "Kelime seçimi: pay a punishment değil", "bad": "He had to pay a punishment for speeding.", "good": "He had to pay a fine for speeding.", "en": "Tourists who climb over the ancient ropes risk paying a steep fine on the spot.", "tr": "Antik ipleri aşan turistler anında yüklü bir para cezası ödeme riskini göze alır.", "n": "Türkçede hem ceza hem para cezası aynı kelimeyle söylense de İngilizcede maddi ceza 'punishment' değil 'fine'dır: 'pay a fine'." }
+    ]
+  },
+  "ED-126": {
+    "exs": [
+      { "k": "ex", "en": "Cutting corners on materials always means paying the price in repairs a year later.", "tr": "Malzemeden kısmak her zaman bir yıl sonra tamiratla bedelini ödemek anlamına gelir." },
+      { "k": "sense", "l": "Başkasının hatasının bedeli", "en": "Ordinary commuters ended up paying the price for the city's poor planning.", "tr": "Belediyenin kötü planlamasının bedelini sonunda sıradan yolcular ödedi." },
+      { "k": "dial", "en": "A: I stayed up gaming till four and now I feel like a zombie. / B: Yep, you're paying the price for that all-nighter.", "tr": "A: Dörde kadar oyun oynadım ve şimdi zombi gibiyim. / B: Evet, o uykusuz gecenin bedelini ödüyorsun." },
+      { "k": "q", "en": "Why do small businesses always seem to pay the highest price during a downturn?", "tr": "Ekonomik durgunlukta neden her zaman en ağır bedeli küçük işletmeler ödüyor gibi görünüyor?" },
+      { "k": "warn", "l": "Belirli artikel: pay the price (for)", "bad": "He paid price for ignoring the doctor.", "good": "He paid the price for ignoring the doctor.", "en": "She worked eighty-hour weeks for years and eventually paid the price with burnout.", "tr": "Yıllarca haftada seksen saat çalıştı ve sonunda tükenmişlikle bedelini ödedi.", "n": "'Bedelini ödemek' deyiminde mutlaka 'the' kullanılır ve sebep 'for' ile eklenir: 'pay the price for'." }
+    ]
+  },
+  "ED-127": {
+    "exs": [
+      { "k": "ex", "en": "I almost never carry cash anymore because even street kiosks let you pay by card.", "tr": "Artık sokak büfeleri bile kartla ödemeye izin verdiği için neredeyse hiç nakit taşımıyorum." },
+      { "k": "sense", "l": "Minimum tutar şartı", "en": "The tiny corner bakery only lets you pay by card if your order is over five euros.", "tr": "Köşedeki küçük fırın sadece siparişin beş avronun üzerindeyse kartla ödemene izin veriyor." },
+      { "k": "dial", "en": "A: Can I pay by card for just a single espresso? / B: Of course—just tap right here on the terminal.", "tr": "A: Sadece tek bir espresso için kartla ödeyebilir miyim? / B: Tabii ki—şuradaki terminale okutmanız yeterli." },
+      { "k": "q", "en": "Is there an extra fee if I pay by card instead of bank transfer?", "tr": "Banka havalesi yerine kartla ödersem ek bir ücret çıkıyor mu?" },
+      { "k": "warn", "l": "Edat farkı: pay by card vs pay in cash", "bad": "Can I pay with card at this counter?", "good": "Can I pay by card at this counter?", "en": "Most passengers prefer to pay by card directly at the metro turnstile.", "tr": "Çoğu yolcu doğrudan metro turnikesinde kartla ödemeyi tercih ediyor.", "n": "Ödeme yönteminde 'pay by card' (artikelsiz) veya 'pay with a card' (artikelli) denir; nakit içinse 'pay in cash' kullanılır." }
+    ]
+  },
+  "ED-128": {
+    "exs": [
+      { "k": "ex", "en": "Landing that senior role finally let her pay off her student debt ahead of schedule.", "tr": "O kıdemli pozisyonu kapması sonunda öğrenci borcunu planlanandan önce kapatmasını sağladı." },
+      { "k": "sense", "l": "Borç yükünden kurtulmak", "en": "Once we pay off our remaining debt, we're putting everything toward a down payment.", "tr": "Kalan borcumuzu tamamen kapattığımızda her şeyi peşinat için biriktireceğiz." },
+      { "k": "dial", "en": "A: You look unusually cheerful this morning! / B: I just sent the final transfer to pay off my credit card debt.", "tr": "A: Bu sabah alışılmadık derecede neşelisin! / B: Kredi kartı borcumu tamamen kapatacak son havale işlemini az önce yaptım." },
+      { "k": "q", "en": "Did you prioritize paying off high-interest debt first or building an emergency fund?", "tr": "Önce yüksek faizli borcu kapatmaya mı yoksa acil durum fonu kurmaya mı öncelik verdin?" },
+      { "k": "warn", "l": "Okunuş ve edat: 'off' unutulmaz", "bad": "She worked extra shifts to pay out her debt.", "good": "She worked extra shifts to pay off her debt.", "en": "He celebrated with a quiet dinner the night he finally paid off his mortgage debt.", "tr": "Konut kredisi borcunu nihayet kapattığı gece sakin bir akşam yemeğiyle kutladı.", "n": "Borcu sıfırlamak 'pay out' değil 'pay off'tur; ayrıca 'debt' kelimesindeki 'b' harfi okunmaz (/det/)." }
+    ]
+  },
+  "ED-129": {
+    "exs": [
+      { "k": "ex", "en": "Half the office caught a cold right after the air conditioning broke in October.", "tr": "Ekim ayında klima bozulduktan hemen sonra ofisin yarısı soğuk algınlığı kaptı." },
+      { "k": "sense", "l": "Üşütmemeye dikkat etmek", "en": "Dry your hair before stepping onto the balcony or you'll catch a nasty cold.", "tr": "Balkona çıkmadan önce saçını kurula yoksa fena bir soğuk algınlığı kaparsın." },
+      { "k": "dial", "en": "A: You sound super congested—are you alright? / B: I think I caught a cold on that freezing ferry ride.", "tr": "A: Sesin çok tıkalı geliyor—iyi misin? / B: Sanırım o buz gibi feribot yolculuğunda üşüttüm." },
+      { "k": "q", "en": "Why does it feel like I catch a cold every single time the seasons change?", "tr": "Neden mevsim her değiştiğinde soğuk algınlığı kapıyormuşum gibi hissediyorum?" },
+      { "k": "warn", "l": "Fiil eşdizimi: take a cold değil", "bad": "Wear a scarf so you don't take a cold.", "good": "Wear a scarf so you don't catch a cold.", "en": "Kids in daycare seem to catch a new cold every other week during winter.", "tr": "Kreşteki çocuklar kış boyunca sanki iki haftada bir yeni bir soğuk algınlığı kapıyor.", "n": "Türkçe 'soğuk almak' yüzünden 'take a cold' denmez; doğal eşdizim 'catch a cold' (veya 'get a cold') şeklindedir." }
+    ]
+  },
+  "ED-130": {
+    "exs": [
+      { "k": "ex", "en": "We sprinted down the sidewalk with our backpacks and barely caught the last bus.", "tr": "Sırt çantalarımızla kaldırımda koştuk ve son otobüse zar zor yetiştik." },
+      { "k": "sense", "l": "Sabah uçağına yetişmek", "en": "She has to leave for the airport at four a.m. to catch an early flight to London.", "tr": "Londra'ya giden erken uçağa yetişmek için sabaha karşı dörtte havalimanına yola çıkması gerekiyor." },
+      { "k": "dial", "en": "A: Can you stay for one more cup of tea? / B: I'd love to, but I have to catch a bus in ten minutes.", "tr": "A: Bir bardak çay daha kalabilir misin? / B: Çok isterdim ama on dakika sonra otobüse yetişmem lazım." },
+      { "k": "q", "en": "Which station do I need to go to if I want to catch a bus to the coast?", "tr": "Sahile giden bir otobüse binmek istersem hangi durağa gitmem gerekiyor?" },
+      { "k": "warn", "l": "Fiil eşdizimi: reach a flight yerine", "bad": "We ran through security to reach our flight.", "good": "We ran through security to catch our flight.", "en": "If traffic clears up on the bridge, we'll easily catch the five-thirty bus.", "tr": "Köprüdeki trafik açılırsa beş buçuk otobüsüne rahatça yetişiriz.", "n": "Toplu taşıma veya uçağa yetişmek/binmek için 'reach' değil, her zaman 'catch a bus/train/flight' kullanılır." }
+    ]
+  },
+  "ED-131": {
+    "exs": [
+      { "k": "ex", "en": "A hand-painted sign in the alley immediately caught my attention as we walked past.", "tr": "Yanından geçerken ara sokaktaki elle boyanmış bir tabela anında dikkatimi çekti." },
+      { "k": "sense", "l": "Birisinin dikkatini çekmeye çalışmak", "en": "I waved across the crowded café trying to catch the waiter's attention.", "tr": "Kalabalık kafenin öbür ucundan garsonun dikkatini çekmek için el salladım." },
+      { "k": "dial", "en": "A: What made you pick up that particular book? / B: The minimalist cover caught my attention right away.", "tr": "A: Özellikle o kitabı eline almanı sağlayan ne oldu? / B: Minimalist kapağı hemen dikkatimi çekti." },
+      { "k": "q", "en": "Was there anything unusual in the report that caught your attention?", "tr": "Raporda dikkatini çeken sıra dışı bir şey var mıydı?" },
+      { "k": "warn", "l": "Fiil eşdizimi: pull/take attention değil", "bad": "The bright poster pulled everyone's attention.", "good": "The bright poster caught everyone's attention.", "en": "Only a genuinely useful opening line will catch a busy recruiter's attention.", "tr": "Meşgul bir işe alım uzmanının dikkatini yalnızca gerçekten çarpıcı bir giriş cümlesi çeker.", "n": "Türkçe 'dikkat çekmek' yüzünden 'pull attention' denmez; doğal eşdizim 'catch someone's attention'dır." }
+    ]
+  },
+  "ED-132": {
+    "exs": [
+      { "k": "ex", "en": "Dry pine needles can catch fire from a single careless cigarette spark in August.", "tr": "Ağustosta kuru çam iğneleri tek bir dikkatsiz sigara kıvılcımından alev alabilir." },
+      { "k": "sense", "l": "Mutfak kazası", "en": "Never pour water on a pan of oil if it suddenly catches fire on the stove.", "tr": "Ocaktaki yağ tavası aniden alev alırsa üzerine asla su dökme." },
+      { "k": "dial", "en": "A: Why are there three fire trucks down the block? / B: Apparently a toaster caught fire in the bakery downstairs.", "tr": "A: Sokağın aşağısında neden üç itfaiye aracı var? / B: Görünüşe göre alt kattaki fırında bir ekmek kızartma makinesi tutuşmuş." },
+      { "k": "q", "en": "How did the abandoned warehouse catch fire in the middle of a rainy night?", "tr": "Yağmurlu bir gecenin ortasında terk edilmiş depo nasıl alev aldı?" },
+      { "k": "warn", "l": "Artikel yok: catch a fire değil", "bad": "The dry bushes caught a fire quickly.", "good": "The dry bushes caught fire quickly.", "en": "Inspect frayed phone cables regularly so they never overheat and catch fire.", "tr": "Aşınmış telefon kablolarını düzenli kontrol et ki asla aşırı ısınıp tutuşmasınlar.", "n": "'Alev almak' kalıbında 'a' kullanılmaz: 'catch fire' (asla 'catch a fire' değil)." }
+    ]
+  },
+  "ED-133": {
+    "exs": [
+      { "k": "ex", "en": "Just as the ferry pulled out, I caught sight of a pod of dolphins near the bow.", "tr": "Tam feribot limandan ayrılırken pruva yakınında bir yunus sürüsünü göz ucuyla gördüm." },
+      { "k": "sense", "l": "Kalabalıkta seçmek", "en": "She caught sight of her reflection in the shop window and fixed her collar.", "tr": "Mağaza vitrininde kendi yansımasını bir anlığına gördü ve yakasını düzeltti." },
+      { "k": "dial", "en": "A: Did you manage to talk to Emre at the conference? / B: Only barely—I caught sight of him heading into an elevator.", "tr": "A: Konferansta Emre'yle konuşabildin mi? / B: Hiç konuşamadım—sadece asansöre binerken bir anlığına gördüm." },
+      { "k": "q", "en": "Did you catch sight of the comet before the clouds rolled in?", "tr": "Bulutlar gelmeden önce kuyruklu yıldızı bir anlığına da olsa görebildin mi?" },
+      { "k": "warn", "l": "Edat kuralı: catch sight of", "bad": "We caught sight to a deer near the trail.", "good": "We caught sight of a deer near the trail.", "en": "The dog bolted across the park the instant it caught sight of a squirrel.", "tr": "Köpek bir sincabı göz ucuyla gördüğü anda parkın öbür ucuna fırladı.", "n": "Bu kalıpta 'sight' önüne 'a' gelmez ve ardından mutlaka 'of' kullanılır: 'catch sight of'." }
+    ]
+  },
+  "ED-134": {
+    "exs": [
+      { "k": "ex", "en": "We paused halfway up the steep cobblestone hill to catch our breath and drink some water.", "tr": "Soluklanıp biraz su içmek için dik Arnavut kaldırımlı yokuşun yarısında durduk." },
+      { "k": "sense", "l": "Yoğun tempoda nefes almak", "en": "Back-to-back launches left the whole team with barely a day to catch their breath.", "tr": "Arka arkaya gelen lansmanlar tüm ekibe soluklanacak neredeyse tek bir gün bile bırakmadı." },
+      { "k": "dial", "en": "A: Want to keep jogging another two kilometers? / B: Give me sixty seconds to catch my breath first!", "tr": "A: İki kilometre daha koşmaya devam edelim mi? / B: Önce nefesimi toplamam için bana altmış saniye ver!" },
+      { "k": "q", "en": "Did you even get a weekend to catch your breath between the two projects?", "tr": "İki proje arasında soluklanmak için bir hafta sonu bile bulabildin mi?" },
+      { "k": "warn", "l": "İyelik zamiri uyumu: özneye göre değişir", "bad": "She sat down on the bench to catch your breath.", "good": "She sat down on the bench to catch her breath.", "en": "I laughed so hard at his story that I literally couldn't catch my breath.", "tr": "Hikâyesine o kadar güldüm ki resmen nefesimi toplayamadım.", "n": "'Catch your breath' kalıbındaki iyelik zamiri özneye göre değişir: 'catch my / his / her / our breath'." }
+    ]
+  },
+  "ED-135": {
+    "exs": [
+      { "k": "ex", "en": "Replacing an old routine with a tiny new one is the easiest way to break a habit.", "tr": "Eski bir rutini küçük bir yenisiyle değiştirmek bir alışkanlığı bırakmanın en kolay yoludur." },
+      { "k": "sense", "l": "Tırnak yeme / kötü alışkanlık", "en": "It took him nearly two years to finally break the habit of biting his nails.", "tr": "Tırnak yeme alışkanlığını nihayet bırakması neredeyse iki yılını aldı." },
+      { "k": "dial", "en": "A: Are you still drinking four sodas a day? / B: Not anymore—I managed to break that habit last spring.", "tr": "A: Hâlâ günde dört gazlı içecek içiyor musun? / B: Artık değil—geçen bahar o alışkanlığı bırakmayı başardım." },
+      { "k": "q", "en": "Why is it so much harder to break a habit than to start a brand-new one?", "tr": "Bir alışkanlığı bırakmak neden yepyeni birine başlamaktan çok daha zor?" },
+      { "k": "warn", "l": "Fiil eşdizimi: leave a habit değil", "bad": "I want to leave the habit of sleeping late.", "good": "I want to break the habit of sleeping late.", "en": "Once you notice what triggers a craving, it gets much easier to break a bad habit.", "tr": "Bir isteği neyin tetiklediğini fark ettiğinde kötü bir alışkanlığı bırakmak çok daha kolaylaşır.", "n": "Türkçe 'alışkanlığı bırakmak' yüzünden 'leave a habit' denmez; doğal eşdizim 'break a habit' (veya 'kick a habit') şeklindedir." }
+    ]
+  },
+  "ED-136": {
+    "exs": [
+      { "k": "ex", "en": "Children remember for years when an adult casually breaks a promise.", "tr": "Bir yetişkin öylesine sözünden döndüğünde çocuklar bunu yıllarca unutmaz." },
+      { "k": "sense", "l": "Seçim / kurumsal vaat", "en": "Voters rarely forgive a leader who breaks a major campaign promise in the first month.", "tr": "Seçmenler ilk ayda büyük bir seçim vaadini bozan bir lideri nadiren affeder." },
+      { "k": "dial", "en": "A: Why is Deniz still upset with you? / B: Because I broke my promise to help him move on Saturday.", "tr": "A: Deniz sana hâlâ neden kırgın? / B: Çünkü cumartesi taşınmasına yardım etme sözümü bozdum." },
+      { "k": "q", "en": "Have you ever had to break a promise because an unexpected emergency came up?", "tr": "Beklenmedik bir acil durum çıktığı için hiç sözünü bozmak zorunda kaldın mı?" },
+      { "k": "warn", "l": "Zıt eşdizim çifti: keep vs break", "bad": "He ruined his promise to call me back.", "good": "He broke his promise to call me back.", "en": "It hurts twice as much when someone you deeply trust breaks a promise.", "tr": "Derinden güvendiğin biri sözünden döndüğünde iki kat daha fazla acıtır.", "n": "'Söz tutmak' = 'keep a promise', 'sözünü bozmak' = 'break a promise' (asla 'ruin/spoil a promise' değil)." }
+    ]
+  },
+  "ED-137": {
+    "exs": [
+      { "k": "ex", "en": "Ignorance of the local rules is not an excuse if you break the law abroad.", "tr": "Yurt dışında yasayı çiğnersen yerel kuralları bilmemek bir mazeret değildir." },
+      { "k": "sense", "l": "Farkında olmadan ihlal", "en": "Many drone owners don't realize they're breaking the law by flying near airports.", "tr": "Birçok drone sahibi havalimanı yakınında uçurarak yasayı çiğnediğinin farkında değil." },
+      { "k": "dial", "en": "A: Can we park on the sidewalk just for five minutes? / B: No thanks, I'm not breaking the law for a cup of coffee.", "tr": "A: Sadece beş dakikalığına kaldırıma park edebilir miyiz? / B: Sağ ol kalsın, bir kahve için yasayı çiğnemem." },
+      { "k": "q", "en": "Do you think people should face community service the first time they break the law?", "tr": "Sence insanlar yasayı ilk kez çiğnediklerinde kamu hizmeti cezası mı almalı?" },
+      { "k": "warn", "l": "Tekil belirli isim: break the law", "bad": "Driving without insurance means breaking law.", "good": "Driving without insurance means breaking the law.", "en": "Journalists uncovered evidence that the firm had been breaking environmental laws for a decade.", "tr": "Gazeteciler şirketin on yıldır çevre yasalarını çiğnediğine dair kanıtlar ortaya çıkardı.", "n": "Genel anlamda 'yasayı çiğnemek' için mutlaka 'the' kullanılır: 'break the law' (belirli yasalar çoğul olabilir)." }
+    ]
+  },
+  "ED-138": {
+    "exs": [
+      { "k": "ex", "en": "Take a seat first—I need to break some difficult news about our funding.", "tr": "Önce bir otur—fonumuz hakkında zor bir haberi sana vermem gerekiyor." },
+      { "k": "sense", "l": "Gazetecilik / ilk duyuran olmak", "en": "A small local paper was the first to break the news of the factory closing.", "tr": "Fabrikanın kapanacağı haberini ilk duyuran küçük bir yerel gazete oldu." },
+      { "k": "dial", "en": "A: Does Mom know we're moving to Canada yet? / B: Not yet—I'm going over tonight to break the news gently.", "tr": "A: Annem Kanada'ya taşındığımızı biliyor mu henüz? / B: Henüz değil—bu gece gidip haberi yumuşakça vereceğim." },
+      { "k": "q", "en": "How do you gently break bad news to a friend without making things worse?", "tr": "İşleri daha da kötüleştirmeden bir arkadaşına kötü haberi nasıl yumuşakça verirsin?" },
+      { "k": "warn", "l": "Edat + sayılamayan 'news'", "bad": "She broke a news for her parents at dinner.", "good": "She broke the news to her parents at dinner.", "en": "Wait until after her final exam to break the news about the canceled trip.", "tr": "İptal edilen gezi haberini vermek için final sınavının bitmesini bekle.", "n": "'News' sayılamaz ('a news' yanlıştır) ve haberi verilen kişi 'to' ile bağlanır: 'break the news to someone'." }
+    ]
+  },
+  "ED-139": {
+    "exs": [
+      { "k": "ex", "en": "The twenty-year-old swimmer broke the national record by almost a full second.", "tr": "Yirmi yaşındaki yüzücü ulusal rekoru neredeyse tam bir saniyeyle kırdı." },
+      { "k": "sense", "l": "Hava durumu / sıcaklık rekoru", "en": "Temperatures this July broke a sixty-year record across the entire Mediterranean.", "tr": "Bu temmuzdaki sıcaklıklar tüm Akdeniz genelinde altmış yıllık rekoru kırdı." },
+      { "k": "dial", "en": "A: Did anyone beat the old marathon time today? / B: Yes! The winner broke the course record in the rain.", "tr": "A: Bugün eski maraton derecesini geçen oldu mu? / B: Evet! Kazanan yağmur altında parkur rekorunu kırdı." },
+      { "k": "q", "en": "Will any sprinter break that legendary hundred-meter record in the next decade?", "tr": "Önümüzdeki on yılda o efsanevi yüz metre rekorunu kıran bir sprinter çıkacak mı?" },
+      { "k": "warn", "l": "Fiil çekimi: broke / broken", "bad": "Our small café hit a sales record on Sunday.", "good": "Our small café broke a sales record on Sunday.", "en": "The indie album broke streaming records within forty-eight hours of release.", "tr": "Bağımsız albüm çıktıktan kırk sekiz saat içinde dinlenme rekorları kırdı.", "n": "'Rekor kırmak' için en doğal eşdizim 'break a record'tır (geçmiş: broke, edilgen: be broken)." }
+    ]
+  },
+  "ED-140": {
+    "exs": [
+      { "k": "ex", "en": "Watching my dog limp after the accident nearly broke my heart.", "tr": "Kazadan sonra köpeğimin topalladığını görmek neredeyse kalbimi kırdı." },
+      { "k": "sense", "l": "Aşk acısı / ayrılık", "en": "He swore he'd never let anyone break his heart like that again.", "tr": "Bir daha kimsenin kalbini o şekilde kırmasına izin vermeyeceğine yemin etti." },
+      { "k": "dial", "en": "A: Why are you crying over a two-minute short film? / B: That ending just broke my heart—didn't you see the old man?", "tr": "A: İki dakikalık bir kısa filme neden ağlıyorsun? / B: O son kalbimi paramparça etti—yaşlı adamı görmedin mi?" },
+      { "k": "q", "en": "Which movie ending broke your heart the very first time you saw it?", "tr": "İlk izlediğinde hangi filmin sonu kalbini kırmıştı?" },
+      { "k": "warn", "l": "İyelik zamiri şart: break heart değil", "bad": "Leaving the old house broke heart of my mom.", "good": "Leaving the old house broke my mom's heart.", "en": "It breaks my heart to see so many neighborhood bookstores shutting down.", "tr": "Bu kadar çok mahalle kitapçısının kapandığını görmek içimi parçalıyor.", "n": "'Kalp kırmak' mutlaka iyelik ile kurulur: 'break someone's heart' ('It breaks my heart to...' çok yaygın bir kalıptır)." }
+    ]
+  },
+  "ED-141": {
+    "exs": [
+      { "k": "ex", "en": "Prepping vegetables on Sunday evening saves so much time on busy weeknights.", "tr": "Pazar akşamı sebzeleri önceden hazırlamak yoğun hafta içi akşamlarında çok zaman kazandırıyor." },
+      { "k": "sense", "l": "Kısayol / otomasyon", "en": "Learning ten basic keyboard shortcuts will save you hours of time every month.", "tr": "On temel klavye kısayolunu öğrenmek sana her ay saatlerce zaman kazandırır." },
+      { "k": "dial", "en": "A: Why did you check in online already? / B: It saves time at the airport so we can skip the counter.", "tr": "A: Neden şimdiden online check-in yaptın? / B: Havalimanında zaman kazandırıyor, böylece gişeyi atlayabiliriz." },
+      { "k": "q", "en": "What single habit at work has saved you the most time this year?", "tr": "Bu yıl işte sana en çok zaman kazandıran tek alışkanlık ne oldu?" },
+      { "k": "warn", "l": "Fiil eşdizimi: win/gain time değil", "bad": "Taking the subway will win us twenty minutes of time.", "good": "Taking the subway will save us twenty minutes of time.", "en": "Using a shared template saved the design team a ton of time during the sprint.", "tr": "Ortak bir şablon kullanmak tasarım ekibine sprint boyunca tonla zaman kazandırdı.", "n": "Türkçe 'zaman kazanmak' yüzünden 'win time' denmez; doğal eşdizim 'save time'dır." }
+    ]
+  },
+  "ED-142": {
+    "exs": [
+      { "k": "ex", "en": "She's been saving money for two years to open a tiny ceramics studio.", "tr": "Küçük bir seramik atölyesi açmak için iki yıldır para biriktiriyor." },
+      { "k": "sense", "l": "İndirimle tasarruf etmek", "en": "Booking train tickets a month early can easily save you money on summer trips.", "tr": "Tren biletlerini bir ay önceden almak yaz gezilerinde kolayca tasarruf etmeni sağlar." },
+      { "k": "dial", "en": "A: Why are you bringing homemade lunch every day now? / B: I'm trying to save money for my Japan trip in October.", "tr": "A: Neden artık her gün evden öğle yemeği getiriyorsun? / B: Ekimdeki Japonya gezim için para biriktirmeye çalışıyorum." },
+      { "k": "q", "en": "What's one practical trick that actually helped you save money this year?", "tr": "Bu yıl para biriktirmene gerçekten yardımcı olan pratik bir yöntem neydi?" },
+      { "k": "warn", "l": "Sayılamayan isim: save moneys değil", "bad": "We want to collect moneys for a new car.", "good": "We want to save money for a new car.", "en": "Fixing a leaky faucet right away saves both water and money over the year.", "tr": "Damlatan bir musluğu hemen tamir etmek yıl boyunca hem su hem para tasarrufu sağlar.", "n": "'Para biriktirmek' için 'collect money' (bağış/alacak toplamak) değil, 'save money' (veya 'save up') kullanılır." }
+    ]
+  },
+  "ED-143": {
+    "exs": [
+      { "k": "ex", "en": "Switching the apartment to LED bulbs helped us save energy right from the first bill.", "tr": "Daireyi LED ampullere geçirmek ilk faturadan itibaren enerji tasarrufu yapmamızı sağladı." },
+      { "k": "sense", "l": "Fiziksel / zihinsel gücünü saklamak", "en": "Runners pace themselves in the first ten kilometers to save energy for the final hill.", "tr": "Koşucular son yokuşa güç saklamak için ilk on kilometrede tempolarını ayarlarlar." },
+      { "k": "dial", "en": "A: Why did you unplug the TV box before leaving for vacation? / B: Standby mode still burns power, so I unplug it to save energy.", "tr": "A: Tatile çıkmadan önce TV kutusunun fişini neden çektin? / B: Bekleme modu hâlâ elektrik yakıyor, enerji tasarrufu için çekiyorum." },
+      { "k": "q", "en": "Does lowering the thermostat by two degrees really save that much energy?", "tr": "Termostatı iki derece düşürmek gerçekten o kadar çok enerji tasarrufu sağlıyor mu?" },
+      { "k": "warn", "l": "Artikel yok: save an energy değil", "bad": "Turn off the monitor to save an energy.", "good": "Turn off the monitor to save energy.", "en": "Save your energy—arguing with trolls in the comments never changes anyone's mind.", "tr": "Enerjini boşuna harcama—yorumlardaki trollerle tartışmak asla kimsenin fikrini değiştirmez.", "n": "'Energy' sayılamaz; 'save energy' (genel tasarruf) veya 'save your energy' (gücünü sakla) şeklinde artikelsiz kullanılır." }
+    ]
+  },
+  "ED-144": {
+    "exs": [
+      { "k": "ex", "en": "The bystander who knew CPR literally saved the runner's life at the finish line.", "tr": "Kalp masajı bilen seyirci bitiş çizgisinde koşucunun hayatını resmen kurtardı." },
+      { "k": "sense", "l": "Günlük abartı: 'hayatımı kurtardın!'", "en": "You brought a spare charger? Seriously, you just saved my life!", "tr": "Yedek şarj aleti mi getirdin? Cidden hayatımı kurtardın!" },
+      { "k": "dial", "en": "A: Thanks for lending me your notes before the quiz! / B: Anytime—glad I could save your life today.", "tr": "A: Sınavdan önce notlarını ödünç verdiğin için sağ ol! / B: Ne demek—bugün hayatını kurtarabildiğime sevindim." },
+      { "k": "q", "en": "Do you know where the nearest defibrillator is if you ever needed to save someone's life?", "tr": "Birinin hayatını kurtarman gerekse en yakın defibrilatörün nerede olduğunu biliyor musun?" },
+      { "k": "warn", "l": "İyelik yapısı: save life of değil", "bad": "The helmet saved life of the cyclist.", "good": "The helmet saved the cyclist's life.", "en": "Installing a smoke detector upstairs can easily save your family's life one night.", "tr": "Üst kata bir duman dedektörü takmak bir gece ailenin hayatını kolayca kurtarabilir.", "n": "'Hayatını kurtarmak' iyelik eki veya iyelik zamiriyle kurulur: 'save someone's life' / 'save my life'." }
+    ]
+  },
+  "ED-145": {
+    "exs": [
+      { "k": "ex", "en": "We bought a folding dining table to save space in our tiny downtown studio.", "tr": "Şehir merkezindeki minik stüdyomuzda yerden tasarruf etmek için katlanır yemek masası aldık." },
+      { "k": "sense", "l": "Dijital depolama alanı", "en": "Deleting old screen recordings immediately saved gigabytes of space on my phone.", "tr": "Eski ekran kayıtlarını silmek telefonumda anında gigabaytlarca yer açtı." },
+      { "k": "dial", "en": "A: Why are all our winter coats inside vacuum bags? / B: They save tons of space in the hallway closet.", "tr": "A: Bütün kışlık montlarımız neden vakumlu poşetlerin içinde? / B: Antre dolabında tonla yer kazandırıyorlar." },
+      { "k": "q", "en": "What's your smartest trick to save space when packing only a carry-on bag?", "tr": "Sadece kabin bagajı hazırlarken yerden tasarruf etmek için en akıllıca taktiğin nedir?" },
+      { "k": "warn", "l": "Kelime seçimi: save place değil", "bad": "Stack the chairs to save place in the room.", "good": "Stack the chairs to save space in the room.", "en": "Wall-mounted shelves are a simple way to save floor space in a narrow bedroom.", "tr": "Duvara monte raflar dar bir yatak odasında taban alanından tasarruf etmenin basit bir yoludur.", "n": "Türkçe 'yer kazanmak' yüzünden 'save place' denmez; alan/hacim anlamında mutlaka 'save space' kullanılır." }
+    ]
+  },
+  "ED-146": {
+    "exs": [
+      { "k": "ex", "en": "It's sad how easily you can lose touch with a close friend once you switch jobs.", "tr": "İş değiştirince yakın bir arkadaşla irtibatı koparmanın ne kadar kolay olması üzücü." },
+      { "k": "sense", "l": "Gerçeklikle bağı koparmak", "en": "Executives who never talk to customers quickly lose touch with what people actually want.", "tr": "Müşterilerle hiç konuşmayan yöneticiler insanların gerçekten ne istediğinden hızla kopar." },
+      { "k": "dial", "en": "A: Whatever happened to your old roommate from Berlin? / B: Honestly, we lost touch after he moved to Australia.", "tr": "A: Berlin'deki eski ev arkadaşına ne oldu? / B: Açıkçası Avustralya'ya taşındıktan sonra irtibatımız koptu." },
+      { "k": "q", "en": "Is there someone you lost touch with years ago whom you'd still love to message?", "tr": "Yıllar önce irtibatı kopardığın ama hâlâ mesaj atmak isteyeceğin biri var mı?" },
+      { "k": "warn", "l": "Edat kuralı: lose touch with", "bad": "I lost touch to my childhood neighbors.", "good": "I lost touch with my childhood neighbors.", "en": "Even if we live in different time zones, let's promise not to lose touch.", "tr": "Farklı saat dilimlerinde yaşasak bile irtibatı koparmayacağımıza söz verelim.", "n": "'İrtibatı koparmak' bir kişiyle bağlanırken 'to' değil 'with' alır: 'lose touch with someone'." }
+    ]
+  },
+  "ED-147": {
+    "exs": [
+      { "k": "ex", "en": "The customer behind me lost patience and slammed his basket down on the counter.", "tr": "Arkamdaki müşterinin sabrı taştı ve sepetini tezgâha sertçe bıraktı." },
+      { "k": "sense", "l": "Birine / bir duruma sabrı tükenmek", "en": "She finally lost patience with the slow internet and switched providers that afternoon.", "tr": "Sonunda yavaş internete sabrı tükendi ve o öğleden sonra sağlayıcıyı değiştirdi." },
+      { "k": "dial", "en": "A: Why did you close the puzzle box halfway through? / B: I lost patience trying to match fifty identical blue sky pieces.", "tr": "A: Yapboz kutusunu yarıda neden kapattın? / B: Birbirinin aynı elli mavi gökyüzü parçasını eşleştirirken sabrım taştı." },
+      { "k": "q", "en": "What kind of everyday delay makes you lose patience faster than anything else?", "tr": "Günlük hayatta hangi tür gecikme sabrını her şeyden daha çabuk taşırır?" },
+      { "k": "warn", "l": "Sıfat vs isim: patience (isim) / patient (sıfat)", "bad": "Try not to lose patient with beginners.", "good": "Try not to lose patience with beginners.", "en": "Teaching someone to drive takes steady nerves if you don't want to lose your patience.", "tr": "Birine araba sürmeyi öğretmek sabrını kaybetmemek için çelik gibi sinirler ister.", "n": "'Patient' sıfattır (sabırlı); 'lose' fiilinin ardından isim olan 'patience' gelir: 'lose (your) patience with'." }
+    ]
+  },
+  "ED-148": {
+    "exs": [
+      { "k": "ex", "en": "He didn't follow any extreme diet—he lost weight just by walking forty minutes a day.", "tr": "Hiçbir aşırı diyet yapmadı—sadece günde kırk dakika yürüyerek kilo verdi." },
+      { "k": "sense", "l": "Sağlıklı tempo", "en": "Doctors agree that losing weight gradually is far easier to maintain than crash dieting.", "tr": "Doktorlar kademeli kilo vermenin şok diyetlere göre çok daha kalıcı olduğunda hemfikir." },
+      { "k": "dial", "en": "A: Have you lost weight since I saw you at New Year's? / B: A little bit—I started cycling to work in March.", "tr": "A: Yılbaşında gördüğümden beri kilo mu verdin? / B: Biraz—martta işe bisikletle gitmeye başladım." },
+      { "k": "q", "en": "Do you find it harder to lose weight in winter when it gets dark so early?", "tr": "Havanın bu kadar erken karardığı kış aylarında kilo vermek sence daha mı zor?" },
+      { "k": "warn", "l": "Fiil eşdizimi: give weight değil", "bad": "She gave five kilos of weight this summer.", "good": "She lost five kilos this summer.", "en": "Cutting back on late-night snacks helped him lose weight without feeling hungry.", "tr": "Gece geç saatteki atıştırmalıkları azaltmak aç kalmadan kilo vermesine yardımcı oldu.", "n": "Türkçe 'kilo vermek' yüzünden asla 'give weight' denmez; doğrusu 'lose weight' (kilo almak: 'gain/put on weight')." }
+    ]
+  },
+  "ED-149": {
+    "exs": [
+      { "k": "ex", "en": "The kids begged for a keyboard for months, then lost interest two weeks after getting it.", "tr": "Çocuklar aylarca org için yalvardı, sonra aldıktan iki hafta sonra ilgilerini kaybettiler." },
+      { "k": "sense", "l": "Bir konuya ilgisini yitirmek (in)", "en": "Audiences quickly lose interest in a talk when the speaker just reads off the slides.", "tr": "Konuşmacı sadece slaytlardan okuduğunda dinleyiciler konuşmaya olan ilgilerini hızla kaybeder." },
+      { "k": "dial", "en": "A: Are you still taking Italian classes on Thursdays? / B: Not really, I kind of lost interest once my trip got canceled.", "tr": "A: Perşembeleri hâlâ İtalyanca dersine gidiyor musun? / B: Pek değil, gezim iptal olunca ilgim biraz söndü." },
+      { "k": "q", "en": "What makes you lose interest in a TV series even if the first episode was great?", "tr": "İlk bölümü harika olsa bile bir dizide ilgini kaybetmene ne sebep olur?" },
+      { "k": "warn", "l": "Edat kuralı: lose interest in", "bad": "He lost interest to chess after high school.", "good": "He lost interest in chess after high school.", "en": "Without clear milestones, even motivated learners can lose interest halfway through.", "tr": "Net dönüm noktaları olmadan motive öğrenciler bile yolun yarısında ilgisini kaybedebilir.", "n": "'Bir şeye ilgisini kaybetmek' için 'to' değil mutlaka 'in' kullanılır: 'lose interest in something'." }
+    ]
+  },
+  "ED-150": {
+    "exs": [
+      { "k": "ex", "en": "Whenever I start editing photos late at night, I totally lose track of time.", "tr": "Gece geç saatte fotoğraf düzenlemeye ne zaman başlasam zamanın nasıl geçtiğini tamamen unutuyorum." },
+      { "k": "sense", "l": "Sohbete / oyuna dalmak", "en": "Sorry I missed your call—I was gardening in the backyard and lost track of time.", "tr": "Aramanı kaçırdığım için kusura bakma—arka bahçede bitkilerle uğraşırken zamanı unutmuşum." },
+      { "k": "dial", "en": "A: Wait, is it really eleven-thirty already? / B: Whoops, we completely lost track of time playing board games!", "tr": "A: Dur, saat gerçekten on bir buçuk mu olmuş bile? / B: Eyvah, kutu oyunu oynarken zamanın nasıl geçtiğini hiç anlamamışız!" },
+      { "k": "q", "en": "What hobby absorbs you so deeply that you always lose track of time?", "tr": "Seni o kadar derinden içine çeken ve hep zamanı unutturan hobi hangisi?" },
+      { "k": "warn", "l": "Artikel yok: lose track of the time değil", "bad": "I lost the track of time at the bookstore.", "good": "I lost track of time at the bookstore.", "en": "It's a sign of great company when three hours fly by and nobody loses track of time on purpose.", "tr": "Üç saatin uçup gitmesi ve kimsenin saate bile bakmaması harika bir sohbetin işaretidir.", "n": "Kalıp 'the' olmadan eksiksiz kullanılır: 'lose track of time'." }
+    ]
+  }
+}

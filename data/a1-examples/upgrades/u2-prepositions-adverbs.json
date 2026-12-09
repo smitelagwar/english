@@ -1,0 +1,209 @@
+{
+  "A1-0512": {
+    "ex": "My keys are in my coat pocket.",
+    "ext": "Anahtarlarım kabanımın cebinde.",
+    "exs": [
+      { "k": "q", "en": "Do you live in a big city or a small town?", "tr": "Büyük bir şehirde mi yoksa küçük bir kasabada mı yaşıyorsun?" },
+      { "k": "sense", "l": "aylar, mevsimler ve yıllar", "en": "My birthday is in July, and it snows here in winter.", "tr": "Doğum günüm temmuzda ve burada kışın kar yağar." },
+      { "k": "sense", "l": "günün bölümleri", "en": "I drink tea in the morning and study in the evening.", "tr": "Sabah çay içerim ve akşam ders çalışırım." },
+      { "k": "sense", "l": "süre içinde (in 10 minutes)", "en": "The bus will arrive in ten minutes.", "tr": "Otobüs on dakika içinde gelecek." },
+      { "k": "sense", "l": "dil / renk / giysi", "en": "How do you say this word in English?", "tr": "Bu kelimeyi İngilizce nasıl söylersin?" },
+      { "k": "warn", "en": "They live in Istanbul, and the milk is in the fridge.", "tr": "İstanbul'da yaşıyorlar ve süt buzdolabında.", "n": "Ülke, şehir, kapalı alan, ay, mevsim ve yıl için 'in' kullanılır; ama 'gece' için 'in night' değil 'at night' denir!" }
+    ]
+  },
+  "A1-0704": {
+    "ex": "Put the plates on the kitchen table.",
+    "ext": "Tabakları mutfak masasının üstüne koy.",
+    "exs": [
+      { "k": "q", "en": "Is there a nice picture on your bedroom wall?", "tr": "Yatak odanın duvarında güzel bir tablo var mı?" },
+      { "k": "sense", "l": "günler ve belirli tarihler", "en": "We have English class on Monday and on May 5.", "tr": "Pazartesi günü ve 5 Mayıs'ta İngilizce dersimiz var." },
+      { "k": "sense", "l": "katlar ve toplu taşıma", "en": "My flat is on the third floor, and I am on the bus now.", "tr": "Dairem üçüncü katta ve şu an otobüsteyim." },
+      { "k": "sense", "l": "TV / telefon / internet", "en": "I watched a good film on TV and read the news on my phone.", "tr": "Televizyonda güzel bir film izledim ve telefonumda haber okudum." },
+      { "k": "warn", "en": "See you on Friday morning!", "tr": "Cuma sabahı görüşürüz!", "n": "Yüzey teması, günler ('on Monday') ve tam tarihler ('on June 3') için daima 'on' kullanılır." }
+    ]
+  },
+  "A1-0056": {
+    "ex": "Wait for me at the bus stop.",
+    "ext": "Beni otobüs durağında bekle.",
+    "exs": [
+      { "k": "q", "en": "What time do you wake up? — At seven o'clock.", "tr": "Saat kaçta uyanırsın? — Saat yedide." },
+      { "k": "sense", "l": "sabit yer kalıpları", "en": "My father is at work, and my sister is at school.", "tr": "Babam işte, kız kardeşim okulda." },
+      { "k": "sense", "l": "gece / hafta sonu / öğle vakti", "en": "I sleep well at night and relax at the weekend.", "tr": "Geceleri iyi uyurum ve hafta sonu dinlenirim." },
+      { "k": "sense", "l": "yaş ve fiyat", "en": "She learned to swim at the age of five.", "tr": "Beş yaşında yüzmeyi öğrendi." },
+      { "k": "warn", "en": "I am at home right now.", "tr": "Şu an evdeyim.", "n": "Saatlerde ('at 8:00'), 'at home / at work / at school / at night' kalıplarında her zaman 'at' kullanılır." }
+    ]
+  },
+  "A1-1033": {
+    "ex": "The children walk to school every morning.",
+    "ext": "Çocuklar her sabah okula yürürler.",
+    "exs": [
+      { "k": "q", "en": "Which train goes to Ankara?", "tr": "Hangi tren Ankara'ya gidiyor?" },
+      { "k": "sense", "l": "alıcı / yönelme (-e/-a)", "en": "Please give this letter to your teacher.", "tr": "Lütfen bu mektubu öğretmenine ver." },
+      { "k": "sense", "l": "zaman aralığı (from ... to)", "en": "The shop is open from nine to six.", "tr": "Dükkân dokuzdan altıya kadar açık." },
+      { "k": "sense", "l": "saatte 'kala'", "en": "It is ten to five — let's go.", "tr": "Beşe on var — hadi gidelim." },
+      { "k": "warn", "en": "I go to work at eight, and I go home at five.", "tr": "Sekizde işe giderim, beşte eve giderim.", "n": "'go to school / go to work' denir ama 'home' önüne 'to' almaz: 'go home' ('go to home' yanlıştır!)." }
+    ]
+  },
+  "A1-0385": {
+    "ex": "I bought some fresh flowers for my mother.",
+    "ext": "Annem için taze çiçekler aldım.",
+    "exs": [
+      { "k": "q", "en": "How long did you wait for the bus?", "tr": "Otobüsü ne kadar süre bekledin?" },
+      { "k": "sense", "l": "süre boyunca (for + süre)", "en": "I study English for thirty minutes every day.", "tr": "Her gün otuz dakika boyunca İngilizce çalışırım." },
+      { "k": "sense", "l": "öğün / amaç", "en": "What do you want for dinner tonight?", "tr": "Bu akşam yemekte ne yemek istersin?" },
+      { "k": "sense", "l": "fiyat / karşılık", "en": "I bought this warm jacket for fifty dollars.", "tr": "Bu sıcak tutan ceketi elli dolara aldım." },
+      { "k": "warn", "en": "Thank you for your help!", "tr": "Yardımın için teşekkür ederim!", "n": "'wait for' (beklemek), 'look for' (aramak), 'thank ... for' ve 'sorry for' kalıplarında 'for' unutulmaz." }
+    ]
+  },
+  "A1-0159": {
+    "ex": "I go to work by bus every morning.",
+    "ext": "Her sabah işe otobüsle giderim.",
+    "exs": [
+      { "k": "q", "en": "Did you travel to Izmir by train or by plane?", "tr": "İzmir'e trenle mi yoksa uçakla mı gittin?" },
+      { "k": "sense", "l": "yanında / kenarında", "en": "We stayed in a small hotel by the sea.", "tr": "Deniz kenarında küçük bir otelde kaldık." },
+      { "k": "sense", "l": "en geç (zaman sınırı)", "en": "Please send me the email by Friday.", "tr": "Lütfen e-postayı bana en geç cumaya kadar gönder." },
+      { "k": "sense", "l": "yazar / yapan", "en": "This story was written by a famous writer.", "tr": "Bu hikâye ünlü bir yazar tarafından yazıldı." },
+      { "k": "sense", "l": "tek başına (by myself)", "en": "She lives by herself in a quiet flat.", "tr": "Sakin bir dairede tek başına yaşıyor." },
+      { "k": "warn", "en": "I go to school by bus, by car, or on foot.", "tr": "Okula otobüsle, arabayla veya yürüyerek giderim.", "n": "'by bus / by car' arasında 'a/the' konmaz! Yürüyerek demek için 'by foot' değil 'on foot' kullanılır." }
+    ]
+  },
+  "A1-1140": {
+    "ex": "I live with my parents and my sister.",
+    "ext": "Annem, babam ve kız kardeşimle yaşıyorum.",
+    "exs": [
+      { "k": "q", "en": "Do you drink your coffee with milk or black?", "tr": "Kahveni sütlü mü yoksa sade mi içersin?" },
+      { "k": "sense", "l": "araç / alet ile", "en": "Cut the bread carefully with a sharp knife.", "tr": "Ekmeği keskin bir bıçakla dikkatlice kes." },
+      { "k": "sense", "l": "özellik / sahip olan", "en": "Who is the girl with the red umbrella?", "tr": "Kırmızı şemsiyeli kız kim?" },
+      { "k": "sense", "l": "birlikte / aynı fikirde", "en": "I agree with you — that is a good plan.", "tr": "Sana katılıyorum — bu iyi bir plan." },
+      { "k": "warn", "en": "Write your name with a black pen.", "tr": "Adını siyah bir kalemle yaz.", "n": "Bir alet/nesne ile yapılan işlerde 'with' kullanılır ('with a pen', 'with a knife'); ulaşım araçlarında ise 'by' ('by train')." }
+    ]
+  },
+  "A1-0695": {
+    "ex": "What is the name of this street?",
+    "ext": "Bu sokağın adı ne?",
+    "exs": [
+      { "k": "q", "en": "Would you like a glass of cold water?", "tr": "Bir bardak soğuk su ister misiniz?" },
+      { "k": "sense", "l": "miktar ve kap (a cup of / a piece of)", "en": "She ate a piece of cake and drank a cup of tea.", "tr": "Bir dilim kek yedi ve bir fincan çay içti." },
+      { "k": "sense", "l": "malzeme (made of)", "en": "This table is made of strong wood.", "tr": "Bu masa sağlam ahşaptan yapılmış." },
+      { "k": "sense", "l": "bir grubun parçası (one of / all of)", "en": "One of my friends lives in London.", "tr": "Arkadaşlarımdan biri Londra'da yaşıyor." },
+      { "k": "warn", "en": "My sister's bag is blue, and the color of the door is white.", "tr": "Kız kardeşimin çantası mavi, kapının rengi ise beyaz.", "n": "Canlılar için genelde kesme 's' ('Ali's book'), cansız nesneler için 'of' ('the door of the room') tercih edilir." }
+    ]
+  },
+  "A1-0397": {
+    "ex": "I am from Turkey, and my friend is from Italy.",
+    "ext": "Ben Türkiyeliyim, arkadaşım ise İtalya'dan.",
+    "exs": [
+      { "k": "q", "en": "How far is the station from your house?", "tr": "İstasyon evinden ne kadar uzakta?" },
+      { "k": "sense", "l": "başlangıç saati (from ... to)", "en": "I work from nine to five every weekday.", "tr": "Hafta içi her gün dokuzdan beşe kadar çalışırım." },
+      { "k": "sense", "l": "gelen / gönderen", "en": "I got a nice birthday card from my aunt.", "tr": "Halamdan güzel bir doğum günü kartı aldım." },
+      { "k": "ex", "l": "bir yerden geliş", "en": "The plane from Berlin lands at six.", "tr": "Berlin'den gelen uçak saat altıda iniyor." }
+    ]
+  },
+  "A1-0004": {
+    "ex": "This book is about a young doctor in London.",
+    "ext": "Bu kitap Londra'daki genç bir doktor hakkında.",
+    "exs": [
+      { "k": "q", "en": "What are you talking about?", "tr": "Ne hakkında konuşuyorsun?" },
+      { "k": "sense", "l": "öneri (How about / What about)", "en": "How about a cup of coffee after class?", "tr": "Dersten sonra bir fincan kahveye ne dersin?" },
+      { "k": "ex", "l": "düşünme / endişe", "en": "Don't worry about the exam — you studied hard.", "tr": "Sınav konusunda endişelenme — çok çalıştın." },
+      { "k": "warn", "en": "Tell me about your family.", "tr": "Bana ailenden bahset.", "n": "'talk about', 'think about', 'worry about', 'hear about' kalıplarında 'about' edatı birlikte ezberlenir." }
+    ]
+  },
+  "A1-0520": {
+    "ex": "Please come into the kitchen and sit down.",
+    "ext": "Lütfen mutfağın içine gel ve otur.",
+    "exs": [
+      { "k": "q", "en": "Did you put your passport into your bag?", "tr": "Pasaportunu çantanın içine koydun mu?" },
+      { "k": "sense", "l": "dönüşüm (turn into)", "en": "In winter, rain can turn into snow.", "tr": "Kışın yağmur kara dönüşebilir." },
+      { "k": "warn", "en": "She is in the room, and now he is walking into the room.", "tr": "O (kadın) odada, şimdi o (erkek) odanın içine yürüyor.", "n": "'in' = içinde bulunma (durum); 'into' = dışarıdan içeriye hareket (yön) bildirir." }
+    ]
+  },
+  "A1-0063": {
+    "ex": "When are you coming back home?",
+    "ext": "Eve ne zaman geri dönüyorsun?",
+    "exs": [
+      { "k": "q", "en": "Can you give me my pen back?", "tr": "Kalemimi bana geri verebilir misin?" },
+      { "k": "sense", "l": "geri aramak (call back)", "en": "I'm busy now — I will call you back in ten minutes.", "tr": "Şu an meşgulüm — seni on dakika içinde geri arayacağım." },
+      { "k": "sense", "l": "geri dönmek / yerine koymak", "en": "Please put the book back on the shelf.", "tr": "Lütfen kitabı rafa geri koy." },
+      { "k": "warn", "en": "Let's go back to the hotel.", "tr": "Otele geri dönelim.", "n": "'return back' denmez! 'return' zaten geri dönmek demektir; ya 'go back' ya da tek başına 'return' kullanılır." }
+    ]
+  },
+  "A1-0064": {
+    "ex": "My back hurts after sitting at the desk all day.",
+    "ext": "Bütün gün masada oturduktan sonra sırtım ağrıyor.",
+    "exs": [
+      { "k": "q", "en": "Do you like sitting at the back of the bus?", "tr": "Otobüsün arka tarafında oturmayı sever misin?" },
+      { "k": "sense", "l": "arka yüz / arka kısım", "en": "Write your phone number on the back of the card.", "tr": "Telefon numaranı kartın arka yüzüne yaz." },
+      { "k": "ex", "l": "ev", "en": "There is a small garden at the back of the house.", "tr": "Evin arkasında küçük bir bahçe var." }
+    ]
+  },
+  "A1-0578": {
+    "ex": "She looks just like her mother.",
+    "ext": "Tıpkı annesine benziyor.",
+    "exs": [
+      { "k": "q", "en": "What is the weather like in Izmir today?", "tr": "Bugün İzmir'de hava nasıl?" },
+      { "k": "q", "en": "What is your new teacher like?", "tr": "Yeni öğretmenin nasıl biri?" },
+      { "k": "sense", "l": "örneğin / gibi", "en": "I love summer fruits like melon and grapes.", "tr": "Kavun ve üzüm gibi yaz meyvelerini çok severim." },
+      { "k": "warn", "en": "What does he look like? — He is tall with dark hair.", "tr": "Dış görünüşü nasıl? — Uzun boylu ve koyu saçlı.", "n": "Buradaki 'like' sevmek fiili değil, 'gibi' edatıdır! 'What is ... like?' = 'Nasıl?' diye sorar." }
+    ]
+  },
+  "A1-0579": {
+    "ex": "I like drinking hot tea in the morning.",
+    "ext": "Sabahları sıcak çay içmeyi severim.",
+    "exs": [
+      { "k": "q", "en": "What kind of music do you like?", "tr": "Ne tür müzik seversin?" },
+      { "k": "ex", "l": "olumsuz", "en": "My brother doesn't like cold rainy days.", "tr": "Erkek kardeşim soğuk yağmurlu günleri sevmez." },
+      { "k": "sense", "l": "kibar istek (would like)", "en": "I would like a cheese sandwich, please.", "tr": "Peynirli bir sandviç istiyorum lütfen." },
+      { "k": "warn", "en": "I like swimming, and I would like to swim today.", "tr": "Yüzmeyi severim (genel) ve bugün yüzmek istiyorum (anlık istek).", "n": "'like' genel zevk ('I like tea'), 'would like' ise o anki kibar istektir ('I would like some tea')." }
+    ]
+  },
+  "A1-0825": {
+    "ex": "Your answer is right — well done!",
+    "ext": "Cevabın doğru — aferin!",
+    "exs": [
+      { "k": "q", "en": "Is this the right bus for the city center?", "tr": "Şehir merkezi için doğru otobüs bu mu?" },
+      { "k": "sense", "l": "sağ taraf", "en": "Write with your right hand, or do you use your left?", "tr": "Sağ elinle mi yazarsın, yoksa sol elini mi kullanırsın?" },
+      { "k": "sense", "l": "haklı olmak (be right)", "en": "You were right about the traffic — it is very slow.", "tr": "Trafik konusunda haklıydın — çok yavaş." },
+      { "k": "sense", "l": "uygun / tam doğru", "en": "This isn't the right time to talk.", "tr": "Konuşmak için doğru zaman değil." },
+      { "k": "warn", "en": "That's right! / You're right!", "tr": "Doğru! / Haklısın!", "n": "Doğru/haklı demek için 'right', yanlış/haksız demek için 'wrong' kullanılır." }
+    ]
+  },
+  "A1-0826": {
+    "ex": "Turn right at the corner and walk straight.",
+    "ext": "Köşeden sağa dön ve dosdoğru yürü.",
+    "exs": [
+      { "k": "q", "en": "Are you busy right now?", "tr": "Şu an tam şu dakikada meşgul müsün?" },
+      { "k": "sense", "l": "tam / hemen (right here / right now)", "en": "Wait right here — I will be back in one minute.", "tr": "Tam burada bekle — bir dakikaya döneceğim." },
+      { "k": "sense", "l": "doğru şekilde", "en": "Did I spell your last name right?", "tr": "Soyadını doğru yazdım mı?" },
+      { "k": "ex", "l": "hemen ardından", "en": "We went home right after the concert.", "tr": "Konserden hemen sonra eve gittik." }
+    ]
+  },
+  "A1-1115": {
+    "ex": "I didn't feel well yesterday, so I stayed in bed.",
+    "ext": "Dün kendimi iyi hissetmedim, bu yüzden yatakta kaldım.",
+    "exs": [
+      { "k": "q", "en": "How are you? — I'm very well, thank you.", "tr": "Nasılsın? — Çok iyiyim, teşekkür ederim." },
+      { "k": "sense", "l": "iyileşmek (get well)", "en": "Get well soon! I hope you feel better tomorrow.", "tr": "Geçmiş olsun! Umarım yarın daha iyi hissedersin." },
+      { "k": "ex", "l": "sağlık durumu", "en": "My grandfather is eighty, but he is still very well.", "tr": "Dedem seksen yaşında ama sağlığı hâlâ çok iyi." }
+    ]
+  },
+  "A1-1116": {
+    "ex": "She speaks English and French very well.",
+    "ext": "İngilizce ve Fransızcayı çok iyi konuşuyor.",
+    "exs": [
+      { "k": "q", "en": "Did you sleep well last night?", "tr": "Dün gece iyi uyudun mu?" },
+      { "k": "sense", "l": "aferin (Well done!)", "en": "You passed the exam — well done!", "tr": "Sınavı geçtin — aferin!" },
+      { "k": "sense", "l": "şey / peki (konuşma başlangıcı)", "en": "Well, let's start with the first question.", "tr": "Peki, ilk soruyla başlayalım." },
+      { "k": "warn", "en": "He is a good driver, and he drives very well.", "tr": "O iyi bir sürücüdür ve çok iyi araba kullanır.", "n": "'good' sıfattır (isim niteler: 'good driver'); 'well' zarftır (fiil niteler: 'drives well', 'drives good' yanlıştır!)." }
+    ]
+  },
+  "A1-0741": {
+    "ex": "It is ten past two — the train leaves soon.",
+    "ext": "Saat ikiyi on geçiyor — tren birazdan kalkıyor.",
+    "exs": [
+      { "k": "q", "en": "Is it half past six already?", "tr": "Saat şimdiden altı buçuk mu oldu?" },
+      { "k": "sense", "l": "önünden / yanından geçerek", "en": "Walk past the bank and turn left.", "tr": "Bankanın önünden geç ve sola dön." },
+      { "k": "warn", "en": "It is a quarter past three, and the class starts at a quarter to four.", "tr": "Saat üçü çeyrek geçiyor (3:15) ve ders dörde çeyrek kala (3:45) başlıyor.", "n": "Saatlerde 'geçe' için 'past', 'kala' için 'to' kullanılır." }
+    ]
+  }
+}

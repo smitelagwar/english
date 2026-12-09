@@ -1,0 +1,206 @@
+{
+  "B1-0079": {
+    "ex": "The view of the snow-capped mountains from the cable car was truly amazing!",
+    "ext": "Teleferikten karla kaplı dağların manzarası gerçekten muhteşemdi!",
+    "exs": [
+      { "k": "q", "en": "What is the most amazing historical site you have visited in Turkey?", "tr": "Türkiye'de ziyaret ettiğin en büyüleyici tarihî yer neresi?" },
+      { "k": "sense", "l": "hayret verici / inanılmaz (It's amazing how...)", "en": "It is amazing how quickly your listening improves when you hear English every morning.", "tr": "Her sabah İngilizce duyduğunda dinleme becerinin ne kadar çabuk gelişmesi inanılmaz." },
+      { "k": "warn", "l": "amazing (harika - ETKİ) vs amazed (hayran kalmış - KİŞİ) & 'very amazing' YOK!", "en": "We were amazed by the amazing acoustics inside the two-thousand-year-old theater.", "tr": "İki bin yıllık tiyatronun içindeki harika akustiğe hayran kaldık.", "n": "İKİ KURAL: 1) Hayranlık uyandıran şey = 'amazing', hayran kalan kişi = 'amazed'. 2) 'amazing' zaten aşırı sıfattır; 'very amazing' yerine 'truly / absolutely amazing' kullan!" }
+    ]
+  },
+  "B1-0083": {
+    "ex": "Our professor opened the long morning lecture with an amusing story about his student days.",
+    "ext": "Profesörümüz uzun sabah dersini öğrencilik günlerine dair eğlenceli bir hikâyeyle açtı.",
+    "exs": [
+      { "k": "q", "en": "Did you find the comedy play as amusing as the reviews promised?", "tr": "Komedi oyununu eleştirilerin vaat ettiği kadar eğlenceli buldun mu?" },
+      { "k": "warn", "l": "amusing (eğlenceli/komik - ŞEY) vs amused (eğlenmiş - KİŞİ)", "en": "The children looked thoroughly amused by the clown's amusing hat tricks.", "tr": "Çocuklar palyaçonun komik şapka numaralarıyla epey eğlenmiş görünüyordu.", "n": "-ED / -ING FARKI: Güldüren/eğlendiren şeye 'amusing' ('an amusing remark'), gülüp eğlenen kişiye 'amused' ('I wasn't amused') denir." }
+    ]
+  },
+  "B1-0285": {
+    "ex": "She spent fifteen years building a respected career in biomedical engineering.",
+    "ext": "Biyomedikal mühendisliğinde saygın bir kariyer inşa etmek için on beş yıl harcadı.",
+    "exs": [
+      { "k": "q", "en": "What kind of career advice would you give to a first-year university student?", "tr": "Birinci sınıf üniversite öğrencisine nasıl bir kariyer tavsiyesi verirdin?" },
+      { "k": "sense", "l": "kariyer değişikliği / planı (career path / career change)", "en": "After a decade in banking, he made a bold career change into sustainable architecture.", "tr": "Bankacılıkta on yıl geçirdikten sonra sürdürülebilir mimarlığa cesur bir kariyer değişikliği yaptı." },
+      { "k": "warn", "l": "career (tüm meslek hayatı) vs job (belirli bir iş/görev) vs profession (uzmanlık mesleği)", "en": "Her first job was at a small clinic, which launched a thirty-year career in the medical profession.", "tr": "İlk işi küçük bir klinikteydi ve bu, tıp mesleğinde otuz yıllık bir kariyeri başlattı.", "n": "ÜÇ 'İŞ/MESLEK' FARKI: 'job' = şu an çalıştığın belirli iş; 'career' = yıllara yayılan tüm meslek yolculuğun; 'profession' = özel eğitim/lisans gerektiren meslek dalı (doktorluk, hukuk, mühendislik)." }
+    ]
+  },
+  "B1-0372": {
+    "ex": "By the time we reached the mountain cabin, our shoes were completely soaked.",
+    "ext": "Dağ kulübesine ulaştığımızda ayakkabılarımız tamamen sırılsıklam olmuştu.",
+    "exs": [
+      { "k": "q", "en": "Have you completely recovered from the cold you caught last week?", "tr": "Geçen hafta kaptığın soğuk algınlığından tamamen kurtuldun mu?" },
+      { "k": "sense", "l": "bambaşka / tamamen farklı (completely different)", "en": "Seeing the old town at sunrise gives it a completely different mood from noon.", "tr": "Eski şehri gün doğumunda görmek ona öğle saatinden bambaşka bir hava katıyor." },
+      { "k": "warn", "l": "completely + UÇ SIFATLAR (very yerine: completely exhausted/empty/wrong)", "en": "My first guess was completely wrong, but the second calculation worked perfectly.", "tr": "İlk tahminim tamamen yanlıştı ama ikinci hesaplama kusursuz çalıştı.", "n": "KULLANIM İPUCU: 'empty, wrong, exhausted, different, free' gibi sınır/uç sıfatlarla 'very' yerine 'completely' kullanılır ('completely empty', asla 'very empty' değil)." }
+    ]
+  },
+  "B1-0407": {
+    "ex": "Engineers constructed a seismic-resistant bridge across the wide river valley.",
+    "ext": "Mühendisler geniş nehir vadisi boyunca depreme dayanıklı bir köprü inşa etti.",
+    "exs": [
+      { "k": "q", "en": "How long did it take to construct the underground tunnel under the strait?", "tr": "Boğazın altındaki yer altı tünelini inşa etmek ne kadar sürdü?" },
+      { "k": "sense", "l": "cümle / argüman / model kurmak", "en": "Learning basic connectors helps you construct clear, logical B1 sentences.", "tr": "Temel bağlaçları öğrenmek net ve mantıklı B1 cümleleri kurmana yardımcı olur." },
+      { "k": "warn", "l": "construct (resmî/mühendislik: inşa etmek) vs build (günlük: yapmak/kurmak)", "en": "Local contractors constructed the new metro station, while volunteers built wooden benches for the park.", "tr": "Yerel müteahhitler yeni metro istasyonunu inşa ederken gönüllüler park için ahşap banklar yaptı.", "n": "TON FARKI: 'construct' büyük/teknik yapılar ('construct a dam/bridge') ve soyut sistemler ('construct an argument/sentence') için daha resmîdir; günlük dilde 'build' daha doğaldır." }
+    ]
+  },
+  "B1-0460": {
+    "ex": "Many schools have added coding and media literacy to the national curriculum.",
+    "ext": "Birçok okul ulusal müfredata kodlama ve medya okuryazarlığını ekledi.",
+    "exs": [
+      { "k": "q", "en": "Does your engineering curriculum include a mandatory summer factory internship?", "tr": "Mühendislik müfredatın zorunlu bir yaz fabrika stajını içeriyor mu?" },
+      { "k": "sense", "l": "özgeçmiş: curriculum vitae (CV)", "en": "Keep your curriculum vitae clear, concise, and tailored to the exact role.", "tr": "Özgeçmişini net, öz ve tam olarak başvurduğun pozisyona uygun tut." },
+      { "k": "warn", "l": "çoğul: curricula / curriculums & curriculum (tüm program) vs syllabus (tek ders)", "en": "The university updates its engineering curricula every five years to match new technology.", "tr": "Üniversite yeni teknolojiye uyum sağlamak için mühendislik müfredatlarını her beş yılda bir günceller.", "n": "FARK & ÇOĞUL: 'curriculum' bir okulun/bölümün TÜM ders programıdır (çoğulu: 'curricula' veya 'curriculums'). Tek bir dersin haftalık konu listesi ise 'syllabus'tır." }
+    ]
+  },
+  "B1-0485": {
+    "ex": "The international committee declared the ancient ruins a protected heritage site.",
+    "ext": "Uluslararası komite antik kalıntıları koruma altındaki miras alanı ilan etti.",
+    "exs": [
+      { "k": "q", "en": "Do you have any taxable electronics or food items to declare at airport customs?", "tr": "Havaalanı gümrüğünde beyan etmen gereken vergiye tabi elektronik veya gıda ürünü var mı?" },
+      { "k": "sense", "l": "gümrükte / vergide beyan etmek (Nothing to declare)", "en": "Walk through the green 'Nothing to Declare' lane if you only carry personal luggage.", "tr": "Yalnızca kişisel eşya taşıyorsan yeşil 'Beyan Edilecek Eşya Yok' koridorundan geç." },
+      { "k": "warn", "l": "declare (resmen ilan/beyan etmek) vs announce (halka duyurmak)", "en": "The referee declared the match over, and the stadium speaker announced the final score.", "tr": "Hakem maçın bittiğini ilan etti ve stadyum anonsçusu son skoru duyurdu.", "n": "FARK: 'declare' yasal, resmî veya güçlü bir bildirimdir ('declare independence / declare at customs / declare a winner'). Günlük veya kurumsal haber duyuruları için 'announce' kullanılır." }
+    ]
+  },
+  "B1-0728": {
+    "ex": "Park workers cleared two fallen pine trees from the walking path after the storm.",
+    "ext": "Park görevlileri fırtınadan sonra yürüyüş yolundaki iki devrilmiş çam ağacını temizledi.",
+    "exs": [
+      { "k": "q", "en": "Do you enjoy walking across crisp fallen leaves in late October?", "tr": "Ekim sonlarında çıtır çıtır dökülmüş yaprakların üzerinde yürümekten keyif alır mısın?" },
+      { "k": "sense", "l": "savaşta hayatını kaybetmiş (the fallen)", "en": "Every March, visitors place flowers at the memorial to honor fallen soldiers.", "tr": "Her martta ziyaretçiler şehit askerleri anmak için anıta çiçek bırakır." },
+      { "k": "warn", "l": "fall – fell – fallen (düşmek) vs feel – felt – felt (hissetmek)!", "en": "She felt relieved that none of the fallen branches had hit the parked bicycles.", "tr": "Düşen dalların hiçbirinin park hâlindeki bisikletlere çarpmamış olmasına rahatladı.", "n": "EN SIK DÜZENSİZ FİİL KARIŞIKLIĞI: 'fall' (düşmek) → fell → fallen ('fallen leaves'). 'feel' (hissetmek) → felt → felt! 'fell' ile 'felt' çok sık karıştırılır." }
+    ]
+  },
+  "B1-1884": {
+    "ex": "Take one vitamin tablet with a full glass of water right after breakfast.",
+    "ext": "Kahvaltıdan hemen sonra bir dolu bardak suyla bir vitamin tableti al.",
+    "exs": [
+      { "k": "q", "en": "Do you prefer taking lecture notes on a tablet or in a paper notebook?", "tr": "Ders notlarını tablette mi yoksa kâğıt defterde mi almayı tercih edersin?" },
+      { "k": "sense", "l": "tablet bilgisayar (digital tablet)", "en": "She sketched the apartment floor plan directly on her tablet with a stylus.", "tr": "Daire kat planını bir kalemle doğrudan tabletinin üzerine çizdi." },
+      { "k": "sense", "l": "tarih: taş / kil tablet (clay/stone tablet)", "en": "Archaeologists uncovered four-thousand-year-old clay tablets covered in trade records.", "tr": "Arkeologlar ticaret kayıtlarıyla kaplı dört bin yıllık kil tabletler ortaya çıkardı." },
+      { "k": "sense", "l": "ilaç hapı (İng. tablet vs ABD pill)", "en": "The pharmacist reminded him not to chew the slow-release headache tablets.", "tr": "Eczacı ona yavaş salınımlı baş ağrısı haplarını çiğnememesini hatırlattı." }
+    ]
+  },
+  "B1-1890": {
+    "ex": "Let's fill up the fuel tank before leaving the highway for the mountain road.",
+    "ext": "Otoyoldan dağ yoluna sapmadan önce yakıt deposunu dolduralım.",
+    "exs": [
+      { "k": "q", "en": "How often do you need to clean the filter in a tropical fish tank?", "tr": "Tropikal bir balık akvaryumundaki filtreyi ne sıklıkla temizlemen gerekiyor?" },
+      { "k": "sense", "l": "su / yakıt / oksijen deposu (water/fuel/oxygen tank)", "en": "Rooftop solar heaters store hot water in an insulated steel tank.", "tr": "Çatı güneş ısıtıcıları sıcak suyu yalıtımlı bir çelik depoda saklar." },
+      { "k": "sense", "l": "akvaryum (fish tank)", "en": "The aquarium's main glass tank holds over a million liters of seawater.", "tr": "Akvaryumun ana cam tankı bir milyon litreden fazla deniz suyu alıyor." },
+      { "k": "sense", "l": "askeri zırhlı tank", "en": "The military history museum displays an original World War II tank outdoors.", "tr": "Askerî tarih müzesi açık alanda İkinci Dünya Savaşı'ndan kalma orijinal bir tank sergiliyor." }
+    ]
+  },
+  "B1-1891": {
+    "ex": "Taste the lentil soup before serving to see if it needs a squeeze of lemon.",
+    "ext": "Biraz limon sıkılıp sıkılmaması gerektiğini görmek için servis etmeden önce mercimek çorbasının tadına bak.",
+    "exs": [
+      { "k": "q", "en": "Do you and your siblings share the same taste in movies and music?", "tr": "Sen ve kardeşlerin film ve müzik konusunda aynı zevki mi paylaşıyorsunuz?" },
+      { "k": "sense", "l": "isim: zevk / beğeni (good taste in)", "en": "Everyone praised her warm taste in interior lighting and wooden furniture.", "tr": "Herkes iç mekân aydınlatması ve ahşap mobilya konusundaki sıcak zevkini övdü." },
+      { "k": "sense", "l": "bağ fiil: tadı ... olmak (taste + SIFAT!)", "en": "Fresh figs picked at dawn taste unbelievably sweet.", "tr": "Şafakta toplanan taze incirlerin tadı inanılmaz derecede tatlı oluyor." },
+      { "k": "sense", "l": "ilk deneyim / tadımlık (a taste of)", "en": "That two-week summer course gave him his first real taste of life abroad.", "tr": "O iki haftalık yaz kursu ona yurt dışındaki yaşamın ilk gerçek tadını verdi." },
+      { "k": "warn", "l": "taste + SIFAT ('tastes good', asla 'tastes well' değil!) & durum fiili vs eylem", "en": "The soup tastes delicious right now, and the chef is tasting the sauce for salt.", "tr": "Çorbanın tadı şu an harika ve şef tuzunu kontrol etmek için sosun tadına bakıyor.", "n": "İKİ BÜYÜK KURAL: 1) 'tadı ... olmak' anlamında zarf değil SIFAT alır: 'It tastes good/sour' (asla 'tastes well' değil!). 2) 'tadı olmak' durum fiilidir ('tastes'), 'tadına bakmak' ise eylemdir ('is tasting')." }
+    ]
+  },
+  "B1-1908": {
+    "ex": "People tend to remember words far better when they learn them inside real sentences.",
+    "ext": "İnsanlar kelimeleri gerçek cümlelerin içinde öğrendiklerinde çok daha iyi hatırlama eğilimindedir.",
+    "exs": [
+      { "k": "q", "en": "Do winter flights from this airport tend to be delayed during foggy mornings?", "tr": "Sisli sabahlarda bu havaalanından kalkan kış uçuşları gecikme eğiliminde mi oluyor?" },
+      { "k": "sense", "l": "olumsuz yapı: tend not to + V1", "en": "I tend not to drink coffee after five so I can fall asleep easily at night.", "tr": "Gece kolay uyuyabilmek için saat beşten sonra kahve içmeme eğilimindeyim." },
+      { "k": "sense", "l": "ilgilenmek / bakmak (bahçe, hasta: tend to)", "en": "Every morning my uncle tends to his tomato vines before the sun gets too hot.", "tr": "Amcam her sabah güneş aşırı ısınmadan domates fideleriyle ilgilenir." },
+      { "k": "warn", "l": "tend TO + V1 (genel eğilim — asla 'tend + V-ing' değil!)", "en": "Coastal cities tend to have milder winters than inland mountain towns.", "tr": "Kıyı şehirleri iç kesimlerdeki dağ kasabalarına göre daha ılıman kışlar geçirme eğilimindedir.", "n": "GRAMER KURALI: 'tend' (= eğiliminde olmak, genelde öyle olmak) her zaman 'to + V1' alır ('tend to forget', asla 'tend forgetting' değil!). B1 konuşma ve yazmada genelleme yapmak için çok doğal bir araçtır." }
+    ]
+  },
+  "B1-1910": {
+    "ex": "Try relaxing your shoulders — they feel quite tense after hours at the keyboard.",
+    "ext": "Omuzlarını gevşetmeye çalış — klavye başında saatler geçirdikten sonra epey gergin hissediliyorlar.",
+    "exs": [
+      { "k": "q", "en": "Which English verb tense do Turkish learners usually find trickiest to master?", "tr": "Türk öğrenciler genellikle hangi İngilizce zaman kipini kavramakta en çok zorlanır?" },
+      { "k": "sense", "l": "isim: dil bilgisinde zaman kipi (past/present/perfect tense)", "en": "Use the present perfect tense to talk about life experiences without a specific date.", "tr": "Belirli bir tarih olmadan yaşam deneyimlerinden söz etmek için present perfect zaman kipini kullan." },
+      { "k": "sense", "l": "gergin / gerilimli ortam (tense atmosphere/moment)", "en": "The stadium fell silent during the tense penalty shootout in the final minute.", "tr": "Son dakikadaki gergin penaltı atışları sırasında stadyum sessizliğe büründü." },
+      { "k": "sense", "l": "kasları kasmak (fiil: tense up)", "en": "Don't tense up before speaking English; take one calm breath and start simply.", "tr": "İngilizce konuşmadan önce kasılma; sakin bir nefes al ve sade bir cümleyle başla." }
+    ]
+  },
+  "B1-1913": {
+    "ex": "In physics, the term 'velocity' includes both speed and direction of motion.",
+    "ext": "Fizikte 'hız vektörü' (velocity) terimi hem sürati hem de hareket yönünü içerir.",
+    "exs": [
+      { "k": "q", "en": "When does the spring academic term end at your university this year?", "tr": "Bu yıl üniversitende bahar akademik dönemi ne zaman bitiyor?" },
+      { "k": "sense", "l": "okul / görev dönemi (spring term / term of office)", "en": "We have two major projects due before the end of the autumn term.", "tr": "Güz döneminin sonundan önce teslim edilmesi gereken iki büyük projemiz var." },
+      { "k": "sense", "l": "çoğul: sözleşme şartları (terms and conditions)", "en": "Always read the cancellation terms carefully before paying for a non-refundable hotel.", "tr": "İadesiz bir otele ödeme yapmadan önce iptal şartlarını daima dikkatle oku." },
+      { "k": "sense", "l": "kalıp: açısından / bakımından (in terms of)", "en": "In terms of battery life, this compact phone outperforms much larger models.", "tr": "Pil ömrü bakımından bu kompakt telefon çok daha büyük modelleri geride bırakıyor." },
+      { "k": "sense", "l": "iyi geçinmek / anlaşmak (on good terms / long-term)", "en": "She stayed on good terms with all her former colleagues even after changing jobs.", "tr": "İş değiştirdikten sonra bile tüm eski iş arkadaşlarıyla arasını iyi tuttu." }
+    ]
+  },
+  "B1-1951": {
+    "ex": "I totally understand why you want a quiet evening at home after that long flight.",
+    "ext": "O uzun uçuştan sonra evde sakin bir akşam istemeni tamamen anlıyorum.",
+    "exs": [
+      { "k": "q", "en": "Are you totally sure that the museum stays open past six on Thursdays?", "tr": "Müzenin perşembeleri altıdan sonra açık kaldığından tamamen emin misin?" },
+      { "k": "sense", "l": "güçlü katılma / onay (I totally agree)", "en": "I totally agree that practicing ten minutes on the metro works better than cramming.", "tr": "Metroda on dakika pratik yapmanın son gece ezberinden daha iyi işe yaradığına tamamen katılıyorum." },
+      { "k": "warn", "l": "totally = completely (sınır sıfatları & fiillerle: totally agree/different)", "en": "Her second essay was totally different from the first draft and much easier to read.", "tr": "İkinci denemesi ilk taslaktan tamamen farklıydı ve okuması çok daha kolaydı.", "n": "KULLANIM: 'totally' özellikle 'totally agree, totally understand, totally different, totally forgot' kalıplarında çok doğal durur; günlük İngilizcede çok yaygındır." }
+    ]
+  },
+  "B1-1970": {
+    "ex": "Let's stop at the corner pastry shop for a warm baklava as an afternoon treat!",
+    "ext": "Öğleden sonra küçük bir ödül olarak köşedeki pastanede sıcak bir baklava için duralım!",
+    "exs": [
+      { "k": "q", "en": "Did you bring any healthy oat treats to reward your puppy during training?", "tr": "Eğitim sırasında köpek yavrunu ödüllendirmek için sağlıklı yulaflı ödül maması getirdin mi?" },
+      { "k": "sense", "l": "kalıp: benden olsun! (It's my treat!)", "en": "Put your wallet away — you passed your driving test, so dinner tonight is my treat!", "tr": "Cüzdanını kaldır — ehliyet sınavını geçtin, bu akşam yemek benden!" },
+      { "k": "warn", "l": "treat (isim: ikram/ödül) vs treat (fiil: davranmak / tedavi etmek)", "en": "That bakery cake was a wonderful treat, and the staff always treat visitors warmly.", "tr": "O fırın keki harika bir ikramdı ve çalışanlar ziyaretçilere her zaman sıcak davranır.", "n": "İKİ KULLANIM: İsim olarak 'treat' = özel keyif, ikram, ödül ('It's my treat' = Hesap benden). Fiil olarak 'treat' = 1) birine iyi/kötü davranmak ('treat fairly'), 2) tıbben tedavi etmek ('treat an infection')." }
+    ]
+  },
+  "B1-1987": {
+    "ex": "Turn the bottle cap gently to the left and twist until the seal breaks.",
+    "ext": "Şişe kapağını sola doğru nazikçe çevir ve mühür açılana kadar bük.",
+    "exs": [
+      { "k": "q", "en": "Did you expect that shocking plot twist in the final ten minutes of the film?", "tr": "Filmin son on dakikasındaki o şoke edici hikâye ters köşesini bekliyor muydun?" },
+      { "k": "sense", "l": "ayak bileğini burkmak (twist one's ankle)", "en": "He twisted his ankle on a loose trail stone and had to rest for a week.", "tr": "Patikadaki gevşek bir taşta ayak bileğini burktu ve bir hafta dinlenmek zorunda kaldı." },
+      { "k": "sense", "l": "isim: hikâyede beklenmedik dönemeç / ters köşe (plot twist)", "en": "A clever twist in the last chapter completely changed who the real detective was.", "tr": "Son bölümdeki zekice bir ters köşe gerçek dedektifin kim olduğunu tamamen değiştirdi." },
+      { "k": "sense", "l": "kıvrılmak (yol, nehir)", "en": "The narrow mountain road twists sharply through pine forests down to the bay.", "tr": "Dar dağ yolu çam ormanlarının arasından keskin virajlarla koya doğru kıvrılıyor." }
+    ]
+  },
+  "B1-2088": {
+    "ex": "Don't waste your evening scrolling aimlessly when you could sleep an extra hour.",
+    "ext": "Bir saat fazla uyuyabilecekken akşamını amaçsızca ekranda gezinerek boşa harcama.",
+    "exs": [
+      { "k": "q", "en": "How much drinkable water does a dripping bathroom faucet waste in a single month?", "tr": "Damlatan bir banyo musluğu tek bir ayda ne kadar içilebilir su israf eder?" },
+      { "k": "sense", "l": "isim: israf / zaman kaybı (a waste of time/money)", "en": "Buying a thicker dictionary is a waste of money if you never open it.", "tr": "Hiç açmayacaksan daha kalın bir sözlük almak para israfıdır." },
+      { "k": "sense", "l": "isim: atık / çöp (food/plastic/electronic waste — sayılamaz)", "en": "Our campus café reduced food waste by forty percent with smaller lunch trays.", "tr": "Kampüs kafemiz daha küçük öğle yemeği tepsileriyle gıda atığını yüzde kırk azalttı." },
+      { "k": "sense", "l": "sıfat: atık / kullanılmayan (waste paper / waste water)", "en": "The factory filters and reuses its waste water to irrigate surrounding trees.", "tr": "Fabrika çevredeki ağaçları sulamak için atık suyunu filtreleyip yeniden kullanıyor." },
+      { "k": "warn", "l": "waste time/money + V-ing (asla 'to V1' değil!) & waste vs waist (bel)", "en": "We wasted twenty minutes looking for parking because we forgot the side entrance.", "tr": "Yan girişi unuttuğumuz için park yeri arayarak yirmi dakika boşa harcadık.", "n": "GRAMER & EŞSESLİ: 'waste time/money' ardından fiil mutlaka -ing alır ('waste time waiting', asla 'waste time to wait' değil!). Aynı okunan 'waist' = bel (vücut bölgesi)." }
+    ]
+  },
+  "B1-2117": {
+    "ex": "Two pedestrians witnessed the bicycle collision and immediately called an ambulance.",
+    "ext": "İki yaya bisiklet çarpışmasına tanık oldu ve hemen ambulans çağırdı.",
+    "exs": [
+      { "k": "q", "en": "Have you ever witnessed a total solar eclipse with your own eyes?", "tr": "Kendi gözlerinle hiç tam güneş tutulmasına tanık oldun mu?" },
+      { "k": "sense", "l": "tarihî / büyük değişime sahne olmak", "en": "The past twenty years have witnessed extraordinary progress in renewable energy.", "tr": "Son yirmi yıl yenilenebilir enerjide olağanüstü bir ilerlemeye tanık oldu." },
+      { "k": "sense", "l": "isim: görgü tanığı (eyewitness / bear witness to)", "en": "Every witness gave a clear, consistent statement to the traffic police.", "tr": "Her tanık trafik polisine net ve tutarlı bir ifade verdi." },
+      { "k": "warn", "l": "FİİL 'witness' EDATSIZDIR (asla 'witness TO an accident' değil!)", "en": "Several café guests witnessed the sudden hailstorm shatter the glass canopy.", "tr": "Birkaç kafe misafiri ani dolu fırtınasının cam tenteyi parçalamasına tanık oldu.", "n": "TÜRKÇE TUZAĞI: Türkçede '-e tanık olmak' dediğimiz için fiil olarak 'witness to an event' YANLIŞTIR! Doğrudan nesne alır: 'witness an accident'. (Yalnızca isim olan 'a witness TO the crash' 'to' alır!)" }
+    ]
+  },
+  "B1-2124": {
+    "ex": "That old signed first-edition novel is worth far more than we ever guessed.",
+    "ext": "O eski imzalı ilk baskı roman tahmin ettiğimizden çok daha fazla değerde.",
+    "exs": [
+      { "k": "q", "en": "Is the steep forty-minute climb to the hilltop fortress really worth the effort?", "tr": "Tepedeki kaleye kırk dakikalık dik tırmanış gerçekten çabaya değer mi?" },
+      { "k": "sense", "l": "yapmaya değer: be worth + V-ing", "en": "The archaeology museum in Antalya is definitely worth visiting for a whole afternoon.", "tr": "Antalya'daki arkeoloji müzesi tüm bir öğleden sonra gezilmeye kesinlikle değer." },
+      { "k": "sense", "l": "belirli miktar değerinde (ten minutes' worth of)", "en": "A sudden power cut erased two hours' worth of unsaved drawing work.", "tr": "Ani bir elektrik kesintisi kaydedilmemiş iki saatlik çizim çalışmasını sildi." },
+      { "k": "sense", "l": "denemeye değer (worth a try / worth it)", "en": "Switching your phone language to English feels strange at first, but it is totally worth it.", "tr": "Telefon dilini İngilizceye çevirmek başta garip gelir ama kesinlikle buna değer." },
+      { "k": "warn", "l": "be worth + V-ing (asla 'worth to visit' veya 'worth of' değil!)", "en": "This clear grammar handbook is well worth reading before your B1 exam.", "tr": "Bu anlaşılır dil bilgisi el kitabı B1 sınavından önce okunmaya kesinlikle değer.", "n": "EN SIK B1 GRAMER HATASI: 'worth' ardından fiil geldiğinde ASLA 'to + V1' almaz; her zaman V-ing alır ('worth seeing / worth trying', asla 'worth to see' değil!). Ayrıca 'It is worth it' (= Buna değer) çok yaygındır." }
+    ]
+  },
+  "B1-2128": {
+    "ex": "She wrapped the handmade ceramic mug in bubble wrap before mailing it to Germany.",
+    "ext": "El yapımı seramik kupayı Almanya'ya postalamadan önce baloncuklu naylona sardı.",
+    "exs": [
+      { "k": "q", "en": "Would you like us to gift-wrap this scarf for your mother's birthday?", "tr": "Annenin doğum günü için bu atkıyı hediye paketi yapmamızı ister misin?" },
+      { "k": "sense", "l": "isim: dürüm / şal (chicken wrap / shoulder wrap)", "en": "I grabbed a grilled halloumi wrap from the campus kiosk between lectures.", "tr": "Dersler arasında kampüs büfesinden ızgara hellimli dürüm aldım." },
+      { "k": "sense", "l": "toplantıyı / işi toparlayıp bitirmek (wrap up)", "en": "Let's wrap up today's meeting by confirming everyone's tasks for Friday.", "tr": "Cuma günü için herkesin görevlerini onaylayarak bugünkü toplantıyı toparlayıp bitirelim." },
+      { "k": "sense", "l": "sıkı giyinmek (wrap up warm — UK)", "en": "Wrap up warm before walking to the pier — the north wind is freezing tonight.", "tr": "İskeleye yürümeden önce sıkı giyin — bu gece kuzey rüzgârı dondurucu." },
+      { "k": "warn", "l": "okunmayan 'w' (/ræp/) & çift 'p': wrapped, wrapping", "en": "He wrapped a warm wool scarf around his neck and stepped out into the snow.", "tr": "Boynuna sıcak bir yün atkı sardı ve karın içine adım attı.", "n": "TELAFFUZ & YAZIM: Baştaki 'w' okunmaz ('rap' ile aynı: /ræp/). Geçmiş ve -ing hâlinde 'p' çiftlenir: wrapped, wrapping." }
+    ]
+  }
+}

@@ -1,0 +1,1161 @@
+{
+  "PV-151": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir sorunu, şikâyeti veya olayı araştırıp incelemek",
+        "en": "Customer support promised to look into the duplicate charge within twenty-four hours.",
+        "tr": "Müşteri destek hattı mükerrer çekimi yirmi dört saat içinde araştıracağına söz verdi."
+      },
+      {
+        "k": "sense",
+        "l": "Bir seçeneği veya fırsatı ciddi olarak değerlendirmek",
+        "en": "We're looking into renting a hybrid car instead of taking three separate regional trains.",
+        "tr": "Üç ayrı bölgesel trene binmek yerine hibrit araç kiralamayı araştırıyoruz."
+      },
+      {
+        "k": "dial",
+        "l": "Teknik destekte",
+        "en": "A: Users in Germany say the checkout button freezes on Safari. / B: Thanks for flagging it — I'll look into it right after lunch.",
+        "tr": "A: Almanya'daki kullanıcılar ödeme düğmesinin Safari'de donduğunu söylüyor. / B: Bildirdiğin için sağ ol — öğle yemeğinden hemen sonra inceleyeceğim."
+      },
+      {
+        "k": "q",
+        "en": "Have you had a chance to look into cheaper cloud hosting options yet?",
+        "tr": "Daha uygun fiyatlı bulut barındırma seçeneklerini araştırma fırsatın oldu mu?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz yapı — ardından fiil gelirse '-ing' alır",
+        "bad": "We are looking into to buy an electric bike.",
+        "good": "We are looking into buying an electric bike.",
+        "en": "Police are still looking into how the fire started in the empty warehouse.",
+        "tr": "Polis boş depoda yangının nasıl başladığını hâlâ soruşturuyor.",
+        "n": "Resmi 'investigate' fiilinin en doğal günlük karşılığıdır; 'into' edat olduğundan fiil '-ing' alır."
+      }
+    ]
+  },
+  "PV-152": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Birine, çocuğa, hayvana veya bitkiye bakmak / göz kulak olmak",
+        "en": "My neighbor kindly looked after our balcony plants while we visited Cappadocia.",
+        "tr": "Biz Kapadokya'yı gezerken komşumuz sağ olsun balkon bitkilerimize göz kulak oldu."
+      },
+      {
+        "k": "sense",
+        "l": "Kendi sağlığına veya eşyalarına özen göstermek",
+        "en": "If you look after a cast-iron skillet properly, it will outlast you.",
+        "tr": "Bir döküm tavaya düzgün bakarsan senden bile uzun yaşar."
+      },
+      {
+        "k": "dial",
+        "l": "Hafta sonu seyahatinde",
+        "en": "A: Who's going to look after your cat while you're in Rome? / B: My sister is staying at my apartment for the whole week.",
+        "tr": "A: Sen Roma'dayken kedine kim bakacak? / B: Kız kardeşim bütün hafta benim dairemde kalacak."
+      },
+      {
+        "k": "q",
+        "en": "Could you look after my backpack for two minutes while I grab coffee?",
+        "tr": "Ben kahve alırken iki dakikalığına sırt çantama göz kulak olabilir misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz yapı — 'take care of' ile eş anlamlıdır",
+        "bad": "Don't worry, I'll look him after well.",
+        "good": "Don't worry, I'll look after him well.",
+        "en": "Please look after yourself this winter and don't skip sleep.",
+        "tr": "Bu kış kendine iyi bak ve uykunu ihmal etme.",
+        "n": "Zamir asla araya girmez; 'look after yourself' ayrılırken söylenen çok sıcak bir vedalaşmadır."
+      }
+    ]
+  },
+  "PV-153": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Ani tehlikeye karşı uyarmak ('Dikkat et!')",
+        "en": "Look out — there's a cyclist coming up fast right behind you!",
+        "tr": "Dikkat et — hemen arkandan hızla bir bisikletli geliyor!"
+      },
+      {
+        "k": "sense",
+        "l": "Birinin çıkarını gözetmek / arkasını kollamak ('look out for someone')",
+        "en": "Good teammates always look out for each other during crunch weeks.",
+        "tr": "İyi takım arkadaşları yoğun haftalarda birbirini her zaman kollar."
+      },
+      {
+        "k": "sense",
+        "l": "Bir fırsatı veya detayı gözü açık kollamak ('look out for something')",
+        "en": "Look out for the tiny blue sign on your right, otherwise you'll walk straight past the café.",
+        "tr": "Sağındaki minik mavi tabelaya dikkat et, yoksa kafenin önünden dümdüz geçip gidersin."
+      },
+      {
+        "k": "dial",
+        "l": "Yürüyüş yolunda",
+        "en": "A: Look out for that loose cobblestone! / B: Whoa, good catch — I would've twisted my ankle.",
+        "tr": "A: O gevşek kaldırım taşına dikkat et! / B: Vay, iyi yakaladın — yoksa bileğimi burkacaktım."
+      },
+      {
+        "k": "q",
+        "en": "What warning signs should first-time renters look out for when touring an apartment?",
+        "tr": "İlk kez ev kiralayanlar daire gezerken hangi uyarı işaretlerine dikkat etmeli?"
+      },
+      {
+        "k": "warn",
+        "l": "Tek başına 'Look out!' acil tehlike uyarısıdır; nesne alacaksa 'for' eklenir",
+        "bad": "Look out the wet paint on the bench!",
+        "good": "Look out for the wet paint on the bench!",
+        "en": "She's been looking out for a used touring bicycle all spring.",
+        "tr": "Bütün bahar ikinci el bir tur bisikleti kollayıp duruyor.",
+        "n": "'Look out for someone' (birini kollamak) sıcak bir dayanışma, 'Look out for + tehlike' ise uyarı bildirir."
+      }
+    ]
+  },
+  "PV-154": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir belgeye, taslağa veya eşyaya hızlıca göz gezdirip kontrol etmek",
+        "en": "The mechanic looked over the used car and told us the brakes needed replacing.",
+        "tr": "Tamirci ikinci el arabaya göz gezdirdi ve frenlerin değişmesi gerektiğini söyledi."
+      },
+      {
+        "k": "ex",
+        "en": "I'll look over your cover letter tonight and send back a few phrasing tweaks.",
+        "tr": "Bu akşam ön yazına göz gezdirip birkaç ifade düzeltmesi göndereceğim."
+      },
+      {
+        "k": "dial",
+        "l": "Gönderimden önce",
+        "en": "A: Do you have five minutes to look over these invoice numbers? / B: Sure, drop the PDF in chat and I'll scan it now.",
+        "tr": "A: Bu fatura rakamlarına göz atmak için beş dakikan var mı? / B: Olur, PDF'i sohbete bırak, hemen tarayayım."
+      },
+      {
+        "k": "q",
+        "en": "Did anyone look over the final brochure before it went to the printer?",
+        "tr": "Matbaaya gitmeden önce son broşüre göz gezdiren oldu mu?"
+      },
+      {
+        "k": "warn",
+        "l": "'look over' (göz gezdirmek) ile 'overlook' (gözden kaçırmak) tam zıt anlamlara sahiptir!",
+        "bad": "I overlooked your resume carefully and loved it.",
+        "good": "I looked over your resume carefully and loved it.",
+        "en": "Send the slides my way and I'll look them over on the morning train.",
+        "tr": "Slaytları bana gönder, sabah treninde gözden geçireyim.",
+        "n": "Bu ikiz tuzak çok kritiktir: 'look over' kontrol etmek, 'overlook' ise fark etmeyip atlamak demektir."
+      }
+    ]
+  },
+  "PV-155": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Geçmiş bir dönemi veya anıyı geriye dönüp değerlendirmek",
+        "en": "Looking back on my first apartment, I'm amazed we survived without a washing machine.",
+        "tr": "İlk daireme dönüp baktığımda çamaşır makinesiz nasıl hayatta kaldığımıza şaşırıyorum."
+      },
+      {
+        "k": "ex",
+        "en": "She looks back on her year in Lisbon as the turning point of her career.",
+        "tr": "Lizbon'daki o yılına kariyerinin dönüm noktası olarak dönüp bakıyor."
+      },
+      {
+        "k": "dial",
+        "l": "Mezuniyet buluşmasında",
+        "en": "A: Do you look back on college with nostalgia or relief? / B: A mix of both — I miss the friends, not the all-nighters.",
+        "tr": "A: Üniversite yıllarına özlemle mi yoksa rahatlamayla mı dönüp bakıyorsun? / B: İkisinin karışımı — arkadaşları özlüyorum, sabahladığımız geceleri değil."
+      },
+      {
+        "k": "q",
+        "en": "What awkward moment can you finally look back on and laugh about today?",
+        "tr": "Bugün nihayet dönüp gülerek hatırlayabildiğin hangi tuhaf anın var?"
+      },
+      {
+        "k": "warn",
+        "l": "Hatırlanan dönem eklenince 'on' (veya 'at') kullanılır; nesnesiz 'look back' de olur",
+        "bad": "When I look back my twenties, everything moved fast.",
+        "good": "When I look back on my twenties, everything moved fast.",
+        "en": "Once she quit the toxic job, she never looked back on that decision with regret.",
+        "tr": "O yıpratıcı işten ayrıldıktan sonra o karara bir daha asla pişmanlıkla dönüp bakmadı.",
+        "n": "'never look back' (arkasına bakmadan hızla ilerlemek) deyimi başarı hikâyelerinde çok sık kullanılır."
+      }
+    ]
+  },
+  "PV-156": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Kayıp bir eşyayı, işi, evi veya çözümü aramak",
+        "en": "They've been looking for a quiet two-bedroom flat near the ferry terminal.",
+        "tr": "Vapur iskelesine yakın sessiz iki odalı bir daire arıyorlar."
+      },
+      {
+        "k": "sense",
+        "l": "Bir şeyin içinde belirli bir nitelik veya işaret aramak",
+        "en": "What qualities do you look for first when hiring a junior designer?",
+        "tr": "Genç bir tasarımcı işe alırken ilk olarak hangi nitelikleri ararsın?"
+      },
+      {
+        "k": "dial",
+        "l": "Kitapçıda görevliyle",
+        "en": "A: Hi, are you looking for anything in particular today? / B: Yes, I'm looking for a travel memoir about Japan.",
+        "tr": "A: Merhaba, bugün özellikle aradığınız bir şey var mı? / B: Evet, Japonya hakkında bir seyahat anı kitabı arıyorum."
+      },
+      {
+        "k": "q",
+        "en": "Wait, aren't you looking for the sunglasses that are sitting on top of your head?",
+        "tr": "Dur, başında duran güneş gözlüğünü aramıyor musun şu an?"
+      },
+      {
+        "k": "warn",
+        "l": "'search' yerine gündelik konuşmada daima 'look for' tercih edilir ve ayrılmazdır",
+        "bad": "I'm looking my keys for everywhere.",
+        "good": "I'm looking for my keys everywhere.",
+        "en": "If you're looking for trouble, picking a fight with the referee is the fastest way.",
+        "tr": "Belanı arıyorsan hakemle tartışmaya girmek en hızlı yol.",
+        "n": "Kayıp eşya, iş veya ev aramak 'look for'; sözlükte/Google'da bilgi aramak 'look up'tır."
+      }
+    ]
+  },
+  "PV-157": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir mağazada, müzede veya yeni bir yerde etrafa bakınıp gezmek",
+        "en": "We arrived an hour early, so we walked into the old bazaar just to look around.",
+        "tr": "Bir saat erken vardığımız için sırf etrafa bakınmak adına eski çarşıya girdik."
+      },
+      {
+        "k": "sense",
+        "l": "Satın almadan önce seçenekleri araştırmak ('look around for')",
+        "en": "Before signing the lease, let's look around the neighborhood at night too.",
+        "tr": "Kira sözleşmesini imzalamadan önce gece de mahalleyi bir gezip görelim."
+      },
+      {
+        "k": "dial",
+        "l": "Mağazada satış danışmanıyla",
+        "en": "A: Welcome in! Can I help you find a size? / B: Thanks so much, I'm just looking around for a minute.",
+        "tr": "A: Hoş geldiniz! Beden bulmanıza yardımcı olabilir miyim? / B: Çok teşekkürler, sadece bir dakika bakınacağım."
+      },
+      {
+        "k": "q",
+        "en": "Would you like a few minutes to look around the studio before we start?",
+        "tr": "Başlamadan önce stüdyoya şöyle bir göz gezdirmek için birkaç dakika ister misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Mağazada 'I'm just looking around' en kibar ve doğal yanıttır",
+        "bad": "I'm just looking around for the shop.",
+        "good": "I'm just looking around the shop.",
+        "en": "She looked around the quiet train car, wondering where everyone had gotten off.",
+        "tr": "Herkesin nerede indiğini merak ederek sessiz tren vagonuna göz gezdirdi.",
+        "n": "Yer adı doğrudan 'around'dan sonra gelir ('look around the museum'); aranan şey varsa 'for' eklenir ('look around for a better deal')."
+      }
+    ]
+  },
+  "PV-158": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Utanarak, rahatsız olarak veya dikkati dağılarak gözünü kaçırmak",
+        "en": "Whenever anyone asked about the missing money, he immediately looked away.",
+        "tr": "Kayıp paradan kim söz etse hemen gözlerini kaçırıyordu."
+      },
+      {
+        "k": "sense",
+        "l": "Kısa bir an için gözünü ayırmak ('look away for a second')",
+        "en": "I only looked away for two seconds and the toddler had already drawn on the wall.",
+        "tr": "Sadece iki saniyeliğine başımı çevirdim, ufaklık çoktan duvarı boyamıştı."
+      },
+      {
+        "k": "dial",
+        "l": "Korku filmi izlerken",
+        "en": "A: Tell me when the jump scare is over — I'm looking away! / B: You're safe now, it was just a cat knocking over a broom.",
+        "tr": "A: Ani korku sahnesi geçince söyle — gözümü kaçırdım! / B: Artık bakabilirsin, sadece süpürgeyi deviren bir kediydi."
+      },
+      {
+        "k": "q",
+        "en": "How can people look away when they see someone struggling right in front of them?",
+        "tr": "İnsanlar tam önlerinde zorlanan birini gördüğünde nasıl başını çevirip görmezden gelebiliyor?"
+      },
+      {
+        "k": "warn",
+        "l": "Neyden göz kaçırıldığı belirtilecekse 'from' eklenir ('look away from')",
+        "bad": "Look away the screen every twenty minutes.",
+        "good": "Look away from the screen every twenty minutes.",
+        "en": "Eye doctors recommend looking away from your monitor every twenty minutes.",
+        "tr": "Göz doktorları her yirmi dakikada bir gözünüzü ekrandan ayırmanızı öneriyor.",
+        "n": "Hem fiziksel bakış çevirme hem de mecazi olarak 'görmezden gelme' anlamı taşır."
+      }
+    ]
+  },
+  "PV-159": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Belgeleri, kutuları veya sayfaları hızlıca karıştırıp taramak",
+        "en": "I looked through three boxes of old notebooks before finding my grandmother's recipe.",
+        "tr": "Babaannemin tarifini bulmadan önce üç kutu eski defteri karıştırdım."
+      },
+      {
+        "k": "sense",
+        "l": "Birine sanki orada yokmuş gibi bakıp görmezden gelmek ('look right through someone')",
+        "en": "We passed each other in the lobby and he looked straight through me.",
+        "tr": "Lobide yan yana geçtik ve bana hiç yokmuşum gibi bakıp geçti."
+      },
+      {
+        "k": "dial",
+        "l": "İşe alım ofisinde",
+        "en": "A: Have you looked through the new design portfolios yet? / B: Just the first ten — two of them are already standouts.",
+        "tr": "A: Yeni tasarım portfolyolarına göz gezdirdin mi? / B: Sadece ilk on tanesine — ikisi şimdiden öne çıkıyor."
+      },
+      {
+        "k": "q",
+        "en": "Could you look through the kitchen pantry and see if we have any brown sugar left?",
+        "tr": "Mutfak kilerini bir karıştırıp esmer şekerimiz kalmış mı bakabilir misin?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz yapı — nesne daima 'through'dan sonra gelir",
+        "bad": "She looked the emails through carefully.",
+        "good": "She looked through the emails carefully.",
+        "en": "Take your time looking through the menu; we're in no rush to order.",
+        "tr": "Menüye acele etmeden göz gezdir; sipariş vermek için acelemiz yok.",
+        "n": "'look over' tek bir belgeyi genel kontrol etmek, 'look through' ise çoklu sayfaları/kutuları içinden bir şey ararcasına taramaktır."
+      }
+    ]
+  },
+  "PV-160": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Aracın veya makinenin yolda arızalanması",
+        "en": "The espresso machine broke down right at the start of the Sunday brunch rush.",
+        "tr": "Espresso makinesi tam pazar kahvaltı yoğunluğunun başında bozuldu."
+      },
+      {
+        "k": "sense",
+        "l": "Duygusal olarak dayanamayıp ağlamak / çökmek",
+        "en": "She stayed strong all afternoon, then broke down in tears once she got home.",
+        "tr": "Bütün öğleden sonra güçlü durdu, eve varınca gözyaşlarına boğuldu."
+      },
+      {
+        "k": "sense",
+        "l": "Karmaşık bir konuyu veya maliyeti parçalara ayırıp açıklamak",
+        "en": "Let's break the project down into three weekly milestones so it feels manageable.",
+        "tr": "Yönetilebilir hissetmesi için projeyi üç haftalık aşamaya bölelim."
+      },
+      {
+        "k": "dial",
+        "l": "Bütçe sunumunda",
+        "en": "A: Could you break down the monthly shipping costs for us? / B: Sure, sixty percent is international freight and the rest is packaging.",
+        "tr": "A: Aylık kargo maliyetlerini bizim için kalem kalem ayırabilir misin? / B: Elbette, yüzde altmışı uluslararası nakliye, kalanı paketleme."
+      },
+      {
+        "k": "q",
+        "en": "What should you do first if your rental car breaks down on a rural highway?",
+        "tr": "Kiralık aracın kırsal bir otoyolda bozulursa ilk yapman gereken nedir?"
+      },
+      {
+        "k": "warn",
+        "l": "Parçalara ayırmak anlamında ayrılabilir ('break it down'); arıza/çöküşte nesnesizdir",
+        "bad": "Can you break down it step by step?",
+        "good": "Can you break it down step by step?",
+        "en": "Peace talks broke down after neither side agreed on the border clause.",
+        "tr": "İki taraf da sınır maddesinde uzlaşamayınca barış görüşmeleri çöktü.",
+        "n": "Bitişik yazılan 'breakdown' isimdir: 'nervous breakdown' (sinir krizi) veya 'cost breakdown' (maliyet dökümü)."
+      }
+    ]
+  },
+  "PV-161": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Romantik bir ilişkiyi bitirmek / ayrılmak",
+        "en": "They broke up amicably because they wanted to live on different continents.",
+        "tr": "Farklı kıtalarda yaşamak istedikleri için dostça ayrıldılar."
+      },
+      {
+        "k": "sense",
+        "l": "Telefon görüşmesinde sesin kesik kesik gelmesi",
+        "en": "You're breaking up inside the tunnel — I'll call you back in two minutes.",
+        "tr": "Tünelde sesin kesiliyor — seni iki dakika sonra geri arayacağım."
+      },
+      {
+        "k": "sense",
+        "l": "Kavgayı, kalabalığı veya tekdüzeliği dağıtmak / bölmek",
+        "en": "Two security guards stepped in quickly to break up the shouting match.",
+        "tr": "İki güvenlik görevlisi bağrışmayı dağıtmak için hemen araya girdi."
+      },
+      {
+        "k": "dial",
+        "l": "Kötü çeken telefonda",
+        "en": "A: Hello? Are you still there? / B: Barely — you're breaking up every third word, let's switch to text.",
+        "tr": "A: Alo? Hâlâ orada mısın? / B: Zar zor — her üç kelimede bir sesin kopuyor, mesajlaşmaya geçelim."
+      },
+      {
+        "k": "q",
+        "en": "How do you break up a long eight-hour workday so your focus doesn't crash?",
+        "tr": "Odağın çökmesin diye uzun sekiz saatlik iş gününü nasıl bölüyorsun?"
+      },
+      {
+        "k": "warn",
+        "l": "Biriyle ayrılırken 'with' eklenir ('break up with someone'); isim hali 'breakup'tır",
+        "bad": "She broke up her boyfriend last summer.",
+        "good": "She broke up with her boyfriend last summer.",
+        "en": "Taking a quick walk around the block really helps break up a sluggish afternoon.",
+        "tr": "Blok etrafında kısa bir yürüyüş ağır bir öğleden sonrayı bölmeye gerçekten iyi geliyor.",
+        "n": "Kavgayı/kalabalığı dağıtmak ayrılabilir ('break it up'), ilişkiden ayrılmak ise 'break up with someone' şeklindedir."
+      }
+    ]
+  },
+  "PV-162": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Hırsızlık amacıyla zorla bir yere girmek",
+        "en": "Thieves broke into the jewelry workshop through an unlocked skylight.",
+        "tr": "Hırsızlar kilitli olmayan bir çatı penceresinden kuyumcu atölyesine girdi."
+      },
+      {
+        "k": "sense",
+        "l": "Rekabetçi bir sektöre veya pazara başarıyla adım atmak",
+        "en": "It's notoriously hard to break into voice acting without a strong demo reel.",
+        "tr": "Güçlü bir ses demosu olmadan seslendirme sektörüne girmek meşhur derecede zordur."
+      },
+      {
+        "k": "sense",
+        "l": "Aniden gülmeye, koşmaya veya şarkı söylemeye başlamak",
+        "en": "The moment he tripped on the confetti, the entire wedding party broke into laughter.",
+        "tr": "Konfetiye takılıp tökezlediği anda tüm düğün ekibi kahkahaya boğuldu."
+      },
+      {
+        "k": "dial",
+        "l": "Kariyer sohbetinde",
+        "en": "A: How did you first break into game sound design? / B: I volunteered for three weekend game jams until an indie studio hired me.",
+        "tr": "A: Oyun ses tasarımı sektörüne ilk nasıl girdin? / B: Bağımsız bir stüdyo beni işe alana kadar üç hafta sonu oyun yarışmasında gönüllü çalıştım."
+      },
+      {
+        "k": "q",
+        "en": "Has anyone ever tried to break into your online accounts?",
+        "tr": "Hiç biri çevrimiçi hesaplarına zorla girmeye çalıştı mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz yapı — isim hali 'a break-in' (hırsızlık/zorla girme vakası) şeklindedir",
+        "bad": "Someone broke the locked garage into.",
+        "good": "Someone broke into the locked garage.",
+        "en": "She broke into a wide grin the second she saw her name on the acceptance list.",
+        "tr": "Kabul listesinde adını gördüğü saniyede yüzüne kocaman bir gülümseme yayıldı.",
+        "n": "'break into laughter/tears/applause' (aniden kahkahaya/gözyaşına/alkışa boğulmak) anlatımı çok canlandırır."
+      }
+    ]
+  },
+  "PV-163": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Yangın, kavga, salgın veya fırtınanın aniden patlak vermesi",
+        "en": "A brush fire broke out along the dry hillside shortly after noon.",
+        "tr": "Öğleden hemen sonra kuru yamaç boyunca bir çalılık yangını patlak verdi."
+      },
+      {
+        "k": "sense",
+        "l": "Hapishaneden veya kapalı yerden firar etmek",
+        "en": "The thriller is about two wrongly accused engineers trying to break out of an island prison.",
+        "tr": "Gerilim filmi haksız yere suçlanan iki mühendisin bir ada hapishanesinden firar etmeye çalışmasını anlatıyor."
+      },
+      {
+        "k": "sense",
+        "l": "Ciltte sivilce/döküntü çıkmak veya soğuk ter dökmek ('break out in')",
+        "en": "Every time I eat too much dairy, my chin breaks out the very next morning.",
+        "tr": "Ne zaman fazla süt ürünü yesem ertesi sabah hemen çenemde sivilce çıkıyor."
+      },
+      {
+        "k": "dial",
+        "l": "Kutlama hazırlığında",
+        "en": "A: We finally closed the deal! / B: Awesome — let's break out the sparkling apple cider!",
+        "tr": "A: Sonunda anlaşmayı kapattık! / B: Harika — gazlı elma şırasını çıkaralım o zaman!"
+      },
+      {
+        "k": "q",
+        "en": "Why did your skin suddenly break out in a rash after that forest walk?",
+        "tr": "O orman yürüyüşünden sonra cildinde neden aniden döküntü çıktı?"
+      },
+      {
+        "k": "warn",
+        "l": "Sivilce veya ter dökmek için 'break out in [rash/sweat/hives]' kullanılır",
+        "bad": "A war was broken out in that region.",
+        "good": "A war broke out in that region.",
+        "en": "He broke out in a cold sweat when he realized his passport wasn't in his pocket.",
+        "tr": "Pasaportunun cebinde olmadığını fark edince soğuk terler döktü.",
+        "n": "Patlak vermek anlamında geçişsizdir — asla 'was broken out' diye edilgen yapılmaz."
+      }
+    ]
+  },
+  "PV-164": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Nişanı, görüşmeyi veya diplomatik ilişkiyi aniden sonlandırmak",
+        "en": "The two companies broke off merger talks after failing to agree on valuation.",
+        "tr": "İki şirket değerleme konusunda uzlaşamayınca birleşme görüşmelerini aniden kesti."
+      },
+      {
+        "k": "sense",
+        "l": "Bir parçayı koparmak veya kopması",
+        "en": "Break off a square of dark chocolate and drop it right into the hot espresso.",
+        "tr": "Bir kare bitter çikolata kırıp doğrudan sıcak espressonun içine bırak."
+      },
+      {
+        "k": "sense",
+        "l": "Konuşurken cümleyi aniden yarıda kesmek",
+        "en": "She broke off mid-sentence when she noticed the door standing slightly open.",
+        "tr": "Kapının hafif aralık durduğunu fark edince cümlesini ortasında aniden kesti."
+      },
+      {
+        "k": "dial",
+        "l": "Çikolata paylaşırken",
+        "en": "A: Can I break off a piece of that hazelnut bar? / B: Take half — I'll never finish the whole thing myself.",
+        "tr": "A: Şu fındıklı çikolatadan bir parça kırabilir miyim? / B: Yarısını al — tek başıma hepsini bitiremem."
+      },
+      {
+        "k": "q",
+        "en": "What made them break off negotiations when a deal looked so close?",
+        "tr": "Anlaşma bu kadar yakın görünürken müzakereleri kesmelerine ne sebep oldu?"
+      },
+      {
+        "k": "warn",
+        "l": "Nişan/görüşme keserken ayrılabilir ('break it off')",
+        "bad": "She decided to break off it before things got worse.",
+        "good": "She decided to break it off before things got worse.",
+        "en": "A heavy branch broke off the oak tree during last night's gale.",
+        "tr": "Dün geceki fırtınada meşe ağacından ağır bir dal koptu.",
+        "n": "'break up' sevgililerin ayrılması, 'break off' ise nişan/anlaşma/iletişim veya fiziksel bir parçanın keskin şekilde koparılmasıdır."
+      }
+    ]
+  },
+  "PV-165": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Yıllarca çabaladıktan sonra büyük bir çıkış yapmak",
+        "en": "The indie singer finally broke through internationally with her acoustic live session.",
+        "tr": "Bağımsız şarkıcı akustik canlı performansıyla nihayet uluslararası büyük çıkışını yaptı."
+      },
+      {
+        "k": "sense",
+        "l": "Fiziksel bir engeli, bulutu veya bariyeri yarıp geçmek",
+        "en": "Warm sunlight finally broke through the thick gray clouds around three o'clock.",
+        "tr": "Saat üç civarında sıcak güneş ışığı nihayet kalın gri bulutları yarıp geçti."
+      },
+      {
+        "k": "dial",
+        "l": "Müzik sohbetinde",
+        "en": "A: When did that band first break through to mainstream audiences? / B: Right after their song was featured in the finale of that sci-fi series.",
+        "tr": "A: O grup ana akım dinleyiciye ilk ne zaman büyük çıkış yaptı? / B: Şarkıları o bilimkurgu dizisinin finalinde çaldıktan hemen sonra."
+      },
+      {
+        "k": "q",
+        "en": "How did you break through your intermediate plateau in spoken English?",
+        "tr": "Konuşma İngilizcesindeki orta seviye durağanlığını nasıl aştın?"
+      },
+      {
+        "k": "warn",
+        "l": "Fiil 'break through' ayrı, isim 'a breakthrough' (çığır açan buluş/atılım) bitişiktir",
+        "bad": "Scientists finally breakthrough the battery barrier.",
+        "good": "Scientists finally broke through the battery barrier.",
+        "en": "Daily shadowing practice helped him break through his fear of speaking aloud.",
+        "tr": "Günlük gölgeleme pratiği yüksek sesle konuşma korkusunu aşmasına yardımcı oldu.",
+        "n": "Hem fiziksel bariyerleri aşmak hem de kariyer/bilim alanında çığır açıcı eşiği geçmek için kullanılır."
+      }
+    ]
+  },
+  "PV-166": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Yeni ayakkabıyı, eldiveni veya motoru giyerek/kullanarak alıştırmak",
+        "en": "Wear thick wool socks around the house for a few days to break in your hiking boots.",
+        "tr": "Doğa yürüyüşü botlarını alıştırmak için birkaç gün evde kalın yün çorapla giy."
+      },
+      {
+        "k": "sense",
+        "l": "Bir eve veya binaya izinsiz girmek (nesnesiz)",
+        "en": "Police checked the patio lock to see how the intruder had broken in.",
+        "tr": "Polis hırsızın içeri nasıl girdiğini anlamak için teras kilidini inceledi."
+      },
+      {
+        "k": "sense",
+        "l": "Yeni bir çalışanı işe alıştırmak veya konuşmanın arasına girmek",
+        "en": "Forgive me for breaking in, but the taxi has been waiting downstairs for five minutes.",
+        "tr": "Araya girdiğim için kusura bakmayın ama taksi beş dakikadır aşağıda bekliyor."
+      },
+      {
+        "k": "dial",
+        "l": "Yeni ayakkabı alırken",
+        "en": "A: These leather loafers feel a tiny bit snug at the heel. / B: Give them a week — they'll break in beautifully.",
+        "tr": "A: Bu deri makosenler topuktan azıcık sıkı hissettiriyor. / B: Bir hafta ver — çok güzel açılıp alışacaklar."
+      },
+      {
+        "k": "q",
+        "en": "How long did it take you to break in your new leather climbing shoes?",
+        "tr": "Yeni deri tırmanış ayakkabılarını alıştırman ne kadar sürdü?"
+      },
+      {
+        "k": "warn",
+        "l": "Hırsızlıkta yer adı yoksa 'break in', yer adı varsa 'break into' kullanılır",
+        "bad": "Someone broke in my apartment last night.",
+        "good": "Someone broke into my apartment last night.",
+        "en": "Don't wear brand-new shoes to a ten-kilometer walk before you break them in.",
+        "tr": "Alıştırmadan yepyeni ayakkabıları on kilometrelik bir yürüyüşe giyme.",
+        "n": "Eşya alıştırma anlamında ayrılabilir ('break them in'); hırsızlıkta yer adından önce mutlaka 'into' gerekir."
+      }
+    ]
+  },
+  "PV-167": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Sohbette veya toplantıda yeni bir konu açmak",
+        "en": "I'm glad you brought up the shipping delay — we almost forgot to notify customers.",
+        "tr": "Kargo gecikmesini gündeme getirdiğine sevindim — müşterilere haber vermeyi neredeyse unutuyorduk."
+      },
+      {
+        "k": "sense",
+        "l": "Çocuk büyütmek / yetiştirmek",
+        "en": "She was brought up by her grandparents in a small coastal town near Trabzon.",
+        "tr": "Trabzon yakınlarındaki küçük bir sahil kasabasında dedesi ve babaannesi tarafından büyütüldü."
+      },
+      {
+        "k": "dial",
+        "l": "Toplantı öncesinde",
+        "en": "A: Should I bring up the overtime issue during today's check-in? / B: Definitely — if you don't bring it up now, nothing will change.",
+        "tr": "A: Bugünkü değerlendirmede fazla mesai konusunu açayım mı? / B: Kesinlikle — şimdi gündeme getirmezsen hiçbir şey değişmez."
+      },
+      {
+        "k": "q",
+        "en": "Where were you brought up before your family moved to Ankara?",
+        "tr": "Ailen Ankara'ya taşınmadan önce nerede büyüdün?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — 'grow up' (kendi büyümek) vs. 'bring up' (birini büyütmek)",
+        "bad": "My parents grew up me in Antalya.",
+        "good": "My parents brought me up in Antalya.",
+        "en": "Whenever anyone tries to bring it up, he smoothly changes the subject.",
+        "tr": "Kim o konuyu açmaya çalışsa ustaca lafı değiştiriyor.",
+        "n": "Kendi çocukluğundan söz ederken 'I grew up in...' (geçişsiz), seni yetiştirenlerden söz ederken 'I was brought up by...' kullanılır."
+      }
+    ]
+  },
+  "PV-168": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Önemli bir değişime, reforma veya sonuca yol açmak",
+        "en": "Expanding the bike-lane network brought about a noticeable drop in rush-hour traffic.",
+        "tr": "Bisiklet yolu ağının genişletilmesi yoğun saat trafiğinde belirgin bir düşüşe yol açtı."
+      },
+      {
+        "k": "ex",
+        "en": "A single honest conversation can sometimes bring about more progress than ten formal memos.",
+        "tr": "Tek bir dürüst konuşma bazen on resmi yazışmadan daha fazla ilerleme sağlayabilir."
+      },
+      {
+        "k": "dial",
+        "l": "Şehir planlama sohbetinde",
+        "en": "A: What finally brought about the pedestrian zone downtown? / B: Years of persistent campaigning by local shopkeepers and parents.",
+        "tr": "A: Şehir merkezindeki yaya bölgesinin açılmasını sonunda ne sağladı? / B: Yerel esnafın ve velilerin yıllar süren ısrarlı kampanyası."
+      },
+      {
+        "k": "q",
+        "en": "What daily habit has brought about the biggest positive shift in your energy?",
+        "tr": "Hangi günlük alışkanlık enerjinde en büyük olumlu değişime yol açtı?"
+      },
+      {
+        "k": "warn",
+        "l": "'cause' yerine B2-C1 seviyesinde çok şık bir fiildir; zamir araya girer",
+        "bad": "How did they bring about it so quickly?",
+        "good": "How did they bring it about so quickly?",
+        "en": "No single law can bring about cultural change overnight.",
+        "tr": "Hiçbir tekil yasa kültürel değişimi bir gecede gerçekleştiremez.",
+        "n": "Genellikle 'change, reform, shift, crisis, improvement' gibi büyük sonuçlarla eşdizim oluşturur."
+      }
+    ]
+  },
+  "PV-169": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Eski anıları, duyguları veya kokuları zihinde canlandırmak",
+        "en": "The scent of toasted sesame immediately brings back childhood mornings at my aunt's bakery.",
+        "tr": "Kavrulmuş susam kokusu teyzemin fırınındaki çocukluk sabahlarını anında geri getiriyor."
+      },
+      {
+        "k": "sense",
+        "l": "Ödünç alınan şeyi veya bir modayı/uygulamayı geri getirmek",
+        "en": "The café brought back its seasonal fig tart after customers begged for it all autumn.",
+        "tr": "Müşteriler bütün sonbahar ısrar edince kafe mevsimlik incirli tartını geri getirdi."
+      },
+      {
+        "k": "dial",
+        "l": "Tatil dönüşünde",
+        "en": "A: Did you bring back any dark roast coffee from Colombia? / B: Two whole bags — I saved one right here for you.",
+        "tr": "A: Kolombiya'dan koyu kavrulmuş kahve getirdin mi? / B: Tam iki paket — birini hemen senin için ayırdım."
+      },
+      {
+        "k": "q",
+        "en": "Which old song instantly brings back memories of your teenage summers?",
+        "tr": "Hangi eski şarkı ergenlik yazlarının anılarını anında canlandırıyor?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — zamir araya girer ('bring it back')",
+        "bad": "Please bring back it before Monday.",
+        "good": "Please bring it back before Monday.",
+        "en": "Borrow my camping lantern for the weekend, just bring it back charged.",
+        "tr": "Hafta sonu için kamp fenerimi ödünç alabilirsin, sadece şarjlı geri getir.",
+        "n": "Konuşanın bulunduğu yere geri getirmek 'bring back', başka bir yere geri götürmek 'take back'tir."
+      }
+    ]
+  },
+  "PV-170": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Birinin en iyi veya en kötü yönünü ortaya çıkarmak",
+        "en": "Great mentors know how to bring out the quiet strengths in every student.",
+        "tr": "Harika akıl hocaları her öğrencideki sessiz güçlü yönleri nasıl ortaya çıkaracaklarını bilir."
+      },
+      {
+        "k": "sense",
+        "l": "Yeni ürün, kitap, albüm veya model piyasaya sürmek",
+        "en": "The studio is bringing out a redesigned fountain pen made from recycled aluminum.",
+        "tr": "Stüdyo geri dönüştürülmüş alüminyumdan yapılmış yenilenmiş bir dolma kalem çıkarıyor."
+      },
+      {
+        "k": "sense",
+        "l": "Lezzeti veya rengi belirginleştirmek",
+        "en": "A tiny pinch of sea salt really brings out the richness in dark chocolate.",
+        "tr": "Minik bir tutam deniz tuzu bitter çikolatanın zenginliğini gerçekten ortaya çıkarıyor."
+      },
+      {
+        "k": "dial",
+        "l": "Kıyafet denerken",
+        "en": "A: Does this deep emerald sweater work on me? / B: Are you kidding? It totally brings out the green in your eyes.",
+        "tr": "A: Bu koyu zümrüt kazak bana yakıştı mı? / B: Şaka mı yapıyorsun? Gözlerindeki yeşili tamamen ortaya çıkarıyor."
+      },
+      {
+        "k": "q",
+        "en": "When is the publisher planning to bring out the hardcover edition?",
+        "tr": "Yayınevi ciltli baskıyı ne zaman piyasaya sürmeyi planlıyor?"
+      },
+      {
+        "k": "warn",
+        "l": "'bring out the best/worst in someone' kalıbı günlük konuşmada çok güçlüdür",
+        "bad": "This spice brings out it beautifully.",
+        "good": "This spice brings it out beautifully.",
+        "en": "High-pressure games always seem to bring out the best in our goalkeeper.",
+        "tr": "Yüksek baskılı maçlar kalecimizin en iyi yanını her zaman ortaya çıkarıyor gibi.",
+        "n": "Şirket yeni ürün çıkarıyorsa 'bring out', ürün kendisi çıkıyorsa 'come out' kullanılır."
+      }
+    ]
+  },
+  "PV-171": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Birinin moralini bozmak / enerjisini düşürmek",
+        "en": "Endless gray November drizzle really starts to bring me down after two weeks.",
+        "tr": "Bitmeyen gri kasım çiselemesi iki hafta sonra moralimi gerçekten düşürmeye başlıyor."
+      },
+      {
+        "k": "sense",
+        "l": "Fiyatı, ateşi veya maliyeti düşürmek",
+        "en": "Insulating the attic helped bring our winter heating bill down by thirty percent.",
+        "tr": "Çatı katını yalıtmak kış ısıtma faturamızı yüzde otuz düşürmemize yardımcı oldu."
+      },
+      {
+        "k": "sense",
+        "l": "Bir hükümeti, yöneticiyi veya yapıyı devirmek",
+        "en": "The financial scandal ultimately brought down the entire executive board.",
+        "tr": "Mali skandal nihayetinde tüm yönetim kurulunu devirdi."
+      },
+      {
+        "k": "dial",
+        "l": "Kötü bir gün sonrası",
+        "en": "A: Sorry for venting — I didn't mean to bring the mood down. / B: You're not bringing anything down, that's what friends are for.",
+        "tr": "A: İçimi döktüğüm için kusura bakma — havayı bozmak istemedim. / B: Hiçbir şeyi bozduğun yok, arkadaşlar bunun için var."
+      },
+      {
+        "k": "q",
+        "en": "What practical steps can cities take to bring down summer street temperatures?",
+        "tr": "Şehirler yazın sokak sıcaklıklarını düşürmek için hangi pratik adımları atabilir?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — zamir araya girer ('bring you down')",
+        "bad": "Don't let negative comments bring down you.",
+        "good": "Don't let negative comments bring you down.",
+        "en": "The cold compress quickly brought her fever down.",
+        "tr": "Soğuk kompres ateşini hızla düşürdü.",
+        "n": "Kendi kendine düşmek 'go down', bir şeyin/birinin düşürmesi 'bring down'dır."
+      }
+    ]
+  },
+  "PV-172": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Birini veya bir eşyayı bulunduğumuz eve/yere getirmek",
+        "en": "My brother brought over a pot of homemade chili when I was recovering from the flu.",
+        "tr": "Gripten iyileşirken abim bir tencere ev yapımı yemek getirdi."
+      },
+      {
+        "k": "ex",
+        "en": "Could you bring your toolbox over on Saturday so we can hang the mirror?",
+        "tr": "Cumartesi aynayı asabilmemiz için alet çantanı bize getirebilir misin?"
+      },
+      {
+        "k": "dial",
+        "l": "Akşam yemeği davetinde",
+        "en": "A: Should I bring anything over for tonight's dinner? / B: Just yourself — maybe a small dessert if you pass that bakery.",
+        "tr": "A: Bu akşamki yemek için yanımda bir şey getireyim mi? / B: Sadece kendini getir — o fırının önünden geçersen belki küçük bir tatlı."
+      },
+      {
+        "k": "q",
+        "en": "Did your coworker remember to bring over the printed handouts for the workshop?",
+        "tr": "İş arkadaşın atölye için basılı broşürleri getirmeyi hatırladı mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — zamir araya girer ('bring it over')",
+        "bad": "Wait, I'll bring over it in a second.",
+        "good": "Wait, I'll bring it over in a second.",
+        "en": "Whenever you finish reading that biography, just bring it over next time you visit.",
+        "tr": "O biyografiyi ne zaman bitirirsen bir dahaki gelişinde yanında getirirsin.",
+        "n": "Ev sahibinin bakış açısından 'bring over' (bize getir), dışarıya taşırken 'take over' kullanılır."
+      }
+    ]
+  },
+  "PV-173": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Hastalık, baş ağrısı veya kötü bir durumu tetiklemek",
+        "en": "Skipping lunch and drinking three espressos usually brings on a splitting headache.",
+        "tr": "Öğle yemeğini atlayıp üç espresso içmek bende genelde çatlatan bir baş ağrısını tetikliyor."
+      },
+      {
+        "k": "sense",
+        "l": "Meydan okuma ve heyecan ünlemi ('Bring it on!')",
+        "en": "Everyone warned us the mountain stage would be brutal, and our team just smiled and said, 'Bring it on!'",
+        "tr": "Herkes dağ etabının acımasız olacağını söyledi, bizim ekip sadece gülümseyip 'Gelsin bakalım!' dedi."
+      },
+      {
+        "k": "sense",
+        "l": "Kendi başına açmak ('bring something on yourself')",
+        "en": "He missed three deadlines in a row, so he kind of brought that warning on himself.",
+        "tr": "Üst üste üç teslim tarihini kaçırdı, yani o uyarıyı biraz kendi başına açtı."
+      },
+      {
+        "k": "dial",
+        "l": "Alerji sohbetinde",
+        "en": "A: What suddenly brought on this sneezing fit? / B: Probably the dusty rugs we just rolled up in the hallway.",
+        "tr": "A: Bu hapşırık krizini aniden ne tetikledi? / B: Muhtemelen koridorda az önce topladığımız tozlu halılar."
+      },
+      {
+        "k": "q",
+        "en": "Do you know what usually brings on your afternoon energy slump?",
+        "tr": "Öğleden sonraki enerji düşüşünü genelde neyin tetiklediğini biliyor musun?"
+      },
+      {
+        "k": "warn",
+        "l": "Meydan okuma kalıbında 'it' her zaman ortadadır ('Bring it on!')",
+        "bad": "You want a rematch? Bring on it!",
+        "good": "You want a rematch? Bring it on!",
+        "en": "A sudden drop in air pressure can bring on joint pain for some people.",
+        "tr": "Hava basıncındaki ani düşüş bazı insanlarda eklem ağrısını tetikleyebilir.",
+        "n": "Sağlık belirtilerini tetikleme ('bring on asthma/stress') ve 'Bring it on!' meydan okuması en sık duyulan iki kullanımdır."
+      }
+    ]
+  },
+  "PV-174": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Planlanmış bir etkinliği, maçı veya grevi iptal etmek",
+        "en": "The ferry company called off all afternoon crossings due to gale-force winds.",
+        "tr": "Feribot şirketi fırtına şiddetindeki rüzgâr yüzünden öğleden sonraki tüm seferleri iptal etti."
+      },
+      {
+        "k": "sense",
+        "l": "Saldıran köpeği, aramayı veya operasyonu durdurup geri çağırmak",
+        "en": "After six hours of searching in heavy fog, rescuers briefly called off the helicopter.",
+        "tr": "Yoğun siste altı saatlik aramanın ardından kurtarma ekipleri helikopteri kısa süreliğine geri çağırdı."
+      },
+      {
+        "k": "dial",
+        "l": "Sabah hava durumuna bakarken",
+        "en": "A: Are we really calling off the picnic over a little drizzle? / B: Look outside — it's pouring sideways, not drizzling!",
+        "tr": "A: Azıcık çiseleme yüzünden pikniği gerçekten iptal mi ediyoruz? / B: Dışarı bak — çiselemiyor, yatay sağanak yağıyor!"
+      },
+      {
+        "k": "q",
+        "en": "Why did they decide to call off the wedding just a month before the date?",
+        "tr": "Tarihe sadece bir ay kala düğünü neden iptal etmeye karar verdiler?"
+      },
+      {
+        "k": "warn",
+        "l": "'call off' (tamamen iptal etmek) vs. 'put off' (ileri bir tarihe ertelemek)",
+        "bad": "They called off it until next Tuesday.",
+        "good": "They put it off until next Tuesday.",
+        "en": "Once the lead singer lost her voice, the promoters had no choice but to call it off.",
+        "tr": "Solistin sesi kısılınca organizatörlerin konseri iptal etmekten başka çaresi kalmadı.",
+        "n": "Eğer yeni tarih belirleniyorsa 'put off', tamamen rafa kalkıyorsa 'call off' kullanılır (zamir araya girer: 'call it off')."
+      }
+    ]
+  },
+  "PV-175": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Telefonla geri dönüş yapmak",
+        "en": "I missed my dentist's call during the lecture, so I'll call the clinic back right after.",
+        "tr": "Ders sırasında dişçimin aramasını kaçırdım, hemen ardından kliniği geri arayacağım."
+      },
+      {
+        "k": "ex",
+        "en": "She left a quick voicemail promising to call back before five.",
+        "tr": "Beşten önce geri arayacağına söz veren kısa bir sesli mesaj bıraktı."
+      },
+      {
+        "k": "dial",
+        "l": "Meşgulken telefonu açınca",
+        "en": "A: Hey, bad timing — I'm carrying groceries up four flights of stairs. / B: No rush, just call me back once you catch your breath!",
+        "tr": "A: Selam, kötü zamanlama — dört kat yukarı market poşeti taşıyorum. / B: Acele yok, soluklanınca beni geri ara!"
+      },
+      {
+        "k": "q",
+        "en": "Did the recruiter ever call you back after last week's technical screen?",
+        "tr": "Geçen haftaki teknik ön görüşmeden sonra işe alım uzmanı seni hiç geri aradı mı?"
+      },
+      {
+        "k": "warn",
+        "l": "Kişi zamiri mutlaka araya girer ('call you back', asla 'call back you')",
+        "bad": "I'll call back you in five minutes.",
+        "good": "I'll call you back in five minutes.",
+        "en": "If the line drops again on the ferry, don't worry — I'll call you back at the pier.",
+        "tr": "Vapurda hat yine düşerse dert etme — iskelede seni geri ararım.",
+        "n": "Gündelik konuşmada 'call someone back' (veya Britanya'da 'ring someone back') telefon adabının temel kalıbıdır."
+      }
+    ]
+  },
+  "PV-176": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Birinin yanlışını, çelişkisini veya haksızlığını açıkça yüzüne vurmak",
+        "en": "Several journalists called out the brand for claiming its plastic bottles were biodegradable.",
+        "tr": "Birçok gazeteci plastik şişelerinin doğada çözünür olduğunu iddia eden markayı açıkça ifşa etti."
+      },
+      {
+        "k": "sense",
+        "l": "Yüksek sesle seslenmek / ad okumak",
+        "en": "The barista called out my name twice before I realized my flat white was ready.",
+        "tr": "Kahvemin hazır olduğunu fark etmeden önce barista adımı iki kez seslendi."
+      },
+      {
+        "k": "dial",
+        "l": "Ekip toplantısı sonrası",
+        "en": "A: Thanks for calling out that unrealistic deadline in the meeting. / B: Someone had to say it — otherwise we'd all be working through Sunday.",
+        "tr": "A: Toplantıda o gerçekçi olmayan teslim tarihini açıkça dile getirdiğin için sağ ol. / B: Birinin söylemesi gerekiyordu — yoksa hepimiz pazar boyu çalışacaktık."
+      },
+      {
+        "k": "q",
+        "en": "When is it better to call someone out privately rather than in front of the group?",
+        "tr": "Birinin hatasını grup önünde değil de baş başa yüzüne söylemek ne zaman daha doğrudur?"
+      },
+      {
+        "k": "warn",
+        "l": "Eleştirme sebebi 'for' ile bağlanır ('call someone out for + isim/-ing')",
+        "bad": "She called out him because of his bias.",
+        "good": "She called him out for his bias.",
+        "en": "Good friends care enough to call you out when you're being unfair.",
+        "tr": "İyi arkadaşlar haksızlık yaptığında bunu yüzüne söyleyecek kadar seni önemser.",
+        "n": "Zamir araya girer ('call him out'); modern İngilizcede sosyal medyada ve iş hayatında son derece yaygın bir fiildir."
+      }
+    ]
+  },
+  "PV-177": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Belli bir tepkiyi, beceriyi veya kutlamayı gerektirmek",
+        "en": "Repairing an antique mechanical watch calls for extraordinary patience and steady hands.",
+        "tr": "Antika mekanik bir saati tamir etmek olağanüstü sabır ve titremeyen eller gerektirir."
+      },
+      {
+        "k": "sense",
+        "l": "Kamuoyu önünde talep etmek / çağrıda bulunmak",
+        "en": "Local residents called for safer crosswalks around the elementary school.",
+        "tr": "Mahalle sakinleri ilkokul çevresinde daha güvenli yaya geçitleri talep etti."
+      },
+      {
+        "k": "sense",
+        "l": "Hava tahmininin yağmur/kar öngörmesi (özellikle Amerikan İngilizcesi)",
+        "en": "The weekend forecast calls for clear skies and a cool evening breeze.",
+        "tr": "Hafta sonu hava tahmini açık gökyüzü ve serin bir akşam esintisi öngörüyor."
+      },
+      {
+        "k": "dial",
+        "l": "Güzel bir haber alınca",
+        "en": "A: Guess what — my residency visa just got approved! / B: That definitely calls for dinner at our favorite meze spot!",
+        "tr": "A: Tahmin et ne oldu — oturum vizem az önce onaylandı! / B: Bu kesinlikle en sevdiğimiz meze mekânında bir akşam yemeğini hak eder!"
+      },
+      {
+        "k": "q",
+        "en": "Does this spicy curry recipe call for fresh coriander or ground coriander seeds?",
+        "tr": "Bu baharatlı köri tarifi taze kişniş mi yoksa öğütülmüş kişniş tohumu mu gerektiriyor?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılmaz yapı — 'That wasn't called for' (Bu hiç yakışık almadı / gereksizdi) çok doğal bir tepkidir",
+        "bad": "The recipe calls butter for.",
+        "good": "The recipe calls for butter.",
+        "en": "Snapping at the intern like that was completely uncalled for — honestly, nothing called for that tone.",
+        "tr": "Stajyere öyle terslenmek tamamen yersizdi — açıkçası hiçbir şey o tonu gerektirmiyordu.",
+        "n": "Tarif malzemesi, hava tahmini, kamuoyu talebi ve 'That calls for a celebration!' kutlaması dört harika kullanım alanıdır."
+      }
+    ]
+  },
+  "PV-178": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "İş yerine telefon edip hasta/izinli olduğunu bildirmek ('call in sick')",
+        "en": "I almost never call in sick, yet this migraine left me unable to look at a monitor.",
+        "tr": "Neredeyse hiç hastalık izni almam ama bu migren ekrana bakamama bile izin vermedi."
+      },
+      {
+        "k": "sense",
+        "l": "Dışarıdan uzman, ekip veya destek çağırmak",
+        "en": "When the basement pipe burst, we had to call in an emergency plumber at midnight.",
+        "tr": "Bodrum borusu patlayınca gece yarısı acil tesisatçı çağırmak zorunda kaldık."
+      },
+      {
+        "k": "sense",
+        "l": "Radyo programına bağlanmak veya bir borcu/iyiliği tahsil etmek ('call in a favor')",
+        "en": "I rarely ask for help, so I'm calling in a small favor from my old editor.",
+        "tr": "Nadiren yardım isterim, bu yüzden eski editörümden küçük bir iyilik alacağımı kullanıyorum."
+      },
+      {
+        "k": "dial",
+        "l": "Sabah yöneticiye mesajda",
+        "en": "A: Hey, I lost my voice completely — I have to call in sick today. / B: Rest up and drink warm tea; we've got your shift covered.",
+        "tr": "A: Selam, sesim tamamen kısıldı — bugün hastalık izni almak zorundayım. / B: Dinlen ve sıcak çay iç; senin vardiyanı hallettik."
+      },
+      {
+        "k": "q",
+        "en": "When should a small startup call in an outside security auditor?",
+        "tr": "Küçük bir girişim dışarıdan bir güvenlik denetçisini ne zaman çağırmalı?"
+      },
+      {
+        "k": "warn",
+        "l": "'call in sick' kalıbında 'as' veya 'to be' kullanılmaz",
+        "bad": "He called in as sick this morning.",
+        "good": "He called in sick this morning.",
+        "en": "The orchestra called in a guest cellist when their principal player injured his wrist.",
+        "tr": "Baş çellist bileğini incitince orkestra konuk bir çellist çağırdı.",
+        "n": "'call in sick' sabit kalıptır; uzman çağırma anlamında ise zamir araya girebilir ('call them in')."
+      }
+    ]
+  },
+  "PV-179": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Bir saniye beklemek / telefonda hatta kalmak",
+        "en": "Hold on a second while I grab a notebook so I don't forget your order.",
+        "tr": "Siparişini unutmamam için defter alırken bir saniye bekle."
+      },
+      {
+        "k": "sense",
+        "l": "Düşmemek için sıkıca tutunmak",
+        "en": "Hold on tightly to the handrail — this ferry rolls a bit in open water.",
+        "tr": "Tırabzana sıkı tutun — bu vapur açık suda biraz sallanır."
+      },
+      {
+        "k": "sense",
+        "l": "Zor bir durumda pes etmeden dayanmak",
+        "en": "If we can just hold on for two more minutes, we win the match.",
+        "tr": "Sadece iki dakika daha dayanabilirsek maçı kazanıyoruz."
+      },
+      {
+        "k": "dial",
+        "l": "Müşteri hattında",
+        "en": "A: Could you check whether my parcel reached the Ankara depot? / B: Sure thing — hold on for just a moment while I pull up your tracking code.",
+        "tr": "A: Paketimin Ankara deposuna ulaşıp ulaşmadığını kontrol edebilir misiniz? / B: Tabii — takip kodunuzu açarken lütfen bir an hatta kalın."
+      },
+      {
+        "k": "q",
+        "en": "Hold on, didn't you say the train leaves from platform seven instead of nine?",
+        "tr": "Bir dakika dur, trenin dokuzuncu değil yedinci perondan kalktığını söylememiş miydin?"
+      },
+      {
+        "k": "warn",
+        "l": "Bir şeye tutunurken 'to' eklenir ('hold on to'); 'Wait!' yerine 'Hold on!' çok daha kibardır",
+        "bad": "Hold on the strap on the bus!",
+        "good": "Hold on to the strap on the bus!",
+        "en": "Hold on, let me double-check the address before you pay the driver.",
+        "tr": "Dur bir saniye, şoföre ödeme yapmadan önce adresi tekrar kontrol edeyim.",
+        "n": "Kısa bekletme veya ani şaşkınlık anında 'Hold on!' konuşmayı anında doğal kılar."
+      }
+    ]
+  },
+  "PV-180": {
+    "exs": [
+      {
+        "k": "sense",
+        "l": "Duyguyu, kahkahayı veya tepkiyi içine atıp bastırmak",
+        "en": "I could barely hold back a laugh when the cat sat squarely on the open laptop.",
+        "tr": "Kedi tam açık dizüstü bilgisayarın üstüne oturunca gülmemi zor tuttum."
+      },
+      {
+        "k": "sense",
+        "l": "Birinin ilerlemesini engellemek / geride tutmak",
+        "en": "Fear of making tiny mistakes holds far too many learners back from speaking.",
+        "tr": "Küçük hatalar yapma korkusu pek çok öğrenciyi konuşmaktan alıkoyuyor."
+      },
+      {
+        "k": "sense",
+        "l": "Dürüst fikrini saklamamak ('don't hold back')",
+        "en": "Give me your honest critique of the prototype — please don't hold back.",
+        "tr": "Prototip hakkında dürüst eleştirini söyle — lütfen kendini tutma."
+      },
+      {
+        "k": "dial",
+        "l": "Müzik eleştirisi isterken",
+        "en": "A: How did the new chorus sound to you? Don't hold back! / B: The melody is catchy, though the drums come in a touch too loud.",
+        "tr": "A: Yeni nakarat kulağına nasıl geldi? Hiç çekinmeden söyle! / B: Melodi akılda kalıcı ama davullar azıcık fazla yüksek giriyor."
+      },
+      {
+        "k": "q",
+        "en": "What has been holding you back from pitching your own studio project?",
+        "tr": "Kendi stüdyo projeni sunmaktan seni alıkoyan şey ne oldu?"
+      },
+      {
+        "k": "warn",
+        "l": "Ayrılabilir yapı — zamir araya girer ('hold it back / hold you back')",
+        "bad": "Perfectionism shouldn't hold back you.",
+        "good": "Perfectionism shouldn't hold you back.",
+        "en": "Police barriers struggled to hold back the cheering fans outside the arena.",
+        "tr": "Polis bariyerleri arena dışındaki coşkulu taraftarları tutmakta zorlandı.",
+        "n": "'hold back from + -ing' bir şeyi yapmaktan geri durmak, 'don't hold back' ise açık sözlü olma davetidir."
+      }
+    ]
+  }
+}

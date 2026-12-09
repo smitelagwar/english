@@ -1,0 +1,272 @@
+{
+  "ED-301": {
+    "exs": [
+      { "k": "ex", "en": "Every ferry deck is crowded with commuters holding hot tea on chilly weekday mornings.", "tr": "Serin hafta içi sabahlarında her vapur güvertesi elinde sıcak çay tutan yolcularla tıklım tıklım oluyor." },
+      { "k": "sense", "l": "Dolup taşan mekân / ekran", "en": "His workshop shelf was crowded with half-finished wooden boats and brass compasses.", "tr": "Atölye rafı yarı bitmiş ahşap tekneler ve pirinç pusulalarla tıka basa doluydu." },
+      { "k": "dial", "en": "A: Should we swing by the spice market before lunch? / B: Better go at nine—by noon those narrow lanes are crowded with tour groups.", "tr": "A: Öğle yemeğinden önce Mısır Çarşısı'na uğrayalım mı? / B: Dokuzda gitsek daha iyi—öğlene doğru o dar sokaklar tur gruplarıyla dolup taşıyor." },
+      { "k": "q", "en": "Is the coastal bike path usually crowded with joggers on Sunday mornings?", "tr": "Sahil bisiklet yolu pazar sabahları genelde koşucularla kalabalık oluyor mu?" },
+      { "k": "warn", "l": "Edat tuzağı: crowded of değil!", "bad": "The subway platform was crowded of students at five.", "good": "The subway platform was crowded with students at five.", "en": "By sunset, the hilltop viewpoint was crowded with photographers waiting for the lights to flicker on.", "tr": "Gün batımında tepe seyir noktası ışıkların yanmasını bekleyen fotoğrafçılarla tıklım tıklım doldu.", "n": "'Full of' iken 'crowded' asla 'of' almaz; mutlaka 'crowded with' kullanılır." }
+    ]
+  },
+  "ED-302": {
+    "exs": [
+      { "k": "ex", "en": "Even if you aren't familiar with accounting terms, the new dashboard is simple to read.", "tr": "Muhasebe terimlerine aşina olmasan bile yeni gösterge panelini okumak çok basit." },
+      { "k": "sense", "l": "Bir bölgeyi / yeri bilmek", "en": "Our driver was super familiar with the mountain shortcuts and shaved twenty minutes off the trip.", "tr": "Şoförümüz dağ kestirmelerine çok aşinaydı ve yolculuktan yirmi dakika kısalttı." },
+      { "k": "dial", "en": "A: Are you familiar with that bakery near the ferry pier? / B: Totally—their tahini rolls sell out before ten every morning.", "tr": "A: Vapur iskelesi yakınındaki o fırını biliyor musun? / B: Kesinlikle—tahinli çörekleri her sabah ondan önce tükeniyor." },
+      { "k": "q", "en": "Are you familiar with how the local train ticket machines work?", "tr": "Yerel tren bilet makinelerinin nasıl çalıştığına aşina mısın?" },
+      { "k": "warn", "l": "Yön farkı: familiar with vs familiar to", "bad": "I'm not very familiar to European tax forms.", "good": "I'm not very familiar with European tax forms.", "en": "Spending ten minutes clicking through the menus gets you familiar with every shortcut.", "tr": "Menülerde on dakika gezinmek seni tüm kısayollara aşina hale getirir.", "n": "Kişi özneyse 'I am familiar with X' (X'e aşinayım); şey özneyse 'This song sounds familiar to me' (bana tanıdık geliyor)!" }
+    ]
+  },
+  "ED-303": {
+    "exs": [
+      { "k": "ex", "en": "Before booking, always compare the airline's direct price with what travel portals show.", "tr": "Rezervasyon yapmadan önce havayolunun kendi fiyatını her zaman seyahat sitelerinin gösterdiğiyle karşılaştır." },
+      { "k": "sense", "l": "Benzerlik kurmak (compare to)", "en": "Reviewers compared her crisp, understated writing style to classic short-story masters.", "tr": "Eleştirmenler onun yalın ve duru anlatım tarzını klasik kısa öykü ustalarına benzetti." },
+      { "k": "dial", "en": "A: How does this winter compare with last year's? / B: Way milder—we haven't even pulled out our heavy snow boots yet.", "tr": "A: Bu kış geçen yılkiyle kıyaslandığında nasıl? / B: Çok daha ılıman—kalın kar botlarımızı henüz çıkarmadık bile." },
+      { "k": "q", "en": "Why do we constantly compare our messy behind-the-scenes with other people's highlight reels?", "tr": "Kendi dağınık kamera arkamızı neden durmadan başkalarının en parlak anlarıyla kıyaslıyoruz?" },
+      { "k": "warn", "l": "Edat tuzağı: compare than değil", "bad": "Compare this phone's battery than the older model.", "good": "Compare this phone's battery with the older model.", "en": "Compared to five years ago, solar panels now cost a fraction of what they used to.", "tr": "Beş yıl öncesiyle kıyaslandığında güneş panelleri artık eskisinin çok küçük bir kesrine mal oluyor.", "n": "'Compare' ardından 'than' değil 'with' (fark/benzerlik incelemesi) veya 'to' (benzetme / 'compared to') kullanılır." }
+    ]
+  },
+  "ED-304": {
+    "exs": [
+      { "k": "ex", "en": "Running a remote team feels vastly different from managing everyone under one roof.", "tr": "Uzaktan çalışan bir ekibi yönetmek herkesi tek çatı altında yönetmekten bambaşka hissettiriyor." },
+      { "k": "sense", "l": "Beklenenden farklı", "en": "The final paint shade looked slightly different from the tiny swatch under store lights.", "tr": "Nihai boya tonu mağaza ışıklarının altındaki küçük karteladan biraz farklı göründü." },
+      { "k": "dial", "en": "A: Is spoken Arabic in Morocco very different from Lebanon? / B: Surprisingly different—some everyday slang words aren't even close.", "tr": "A: Fas'ta konuşulan Arapça Lübnan'dakinden çok farklı mı? / B: Şaşırtıcı derecede farklı—bazı günlük argo kelimeler yakın bile değil." },
+      { "k": "q", "en": "How is your daily routine today different from what it looked like five years ago?", "tr": "Bugünkü günlük rutinin beş yıl önceki halinden nasıl farklı?" },
+      { "k": "warn", "l": "Edat tuzağı: different with değil!", "bad": "This coffee tastes different with the one we had yesterday.", "good": "This coffee tastes different from the one we had yesterday.", "en": "Her approach to teaching grammar is refreshing because it's so different from dry textbook drills.", "tr": "Gramer öğretme yaklaşımı kuru ders kitabı alıştırmalarından çok farklı olduğu için ferahlatıcı.", "n": "'Different with' yanlıştır! En güvenli ve evrensel kullanım daima 'different from'dur." }
+    ]
+  },
+  "ED-305": {
+    "exs": [
+      { "k": "ex", "en": "Millions of office workers suffer from lower-back stiffness after years of slumped chairs.", "tr": "Milyonlarca ofis çalışanı yıllarca kambur oturduktan sonra bel tutulmasından muzdarip oluyor." },
+      { "k": "sense", "l": "Ekonomik / yapısal sıkıntı", "en": "Historic coastal towns often suffer from severe water shortages at the peak of August.", "tr": "Tarihi sahil kasabaları ağustos zirvesinde sıkça ciddi su sıkıntısı çekiyor." },
+      { "k": "dial", "en": "A: Why are your eyes so red today? / B: I suffer from brutal cedar-pollen allergies every April.", "tr": "A: Gözlerin bugün neden bu kadar kızarık? / B: Her nisan şiddetli sedir poleni alerjisinden çekiyorum." },
+      { "k": "q", "en": "Did you suffer from terrible jet lag after flying back from Tokyo?", "tr": "Tokyo'dan dönüş uçuşundan sonra berbat saat farkı yorgunluğu çektin mi?" },
+      { "k": "warn", "l": "Edat kuralı: suffer from + hastalık/sorun", "bad": "He has suffered of insomnia since winter.", "good": "He has suffered from insomnia since winter.", "en": "Small local shops suffered from a sharp drop in foot traffic during the street repairs.", "tr": "Küçük yerel dükkânlar cadde onarımı sırasında yaya trafiğindeki sert düşüşten zarar gördü.", "n": "Hastalık, ağrı veya kronik bir sorundan çekmek için 'of' değil mutlaka 'suffer from' kullanılır." }
+    ]
+  },
+  "ED-306": {
+    "exs": [
+      { "k": "ex", "en": "Physical therapy helped the midfielder recover from his knee surgery two months ahead of schedule.", "tr": "Fizik tedavi orta saha oyuncusunun diz ameliyatından planlanandan iki ay önce toparlanmasına yardımcı oldu." },
+      { "k": "sense", "l": "Şok / kriz atlatmak", "en": "It took the small coastal bakery nearly a year to recover from the winter storm damage.", "tr": "Küçük sahil fırınının kış fırtınasının hasarından toparlanması neredeyse bir yıl sürdü." },
+      { "k": "dial", "en": "A: How's your voice holding up after losing it last week? / B: Much better—I'm finally recovering from that awful laryngitis.", "tr": "A: Geçen hafta sesin kısıldıktan sonra şimdi nasıl? / B: Çok daha iyi—o berbat larenjitten nihayet toparlanıyorum." },
+      { "k": "q", "en": "How many days does it usually take your legs to recover from a steep mountain hike?", "tr": "Bacaklarının dik bir dağ yürüyüşünden toparlanması genelde kaç gün sürüyor?" },
+      { "k": "warn", "l": "Dönüşlü zamir yok: recover myself değil!", "bad": "She recovered herself from the fever quickly.", "good": "She recovered from the fever quickly.", "en": "My wallet is still recovering from buying flights for four weddings in one summer.", "tr": "Cüzdanım tek bir yazda dört düğün için uçak bileti almanın etkisinden hâlâ toparlanıyor.", "n": "'Recover' dönüşlü zamir ('myself/himself') almaz; doğrudan 'recover from + hastalık/olay' şeklinde kullanılır." }
+    ]
+  },
+  "ED-307": {
+    "exs": [
+      { "k": "ex", "en": "A sturdy rubber seal prevents rainwater from seeping under the balcony door.", "tr": "Sağlam bir kauçuk fitil yağmur suyunun balkon kapısının altından sızmasını engelliyor." },
+      { "k": "sense", "l": "Zaman / koşul engeli", "en": "Heavy snow prevented the early morning delivery vans from reaching the mountain villages.", "tr": "Yoğun kar sabah erken saatteki kargo minibüslerinin dağ köylerine ulaşmasını engelledi." },
+      { "k": "dial", "en": "A: Why did you install motion lights along the driveway? / B: Partly for safety, and partly to prevent anyone from tripping on the steps.", "tr": "A: Garaj yoluna neden hareket sensörlü ışık taktırdın? / B: Kısmen güvenlik, kısmen de kimsenin basamaklarda takılıp düşmesini önlemek için." },
+      { "k": "q", "en": "What daily habit prevents you from burning out during super busy months?", "tr": "Çok yoğun aylarda tükenmeni engelleyen günlük alışkanlığın nedir?" },
+      { "k": "warn", "l": "Yapı tuzağı: prevent someone to do değil!", "bad": "The locked gate prevented us to enter the yard.", "good": "The locked gate prevented us from entering the yard.", "en": "Never let perfectionism prevent you from shipping your very first version.", "tr": "Mükemmeliyetçiliğin ilk sürümünü yayınlamanı engellemesine asla izin verme.", "n": "'Prevent' ASLA 'to + fiil' almaz; mutlaka 'prevent + kişi/şey + from + -ing' şeklinde kurulur!" }
+    ]
+  },
+  "ED-308": {
+    "exs": [
+      { "k": "ex", "en": "I borrowed a heavy electric drill from my downstairs neighbor to hang the bookshelves.", "tr": "Kitap raflarını asmak için alt kat komşumdan güçlü bir elektrikli matkap ödünç aldım." },
+      { "k": "sense", "l": "Fikir / sözcük ödünç almak", "en": "English has borrowed thousands of everyday words from French, Arabic, and Japanese.", "tr": "İngilizce Fransızca, Arapça ve Japoncadan binlerce günlük kelime ödünç almıştır." },
+      { "k": "dial", "en": "A: Where did you get that awesome vintage trench coat? / B: I borrowed it from my mom's closet—she bought it in 1989!", "tr": "A: O harika nostaljik trençkotu nereden buldun? / B: Annemin dolabından ödünç aldım—1989'da almış!" },
+      { "k": "q", "en": "Could I borrow your spare USB-C cable from your backpack for twenty minutes?", "tr": "Yirmi dakikalığına sırt çantandan yedek USB-C kablonu ödünç alabilir miyim?" },
+      { "k": "warn", "l": "Yön tuzağı: borrow (almak) vs lend (vermek)", "bad": "Can you borrow me your umbrella until tomorrow?", "good": "Can I borrow your umbrella from you until tomorrow?", "en": "Rule number one of borrowing tools from friends is returning them cleaner than you got them.", "tr": "Arkadaşlardan alet ödünç almanın bir numaralı kuralı onları aldığından daha temiz geri vermektir.", "n": "'Borrow from' = ödünç ALMAK; 'lend to' = ödünç VERMEK! 'Borrow me' yanlıştır, 'Lend me' veya 'Can I borrow ... from you?' denir." }
+    ]
+  },
+  "ED-309": {
+    "exs": [
+      { "k": "ex", "en": "My mother still worries about whether I'm eating enough warm soup even though I'm thirty-two.", "tr": "Otuz iki yaşında olmama rağmen annem hâlâ yeterince sıcak çorba içip içmediğim için endişeleniyor." },
+      { "k": "sense", "l": "Gelecek / iş kaygısı", "en": "Don't worry about sounding completely native—clarity and rhythm matter far more.", "tr": "Tamamen ana dili gibi konuşmak için dert etme—anlaşılırlık ve ritim çok daha önemlidir." },
+      { "k": "dial", "en": "A: Did I accidentally break your ceramic mug? / B: Honestly, don't worry about it—I have six more in the cupboard.", "tr": "A: Yanlışlıkla seramik kupanı mı kırdım? / B: Cidden hiç dert etme—dolapta altı tane daha var." },
+      { "k": "q", "en": "Why do we spend so much energy worrying about things that never actually happen?", "tr": "Aslında hiç gerçekleşmeyen şeyler için neden bu kadar enerji harcayıp endişeleniyoruz?" },
+      { "k": "warn", "l": "Edat tuzağı: worry for yerine worry about", "bad": "She always worries for her exams a month early.", "good": "She always worries about her exams a month early.", "en": "Let's finish fixing today's bug first and worry about next quarter's roadmap on Monday.", "tr": "Önce bugünkü hatayı düzeltmeyi bitirelim, gelecek çeyreğin yol haritasını pazartesi düşünürüz.", "n": "Türkçe '...için endişelenmek' yüzünden 'worry for' yerine neredeyse her bağlamda 'worry about' kullanılır." }
+    ]
+  },
+  "ED-310": {
+    "exs": [
+      { "k": "ex", "en": "Everyone in our apartment building complained about the elevator rattling until the technician swapped the cable.", "tr": "Teknisyen halatı değiştirene kadar apartmandaki herkes asansörün sarsılmasından şikayet etti." },
+      { "k": "sense", "l": "Birine bir şeyden şikayet etmek", "en": "Customers complained to the airline about waiting three hours on the tarmac with no water.", "tr": "Müşteriler susuz şekilde pistte üç saat beklemekten havayoluna şikayetçi oldu." },
+      { "k": "dial", "en": "A: How's your new standing desk working out? / B: Great—I can't complain about my posture anymore!", "tr": "A: Yeni ayakta çalışma masan nasıl gidiyor? / B: Harika—artık duruşumdan şikayet edemem!" },
+      { "k": "q", "en": "Do you actually complain about cold food at a restaurant, or just quietly eat it?", "tr": "Restoranda soğuk gelen yemekten gerçekten şikayet eder misin yoksa sessizce yer misin?" },
+      { "k": "warn", "l": "Edat tuzağı: complain from değil!", "bad": "He kept complaining from his noisy upstairs neighbors.", "good": "He kept complaining about his noisy upstairs neighbors.", "en": "Instead of complaining about the outdated handbook, she rewrote it in a single afternoon.", "tr": "Eskimiş el kitabından şikayet etmek yerine onu tek bir öğleden sonrada baştan yazdı.", "n": "Türkçe '...den şikayet etmek' yüzünden 'complain from' demek çok yaygın bir hatadır; doğrusu 'complain about' (ağrı/hastalıkta 'complain of')." }
+    ]
+  },
+  "ED-311": {
+    "exs": [
+      { "k": "ex", "en": "You can tell within five minutes when a teacher genuinely cares about their students.", "tr": "Bir öğretmenin öğrencilerini gerçekten önemsediğini beş dakika içinde anlayabilirsin." },
+      { "k": "sense", "l": "Bakımını üstlenmek / kibarca istemek (care for)", "en": "She moved back to Bursa for a year to care for her elderly grandfather after his surgery.", "tr": "Ameliyatından sonra yaşlı dedesine bakmak için bir yıllığına Bursa'ya geri taşındı." },
+      { "k": "dial", "en": "A: Would you care for another splash of hot tea? / B: Yes please—thanks for always caring about the little details!", "tr": "A: Biraz daha sıcak çay arzu eder misiniz? / B: Evet lütfen—küçük detaylara hep özen gösterdiğin için sağ ol!" },
+      { "k": "q", "en": "Which environmental issue do you care about deeply enough to change your daily habits?", "tr": "Günlük alışkanlıklarını değiştirecek kadar derinden önemsediğin çevre sorunu hangisi?" },
+      { "k": "warn", "l": "Anlam ayrımı: care about vs care for", "bad": "I don't care for what strangers write online.", "good": "I don't care about what strangers write online.", "en": "Customers stay loyal to brands that clearly care about product durability, not just flashy ads.", "tr": "Müşteriler sadece gösterişli reklamlara değil, ürün dayanıklılığına açıkça önem veren markalara sadık kalır.", "n": "'Care about' = önemsemek, umursamak; 'care for' = bakımını üstlenmek ('care for a patient') veya kibar soru ('Would you care for tea?')." }
+    ]
+  },
+  "ED-312": {
+    "exs": [
+      { "k": "ex", "en": "Last night I dreamed about showing up to my final math exam wearing bedroom slippers.", "tr": "Dün gece final matematik sınavına ev terlikleriyle geldiğimi rüyamda gördüm." },
+      { "k": "sense", "l": "Hayalini kurmak (dream about / of)", "en": "Ever since he was ten, he has dreamed about opening a tiny neighborhood cinema.", "tr": "On yaşından beri küçük bir mahalle sineması açmanın hayalini kuruyor." },
+      { "k": "dial", "en": "A: Why are you smiling over your coffee this morning? / B: I dreamed about sailing around the Greek islands and woke up weirdly relaxed.", "tr": "A: Bu sabah kahvenin başında neden gülümsüyorsun? / B: Rüyamda Yunan adalarında yelken açtığımı gördüm ve tuhaf biçimde dinlenmiş uyandım." },
+      { "k": "q", "en": "What's a wild career or adventure you secretly still dream about trying someday?", "tr": "Bir gün denemenin hayalini gizliden gizliye hâlâ kurduğun çılgın kariyer veya macera ne?" },
+      { "k": "warn", "l": "Edat + '-ing': dream about + isim / -ing", "bad": "She dreams to live in a wooden cabin someday.", "good": "She dreams about living in a wooden cabin someday.", "en": "Even after retiring, the old carpenter still dreams about fresh cedar shavings.", "tr": "Emekli olduktan sonra bile yaşlı marangoz hâlâ taze sedir talaşlarının hayalini kuruyor.", "n": "'Dream' ardından 'to + fiil' gelmez; mutlaka 'dream about / of + isim / -ing' kullanılır!" }
+    ]
+  },
+  "ED-313": {
+    "exs": [
+      { "k": "ex", "en": "I don't want a bigger apartment—I just want to live somewhere with morning sun.", "tr": "Daha büyük bir daire istemiyorum—sadece sabah güneşi alan bir yerde yaşamak istiyorum." },
+      { "k": "sense", "l": "Başkasının bir şey yapmasını istemek", "en": "She wants her team to take Fridays offline so everyone returns sharp on Monday.", "tr": "Herkesin pazartesi dinç dönmesi için ekibinin cumaları çevrimdışı olmasını istiyor." },
+      { "k": "dial", "en": "A: Do you want a quick espresso, or do you want to grab a full breakfast? / B: Honestly, I want to sit down for real eggs and fresh simit.", "tr": "A: Hızlı bir espresso mu istersin yoksa tam bir kahvaltı mı yapmak istersin? / B: Açıkçası oturup gerçek yumurta ve taze simit yemek istiyorum." },
+      { "k": "q", "en": "What new skill do you want to master before the end of this year?", "tr": "Bu yıl bitmeden hangi yeni beceride ustalaşmak istiyorsun?" },
+      { "k": "warn", "l": "Kalıp tuzağı: want + -ing veya want that olmaz!", "bad": "I want that you come with us tonight.", "good": "I want you to come with us tonight.", "en": "Every traveler wants clean maps and wants to avoid surprise roaming fees.", "tr": "Her gezgin net haritalar ister ve sürpriz dolaşım ücretlerinden kaçınmak ister.", "n": "'Want + isim' (want coffee), 'want to + fiil' (want to go) ve 'want + kişi + to + fiil' (want you to come)! Asla 'want that...' denmez." }
+    ]
+  },
+  "ED-314": {
+    "exs": [
+      { "k": "ex", "en": "Few recent graduates can afford a downtown studio without splitting rent with a roommate.", "tr": "Çok az yeni mezun ev arkadaşıyla kirayı bölüşmeden şehir merkezinde bir stüdyoyu karşılayabiliyor." },
+      { "k": "sense", "l": "Zaman / risk açısından göze alamamak", "en": "With the launch two days away, we simply can't afford to waste another hour on logos.", "tr": "Lansmana iki gün kala logolarla bir saat daha harcamayı kesinlikle göze alamayız." },
+      { "k": "dial", "en": "A: Why didn't you upgrade to the pro camera body yet? / B: I can afford the body, just not the lenses—I can't afford to buy both at once.", "tr": "A: Henüz profesyonel kamera gövdesine neden geçmedin? / B: Gövdeye gücüm yetiyor ama lenslere yetmiyor—ikisini birden almayı karşılayamam." },
+      { "k": "q", "en": "Can a small family bakery really afford to stay open twenty-four hours a day?", "tr": "Küçük bir aile fırını gerçekten günde yirmi dört saat açık kalmayı karşılayabilir mi?" },
+      { "k": "warn", "l": "Mastar kuralı: afford + -ing değil, afford to + fiil", "bad": "We can't afford moving into a bigger office yet.", "good": "We can't afford to move into a bigger office yet.", "en": "Buying a reliable used bike meant he could afford a helmet, lock, and lights too.", "tr": "Güvenilir ikinci el bir bisiklet almak kask, kilit ve ışıkları da karşılayabilmesini sağladı.", "n": "İsim doğrudan gelir ('afford a car'), fiil ise mutlaka 'to' ile bağlanır ('afford to buy'); çoğunlukla 'can / could / be able to' ile kullanılır." }
+    ]
+  },
+  "ED-315": {
+    "exs": [
+      { "k": "ex", "en": "I try to avoid drinking espresso after three so I don't stare at the ceiling at midnight.", "tr": "Gece yarısı tavana bakmamak için üçten sonra espresso içmekten kaçınmaya çalışıyorum." },
+      { "k": "sense", "l": "Hata / çatışma önlemek", "en": "Writing down exact numbers avoids misunderstanding each other once the invoice arrives.", "tr": "Kesin rakamları yazmak fatura geldiğinde birbirimizi yanlış anlamaktan kaçınmamızı sağlar." },
+      { "k": "dial", "en": "A: Why did you take the longer ferry route today? / B: To avoid sitting in bumper-to-bumper bridge traffic for an hour.", "tr": "A: Bugün neden daha uzun olan vapur rotasını seçtin? / B: Bir saat boyunca tampon tampona köprü trafiğinde beklemekten kaçınmak için." },
+      { "k": "q", "en": "Which household chore do you keep trying to avoid doing until the absolute last minute?", "tr": "Son saniyeye kadar yapmaktan kaçınıp durduğun ev işi hangisi?" },
+      { "k": "warn", "l": "Gerund şartı: avoid to + fiil ASLA olmaz!", "bad": "She avoided to answer the awkward question.", "good": "She avoided answering the awkward question.", "en": "Always avoid clicking unverified payment links inside unexpected text messages.", "tr": "Beklenmedik kısa mesajlardaki doğrulanmamış ödeme bağlantılarına tıklamaktan her zaman kaçın.", "n": "'Avoid' fiili ardından ASLA 'to + fiil' almaz; mutlaka '-ing' (veya doğrudan isim) alır: 'avoid doing something'." }
+    ]
+  },
+  "ED-316": {
+    "exs": [
+      { "k": "ex", "en": "My dad genuinely enjoys fixing squeaky doors and loose cabinet hinges on weekends.", "tr": "Babam hafta sonları gıcırdayan kapıları ve gevşek dolap menteşelerini tamir etmekten gerçekten keyif alıyor." },
+      { "k": "sense", "l": "Yeni deneyimin tadını çıkarmak", "en": "Once she stopped worrying about perfection, she started enjoying sketching strangers on the train.", "tr": "Mükemmelliği dert etmeyi bırakınca trende yabancıların karakalemini çizmekten keyif almaya başladı." },
+      { "k": "dial", "en": "A: Do you actually enjoy cooking for twelve people on holidays? / B: Weirdly yes—as long as somebody else handles the dishes!", "tr": "A: Bayramlarda on iki kişiye yemek yapmaktan gerçekten zevk alıyor musun? / B: Tuhaf biçimde evet—bulaşıkları başka biri hallettiği sürece!" },
+      { "k": "q", "en": "What quiet morning ritual do you enjoy doing before anyone else wakes up?", "tr": "Başka kimse uyanmadan önce yapmaktan keyif aldığın sakin sabah ritüelin ne?" },
+      { "k": "warn", "l": "Gerund şartı: enjoy to + fiil ASLA olmaz!", "bad": "I really enjoy to walk along the seafront at dusk.", "good": "I really enjoy walking along the seafront at dusk.", "en": "We enjoyed chatting with the local ceramic artist so much that we nearly missed our ferry.", "tr": "Yerel seramik sanatçısıyla sohbet etmekten o kadar keyif aldık ki vapurumuzu az kalsın kaçırıyorduk.", "n": "'Like to do' mümkündür ama 'enjoy' ardından ASLA 'to + fiil' gelmez; daima 'enjoy + -ing'!" }
+    ]
+  },
+  "ED-317": {
+    "exs": [
+      { "k": "ex", "en": "The guide suggested visiting the amphitheater right at opening time before the tour buses arrive.", "tr": "Rehber tur otobüsleri gelmeden tam açılış saatinde amfitiyatroyu ziyaret etmeyi önerdi." },
+      { "k": "sense", "l": "Alternatif çözüm sunmak", "en": "When the café ran out of filter coffee, the barista suggested trying their cold brew instead.", "tr": "Kafede filtre kahve bitince barista onun yerine soğuk demlemelerini denemeyi önerdi." },
+      { "k": "dial", "en": "A: Our outdoor picnic just got rained out—what now? / B: I suggest ordering warm pide and playing board games on the living room rug.", "tr": "A: Açık hava pikniğimiz yağmura kurban gitti—şimdi ne yapalım? / B: Sıcak pide söyleyip oturma odası halısında kutu oyunu oynamayı öneriyorum." },
+      { "k": "q", "en": "Would you suggest booking a sleeper train or flying between Vienna and Venice?", "tr": "Viyana ile Venedik arasında yataklı tren ayırtmayı mı yoksa uçmayı mı önerirsin?" },
+      { "k": "warn", "l": "Klasik tuzak: suggest someone to do ASLA olmaz!", "bad": "She suggested me to read that novel first.", "good": "She suggested reading that novel first.", "en": "The physical therapist suggested stretching for five minutes after every long drive.", "tr": "Fizyoterapist her uzun araba yolculuğundan sonra beş dakika esneme yapmayı önerdi.", "n": "'Suggest' asla 'suggest me to do' almaz! Ya 'suggest + -ing' ya da kişi belirtilecekse 'suggest that + özne + fiil' ('suggested that I read...')." }
+    ]
+  },
+  "ED-318": {
+    "exs": [
+      { "k": "ex", "en": "She finally finished writing her master's thesis at three in the morning and slept until noon.", "tr": "Yüksek lisans tezini yazmayı nihayet sabaha karşı üçte bitirdi ve öğlene kadar uyudu." },
+      { "k": "sense", "l": "Sırayla tamamlanan iş", "en": "Wait until the paint finishes drying completely before hanging the mirror back up.", "tr": "Aynayı tekrar asmadan önce boyanın tamamen kurumasının bitmesini bekle." },
+      { "k": "dial", "en": "A: Did you finish editing the wedding photos yet? / B: Just exported the final folder—sending you the link now!", "tr": "A: Düğün fotoğraflarını düzenlemeyi bitirdin mi henüz? / B: Son klasörü az önce dışa aktardım—bağlantıyı şimdi atıyorum!" },
+      { "k": "q", "en": "What long book did you feel ridiculously proud of once you finished reading it?", "tr": "Okumayı bitirdiğinde kendinle acayip gurur duyduğun uzun kitap hangisiydi?" },
+      { "k": "warn", "l": "Gerund şartı: finish to + fiil ASLA olmaz!", "bad": "Let me know when you finish to review the slides.", "good": "Let me know when you finish reviewing the slides.", "en": "Once you finish brushing your teeth, pick out one storybook from the shelf.", "tr": "Dişlerini fırçalamayı bitirdiğinde raftan bir masal kitabı seç.", "n": "'Start to do' mümkündür ama 'finish' ardından asla 'to + fiil' gelmez; mutlaka 'finish + -ing' kullanılır!" }
+    ]
+  },
+  "ED-319": {
+    "exs": [
+      { "k": "ex", "en": "Even after three rejections, she kept submitting her illustrations until a publisher said yes.", "tr": "Üç ret cevabından sonra bile bir yayınevi evet diyene kadar çizimlerini göndermeye devam etti." },
+      { "k": "sense", "l": "Tekrarlanan sinir bozucu alışkanlık", "en": "I keep forgetting to bring reusable bags whenever I dash into the grocery store.", "tr": "Markete ne zaman hızlıca girsem bez çantalarımı getirmeyi unutup duruyorum." },
+      { "k": "dial", "en": "A: Why does the hallway sensor light keep flickering every ten seconds? / B: The bulb's dying—I'll swap it out after dinner.", "tr": "A: Koridor sensörlü ışığı neden on saniyede bir yanıp sönüp duruyor? / B: Ampul bitiyor—yemekten sonra değiştiririm." },
+      { "k": "q", "en": "Which song has been stuck in your head so hard that you keep humming it all day?", "tr": "Aklına o kadar takılıp da bütün gün mırıldanıp durduğun şarkı hangisi?" },
+      { "k": "warn", "l": "Gerund şartı: keep to + fiil değil", "bad": "Keep to practice ten minutes a day and you'll soar.", "good": "Keep practicing ten minutes a day and you'll soar.", "en": "If you keep showing up consistently, tiny daily gains quietly add up to fluency.", "tr": "İstikrarlı biçimde çalışmaya devam edersen küçük günlük kazanımlar sessizce akıcılığa dönüşür.", "n": "'Sürekli yapmak / devam etmek' için mutlaka 'keep + -ing' (veya 'keep on + -ing') kullanılır." }
+    ]
+  },
+  "ED-320": {
+    "exs": [
+      { "k": "ex", "en": "Honestly, I don't mind commuting by train as long as I can grab a window seat and read.", "tr": "Pencere kenarı bir yer bulup okuyabildiğim sürece trenle işe gidip gelmeyi açıkçası hiç dert etmem." },
+      { "k": "sense", "l": "Kibar rica (Would you mind + -ing?)", "en": "Would you mind closing the window just an inch? There's a chilly draft back here.", "tr": "Pencereyi bir parmak kapatmanızın bir sakıncası var mı? Buraya serin bir cereyan vuruyor." },
+      { "k": "dial", "en": "A: Do you mind waiting five minutes while I grab my coat upstairs? / B: Not at all—take your time!", "tr": "A: Yukarıdan montumu alırken beş dakika beklemenin sakıncası var mı? / B: Hiç sorun değil—rahatına bak!" },
+      { "k": "q", "en": "Would you mind snapping a quick photo of us in front of the clock tower?", "tr": "Saat kulesinin önünde hızlıca bir fotoğrafımızı çekmenizin bir sakıncası olur mu?" },
+      { "k": "warn", "l": "Çift tuzak: mind + -ing + 'Not at all' cevabı!", "bad": "Would you mind to pass me the olive oil?", "good": "Would you mind passing me the olive oil?", "en": "She never minds helping a teammate debug a tricky problem right before lunch.", "tr": "Öğle yemeğinden hemen önce bir ekip arkadaşının zor bir hatasını ayıklamaya yardım etmeyi hiç sorun etmez.", "n": "'Mind' her zaman '-ing' alır! Ayrıca 'Do you mind...?' sorusuna kabul ederken 'Yes' değil 'No / Not at all' (hayır, sakıncası yok) denir!" }
+    ]
+  },
+  "ED-321": {
+    "exs": [
+      { "k": "ex", "en": "He finally admitted eating the last slice of cheesecake that had my name taped to it.", "tr": "Üzerinde adımın yapıştırılı olduğu son dilim cheesecake'i yediğini sonunda itiraf etti." },
+      { "k": "sense", "l": "Hatasını olgunlukla kabul etmek", "en": "The studio openly admitted rushing the mobile release and promised a free patch.", "tr": "Stüdyo mobil sürümü aceleye getirdiğini açıkça kabul etti ve ücretsiz bir yama sözü verdi." },
+      { "k": "dial", "en": "A: Come on, did you actually read the entire manual? / B: Fine, I admit skimming only the troubleshooting page!", "tr": "A: Hadi ama, gerçekten tüm kılavuzu okudun mu? / B: Tamam, sadece sorun giderme sayfasına göz gezdirdiğimi itiraf ediyorum!" },
+      { "k": "q", "en": "Why is it so oddly liberating once you admit not knowing the answer in a meeting?", "tr": "Bir toplantıda cevabı bilmediğini itiraf ettiğinde insan neden tuhaf biçimde rahatlıyor?" },
+      { "k": "warn", "l": "Gerund şartı: admit to + fiil değil (admit to + -ing mümkün)", "bad": "She admitted to break the glass pitcher.", "good": "She admitted breaking the glass pitcher.", "en": "Most cyclists admit secretly checking the weather app five times before a Sunday ride.", "tr": "Çoğu bisikletçi pazar sürüşünden önce hava durumu uygulamasını gizlice beş kez kontrol ettiğini itiraf ediyor.", "n": "'Admit' ardından yalın mastar ('to break') gelmez; ya doğrudan 'admit + -ing' ya da 'admit to + -ing' ('admitted to breaking') kullanılır." }
+    ]
+  },
+  "ED-322": {
+    "exs": [
+      { "k": "ex", "en": "Have you ever considered moving to a smaller coastal town where you can walk everywhere?", "tr": "Her yere yürüyerek gidebileceğin daha küçük bir sahil kasabasına taşınmayı hiç düşündün mü?" },
+      { "k": "sense", "l": "Seçeneği ciddi değerlendirmek", "en": "Our café is seriously considering adding weekend ceramic workshops upstairs.", "tr": "Kafemiz üst katta hafta sonu seramik atölyeleri eklemeyi ciddi olarak değerlendiriyor." },
+      { "k": "dial", "en": "A: Are you keeping your old hatchback another year? / B: Probably, though I've been considering switching to a hybrid.", "tr": "A: Eski hatchback arabanı bir yıl daha tutuyor musun? / B: Muhtemelen, ama hibrit araca geçmeyi değerlendiriyorum." },
+      { "k": "q", "en": "Would you ever consider learning a third language purely for travel?", "tr": "Sadece seyahat için üçüncü bir dil öğrenmeyi hiç düşünür müydün?" },
+      { "k": "warn", "l": "Gerund şartı: consider to + fiil ASLA olmaz!", "bad": "We considered to rent a camper van in August.", "good": "We considered renting a camper van in August.", "en": "Before buying brand-new gear, consider borrowing a friend's camera for a weekend.", "tr": "Sıfır ekipman almadan önce bir hafta sonluğuna bir arkadaşının kamerasını ödünç almayı düşün.", "n": "'Consider' ardından ASLA 'to + fiil' gelmez; mutlaka 'consider + -ing' (veya 'consider + isim') kullanılır!" }
+    ]
+  },
+  "ED-323": {
+    "exs": [
+      { "k": "ex", "en": "That quirky little maritime museum near the pier is definitely worth visiting on a rainy afternoon.", "tr": "İskeleye yakın o ilginç küçük denizcilik müzesi yağmurlu bir öğleden sonrada kesinlikle görülmeye değer." },
+      { "k": "sense", "l": "Uğraşmaya / okumaya değer", "en": "Even if you aren't into history, her latest biography is well worth reading.", "tr": "Tarihe meraklı olmasan bile son biyografisi fazlasıyla okumaya değer." },
+      { "k": "dial", "en": "A: Is the detour to the mountain hot springs worth driving an extra hour? / B: A hundred percent—the view alone makes it worth going.", "tr": "A: Dağ kaplıcalarına sapmak fazladan bir saat araba sürmeye değer mi? / B: Yüzde yüz—sırf manzarası bile gitmeye değer kılıyor." },
+      { "k": "q", "en": "Which hidden neighborhood spot in your city is truly worth checking out?", "tr": "Şehrinde gerçekten gidip görmeye değer gizli mahalle mekânı hangisi?" },
+      { "k": "warn", "l": "Gerund şartı: worth to see ASLA olmaz!", "bad": "That documentary is definitely worth to watch.", "good": "That documentary is definitely worth watching.", "en": "Good leather shoes are worth repairing rather than tossing after two winters.", "tr": "İyi deri ayakkabılar iki kış sonra atılmak yerine tamir ettirmeye değer.", "n": "'Worth' ardından asla 'to + fiil' gelmez ve edilgen yapıya da gerek yoktur: doğrudan 'worth + -ing' ('worth seeing / worth trying')." }
+    ]
+  },
+  "ED-324": {
+    "exs": [
+      { "k": "ex", "en": "He spent all his free time restoring an old wooden sailboat in his uncle's yard.", "tr": "Tüm boş vaktini amcasının bahçesinde eski bir ahşap yelkenliyi onararak geçirdi." },
+      { "k": "sense", "l": "Beceriyi geliştirerek vakit geçirmek", "en": "Kids who spend time drawing with real pencils develop sharper spatial intuition.", "tr": "Gerçek kalemlerle çizim yaparak vakit geçiren çocuklar daha keskin mekânsal sezgi geliştirir." },
+      { "k": "dial", "en": "A: How did your Turkish pronunciation get so clean so fast? / B: I spent time shadowing short news clips every morning on the tram.", "tr": "A: Türkçe telaffuzun bu kadar çabuk nasıl bu kadar temiz oldu? / B: Her sabah tramvayda kısa haber kesitlerini tekrarlayarak vakit geçirdim." },
+      { "k": "q", "en": "How much time do you spend cooking from scratch during a typical week?", "tr": "Tipik bir haftada sıfırdan yemek yaparak ne kadar zaman geçiriyorsun?" },
+      { "k": "warn", "l": "Gerund şartı: spend time to do değil!", "bad": "Don't spend time to refresh your inbox every minute.", "good": "Don't spend time refreshing your inbox every minute.", "en": "Spending quality time walking without your phone clears mental clutter faster than coffee.", "tr": "Telefonsuz yürüyüş yaparak kaliteli zaman geçirmek zihinsel dağınıklığı kahveden hızlı temizler.", "n": "'Spend time' ardından eylem gelirse 'to' kullanılmaz; doğrudan '-ing' gelir: 'spend time doing something'." }
+    ]
+  },
+  "ED-325": {
+    "exs": [
+      { "k": "ex", "en": "Whenever I smell warm cinnamon rolls drifting from a bakery, I can't help smiling.", "tr": "Bir fırından sıcak tarçınlı çörek kokusu geldiğinde gülümsemeden edemiyorum." },
+      { "k": "sense", "l": "Geçmiş zaman: couldn't help + -ing", "en": "I couldn't help noticing that the waiter spoke four different languages effortlessly.", "tr": "Garsonun dört farklı dili zahmetsizce konuştuğunu fark etmeden edemedim." },
+      { "k": "dial", "en": "A: Why are you peeking at the tracking map every ten minutes? / B: Sorry, I can't help checking—my new espresso grinder arrives today!", "tr": "A: Kargo takip haritasına neden on dakikada bir bakıyorsun? / B: Kusura bakma, kontrol etmeden duramıyorum—yeni kahve öğütücüm bugün geliyor!" },
+      { "k": "q", "en": "What catchy nineties pop song can you never help singing along to in the car?", "tr": "Arabada eşlik etmeden asla duramadığın akılda kalıcı doksanlar pop şarkısı hangisi?" },
+      { "k": "warn", "l": "Anlam + yapı: 'yardım etmek' değil, can't help + -ing!", "bad": "I couldn't help to cry during the farewell toast.", "good": "I couldn't help crying during the farewell toast.", "en": "When a toddler waves furiously from a bus window, you just can't help waving back.", "tr": "Bir küçük çocuk otobüs camından hararetle el salladığında karşılık vermeden edemezsin.", "n": "Buradaki 'help' yardım etmek değil 'kendini tutamamak' demektir ve mutlaka '-ing' alır ('can't help laughing')." }
+    ]
+  },
+  "ED-326": {
+    "exs": [
+      { "k": "ex", "en": "After six gray months, everyone in town is looking forward to eating dinner outdoors again.", "tr": "Altı gri aydan sonra şehirdeki herkes akşam yemeğini yeniden açık havada yemeyi dört gözle bekliyor." },
+      { "k": "sense", "l": "E-posta kapanışı (resmi/yarı resmi)", "en": "Thank you for your thoughtful note—I look forward to hearing your thoughts next week.", "tr": "Nazik mesajınız için teşekkürler—gelecek hafta görüşlerinizi duymayı sabırsızlıkla bekliyorum." },
+      { "k": "dial", "en": "A: Ready for the autumn film festival next Friday? / B: So ready—I've been looking forward to watching that Japanese documentary all year!", "tr": "A: Gelecek cuma sonbahar film festivaline hazır mısın? / B: Hem de nasıl—bütün yıl o Japon belgeselini izlemeyi dört gözle bekliyorum!" },
+      { "k": "q", "en": "What small weekend plan are you most looking forward to enjoying?", "tr": "Tadını çıkarmayı en çok dört gözle beklediğin küçük hafta sonu planı ne?" },
+      { "k": "warn", "l": "1 numaralı 'to + -ing' tuzağı: look forward to + -ing!", "bad": "I look forward to meet you in Istanbul.", "good": "I look forward to meeting you in Istanbul.", "en": "She's really looking forward to swimming in the warm Aegean sea next Monday.", "tr": "Gelecek pazartesi ılık Ege denizinde yüzmeyi gerçekten dört gözle bekliyor.", "n": "Buradaki 'to' mastar değil EDATTIR! Bu yüzden ardından asla yalın fiil ('meet') gelmez, mutlaka '-ing' ('meeting') veya isim gelir!" }
+    ]
+  },
+  "ED-327": {
+    "exs": [
+      { "k": "ex", "en": "Driving on the left side of the road felt terrifying at first, then I got used to navigating roundabouts.", "tr": "Yolun solundan araba sürmek başta korkutucuydu, sonra döner kavşakları geçmeye alıştım." },
+      { "k": "sense", "l": "Yeni alışkanlığa adapte olma süreci", "en": "Give yourself two weeks to get used to typing on an ergonomic split keyboard.", "tr": "Ergonomik bölünmüş klavyede yazmaya alışmak için kendine iki hafta tanı." },
+      { "k": "dial", "en": "A: How's the new night shift treating you? / B: Rough during week one, though I'm finally getting used to sleeping during the day.", "tr": "A: Yeni gece vardiyası nasıl gidiyor? / B: İlk hafta zordu ama sonunda gündüz uyumaya alışıyorum." },
+      { "k": "q", "en": "How long did it take you to get used to living away from your hometown?", "tr": "Memleketinden uzakta yaşamaya alışman ne kadar sürdü?" },
+      { "k": "warn", "l": "Edat 'to' + '-ing': get used to + -ing!", "bad": "You'll quickly get used to drink tea without sugar.", "good": "You'll quickly get used to drinking tea without sugar.", "en": "Once you get used to biking to work, sitting in traffic feels unthinkable.", "tr": "İşe bisikletle gitmeye bir kez alışınca trafikte beklemek akıl almaz geliyor.", "n": "'Get used to' alışma SÜRECİNİ anlatır ve içindeki 'to' edattır; bu yüzden ardından mutlaka '-ing' ('drinking') gelir!" }
+    ]
+  },
+  "ED-328": {
+    "exs": [
+      { "k": "ex", "en": "Growing up with four siblings meant she was completely used to studying in a noisy living room.", "tr": "Dört kardeşle büyümek gürültülü bir oturma odasında ders çalışmaya tamamen alışkın olması demekti." },
+      { "k": "sense", "l": "Alışkın olmamak", "en": "I'm not used to eating dinner at ten o'clock at night like locals in Madrid do.", "tr": "Madrid'deki yerliler gibi akşam yemeğini gece onda yemeye alışkın değilim." },
+      { "k": "dial", "en": "A: Aren't your legs sore after carrying groceries up five flights? / B: Not anymore—I'm totally used to climbing those stairs now.", "tr": "A: Beş kat merdivenden market poşeti taşıdıktan sonra bacakların ağrımıyor mu? / B: Artık değil—o merdivenleri çıkmaya tamamen alışkınım." },
+      { "k": "q", "en": "Are you used to speaking English on video calls without getting nervous?", "tr": "Görüntülü görüşmelerde gerilmeden İngilizce konuşmaya alışkın mısın?" },
+      { "k": "warn", "l": "Altın fark: 'used to do' vs 'be used to doing'", "bad": "She is used to wake up before dawn.", "good": "She is used to waking up before dawn.", "en": "Emergency doctors are used to making calm decisions under intense time pressure.", "tr": "Acil servis doktorları yoğun zaman baskısı altında sakin kararlar vermeye alışkındır.", "n": "'She used to wake up early' = eskiden erken kalkardı (artık değil); 'She is used to waking up early' = erken kalkmaya alışkın!" }
+    ]
+  },
+  "ED-329": {
+    "exs": [
+      { "k": "ex", "en": "Even with a dead GPS and paper map, we somehow managed to find the hidden vineyard.", "tr": "Ölü GPS ve kâğıt haritayla bile o gizli üzüm bağını bir şekilde bulmayı başardık." },
+      { "k": "sense", "l": "Zor şartta yetiştirmek", "en": "How did she manage to bake three cakes and finish her presentation in one evening?", "tr": "Tek bir akşamda üç kek pişirip bir de sunumunu bitirmeyi nasıl başardı?" },
+      { "k": "dial", "en": "A: Did you manage to grab seats on the sold-out ferry? / B: Barely—two cancellations popped up five minutes before boarding!", "tr": "A: Tükenen vapurda yer kapmayı başarabildin mi? / B: Zar zor—binişten beş dakika önce iki iptal çıktı!" },
+      { "k": "q", "en": "Did you manage to get any sleep on that red-eye flight?", "tr": "O gece uçuşunda biraz olsun uyumayı başarabildin mi?" },
+      { "k": "warn", "l": "Mastar şartı: manage + -ing değil, manage to + fiil", "bad": "We finally managed fixing the leaking pipe.", "good": "We finally managed to fix the leaking pipe.", "en": "He dropped his phone from the balcony and somehow managed to crack only the screen protector.", "tr": "Telefonunu balkondan düşürdü ama bir şekilde sadece ekran koruyucuyu çatlatmayı başardı.", "n": "'Succeed in + -ing' iken 'manage' daima 'to + yalın fiil' alır ve 'zor da olsa başarmak' nüansı taşır." }
+    ]
+  },
+  "ED-330": {
+    "exs": [
+      { "k": "ex", "en": "After one rainy weekend testing tent camping, they decided to buy a small secondhand caravan.", "tr": "Yağmurlu bir hafta sonu çadır kampını denedikten sonra küçük ikinci el bir karavan almaya karar verdiler." },
+      { "k": "sense", "l": "Olumsuz karar: decide not to", "en": "We decided not to rent a car in Lisbon once we saw how narrow the tram hills were.", "tr": "Tramvay yokuşlarının ne kadar dar olduğunu görünce Lizbon'da araba kiralamamaya karar verdik." },
+      { "k": "dial", "en": "A: What made you decide to leave corporate consulting? / B: I realized I wanted to spend my thirties building a product of my own.", "tr": "A: Kurumsal danışmanlıktan ayrılmaya karar vermeni sağlayan ne oldu? / B: Otuzlu yaşlarımı kendi ürünümü inşa ederek geçirmek istediğimi fark ettim." },
+      { "k": "q", "en": "When did you decide to turn photography from a weekend hobby into a real career?", "tr": "Fotoğrafçılığı hafta sonu hobisinden gerçek bir kariyere dönüştürmeye ne zaman karar verdin?" },
+      { "k": "warn", "l": "Mastar şartı: decide + -ing ASLA olmaz!", "bad": "She decided taking a sabbatical next spring.", "good": "She decided to take a sabbatical next spring.", "en": "Even if you decide to switch paths later, every skill you built travels with you.", "tr": "Sonradan yol değiştirmeye karar versen bile edindiğin her beceri seninle gelir.", "n": "'Decide' ardından fiil geldiğinde mutlaka 'to + yalın fiil' gelir; olumsuzda 'decide not to + fiil' olur." }
+    ]
+  }
+}

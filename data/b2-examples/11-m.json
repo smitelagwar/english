@@ -1,0 +1,1929 @@
+{
+  "B2-1235": {
+    "ex": "May I check your coat at the reception desk, madam?",
+    "ext": "Paltonuzu danışmaya bırakabilir miyim, hanımefendi?",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Should a formal inquiry letter begin with 'Dear Sir or Madam' when the recipient is unknown?",
+        "tr": "Alıcı bilinmediğinde resmî bir bilgi isteme mektubu 'Sayın Beyefendi veya Hanımefendi' diye mi başlamalıdır?"
+      },
+      {
+        "k": "warn",
+        "n": "Resmî İngilizce mektuplarda 'Dear Sir or Madam,' ile başlandığında mektup 'Yours faithfully,' ile kapatılır.",
+        "en": "The concierge handed her the room key politely and said, 'Enjoy your stay, madam.'",
+        "tr": "Resepsiyon görevlisi oda anahtarını nazikçe uzatıp 'İyi konaklamalar, hanımefendi' dedi."
+      }
+    ]
+  },
+  "B2-1236": {
+    "ex": "The Parisian gallery director introduced us warmly to Madame Laurent, the chief restorer.",
+    "ext": "Parisli galeri müdürü bizi baş restoratör Madam Laurent ile sıcak biçimde tanıştırdı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did Madame Curie remain the only scientist to win Nobel Prizes in two different sciences?",
+        "tr": "Madam Curie iki farklı bilim dalında Nobel Ödülü kazanan tek bilim insanı olmaya devam ediyor mu?"
+      },
+      {
+        "k": "warn",
+        "n": "'Madame' Fransızca kökenli bir saygı unvanıdır (kısaltması 'Mme', çoğulu 'Mesdames') ve genellikle bir soyadıyla birlikte kullanılır.",
+        "en": "The antique theater program was dedicated to Madame Moreau for forty seasons on stage.",
+        "tr": "Antika tiyatro broşürü, sahnede geçen kırk sezonun anısına Madam Moreau'ya ithaf edilmişti."
+      }
+    ]
+  },
+  "B2-1237": {
+    "ex": "Attempting to cross the mountain ridge in zero visibility would be sheer madness.",
+    "ext": "Sıfır görüş mesafesinde dağ sırtını geçmeye kalkışmak tam bir delilik olurdu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did shoppers survive the holiday madness inside the grand bazaar this afternoon?",
+        "tr": "Alışveriş yapanlar bu öğleden sonra kapalı çarşıdaki bayram çılgınlığına nasıl dayandı?"
+      },
+      {
+        "k": "ex",
+        "en": "Though his sketch looked chaotic at first, there was clearly method in his madness.",
+        "tr": "Eskizi ilk başta karmakarışık görünse de çılgınlığının ardında açıkça bir yöntem vardı."
+      }
+    ]
+  },
+  "B2-1238": {
+    "ex": "The audience rose in a five-minute ovation as the elderly maestro lowered his baton.",
+    "ext": "Yaşlı orkestra şefi bagetini indirdiğinde seyirciler beş dakikalık alkış için ayağa kalktı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Who will conduct the winter symphony now that the guest maestro has extended his tour?",
+        "tr": "Konuk maestro turnesini uzattığına göre kış senfonisini kim yönetecek?"
+      },
+      {
+        "k": "ex",
+        "en": "In the workshop, everyone called the quiet master luthier a true maestro of spruce wood.",
+        "tr": "Atölyede herkes sessiz keman yapım ustasını ladin ağacının gerçek bir büyük ustası olarak anardı."
+      }
+    ]
+  },
+  "B2-1239": {
+    "ex": "A jeweler's loupe can magnify tiny hallmarks stamped inside an antique silver ring.",
+    "ext": "Bir kuyumcu büyüteci, antika gümüş yüzüğün içine basılmış minik damgaları büyütebilir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did breathless social media headlines magnify a minor rail delay into a nationwide crisis?",
+        "tr": "Soluksuz sosyal medya başlıkları küçük bir tren gecikmesini ülke çapında bir krize mi büyüttü?"
+      },
+      {
+        "k": "sense",
+        "l": "etkisini artırmak / abartmak",
+        "en": "Exhaustion tends to magnify small disagreements that would normally pass unnoticed.",
+        "tr": "Bitkinlik, normalde fark edilmeden geçecek küçük anlaşmazlıkları büyütme eğilimindedir."
+      }
+    ]
+  },
+  "B2-1240": {
+    "ex": "Nineteenth-century physicians struggled to diagnose the mysterious tropical malady.",
+    "ext": "On dokuzuncu yüzyıl hekimleri, gizemli tropikal hastalığa tanı koymakta zorlandı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does the essay treat chronic civic apathy as a deep social malady?",
+        "tr": "Deneme, kronik toplumsal ilgisizliği derin bir sosyal illet olarak mı ele alıyor?"
+      },
+      {
+        "k": "ex",
+        "en": "Herbalists once prescribed willow bark for almost every febrile malady.",
+        "tr": "Aktarlar bir zamanlar neredeyse her ateşli rahatsızlık için söğüt kabuğu önerirdi."
+      }
+    ]
+  },
+  "B2-1241": {
+    "ex": "Treated mosquito nets have saved millions of children from malaria across sub-Saharan Africa.",
+    "ext": "İlaçlı cibinlikler, Sahra Altı Afrika'da milyonlarca çocuğu sıtmadan kurtardı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do travelers visiting the Amazon basin need preventive medication against malaria?",
+        "tr": "Amazon havzasını ziyaret eden yolcuların sıtmaya karşı koruyucu ilaca ihtiyacı var mı?"
+      },
+      {
+        "k": "ex",
+        "en": "Draining stagnant marshes eliminated local malaria outbreaks across southern Europe last century.",
+        "tr": "Durgun bataklıkların kurutulması geçen yüzyılda güney Avrupa'daki yerel sıtma salgınlarını ortadan kaldırdı."
+      }
+    ]
+  },
+  "B2-1242": {
+    "ex": "The toddler stretched both arms toward her smiling mama across the kitchen rug.",
+    "ext": "Küçük çocuk mutfak halısının üzerinden gülümseyen annesine iki kolunu uzattı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did your nephew say 'mama' or 'dada' as his very first recognizable word?",
+        "tr": "Yeğenin ilk anlaşılır sözcüğü olarak 'anne' mi yoksa 'baba' mı dedi?"
+      },
+      {
+        "k": "warn",
+        "n": "Günümüzde 'mama' en yaygın yazım olup, 'mamma' daha eski veya edebi metinlerde görülür.",
+        "en": "In nineteenth-century letters, young daughters often addressed their mothers affectionately as Mamma.",
+        "tr": "On dokuzuncu yüzyıl mektuplarında genç kızlar annelerine sıkça sevgiyle 'anneciğim' diye hitap ederdi."
+      }
+    ]
+  },
+  "B2-1243": {
+    "ex": "We diced ripe yellow mango with lime juice and mint for a refreshing summer salsa.",
+    "ext": "Ferahlatıcı bir yaz sosu için olgun sarı mangoyu misket limonu suyu ve naneyle küp küp doğradık.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How can you tell whether a green-skinned mango is sweet and ready to slice?",
+        "tr": "Yeşil kabuklu bir mangonun tatlı ve dilimlenmeye hazır olduğunu nasıl anlarsın?"
+      },
+      {
+        "k": "ex",
+        "en": "Orchards in subtropical coastal valleys now harvest fragrant local mangoes every autumn.",
+        "tr": "Subtropikal kıyı vadilerindeki bahçeler artık her sonbahar mis kokulu yerli mangolar hasat ediyor."
+      }
+    ]
+  },
+  "B2-1244": {
+    "ex": "Scammers often manipulate victims' sense of urgency so they transfer money without checking.",
+    "ext": "Dolandırıcılar, kontrol etmeden para göndermeleri için kurbanların aciliyet duygusunu sıkça manipüle eder.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How precisely can surgeons manipulate robotic micro-instruments during heart valve repair?",
+        "tr": "Cerrahlar kalp kapakçığı onarımı sırasında robotik mikro aletleri ne kadar hassas yönlendirebilir?"
+      },
+      {
+        "k": "sense",
+        "l": "ustaca kullanmak / elle veya araçla idare etmek (nötr)",
+        "en": "Students learned how to manipulate large weather datasets using simple spreadsheet formulas.",
+        "tr": "Öğrenciler basit tablo formülleri kullanarak büyük hava durumu veri kümelerini ustaca işlemeyi öğrendi."
+      }
+    ]
+  },
+  "B2-1245": {
+    "ex": "The restored nineteenth-century timber mansion along the Bosphorus now houses a calligraphy museum.",
+    "ext": "Boğaz kıyısındaki restore edilmiş on dokuzuncu yüzyıl ahşap konağı artık bir hat müzesine ev sahipliği yapıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Are the terraced gardens behind the hillside mansion open to Sunday walkers?",
+        "tr": "Yamaçtaki malikânenin arkasındaki taraçalı bahçeler pazar yürüyüşçülerine açık mı?"
+      },
+      {
+        "k": "ex",
+        "en": "Stone lions still guard the wrought-iron gates of the historic governor's mansion.",
+        "tr": "Taş aslanlar hâlâ tarihi vali konağının ferforje kapılarını bekliyor."
+      }
+    ]
+  },
+  "B2-1246": {
+    "ex": "Consult the troubleshooting manual before resetting the espresso machine's pressure valve.",
+    "ext": "Espresso makinesinin basınç valfini sıfırlamadan önce sorun giderme kullanma kılavuzuna bakın.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you learn to drive on a manual gearbox or an automatic car?",
+        "tr": "Araba kullanmayı manuel viteste mi yoksa otomatik araçta mı öğrendin?"
+      },
+      {
+        "k": "sense",
+        "l": "sıfat: elle yapılan / manuel (manual labor, manual mode)",
+        "en": "Decades of heavy manual labor left the stonemason with calloused, remarkably strong hands.",
+        "tr": "Onlarca yıllık ağır el emeği, taş ustasına nasırlı ve olağanüstü güçlü eller bıraktı."
+      }
+    ]
+  },
+  "B2-1247": {
+    "ex": "This family workshop continues to manufacture traditional brass compasses by hand.",
+    "ext": "Bu aile atölyesi, geleneksel pirinç pusulaları elle imal etmeyi sürdürüyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does the regional factory manufacture surgical lenses as well as everyday eyeglasses?",
+        "tr": "Bölge fabrikası gündelik gözlüklerin yanı sıra cerrahi mercekler de üretiyor mu?"
+      },
+      {
+        "k": "sense",
+        "l": "isim: imalat / üretim süreci",
+        "en": "Stricter environmental rules now govern the manufacture of industrial lithium cells.",
+        "tr": "Endüstriyel lityum hücrelerinin imalatı artık daha sıkı çevre kurallarına tabi."
+      }
+    ]
+  },
+  "B2-1248": {
+    "ex": "The bicycle manufacturer issued a free recall for a batch of defective front forks.",
+    "ext": "Bisiklet üreticisi, kusurlu bir ön maşa serisi için ücretsiz geri çağırma duyurdu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Will the original manufacturer still supply spare gaskets for a ten-year-old boiler?",
+        "tr": "Orijinal imalatçı on yıllık bir kazan için hâlâ yedek conta tedarik edecek mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Local textile manufacturers invested in rainwater capture to cut dyeing water use.",
+        "tr": "Yerel tekstil üreticileri, boyama suyu kullanımını azaltmak için yağmur suyu toplamaya yatırım yaptı."
+      }
+    ]
+  },
+  "B2-1249": {
+    "ex": "Precision manufacturing in Bursa supplies components to automotive plants across Europe.",
+    "ext": "Bursa'daki hassas imalat sektörü, Avrupa genelindeki otomotiv fabrikalarına parça tedarik ediyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How has 3D printing shortened prototype timelines in aerospace manufacturing?",
+        "tr": "Üç boyutlu baskı, havacılık imalatında prototip sürelerini nasıl kısalttı?"
+      },
+      {
+        "k": "ex",
+        "en": "Clean-tech manufacturing created thousands of skilled technician roles in coastal industrial parks.",
+        "tr": "Temiz teknoloji üretimi, kıyı sanayi bölgelerinde binlerce nitelikli teknisyen pozisyonu yarattı."
+      }
+    ]
+  },
+  "B2-1250": {
+    "ex": "She trained steadily for six months to finish the Istanbul marathon across the Bosphorus Bridge.",
+    "ext": "Boğaz Köprüsü'nden geçen İstanbul maratonunu tamamlamak için altı ay boyunca düzenli antrenman yaptı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did negotiators stay alert during a fourteen-hour budget marathon overnight?",
+        "tr": "Müzakereciler gece boyunca süren on dört saatlik bütçe maratonunda nasıl uyanık kaldı?"
+      },
+      {
+        "k": "sense",
+        "l": "uzun soluklu zorlu süreç veya etkinlik",
+        "en": "Learning an instrument is a patient marathon rather than a weekend sprint.",
+        "tr": "Bir enstrüman öğrenmek hafta sonu koşusu değil, sabırlı bir maratondur."
+      }
+    ]
+  },
+  "B2-1251": {
+    "ex": "Leave a wide margin on the left page so the editor can jot pencil notes neatly.",
+    "ext": "Editörün kurşun kalemle düzgün notlar alabilmesi için sol sayfada geniş bir kenar boşluğu bırakın.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "By what narrow margin did the coastal rowing crew edge out their rivals in the final?",
+        "tr": "Kıyı kürek takımı finalde rakiplerini ne kadar dar bir farkla geride bıraktı?"
+      },
+      {
+        "k": "sense",
+        "l": "kâr marjı / hata payı (profit margin, margin of error)",
+        "en": "Rising flour costs squeezed the small bakery's already thin profit margin.",
+        "tr": "Artan un maliyetleri, küçük fırının zaten dar olan kâr marjını iyice sıkıştırdı."
+      },
+      {
+        "k": "ex",
+        "en": "Bridge engineers build in a generous safety margin for extreme wind loads.",
+        "tr": "Köprü mühendisleri aşırı rüzgâr yükleri için geniş bir güvenlik payı hesaplar."
+      }
+    ]
+  },
+  "B2-1252": {
+    "ex": "Word of mouth did more for the tiny bookshop than any paid digital marketing campaign.",
+    "ext": "Kulaktan kulağa tavsiyeler, küçük kitapçı için ücretli dijital pazarlama kampanyalarından daha fazlasını yaptı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Should the cooperative spend its modest grant on packaging design or social marketing?",
+        "tr": "Kooperatif mütevazı hibesini ambalaj tasarımına mı yoksa sosyal pazarlamaya mı harcamalı?"
+      },
+      {
+        "k": "ex",
+        "en": "Honest marketing highlights a product's real strengths without making exaggerated claims.",
+        "tr": "Dürüst pazarlama, abartılı iddialarda bulunmadan bir ürünün gerçek güçlü yönlerini öne çıkarır."
+      }
+    ]
+  },
+  "B2-1253": {
+    "ex": "Practicing a traditional martial art like aikido builds quiet focus alongside physical agility.",
+    "ext": "Aikido gibi geleneksel bir dövüş sanatı çalışmak, fiziksel çevikliğin yanında dingin bir odak da geliştirir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which martial art emphasizes circular footwork and redirecting an opponent's momentum?",
+        "tr": "Hangi savunma sporu dairesel ayak hareketlerini ve rakibin ivmesini yönlendirmeyi vurgular?"
+      },
+      {
+        "k": "ex",
+        "en": "Her daughter joined a neighborhood martial arts academy to boost her posture and confidence.",
+        "tr": "Kızı duruşunu ve özgüvenini geliştirmek için mahalledeki bir dövüş sanatları akademisine katıldı."
+      }
+    ]
+  },
+  "B2-1254": {
+    "ex": "Always wear a fitted dust mask when sanding painted wooden window frames.",
+    "ext": "Boyalı ahşap pencere çerçevelerini zımparalarken her zaman yüzünüze oturan bir toz maskesi takın.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the museum display carved Venetian carnival masks from the eighteenth century?",
+        "tr": "Müze on sekizinci yüzyıldan kalma oymalı Venedik karnaval maskelerini sergiledi mi?"
+      },
+      {
+        "k": "sense",
+        "l": "mecazi: duyguları gizleyen yüz ifadesi",
+        "en": "Behind his polite mask of calm, the captain was deeply worried about the rising swell.",
+        "tr": "Nazik sakinlik maskesinin ardında kaptan, yükselen dalgalardan derinden endişeliydi."
+      }
+    ]
+  },
+  "B2-1255": {
+    "ex": "Historians documented the tragic wartime massacre using eyewitness diaries and diplomatic cables.",
+    "ext": "Tarihçiler, trajik savaş dönemi katliamını görgü tanığı günlükleri ve diplomatik telgraflarla belgeledi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "When was the stone memorial built to honor civilian victims of the 1919 massacre?",
+        "tr": "1919 katliamının sivil kurbanlarını anmak için taş anıt ne zaman inşa edildi?"
+      },
+      {
+        "k": "ex",
+        "en": "Survivors returned decades later to lay white wreaths at the site of the massacre.",
+        "tr": "Hayatta kalanlar on yıllar sonra kırımın yaşandığı yere beyaz çelenkler bırakmak için geri döndü."
+      }
+    ]
+  },
+  "B2-1256": {
+    "ex": "A thirty-minute deep-tissue shoulder massage eased the stiffness from days of desk work.",
+    "ext": "Otuz dakikalık derin doku omuz masajı, günlerce süren masa başı çalışmasının tutulmasını hafifletti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does the sports recovery clinic offer post-race leg massages for amateur runners?",
+        "tr": "Spor toparlanma kliniği amatör koşucular için yarış sonrası bacak masajı sunuyor mu?"
+      },
+      {
+        "k": "warn",
+        "n": "Yazım ve telaffuz tuzağı: 'massage' (masaj, /məˈsɑːʒ/) ile 'message' (mesaj, /ˈmesɪdʒ/) harf farkına dikkat edin!",
+        "en": "Gentle scalp massage with warm rosemary oil helps relax tense neck muscles.",
+        "tr": "Ilık biberiye yağıyla yapılan nazik saç derisi masajı, gergin boyun kaslarını gevşetmeye yardımcı olur."
+      }
+    ]
+  },
+  "B2-1257": {
+    "ex": "The cycling team traveled with an experienced sports masseur to prevent muscle cramps.",
+    "ext": "Bisiklet takımı, kas kramplarını önlemek için deneyimli bir spor masörüyle seyahat ediyordu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the physical therapist recommend a licensed masseur for your tight lower back?",
+        "tr": "Fizyoterapist gergin belin için lisanslı bir masör önerdi mi?"
+      },
+      {
+        "k": "warn",
+        "n": "Geleneksel olarak erkek masör için 'masseur', kadın masör için 'masseuse' kullanılır; modern tıbbi ortamda cinsiyetsiz 'massage therapist' en yaygın ifadedir.",
+        "en": "After the twenty-kilometer mountain stage, every rider queued gratefully for the team masseur.",
+        "tr": "Yirmi kilometrelik dağ etabının ardından her bisikletçi minnetle takım masörünün sırasına girdi."
+      }
+    ]
+  },
+  "B2-1258": {
+    "ex": "She apprenticed for seven years beside an Iznik ceramics master before opening her own kiln.",
+    "ext": "Kendi fırınını açmadan önce bir İznik çini ustasının yanında yedi yıl çıraklık yaptı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Are you planning to pursue a master's degree in urban acoustics after graduation?",
+        "tr": "Mezuniyetten sonra kent akustiği alanında yüksek lisans derecesi yapmayı planlıyor musun?"
+      },
+      {
+        "k": "sense",
+        "l": "yüksek lisans derecesi (master's degree) / asıl kopya",
+        "en": "Sound engineers stored the original studio master tapes in a climate-controlled vault.",
+        "tr": "Ses mühendisleri, orijinal stüdyo ana kayıt bantlarını iklim kontrollü bir kasada sakladı."
+      }
+    ]
+  },
+  "B2-1259": {
+    "ex": "Architectural historians regard the Süleymaniye Mosque as a timeless masterpiece of proportion and light.",
+    "ext": "Mimarlık tarihçileri Süleymaniye Camii'ni oran ve ışığın zamansız bir başyapıtı olarak görür.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which short story collection would you nominate as a quiet modern masterpiece?",
+        "tr": "Hangi öykü derlemesini sessiz bir modern şaheser olarak aday gösterirsin?"
+      },
+      {
+        "k": "ex",
+        "en": "Restoring the faded fresco took three years before the masterpiece returned to public view.",
+        "tr": "Başyapıt yeniden halkın beğenisine sunulmadan önce solmuş freskin restorasyonu üç yıl sürdü."
+      }
+    ]
+  },
+  "B2-1260": {
+    "ex": "True mastery of idiomatic English grows through wide reading and attentive daily listening.",
+    "ext": "Deyimsel İngilizceye gerçek hâkimiyet, geniş okuma ve dikkatli günlük dinleme yoluyla gelişir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How many years of daily bow practice does real mastery of the kemençe demand?",
+        "tr": "Kemençede gerçek ustalık, kaç yıllık günlük yay çalışması gerektirir?"
+      },
+      {
+        "k": "ex",
+        "en": "Her effortless mastery of courtroom procedure earned respect from judges and rivals alike.",
+        "tr": "Mahkeme usullerindeki zahmetsiz yetkinliği hem hâkimlerin hem de rakiplerinin saygısını kazandı."
+      }
+    ]
+  },
+  "B2-1261": {
+    "ex": "Thanks for carrying my heavy toolbox up three flights, mate!",
+    "ext": "Ağır alet çantamı üç kat yukarı taşıdığın için sağ ol dostum!",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do golden eagles stay with the same mate throughout most of their adult lives?",
+        "tr": "Kaya kartalları yetişkin yaşamlarının büyük bölümünde aynı eşle mi kalır?"
+      },
+      {
+        "k": "sense",
+        "l": "hayvan eşi / iş veya ev arkadaşı (flatmate, classmate)",
+        "en": "In spring, male storks repair the rooftop nest before their mate arrives from the south.",
+        "tr": "Baharda erkek leylekler, eşleri güneyden gelmeden önce çatıdaki yuvayı onarır."
+      },
+      {
+        "k": "warn",
+        "n": "İngiltere ve Avustralya'da 'mate' samimi arkadaş/dostum hitabıdır; ayrıca 'teammate', 'roommate', 'classmate' gibi bileşik isimlerde sık kullanılır.",
+        "en": "The ship's first mate logged the barometer reading every four hours during the crossing.",
+        "tr": "Geminin ikinci kaptanı, geçiş boyunca her dört saatte bir barometre ölçümünü kaydetti."
+      }
+    ]
+  },
+  "B2-1262": {
+    "ex": "Climate researchers rely on complex mathematical models to simulate ocean current shifts.",
+    "ext": "İklim araştırmacıları, okyanus akıntısı değişimlerini benzetmek için karmaşık matematiksel modellere güvenir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the ancient mosaic artisans follow strict mathematical symmetry when laying each tile?",
+        "tr": "Antik mozaik ustaları her taşı döşerken katı matematiksel simetriye mi uyuyordu?"
+      },
+      {
+        "k": "ex",
+        "en": "Clear mathematical proofs eliminate guesswork from structural bridge calculations.",
+        "tr": "Net matematiksel kanıtlar, köprü yapı hesaplamalarından tahmini ortadan kaldırır."
+      }
+    ]
+  },
+  "B2-1263": {
+    "ex": "She showed remarkably mature judgment by apologizing first and refocusing the group.",
+    "ext": "Önce özür dileyip grubu yeniden odaklayarak şaşırtıcı derecede olgun bir yargı sergiledi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How many years does a newly planted walnut sapling need to become a mature tree?",
+        "tr": "Yeni dikilen bir ceviz fidanının olgun bir ağaca dönüşmesi için kaç yıl gerekir?"
+      },
+      {
+        "k": "sense",
+        "l": "yetişkin / gelişimini veya olgunlaşmasını tamamlamış (peynir, ağaç, öğrenci)",
+        "en": "Our university welcomed a record number of mature students returning for second careers.",
+        "tr": "Üniversitemiz ikinci bir kariyer için dönen rekor sayıda ileri yaş öğrencisini ağırladı."
+      }
+    ]
+  },
+  "B2-1264": {
+    "ex": "Millions of visitors walk solemnly up the stone avenue to Anıtkabir, Atatürk's monumental mausoleum.",
+    "ext": "Milyonlarca ziyaretçi, Atatürk'ün anıtsal mozolesi Anıtkabir'e uzanan taş yoldan saygıyla yürür.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the ancient Mausoleum at Halicarnassus in modern Bodrum give English the word 'mausoleum'?",
+        "tr": "Günümüz Bodrum'undaki antik Halikarnas Mozolesi, İngilizceye 'mausoleum' sözcüğünü mü kazandırdı?"
+      },
+      {
+        "k": "ex",
+        "en": "Tall cypress trees shade the quiet marble mausoleum overlooking the old hillside.",
+        "tr": "Yüksek selvi ağaçları, eski yamaca bakan sakin mermer anıt mezara gölge düşürüyor."
+      }
+    ]
+  },
+  "B2-1265": {
+    "ex": "Electric trams remain the cleanest means of public transport through narrow historic streets.",
+    "ext": "Elektrikli tramvaylar, dar tarihi sokaklarda en temiz toplu taşıma aracı olmayı sürdürüyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "By what practical means can rural clinics keep vaccines cold during summer outages?",
+        "tr": "Kırsal klinikler yaz kesintileri sırasında aşıları hangi pratik yöntemle soğuk tutabilir?"
+      },
+      {
+        "k": "sense",
+        "l": "maddi imkân / gelir (live within your means)",
+        "en": "Living comfortably within your means reduces financial anxiety far more than chasing luxury.",
+        "tr": "Maddi imkânlarınız dâhilinde rahatça yaşamak, lüksün peşinden koşmaktan çok daha fazla mali kaygıyı azaltır."
+      },
+      {
+        "k": "warn",
+        "n": "Dikkat: 'means' tekil anlamda bile daima '-s' ile yazılır ('a means of transport' — 'a mean' denmez!). Deyimler: 'by all means' (elbette), 'by no means' (kesinlikle hayır).",
+        "en": "Learning to play chess well is by no means restricted to mathematicians.",
+        "tr": "Satrancı iyi oynamayı öğrenmek kesinlikle matematikçilerle sınırlı değildir."
+      }
+    ]
+  },
+  "B2-1266": {
+    "ex": "Cooperatives pooled their savings to mechanize grain harvesting across forty hillside farms.",
+    "ext": "Kooperatifler, kırk yamaç çiftliğinde tahıl hasadını makineleştirmek için birikimlerini birleştirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why is it still difficult to fully mechanize the picking of delicate ripe figs?",
+        "tr": "Narin olgun incirlerin toplanmasını tamamen mekanize etmek neden hâlâ zor?"
+      },
+      {
+        "k": "warn",
+        "n": "'Mechanize' Amerikan, 'mechanise' İngiliz yazımıdır.",
+        "en": "Nineteenth-century textile mills were among the earliest workshops to mechanise weaving.",
+        "tr": "On dokuzuncu yüzyıl tekstil fabrikaları, dokumayı makineleştiren ilk atölyeler arasındaydı."
+      }
+    ]
+  },
+  "B2-1267": {
+    "ex": "Independent local media play a vital role in holding municipal budgets accountable.",
+    "ext": "Bağımsız yerel medya, belediye bütçelerinin hesap verebilirliğini sağlamada hayati bir rol oynar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How do you verify breaking reports circulating on social media before sharing them?",
+        "tr": "Sosyal medyada dolaşan son dakika haberlerini paylaşmadan önce nasıl doğruluyorsun?"
+      },
+      {
+        "k": "warn",
+        "n": "'Media' aslen 'medium' kelimesinin çoğuludur; akademik İngilizcede çoğul fiil ('The media are covering...'), gündelik dilde ise hem tekil hem çoğul fiil kullanılır.",
+        "en": "Media coverage of the coastal cleanup inspired volunteers in five neighboring towns.",
+        "tr": "Kıyı temizliğinin basında yer alması beş komşu kasabadaki gönüllülere ilham verdi."
+      }
+    ]
+  },
+  "B2-1268": {
+    "ex": "Always finish the full course of prescribed medication even if symptoms vanish early.",
+    "ext": "Belirtiler erken kaybolsa bile reçete edilen ilacın tüm kürünü mutlaka tamamlayın.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Should this allergy medication be taken with food to avoid an upset stomach?",
+        "tr": "Mide rahatsızlığını önlemek için bu alerji ilacı yemekle birlikte mi alınmalı?"
+      },
+      {
+        "k": "ex",
+        "en": "Keep an updated list of your daily medications inside your travel pouch.",
+        "tr": "Seyahat çantanızın içinde günlük ilaçlarınızın güncel bir listesini bulundurun."
+      }
+    ]
+  },
+  "B2-1269": {
+    "ex": "Narrow cobblestone alleys wind upward to the well-preserved medieval citadel.",
+    "ext": "Dar arnavut kaldırımlı sokaklar, iyi korunmuş Orta Çağ kalesine doğru kıvrılarak yükseliyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did medieval guilds regulate apprenticeship standards for masons and goldsmiths?",
+        "tr": "Orta Çağ loncaları taş ustaları ve kuyumcular için çıraklık standartlarını nasıl düzenliyordu?"
+      },
+      {
+        "k": "warn",
+        "n": "'Medieval' hem ABD hem İngiltere'de günümüzün standart yazımıdır; 'mediaeval' daha geleneksel İngiliz yazımıdır.",
+        "en": "Scholars translated rare mediaeval astronomical manuscripts stored in the abbey library.",
+        "tr": "Araştırmacılar manastır kütüphanesinde saklanan nadir Orta Çağ astronomi el yazmalarını çevirdi."
+      }
+    ]
+  },
+  "B2-1270": {
+    "ex": "Despite its glossy trailer, the sequel delivered a surprisingly mediocre plot.",
+    "ext": "Parlak fragmanına rağmen devam filmi şaşırtıcı derecede vasat bir senaryo sundu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why pay luxury hotel rates for mediocre coffee and noisy street-facing rooms?",
+        "tr": "Sıradan kahve ve gürültülü caddeye bakan odalar için neden lüks otel ücreti ödeyesin?"
+      },
+      {
+        "k": "ex",
+        "en": "Steady coaching transformed a mediocre midfield into the league's sharpest passing unit.",
+        "tr": "İstikrarlı antrenmanlar, orta hâlli bir orta sahayı ligin en keskin pas ekibine dönüştürdü."
+      }
+    ]
+  },
+  "B2-1271": {
+    "ex": "A haunting flute melody drifted across the courtyard from the music conservatory upstairs.",
+    "ext": "Üst kattaki konservatuvardan avluya akıldan çıkmayan bir flüt ezgisi süzüldü.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can you hum the opening melody so I can recognize which folk song you mean?",
+        "tr": "Hangi türküyü kastettiğini tanıyabilmem için açılış melodisini mırıldanabilir misin?"
+      },
+      {
+        "k": "ex",
+        "en": "Even listeners who didn't know the words were moved by the gentle cello melody.",
+        "tr": "Sözleri bilmeyen dinleyiciler bile yumuşak çello nağmesinden duygulandı."
+      }
+    ]
+  },
+  "B2-1272": {
+    "ex": "A simple bronze plaque serves as a quiet memorial to the fishermen lost in the 1962 gale.",
+    "ext": "Sade bir bronz plaket, 1962 fırtınasında kaybedilen balıkçılar için sessiz bir anıt görevi görüyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Will the university hold a public memorial service for the beloved botany professor?",
+        "tr": "Üniversite sevilen botanik profesörü için halka açık bir anma töreni düzenleyecek mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Families left white carnations along the stone memorial wall at dawn.",
+        "tr": "Aileler şafak vakti taş anıt duvarı boyunca beyaz karanfiller bıraktı."
+      }
+    ]
+  },
+  "B2-1273": {
+    "ex": "Having an honest mentor during her first year of residency boosted her clinical confidence.",
+    "ext": "Asistanlığının ilk yılında dürüst bir akıl hocasına sahip olmak klinik özgüvenini artırdı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did your university pair first-year engineering students with a senior peer mentor?",
+        "tr": "Üniversiten birinci sınıf mühendislik öğrencilerini kıdemli bir akran mentorla eşleştirdi mi?"
+      },
+      {
+        "k": "ex",
+        "en": "Decades later, she still credits her woodshop mentor for teaching her patience.",
+        "tr": "On yıllar sonra bile sabrı öğrettiği için hâlâ marangozhane rehberine minnet duyuyor."
+      }
+    ]
+  },
+  "B2-1274": {
+    "ex": "Customs clerks checked the shipping manifest against every crate of imported merchandise.",
+    "ext": "Gümrük memurları, ithal ticari malların bulunduğu her kasayı yük listesiyle karşılaştırdı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does the museum shop sell locally printed postcards and exhibition merchandise?",
+        "tr": "Müze mağazası yerel basım kartpostallar ve sergi ürünleri satıyor mu?"
+      },
+      {
+        "k": "warn",
+        "n": "'Merchandise' sayılamayan bir isimdir ('a merchandise' veya 'merchandises' denmez).",
+        "en": "Store staff rearranged seasonal merchandise near the front window ahead of the spring fair.",
+        "tr": "Mağaza çalışanları bahar fuarı öncesinde mevsimlik satış ürünlerini ön vitrin yakınına yeniden yerleştirdi."
+      }
+    ]
+  },
+  "B2-1275": {
+    "ex": "Without an engine or rudder, the damaged sailboat was completely at the mercy of the tide.",
+    "ext": "Motoru ve dümeni olmayan hasarlı yelkenli, tamamen gelgitin insafına kalmıştı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the medieval chronicle praise the victor for showing unexpected mercy to captured towns?",
+        "tr": "Orta Çağ kroniği, galibi ele geçirilen kasabalara beklenmedik bir merhamet gösterdiği için övdü mü?"
+      },
+      {
+        "k": "warn",
+        "n": "Önemli kalıplar: 'at the mercy of someone/something' (birinin/bir şeyin insafına kalmış), 'show/have mercy on someone' (birine merhamet etmek).",
+        "en": "The coach begged the referee for mercy as sleet turned the grass pitch into mud.",
+        "tr": "Sulu kar çim sahayı çamura çevirirken teknik direktör hakemden merhamet diledi."
+      }
+    ]
+  },
+  "B2-1276": {
+    "ex": "Check your blind spot carefully before you merge onto the ring road from the ramp.",
+    "ext": "Rampadan çevre yoluna katılmadan önce kör noktanı dikkatle kontrol et.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the two regional credit unions decide to merge to expand rural ATM coverage?",
+        "tr": "İki bölgesel kredi kooperatifi kırsal ATM ağını genişletmek için birleşmeye mi karar verdi?"
+      },
+      {
+        "k": "ex",
+        "en": "Two icy mountain streams merge beneath the stone viaduct to form a swift river.",
+        "tr": "İki buz gibi dağ deresi taş viyadüğün altında birleşerek hızlı bir nehir oluşturur."
+      }
+    ]
+  },
+  "B2-1277": {
+    "ex": "Antitrust regulators reviewed the proposed airline merger to ensure ticket prices stayed fair.",
+    "ext": "Rekabet kurumu denetçileri, bilet fiyatlarının adil kalmasını sağlamak için önerilen havayolu birleşmesini inceledi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Will the hospital merger preserve emergency rooms in both neighboring districts?",
+        "tr": "Hastane birleşmesi her iki komşu ilçedeki acil servisleri koruyacak mı?"
+      },
+      {
+        "k": "ex",
+        "en": "Clear communication eased staff worries during the months leading up to the merger.",
+        "tr": "Net iletişim, şirket birleşmesine giden aylarda çalışanların endişelerini yatıştırdı."
+      }
+    ]
+  },
+  "B2-1278": {
+    "ex": "A bike messenger threaded deftly through afternoon traffic to deliver the signed deed on time.",
+    "ext": "Bisikletli bir kurye, imzalı tapuyu zamanında ulaştırmak için öğleden sonra trafiğinden ustaca sıyrıldı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why do people so often blame the messenger when they dislike an honest forecast?",
+        "tr": "İnsanlar dürüst bir tahminden hoşlanmadıklarında neden bu kadar sık haberciyi suçluyor?"
+      },
+      {
+        "k": "ex",
+        "en": "In ancient empires, mounted messengers changed horses at roadside relay inns every twenty miles.",
+        "tr": "Antik imparatorluklarda atlı ulaklar her yirmi milde bir yol kenarındaki menzil hanlarında at değiştirirdi."
+      }
+    ]
+  },
+  "B2-1279": {
+    "ex": "Describing the city's subway tunnels as steel arteries is a vivid urban metaphor.",
+    "ext": "Şehrin metro tünellerini çelik atardamarlar olarak betimlemek canlı bir kentsel metafordur.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How does a metaphor differ from a simile that explicitly uses 'like' or 'as'?",
+        "tr": "Bir eğretileme, açıkça 'like' veya 'as' kullanan bir benzetmeden nasıl ayrılır?"
+      },
+      {
+        "k": "ex",
+        "en": "Scientists often use everyday metaphors to explain quantum waves to general readers.",
+        "tr": "Bilim insanları genel okurlara kuantum dalgalarını açıklamak için sıkça gündelik mecazlar kullanır."
+      }
+    ]
+  },
+  "B2-1280": {
+    "ex": "All European laboratory manuals specify lengths and volumes strictly in metric units.",
+    "ext": "Tüm Avrupa laboratuvar kılavuzları, uzunlukları ve hacimleri kesin olarak metrik birimlerle belirtir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you need a metric wrench set to adjust the bolts on a French touring bicycle?",
+        "tr": "Fransız tur bisikletindeki cıvataları ayarlamak için metrik anahtar takımına mı ihtiyacın var?"
+      },
+      {
+        "k": "warn",
+        "n": "Sıfat olarak 'metric' (metrik/onluk sistem); iş ve veri dünyasında isim olarak 'metric' (ölçüt/performans göstergesi, 'key metrics') de çok yaygındır.",
+        "en": "Converting ounces to grams becomes effortless once you bake regularly with metric scales.",
+        "tr": "Metrik terazilerle düzenli hamur işi yaptığınızda onsu grama çevirmek zahmetsiz hale gelir."
+      }
+    ]
+  },
+  "B2-1281": {
+    "ex": "In the early 1980s, hobbyists wrote their first games on affordable desktop micros.",
+    "ext": "1980'lerin başında meraklılar ilk oyunlarını uygun fiyatlı masaüstü mikrobilgisayarlarda yazıyordu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did your economics department offer introductory micro before macroeconomics in first year?",
+        "tr": "Ekonomi bölümünüz birinci sınıfta makroekonomiden önce giriş düzeyinde mikroekonomi dersi veriyor muydu?"
+      },
+      {
+        "k": "sense",
+        "l": "mikroekonomi (üniversite dersi kısaltması)",
+        "en": "She stayed up reviewing supply-and-demand curves ahead of tomorrow's micro midterm.",
+        "tr": "Yarınki mikroekonomi vizesinden önce arz ve talep eğrilerini gözden geçirmek için geç saate kadar çalıştı."
+      }
+    ]
+  },
+  "B2-1282": {
+    "ex": "Beneficial soil microbes break down fallen autumn leaves into rich natural humus.",
+    "ext": "Faydalı toprak mikropları, düşen sonbahar yapraklarını zengin doğal humusa dönüştürür.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which hardy microbes manage to thrive near boiling deep-sea hydrothermal vents?",
+        "tr": "Hangi dayanıklı mikroorganizmalar kaynayan derin deniz hidrotermal bacalarının yakınında yaşamayı başarıyor?"
+      },
+      {
+        "k": "ex",
+        "en": "Fermented foods like traditional yogurt rely on friendly microbes for their tangy flavor.",
+        "tr": "Geleneksel yoğurt gibi fermente gıdalar, ekşimsi tatları için dost mikroplara dayanır."
+      }
+    ]
+  },
+  "B2-1283": {
+    "ex": "The computer heritage museum displays a functioning 1979 microcomputer beside early floppy disks.",
+    "ext": "Bilgisayar mirası müzesi, eski disketlerin yanında çalışan bir 1979 mikrobilgisayarını sergiliyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did the arrival of the affordable microcomputer transform small accounting offices?",
+        "tr": "Uygun fiyatlı mikrobilgisayarın gelişi küçük muhasebe ofislerini nasıl dönüştürdü?"
+      },
+      {
+        "k": "ex",
+        "en": "Early school science clubs taught basic programming on shared desktop microcomputers.",
+        "tr": "İlk okul bilim kulüpleri, ortak masaüstü mikrobilgisayarlarda temel programlama öğretiyordu."
+      }
+    ]
+  },
+  "B2-1284": {
+    "ex": "The machinist checked the steel shaft's diameter with a calibrated micrometer before assembly.",
+    "ext": "Makine ustası, montajdan önce çelik milin çapını kalibre edilmiş bir mikrometreyle kontrol etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How many micrometers thick is a single strand of natural spider silk?",
+        "tr": "Tek bir doğal örümcek ipeği teli kaç mikrometre kalınlığındadır?"
+      },
+      {
+        "k": "warn",
+        "n": "Yazım ve vurgu farkı: Ölçü aleti 'micrometer' (/maɪˈkrɒmɪtər/) her yerde '-er' ile yazılır; metrenin milyonda biri olan uzunluk birimi ABD'de 'micrometer', İngiltere'de 'micrometre' (/ˈmaɪkrəʊmiːtər/) yazılır.",
+        "en": "Fine airborne dust smaller than ten micrometres can penetrate deep into the lungs.",
+        "tr": "On mikrometreden küçük ince hava tozları akciğerlerin derinliklerine kadar inebilir."
+      }
+    ]
+  },
+  "B2-1285": {
+    "ex": "Every drop of healthy seawater teems with photosynthetic microorganisms producing oxygen.",
+    "ext": "Sağlıklı deniz suyunun her damlası oksijen üreten fotosentetik mikroorganizmalarla doludur.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How does pasteurization eliminate harmful microorganisms without altering milk's nutrition?",
+        "tr": "Pastörizasyon, sütün besin değerini değiştirmeden zararlı mikroorganizmaları nasıl yok eder?"
+      },
+      {
+        "k": "ex",
+        "en": "Biologists discovered methane-eating microorganisms living beneath Antarctic glacier ice.",
+        "tr": "Biyologlar, Antarktika buzul buzunun altında yaşayan metan tüketen mikroorganizmalar keşfetti."
+      }
+    ]
+  },
+  "B2-1286": {
+    "ex": "Please step closer to the podium microphone so listeners in the balcony can hear clearly.",
+    "ext": "Balkondaki dinleyicilerin net duyabilmesi için lütfen kürsü mikrofonuna biraz daha yaklaşın.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you remember to unmute your laptop microphone before answering the panel's question?",
+        "tr": "Jürinin sorusunu yanıtlamadan önce dizüstü bilgisayarının mikrofonunun sesini açmayı hatırladın mı?"
+      },
+      {
+        "k": "ex",
+        "en": "A foam windscreen slipped over the microphone reduced coastal wind rumble during filming.",
+        "tr": "Mikrofona takılan sünger rüzgâr koruyucu, çekim sırasında kıyı rüzgârı uğultusunu azalttı."
+      }
+    ]
+  },
+  "B2-1287": {
+    "ex": "Under the classroom microscope, ordinary pond water revealed darting green algae.",
+    "ext": "Sınıf mikroskobunun altında sıradan gölet suyu, hızla hareket eden yeşil algleri ortaya çıkardı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have you ever seen snow crystals magnified under a chilled optical microscope?",
+        "tr": "Soğutulmuş bir optik mikroskop altında büyütülmüş kar kristallerini hiç gördün mü?"
+      },
+      {
+        "k": "sense",
+        "l": "mecazi: sıkı inceleme altında (under the microscope)",
+        "en": "Following the accounting error, the ministry's procurement rules came under the microscope.",
+        "tr": "Muhasebe hatasının ardından bakanlığın satın alma kuralları mercek altına alındı."
+      }
+    ]
+  },
+  "B2-1288": {
+    "ex": "Ultrasonic sensors can detect microscopic fatigue cracks inside aircraft turbine blades.",
+    "ext": "Ultrasonik sensörler, uçak türbin kanatlarının içindeki mikroskobik yorgunluk çatlaklarını tespit edebilir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the survey find even microscopic traces of pesticide in the mountain spring?",
+        "tr": "Araştırma, dağ kaynağında mikroskobik düzeyde bile tarım ilacı izine rastladı mı?"
+      },
+      {
+        "k": "ex",
+        "en": "Compared with the annual stadium budget, the youth track grant looked almost microscopic.",
+        "tr": "Yıllık stadyum bütçesiyle kıyaslandığında gençlik pisti hibesi neredeyse gözle görülemeyecek kadar küçük kaldı."
+      }
+    ]
+  },
+  "B2-1289": {
+    "ex": "Advances in electron microscopy allowed biologists to map viral proteins in crisp detail.",
+    "ext": "Elektron mikroskopisindeki ilerlemeler, biyologların viral proteinleri net ayrıntılarla haritalamasını sağladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Which laboratory course introduces graduate students to fluorescence microscopy techniques?",
+        "tr": "Hangi laboratuvar dersi lisansüstü öğrencilere floresan mikroskopi tekniklerini tanıtıyor?"
+      },
+      {
+        "k": "ex",
+        "en": "Art conservators use optical microscopy to identify original mineral pigments in old canvases.",
+        "tr": "Sanat konservatörleri, eski tuvallerin özgün mineral pigmentlerini belirlemek için optik mikroskopiden yararlanır."
+      }
+    ]
+  },
+  "B2-1290": {
+    "ex": "Cover the ceramic bowl loosely before warming the leftover soup in the microwave.",
+    "ext": "Artan çorbayı mikrodalga fırında ısıtmadan önce seramik kâsenin üzerini gevşekçe örtün.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Should you ever put aluminum foil or gold-rimmed plates inside a kitchen microwave?",
+        "tr": "Mutfak mikrodalgasının içine asla alüminyum folyo veya altın yaldızlı tabak konur mu?"
+      },
+      {
+        "k": "sense",
+        "l": "elektromanyetik mikrodalga ışınımı (fizik)",
+        "en": "Weather satellites measure natural microwaves emitted by oceans to estimate wind speed.",
+        "tr": "Hava uyduları, rüzgâr hızını tahmin etmek için okyanusların yaydığı doğal mikrodalgaları ölçer."
+      }
+    ]
+  },
+  "B2-1291": {
+    "ex": "In the midst of the chaotic railway strike, volunteer drivers organized free carpools.",
+    "ext": "Kaotik demiryolu grevinin tam ortasında gönüllü sürücüler ücretsiz araç paylaşımı düzenledi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did she manage to finish her doctoral thesis in the midst of moving countries?",
+        "tr": "Ülke değiştirmenin ortasında doktora tezini bitirmeyi nasıl başardı?"
+      },
+      {
+        "k": "warn",
+        "n": "Neredeyse her zaman 'in the midst of something' (bir şeyin tam ortasında) veya 'in our midst' (aramızda) kalıplarında kullanılır.",
+        "en": "We didn't realize we had an award-winning botanical illustrator right in our midst.",
+        "tr": "Tam aramızda ödüllü bir botanik illüstratörünün bulunduğunu fark etmemiştik."
+      }
+    ]
+  },
+  "B2-1292": {
+    "ex": "A mighty plane tree has shaded the village coffeehouse square for nearly four centuries.",
+    "ext": "Kudretli bir çınar ağacı, neredeyse dört yüzyıldır köy kahvesi meydanına gölge yapıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the underdog defender stop the mighty striker without conceding a single foul?",
+        "tr": "Favori gösterilmeyen savunmacı, güçlü forveti tek bir faul bile yapmadan durdurdu mu?"
+      },
+      {
+        "k": "ex",
+        "en": "From tiny mountain springs grow mighty rivers that nourish entire plains.",
+        "tr": "Minik dağ kaynaklarından tüm ovaları besleyen devasa nehirler doğar."
+      }
+    ]
+  },
+  "B2-1293": {
+    "ex": "Every autumn, ornithologists track the southward migration of black storks over the Bosphorus.",
+    "ext": "Her sonbahar kuşbilimciler, kara leyleklerin Boğaz üzerinden güneye göçünü takip eder.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did twentieth-century rural-to-urban migration reshape Anatolian city neighborhoods?",
+        "tr": "Yirminci yüzyıldaki kırdan kente göç, Anadolu kent mahallelerini nasıl yeniden şekillendirdi?"
+      },
+      {
+        "k": "ex",
+        "en": "The IT crew scheduled the overnight server migration for Sunday at two in the morning.",
+        "tr": "BT ekibi gece sunucu veri geçişini pazar sabahı saat ikiye planladı."
+      }
+    ]
+  },
+  "B2-1294": {
+    "ex": "The historic stone water mill still grinds organic heirloom wheat into warm wholemeal flour.",
+    "ext": "Tarihi taş su değirmeni hâlâ organik ata buğdayını sıcak tam buğday ununa öğütüyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Could you pass the brass pepper mill so I can add freshly cracked pepper?",
+        "tr": "Taze çekilmiş karabiber ekleyebilmem için pirinç karabiber değirmenini uzatabilir misin?"
+      },
+      {
+        "k": "sense",
+        "l": "fabrika (steel mill, textile mill) / baharat öğütücü",
+        "en": "When the old wool mill closed, artists converted its brick halls into weaving studios.",
+        "tr": "Eski yün fabrikası kapanınca sanatçılar tuğla salonlarını dokuma atölyelerine dönüştürdü."
+      }
+    ]
+  },
+  "B2-1295": {
+    "ex": "Measure the wooden shelf to the nearest millimeter before cutting the brass brackets.",
+    "ext": "Pirinç destekleri kesmeden önce ahşap rafı en yakın milimetreye kadar ölçün.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How many millimeters of rainfall did the coastal weather station record overnight?",
+        "tr": "Kıyı meteoroloji istasyonu gece boyunca kaç milimetre yağış kaydetti?"
+      },
+      {
+        "k": "warn",
+        "n": "'Millimeter' Amerikan, 'millimetre' İngiliz yazımıdır (kısaltması 'mm').",
+        "en": "Watchmakers routinely work with tiny springs thinner than half a millimetre.",
+        "tr": "Saat ustaları rutin olarak yarım milimetreden ince minik yaylarla çalışır."
+      }
+    ]
+  },
+  "B2-1296": {
+    "ex": "Despite becoming a self-made millionaire, she still cycled to work on a battered commuter bike.",
+    "ext": "Kendi emeğiyle milyoner olmasına rağmen işe hâlâ yıpranmış bir şehir bisikletiyle gidiyordu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did the anonymous millionaire choose to endow twelve rural public libraries?",
+        "tr": "İsimsiz milyoner neden on iki kırsal halk kütüphanesine vakıf kurmayı seçti?"
+      },
+      {
+        "k": "ex",
+        "en": "Winning a sudden windfall turned an ordinary baker into an overnight millionaire.",
+        "tr": "Ani bir ikramiye kazanmak, sıradan bir fırıncıyı bir gecede milyonere dönüştürdü."
+      }
+    ]
+  },
+  "B2-1297": {
+    "ex": "The lyrebird is an astonishing natural mimic capable of copying forest calls and camera clicks.",
+    "ext": "Lir kuşu, orman seslerini ve fotoğraf makinesi tıkırtılarını kopyalayabilen şaşırtıcı bir doğal taklitçidir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did your younger brother always entertain the family as a gifted vocal mimic?",
+        "tr": "Küçük kardeşin yetenekli bir ses taklitçisi olarak aileyi her zaman eğlendirir miydi?"
+      },
+      {
+        "k": "warn",
+        "n": "'Mimic' fiil olarak kullanıldığında '-ed' ve '-ing' eklerinden önce 'k' harfi eklenir: 'mimicked', 'mimicking'.",
+        "en": "A sharp stage mimic needs a keen ear for subtle pauses as much as accent.",
+        "tr": "Keskin bir sahne taklitçisi, aksan kadar ince duraksamaları da yakalayan hassas bir kulağa ihtiyaç duyar."
+      }
+    ]
+  },
+  "B2-1298": {
+    "ex": "Collectors marveled at the miniature carved ivory chess set fitting inside a walnut shell.",
+    "ext": "Koleksiyoncular, bir ceviz kabuğunun içine sığan minyatür fildişi satranç takımına hayran kaldı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Where can visitors view traditional Ottoman miniature illuminated manuscripts in Istanbul?",
+        "tr": "Ziyaretçiler İstanbul'da geleneksel Osmanlı minyatür tezhipli el yazmalarını nerede görebilir?"
+      },
+      {
+        "k": "ex",
+        "en": "Architects built a detailed miniature timber scale model before breaking ground.",
+        "tr": "Mimarlar temeli atmadan önce ayrıntılı, çok küçük boyutlu ahşap bir maket hazırladı."
+      }
+    ]
+  },
+  "B2-1299": {
+    "ex": "The transport minister announced funding for two new regional high-speed rail corridors.",
+    "ext": "Ulaştırma bakanı, iki yeni bölgesel yüksek hızlı tren koridoru için fon ayrıldığını duyurdu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the local church minister lead the interfaith candlelight vigil after the storm?",
+        "tr": "Fırtınadan sonra dinler arası mum ışığı anmasını yerel kilise papazı mı yönetti?"
+      },
+      {
+        "k": "sense",
+        "l": "din görevlisi / papaz (Protestan kiliselerinde)",
+        "en": "The retired minister spent his afternoons volunteering at the neighborhood soup kitchen.",
+        "tr": "Emekli din görevlisi öğleden sonralarını mahalle aşevinde gönüllü çalışarak geçiriyordu."
+      }
+    ]
+  },
+  "B2-1300": {
+    "ex": "Tear fresh garden mint leaves over cool yogurt soup right before bringing it to the table.",
+    "ext": "Soğuk yoğurt çorbasını sofraya getirmeden hemen önce üzerine taze bahçe nanesi yaprakları koparıp serpin.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Where does the national mint strike commemorative silver coins for anniversaries?",
+        "tr": "Ulusal darphane yıl dönümleri için hatıra gümüş paralarını nerede basıyor?"
+      },
+      {
+        "k": "sense",
+        "l": "darphane / tertemiz, sıfır gibi durum (in mint condition)",
+        "en": "The vinyl collector discovered a 1968 jazz record still preserved in mint condition.",
+        "tr": "Plak koleksiyoncusu, hâlâ sıfır ayarında korunmuş 1968 basımı bir caz plağı keşfetti."
+      }
+    ]
+  },
+  "B2-1301": {
+    "ex": "It is a common misconception that bats are completely blind during daylight.",
+    "ext": "Yarasaların gündüzleri tamamen kör olduğu yaygın bir yanlış kanıdır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What popular misconception about bilingual children do language researchers debunk most often?",
+        "tr": "Dil araştırmacıları iki dilli çocuklar hakkındaki hangi yaygın yanılgıyı en sık çürütüyor?"
+      },
+      {
+        "k": "ex",
+        "en": "A brief orientation session cleared up every misconception about the scholarship rules.",
+        "tr": "Kısa bir tanışma oturumu, burs kuralları hakkındaki tüm yanlış anlamaları giderdi."
+      }
+    ]
+  },
+  "B2-1302": {
+    "ex": "We had the misfortune to get a flat tire ten kilometers from the nearest village.",
+    "ext": "En yakın köye on kilometre mesafede lastiğimizin patlaması gibi bir talihsizlik yaşadık.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did the small harbor town unite so quickly after the misfortune of the winter blaze?",
+        "tr": "Küçük liman kasabası kış yangınının talihsizliğinden sonra nasıl bu kadar çabuk kenetlendi?"
+      },
+      {
+        "k": "ex",
+        "en": "Never laugh at another traveler's misfortune, because bad weather can strike anyone.",
+        "tr": "Başka bir yolcunun şanssızlığına asla gülme, çünkü kötü hava herkesin başına gelebilir."
+      }
+    ]
+  },
+  "B2-1303": {
+    "ex": "Consumer watchdogs fined the juice brand for misleading fruit illustrations on its carton.",
+    "ext": "Tüketici gözlemcileri, kartonundaki yanıltıcı meyve çizimleri nedeniyle meyve suyu markasına ceza kesti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Isn't that cropped bar chart slightly misleading because the vertical axis skips zero?",
+        "tr": "Dikey eksen sıfırı atladığı için o kırpılmış çubuk grafik biraz yanlış yönlendirici değil mi?"
+      },
+      {
+        "k": "ex",
+        "en": "A hasty headline can leave a misleading impression of an otherwise nuanced report.",
+        "tr": "Aceleyle atılmış bir başlık, aslında incelikli bir rapor hakkında yanıltıcı bir izlenim bırakabilir."
+      }
+    ]
+  },
+  "B2-1304": {
+    "ex": "Diplomatic treaties were signed to limit the deployment of long-range ballistic missiles.",
+    "ext": "Uzun menzilli balistik füzelerin konuşlandırılmasını sınırlamak için diplomatik antlaşmalar imzalandı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did stadium security halt the match after unruly fans threw plastic bottles as missiles?",
+        "tr": "Taşkın taraftarlar plastik şişeleri cisim gibi fırlatınca stadyum güvenliği maçı durdurdu mu?"
+      },
+      {
+        "k": "ex",
+        "en": "Radar stations continuously scan coastal airspace for any unauthorized missile launches.",
+        "tr": "Radar istasyonları, izinsiz füze fırlatmalarına karşı kıyı hava sahasını sürekli tarar."
+      }
+    ]
+  },
+  "B2-1305": {
+    "ex": "A thin silver mist hovered over the pine valley until the morning sun broke through.",
+    "ext": "Sabah güneşi kendini gösterene kadar çam vadisinin üzerinde ince gümüşi bir pus asılı kaldı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Could you switch on the greenhouse water mist before midday temperatures climb?",
+        "tr": "Öğle sıcaklıkları yükselmeden seranın su sisleme sistemini açabilir misin?"
+      },
+      {
+        "k": "ex",
+        "en": "Cool mist drifting off the waterfall soaked our jackets as we crossed the wooden bridge.",
+        "tr": "Ahşap köprüden geçerken şelaleden savrulan serin su buğusu ceketlerimizi ıslattı."
+      }
+    ]
+  },
+  "B2-1306": {
+    "ex": "Animal protection officers immediately shut down any kennel found to mistreat its dogs.",
+    "ext": "Hayvan koruma görevlileri, köpeklerine kötü davrandığı belirlenen her barınağı derhal kapattı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why should seasonal workers tolerate supervisors who mistreat staff behind closed doors?",
+        "tr": "Mevsimlik işçiler kapalı kapılar ardında personele kötü davranan amirlere neden tahammül etsin?"
+      },
+      {
+        "k": "ex",
+        "en": "If you mistreat a finely balanced wooden plane, its blade quickly loses its edge.",
+        "tr": "İnce ayarlı bir ahşap rendeyi hırpalarsanız bıçağı hızla keskinliğini kaybeder."
+      }
+    ]
+  },
+  "B2-1307": {
+    "ex": "After two unfulfilled promises, local fishermen grew deeply mistrustful of the port developer.",
+    "ext": "İki tutulmayan sözün ardından yerel balıkçılar liman müteahhidine karşı derin bir kuşkuya kapıldı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why are older savers still mistrustful of purely app-based banks without physical branches?",
+        "tr": "Yaşlı birikim sahipleri fiziksel şubesi olmayan yalnızca uygulama tabanlı bankalara neden hâlâ güvensiz yaklaşıyor?"
+      },
+      {
+        "k": "warn",
+        "n": "Edat kuralı: 'mistrustful OF someone/something' ('birine/bir şeye karşı güvensiz ve şüpheci').",
+        "en": "The stray cat remained mistrustful of strangers for weeks before accepting food calmly.",
+        "tr": "Sokak kedisi sakinleşip yemek kabul etmeden önce haftalarca yabancılara karşı şüpheci kaldı."
+      }
+    ]
+  },
+  "B2-1308": {
+    "ex": "Don't misunderstand my silence; I simply need an hour to review the contract carefully.",
+    "ext": "Sessizliğimi yanlış anlama; yalnızca sözleşmeyi dikkatle incelemek için bir saate ihtiyacım var.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the courier misunderstand our street number and deliver the parcel next door?",
+        "tr": "Kurye sokak numaramızı yanlış anlayıp paketi yan kapıya mı bıraktı?"
+      },
+      {
+        "k": "warn",
+        "n": "Düzensiz çekim: tıpkı 'understand' gibi 'misunderstand – misunderstood – misunderstood' şeklinde çekimlenir.",
+        "en": "He completely misunderstood the ironic tone of her remark and apologized unnecessarily.",
+        "tr": "Onun sözündeki ironik tonu tamamen yanlış anladı ve gereksiz yere özür diledi."
+      }
+    ]
+  },
+  "B2-1309": {
+    "ex": "Stir the warm mixture of melted butter, honey, and roasted sesame until completely smooth.",
+    "ext": "Eritilmiş tereyağı, bal ve kavrulmuş susam karışımını tamamen pürüzsüz olana kadar karıştırın.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you feel a strange mixture of pride and sadness on your last day at university?",
+        "tr": "Üniversitedeki son gününde garip bir gurur ve hüzün karışımı hissettin mi?"
+      },
+      {
+        "k": "ex",
+        "en": "The coastal town's architecture is an enchanting mixture of Greek stonework and Ottoman timber.",
+        "tr": "Sahil kasabasının mimarisi, Rum taş işçiliği ile Osmanlı ahşap geleneğinin büyüleyici bir karmasıdır."
+      }
+    ]
+  },
+  "B2-1310": {
+    "ex": "Accessible curb ramps dramatically improved daily mobility for wheelchair users downtown.",
+    "ext": "Erişilebilir kaldırım rampaları, şehir merkezindeki tekerlekli sandalye kullanıcılarının günlük hareketliliğini çarpıcı biçimde artırdı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How does free public university tuition encourage upward social mobility across generations?",
+        "tr": "Ücretsiz devlet üniversitesi eğitimi kuşaklar arasında yukarı yönlü toplumsal hareketliliği nasıl destekler?"
+      },
+      {
+        "k": "ex",
+        "en": "Gentle water aerobics helped restore shoulder mobility after her skiing fracture.",
+        "tr": "Hafif su aerobiği, kayak kırığından sonra omuz hareket kabiliyetini geri kazandırmaya yardımcı oldu."
+      }
+    ]
+  },
+  "B2-1311": {
+    "ex": "Law students argued a mock trial in front of retired judges to sharpen their cross-examination.",
+    "ext": "Hukuk öğrencileri, çapraz sorgu becerilerini keskinleştirmek için emekli hâkimlerin önünde bir deneme duruşması yürüttü.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did last week's timed mock exam help you pace your reading section more comfortably?",
+        "tr": "Geçen haftaki süreli deneme sınavı okuma bölümünde zamanı daha rahat ayarlamana yardımcı oldu mu?"
+      },
+      {
+        "k": "sense",
+        "l": "şakacı / sahte (mock horror, mock surprise)",
+        "en": "She gasped in mock horror when he admitted he had never watched a single classic western.",
+        "tr": "Tek bir klasik kovboy filmi bile izlemediğini itiraf edince şakacı bir dehşetle nefesini tuttu."
+      }
+    ]
+  },
+  "B2-1312": {
+    "ex": "Full modernization of the century-old commuter rail signals will double train frequency.",
+    "ext": "Asırlık banliyö treni sinyallerinin tam modernizasyonu tren sıklığını iki katına çıkaracak.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How much funding did the port authority allocate for crane and dock modernization?",
+        "tr": "Liman işletmesi vinç ve rıhtım yenilemesi için ne kadar bütçe ayırdı?"
+      },
+      {
+        "k": "warn",
+        "n": "'Modernization' Amerikan, 'modernisation' İngiliz yazımıdır.",
+        "en": "Careful modernisation preserved the library's oak reading desks while adding silent ventilation.",
+        "tr": "Özenli çağdaşlaştırma, sessiz havalandırma eklerken kütüphanenin meşe çalışma masalarını korudu."
+      }
+    ]
+  },
+  "B2-1313": {
+    "ex": "The cooperative secured a grant to modernize its bottling line without cutting local staff.",
+    "ext": "Kooperatif, yerel personeli azaltmadan şişeleme hattını modernleştirmek için bir hibe aldı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Can a historic neighborhood theater modernize its sound system without harming its acoustics?",
+        "tr": "Tarihi bir mahalle tiyatrosu akustiğine zarar vermeden ses sistemini yenileyebilir mi?"
+      },
+      {
+        "k": "warn",
+        "n": "'Modernize' Amerikan, 'modernise' İngiliz yazımıdır.",
+        "en": "Municipal engineers worked overnight to modernise the downtown water metering grid.",
+        "tr": "Belediye mühendisleri şehir merkezinin su sayacı şebekesini çağdaşlaştırmak için gece boyu çalıştı."
+      }
+    ]
+  },
+  "B2-1314": {
+    "ex": "Despite winning the national poetry prize, he remained quiet and genuinely modest.",
+    "ext": "Ulusal şiir ödülünü kazanmasına rağmen sakin ve içtenlikle alçakgönüllü kaldı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Could we start with a modest pilot budget before committing to all twelve schools?",
+        "tr": "On iki okulun tamamına taahhütte bulunmadan önce ölçülü bir pilot bütçeyle başlayabilir miyiz?"
+      },
+      {
+        "k": "sense",
+        "l": "mütevazı / ölçülü (miktar, bütçe, ev)",
+        "en": "Even a modest monthly deposit compounds steadily over twenty years.",
+        "tr": "Mütevazı bir aylık birikim bile yirmi yıl boyunca istikrarlı biçimde büyür."
+      }
+    ]
+  },
+  "B2-1315": {
+    "ex": "A simple modification to the bicycle rack allowed folding scooters to lock safely too.",
+    "ext": "Bisiklet parkında yapılan basit bir düzenleme, katlanır scooterların da güvenle kilitlenmesini sağladı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does that minor software modification require re-testing the whole payment module?",
+        "tr": "O küçük yazılım uyarlaması tüm ödeme modülünün yeniden test edilmesini gerektiriyor mu?"
+      },
+      {
+        "k": "ex",
+        "en": "The architect approved the layout with only one small modification to the skylight angle.",
+        "tr": "Mimar, çatı penceresinin açısında yalnızca küçük bir değişiklikle yerleşimi onayladı."
+      }
+    ]
+  },
+  "B2-1316": {
+    "ex": "The media mogul built three regional print papers into an international broadcasting empire.",
+    "ext": "Medya devi, üç bölgesel basılı gazeteyi uluslararası bir yayın imparatorluğuna dönüştürdü.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did the shipping mogul donate his private maritime chart collection to the city museum?",
+        "tr": "Denizcilik sektörünün nüfuzlu iş insanı özel deniz haritası koleksiyonunu neden şehir müzesine bağışladı?"
+      },
+      {
+        "k": "ex",
+        "en": "Few modern film moguls hold the unchecked studio power seen in 1930s Hollywood.",
+        "tr": "Günümüzde çok az sinema devi 1930'ların Hollywood'undaki sınırsız stüdyo gücüne sahip."
+      }
+    ]
+  },
+  "B2-1317": {
+    "ex": "Pour the melted dark chocolate gently into the silicone mold and chill for one hour.",
+    "ext": "Eritilmiş bitter çikolatayı silikon kalıba yavaşça dökün ve bir saat soğutun.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did damp winter air cause greenish mold to appear behind the basement bookshelf?",
+        "tr": "Nemli kış havası bodrumdaki kitaplığın arkasında yeşilimsi küf oluşmasına mı yol açtı?"
+      },
+      {
+        "k": "sense",
+        "l": "küf (mantar - sayılamaz)",
+        "en": "Throw away bread as soon as blue mould spots form on the crust.",
+        "tr": "Kabuğunda mavi küf lekeleri oluşur oluşmaz ekmeği atın."
+      },
+      {
+        "k": "warn",
+        "n": "'Mold' Amerikan, 'mould' İngiliz yazımıdır. Deyim: 'break the mold' (alışılmış kalıpları kırmak, ezber bozmak).",
+        "en": "Her unconventional documentary broke the mould for slow-paced nature cinema.",
+        "tr": "Alışılmışın dışındaki belgeseli, ağır tempolu doğa sinemasında kalıpları kırdı."
+      }
+    ]
+  },
+  "B2-1318": {
+    "ex": "The cabin lights flickered momentarily as the train switched electrical tracks.",
+    "ext": "Tren elektrik hattı değiştirirken vagon ışıkları bir anlığına titredi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the sudden thunderclap cause the speaker to lose her train of thought momentarily?",
+        "tr": "Ani gök gürültüsü konuşmacının kısa süreliğine düşünce akışını kaybetmesine mi yol açtı?"
+      },
+      {
+        "k": "warn",
+        "n": "Lehçe tuzağı: İngiltere'de 'momentarily' yalnızca 'bir anlığına' demektir; ABD'de ise bunun yanında 'az sonra / hemen şimdi' ('The doctor will be with you momentarily') anlamında da çok yaygındır!",
+        "en": "Please hold your boarding pass ready because Gate Nine will begin boarding momentarily.",
+        "tr": "Lütfen biniş kartınızı hazır tutun çünkü Dokuz Numaralı Kapı az sonra yolcu alımına başlayacak."
+      }
+    ]
+  },
+  "B2-1319": {
+    "ex": "A momentary lapse of focus at the net cost the tennis player the second set.",
+    "ext": "File önünde yaşanan anlık bir odak kaybı, tenisçiye ikinci sete mal oldu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Was that slight tremor a momentary truck vibration or a tiny earth movement?",
+        "tr": "O hafif sarsıntı geçici bir kamyon titreşimi miydi yoksa küçük bir yer hareketi mi?"
+      },
+      {
+        "k": "ex",
+        "en": "She felt a momentary pang of homesickness before the lively harbor music cheered her up.",
+        "tr": "Canlı liman müziği neşesini yerine getirmeden önce kısa süreli bir memleket özlemi hissetti."
+      }
+    ]
+  },
+  "B2-1320": {
+    "ex": "Clinging dramatically to a vertical cliff, the Sümela Monastery overlooks misty spruce forests.",
+    "ext": "Dik bir yamaca çarpıcı biçimde tutunan Sümela Manastırı, sisli ladin ormanlarına tepeden bakar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How did monks preserve rare classical texts inside remote mountain monasteries for centuries?",
+        "tr": "Keşişler yüzyıllar boyunca uzak dağ manastırlarında nadir klasik metinleri nasıl korudu?"
+      },
+      {
+        "k": "ex",
+        "en": "Bells from the hilltop monastery echoed softly across the quiet terraced vineyard.",
+        "tr": "Tepedeki manastırın çanları, sessiz taraçalı üzüm bağında usulca yankılandı."
+      }
+    ]
+  },
+  "B2-1321": {
+    "ex": "Teenagers can turn unexpectedly moody when exam pressure collides with lack of sleep.",
+    "ext": "Sınav baskısı uykusuzlukla birleştiğinde gençler beklenmedik biçimde huysuzlaşabilir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you enjoy moody autumn jazz albums when gray rain taps against the window?",
+        "tr": "Gri yağmur pencereye vururken karamsar sonbahar caz albümlerinden hoşlanır mısın?"
+      },
+      {
+        "k": "ex",
+        "en": "The director used moody blue lighting to heighten tension throughout the harbor scene.",
+        "tr": "Yönetmen liman sahnesi boyunca gerilimi artırmak için kasvetli mavi aydınlatma kullandı."
+      }
+    ]
+  },
+  "B2-1322": {
+    "ex": "Bright moonlight silvered the calm sea so clearly that we walked home without a flashlight.",
+    "ext": "Parlak ay ışığı sakin denizi o kadar net gümüşe boyadı ki el feneri olmadan eve yürüdük.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Have you ever gone kayaking under full summer moonlight across a sheltered bay?",
+        "tr": "Korunaklı bir koyda dolunay mehtabının altında hiç kano yaptın mı?"
+      },
+      {
+        "k": "ex",
+        "en": "Soft moonlight filtered through the lace curtains onto the sleeping cat.",
+        "tr": "Yumuşak ay ışığı dantel perdelerden süzülerek uyuyan kedinin üzerine düştü."
+      }
+    ]
+  },
+  "B2-1323": {
+    "ex": "Eroded white ash cones and craters give the arid volcanic valley an eerie moonscape appearance.",
+    "ext": "Aşınmış beyaz kül konileri ve kraterler, kurak volkanik vadiye ürpertici bir Ay yüzeyi manzarası veriyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did Apollo astronauts train across Iceland's barren basalt moonscapes before launch?",
+        "tr": "Apollo astronotları fırlatmadan önce neden İzlanda'nın çorak bazalt Ay yüzeyi benzeri arazilerinde eğitim aldı?"
+      },
+      {
+        "k": "ex",
+        "en": "Decades of open-pit mining had scarred the once green hillside into a gray moonscape.",
+        "tr": "Onlarca yıllık açık maden işletmeciliği, bir zamanlar yeşil olan yamacı gri ve kraterli bir araziye çevirmişti."
+      }
+    ]
+  },
+  "B2-1324": {
+    "ex": "Philosophers have debated for millennia whether human morality stems from empathy or reason.",
+    "ext": "Filozoflar bin yıllardır insan ahlakının empatiden mi yoksa akıldan mı kaynaklandığını tartışıyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the panel question the morality of selling users' location history without clear consent?",
+        "tr": "Kurul, kullanıcıların konum geçmişini açık rıza olmadan satmanın ahlakiliğini sorguladı mı?"
+      },
+      {
+        "k": "ex",
+        "en": "Great fables explore everyday morality without ever sounding preachy.",
+        "tr": "Büyük fabllar, asla vaaz veriyormuş gibi durmadan gündelik ahlaki değerleri irdeler."
+      }
+    ]
+  },
+  "B2-1325": {
+    "ex": "Even if no contract forced him, he felt morally obliged to warn the buyer about the leak.",
+    "ext": "Hiçbir sözleşme zorlamasa da alıcıyı sızıntı konusunda uyarmak için ahlaken kendini sorumlu hissetti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is it ever morally defensible to withhold vital safety data from hospital patients?",
+        "tr": "Hayati güvenlik verilerini hastane hastalarından gizlemek ahlaki açıdan hiç savunulabilir mi?"
+      },
+      {
+        "k": "ex",
+        "en": "She walked away from the lucrative project once she realized it felt morally wrong.",
+        "tr": "Ahlaki açıdan yanlış hissettirdiğini fark edince bol kazançlı projeden çekildi."
+      }
+    ]
+  },
+  "B2-1326": {
+    "ex": "Ancient myths remind readers that even the strongest kings remain fragile and mortal.",
+    "ext": "Antik mitler okurlara en güçlü kralların bile kırılgan ve ölümlü kaldığını hatırlatır.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the climbers realize they were in mortal danger when the ridge ice began to crack?",
+        "tr": "Sırt buzu çatlamaya başladığında dağcılar ölümcül tehlikede olduklarını fark etti mi?"
+      },
+      {
+        "k": "sense",
+        "l": "ölümcül / amansız (mortal wound, mortal enemy)",
+        "en": "Two childhood neighbors became mortal rivals after a bitter inheritance dispute.",
+        "tr": "İki çocukluk komşusu, acı bir miras anlaşmazlığından sonra amansız rakiplere dönüştü."
+      }
+    ]
+  },
+  "B2-1327": {
+    "ex": "Traditional lime mortar lets historic stone walls breathe without trapping winter damp.",
+    "ext": "Geleneksel kireç harcı, kış nemini hapsetmeden tarihi taş duvarların nefes almasını sağlar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you crush garlic and coarse sea salt in a heavy marble mortar before making pesto?",
+        "tr": "Pesto yapmadan önce sarımsağı ve iri deniz tuzunu ağır bir mermer havanda mı ezersin?"
+      },
+      {
+        "k": "sense",
+        "l": "havan (mortar and pestle) / havan topu",
+        "en": "Crush whole cumin seeds in a stone mortar to release their warm aroma instantly.",
+        "tr": "Sıcak aromalarını anında açığa çıkarmak için bütün kimyon tohumlarını taş havanda dövün."
+      },
+      {
+        "k": "warn",
+        "n": "İngilizcede 'bricks-and-mortar shop' deyimi, çevrimiçi mağazanın aksine fiziksel dükkân anlamına gelir.",
+        "en": "Many readers still prefer browsing a quiet bricks-and-mortar bookshop over clicking online.",
+        "tr": "Birçok okur hâlâ çevrimiçi tıklamak yerine sakin bir fiziksel kitapçıda gezinmeyi tercih ediyor."
+      }
+    ]
+  },
+  "B2-1328": {
+    "ex": "After fifteen years of steady payments, they finally paid off their family home mortgage.",
+    "ext": "On beş yıllık düzenli ödemenin ardından sonunda aile evlerinin konut kredisini kapattılar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the bank offer a lower fixed mortgage rate for energy-efficient apartments?",
+        "tr": "Banka enerji verimli daireler için daha düşük sabit ipotek faizi sundu mu?"
+      },
+      {
+        "k": "warn",
+        "n": "Telaffuz tuzağı: 'mortgage' kelimesindeki 't' harfi okunmaz: /ˈmɔːrɡɪdʒ/ ('mor-gic' benzeri).",
+        "en": "Compare total repayment costs carefully before signing a twenty-year mortgage agreement.",
+        "tr": "Yirmi yıllık bir konut kredisi sözleşmesini imzalamadan önce toplam geri ödeme maliyetlerini dikkatle karşılaştırın."
+      }
+    ]
+  },
+  "B2-1329": {
+    "ex": "Forgetting the guest speaker's name right on stage completely mortified the young host.",
+    "ext": "Konuk konuşmacının adını tam sahnede unutmak, genç sunucuyu yerin dibine soktu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Wouldn't it mortify you if your phone rang loudly during a silent violin solo?",
+        "tr": "Sessiz bir keman solosu sırasında telefonun yüksek sesle çalsa yerin dibine girmez miydin?"
+      },
+      {
+        "k": "ex",
+        "en": "He felt utterly mortified when he realized he had sent the private note to the entire office.",
+        "tr": "Özel notu tüm ofise gönderdiğini fark ettiğinde son derece utandı."
+      }
+    ]
+  },
+  "B2-1330": {
+    "ex": "My mother-in-law makes the crispiest spinach börek in the entire neighborhood.",
+    "ext": "Kayınvalidem tüm mahalledeki en çıtır ıspanaklı böreği yapar.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Is your mother-in-law coming over on Sunday to help pick the ripe pomegranates?",
+        "tr": "Kayınvaliden olgun narları toplamaya yardım etmek için pazar günü geliyor mu?"
+      },
+      {
+        "k": "warn",
+        "n": "Çoğul kuralı: '-s' eki sona değil 'mother' sözcüğüne gelir: 'mothers-in-law'.",
+        "en": "Both mothers-in-law swapped traditional jam recipes over Turkish coffee.",
+        "tr": "Her iki kayınvalide de Türk kahvesi eşliğinde geleneksel reçel tariflerini paylaştı."
+      }
+    ]
+  },
+  "B2-1331": {
+    "ex": "Do not unbuckle your seatbelt while the train is still in motion.",
+    "ext": "Tren hâlâ hareket halindeyken emniyet kemerinizi çözmeyin.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the city council pass the motion to turn the old pier into a pedestrian promenade?",
+        "tr": "Belediye meclisi eski iskeleyi yaya yürüyüş yoluna dönüştürme önergesini kabul etti mi?"
+      },
+      {
+        "k": "sense",
+        "l": "meclis veya kurul önergesi / el işareti",
+        "en": "With a quick motion of her hand, the stage director signaled the curtain crew.",
+        "tr": "Sahne yönetmeni hızlı bir el işaretiyle perde ekibine işaret verdi."
+      },
+      {
+        "k": "ex",
+        "en": "Slow-motion replays clearly showed the ball crossing the goal line before the bounce.",
+        "tr": "Ağır çekim tekrarlar, topun sekmeden önce gol çizgisini geçtiğini açıkça gösterdi."
+      }
+    ]
+  },
+  "B2-1332": {
+    "ex": "Clear weekly milestones kept the volunteer translators motivated throughout the winter.",
+    "ext": "Net haftalık hedefler, gönüllü çevirmenleri bütün kış boyunca motive ve istekli tuttu.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What keeps you motivated to practice listening for twenty minutes every single morning?",
+        "tr": "Her sabah yirmi dakika dinleme pratiği yapmak için seni ne azimli tutuyor?"
+      },
+      {
+        "k": "ex",
+        "en": "Investigators concluded the anonymous tip was motivated by genuine safety concern.",
+        "tr": "Araştırmacılar, isimsiz ihbarın gerçek bir güvenlik kaygısından kaynaklandığı sonucuna vardı."
+      }
+    ]
+  },
+  "B2-1333": {
+    "ex": "He rode his vintage electric motorbike along the winding coastal lane at sunrise.",
+    "ext": "Gün doğumunda kıvrımlı sahil yolu boyunca klasik tasarımlı elektrikli motosikletini sürdü.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Do you always wear a full-face helmet and armored jacket when riding your motorbike?",
+        "tr": "Motosikletini sürerken her zaman kapalı kask ve korumalı ceket giyiyor musun?"
+      },
+      {
+        "k": "ex",
+        "en": "Couriers on nimble motorbikes navigate narrow historic bazaars far faster than vans.",
+        "tr": "Çevik motosikletli kuryeler, dar tarihi çarşılarda kamyonetlerden çok daha hızlı ilerler."
+      }
+    ]
+  },
+  "B2-1334": {
+    "ex": "Highway signs reminded motorists to check tire tread before crossing the snowy pass.",
+    "ext": "Otoyol tabelaları sürücülere karlı geçidi aşmadan önce lastik diş derinliğini kontrol etmelerini hatırlattı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did heavy morning fog force motorists to switch on low-beam headlights along the bridge?",
+        "tr": "Yoğun sabah sisi sürücüleri köprü boyunca kısa farları yakmaya mı zorladı?"
+      },
+      {
+        "k": "ex",
+        "en": "New speed cameras encouraged motorists to respect the thirty-kilometer school zone.",
+        "tr": "Yeni hız kameraları, otomobil sürücülerini otuz kilometrelik okul bölgesine uymaya teşvik etti."
+      }
+    ]
+  },
+  "B2-1335": {
+    "ex": "A mournful ship's foghorn sounded across the dark harbor long after midnight.",
+    "ext": "Gece yarısından çok sonra karanlık limanda hüzünlü bir gemi sis düdüğü yankılandı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why did the folk singer choose such a mournful ballad to close the autumn recital?",
+        "tr": "Halk müziği sanatçısı sonbahar resitalini kapatmak için neden o kadar kederli bir ağıt seçti?"
+      },
+      {
+        "k": "ex",
+        "en": "Our spaniel gave a mournful sigh whenever we packed suitcases without his leash.",
+        "tr": "Tasması olmadan bavul hazırladığımızda spanyel köpeğimiz yaslı bir iç çekişle bakardı."
+      }
+    ]
+  },
+  "B2-1336": {
+    "ex": "Professional movers wrapped the antique oak dresser in padded blankets before lifting it.",
+    "ext": "Profesyonel nakliyeciler, antika meşe şifonyeri kaldırmadan önce dolgulu battaniyelere sardı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What time are the movers scheduled to arrive with the empty wardrobe boxes on Saturday?",
+        "tr": "Ev taşıma ekibinin cumartesi günü boş elbise kutularıyla saat kaçta gelmesi planlanıyor?"
+      },
+      {
+        "k": "sense",
+        "l": "öncü / etkili kişi (movers and shakers)",
+        "en": "Local theater directors and civic movers and shakers gathered to fund the festival.",
+        "tr": "Yerel tiyatro yönetmenleri ve kentin önde gelen etkili isimleri festivali finanse etmek için bir araya geldi."
+      }
+    ]
+  },
+  "B2-1337": {
+    "ex": "The documentary ended with a deeply moving reunion between two sisters separated for fifty years.",
+    "ext": "Belgesel, elli yıl ayrı kalan iki kız kardeşin son derece dokunaklı kavuşmasıyla sona erdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you remember to inspect every moving part inside the antique clock before winding it?",
+        "tr": "Antika saati kurmadan önce içindeki her hareketli parçayı incelemeyi hatırladın mı?"
+      },
+      {
+        "k": "sense",
+        "l": "hareket halindeki / hareketli",
+        "en": "Never lean out of a moving tram when passing narrow street poles.",
+        "tr": "Dar sokak direklerinin yanından geçerken asla hareket eden bir tramvaydan sarkma."
+      }
+    ]
+  },
+  "B2-1338": {
+    "ex": "Please leave your muddy hiking boots on the porch mat before stepping onto the rug.",
+    "ext": "Halıya basmadan önce lütfen çamurlu yürüyüş botlarını veranda paspasında bırak.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did heavy mountain snowmelt turn the usually crystal-clear creek muddy this week?",
+        "tr": "Yoğun dağ karı erimesi normalde berrak olan dereyi bu hafta bulanıklaştırdı mı?"
+      },
+      {
+        "k": "ex",
+        "en": "Overly complicated clauses only make a simple rental agreement muddy and confusing.",
+        "tr": "Aşırı karmaşık maddeler basit bir kira sözleşmesini yalnızca bulanık ve kafa karıştırıcı hale getirir."
+      }
+    ]
+  },
+  "B2-1339": {
+    "ex": "The emergency clinic treated patients with multiple fractures after the bus skidded on black ice.",
+    "ext": "Acil klinik, otobüs gizli buzda kaydıktan sonra çoklu kırığı olan hastaları tedavi etti.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Does the English placement test use multiple-choice items or short written essays?",
+        "tr": "İngilizce seviye belirleme sınavı çoktan seçmeli sorular mı yoksa kısa yazılı denemeler mi kullanıyor?"
+      },
+      {
+        "k": "ex",
+        "en": "Storing backup files in multiple locations protects family photos against fire or theft.",
+        "tr": "Yedek dosyaları birden fazla yerde saklamak, aile fotoğraflarını yangın veya hırsızlığa karşı korur."
+      }
+    ]
+  },
+  "B2-1340": {
+    "ex": "To find the room's total floor area in square meters, multiply its length by its width.",
+    "ext": "Odanın metrekare cinsinden toplam taban alanını bulmak için uzunluğunu genişliğiyle çarpın.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "How rapidly can bacteria multiply if cooked rice sits at room temperature overnight?",
+        "tr": "Pişmiş pilav gece boyunca oda sıcaklığında beklerse bakteriler ne kadar hızla çoğalabilir?"
+      },
+      {
+        "k": "sense",
+        "l": "çoğalmak / katlanarak artmak",
+        "en": "Once the main ferry stalled, delays began to multiply across every connecting bus route.",
+        "tr": "Ana feribot arızalanınca bağlantılı tüm otobüs hatlarında gecikmeler katlanarak artmaya başladı."
+      }
+    ]
+  },
+  "B2-1341": {
+    "ex": "Please speak clearly into the mic because listeners cannot follow if you mumble.",
+    "ext": "Lütfen mikrofona net konuş çünkü ağzında gevelersen dinleyiciler takip edemiyor.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Could you catch anything from his sleepy mumble when the alarm rang at six?",
+        "tr": "Saat altıda alarm çaldığında uykulu mırıltısından bir şey anlayabildin mi?"
+      },
+      {
+        "k": "sense",
+        "l": "isim: belirsiz mırıltı",
+        "en": "He answered the difficult question with a nervous mumble and looked down at his notes.",
+        "tr": "Zor soruyu gergin bir mırıltıyla yanıtladı ve gözlerini notlarına indirdi."
+      }
+    ]
+  },
+  "B2-1342": {
+    "ex": "A low murmur of admiration rippled through the hall when the restored chandelier lit up.",
+    "ext": "Restore edilen avize yandığında salonda alçak bir hayranlık uğultusu dalgalandı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the pediatrician assure you that the toddler's faint heart murmur is completely harmless?",
+        "tr": "Çocuk doktoru küçük çocuğun hafif kalp üfürümünün tamamen zararsız olduğuna dair güvence verdi mi?"
+      },
+      {
+        "k": "ex",
+        "en": "We fell asleep easily to the gentle murmur of waves rolling over smooth pebbles.",
+        "tr": "Pürüzsüz çakıl taşlarının üzerinde yuvarlanan dalgaların yumuşak fısıltısıyla kolayca uykuya daldık."
+      }
+    ]
+  },
+  "B2-1343": {
+    "ex": "Sitting by the harbor railing, he mused quietly about how much the town had changed in twenty years.",
+    "ext": "Liman korkuluğunun yanında otururken kasabanın yirmi yılda ne kadar değiştiğini derin derin düşündü.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "What made the historian pause and muse aloud over that faded shipping ledger?",
+        "tr": "Tarihçiyi o solmuş gemi defteri üzerinde duraksayıp yüksek sesle dalıp gitmeye ne itti?"
+      },
+      {
+        "k": "warn",
+        "n": "Fiil 'muse' (derin düşünmek: 'muse on/over/about') yanı sıra isim 'muse' da (sanatçıya ilham veren esin perisi) edebiyatta çok yaygındır.",
+        "en": "She mused over the curious postcard for an hour before recognizing her cousin's handwriting.",
+        "tr": "Kuzeninin el yazısını tanımadan önce ilginç kartpostal üzerine bir saat boyunca düşündü."
+      }
+    ]
+  },
+  "B2-1344": {
+    "ex": "The retired stationmaster trimmed his neat silver mustache carefully every Sunday morning.",
+    "ext": "Emekli istasyon şefi her pazar sabahı düzgün gümüşi bıyığını özenle düzeltirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the actor grow a real handlebar mustache for the nineteenth-century detective film?",
+        "tr": "Oyuncu on dokuzuncu yüzyıl dedektif filmi için gerçek bir kaytan bıyık mı bıraktı?"
+      },
+      {
+        "k": "warn",
+        "n": "'Mustache' Amerikan, 'moustache' İngiliz yazımıdır.",
+        "en": "A tiny foam moustache appeared above her lip after the first sip of cappuccino.",
+        "tr": "Cappuccinonun ilk yudumundan sonra dudağının üzerinde minik bir köpük bıyığı oluştu."
+      }
+    ]
+  },
+  "B2-1345": {
+    "ex": "Sixteenth-century poets often meditated on the mutability of royal power and worldly fortune.",
+    "ext": "On altıncı yüzyıl şairleri sıkça kraliyet gücünün ve dünyevi talihin değişkenliği üzerine düşünürdü.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why do software engineers watch out for unintended data mutability in shared objects?",
+        "tr": "Yazılım mühendisleri ortak nesnelerde istenmeyen veri değişebilirliğine neden dikkat eder?"
+      },
+      {
+        "k": "ex",
+        "en": "Coastal sandbanks remind navigators of the constant mutability of shallow channels.",
+        "tr": "Kıyı kum setleri, denizcilere sığ kanalların sürekli değişkenliğini hatırlatır."
+      }
+    ]
+  },
+  "B2-1346": {
+    "ex": "In programming, a mutable list allows you to add or sort elements without creating a new copy.",
+    "ext": "Programlamada değişebilir bir liste, yeni bir kopya oluşturmadan öğe eklemenize veya sıralamanıza izin verir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Are cultural idioms far more mutable across generations than core grammatical structures?",
+        "tr": "Kültürel deyimler kuşaklar boyunca temel dilbilgisi yapılarından çok daha değişken midir?"
+      },
+      {
+        "k": "ex",
+        "en": "Public taste in music proved highly mutable, shifting completely within five short years.",
+        "tr": "Müzikte kamuoyu zevki son derece değişken çıktı ve beş kısa yıl içinde tamamen yön değiştirdi."
+      }
+    ]
+  },
+  "B2-1347": {
+    "ex": "He muttered under his breath when the ticket machine rejected his crisp banknote a third time.",
+    "ext": "Bilet makinesi gıcır gıcır banknotunu üçüncü kez reddedince kendi kendine homurdandı.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did you hear the angry mutter from the back row when the match was postponed again?",
+        "tr": "Maç yine ertelendiğinde arka sıradan yükselen öfkeli homurtuyu duydun mu?"
+      },
+      {
+        "k": "sense",
+        "l": "isim: alçak sesli homurtu / mırıltı",
+        "en": "With a reluctant mutter, she closed her novel and stepped out to shovel the snowy path.",
+        "tr": "İsteksiz bir mırıltıyla romanını kapattı ve karlı patikayı küremek için dışarı çıktı."
+      }
+    ]
+  },
+  "B2-1348": {
+    "ex": "Slow-simmered mutton stew with quince and cinnamon is a classic autumn dish in the highlands.",
+    "ext": "Ayva ve tarçınla ağır ateşte pişirilen koyun eti güveci, yaylalarda klasik bir sonbahar yemeğidir.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Why does traditional highland cooking marinate mature mutton longer than tender spring lamb?",
+        "tr": "Geleneksel yayla mutfağı olgun koyun etini körpe bahar kuzusundan neden daha uzun süre marine eder?"
+      },
+      {
+        "k": "warn",
+        "n": "Ayrım: 'lamb' genç kuzu eti, 'mutton' ise yetişkin koyun etidir (daha yoğun aromalıdır ve uzun pişirme ister).",
+        "en": "Rich mutton broth warmed the shepherds after an afternoon in icy wind.",
+        "tr": "Buz gibi rüzgârda geçen bir öğleden sonranın ardından zengin koyun eti suyu çobanların içini ısıttı."
+      }
+    ]
+  },
+  "B2-1349": {
+    "ex": "The sudden disappearance of bees from three healthy hives completely mystified local beekeepers.",
+    "ext": "Üç sağlıklı kovandan arıların aniden kaybolması yerel arıcıları tamamen şaşkına çevirdi.",
+    "exs": [
+      {
+        "k": "q",
+        "en": "Did the intricate brass lock on the antique trunk mystify even the veteran locksmith?",
+        "tr": "Antika sandıktaki karmaşık pirinç kilit kıdemli çilingirin bile kafasını karıştırdı mı?"
+      },
+      {
+        "k": "ex",
+        "en": "Auditors remained mystified by how two identical receipts showed different calendar dates.",
+        "tr": "Denetçiler, birbirinin aynısı iki makbuzun nasıl farklı tarihler gösterdiği karşısında şaşkın kaldı."
+      }
+    ]
+  }
+}

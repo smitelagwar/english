@@ -1,0 +1,146 @@
+{
+  "B1-1679": {
+    "ex": "Our midfielder scored a brilliant header in the eighty-ninth minute to win the match!",
+    "ext": "Orta saha oyuncumuz maçı kazanmak için seksen dokuzuncu dakikada harika bir kafa golü attı!",
+    "exs": [
+      { "k": "q", "en": "What was the final score of last night's EuroLeague basketball game?", "tr": "Dün geceki EuroLeague basketbol maçının son skoru kaçtı?" },
+      { "k": "sense", "l": "isim: sınav puanı / derece (exam/test score)", "en": "She earned an impressive IELTS score after six months of steady daily practice.", "tr": "Altı aylık düzenli günlük pratiğin ardından etkileyici bir IELTS puanı aldı." },
+      { "k": "sense", "l": "isim: film müziği (film/musical score)", "en": "The haunting piano score made the quiet final scene unforgettable.", "tr": "Etkileyici piyano film müziği sessiz final sahnesini unutulmaz kıldı." },
+      { "k": "sense", "l": "fiil: puan almak / yüksek not elde etmek", "en": "Our prototype scored ninety-four out of one hundred in the durability test.", "tr": "Prototipimiz dayanıklılık testinde yüz üzerinden doksan dört puan aldı." },
+      { "k": "sense", "l": "çoğul: onlarca / pek çok (scores of)", "en": "Scores of students gathered in the courtyard to celebrate graduation day.", "tr": "Onlarca öğrenci mezuniyet gününü kutlamak için avluda toplandı." }
+    ]
+  },
+  "B1-1701": {
+    "ex": "The customer service team solved our billing error in less than ten minutes.",
+    "ext": "Müşteri hizmetleri ekibi faturalama hatamızı on dakikadan kısa sürede çözdü.",
+    "exs": [
+      { "k": "q", "en": "When did you last have your car serviced before a long highway trip?", "tr": "Uzun bir otoyol yolculuğundan önce arabanın bakımını en son ne zaman yaptırdın?" },
+      { "k": "sense", "l": "fiil: teknik bakım yapmak (araba, kombi, makine)", "en": "Have your home boiler serviced every autumn so it runs safely through winter.", "tr": "Kış boyunca güvenle çalışması için ev kombinin bakımını her sonbahar yaptır." },
+      { "k": "sense", "l": "ulaşım seferi / kamu hizmeti (bus/train service)", "en": "Night metro services now run every twenty minutes on Friday and Saturday evenings.", "tr": "Gece metro seferleri artık cuma ve cumartesi akşamları her yirmi dakikada bir çalışıyor." },
+      { "k": "sense", "l": "kalıp: emrinizde / arızalı (at your service / out of service)", "en": "The escalator near the south exit is temporarily out of service for repairs.", "tr": "Güney çıkışı yakınındaki yürüyen merdiven onarım nedeniyle geçici olarak hizmet dışı." }
+    ]
+  },
+  "B1-1704": {
+    "ex": "After ten years of working abroad, the couple decided to settle in a quiet Aegean town.",
+    "ext": "Yurt dışında on yıl çalıştıktan sonra çift sakin bir Ege kasabasına yerleşmeye karar verdi.",
+    "exs": [
+      { "k": "q", "en": "How did the two neighbors finally settle their dispute over the garden fence?", "tr": "İki komşu bahçe çiti konusundaki anlaşmazlıklarını sonunda nasıl çözüme kavuşturdu?" },
+      { "k": "sense", "l": "anlaşmazlığı çözmek / hesabı ödemek (settle a bill/dispute)", "en": "We settled the hotel bill the night before so we could catch the early shuttle.", "tr": "Erken servise yetişebilmek için otel hesabını bir gece önceden kapattık." },
+      { "k": "sense", "l": "karar kılmak / yetinmek (settle for / settle on)", "en": "Don't settle for memorizing isolated definitions when full sentences teach twice as fast.", "tr": "Tam cümleler iki kat hızlı öğretirken yalnızca tekil tanımları ezberlemekle yetinme." },
+      { "k": "sense", "l": "sakinleşmek / düzenli hayata geçmek (settle down)", "en": "Once the excited crowd settled down, the violinist began her solo piece.", "tr": "Heyecanlı kalabalık sakinleşince kemancı solo parçasını çalmaya başladı." },
+      { "k": "sense", "l": "tortu / kar / toz çökmek", "en": "Wait a minute for the fine Turkish coffee grounds to settle at the bottom of the cup.", "tr": "İnce Türk kahvesi telvesinin fincanın dibine çökmesi için bir dakika bekle." }
+    ]
+  },
+  "B1-1714": {
+    "ex": "Be careful with that new chef's knife — its steel blade is razor sharp!",
+    "ext": "O yeni şef bıçağıyla dikkatli ol — çelik ağzı jilet gibi keskin!",
+    "exs": [
+      { "k": "q", "en": "Did the weather forecast warn about a sharp drop in temperature tonight?", "tr": "Hava durumu bu gece sıcaklıkta ani bir düşüş olacağı konusunda uyardı mı?" },
+      { "k": "sense", "l": "ani / keskin değişim (sharp rise/drop/turn)", "en": "Slow down well before the sharp left turn at the bottom of the hill.", "tr": "Tepenin dibindeki keskin sola dönüşten çok önce yavaşla." },
+      { "k": "sense", "l": "tam vaktinde (zarf: at 9:00 sharp)", "en": "The oral examination starts at nine o'clock sharp, so arrive ten minutes early.", "tr": "Sözlü sınav tam saat dokuzda başlıyor, bu yüzden on dakika erken gel." },
+      { "k": "sense", "l": "keskin zekâlı / dikkatli (sharp mind/eyes)", "en": "Even at eighty-two, my grandfather still has a sharp mind and beats us at chess.", "tr": "Seksen iki yaşında bile dedemin zihni hâlâ çok keskin ve bizi satrançta yeniyor." },
+      { "k": "warn", "l": "at 8:00 sharp (tam saatinde) vs sharply (sertçe/hızla)", "en": "The ferry departs at seven sharp, and ticket prices rose sharply this season.", "tr": "Feribot tam yedide kalkıyor ve bu sezon bilet fiyatları hızla yükseldi.", "n": "KALIP İPUCU: Saatlerden hemen sonra gelen 'sharp' (= tam vaktinde, bir dakika geçmeden) çok doğal bir günlük ifadedir: 'Be here at six sharp!'." }
+    ]
+  },
+  "B1-1724": {
+    "ex": "The report revealed shocking levels of plastic waste along the remote shoreline.",
+    "ext": "Rapor uzak kıyı şeridi boyunca şoke edici düzeyde plastik atık olduğunu ortaya koydu.",
+    "exs": [
+      { "k": "q", "en": "What was the most shocking twist in the detective series you finished last night?", "tr": "Dün gece bitirdiğin polisiye dizideki en şoke edici sürpriz neydi?" },
+      { "k": "warn", "l": "shocking (şoke edici - OLAY) vs shocked (şoka uğramış - KİŞİ)", "en": "Everyone felt shocked when they read the shocking electricity bill after the heatwave.", "tr": "Sıcak hava dalgasından sonraki şoke edici elektrik faturasını okuyunca herkes şaşkına döndü.", "n": "-ED / -ING KURALI: Şok yaratan haber/olay/sonuç = 'shocking' ('shocking news'). Şaşkınlık yaşayan kişi = 'shocked' ('I was shocked to hear...')." }
+    ]
+  },
+  "B1-1749": {
+    "ex": "Watch your step on the wet marble stairs so you don't slip and twist your ankle.",
+    "ext": "Kaymamak ve bileğini burkmamak için ıslak mermer merdivenlerde adımına dikkat et.",
+    "exs": [
+      { "k": "q", "en": "Did the appointment time completely slip your mind during that busy afternoon?", "tr": "O yoğun öğleden sonra randevu saati tamamen aklından çıktı mı?" },
+      { "k": "sense", "l": "isim: küçük kâğıt parçası / makbuz (a slip of paper)", "en": "She scribbled the wifi password on a small slip of paper and taped it near the desk.", "tr": "Wi-Fi şifresini küçük bir kâğıt parçasına karalayıp masanın yanına bantladı." },
+      { "k": "sense", "l": "deyim: dil sürçmesi / akıldan çıkma (slip of the tongue / slip one's mind)", "en": "Saying 'Thursday' instead of 'Tuesday' was just an honest slip of the tongue.", "tr": "'Salı' yerine 'perşembe' demek yalnızca masum bir dil sürçmesiydi." },
+      { "k": "sense", "l": "sessizce sıvışmak / hızla giymek (slip out / slip on)", "en": "He slipped on his jacket and quietly slipped out the side door without waking anyone.", "tr": "Ceketini hızlıca giydi ve kimseyi uyandırmadan yan kapıdan sessizce çıktı." },
+      { "k": "warn", "l": "slip – slipped – slipped (çift 'p'!) vs sleep (uyumak — uzun /iː/)", "en": "I almost slipped on the ice outside before going inside to sleep early.", "tr": "Erken uyumak için içeri girmeden önce dışarıda buzda az kalsın kayıyordum.", "n": "TELAFFUZ & YAZIM: 'slip' kısa /ɪ/ sesiyle okunur ve geçmişte 'p' çiftlenir (slipped, slipping). 'sleep' uzun /iː/ sesiyle okunur ve düzensizdir (slept)." }
+    ]
+  },
+  "B1-1792": {
+    "ex": "Put the leftover fish soup straight into the fridge before it spoils in this heat.",
+    "ext": "Artan balık çorbasını bu sıcakta bozulmadan hemen buzdolabına koy.",
+    "exs": [
+      { "k": "q", "en": "Did a sudden downpour spoil your outdoor picnic plans on Sunday?", "tr": "Ani bir sağanak pazar günkü açık hava piknik planlarını mahvetti mi?" },
+      { "k": "sense", "l": "şımartmak (çocuk / evcil hayvan)", "en": "Grandparents love to spoil their grandchildren with extra homemade cookies.", "tr": "Büyükanne ve büyükbabalar torunlarını ekstra ev yapımı kurabiyelerle şımartmaya bayılır." },
+      { "k": "sense", "l": "filmin / kitabın sürprizini bozmak (spoiler vermek)", "en": "Please don't spoil the ending of the mystery novel — I only have two chapters left!", "tr": "Lütfen polisiye romanın sonunu söyleyip tadını kaçırma — sadece iki bölümüm kaldı!" },
+      { "k": "warn", "l": "spoil – spoiled/spoilt – spoiled/spoilt", "en": "One careless mistake almost spoilt weeks of careful lab preparation.", "tr": "Dikkatsiz bir hata haftalar süren özenli laboratuvar hazırlığını neredeyse bozuyordu.", "n": "BİÇİM: ABD'de genellikle düzenli 'spoiled', İngiltere'de 'spoilt' çok yaygındır ('a spoilt child' = şımarık çocuk). 'spoiler' kelimesi de bu fiilden gelir!" }
+    ]
+  },
+  "B1-1808": {
+    "ex": "Use strong double-sided tape to stick the study timetable neatly onto the wall.",
+    "ext": "Çalışma takvimini duvara düzgünce yapıştırmak için güçlü çift taraflı bant kullan.",
+    "exs": [
+      { "k": "q", "en": "How do you stick to your daily English habit even on exhausting workdays?", "tr": "Yorucu iş günlerinde bile günlük İngilizce alışkanlığına nasıl sadık kalıyorsun?" },
+      { "k": "sense", "l": "sadık kalmak / bırakmamak (stick to a plan/diet)", "en": "If we stick to the original budget, we won't need to borrow any extra money.", "tr": "İlk bütçeye sadık kalırsak ekstra borç almamıza gerek kalmayacak." },
+      { "k": "sense", "l": "sıkışıp kalmak (be stuck in traffic/an elevator)", "en": "Our airport bus got stuck in heavy evening traffic for forty minutes.", "tr": "Havaalanı otobüsümüz kırk dakika boyunca yoğun akşam trafiğinde sıkışıp kaldı." },
+      { "k": "sense", "l": "saplamak / dışarı uzatmak (stick out)", "en": "Stick a fork into the baked potato to check whether the center is soft.", "tr": "Ortasının yumuşak olup olmadığını kontrol etmek için fırın patatese bir çatal batır." },
+      { "k": "warn", "l": "düzensiz fiil: stick – stuck – stuck ('sticked' YANLIŞ!)", "en": "She stuck three bright yellow reminders right on the edge of her laptop screen.", "tr": "Dizüstü bilgisayar ekranının tam kenarına üç parlak sarı hatırlatma notu yapıştırdı.", "n": "DÜZENSİZ FİİL & KALIP: 'stick – stuck – stuck' ('sticked' asla yok!). Çok sık kullanılan kalıplar: 'stick to sth' (= plana/kurala bağlı kalmak), 'be stuck in' (= trafikte/bir sorunda takılıp kalmak)." }
+    ]
+  },
+  "B1-1820": {
+    "ex": "A clear mountain stream winds through the pine valley right past our campsite.",
+    "ext": "Berrak bir dağ deresi kamp alanımızın hemen yanından geçerek çam vadisinde kıvrılır.",
+    "exs": [
+      { "k": "q", "en": "Which platforms do you use to stream live documentaries and English podcasts?", "tr": "Canlı belgesel ve İngilizce podcast'leri çevrimiçi izlemek/dinlemek için hangi platformları kullanıyorsun?" },
+      { "k": "sense", "l": "fiil: internetten kesintisiz yayın yapmak / izlemek", "en": "You need a steady Wi-Fi connection to stream high-definition lectures smoothly.", "tr": "Yüksek çözünürlüklü dersleri takılmadan izlemek için sağlam bir Wi-Fi bağlantısına ihtiyacın var." },
+      { "k": "sense", "l": "isim: kesintisiz akış (a steady stream of)", "en": "A steady stream of morning commuters poured out of the central ferry terminal.", "tr": "Sabah işe giden kesintisiz bir yolcu akını merkez feribot terminalinden dışarı aktı." },
+      { "k": "sense", "l": "fiil: akın etmek / süzülmek (gözyaşı, ışık)", "en": "Warm autumn sunlight streamed through the tall arched windows of the library.", "tr": "Sıcak sonbahar güneşi kütüphanenin yüksek kemerli pencerelerinden içeri süzüldü." }
+    ]
+  },
+  "B1-1844": {
+    "ex": "Millions of commuters suffer from mild seasonal allergies every spring.",
+    "ext": "Milyonlarca yolcu her ilkbahar hafif mevsimsel alerjilerden muzdarip oluyor.",
+    "exs": [
+      { "k": "q", "en": "Did coastal olive farmers suffer heavy crop losses after the unexpected frost?", "tr": "Kıyıdaki zeytin çiftçileri beklenmedik dondan sonra ağır ürün kayıpları yaşadı mı?" },
+      { "k": "sense", "l": "hasar / kayıp / yenilgi yaşamak (edatsız nesne)", "en": "Two old bridges suffered structural cracks during the winter flood.", "tr": "Kış seli sırasında iki eski köprüde yapısal çatlaklar oluştu." },
+      { "k": "sense", "l": "kalitesi düşmek / zarar görmek", "en": "Your concentration quickly suffers if you sleep fewer than six hours a night.", "tr": "Gecede altı saatten az uyursan odaklanman hızla zarar görür." },
+      { "k": "warn", "l": "suffer FROM (hastalık/sorun) vs suffer + NESNE (hasar/kayıp/yenilgi)", "en": "He suffers from occasional migraines, and his grades suffered after missing two weeks.", "tr": "Ara sıra migrenden muzdarip ve iki haftayı kaçırdıktan sonra notları olumsuz etkilendi.", "n": "EDAT KURALI: Hastalık, ağrı veya kronik sorundan çekmek = 'suffer FROM' ('suffer from headaches/stress'). Somut kayıp, hasar veya yenilgi yaşamak ise edatsızdır ('suffer a loss/injury/defeat')." }
+    ]
+  },
+  "B1-1856": {
+    "ex": "In basic economics, prices rise whenever customer demand exceeds available supply.",
+    "ext": "Temel ekonomide müşteri talebi mevcut arzı aştığında fiyatlar yükselir.",
+    "exs": [
+      { "k": "q", "en": "Does the municipal water supply stay strong in your district during dry August weeks?", "tr": "Kurak ağustos haftalarında semtindeki şebeke su arzı güçlü kalıyor mu?" },
+      { "k": "sense", "l": "çoğul: erzak / kırtasiye / malzeme (supplies)", "en": "Hikers packed extra drinking water, flashlights, and emergency medical supplies.", "tr": "Yürüyüşçüler ekstra içme suyu, el feneri ve acil tıbbi malzemeler paketledi." },
+      { "k": "sense", "l": "kalıp: az bulunan / bol bulunan (in short supply)", "en": "Quiet window desks are always in short supply at the library during finals week.", "tr": "Final haftasında kütüphanede sessiz cam kenarı masalar her zaman zor bulunur." },
+      { "k": "warn", "l": "supply (arz/kaynak — tekil) vs supplies (erzak/malzemeler — çoğul)", "en": "The region has an abundant supply of solar energy and plenty of art supplies for schools.", "tr": "Bölgede bol güneş enerjisi kaynağı ve okullar için bolca sanat malzemesi var.", "n": "KULLANIM: 'water/power/food supply' tekil veya sayılamaz; 'office/medical/school supplies' (malzemeler, erzak) ise her zaman çoğuldur. 'in short supply' = kıt/az bulunan." }
+    ]
+  },
+  "B1-1859": {
+    "ex": "I suppose we should take a taxi if the heavy rain doesn't stop within ten minutes.",
+    "ext": "Şiddetli yağmur on dakika içinde dinmezse sanırım taksiye binmeliyiz.",
+    "exs": [
+      { "k": "q", "en": "Wait a second — aren't we supposed to submit the lab report before midnight?", "tr": "Bir saniye — laboratuvar raporunu gece yarısından önce teslim etmemiz gerekmiyor mu?" },
+      { "k": "sense", "l": "beklenen görev / kural (be supposed to + V1)", "en": "Passengers are supposed to keep their seatbelts fastened while the sign is lit.", "tr": "İşaret yanarken yolcuların emniyet kemerlerini bağlı tutması gerekir." },
+      { "k": "sense", "l": "varsayalım ki / ya şöyle olursa (Suppose / Supposing)", "en": "Suppose your flight lands an hour early — where should we meet at the terminal?", "tr": "Diyelim ki uçağın bir saat erken indi — terminalde nerede buluşalım?" },
+      { "k": "sense", "l": "varsayım / kabullenme (I suppose so)", "en": "Since we still have three topics left, I suppose the meeting will run past six.", "tr": "Hâlâ üç konu kaldığına göre toplantı sanırım altıyı geçecek." },
+      { "k": "warn", "l": "I don't suppose... (olumsuz önde) & be supposed TO (yapması beklenmek)", "en": "I don't suppose you have an extra pen, because I was supposed to bring mine.", "tr": "Sende fazla kalem olduğunu sanmıyorum çünkü benimkini getirmem gerekiyordu.", "n": "İKİ ALTIN KALIP: 1) 'be supposed to + V1' = ... yapması beklenmek / kural gereği gerekmek ('You aren't supposed to park here'). 2) Düşünce olumsuzu baştadır: 'I don't suppose he knows' ('I suppose he doesn't' yerine daha doğal)." }
+    ]
+  },
+  "B1-1873": {
+    "ex": "Witnesses in court must swear to tell the whole truth before answering questions.",
+    "ext": "Mahkemedeki tanıklar soruları yanıtlamadan önce tüm gerçeği söyleyeceklerine yemin etmelidir.",
+    "exs": [
+      { "k": "q", "en": "Why did the referee warn the player not to swear on the basketball court?", "tr": "Hakem oyuncuyu basketbol sahasında küfretmemesi için neden uyardı?" },
+      { "k": "sense", "l": "küfretmek / argo konuşmak (swear at)", "en": "He stubbed his toe on the coffee table and tried very hard not to swear in front of the kids.", "tr": "Ayak parmağını sehpaya çarptı ve çocukların önünde küfretmemek için çok çabaladı." },
+      { "k": "sense", "l": "kesinlikle söz vermek / emin olmak (I swear)", "en": "I swear I placed my sunglasses right here on the hallway shelf ten minutes ago!", "tr": "Yemin ederim on dakika önce güneş gözlüğümü tam buraya, koridor rafına koydum!" },
+      { "k": "warn", "l": "düzensiz fiil: swear – swore – sworn ('sweared' YANLIŞ!)", "en": "The new mayor was sworn into office during a brief ceremony at city hall.", "tr": "Yeni belediye başkanı belediye binasındaki kısa bir törenle yemin ederek göreve başladı.", "n": "DÜZENSİZ FİİL: 'wear' ve 'tear' gibi çekilir: swear – swore – sworn! İki çok farklı anlamı vardır: 1) yemin etmek ('swear to do'), 2) küfretmek ('swear word' = küfür)." }
+    ]
+  },
+  "B1-1877": {
+    "ex": "Flip the light switch near the doorway as soon as you enter the dark basement.",
+    "ext": "Karanlık bodruma girer girmez kapı girişinin yanındaki elektrik anahtarını aç.",
+    "exs": [
+      { "k": "q", "en": "Would you mind switching seats with me so I can sit beside my younger sister?", "tr": "Küçük kız kardeşimin yanında oturabilmem için benimle koltuk değiştirmen sorun olur mu?" },
+      { "k": "sense", "l": "fiil: değiştirmek / başka bir şeye geçmek (switch from A to B)", "en": "Last year I switched from sugary energy drinks to plain green tea.", "tr": "Geçen yıl şekerli enerji içeceklerinden sade yeşil çaya geçtim." },
+      { "k": "sense", "l": "açmak / kapatmak (switch on / switch off)", "en": "Remember to switch off the studio monitors and heater before locking up.", "tr": "Kilitlemeden önce stüdyo ekranlarını ve ısıtıcıyı kapatmayı unutma." },
+      { "k": "sense", "l": "isim: ani değişiklik / geçiş (make the switch to)", "en": "Making the switch to electric buses cut downtown diesel noise dramatically.", "tr": "Elektrikli otobüslere geçiş yapmak şehir merkezindeki dizel gürültüsünü çarpıcı biçimde azalttı." }
+    ]
+  }
+}

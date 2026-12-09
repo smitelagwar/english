@@ -1,0 +1,272 @@
+{
+  "ED-181": {
+    "exs": [
+      { "k": "ex", "en": "The studio hired two extra animators specifically so they could meet the festival deadline.", "tr": "Stüdyo özellikle festival teslim tarihine yetişebilmek için iki ek animatör işe aldı." },
+      { "k": "sense", "l": "Sıkışık tarihe yetişmek", "en": "Even after the supplier delay, our logistics team still managed to meet a tight deadline.", "tr": "Tedarikçi gecikmesine rağmen lojistik ekibimiz sıkışık teslim tarihine yine de yetişmeyi başardı." },
+      { "k": "dial", "en": "A: Are you sure we can meet the Friday deadline with one person out sick? / B: If we trim two non-essential slides, we'll make it easily.", "tr": "A: Bir kişi hastayken cuma teslim tarihine yetişebileceğimizden emin misin? / B: Gerekli olmayan iki slaytı çıkarırsak rahatça yetişiriz." },
+      { "k": "q", "en": "How do you stay calm when you're racing to meet a tough deadline?", "tr": "Zorlu bir teslim tarihine yetişmek için yarışırken nasıl sakin kalıyorsun?" },
+      { "k": "warn", "l": "Fiil eşdizimi: catch/reach a deadline değil", "bad": "We worked all weekend to catch the deadline.", "good": "We worked all weekend to meet the deadline.", "en": "Clients trust freelancers who communicate early and consistently meet every deadline.", "tr": "Müşteriler erken iletişim kuran ve her teslim tarihine düzenli olarak yetişen serbest çalışanlara güvenir.", "n": "Türkçe 'yetişmek' yüzünden 'catch/reach a deadline' denmez; doğal eşdizim 'meet a deadline'dır." }
+    ]
+  },
+  "ED-182": {
+    "exs": [
+      { "k": "ex", "en": "She spends at least an hour every Sunday baking sourdough with her daughter.", "tr": "Her pazar kızıyla ekşi mayalı ekmek pişirerek en az bir saat geçiriyor." },
+      { "k": "sense", "l": "Bir yerde / biriyle vakit geçirmek", "en": "We spent a quiet week by the lake with zero cell reception and loved every minute.", "tr": "Telefonun hiç çekmediği göl kenarında sakin bir hafta geçirdik ve her dakikasına bayıldık." },
+      { "k": "dial", "en": "A: How did you spend your time during that six-hour layover? / B: I finished half a novel and people-watched at the gate.", "tr": "A: O altı saatlik aktarma beklemesinde vaktini nasıl geçirdin? / B: Bir romanın yarısını bitirdim ve kapıda insanları izledim." },
+      { "k": "q", "en": "Who do you wish you could spend more time with this year?", "tr": "Bu yıl kiminle daha fazla vakit geçirebilmeyi dilerdin?" },
+      { "k": "warn", "l": "Eylem yapısı: spend time + -ing", "bad": "I spend two hours to commute every day.", "good": "I spend two hours commuting every day.", "en": "He spent way too much time tweaking the font before writing the actual speech.", "tr": "Asıl konuşmayı yazmadan önce yazı tipini ayarlamak için çok fazla zaman harcadı.", "n": "'Spend time' ardından bir eylem gelirse 'to + fiil' değil mutlaka '-ing' kullanılır ('spend time doing something')." }
+    ]
+  },
+  "ED-183": {
+    "exs": [
+      { "k": "ex", "en": "We wasted so much time hunting for a parking spot right next to the venue.", "tr": "Mekânın hemen yanında park yeri arayarak çok fazla zaman kaybettik." },
+      { "k": "sense", "l": "Vakit kaybetmeden harekete geçmek", "en": "The paramedics wasted no time getting the injured cyclist onto the stretcher.", "tr": "Sağlık görevlileri yaralı bisikletçiyi sedyeye almakta hiç vakit kaybetmedi." },
+      { "k": "dial", "en": "A: Should we try fixing this ten-year-old printer one more time? / B: Don't waste your time—the repair costs more than a new one.", "tr": "A: Bu on yıllık yazıcıyı bir kez daha tamir etmeyi deneyelim mi? / B: Vaktini boşa harcama—tamiri yenisinden pahalı." },
+      { "k": "q", "en": "Which app on your phone makes you waste the most time without even noticing?", "tr": "Telefonundaki hangi uygulama farkına bile varmadan en çok zaman kaybetmene yol açıyor?" },
+      { "k": "warn", "l": "Fiil eşdizimi: spend vs waste + -ing", "bad": "Stop wasting time to argue about small details.", "good": "Stop wasting time arguing about small details.", "en": "You're wasting precious time rechecking emails when the draft is already done.", "tr": "Taslak zaten hazırken e-postaları tekrar tekrar kontrol ederek değerli zamanını boşa harcıyorsun.", "n": "'Waste time' kalıbından sonra da tıpkı 'spend time' gibi mutlaka '-ing' gelir ('waste time doing something')." }
+    ]
+  },
+  "ED-184": {
+    "exs": [
+      { "k": "ex", "en": "Heavy rain flooded the underpass and forced buses to take a long detour.", "tr": "Şiddetli yağmur alt geçidi su bastırdı ve otobüsleri uzun bir yan yola sapmaya zorladı." },
+      { "k": "sense", "l": "Hava durumu uyarısı", "en": "Forecasters are predicting heavy rain across the coastal provinces through Friday night.", "tr": "Meteoroloji cuma gecesine kadar kıyı illerinde sağanak yağmur öngörüyor." },
+      { "k": "dial", "en": "A: Are we still playing tennis at six? / B: Probably not—heavy rain is supposed to roll in around five.", "tr": "A: Saat altıda hâlâ tenis oynuyor muyuz? / B: Muhtemelen hayır—beş gibi şiddetli yağmur bekleniyor." },
+      { "k": "q", "en": "Do you actually enjoy falling asleep to the sound of heavy rain on the roof?", "tr": "Çatıya vuran sağanak yağmur sesiyle uykuya dalmaktan gerçekten keyif alır mısın?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: strong/big rain değil", "bad": "We stayed indoors because of the strong rain.", "good": "We stayed indoors because of the heavy rain.", "en": "Visibility dropped to almost zero as heavy rain hammered the windshield.", "tr": "Sağanak yağmur ön cama vurdukça görüş mesafesi neredeyse sıfıra düştü.", "n": "İngilizcede yağmur/kar 'strong' ya da 'big' değil mutlaka 'heavy' ile nitelenir: 'heavy rain', 'heavy snow'." }
+    ]
+  },
+  "ED-185": {
+    "exs": [
+      { "k": "ex", "en": "Taking the ferry across the Bosphorus lets you glide right past the heavy traffic.", "tr": "Boğaz'dan vapurla geçmek yoğun trafiğin hemen yanından süzülüp gitmeni sağlar." },
+      { "k": "sense", "l": "Tatil dönüşü yoğunluğu", "en": "Everyone warned us about heavy traffic on the highway after the long holiday weekend.", "tr": "Uzun bayram tatili sonrasında otoyoldaki yoğun trafik konusunda herkes bizi uyardı." },
+      { "k": "dial", "en": "A: Why does the GPS say fifty minutes for a ten-kilometer drive? / B: There's super heavy traffic near the stadium because of the concert.", "tr": "A: GPS on kilometrelik yol için neden elli dakika gösteriyor? / B: Konser yüzünden stadyum yakınında aşırı yoğun trafik var." },
+      { "k": "q", "en": "What podcast do you put on to survive sitting in heavy traffic?", "tr": "Yoğun trafikte beklemeye katlanmak için hangi podcasti açarsın?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: crowded/dense traffic değil", "bad": "We got delayed by crowded traffic on the bridge.", "good": "We got delayed by heavy traffic on the bridge.", "en": "Heavy traffic builds up around the school gates every weekday at three o'clock.", "tr": "Hafta içi her gün saat üçte okul kapılarının önünde yoğun trafik oluşuyor.", "n": "Trafik için 'crowded' veya 'big' değil, her zaman 'heavy traffic' (sıkışıkken 'traffic jam') kullanılır." }
+    ]
+  },
+  "ED-186": {
+    "exs": [
+      { "k": "ex", "en": "A tiny cup of strong coffee after lunch keeps me awake through the afternoon meetings.", "tr": "Öğle yemeğinden sonra küçük bir fincan sert kahve beni öğleden sonra toplantılarında uyanık tutuyor." },
+      { "k": "sense", "l": "Kahve tercihi", "en": "My dad likes his coffee pitch-black and strong enough to wake the neighbors.", "tr": "Babam kahvesini kapkara ve komşuları bile uyandıracak kadar sert sever." },
+      { "k": "dial", "en": "A: How do you take your morning brew? / B: Strong coffee with just a splash of oat milk, no sugar.", "tr": "A: Sabah kahveni nasıl içersin? / B: Sadece bir damla yulaf sütlü, şekersiz sert kahve." },
+      { "k": "q", "en": "Does drinking strong coffee past four p.m. keep you tossing and turning all night?", "tr": "Öğleden sonra dörtten sonra sert kahve içmek bütün gece yatakta dönüp durmana mı yol açıyor?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: hard/heavy coffee değil", "bad": "Can I get a hard coffee to wake up?", "good": "Can I get a strong coffee to wake up?", "en": "Nothing beats the smell of freshly ground, strong coffee drifting through a quiet house.", "tr": "Sessiz bir eve yayılan taze çekilmiş sert kahve kokusunun yerini hiçbir şey tutmaz.", "n": "Türkçe 'sert kahve' yüzünden 'hard coffee' denmez; kahve ve çay için mutlaka 'strong coffee / strong tea' kullanılır." }
+    ]
+  },
+  "ED-187": {
+    "exs": [
+      { "k": "ex", "en": "Even after twenty years in Chicago, my grandmother still speaks with a strong accent.", "tr": "Chicago'da yirmi yıl geçirdikten sonra bile anneannem hâlâ belirgin bir aksanla konuşuyor." },
+      { "k": "sense", "l": "Aksana alışmak", "en": "It took me two days in Dublin to get used to the strong local accent.", "tr": "Dublin'de belirgin yerel aksana alışmam iki günümü aldı." },
+      { "k": "dial", "en": "A: Did you understand everything the tour guide said? / B: Mostly, though his strong accent made a few street names tricky.", "tr": "A: Tur rehberinin söylediği her şeyi anladın mı? / B: Çoğunlukla, ama ağır aksanı birkaç sokak adını anlamayı zorlaştırdı." },
+      { "k": "q", "en": "Do you turn on subtitles when a movie character has a really strong accent?", "tr": "Bir film karakterinin çok belirgin bir aksanı olduğunda altyazı açar mısın?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: big/hard accent değil", "bad": "He spoke English with a hard accent.", "good": "He spoke English with a strong accent.", "en": "Having a strong accent doesn't matter at all as long as your speech is clear and confident.", "tr": "Konuşman net ve kendinden emin olduğu sürece belirgin bir aksana sahip olmanın hiç önemi yok.", "n": "Aksan için 'hard' ya da 'big' değil, 'strong accent' (veya 'heavy/thick accent') kullanılır." }
+    ]
+  },
+  "ED-188": {
+    "exs": [
+      { "k": "ex", "en": "Strong winds knocked down two old pine trees along the coastal road overnight.", "tr": "Şiddetli rüzgârlar gece boyunca sahil yolu boyunca iki yaşlı çam ağacını devirdi." },
+      { "k": "sense", "l": "Deniz / yelken koşulları", "en": "Windsurfers love Alaçatı because of the steady, strong wind all summer long.", "tr": "Rüzgâr sörfçüleri bütün yaz kesintisiz esen şiddetli rüzgâr yüzünden Alaçatı'ya bayılıyor." },
+      { "k": "dial", "en": "A: Why did you pull all the flowerpots off the balcony rail? / B: There's a strong wind warning tonight and I don't want them falling.", "tr": "A: Bütün saksıları balkon korkuluğundan neden indirdin? / B: Bu gece şiddetli rüzgâr uyarısı var, düşmelerini istemem." },
+      { "k": "q", "en": "Did the strong wind blow your umbrella inside out on the walk home?", "tr": "Eve yürürken şiddetli rüzgâr şemsiyeni ters çevirdi mi?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: heavy wind değil", "bad": "Our umbrella broke in the heavy wind.", "good": "Our umbrella broke in the strong wind.", "en": "Flights had to circle the airport for twenty minutes because of the strong coastal winds.", "tr": "Şiddetli kıyı rüzgârları yüzünden uçaklar havalimanı etrafında yirmi dakika tur atmak zorunda kaldı.", "n": "Yağmur 'heavy rain' iken rüzgâr 'strong wind' (veya 'high winds') ile eşdizimlenir; 'heavy wind' doğal değildir!" }
+    ]
+  },
+  "ED-189": {
+    "exs": [
+      { "k": "ex", "en": "Late-night fast food tastes great at midnight and terrible at seven the next morning.", "tr": "Gece yarısı hazır yemek harika gelir ama ertesi sabah yedide berbat hissettirir." },
+      { "k": "sense", "l": "Beslenme alışkanlığı", "en": "Cooking simple pasta at home takes barely longer than waiting in a fast food drive-thru.", "tr": "Evde basit bir makarna yapmak fast food araç kuyruğunda beklemekten neredeyse hiç uzun sürmüyor." },
+      { "k": "dial", "en": "A: Want to grab a quick burger before the movie? / B: Let's get soup instead—I've eaten way too much fast food this week.", "tr": "A: Filmden önce hızlıca bir burger kapalım mı? / B: Onun yerine çorba içelim—bu hafta çok fazla fast food yedim." },
+      { "k": "q", "en": "What's your guilty-pleasure fast food order after a long road trip?", "tr": "Uzun bir araba yolculuğundan sonra kendini şımarttığın fast food siparişin nedir?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: quick food değil", "bad": "He eats quick food almost every evening.", "good": "He eats fast food almost every evening.", "en": "Many busy commuters are swapping traditional fast food for fresh salad bowls.", "tr": "Birçok yoğun çalışan geleneksel hazır yemek yerine taze salata kâselerine yöneliyor.", "n": "Kalıplaşmış eşdizim mutlaka 'fast food'dur ('quick food' denmez; ama 'quick meal' veya 'quick snack' denir!)." }
+    ]
+  },
+  "ED-190": {
+    "exs": [
+      { "k": "ex", "en": "He jumped in for a quick shower right after his evening run before dinner cooled down.", "tr": "Akşam koşusundan hemen sonra yemek soğumadan hızlı bir duşa girdi." },
+      { "k": "sense", "l": "Su tasarrufu", "en": "Taking a quick shower instead of a long bath saves dozens of liters of water.", "tr": "Uzun bir banyo yerine kısa bir duş almak onlarca litre su tasarrufu sağlar." },
+      { "k": "dial", "en": "A: Our table reservation is in thirty minutes! / B: Don't panic, I just need five minutes for a quick shower.", "tr": "A: Masa rezervasyonumuz otuz dakika sonra! / B: Panik yapma, hızlı bir duş için sadece beş dakikaya ihtiyacım var." },
+      { "k": "q", "en": "Do you have time for a quick shower before we head to the station?", "tr": "İstasyona gitmeden önce kısa bir duş için vaktin var mı?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: fast shower değil", "bad": "Wait two minutes, I'll take a fast shower.", "good": "Wait two minutes, I'll take a quick shower.", "en": "A quick cold shower in August feels better than any air conditioner.", "tr": "Ağustosta hızlı bir soğuk duş her klimadan daha iyi hissettirir.", "n": "Kısa süren eylemlerde 'fast' değil 'quick' kullanılır: 'quick shower', 'quick look', 'quick chat', 'quick meal'." }
+    ]
+  },
+  "ED-191": {
+    "exs": [
+      { "k": "ex", "en": "One quick look at the dark clouds told us to cancel the boat rental.", "tr": "Kara bulutlara şöyle bir göz atmamız tekne kiralamayı iptal etmemiz gerektiğini gösterdi." },
+      { "k": "sense", "l": "Belge / kod incelemesi", "en": "She gave my cover letter a quick look and spotted two typos in ten seconds.", "tr": "Ön yazıma şöyle bir göz attı ve on saniyede iki yazım hatası yakaladı." },
+      { "k": "dial", "en": "A: Is my tie straight for the interview? / B: Let me take a quick look—yep, you look sharp!", "tr": "A: Mülakat için kravatım düzgün mü? / B: Şöyle bir bakayım—evet, çok şık görünüyorsun!" },
+      { "k": "q", "en": "Could you take a quick look at these numbers before I upload the invoice?", "tr": "Faturayı yüklemeden önce şu rakamlara kısaca bir göz atabilir misin?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: fast/short look değil", "bad": "Have a fast look at this slide please.", "good": "Have a quick look at this slide please.", "en": "Always take a quick look around the hotel room before checking out so you don't leave a charger.", "tr": "Otelden çıkış yapmadan önce şarj aleti unutmamak için odaya mutlaka hızlıca bir göz at.", "n": "'Şöyle bir bakmak' için 'fast look' veya 'short look' değil, mutlaka 'a quick look' kullanılır." }
+    ]
+  },
+  "ED-192": {
+    "exs": [
+      { "k": "ex", "en": "Call the pediatrician right away if a newborn develops a high temperature.", "tr": "Yenidoğan bir bebekte yüksek ateş çıkarsa hemen çocuk doktorunu arayın." },
+      { "k": "sense", "l": "Fırın / malzeme ısısı", "en": "Pizza dough needs a very high temperature to get those blistered, crispy edges.", "tr": "Pizza hamurunun o kabarcıklı, çıtır kenarları alması için çok yüksek sıcaklık gerekir." },
+      { "k": "dial", "en": "A: How's Leo feeling this morning? / B: Better—he still has a mild cough, but his high temperature finally broke.", "tr": "A: Leo bu sabah nasıl hissediyor? / B: Daha iyi—hâlâ hafif öksürüğü var ama yüksek ateşi sonunda düştü." },
+      { "k": "q", "en": "Did the nurse check whether you still had a high temperature before discharging you?", "tr": "Hemşire seni taburcu etmeden önce hâlâ yüksek ateşin olup olmadığına baktı mı?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: big/tall temperature değil", "bad": "She stayed home with a big temperature.", "good": "She stayed home with a high temperature.", "en": "Don't wash wool sweaters at a high temperature unless you want them doll-sized.", "tr": "Oyuncak bebek boyutuna küçülmelerini istemiyorsan yün kazakları yüksek sıcaklıkta yıkama.", "n": "Sıcaklık ve ateş seviyesi 'big/tall' değil daima 'high temperature' (veya 'high fever') ile söylenir." }
+    ]
+  },
+  "ED-193": {
+    "exs": [
+      { "k": "ex", "en": "Buying one high quality winter coat lasts longer than replacing a cheap one every year.", "tr": "Yüksek kaliteli tek bir kışlık kaban almak her yıl ucuz birini yenilemekten daha uzun ömürlüdür." },
+      { "k": "sense", "l": "İçerik / hizmet kalitesi", "en": "Their small podcast built a loyal audience purely through high quality research.", "tr": "Küçük podcastleri tamamen yüksek kaliteli araştırmaları sayesinde sadık bir dinleyici kitlesi kurdu." },
+      { "k": "dial", "en": "A: Why are these running shoes twice the price of the other pair? / B: The sole cushioning is genuinely high quality and saves your knees.", "tr": "A: Bu koşu ayakkabıları neden diğer çiftin iki katı fiyatında? / B: Taban yastıklaması gerçekten yüksek kalite ve dizlerini koruyor." },
+      { "k": "q", "en": "Which everyday item do you refuse to compromise on and always buy high quality?", "tr": "Günlük hayatta kalitesinden asla ödün vermeyip hep yüksek kalite aldığın eşya hangisi?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: big/tall quality değil", "bad": "This coffee shop uses big quality beans.", "good": "This coffee shop uses high quality beans.", "en": "Fresh, high quality ingredients do ninety percent of the work in simple Mediterranean cooking.", "tr": "Basit Akdeniz mutfağında işin yüzde doksanını taze ve yüksek kaliteli malzemeler yapar.", "n": "Kalite seviyesi 'high quality' ve 'low quality' ile ifade edilir ('big quality' denmez)." }
+    ]
+  },
+  "ED-194": {
+    "exs": [
+      { "k": "ex", "en": "Switching to airplane mode helps stretch a low battery until you reach an outlet.", "tr": "Uçak moduna geçmek bir prize ulaşana kadar azalan pili idare etmeye yardımcı olur." },
+      { "k": "sense", "l": "Uyarı / bildirim", "en": "The smoke alarm started chirping at three a.m. to warn us about a low battery.", "tr": "Duman dedektörü düşük pil uyarısı vermek için sabaha karşı üçte ötmeye başladı." },
+      { "k": "dial", "en": "A: Why is your screen brightness all the way down? / B: I'm on low battery and I still need my boarding pass at the gate.", "tr": "A: Ekran parlaklığın neden sonuna kadar kısık? / B: Şarjım azaldı ve kapıda biniş kartım için hâlâ telefona ihtiyacım var." },
+      { "k": "q", "en": "Do you panic as soon as you see the low battery warning, or ride it down to one percent?", "tr": "Düşük pil uyarısını görür görmez panikler misin yoksa yüzde bire kadar kullanır mısın?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: small/few battery değil", "bad": "I can't film now, my phone has small battery.", "good": "I can't film now, my phone has a low battery.", "en": "Cold mountain air drains a low battery twice as fast as room temperature.", "tr": "Soğuk dağ havası düşük bir pili oda sıcaklığına göre iki kat hızlı tüketir.", "n": "Azalan şarj için 'small/little/few battery' değil, her zaman 'low battery' (veya 'be on low battery') kullanılır." }
+    ]
+  },
+  "ED-195": {
+    "exs": [
+      { "k": "ex", "en": "Avoiding bright screens an hour before bed noticeably improves your deep sleep.", "tr": "Yatmadan bir saat önce parlak ekranlardan kaçınmak derin uykunu belirgin şekilde iyileştirir." },
+      { "k": "sense", "l": "Derin uykuya dalmak", "en": "After twelve hours of hiking, she fell into a deep sleep the instant her head hit the pillow.", "tr": "On iki saatlik yürüyüşten sonra başını yastığa koyduğu anda derin bir uykuya daldı." },
+      { "k": "dial", "en": "A: Did the midnight thunderstorm wake you up? / B: Not at all—I was in such a deep sleep I didn't hear a thing.", "tr": "A: Gece yarısı fırtınası seni uyandırdı mı? / B: Hiç—o kadar derin bir uykudaydım ki tek bir ses bile duymadım." },
+      { "k": "q", "en": "Does your smartwatch track how many hours of deep sleep you get each night?", "tr": "Akıllı saatin her gece kaç saat derin uyku uyuduğunu takip ediyor mu?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: heavy sleep yerine deep sleep", "bad": "The baby fell into a strong sleep after lunch.", "good": "The baby fell into a deep sleep after lunch.", "en": "Even a short interruption during deep sleep can leave you feeling groggy all morning.", "tr": "Derin uyku sırasında kısa bir bölünme bile bütün sabah sersem hissetmene yol açabilir.", "n": "Uyku için 'strong/hard sleep' değil 'deep sleep' kullanılır (ama uykusu ağır kişi için 'heavy sleeper' denir!)." }
+    ]
+  },
+  "ED-196": {
+    "exs": [
+      { "k": "ex", "en": "One slow deep breath before answering a tough question buys you three precious seconds.", "tr": "Zor bir soruyu yanıtlamadan önce alınan yavaş ve derin bir nefes sana üç değerli saniye kazandırır." },
+      { "k": "sense", "l": "Rahatlama anı", "en": "He let out a long deep breath when the mechanic said it was only a loose belt.", "tr": "Tamirci sadece gevşek bir kayış olduğunu söyleyince uzun, derin bir nefes verdi." },
+      { "k": "dial", "en": "A: Ready to hit send on your resignation email? / B: Almost—just give me one deep breath first.", "tr": "A: İstifa e-postanda gönder tuşuna basmaya hazır mısın? / B: Neredeyse—önce derin bir nefes almam için bir saniye ver." },
+      { "k": "q", "en": "Does taking a slow deep breath actually lower your heart rate before a presentation?", "tr": "Sunumdan önce yavaş ve derin bir nefes almak gerçekten nabzını düşürüyor mu?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: big/long breath yerine", "bad": "She took a big breathe and walked inside.", "good": "She took a deep breath and walked inside.", "en": "The yoga instructor reminded everyone to match each stretch with a steady deep breath.", "tr": "Yoga eğitmeni herkese her esneme hareketini dengeli ve derin bir nefesle eşleştirmesini hatırlattı.", "n": "Doğal eşdizim 'deep breath'tir (hem 'deep' sıfatı hem de 'e' olmadan 'breath' yazımı birlikte hatırlanmalıdır)." }
+    ]
+  },
+  "ED-197": {
+    "exs": [
+      { "k": "ex", "en": "Graduating first in her family was a genuinely big deal for everyone back home.", "tr": "Ailesinde üniversiteden mezun olan ilk kişi olması memleketteki herkes için gerçekten büyük bir olaydı." },
+      { "k": "sense", "l": "Önemsememek / abartmamak", "en": "Don't make a big deal out of a tiny dent—the bumper is still completely fine.", "tr": "Küçücük bir göçüğü büyütme—tampon hâlâ tamamen sağlam." },
+      { "k": "dial", "en": "A: Oh no, I forgot to buy sparkling water for dinner! / B: Relax, it's no big deal—tap water with lemon is totally fine.", "tr": "A: Eyvah, akşam yemeği için maden suyu almayı unuttum! / B: Rahat ol, hiç dert değil—limonlu su gayet iyi." },
+      { "k": "q", "en": "Why did everyone make such a big deal out of changing the app's icon color?", "tr": "Uygulamanın ikon rengini değiştirmeyi herkes neden bu kadar büyüttü?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: large/huge deal farkı", "bad": "Don't worry, it's not a large deal.", "good": "Don't worry, it's no big deal.", "en": "Landing our very first international client felt like a massive big deal at the time.", "tr": "İlk uluslararası müşterimizi kazanmak o dönem çok büyük bir olay gibi hissettirmişti.", "n": "'Önemli değil / büyütülecek şey değil' için kalıplaşmış ifade 'no big deal' veya 'not a big deal'dır ('large deal' denmez)." }
+    ]
+  },
+  "ED-198": {
+    "exs": [
+      { "k": "ex", "en": "Packing an extra pair of dry socks turned out to be a great idea halfway up the trail.", "tr": "Yedek bir çift kuru çorap almak parkurun yarısında harika bir fikir çıktı." },
+      { "k": "sense", "l": "Öneriyi coşkuyla onaylamak", "en": "Splitting the drive across two scenic days sounds like a great idea to me!", "tr": "Yolculuğu manzaralı iki güne bölmek kulağıma harika bir fikir gibi geliyor!" },
+      { "k": "dial", "en": "A: What if we host Sunday brunch on the rooftop instead? / B: That's a great idea—the weather's supposed to be sunny and mild.", "tr": "A: Pazar kahvaltısını onun yerine terasta yapsak nasıl olur? / B: Harika fikir—havanın güneşli ve ılık olması bekleniyor." },
+      { "k": "q", "en": "Do you really think painting the brick fireplace white is a great idea?", "tr": "Tuğla şömineyi beyaza boyamanın gerçekten harika bir fikir olduğunu düşünüyor musun?" },
+      { "k": "warn", "l": "Artikel unutma: great idea tekil", "bad": "Booking the early ferry was great idea.", "good": "Booking the early ferry was a great idea.", "en": "Sometimes the simplest tweak ends up being the great idea nobody saw at first.", "tr": "Bazen en basit dokunuş başta kimsenin görmediği o harika fikir çıkıverir.", "n": "Tekil 'great idea' önüne mutlaka 'a' gelir: 'That's a great idea!' (sadece tek başına 'Great idea!' diye ünlemde düşebilir)." }
+    ]
+  },
+  "ED-199": {
+    "exs": [
+      { "k": "ex", "en": "They met in a noisy dorm hallway at eighteen and stayed close friends for forty years.", "tr": "On sekiz yaşında gürültülü bir yurt koridorunda tanıştılar ve kırk yıl boyunca yakın arkadaş kaldılar." },
+      { "k": "sense", "l": "Küçük / samimi çevre", "en": "We kept the ceremony intimate with only family and a handful of close friends.", "tr": "Töreni sadece aile ve bir avuç yakın arkadaşla samimi tuttuk." },
+      { "k": "dial", "en": "A: Do you know Deniz from work or from university? / B: University—we've been close friends since freshman year.", "tr": "A: Deniz'i işten mi yoksa üniversiteden mi tanıyorsun? / B: Üniversiteden—birinci sınıftan beri yakın arkadaşız." },
+      { "k": "q", "en": "How many close friends could you call at two in the morning if your car broke down?", "tr": "Sabaha karşı ikide araban bozulsa arayabileceğin kaç yakın arkadaşın var?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: near friend değil", "bad": "She is one of my nearest friends in town.", "good": "She is one of my closest friends in town.", "en": "A true close friend tells you gently when you have spinach in your teeth—or a blind spot in life.", "tr": "Gerçek bir yakın arkadaş dişinde ıspanak kaldığında ya da hayatta bir kör noktan olduğunda sana nazikçe söyler.", "n": "Türkçe 'yakın arkadaş' yüzünden asla 'near friend' denmez; duygusal yakınlık mutlaka 'close friend'dir." }
+    ]
+  },
+  "ED-200": {
+    "exs": [
+      { "k": "ex", "en": "You don't need a safety seminar to know that standing on a swivel chair ignores common sense.", "tr": "Döner sandalyenin üstüne çıkmanın sağduyuya aykırı olduğunu bilmek için güvenlik semineri gerekmez." },
+      { "k": "sense", "l": "Pratik akıl / sağduyu kullanmak", "en": "When the official guidelines are vague, just use your common sense and stay polite.", "tr": "Resmi yönergeler muğlak olduğunda sadece sağduyunu kullan ve nazik kal." },
+      { "k": "dial", "en": "A: Should we really leave the back door unlocked while we're out? / B: Obviously not—that's just basic common sense.", "tr": "A: Dışarıdayken arka kapıyı gerçekten kilitsiz mi bırakalım? / B: Elbette hayır—bu en temel sağduyu." },
+      { "k": "q", "en": "Why does common sense sometimes feel surprisingly rare during rush hour?", "tr": "Yoğun saatlerde sağduyu neden bazen şaşırtıcı derecede nadir hissettiriyor?" },
+      { "k": "warn", "l": "Sayılamayan isim: a common sense değil", "bad": "He has a good common sense in emergencies.", "good": "He has good common sense in emergencies.", "en": "Good product design follows common sense so users never have to hunt for the back button.", "tr": "İyi ürün tasarımı sağduyuyu izler; böylece kullanıcılar asla geri tuşunu aramak zorunda kalmaz.", "n": "'Common sense' sayılamaz; başına asla 'a' gelmez ('use common sense', 'a matter of common sense')." }
+    ]
+  },
+  "ED-201": {
+    "exs": [
+      { "k": "ex", "en": "Restoring a century-old stone house turned out to be far more hard work than we pictured.", "tr": "Yüz yıllık bir taş evi restore etmek hayal ettiğimizden çok daha fazla sıkı çalışma gerektirdi." },
+      { "k": "sense", "l": "Emeğin karşılığını almak", "en": "Her hard work over the winter finally paid off with a spot on the national team.", "tr": "Kış boyu gösterdiği yoğun emek sonunda milli takımda bir yerle karşılığını buldu." },
+      { "k": "dial", "en": "A: Your garden looks straight out of a magazine! / B: Thanks—it took a lot of hard work and sore knees this spring.", "tr": "A: Bahçen dergiden fırlamış gibi görünüyor! / B: Teşekkürler—bu bahar çok emek ve ağrıyan dizler gerektirdi." },
+      { "k": "q", "en": "Do you think luck or consistent hard work plays a bigger role in career growth?", "tr": "Kariyer gelişiminde sence şans mı yoksa istikrarlı sıkı çalışma mı daha büyük rol oynuyor?" },
+      { "k": "warn", "l": "Sayılamayan isim: a hard work değil", "bad": "Learning violin is a hard work.", "good": "Learning violin is hard work.", "en": "No shortcut can replace steady hard work when you're building a skill from scratch.", "tr": "Sıfırdan bir beceri inşa ederken hiçbir kısayol istikrarlı sıkı çalışmanın yerini tutamaz.", "n": "'Work' sayılamaz; 'a hard work' yanlıştır, doğrusu artikelsiz 'hard work' (veya sayılabilir istenirse 'a tough job')." }
+    ]
+  },
+  "ED-202": {
+    "exs": [
+      { "k": "ex", "en": "The hotel pool looked gigantic in the photos, yet it was half the size in real life.", "tr": "Otel havuzu fotoğraflarda devasa görünüyordu ama gerçek hayatta yarısı kadardı." },
+      { "k": "sense", "l": "Teori vs pratik", "en": "Textbook dialogues rarely sound like how people actually talk in real life.", "tr": "Ders kitabı diyalogları nadiren insanların gerçek hayatta gerçekten konuştuğu gibi duyulur." },
+      { "k": "dial", "en": "A: Have you ever met any of your online gaming teammates in real life? / B: Yeah, three of us finally grabbed burgers together last summer.", "tr": "A: Çevrimiçi oyun arkadaşlarından biriyle gerçek hayatta hiç buluştun mu? / B: Evet, geçen yaz üçümüz sonunda birlikte burger yedik." },
+      { "k": "q", "en": "Which famous landmark looked way more impressive in real life than in pictures?", "tr": "Hangi ünlü yapı gerçek hayatta fotoğraflardakinden çok daha etkileyici göründü?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: true life değil", "bad": "He looks much taller in true life.", "good": "He looks much taller in real life.", "en": "Real life rarely pauses for dramatic music the way movies do.", "tr": "Gerçek hayat filmlerdeki gibi dramatik müzik için nadiren duraklar.", "n": "'Gerçek hayatta' için 'true life' veya 'actual life' değil, kalıplaşmış olarak 'in real life' kullanılır." }
+    ]
+  },
+  "ED-203": {
+    "exs": [
+      { "k": "ex", "en": "My uncle repairs antique mechanical watches in his spare time just for the calm of it.", "tr": "Amcam sadece verdiği huzur için boş zamanlarında antika mekanik saat tamir ediyor." },
+      { "k": "sense", "l": "Arta kalan vakit kalmamak", "en": "Between evening classes and a full-time job, she barely has any spare time left.", "tr": "Akşam dersleriyle tam zamanlı iş arasında neredeyse hiç arta kalan vakti yok." },
+      { "k": "dial", "en": "A: Where did you learn to illustrate children's books so well? / B: Purely in my spare time on weekends over the last three years.", "tr": "A: Çocuk kitapları resimlemeyi bu kadar iyi nereden öğrendin? / B: Son üç yılda tamamen hafta sonları boş vakitlerimde." },
+      { "k": "q", "en": "If you suddenly gained five hours of spare time every week, how would you use it?", "tr": "Her hafta aniden beş saat boş vaktin artsa bunu nasıl değerlendirirdin?" },
+      { "k": "warn", "l": "Edat + iyelik: in my spare time", "bad": "I love hiking on my spare time.", "good": "I love hiking in my spare time.", "en": "Volunteering at the animal shelter gave real meaning to his spare time.", "tr": "Hayvan barınağında gönüllü olmak boş vaktine gerçek bir anlam kattı.", "n": "'Boş vakitlerimde' için 'on' değil mutlaka 'in' kullanılır: 'in my spare time'." }
+    ]
+  },
+  "ED-204": {
+    "exs": [
+      { "k": "ex", "en": "Having an entire afternoon of free time with no errands feels like pure luxury.", "tr": "Hiç ayak işi olmadan koca bir öğleden sonra serbest zamana sahip olmak saf lüks gibi geliyor." },
+      { "k": "sense", "l": "Boş vakti verimli geçirmek", "en": "Tourists get three hours of free time after lunch to explore the old harbor.", "tr": "Turistlere öğle yemeğinden sonra eski limanı keşfetmeleri için üç saat serbest zaman veriliyor." },
+      { "k": "dial", "en": "A: Do you have any free time on Thursday afternoon for a coffee? / B: I'm wide open after three—let's meet by the park.", "tr": "A: Perşembe öğleden sonra kahve için boş vaktin var mı? / B: Üçten sonra tamamen müsaitim—parkın orada buluşalım." },
+      { "k": "q", "en": "What do you genuinely love doing in your free time when nobody is watching?", "tr": "Kimse bakmıyorken boş vaktinde yapmaktan gerçekten keyif aldığın şey nedir?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: empty time değil", "bad": "I read mystery novels in my empty time.", "good": "I read mystery novels in my free time.", "en": "Protecting a little unstructured free time every weekend keeps burnout away.", "tr": "Her hafta sonu plansız biraz boş vakit ayırmak tükenmişliği uzak tutar.", "n": "Türkçe 'boş vakit' yüzünden asla 'empty time' denmez; doğal eşdizim 'free time' veya 'spare time'dır." }
+    ]
+  },
+  "ED-205": {
+    "exs": [
+      { "k": "ex", "en": "Could you give me a rough idea of when the plumber expects to finish?", "tr": "Tesisatçının ne zaman bitirmeyi beklediğine dair bana yaklaşık bir fikir verebilir misin?" },
+      { "k": "sense", "l": "Kabataslak sayı / bütçe", "en": "Even a rough idea of how many guests are coming helps us order enough chairs.", "tr": "Kaç misafirin geleceğine dair kabataslak bir fikir bile yeterince sandalye sipariş etmemize yardımcı olur." },
+      { "k": "dial", "en": "A: Do you know the exact cost of shipping the sofa? / B: Not yet, though I have a rough idea—probably around two hundred dollars.", "tr": "A: Kanepeyi kargolamanın tam ücretini biliyor musun? / B: Henüz değil ama yaklaşık bir fikrim var—muhtemelen iki yüz dolar civarı." },
+      { "k": "q", "en": "Do you have a rough idea how long the drive takes without stops?", "tr": "Mola vermeden yolculuğun ne kadar sürdüğüne dair kabataslak bir fikrin var mı?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: raw/close idea değil", "bad": "Can you share a raw idea of the timeline?", "good": "Can you share a rough idea of the timeline?", "en": "Reading the table of contents gives you a rough idea of what the book covers.", "tr": "İçindekiler kısmını okumak kitabın neleri kapsadığına dair kabataslak bir fikir verir.", "n": "'Kabataslak / yaklaşık fikir' için 'raw idea' veya 'approximate idea' yerine günlük İngilizcede 'a rough idea' kullanılır." }
+    ]
+  },
+  "ED-206": {
+    "exs": [
+      { "k": "ex", "en": "She came up with the bright idea of turning the unused stairwell into a mini library.", "tr": "Kullanılmayan merdiven boşluğunu mini kütüphaneye dönüştürme gibi parlak bir fikirle geldi." },
+      { "k": "sense", "l": "Alaycı kullanım", "en": "Whose bright idea was it to schedule a mandatory call at seven on a Monday morning?", "tr": "Pazartesi sabahı yedide zorunlu bir toplantı koymak kimin dahiyane fikriydi?" },
+      { "k": "dial", "en": "A: We ran out of gas ten miles from the exit! / B: Remind me again whose bright idea it was to skip the last station?", "tr": "A: Çıkışa on mil kala benzinimiz bitti! / B: Son istasyonu geçmek kimin parlak fikriydi, bana bir hatırlatsana?" },
+      { "k": "q", "en": "Have you got any bright ideas for keeping five energetic kids busy on a rainy flight?", "tr": "Yağmurlu bir uçuşta beş enerjik çocuğu oyalamak için parlak bir fikrin var mı?" },
+      { "k": "warn", "l": "Ton farkı: övgü vs iğneleme", "bad": "He had a shiny idea for saving money.", "good": "He had a bright idea for saving money.", "en": "Every once in a while, a late-night bright idea actually survives until morning.", "tr": "Arada bir gece yarısı gelen parlak bir fikir sabaha kadar gerçekten ayakta kalır.", "n": "'Shiny idea' denmez; doğrusu 'bright idea'dır ve 'Whose bright idea was it...?' kalıbında genelde alaycı/iğneleyici tonda kullanılır." }
+    ]
+  },
+  "ED-207": {
+    "exs": [
+      { "k": "ex", "en": "After she dropped that bombshell announcement, dead silence hung over the boardroom.", "tr": "O bomba duyuruyu yaptıktan sonra toplantı odasına ölüm sessizliği çöktü." },
+      { "k": "sense", "l": "Telefon hattında sessizlik", "en": "I asked if he was still on the line, and all I heard was dead silence.", "tr": "Hâlâ hatta olup olmadığını sordum ve duyduğum tek şey tam bir sessizlikti." },
+      { "k": "dial", "en": "A: How did the audience react to the surprise plot twist? / B: Pure dead silence for three whole seconds, then huge applause.", "tr": "A: Seyirci sürpriz senaryo dönüşüne nasıl tepki verdi? / B: Tam üç saniye boyunca çıt çıkmayan bir sessizlik, sonra dev bir alkış." },
+      { "k": "q", "en": "Have you ever told a joke to a group only to be met with complete dead silence?", "tr": "Bir gruba espri anlatıp da tam bir ölüm sessizliğiyle karşılaştığın oldu mu hiç?" },
+      { "k": "warn", "l": "Sıfat eşdizimi: death silence değil", "bad": "There was a death silence in the exam hall.", "good": "There was dead silence in the exam hall.", "en": "You could hear a wristwatch ticking in the dead silence of the snowy forest.", "tr": "Karlı ormanın ölüm sessizliğinde bir kol saatinin tik tak sesini bile duyabiliyordun.", "n": "İsim olan 'death' değil sıfat olan 'dead' kullanılır: 'dead silence' (ayrıca genelde artikelsizdir)." }
+    ]
+  },
+  "ED-208": {
+    "exs": [
+      { "k": "ex", "en": "The reviewer raised a valid point about testing the app on older Android phones.", "tr": "İnceleyen kişi uygulamayı eski Android telefonlarda test etme konusunda geçerli bir noktaya değindi." },
+      { "k": "sense", "l": "Karşıt görüşe hak vermek", "en": "I still disagree with the final vote, though the opposition made several valid points.", "tr": "Nihai oylamaya hâlâ katılmıyorum ama muhalefet birkaç haklı noktaya parmak bastı." },
+      { "k": "dial", "en": "A: What if the outdoor speaker battery dies halfway through? / B: That's a valid point—let's pack a power bank just in case.", "tr": "A: Ya dış mekân hoparlörünün pili yarıda biterse? / B: Geçerli bir nokta—her ihtimale karşı bir taşınabilir şarj alalım." },
+      { "k": "q", "en": "Did anyone in the debate bring up a valid point that actually changed your mind?", "tr": "Tartışmada gerçekten fikrini değiştiren geçerli bir noktayı dile getiren oldu mu?" },
+      { "k": "warn", "l": "Fiil eşdizimi: make/raise/have a valid point", "bad": "She said a valid point about the budget.", "good": "She made a valid point about the budget.", "en": "Listening for the one valid point inside harsh criticism is a real superpower.", "tr": "Sert eleştirinin içindeki tek geçerli noktayı yakalayabilmek gerçek bir süper güçtür.", "n": "'Say a valid point' denmez; doğal fiil eşdizimleri 'make a valid point', 'have a valid point' ve 'raise a valid point'tir." }
+    ]
+  },
+  "ED-209": {
+    "exs": [
+      { "k": "ex", "en": "Customers happily return to shops that charge a fair price without hidden extras.", "tr": "Müşteriler gizli ek ücretler olmadan makul bir fiyat isteyen dükkânlara memnuniyetle geri döner." },
+      { "k": "sense", "l": "Pazarlıkta adil anlaşma", "en": "After inspecting the used bike, we shook hands on a fair price.", "tr": "İkinci el bisikleti inceledikten sonra adil bir fiyat üzerinde el sıkıştık." },
+      { "k": "dial", "en": "A: The carpenter quoted four hundred dollars to rebuild the stairs. / B: For solid oak and labor, that sounds like a very fair price.", "tr": "A: Marangoz merdiveni yenilemek için dört yüz dolar fiyat verdi. / B: Masif meşe ve işçilik için kulağa gayet makul bir fiyat gibi geliyor." },
+      { "k": "q", "en": "What do you think would be a fair price for a weekend cabin by the lake?", "tr": "Göl kenarında hafta sonluk bir kulübe için sence makul fiyat ne olurdu?" },
+      { "k": "warn", "l": "Edat kullanımı: at a fair price", "bad": "They sell fresh fish in a fair price.", "good": "They sell fresh fish at a fair price.", "en": "Paying local farmers a fair price keeps the whole rural economy alive.", "tr": "Yerel çiftçilere adil bir fiyat ödemek tüm kırsal ekonomiyi ayakta tutar.", "n": "Fiyat belirtirken 'in' değil 'at' veya 'for' kullanılır: 'at a fair price / for a fair price'." }
+    ]
+  },
+  "ED-210": {
+    "exs": [
+      { "k": "ex", "en": "Film crews always operate on a tight schedule because every extra day of location rental costs a fortune.", "tr": "Her ek mekân kiralama günü bir servete mal olduğu için film ekipleri her zaman sıkışık bir takvimle çalışır." },
+      { "k": "sense", "l": "Yoğun seyahat günü", "en": "With three client visits in two cities, we're running on an insanely tight schedule.", "tr": "İki şehirde üç müşteri ziyaretiyle inanılmaz sıkışık bir programla ilerliyoruz." },
+      { "k": "dial", "en": "A: Can you stay for dessert after lunch? / B: I wish I could, but I'm on a tight schedule with a two o'clock flight.", "tr": "A: Öğle yemeğinden sonra tatlıya kalabilir misin? / B: Keşke kalabilsem ama saat ikideki uçuş yüzünden programım çok sıkışık." },
+      { "k": "q", "en": "Do you work better on a tight schedule or when you have wide-open days?", "tr": "Sıkışık bir programda mı yoksa tamamen boş günlerde mi daha iyi çalışıyorsun?" },
+      { "k": "warn", "l": "Edat + sıfat: on a tight schedule", "bad": "Sorry, I am in a narrow schedule this week.", "good": "Sorry, I am on a tight schedule this week.", "en": "Building a fifteen-minute buffer into a tight schedule saves you from sprinting all day.", "tr": "Sıkışık bir programa on beş dakikalık bir tampon eklemek bütün gün koşturmanı önler.", "n": "Türkçe 'dar takvim' yüzünden 'narrow schedule' denmez; doğal kalıp 'on a tight schedule' şeklindedir." }
+    ]
+  }
+}

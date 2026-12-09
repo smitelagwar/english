@@ -1,0 +1,462 @@
+{
+  "A2-0003": {
+    "ex": "She gladly accepted the job offer from the engineering firm in Izmir.",
+    "ext": "İzmir'deki mühendislik şirketinin iş teklifini memnuniyetle kabul etti.",
+    "exs": [
+      { "k": "q", "en": "Does this small cafe accept contactless credit cards?", "tr": "Bu küçük kafe temassız kredi kartlarını kabul ediyor mu?" },
+      { "k": "sense", "l": "daveti / özrü kabul etmek", "en": "Please accept my sincere apology for arriving late to dinner.", "tr": "Akşam yemeğine geç kaldığım için samimi özrümü kabul et lütfen." },
+      { "k": "sense", "l": "gerçeği kabullenmek", "en": "It took him a few days to accept that the summer holiday was over.", "tr": "Yaz tatilinin bittiğini kabullenmesi birkaç gün sürdü." },
+      { "k": "warn", "l": "accept vs except", "en": "Everyone accepted the new schedule without a single complaint.", "tr": "Herkes tek bir şikâyet bile etmeden yeni programı kabul etti.", "n": "'accept' (kabul etmek) fiildir; 'except' (hariç, dışında) ise edat/bağlaçtır. Yazımları ve anlamları tamamen farklıdır!" }
+    ]
+  },
+  "A2-0008": {
+    "ex": "Look both ways before you walk across the busy main road.",
+    "ext": "İşlek ana caddeden karşıya geçmeden önce iki yöne bak.",
+    "exs": [
+      { "k": "q", "en": "How long does it take to swim across this calm bay?", "tr": "Bu sakin koyu bir uçtan öbürüne yüzerek geçmek ne kadar sürer?" },
+      { "k": "sense", "l": "karşısında (across from)", "en": "The pharmacy is right across from the bus station.", "tr": "Eczane tam otobüs durağının karşısında." },
+      { "k": "sense", "l": "ülke / şehir genelinde", "en": "This festival is celebrated in towns across the whole country.", "tr": "Bu festival ülkenin dört bir yanındaki kasabalarda kutlanır." },
+      { "k": "sense", "l": "zarf: karşı tarafa", "en": "The river was too deep to walk across, so we took a small boat.", "tr": "Nehir yürüyerek karşıya geçmek için fazla derindi, bu yüzden küçük bir tekneye bindik." },
+      { "k": "warn", "l": "across vs through", "en": "He ran across the grass to catch the ball.", "tr": "Topu yakalamak için çimlerin üzerinden koştu.", "n": "'across' düz bir yüzeyden (yol, meydan, nehir) karşıya geçmektir; 'through' ise tünel, orman veya kalabalığın içinden geçmektir." }
+    ]
+  },
+  "A2-0010": {
+    "ex": "People think he is shy, but he is actually very funny once you know him.",
+    "ext": "İnsanlar onun utangaç olduğunu sanıyor ama tanıdıkça aslında çok komik biri.",
+    "exs": [
+      { "k": "q", "en": "Did you actually walk all the way home in that heavy rain?", "tr": "O şiddetli yağmurda gerçekten eve kadar bütün yolu yürüdün mü?" },
+      { "k": "sense", "l": "kibar düzeltme", "en": "Actually, the meeting starts at ten, not ten thirty.", "tr": "Aslında toplantı on buçukta değil saat onda başlıyor." },
+      { "k": "sense", "l": "beklenmedik gerçek", "en": "The hotel looked plain from outside, yet the rooms were actually quite modern.", "tr": "Otel dışarıdan sade görünüyordu ama odalar aslında oldukça moderndi." },
+      { "k": "warn", "l": "sahte dost: actually != güncel", "en": "I am not from Ankara; I actually grew up in Bursa.", "tr": "Ankaralı değilim; aslında Bursa'da büyüdüm.", "n": "'actually' 'şu anda / güncel' DEMEK DEĞİLDİR! 'Aslında, gerçekte' demektir. 'Şu anda' için 'currently' kullanılır." }
+    ]
+  },
+  "A2-0016": {
+    "ex": "He finally admitted that he had forgotten to send the email.",
+    "ext": "Sonunda e-postayı göndermeyi unuttuğunu itiraf etti.",
+    "exs": [
+      { "k": "q", "en": "Isn't it always easier to admit a small mistake right away?", "tr": "Küçük bir hatayı hemen kabul etmek her zaman daha kolay değil mi?" },
+      { "k": "sense", "l": "içeri almak / kabul etmek", "en": "This ticket admits one adult to the museum and the garden.", "tr": "Bu bilet bir yetişkinin müzeye ve bahçeye girişini sağlar." },
+      { "k": "sense", "l": "hastaneye yatırmak", "en": "She was admitted to the hospital for one night after her ankle injury.", "tr": "Ayak bileği sakatlığından sonra bir geceliğine hastaneye yatırıldı." },
+      { "k": "warn", "l": "kalıp: admit + fiil-ing", "en": "She admitted breaking the glass and offered to buy a new one.", "tr": "Bardağı kırdığını itiraf etti ve yenisini almayı teklif etti.", "n": "'admit' fiilinden sonra başka bir fiil gelirse '-ing' alır ('admit to break' değil, 'admit breaking'!)." }
+    ]
+  },
+  "A2-0024": {
+    "ex": "The doctor advised me to rest for three days and drink warm fluids.",
+    "ext": "Doktor üç gün dinlenmemi ve ılık sıvılar içmemi tavsiye etti.",
+    "exs": [
+      { "k": "q", "en": "Would you advise booking ferry tickets online in August?", "tr": "Ağustos ayında feribot biletlerini internetten ayırtmayı tavsiye eder misin?" },
+      { "k": "sense", "l": "olumsuz tavsiye (advise sb not to)", "en": "Local guides advised us not to hike alone after dark.", "tr": "Yerel rehberler hava karardıktan sonra tek başımıza yürüyüş yapmamamızı tavsiye etti." },
+      { "k": "warn", "l": "advise (fiil) vs advice (isim)", "en": "I strongly advise taking an early train to avoid the evening rush.", "tr": "Akşam yoğunluğundan kaçınmak için erken bir trene binmeni şiddetle tavsiye ederim.", "n": "'advise' (s ile, /z/ okunur) FİİLDİR; 'advice' (c ile, /s/ okunur) sayılamayan İSİMDİR! Kişi varsa 'advise sb to', yoksa 'advise + -ing' kullanılır." }
+    ]
+  },
+  "A2-0026": {
+    "ex": "Lean your bicycle gently against the brick wall outside.",
+    "ext": "Bisikletini dışarıdaki tuğla duvara nazikçe yasla.",
+    "exs": [
+      { "k": "q", "en": "Who is our national team playing against in the final?", "tr": "Millî takımımız finalde kime karşı oynuyor?" },
+      { "k": "sense", "l": "bir fikre / kurala karşı", "en": "Parking in front of a hospital entrance is against the law.", "tr": "Hastane girişinin önüne park etmek kanuna aykırıdır." },
+      { "k": "sense", "l": "aleyhine oy vermek / karşı çıkmak", "en": "Most residents voted against cutting down the old park trees.", "tr": "Çoğu mahalle sakini eski park ağaçlarının kesilmesine karşı oy kullandı." },
+      { "k": "sense", "l": "korunmak (against cold / rain)", "en": "This thick wool coat protects you well against icy winds.", "tr": "Bu kalın yün palto seni buz gibi rüzgârlara karşı iyi korur." }
+    ]
+  },
+  "A2-0030": {
+    "ex": "Walk straight ahead for two hundred meters, and you will see the station.",
+    "ext": "İki yüz metre dümdüz ileri yürü, istasyonu göreceksin.",
+    "exs": [
+      { "k": "q", "en": "Shall we book our train seats ahead of time before prices rise?", "tr": "Fiyatlar artmadan önce tren koltuklarımızı önceden ayırtalım mı?" },
+      { "k": "sense", "l": "zaman olarak ileride", "en": "Turkey is three hours ahead of London during the winter months.", "tr": "Türkiye kış aylarında Londra'dan üç saat ileridedir." },
+      { "k": "sense", "l": "kalıp: go ahead (buyur / devam et)", "en": "Please go ahead and start dinner if I am five minutes late.", "tr": "Beş dakika geç kalırsam lütfen beklemeden yemeğe başla." },
+      { "k": "sense", "l": "önde olmak (yarış / plan)", "en": "Thanks to teamwork, we finished the project two days ahead of schedule.", "tr": "Ekip çalışması sayesinde projeyi planlanandan iki gün önce bitirdik." }
+    ]
+  },
+  "A2-0036": {
+    "ex": "My parents do not allow me to stay out past midnight on school nights.",
+    "ext": "Ailem okul günlerinde gece yarısından sonra dışarıda kalmama izin vermiyor.",
+    "exs": [
+      { "k": "q", "en": "Are passengers allowed to bring a small bottle of water onto the train?", "tr": "Yolcuların trene küçük bir şişe su getirmesine izin veriliyor mu?" },
+      { "k": "sense", "l": "kişi belirtmeden (allow + -ing)", "en": "This cozy bookstore allows reading quietly on the sofa.", "tr": "Bu sıcak kitapçı kanepede sessizce kitap okumaya izin veriyor." },
+      { "k": "sense", "l": "imkân tanımak / vakit ayırmak", "en": "Allow at least thirty extra minutes for airport security checks.", "tr": "Havaalanı güvenlik kontrolleri için en az otuz dakika fazladan vakit ayır." },
+      { "k": "warn", "l": "allow sb to vs let sb do", "en": "The teacher allowed us to use a paper dictionary during the essay.", "tr": "Öğretmen makale sırasında basılı sözlük kullanmamıza izin verdi.", "n": "'allow + kişi + TO + fiil' ('allow me to go'); 'let' ise 'to' almaz ('let me go')!" }
+    ]
+  },
+  "A2-0037": {
+    "ex": "Although it was raining heavily, we still enjoyed our walk along the harbor.",
+    "ext": "Şiddetli yağmur yağmasına rağmen liman boyunca yürüyüşümüzden yine de keyif aldık.",
+    "exs": [
+      { "k": "q", "en": "Did you go to work yesterday although you had a mild cold?", "tr": "Hafif soğuk algınlığın olmasına rağmen dün işe gittin mi?" },
+      { "k": "sense", "l": "cümle ortasında kullanım", "en": "He passed the driving test on his first try, although he was very nervous.", "tr": "Çok heyecanlı olmasına rağmen direksiyon sınavını ilk denemede geçti." },
+      { "k": "warn", "l": "ASLA 'although ... but' deme!", "en": "Although the apartment is small, it gets wonderful morning sunlight.", "tr": "Daire küçük olmasına rağmen harika sabah güneş ışığı alıyor.", "n": "Türkçe düşünenlerin en sık yaptığı A2 hatası! 'Although it was cold, BUT we went out' YANLIŞTIR; aynı cümlede ya 'although' ya da 'but' kullanılır." },
+      { "k": "warn", "l": "although + cümle vs in spite of + isim", "en": "Although traffic was terrible, the bus arrived only five minutes late.", "tr": "Trafik berbat olmasına rağmen otobüs sadece beş dakika geç geldi.", "n": "'although' ardından mutlaka ÖZNE + FİİL (tam cümle) ister; tek başına isim gelmez ('although the rain' yanlış!)." }
+    ]
+  },
+  "A2-0039": {
+    "ex": "The tiny stone house was hidden among tall pine trees.",
+    "ext": "Minik taş ev uzun çam ağaçlarının arasına gizlenmişti.",
+    "exs": [
+      { "k": "q", "en": "Is Turkish tea still the most popular drink among young people?", "tr": "Türk çayı hâlâ gençler arasında en popüler içecek mi?" },
+      { "k": "sense", "l": "paylaşmak (divide among)", "en": "We shared the warm cherry pie equally among the six guests.", "tr": "Sıcak vişneli turtayı altı misafir arasında eşitçe paylaştık." },
+      { "k": "sense", "l": "içinde / biri olmak", "en": "She was among the top ten runners to finish the city marathon.", "tr": "Şehir maratonunu bitiren ilk on koşucu arasındaydı." },
+      { "k": "warn", "l": "among vs between", "en": "He felt completely comfortable speaking among close friends.", "tr": "Yakın arkadaşları arasında konuşurken kendini tamamen rahat hissetti.", "n": "Genellikle iki net öğe için 'between' (between A and B), üç veya daha fazla kişiden oluşan grup içinde için 'among' kullanılır." }
+    ]
+  },
+  "A2-0056": {
+    "ex": "I want to apologize for missing your phone call earlier today.",
+    "ext": "Bugün daha önce telefon aramanı kaçırdığım için özür dilemek istiyorum.",
+    "exs": [
+      { "k": "q", "en": "Did the airline apologize to passengers for the long flight delay?", "tr": "Hava yolu şirketi uzun uçuş gecikmesi için yolculardan özür diledi mi?" },
+      { "k": "sense", "l": "İngiliz yazımı (apologise)", "en": "He quickly apologised to his neighbor for the loud music.", "tr": "Yüksek müzik için komşusundan hemen özür diledi." },
+      { "k": "warn", "l": "kalıp: apologize to sb for sth/-ing", "en": "She apologized to the teacher for arriving ten minutes late.", "tr": "On dakika geç kaldığı için öğretmenden özür diledi.", "n": "Kişi için 'to', sebep için 'for' kullanılır: 'apologize to someone for something/doing something'!" }
+    ]
+  },
+  "A2-0058": {
+    "ex": "A bright rainbow appeared in the sky right after the summer shower.",
+    "ext": "Yaz sağanağından hemen sonra gökyüzünde parlak bir gökkuşağı belirdi.",
+    "exs": [
+      { "k": "q", "en": "When did the first smartphones appear in local stores?", "tr": "İlk akıllı telefonlar yerel mağazalarda ne zaman ortaya çıktı?" },
+      { "k": "sense", "l": "... gibi görünmek (seem anlamı)", "en": "The old bridge appears to be completely safe after the repairs.", "tr": "Eski köprü onarımlardan sonra tamamen güvenli görünüyor." },
+      { "k": "sense", "l": "filmde / TV'de yer almak", "en": "Our school choir appeared on local television last weekend.", "tr": "Okul koromuz geçen hafta sonu yerel televizyona çıktı." },
+      { "k": "warn", "l": "edilgen (passive) kullanılmaz", "en": "Suddenly, two friendly dolphins appeared beside our ferry.", "tr": "Aniden feribotumuzun yanında iki dost canlısı yunus belirdi.", "n": "'appear' (ortaya çıkmak) geçişsizdir; 'was appeared' YANLIŞ, doğrudan 'appeared' doğrudur!" }
+    ]
+  },
+  "A2-0066": {
+    "ex": "The two brothers rarely argue about anything serious.",
+    "ext": "İki erkek kardeş ciddi bir konu hakkında nadiren tartışır.",
+    "exs": [
+      { "k": "q", "en": "Why were those two drivers arguing at the traffic light?", "tr": "Şu iki sürücü trafik ışığında neden tartışıyordu?" },
+      { "k": "sense", "l": "bir görüşü savunmak", "en": "In her essay, she argued that cities need wider bicycle lanes.", "tr": "Makalesinde şehirlerin daha geniş bisiklet yollarına ihtiyacı olduğunu savundu." },
+      { "k": "warn", "l": "kalıp: argue with sb about sth", "en": "There is no point arguing with your friend over a board game.", "tr": "Bir kutu oyunu yüzünden arkadaşınla tartışmanın anlamı yok.", "n": "Biriyle tartışmak = 'argue with someone', bir konu hakkında = 'argue about/over something'." }
+    ]
+  },
+  "A2-0077": {
+    "ex": "A sudden dog attack frightened the joggers in the park.",
+    "ext": "Ani bir köpek saldırısı parktaki koşucuları korkuttu.",
+    "exs": [
+      { "k": "q", "en": "Do wild bears usually attack people, or do they run away?", "tr": "Vahşi ayılar genellikle insanlara saldırır mı yoksa kaçar mı?" },
+      { "k": "sense", "l": "fiil: saldırmak", "en": "Our football team attacked strongly in the last ten minutes.", "tr": "Futbol takımımız son on dakikada güçlü bir şekilde hücum etti." },
+      { "k": "sense", "l": "kalp krizi / astım atağı", "en": "Regular walking lowers the risk of having a heart attack.", "tr": "Düzenli yürüyüş kalp krizi geçirme riskini düşürür." },
+      { "k": "warn", "l": "edatsız fiil: attack + kişi/yer", "en": "The stray cat attacked the moving shadow on the wall.", "tr": "Sokak kedisi duvardaki hareketli gölgeye saldırdı.", "n": "Fiil 'attack' doğrudan nesne alır ('attack to' yanlış!). İsim olarak 'an attack on ...' kullanılır." }
+    ]
+  },
+  "A2-0087": {
+    "ex": "The average summer temperature in Antalya is around thirty-two degrees.",
+    "ext": "Antalya'da ortalama yaz sıcaklığı otuz iki derece civarındadır.",
+    "exs": [
+      { "k": "q", "en": "What is the average cost of a monthly bus pass in your city?", "tr": "Şehrinde aylık otobüs kartının ortalama maliyeti nedir?" },
+      { "k": "sense", "l": "kalıp: on average (ortalama olarak)", "en": "On average, I spend twenty minutes practicing English every morning.", "tr": "Ortalama olarak her sabah yirmi dakikamı İngilizce pratik yaparak geçiriyorum." },
+      { "k": "sense", "l": "sıradan / ne iyi ne kötü", "en": "The action movie was just average, nothing very memorable.", "tr": "Aksiyon filmi sadece sıradandı, çok akılda kalıcı bir yanı yoktu." },
+      { "k": "sense", "l": "ortalamanın üstünde / altında", "en": "Her math score this semester was well above average.", "tr": "Bu dönem matematik notu ortalamanın oldukça üzerindeydi." }
+    ]
+  },
+  "A2-0088": {
+    "ex": "We took the side road to avoid the heavy bridge traffic.",
+    "ext": "Yoğun köprü trafiğinden kaçınmak için yan yoldan gittik.",
+    "exs": [
+      { "k": "q", "en": "How do you avoid getting sleepy in the middle of the afternoon?", "tr": "Öğleden sonra ortasında uykunun gelmesinden nasıl kaçınıyorsun?" },
+      { "k": "sense", "l": "birinden uzak durmak", "en": "He tried to avoid his neighbor because he still owed him a book.", "tr": "Ona hâlâ bir kitap borçlu olduğu için komşusuyla karşılaşmaktan kaçındı." },
+      { "k": "warn", "l": "ASLA 'avoid to do' deme!", "en": "Try to avoid drinking strong coffee late at night.", "tr": "Gece geç saatlerde sert kahve içmekten kaçınmaya çalış.", "n": "'avoid' fiilinden sonra başka bir fiil gelirse DAİMA '-ing' alır ('avoid to drink' YANLIŞ, 'avoid drinking' DOĞRU!)." }
+    ]
+  },
+  "A2-0116": {
+    "ex": "Does this blue wool scarf belong to anyone in our class?",
+    "ext": "Bu mavi yün atkı sınıfımızdan birine mi ait?",
+    "exs": [
+      { "k": "q", "en": "Which bookshelf do these new history books belong on?", "tr": "Bu yeni tarih kitapları hangi kitaplık rafına ait?" },
+      { "k": "sense", "l": "bir kulübe / gruba üye olmak", "en": "My sister belongs to the university hiking club.", "tr": "Kız kardeşim üniversitenin doğa yürüyüşü kulübüne üye." },
+      { "k": "sense", "l": "kendini bir yere ait hissetmek", "en": "After one semester in Izmir, she felt she truly belonged there.", "tr": "İzmir'de bir dönemin ardından kendini oraya gerçekten ait hissetti." },
+      { "k": "warn", "l": "'is belonging' KULLANILMAZ!", "en": "That old stone house belongs to my uncle's family.", "tr": "O eski taş ev amcamın ailesine ait.", "n": "'belong' durum fiilidir; şimdiki zamanda '-ing' almaz ('This bag is belonging to me' YANLIŞ → 'This bag belongs to me' DOĞRU!)." }
+    ]
+  },
+  "A2-0119": {
+    "ex": "Bend your knees slightly when lifting a heavy box off the floor.",
+    "ext": "Yerden ağır bir kutu kaldırırken dizlerini hafifçe bük.",
+    "exs": [
+      { "k": "q", "en": "Can you touch your toes without bending your knees?", "tr": "Dizlerini bükmeden ayak parmaklarına dokunabilir misin?" },
+      { "k": "sense", "l": "eğilmek (bend down / bend over)", "en": "She bent down to pick up the coin she had dropped.", "tr": "Düşürdüğü bozuk parayı yerden almak için eğildi." },
+      { "k": "sense", "l": "yolun / nehrin kıvrılması", "en": "Slow down because the mountain road bends sharply to the left.", "tr": "Yavaşla çünkü dağ yolu sola doğru keskin şekilde kıvrılıyor." },
+      { "k": "warn", "l": "düzensiz fiil: bend - bent - bent", "en": "He bent the thin wire into a small circle.", "tr": "İnce teli küçük bir daire hâline getirdi.", "n": "'bend' düzensiz bir fiildir: bend - bent - bent ('bended' değil!)." }
+    ]
+  },
+  "A2-0120": {
+    "ex": "I do not want to buy that coat; it is expensive, and besides, it does not fit well.",
+    "ext": "O paltoyu almak istemiyorum; pahalı ve üstelik üzerime iyi oturmuyor.",
+    "exs": [
+      { "k": "q", "en": "Besides Turkish and English, do you speak any other languages?", "tr": "Türkçe ve İngilizcenin yanı sıra başka bir dil konuşuyor musun?" },
+      { "k": "sense", "l": "yanı sıra / ek olarak (edat)", "en": "Besides swimming, the sports center also offers yoga and tennis.", "tr": "Spor merkezi yüzmenin yanı sıra yoga ve tenis de sunuyor." },
+      { "k": "warn", "l": "besides vs beside", "en": "Besides being a great cook, my grandfather paints watercolors.", "tr": "Harika bir aşçı olmasının yanı sıra büyükbabam sulu boya tablolar yapar.", "n": "Sondaki 's' anlamı tamamen değiştirir! 'beside' = yanında (sit beside me), 'besides' = ayrıca, ...nın yanı sıra." }
+    ]
+  },
+  "A2-0121": {
+    "ex": "Beyond the green hills, you can see the sparkling blue sea.",
+    "ext": "Yeşil tepelerin ötesinde parıldayan mavi denizi görebilirsin.",
+    "exs": [
+      { "k": "q", "en": "Is there anything worth seeing beyond the main tourist street?", "tr": "Ana turistik caddenin ötesinde görmeye değer bir şey var mı?" },
+      { "k": "sense", "l": "sınırın / gücün ötesinde", "en": "Repairing the broken engine myself was beyond my skills.", "tr": "Bozuk motoru tek başıma tamir etmek becerilerimin ötesindeydi." },
+      { "k": "sense", "l": "beklentinin ötesinde", "en": "The quiet village was beautiful beyond anything we had imagined.", "tr": "Sakin köy hayal ettiğimiz her şeyin ötesinde güzeldi." }
+    ]
+  },
+  "A2-0132": {
+    "ex": "Wait until the water starts to boil before adding the pasta.",
+    "ext": "Makarnayı eklemeden önce suyun kaynamaya başlamasını bekle.",
+    "exs": [
+      { "k": "q", "en": "Could you boil some water in the kettle for Turkish tea?", "tr": "Türk çayı için su ısıtıcısında biraz su kaynatabilir misin?" },
+      { "k": "sense", "l": "haşlamak (yumurta / sebze)", "en": "I usually boil two eggs for seven minutes for breakfast.", "tr": "Kahvaltı için genellikle iki yumurtayı yedi dakika haşlarım." },
+      { "k": "sense", "l": "bilimsel gerçek (kaynama noktası)", "en": "Pure water boils at one hundred degrees Celsius at sea level.", "tr": "Saf su deniz seviyesinde yüz santigrat derecede kaynar." }
+    ]
+  },
+  "A2-0140": {
+    "ex": "Sorry to bother you, but could you tell me where platform three is?",
+    "ext": "Rahatsız ettiğim için üzgünüm ama üçüncü peronun nerede olduğunu söyleyebilir misiniz?",
+    "exs": [
+      { "k": "q", "en": "Does the traffic noise outside bother you when you study?", "tr": "Ders çalışırken dışarıdaki trafik gürültüsü seni rahatsız ediyor mu?" },
+      { "k": "sense", "l": "zahmet etmek (don't bother)", "en": "Do not bother cooking tonight; I am bringing warm soup home.", "tr": "Bu akşam yemek pişirme zahmetine girme; eve sıcak çorba getiriyorum." },
+      { "k": "sense", "l": "canını sıkmak / dert etmek", "en": "Small spelling mistakes used to bother me, but now I learn from them.", "tr": "Küçük yazım hataları eskiden canımı sıkardı ama artık onlardan ders çıkarıyorum." },
+      { "k": "warn", "l": "kalıp: can't be bothered", "en": "I was too tired to bother ironing my shirt last night.", "tr": "Dün gece gömleğimi ütülemekle uğraşamayacak kadar yorgundum.", "n": "'don't bother + -ing' = zahmet etme; 'Sorry to bother you' = kibar 'Rahatsız ettim kusura bakmayın' kalıbıdır." }
+    ]
+  },
+  "A2-0165": {
+    "ex": "Ankara became the capital of the Republic of Turkey in 1923.",
+    "ext": "Ankara 1923 yılında Türkiye Cumhuriyeti'nin başkenti oldu.",
+    "exs": [
+      { "k": "q", "en": "Do you know the capital city of Canada? Many people guess wrong!", "tr": "Kanada'nın başkentini biliyor musun? Birçok kişi yanlış tahmin ediyor!" },
+      { "k": "sense", "l": "büyük harf (capital letter)", "en": "Always start the names of days and months with a capital letter in English.", "tr": "İngilizcede gün ve ay adlarına her zaman büyük harfle başla." },
+      { "k": "sense", "l": "sermaye (iş / ekonomi)", "en": "The two friends saved enough capital to open a small neighborhood bakery.", "tr": "İki arkadaş küçük bir mahalle fırını açmak için yeterli sermayeyi biriktirdi." }
+    ]
+  },
+  "A2-0180": {
+    "ex": "She will certainly remember to bring her camera to the graduation.",
+    "ext": "Mezuniyete fotoğraf makinesini getirmeyi kesinlikle hatırlayacaktır.",
+    "exs": [
+      { "k": "q", "en": "Can you certainly finish the slides before our morning meeting?", "tr": "Sabah toplantımızdan önce slaytları kesinlikle bitirebilir misin?" },
+      { "k": "sense", "l": "kibar onay (elbette)", "en": "Yes, certainly, I can help you carry those heavy bags upstairs.", "tr": "Evet, elbette, o ağır çantaları yukarı taşımana yardım edebilirim." },
+      { "k": "sense", "l": "kesinlikle hayır (certainly not)", "en": "That old umbrella is certainly not strong enough for today's wind.", "tr": "O eski şemsiye bugünkü rüzgâr için kesinlikle yeterince sağlam değil." }
+    ]
+  },
+  "A2-0205": {
+    "ex": "The advertisement claims that this battery lasts for forty-eight hours.",
+    "ext": "Reklam bu pilin kırk sekiz saat dayandığını iddia ediyor.",
+    "exs": [
+      { "k": "q", "en": "Where should passengers go to claim their checked suitcases?", "tr": "Yolcular teslim ettikleri bavullarını almak için nereye gitmeli?" },
+      { "k": "sense", "l": "bagaj / eşya teslim almak", "en": "Nobody came to claim the red jacket left in the lecture hall.", "tr": "Amfide unutulan kırmızı ceketi almaya kimse gelmedi." },
+      { "k": "sense", "l": "hak / tazminat talep etmek", "en": "You can claim a full refund if your train is canceled.", "tr": "Trenin iptal edilirse tam para iadesi talep edebilirsin." }
+    ]
+  },
+  "A2-0234": {
+    "ex": "Several hotel guests complained about the noisy air conditioner.",
+    "ext": "Birkaç otel misafiri gürültülü klimadan şikâyet etti.",
+    "exs": [
+      { "k": "q", "en": "Who should we complain to if the internet stops working again?", "tr": "İnternet tekrar kesilirse kime şikâyet etmeliyiz?" },
+      { "k": "sense", "l": "ağrıdan yakınmak (complain of)", "en": "He complained of a sharp headache after staring at the screen all day.", "tr": "Bütün gün ekrana baktıktan sonra keskin bir baş ağrısından yakındı." },
+      { "k": "warn", "l": "kalıp: complain to sb about sth", "en": "She complained to the store manager about the torn delivery box.", "tr": "Yırtık kargo kutusu hakkında mağaza müdürüne şikâyette bulundu.", "n": "Kişi için 'to', konu için 'about' kullanılır ('complain from' YANLIŞ → 'complain about' DOĞRU!)." }
+    ]
+  },
+  "A2-0245": {
+    "ex": "Please consider all your options carefully before signing the lease.",
+    "ext": "Kira sözleşmesini imzalamadan önce lütfen tüm seçeneklerini dikkatlice düşün.",
+    "exs": [
+      { "k": "q", "en": "Have you ever considered moving to a quieter coastal town?", "tr": "Daha sakin bir sahil kasabasına taşınmayı hiç düşündün mü?" },
+      { "k": "sense", "l": "... olarak görmek / saymak", "en": "Many travelers consider Gaziantep the food capital of Turkey.", "tr": "Birçok gezgin Gaziantep'i Türkiye'nin gastronomi başkenti olarak görür." },
+      { "k": "warn", "l": "ASLA 'consider to do' deme!", "en": "We are seriously considering buying a second-hand electric car.", "tr": "İkinci el bir elektrikli araba almayı ciddi şekilde düşünüyoruz.", "n": "'consider' ardından fiil gelirse DAİMA '-ing' alır ('consider to buy' YANLIŞ → 'consider buying' DOĞRU!)." }
+    ]
+  },
+  "A2-0247": {
+    "ex": "Please contact our support desk if you cannot log into your account.",
+    "ext": "Hesabınıza giriş yapamıyorsanız lütfen destek masamızla iletişime geçin.",
+    "exs": [
+      { "k": "q", "en": "Do you still keep in contact with your childhood friends?", "tr": "Çocukluk arkadaşlarınla hâlâ iletişimde misin?" },
+      { "k": "sense", "l": "göz teması / fiziksel temas (isim)", "en": "Making friendly eye contact helps you look confident during an interview.", "tr": "Samimi göz teması kurmak iş görüşmesinde özgüvenli görünmene yardımcı olur." },
+      { "k": "sense", "l": "telefon rehberi kişisi", "en": "Save the hotel receptionist's number in your phone contacts.", "tr": "Otel resepsiyonunun numarasını telefon rehberine kaydet." },
+      { "k": "warn", "l": "fiil 'contact' edat ALMAZ!", "en": "I will contact you tomorrow morning with the final flight times.", "tr": "Kesin uçuş saatleriyle yarın sabah seninle iletişime geçeceğim.", "n": "'contact WITH someone' YANLIŞTIR! Fiil olarak edatsız kullanılır: 'contact me' (isim olarak 'in contact with me')." }
+    ]
+  },
+  "A2-0260": {
+    "ex": "How much did this pair of handmade leather boots cost?",
+    "ext": "Bu çift el yapımı deri bot ne kadara mal oldu?",
+    "exs": [
+      { "k": "q", "en": "Does the ticket price include the total cost of checked luggage?", "tr": "Bilet fiyatı teslim edilen bagajın toplam maliyetini içeriyor mu?" },
+      { "k": "sense", "l": "maliyet / geçim masrafı (isim)", "en": "The cost of living in large cities has risen sharply this year.", "tr": "Büyük şehirlerde yaşam maliyeti bu yıl keskin biçimde arttı." },
+      { "k": "sense", "l": "zamana / emeğe mal olmak", "en": "Taking the wrong highway exit cost us almost forty minutes.", "tr": "Yanlış otoyol çıkışına girmek bize neredeyse kırk dakikaya mal oldu." },
+      { "k": "warn", "l": "düzensiz fiil: cost - cost - cost", "en": "Our week in Fethiye cost much less than we had planned.", "tr": "Fethiye'deki bir haftamız planladığımızdan çok daha ucuza mal oldu.", "n": "'cost' fiilinin 2. ve 3. hâli yine 'cost'tur ('costed' değil!)." }
+    ]
+  },
+  "A2-0261": {
+    "ex": "My four-year-old nephew can already count from one to fifty in English.",
+    "ext": "Dört yaşındaki yeğenim İngilizce birden elliye kadar şimdiden sayabiliyor.",
+    "exs": [
+      { "k": "q", "en": "Did you count how many chairs we need for Sunday dinner?", "tr": "Pazar yemeği için kaç sandalyeye ihtiyacımız olduğunu saydın mı?" },
+      { "k": "sense", "l": "önemli olmak / geçerli sayılmak", "en": "Every single vote counts in a close local election.", "tr": "Baş başa giden bir yerel seçimde tek bir oy bile önemlidir." },
+      { "k": "sense", "l": "birine güvenmek (count on)", "en": "You can always count on Mehmet when you need honest advice.", "tr": "Dürüst bir tavsiyeye ihtiyacın olduğunda Mehmet'e her zaman güvenebilirsin." }
+    ]
+  },
+  "A2-0265": {
+    "ex": "We booked an outdoor tennis court for six o'clock this evening.",
+    "ext": "Bu akşam saat altı için açık hava tenis kortu ayırttık.",
+    "exs": [
+      { "k": "q", "en": "Has the witness been asked to speak in court next Tuesday?", "tr": "Tanıktan gelecek salı mahkemede konuşması istendi mi?" },
+      { "k": "sense", "l": "mahkeme (hukuk)", "en": "The judge listened carefully to both sides in the city court.", "tr": "Hâkim şehir mahkemesinde her iki tarafı da dikkatle dinledi." },
+      { "k": "sense", "l": "yemek katı (food court)", "en": "Let's meet for a quick lunch at the mall food court.", "tr": "Alışveriş merkezinin yemek katında hızlı bir öğle yemeği için buluşalım." }
+    ]
+  },
+  "A2-0276": {
+    "ex": "Wait for the green light before you cross the main avenue.",
+    "ext": "Ana caddeden karşıya geçmeden önce yeşil ışığı bekle.",
+    "exs": [
+      { "k": "q", "en": "How long does the ferry take to cross from Europe to Asia?", "tr": "Feribotun Avrupa'dan Asya'ya geçmesi ne kadar sürüyor?" },
+      { "k": "sense", "l": "çarpı işareti (isim)", "en": "Put a small cross next to each incorrect answer on the sheet.", "tr": "Kâğıttaki her yanlış cevabın yanına küçük bir çarpı işareti koy." },
+      { "k": "sense", "l": "üstünü çizmek (cross out)", "en": "Just cross out the spelling mistake neatly and write the word again.", "tr": "Yazım hatasının üstünü düzgünce çiz ve kelimeyi yeniden yaz." },
+      { "k": "sense", "l": "bacak / kol kavuşturmak", "en": "He sat back, crossed his arms, and listened patiently.", "tr": "Arkasına yaslandı, kollarını kavuşturdu ve sabırla dinledi." }
+    ]
+  },
+  "A2-0294": {
+    "ex": "If you cook dinner tonight, I will do the dishes — it is a deal!",
+    "ext": "Bu akşam yemeği sen pişirirsen bulaşıkları ben yıkarım — anlaştık!",
+    "exs": [
+      { "k": "q", "en": "Did you find a good hotel deal for your autumn trip?", "tr": "Sonbahar gezin için iyi bir otel fırsatı buldun mu?" },
+      { "k": "sense", "l": "iş anlaşması", "en": "The two tech firms signed a five-year software deal yesterday.", "tr": "İki teknoloji şirketi dün beş yıllık bir yazılım anlaşması imzaladı." },
+      { "k": "sense", "l": "büyük miktar (a great deal of)", "en": "Building a strong vocabulary takes a great deal of patience.", "tr": "Güçlü bir kelime dağarcığı oluşturmak büyük bir sabır gerektirir." },
+      { "k": "sense", "l": "sorun değil (no big deal)", "en": "Do not worry about spilling water on the table; it is no big deal.", "tr": "Masaya su döktüğün için endişelenme; hiç önemli değil." }
+    ]
+  },
+  "A2-0304": {
+    "ex": "Our weekend picnic plans depend on the weather forecast.",
+    "ext": "Hafta sonu piknik planlarımız hava durumuna bağlı.",
+    "exs": [
+      { "k": "q", "en": "Does the final train ticket price depend on how early you book?", "tr": "Son tren bileti fiyatı ne kadar erken rezervasyon yaptığına mı bağlı?" },
+      { "k": "sense", "l": "birine güvenmek / bel bağlamak", "en": "You can always depend on my sister to keep a promise.", "tr": "Sözünü tutma konusunda kız kardeşime her zaman güvenebilirsin." },
+      { "k": "sense", "l": "duruma göre değişir (It depends)", "en": "I might join the hike on Sunday, but it depends on my work schedule.", "tr": "Pazar günü yürüyüşe katılabilirim ama iş programıma bağlı." },
+      { "k": "warn", "l": "kalıp: depend ON ('is depending' YOK!)", "en": "Good sleep depends on keeping a calm evening routine.", "tr": "İyi uyku sakin bir akşam rutini sürdürmeye bağlıdır.", "n": "'depend' her zaman 'on' alır ('depend to/from' yanlış!) ve şimdiki zamanda '-ing' almaz ('It is depending' yanlış → 'It depends')." }
+    ]
+  },
+  "A2-0348": {
+    "ex": "Doctors are testing a promising new drug to treat winter flu.",
+    "ext": "Doktorlar kış gribini tedavi etmek için umut verici yeni bir ilacı test ediyor.",
+    "exs": [
+      { "k": "q", "en": "Do you need a doctor's prescription to buy this drug at the pharmacy?", "tr": "Eczaneden bu ilacı almak için doktor reçetesine ihtiyacın var mı?" },
+      { "k": "sense", "l": "yasa dışı uyuşturucu madde", "en": "Schools teach teenagers about the serious health dangers of illegal drugs.", "tr": "Okullar gençlere yasa dışı uyuşturucu maddelerin ciddi sağlık tehlikelerini öğretiyor." },
+      { "k": "warn", "l": "drug vs medicine", "en": "In daily conversation, people usually say 'medicine' rather than 'drug' for pharmacy tablets.", "tr": "Günlük konuşmada eczane hapları için insanlar genelde 'drug' yerine 'medicine' der.", "n": "Günlük konuşmada eczane ilacı için genelde 'medicine' kullanılır; 'drug' bağlama göre tıbbi ilaç ya da uyuşturucu anlamına gelir." }
+    ]
+  },
+  "A2-0351": {
+    "ex": "Please keep your mobile phone silent during the theater performance.",
+    "ext": "Lütfen tiyatro gösterisi sırasında cep telefonunuzu sessizde tutun.",
+    "exs": [
+      { "k": "q", "en": "Did you meet any friendly locals during your stay in Cappadocia?", "tr": "Kapadokya'daki konaklaman sırasında samimi yerlilerle tanıştın mı?" },
+      { "k": "sense", "l": "mevsim / dönem boyunca", "en": "Many birds migrate to warmer coastal lakes during the winter.", "tr": "Birçok kuş kış boyunca daha sıcak kıyı göllerine göç eder." },
+      { "k": "warn", "l": "during + İSİM vs while + CÜMLE", "en": "I fell asleep during the flight and woke up right before landing.", "tr": "Uçuş sırasında uyuyakaldım ve inişten hemen önce uyandım.", "n": "'during' ardından İSİM alır (during the movie); cümle varsa 'while' kullanılır (while I was watching). 'during two hours' değil 'for two hours' denir!" }
+    ]
+  },
+  "A2-0353": {
+    "ex": "She worked at a neighborhood bookstore to earn extra money during university.",
+    "ext": "Üniversitedeyken ek para kazanmak için mahalle kitapçısında çalıştı.",
+    "exs": [
+      { "k": "q", "en": "How much does a junior software developer usually earn per month?", "tr": "Yeni başlayan bir yazılım geliştirici genellikle ayda ne kadar kazanır?" },
+      { "k": "sense", "l": "saygı / güven kazanmak (hak etmek)", "en": "His honesty and hard work quickly earned the respect of the whole team.", "tr": "Dürüstlüğü ve sıkı çalışması kısa sürede tüm ekibin saygısını kazandı." },
+      { "k": "warn", "l": "earn vs win", "en": "You truly earned a relaxing weekend after finishing that huge project.", "tr": "O dev projeyi bitirdikten sonra dinlendirici bir hafta sonunu gerçekten hak ettin.", "n": "Çalışarak/emekle kazanmak = 'earn' (earn money, earn respect); yarışmada veya şansla kazanmak = 'win' (win a match, win a prize)!" }
+    ]
+  },
+  "A2-0377": {
+    "ex": "We have enough chairs around the table for all ten guests.",
+    "ext": "On misafirin hepsi için masanın etrafında yeterince sandalyemiz var.",
+    "exs": [
+      { "k": "q", "en": "Is this winter jacket warm enough for snowy weather in Erzurum?", "tr": "Bu kışlık ceket Erzurum'daki karlı hava için yeterince sıcak mı?" },
+      { "k": "sense", "l": "zarftan sonra (hard enough / fast enough)", "en": "He did not walk fast enough to catch the eight o'clock bus.", "tr": "Saat sekiz otobüsünü yakalayacak kadar hızlı yürümedi." },
+      { "k": "sense", "l": "zamir (yeteri kadarı)", "en": "Thank you, that is enough soup for me right now.", "tr": "Teşekkür ederim, şimdilik bu kadar çorba bana yeter." },
+      { "k": "sense", "l": "kalıp: enough ... to + V1", "en": "She is old enough to travel by train on her own.", "tr": "Tek başına trenle seyahat edecek kadar büyük." },
+      { "k": "warn", "l": "sözcük sırası: isimden ÖNCE, sıfattan SONRA!", "en": "We have enough time, so we do not need to run.", "tr": "Yeterli vaktimiz var, o yüzden koşmamıza gerek yok.", "n": "Altın A2 kuralı: 'enough + İSİM' (enough money), ama 'SIFAT/ZARF + enough' (big enough, NOT enough big)!" }
+    ]
+  },
+  "A2-0378": {
+    "ex": "Please knock gently before you enter the manager's office.",
+    "ext": "Müdürün ofisine girmeden önce lütfen kapıyı hafifçe çal.",
+    "exs": [
+      { "k": "q", "en": "Did you enter your new email address on the registration form?", "tr": "Kayıt formuna yeni e-posta adresini girdin mi?" },
+      { "k": "sense", "l": "yarışmaya katılmak", "en": "Over three hundred young artists entered the photography contest.", "tr": "Üç yüzden fazla genç sanatçı fotoğraf yarışmasına katıldı." },
+      { "k": "warn", "l": "ASLA 'enter to/into the room' deme!", "en": "Everyone stood up politely when the professor entered the room.", "tr": "Profesör odaya girdiğinde herkes kibarca ayağa kalktı.", "n": "Fiziksel bir yere girerken 'enter' EDAT ALMAZ! 'enter to the room' YANLIŞ → 'enter the room' DOĞRU!" }
+    ]
+  },
+  "A2-0396": {
+    "ex": "The neighborhood bakery is open every day except Sunday.",
+    "ext": "Mahalle fırını pazar hariç her gün açıktır.",
+    "exs": [
+      { "k": "q", "en": "Did everyone arrive on time except for Kerem?", "tr": "Kerem dışında herkes zamanında geldi mi?" },
+      { "k": "sense", "l": "bağlaç (except that ...)", "en": "The flat is perfect, except that it is a bit far from the metro.", "tr": "Daire harika, tek eksiği metroya biraz uzak olması." },
+      { "k": "warn", "l": "except vs accept vs expect", "en": "I liked every dish on the menu except the spicy soup.", "tr": "Acılı çorba hariç menüdeki her yemeği beğendim.", "n": "Üçlü tuzak: 'except' = hariç, 'accept' = kabul etmek, 'expect' = beklemek/ummak!" }
+    ]
+  },
+  "A2-0400": {
+    "ex": "We expect the morning ferry to arrive around nine fifteen.",
+    "ext": "Sabah feribotunun dokuz çeyrek civarında varmasını bekliyoruz.",
+    "exs": [
+      { "k": "q", "en": "How many guests do you expect at your sister's wedding?", "tr": "Kız kardeşinin düğününe kaç misafir bekliyorsun?" },
+      { "k": "sense", "l": "kalıp: expect sb to + V1", "en": "Good teachers expect students to ask questions when confused.", "tr": "İyi öğretmenler öğrencilerin kafası karıştığında soru sormasını bekler." },
+      { "k": "sense", "l": "beklenenden farklı (than expected)", "en": "The driving test was much easier than I had expected.", "tr": "Direksiyon sınavı beklediğimden çok daha kolaydı." },
+      { "k": "warn", "l": "expect vs wait", "en": "Do not expect instant fluency; steady daily effort wins.", "tr": "Anında akıcılık bekleme; istikrarlı günlük çaba kazandırır.", "n": "'wait (for)' zaman geçirerek beklemektir (wait for the bus); 'expect' ise bir şeyin olacağını tahmin etmek/ummaktır!" }
+    ]
+  },
+  "A2-0403": {
+    "ex": "Our English teacher explained the difference between 'since' and 'for' clearly.",
+    "ext": "İngilizce öğretmenimiz 'since' ile 'for' arasındaki farkı net biçimde açıkladı.",
+    "exs": [
+      { "k": "q", "en": "Could you explain how this espresso machine works?", "tr": "Bu espresso makinesinin nasıl çalıştığını açıklayabilir misin?" },
+      { "k": "sense", "l": "sebep göstermek / izah etmek", "en": "Heavy fog explains why the morning ferry was delayed.", "tr": "Yoğun sis sabah feribotunun neden geciktiğini açıklıyor." },
+      { "k": "warn", "l": "ASLA 'explain me' deme!", "en": "Can you explain this math rule to me one more time?", "tr": "Bu matematik kuralını bana bir kez daha açıklayabilir misin?", "n": "Türkçe öğrenenlerin klasik hatası: 'explain me this' YANLIŞTIR! Her zaman 'explain something TO someone' kullanılır!" }
+    ]
+  },
+  "A2-0411": {
+    "ex": "Do not feel discouraged if you fail a practice quiz; just review and try again.",
+    "ext": "Bir deneme sınavından kalırsan moralini bozma; sadece tekrar et ve yeniden dene.",
+    "exs": [
+      { "k": "q", "en": "Why did his first attempt to bake sourdough bread fail?", "tr": "Ekşi mayalı ekmek pişirme konusundaki ilk denemesi neden başarısız oldu?" },
+      { "k": "sense", "l": "yapamamak / ihmal etmek (fail to)", "en": "The driver failed to notice the red traffic light in the fog.", "tr": "Sürücü siste kırmızı trafik ışığını fark edemedi." },
+      { "k": "sense", "l": "arızalanmak (makine / fren)", "en": "Always test your bicycle brakes so they never fail on a steep hill.", "tr": "Dik bir yokuşta asla bozulmamaları için bisiklet frenlerini her zaman test et." }
+    ]
+  },
+  "A2-0430": {
+    "ex": "Very few people live in that tiny mountain village during winter.",
+    "ext": "Kışın o minik dağ köyünde çok az insan yaşar.",
+    "exs": [
+      { "k": "q", "en": "Do you have a few spare minutes to check my email?", "tr": "E-postama göz atmak için birkaç boş dakikan var mı?" },
+      { "k": "sense", "l": "a few = birkaç (olumlu anlam)", "en": "I know a few cozy cafes near the ferry pier.", "tr": "Vapur iskelesinin yakınında birkaç sıcak kafe biliyorum." },
+      { "k": "sense", "l": "quite a few = epeyce çok", "en": "Quite a few students signed up for the weekend hiking trip.", "tr": "Hafta sonu doğa yürüyüşüne epeyce öğrenci kaydoldu." },
+      { "k": "warn", "l": "few vs a few vs little", "en": "Few tourists visit the island in January, so it feels peaceful.", "tr": "Ocak ayında adayı neredeyse hiç turist ziyaret etmez, bu yüzden huzurlu hissettirir.", "n": "'a few' = birkaç (yeterli/olumlu), tek başına 'few' = çok az, neredeyse hiç (olumsuz)! Sayılamayan isimlerle 'few' değil 'little' kullanılır." }
+    ]
+  },
+  "A2-0433": {
+    "ex": "The official sales figures for this summer are higher than last year.",
+    "ext": "Bu yazın resmî satış rakamları geçen yıldan daha yüksek.",
+    "exs": [
+      { "k": "q", "en": "Can you help me figure out how to change the printer ink?", "tr": "Yazıcı mürekkebini nasıl değiştireceğimi çözmeme yardım edebilir misin?" },
+      { "k": "sense", "l": "tarihî / önemli kişi", "en": "Ataturk is the most important historical figure in modern Turkey.", "tr": "Atatürk modern Türkiye'nin en önemli tarihî şahsiyetidir." },
+      { "k": "sense", "l": "vücut şekli / silüet", "en": "We saw a tall dark figure walking slowly through the morning mist.", "tr": "Sabah sisinin içinde yavaşça yürüyen uzun koyu bir silüet gördük." },
+      { "k": "sense", "l": "çözmek / anlamak (figure out)", "en": "It took me ten minutes to figure out the shortcut on my phone.", "tr": "Telefonumdaki kısayolu çözmem on dakikamı aldı." }
+    ]
+  },
+  "A2-0439": {
+    "ex": "Swimming three mornings a week keeps my uncle very fit.",
+    "ext": "Haftada üç sabah yüzmek amcamı çok formda tutuyor.",
+    "exs": [
+      { "k": "q", "en": "What do you do to stay fit during cold rainy months?", "tr": "Soğuk yağmurlu aylarda formda kalmak için ne yapıyorsun?" },
+      { "k": "sense", "l": "uygun / elverişli (fit for)", "en": "Make sure the mountain stream water is fit to drink before filling your bottle.", "tr": "Şişeni doldurmadan önce dağ deresinin suyunun içmeye uygun olduğundan emin ol." },
+      { "k": "sense", "l": "bedenine uymak (fiil kullanımı)", "en": "These new hiking boots fit me perfectly right out of the box.", "tr": "Bu yeni yürüyüş botları kutudan çıkar çıkmaz ayağıma tam oturdu." }
+    ]
+  },
+  "A2-0448": {
+    "ex": "Follow the yellow arrows inside the airport to reach the baggage area.",
+    "ext": "Bagaj alanına ulaşmak için havaalanının içindeki sarı okları takip et.",
+    "exs": [
+      { "k": "q", "en": "Do you follow my explanation so far, or should I slow down?", "tr": "Şimdiye kadarki açıklamamı takip edebiliyor musun yoksa yavaşlayayım mı?" },
+      { "k": "sense", "l": "kurala / tarife uymak", "en": "If you follow this simple recipe step by step, the bread always rises well.", "tr": "Bu basit tarifi adım adım uygularsan ekmek her zaman güzel kabarır." },
+      { "k": "sense", "l": "sosyal medyada / haberde takip etmek", "en": "I follow two great science podcasts on my phone.", "tr": "Telefonumda iki harika bilim podcast'ini takip ediyorum." },
+      { "k": "sense", "l": "arkasından gelmek (zaman)", "en": "A short question-and-answer session followed the main presentation.", "tr": "Ana sunumun ardından kısa bir soru-cevap bölümü geldi." }
+    ]
+  },
+  "A2-0462": {
+    "ex": "Pure water freezes at zero degrees Celsius.",
+    "ext": "Saf su sıfır santigrat derecede donar.",
+    "exs": [
+      { "k": "q", "en": "Can I freeze this homemade lentil soup for next week?", "tr": "Bu ev yapımı mercimek çorbasını gelecek hafta için dondurabilir miyim?" },
+      { "k": "sense", "l": "ekranın / bilgisayarın donması", "en": "My old laptop froze right in the middle of my online presentation!", "tr": "Eski dizüstü bilgisayarım tam çevrim içi sunumumun ortasında dondu!" },
+      { "k": "sense", "l": "korkudan / şaşkınlıktan donakalmak", "en": "The rabbit froze in the grass when it heard our footsteps.", "tr": "Tavşan ayak seslerimizi duyunca çimenlerin içinde donakaldı." },
+      { "k": "warn", "l": "düzensiz fiil: freeze - froze - frozen", "en": "The mountain lake froze completely last January, so it was frozen solid.", "tr": "Dağ gölü geçen ocakta tamamen dondu, böylece taş gibi buz tuttu.", "n": "'freeze' düzensiz bir fiildir: freeze - froze - frozen." }
+    ]
+  }
+}

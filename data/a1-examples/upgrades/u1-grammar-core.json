@@ -1,0 +1,346 @@
+{
+  "A1-0001": {
+    "ex": "I have a dog and a small cat at home.",
+    "ext": "Evde bir köpeğim ve küçük bir kedim var.",
+    "exs": [
+      { "k": "q", "en": "Do you have a pen I can use?", "tr": "Kullanabileceğim bir kalemin var mı?" },
+      { "k": "sense", "l": "mesleklerden önce", "en": "My sister is a doctor, and my brother is a teacher.", "tr": "Kız kardeşim doktor, erkek kardeşim öğretmen." },
+      { "k": "sense", "l": "her / başına (sıklık ve fiyat)", "en": "I study English twice a week.", "tr": "Haftada iki kez İngilizce çalışırım." },
+      { "k": "ex", "l": "ilk kez bahsederken", "en": "I saw a nice bag in that shop yesterday.", "tr": "Dün o dükkânda güzel bir çanta gördüm." },
+      { "k": "warn", "en": "She studies at a university near the sea.", "tr": "Denize yakın bir üniversitede okuyor.", "n": "'a' harfe değil okunuş sesine göre seçilir: 'university' /y/ sesiyle başladığı için 'an' değil 'a' alır." },
+      { "k": "warn", "en": "Can I have a cup of water, please?", "tr": "Bir bardak su alabilir miyim lütfen?", "n": "'a' sadece tekil ve sayılabilen isimlerle kullanılır; 'a water' veya 'a books' denmez." }
+    ]
+  },
+  "A1-0033": {
+    "ex": "I eat an apple every morning.",
+    "ext": "Her sabah bir elma yerim.",
+    "exs": [
+      { "k": "q", "en": "Would you like an egg for breakfast?", "tr": "Kahvaltıda bir yumurta ister misin?" },
+      { "k": "sense", "l": "meslek / sıfat + isim", "en": "He is an English teacher at our school.", "tr": "O okulumuzda bir İngilizce öğretmeni." },
+      { "k": "ex", "l": "zaman", "en": "The train arrives in an hour.", "tr": "Tren bir saat içinde geliyor." },
+      { "k": "warn", "en": "She is an honest person, and we waited for an hour.", "tr": "O dürüst bir insan ve biz bir saat bekledik.", "n": "'hour' ve 'honest' kelimelerinde baştaki 'h' okunmaz; ünlü sesle başladıkları için 'an' alırlar." },
+      { "k": "warn", "en": "Take an umbrella because it is raining.", "tr": "Yağmur yağdığı için yanına bir şemsiye al.", "n": "'umbrella' /a/ sesiyle başlar -> 'an umbrella'; ama 'university' /y/ sesiyle başlar -> 'a university'." }
+    ]
+  },
+  "A1-1004": {
+    "ex": "Please close the door when you go out.",
+    "ext": "Dışarı çıkarken lütfen kapıyı kapat.",
+    "exs": [
+      { "k": "q", "en": "Where is the key to the front door?", "tr": "Ön kapının anahtarı nerede?" },
+      { "k": "sense", "l": "ikinci kez bahsederken", "en": "I saw a cat in the street. The cat was white.", "tr": "Sokakta bir kedi gördüm. Kedi beyazdı." },
+      { "k": "sense", "l": "dünyada tek olan şeyler", "en": "The sun is very bright today, and the sky is blue.", "tr": "Bugün güneş çok parlak ve gökyüzü mavi." },
+      { "k": "sense", "l": "müzik aletleri / üstünlük (en)", "en": "She plays the piano, and she is the best student.", "tr": "Piyano çalıyor ve en iyi öğrenci o." },
+      { "k": "warn", "en": "I like coffee, and the coffee in this cafe is great.", "tr": "Kahveyi severim ve bu kafedeki kahve harika.", "n": "Genel anlamda konuşurken 'the' kullanılmaz ('I like coffee'); belirli bir kahveden bahsederken 'the coffee' denir." }
+    ]
+  },
+  "A1-0077": {
+    "ex": "I want to be a good engineer.",
+    "ext": "İyi bir mühendis olmak istiyorum.",
+    "exs": [
+      { "k": "q", "en": "Will you be at home this evening?", "tr": "Bu akşam evde olacak mısın?" },
+      { "k": "ex", "l": "emir / tavsiye", "en": "Be careful! The floor is wet.", "tr": "Dikkatli ol! Yer ıslak." },
+      { "k": "ex", "l": "olumsuz emir", "en": "Don't be late for the morning class.", "tr": "Sabah dersine geç kalma." },
+      { "k": "sense", "l": "yardımcı fiillerle (can / must / should)", "en": "Learning English can be fun every day.", "tr": "İngilizce öğrenmek her gün eğlenceli olabilir." },
+      { "k": "warn", "en": "I am ready, she is ready, and we were ready yesterday.", "tr": "Ben hazırım, o hazır ve dün de hazırdık.", "n": "'be' geniş zamanda am/is/are, geçmiş zamanda was/were olur; soru ve olumsuzda 'do/does/did' almaz." }
+    ]
+  },
+  "A1-0032": {
+    "ex": "I am happy to meet you.",
+    "ext": "Seninle tanıştığıma mutluyum.",
+    "exs": [
+      { "k": "q", "en": "Am I late for the meeting?", "tr": "Toplantıya geç mi kaldım?" },
+      { "k": "ex", "l": "olumsuz", "en": "I am not tired today.", "tr": "Bugün yorgun değilim." },
+      { "k": "sense", "l": "yaş ve meslek", "en": "I am twenty-four years old and I am a student.", "tr": "Yirmi dört yaşındayım ve öğrenciyim." },
+      { "k": "sense", "l": "şimdiki zaman (am + V-ing)", "en": "I am studying English right now.", "tr": "Şu an İngilizce çalışıyorum." },
+      { "k": "warn", "en": "I am twenty years old.", "tr": "Yirmi yaşındayım.", "n": "İngilizcede yaş söylerken 'have' değil 'be' kullanılır: 'I am 20' ('I have 20' yanlıştır!)." }
+    ]
+  },
+  "A1-0522": {
+    "ex": "She is my best friend at school.",
+    "ext": "O okulda en yakın arkadaşım.",
+    "exs": [
+      { "k": "q", "en": "Is this your phone on the desk?", "tr": "Masadaki bu telefon senin mi?" },
+      { "k": "ex", "l": "olumsuz", "en": "He is not at home right now.", "tr": "O şu an evde değil." },
+      { "k": "sense", "l": "var (there is)", "en": "There is a nice park near my house.", "tr": "Evimin yakınında güzel bir park var." },
+      { "k": "sense", "l": "şimdiki zaman (is + V-ing)", "en": "It is raining outside, so take an umbrella.", "tr": "Dışarıda yağmur yağıyor, o yüzden şemsiye al." },
+      { "k": "warn", "en": "Is he ready? — Yes, he is.", "tr": "O hazır mı? — Evet, hazır.", "n": "Kısa olumlu cevapta kısaltma yapılmaz: 'Yes, he is' ('Yes, he's' denmez)." }
+    ]
+  },
+  "A1-0048": {
+    "ex": "We are ready to start the lesson.",
+    "ext": "Derse başlamaya hazırız.",
+    "exs": [
+      { "k": "q", "en": "Where are you from?", "tr": "Nerelisin?" },
+      { "k": "ex", "l": "olumsuz", "en": "The shops are not open on Sunday morning.", "tr": "Dükkânlar pazar sabahı açık değil." },
+      { "k": "sense", "l": "var (there are)", "en": "There are twenty students in our class.", "tr": "Sınıfımızda yirmi öğrenci var." },
+      { "k": "sense", "l": "şimdiki zaman (are + V-ing)", "en": "They are waiting for the bus at the corner.", "tr": "Köşede otobüsü bekliyorlar." },
+      { "k": "warn", "en": "You are my friend, and you are very kind.", "tr": "Sen benim arkadaşımsın ve çok naziksin.", "n": "'you' tek bir kişi (sen) olsa bile her zaman 'are' alır; asla 'you is' denmez." }
+    ]
+  },
+  "A1-1100": {
+    "ex": "I was at home all day yesterday.",
+    "ext": "Dün bütün gün evdeydim.",
+    "exs": [
+      { "k": "q", "en": "Was the movie good last night?", "tr": "Dün geceki film güzel miydi?" },
+      { "k": "ex", "l": "olumsuz", "en": "The test was not very hard.", "tr": "Sınav çok zor değildi." },
+      { "k": "sense", "l": "vardı (there was)", "en": "There was a big cake on the table.", "tr": "Masada büyük bir pasta vardı." },
+      { "k": "ex", "l": "geçmişte durum", "en": "She was tired after the long trip.", "tr": "Uzun yolculuktan sonra yorgundu." },
+      { "k": "warn", "en": "He wasn't at school yesterday.", "tr": "Dün okulda değildi.", "n": "'was' sadece I / he / she / it ile kullanılır; soru/olumsuzda 'did' gelmez ('Was he...?', 'He wasn't')." }
+    ]
+  },
+  "A1-1117": {
+    "ex": "We were very happy to see our family.",
+    "ext": "Ailemizi gördüğümüze çok mutlu olduk.",
+    "exs": [
+      { "k": "q", "en": "Where were you at eight o'clock last night?", "tr": "Dün gece saat sekizde neredeydin?" },
+      { "k": "ex", "l": "olumsuz", "en": "The shoes were not expensive at all.", "tr": "Ayakkabılar hiç pahalı değildi." },
+      { "k": "sense", "l": "vardı (there were)", "en": "There were many people at the concert.", "tr": "Konserde çok insan vardı." },
+      { "k": "warn", "en": "You were right about the weather!", "tr": "Hava konusunda haklıydın!", "n": "'you' tekil bile olsa geçmiş zamanda daima 'were' alır ('you were', 'you was' yanlıştır!)." }
+    ]
+  },
+  "A1-0279": {
+    "ex": "I do my English homework every evening.",
+    "ext": "Her akşam İngilizce ödevimi yaparım.",
+    "exs": [
+      { "k": "q", "en": "Do you drink coffee in the morning?", "tr": "Sabahları kahve içer misin?" },
+      { "k": "sense", "l": "olumsuz yardımcı fiil (don't)", "en": "I don't like very hot weather.", "tr": "Çok sıcak havayı sevmem." },
+      { "k": "sense", "l": "kısa cevap", "en": "Do you live near here? — Yes, I do.", "tr": "Buralara yakın mı yaşıyorsun? — Evet, öyle." },
+      { "k": "sense", "l": "meslek sorma", "en": "What do you do? — I am a teacher.", "tr": "Ne iş yapıyorsun? — Öğretmenim." },
+      { "k": "sense", "l": "günlük işler (do + iş)", "en": "We do the dishes and do the shopping on Saturday.", "tr": "Cumartesi günü bulaşıkları yıkar ve alışverişi yaparız." },
+      { "k": "warn", "en": "I do my homework, and I make breakfast.", "tr": "Ödevimi yaparım (do) ve kahvaltı hazırlarım (make).", "n": "Ödev, iş, spor için 'do' (do homework, do sport); yemek/hata/plan üretmek için 'make' kullanılır." }
+    ]
+  },
+  "A1-0281": {
+    "ex": "He does his homework right after school.",
+    "ext": "Okuldan hemen sonra ödevini yapar.",
+    "exs": [
+      { "k": "q", "en": "Does she speak English well?", "tr": "O iyi İngilizce konuşur mu?" },
+      { "k": "q", "en": "What time does the bus leave?", "tr": "Otobüs saat kaçta kalkıyor?" },
+      { "k": "sense", "l": "olumsuz yardımcı fiil (doesn't)", "en": "My brother doesn't eat fish.", "tr": "Erkek kardeşim balık yemez." },
+      { "k": "sense", "l": "kısa cevap", "en": "Does your sister work here? — No, she doesn't.", "tr": "Kız kardeşin burada mı çalışıyor? — Hayır, çalışmıyor." },
+      { "k": "warn", "en": "Does he play tennis on weekends?", "tr": "Hafta sonları tenis oynar mı?", "n": "'does' veya 'doesn't' varken ana fiilden '-s' düşer: 'Does he play?', 'He doesn't go' ('Does he plays?' yanlıştır!)." }
+    ]
+  },
+  "A1-0269": {
+    "ex": "She did all the exercises in ten minutes.",
+    "ext": "Tüm alıştırmaları on dakikada yaptı.",
+    "exs": [
+      { "k": "q", "en": "Did you sleep well last night?", "tr": "Dün gece iyi uyudun mu?" },
+      { "k": "q", "en": "Where did they go for their holiday?", "tr": "Tatilleri için nereye gittiler?" },
+      { "k": "sense", "l": "olumsuz geçmiş (didn't)", "en": "I didn't watch TV yesterday evening.", "tr": "Dün akşam televizyon izlemedim." },
+      { "k": "sense", "l": "kısa cevap", "en": "Did you call Ali? — Yes, I did.", "tr": "Ali'yi aradın mı? — Evet, aradım." },
+      { "k": "warn", "en": "We didn't go out because it rained.", "tr": "Yağmur yağdığı için dışarı çıkmadık.", "n": "'did' veya 'didn't' gelince ana fiil daima 1. hâlde (yalın) kalır: 'didn't go' ('didn't went' yanlıştır!)." }
+    ]
+  },
+  "A1-0460": {
+    "ex": "I have a new notebook and two blue pens.",
+    "ext": "Yeni bir defterim ve iki mavi kalemim var.",
+    "exs": [
+      { "k": "q", "en": "Do you have any questions about the lesson?", "tr": "Ders hakkında hiç sorun var mı?" },
+      { "k": "sense", "l": "yemek / içmek", "en": "We usually have breakfast at eight o'clock.", "tr": "Genellikle saat sekizde kahvaltı yaparız." },
+      { "k": "sense", "l": "vakit geçirmek / duş almak", "en": "Have a nice weekend! I am going to have a shower.", "tr": "İyi hafta sonları! Ben bir duş alacağım." },
+      { "k": "sense", "l": "zorunluluk (have to)", "en": "I have to wake up early tomorrow.", "tr": "Yarın erken uyanmak zorundayım." },
+      { "k": "ex", "l": "olumsuz", "en": "I don't have a car, so I take the bus.", "tr": "Arabam yok, bu yüzden otobüse biniyorum." },
+      { "k": "warn", "en": "Do you have time now?", "tr": "Şimdi vaktin var mı?", "n": "Sahip olma anlamında soru/olumsuz 'Do you have...? / I don't have' veya İngiliz İngilizcesinde 'Have you got...?' şeklinde kurulur." }
+    ]
+  },
+  "A1-0458": {
+    "ex": "My friend has a small black dog.",
+    "ext": "Arkadaşımın küçük siyah bir köpeği var.",
+    "exs": [
+      { "k": "q", "en": "Does this hotel have free Wi-Fi, or has it got a pool?", "tr": "Bu otelde ücretsiz Wi-Fi var mı, ya da havuzu var mı?" },
+      { "k": "sense", "l": "yemek / içmek", "en": "She always has tea with lemon after lunch.", "tr": "Öğle yemeğinden sonra hep limonlu çay içer." },
+      { "k": "sense", "l": "zorunluluk (has to)", "en": "He has to finish his work before six.", "tr": "İşini altıdan önce bitirmek zorunda." },
+      { "k": "warn", "en": "She has a sister, and she doesn't have a brother.", "tr": "Bir kız kardeşi var ve erkek kardeşi yok.", "n": "'has' sadece olumlu cümlede he/she/it ile gelir; olumsuz ve soruda 'doesn't have / Does she have?' olur ('doesn't has' denmez!)." }
+    ]
+  },
+  "A1-0446": {
+    "ex": "We had a great time at the beach yesterday.",
+    "ext": "Dün plajda harika vakit geçirdik.",
+    "exs": [
+      { "k": "q", "en": "Why did you say you had no time yesterday?", "tr": "Dün neden vaktin olmadığını söyledin?" },
+      { "k": "sense", "l": "yemek / içmek (geçmiş)", "en": "I had soup and salad for lunch.", "tr": "Öğle yemeğinde çorba ve salata yedim." },
+      { "k": "sense", "l": "zorunluluk (had to)", "en": "I had to leave early because of the rain.", "tr": "Yağmur yüzünden erken çıkmak zorunda kaldım." },
+      { "k": "warn", "en": "When I was a child, I had a red bike.", "tr": "Çocukken kırmızı bir bisikletim vardı.", "n": "'had' geçmiş zamandır; soru ve olumsuzda 'Did you have...? / I didn't have...' olarak 'have'e döner." }
+    ]
+  },
+  "A1-0166": {
+    "ex": "I can swim well and ride a bike.",
+    "ext": "İyi yüzebilirim ve bisiklet sürebilirim.",
+    "exs": [
+      { "k": "q", "en": "Can you speak English?", "tr": "İngilizce konuşabiliyor musun?" },
+      { "k": "sense", "l": "izin isteme / verme", "en": "Can I open the window? — Yes, you can.", "tr": "Pencereyi açabilir miyim? — Evet, açabilirsin." },
+      { "k": "sense", "l": "rica", "en": "Can you help me carry this heavy bag?", "tr": "Bu ağır çantayı taşımama yardım edebilir misin?" },
+      { "k": "ex", "l": "olumsuz (can't)", "en": "Sorry, I can't come to the party tonight.", "tr": "Üzgünüm, bu akşam partiye gelemem." },
+      { "k": "warn", "en": "She can drive a car.", "tr": "O araba kullanabiliyor.", "n": "'can' asla '-s' almaz ('she cans' yok) ve arkasından 'to' gelmez ('can drive', 'can to drive' yanlıştır!)." }
+    ]
+  },
+  "A1-0241": {
+    "ex": "Could you speak a little slower, please?",
+    "ext": "Biraz daha yavaş konuşabilir misiniz lütfen?",
+    "exs": [
+      { "k": "q", "en": "Could I have a glass of water, please?", "tr": "Bir bardak su alabilir miyim lütfen?" },
+      { "k": "sense", "l": "geçmişte yetenek (can'in geçmişi)", "en": "When I was six, I could already read.", "tr": "Altı yaşındayken zaten okuyabiliyordum." },
+      { "k": "sense", "l": "olasılık / öneri", "en": "We could meet at the cafe after work.", "tr": "İşten sonra kafede buluşabiliriz." },
+      { "k": "ex", "l": "olumsuz (couldn't)", "en": "I couldn't sleep well because of the noise.", "tr": "Gürültü yüzünden iyi uyuyamadım." },
+      { "k": "warn", "en": "Could you repeat that, please?", "tr": "Bunu tekrar edebilir misiniz lütfen?", "n": "'Could you...?' ifadesi 'Can you...?' ifadesinden daha kibardır; 'l' harfi okunmaz (/kʊd/)." }
+    ]
+  },
+  "A1-1134": {
+    "ex": "I will call you when I get home.",
+    "ext": "Eve varınca seni arayacağım.",
+    "exs": [
+      { "k": "q", "en": "Will you help me with these bags?", "tr": "Bu çantalarla bana yardım eder misin?" },
+      { "k": "sense", "l": "anlık karar / teklif", "en": "It's cold in here — I will close the window.", "tr": "Burası soğuk — pencereyi kapatayım." },
+      { "k": "sense", "l": "tahmin (hava / gelecek)", "en": "I think it will rain tomorrow afternoon.", "tr": "Sanırım yarın öğleden sonra yağmur yağacak." },
+      { "k": "ex", "l": "söz verme", "en": "I promise I will never forget your help.", "tr": "Yardımını asla unutmayacağıma söz veriyorum." },
+      { "k": "warn", "en": "Don't worry, I won't be late!", "tr": "Merak etme, geç kalmayacağım!", "n": "'will not' kısaltması 'won't'tur. Tüm öznelerle aynıdır ve arkasından yalın fiil (V1) gelir." }
+    ]
+  },
+  "A1-1149": {
+    "ex": "I would like a cup of hot tea, please.",
+    "ext": "Bir fincan sıcak çay istiyorum lütfen.",
+    "exs": [
+      { "k": "q", "en": "Would you like some sugar in your coffee?", "tr": "Kahvenize biraz şeker ister misiniz?" },
+      { "k": "q", "en": "Would you like to go for a walk?", "tr": "Yürüyüşe çıkmak ister misin?" },
+      { "k": "sense", "l": "kibar rica", "en": "Would you please open the door for me?", "tr": "Benim için kapıyı açar mısınız lütfen?" },
+      { "k": "sense", "l": "hayal / istek", "en": "I would love to visit Japan one day.", "tr": "Bir gün Japonya'yı ziyaret etmeyi çok isterim." },
+      { "k": "warn", "en": "I would like to order now.", "tr": "Şimdi sipariş vermek istiyorum.", "n": "'would like + to V1' (I would like to go) kalıbı 'I want' yerine kullanılan en kibar ve doğal yapıdır. 'l' harfi okunmaz (/wʊd/)." }
+    ]
+  },
+  "A1-0879": {
+    "ex": "You should drink more water every day.",
+    "ext": "Her gün daha çok su içmelisin.",
+    "exs": [
+      { "k": "q", "en": "What should I wear to the interview?", "tr": "Görüşmeye ne giymeliyim?" },
+      { "k": "ex", "l": "olumsuz (shouldn't)", "en": "You shouldn't eat too much late at night.", "tr": "Gece geç saatte çok fazla yememelisin." },
+      { "k": "sense", "l": "görüş / öneri", "en": "You look tired — I think you should rest.", "tr": "Yorgun görünüyorsun — bence dinlenmelisin." },
+      { "k": "warn", "en": "He should see a doctor soon.", "tr": "Yakında bir doktora görünmeli.", "n": "'should' tavsiye bildirir ('must' kadar katı değildir). Arkasından daima 'to' olmadan yalın fiil gelir ('should see')." }
+    ]
+  },
+  "A1-0663": {
+    "ex": "You must show your passport at the airport.",
+    "ext": "Havaalanında pasaportunuzu göstermek zorundasınız.",
+    "exs": [
+      { "k": "q", "en": "Must we finish this form today?", "tr": "Bu formu bugün bitirmek zorunda mıyız?" },
+      { "k": "sense", "l": "yasak (mustn't)", "en": "You mustn't use your phone during the exam.", "tr": "Sınav sırasında telefonunu kullanmamalısın (yasak)." },
+      { "k": "sense", "l": "güçlü öneri", "en": "You must try this soup — it is delicious!", "tr": "Bu çorbayı mutlaka denemelisin — harika!" },
+      { "k": "warn", "en": "Students must be quiet in the library.", "tr": "Öğrenciler kütüphanede sessiz olmak zorundadır.", "n": "'mustn't' = yasak (yapma!). 'Gerek yok' demek için 'mustn't' değil 'don't have to' kullanılır." }
+    ]
+  },
+  "A1-0918": {
+    "ex": "There are some apples in the kitchen.",
+    "ext": "Mutfakta birkaç elma var.",
+    "exs": [
+      { "k": "q", "en": "Would you like some tea or water?", "tr": "Biraz çay veya su ister misiniz?" },
+      { "k": "sense", "l": "sayılamayan isimle (biraz)", "en": "I need some money and some time.", "tr": "Biraz paraya ve biraz zamana ihtiyacım var." },
+      { "k": "sense", "l": "rica sorusunda", "en": "Can I have some bread, please?", "tr": "Biraz ekmek alabilir miyim lütfen?" },
+      { "k": "warn", "en": "I bought some milk, but I didn't buy any juice.", "tr": "Biraz süt aldım ama hiç meyve suyu almadım.", "n": "'some' olumlu cümlelerde ve nazik teklif/rica sorularında kullanılır; normal soru ve olumsuzda 'any' gelir." }
+    ]
+  },
+  "A1-0040": {
+    "ex": "I don't have any brothers or sisters.",
+    "ext": "Hiç erkek veya kız kardeşim yok.",
+    "exs": [
+      { "k": "q", "en": "Do you have any questions?", "tr": "Hiç sorun var mı?" },
+      { "k": "q", "en": "Are there any good cafes near here?", "tr": "Buralarda hiç iyi kafe var mı?" },
+      { "k": "ex", "l": "sayılamayan + olumsuz", "en": "There isn't any milk left in the fridge.", "tr": "Buzdolabında hiç süt kalmadı." },
+      { "k": "sense", "l": "herhangi bir (olumlu cümlede)", "en": "You can call me at any time.", "tr": "Beni herhangi bir saatte arayabilirsin." },
+      { "k": "warn", "en": "We don't need any sugar today.", "tr": "Bugün hiç şekere ihtiyacımız yok.", "n": "Olumsuz cümlede 'don't / isn't' + 'any' kullanılır ('I don't have no money' yanlıştır, çift olumsuzluk yapılmaz!)." }
+    ]
+  },
+  "A1-0608": {
+    "ex": "There are many parks in this city.",
+    "ext": "Bu şehirde çok sayıda park var.",
+    "exs": [
+      { "k": "q", "en": "How many languages can you speak?", "tr": "Kaç dil konuşabiliyorsun?" },
+      { "k": "ex", "l": "olumsuz", "en": "I don't have many friends in this town yet.", "tr": "Bu kasabada henüz çok arkadaşım yok." },
+      { "k": "ex", "l": "too many (gereğinden fazla)", "en": "There are too many cars on the road today.", "tr": "Bugün yolda gereğinden fazla araba var." },
+      { "k": "warn", "en": "How many books do you have? / How much water do you drink?", "tr": "Kaç kitabın var? / Ne kadar su içersin?", "n": "'many' sadece sayılabilen ÇOĞUL isimlerle kullanılır ('many books', 'many people'); sayılamayanlarla 'much' gelir." }
+    ]
+  },
+  "A1-0658": {
+    "ex": "Hurry up! We don't have much time.",
+    "ext": "Acele et! Çok zamanımız yok.",
+    "exs": [
+      { "k": "q", "en": "How much is this blue shirt?", "tr": "Bu mavi gömlek ne kadar?" },
+      { "k": "q", "en": "How much sugar do you take in your tea?", "tr": "Çayına ne kadar şeker atarsın?" },
+      { "k": "ex", "l": "too much (gereğinden fazla)", "en": "Don't drink too much coffee at night.", "tr": "Gece çok fazla kahve içme." },
+      { "k": "warn", "en": "There isn't much milk, so let's buy a lot of milk.", "tr": "Çok süt yok, o yüzden bolca süt alalım.", "n": "'much' sayılamayan isimlerle, özellikle soru ve olumsuz cümlelerde kullanılır; olumlu cümlede genellikle 'a lot of' tercih edilir." }
+    ]
+  },
+  "A1-1009": {
+    "ex": "Put the bag over there by the door.",
+    "ext": "Çantayı şuraya, kapının yanına koy.",
+    "exs": [
+      { "k": "q", "en": "Is there a bank near this station?", "tr": "Bu istasyonun yakınında bir banka var mı?" },
+      { "k": "sense", "l": "var (there is — tekil)", "en": "There is a nice cafe on this street.", "tr": "Bu sokakta güzel bir kafe var." },
+      { "k": "sense", "l": "var (there are — çoğul)", "en": "There are three chairs in the kitchen.", "tr": "Mutfakta üç sandalye var." },
+      { "k": "ex", "l": "oraya", "en": "We went to Izmir last summer and stayed there for a week.", "tr": "Geçen yaz İzmir'e gittik ve orada bir hafta kaldık." },
+      { "k": "warn", "en": "There is a book on the desk, and their books are in the bag.", "tr": "Masada bir kitap var, onların kitapları ise çantada.", "n": "'there' (orada / there is = var), 'their' (onların) ve 'they're' (onlar ...-dir) aynı okunur ama farklı yazılır." }
+    ]
+  },
+  "A1-0509": {
+    "ex": "Take an umbrella if it rains.",
+    "ext": "Eğer yağmur yağarsa yanına şemsiye al.",
+    "exs": [
+      { "k": "q", "en": "What will you do if the bus is late?", "tr": "Otobüs geç kalırsa ne yapacaksın?" },
+      { "k": "ex", "l": "genel kural (Type 0)", "en": "If you heat ice, it turns into water.", "tr": "Buzu ısıtırsan suya dönüşür." },
+      { "k": "ex", "l": "gelecek koşulu (Type 1)", "en": "If I finish early, I will call you.", "tr": "Erken bitirirsem seni arayacağım." },
+      { "k": "warn", "en": "If you study every day, your English will improve.", "tr": "Her gün çalışırsan İngilizcen gelişir.", "n": "'if' yan cümlesinde gelecekten bahsedilse bile 'will' kullanılmaz; geniş zaman gelir ('If it rains', 'If it will rain' değil!)." }
+    ]
+  },
+  "A1-0499": {
+    "ex": "How are you today?",
+    "ext": "Bugün nasılsın?",
+    "exs": [
+      { "k": "q", "en": "How do you go to work every morning?", "tr": "Her sabah işe nasıl gidiyorsun?" },
+      { "k": "sense", "l": "yaş (How old)", "en": "How old is your little sister?", "tr": "Küçük kız kardeşin kaç yaşında?" },
+      { "k": "sense", "l": "fiyat / miktar (How much / How many)", "en": "How much is a train ticket to Ankara?", "tr": "Ankara'ya bir tren bileti ne kadar?" },
+      { "k": "sense", "l": "süre / sıklık (How long / How often)", "en": "How often do you practice speaking English?", "tr": "Ne sıklıkla İngilizce konuşma pratiği yapıyorsun?" },
+      { "k": "ex", "l": "şaşırma (ne kadar)", "en": "Look at the sea — how blue and calm it is!", "tr": "Denize bak — ne kadar mavi ve sakin!" }
+    ]
+  },
+  "A1-0540": {
+    "ex": "Wait a second — I just finished my work.",
+    "ext": "Bir saniye bekle — işimi az önce bitirdim.",
+    "exs": [
+      { "k": "q", "en": "Did you just arrive at the station?", "tr": "İstasyona az önce mi vardın?" },
+      { "k": "sense", "l": "sadece / yalnızca", "en": "I don't want dinner, just a glass of water.", "tr": "Akşam yemeği istemiyorum, sadece bir bardak su." },
+      { "k": "sense", "l": "tam / tıpkı", "en": "That jacket is just the right size for you.", "tr": "O ceket tam sana göre beden." },
+      { "k": "ex", "l": "kibar rica", "en": "Could you just sign your name here?", "tr": "Lütfen şuraya sadece adınızı imzalar mısınız?" }
+    ]
+  },
+  "A1-1042": {
+    "ex": "This tea is too hot to drink right now.",
+    "ext": "Bu çay şu an içmek için fazla sıcak.",
+    "exs": [
+      { "k": "q", "en": "Is this bag too heavy for you?", "tr": "Bu çanta senin için fazla mı ağır?" },
+      { "k": "sense", "l": "de / da (cümle sonunda)", "en": "I love music, and my brother loves it too.", "tr": "Müziği çok severim, erkek kardeşim de sever." },
+      { "k": "sense", "l": "kısa yanıt (Me too)", "en": "I'm really hungry! — Me too!", "tr": "Gerçekten çok açım! — Ben de!" },
+      { "k": "ex", "l": "fazla (too much / too many)", "en": "Don't put too much salt in the soup.", "tr": "Çorbaya gereğinden fazla tuz koyma." },
+      { "k": "warn", "en": "The soup is very warm, but the tea is too hot.", "tr": "Çorba çok sıcak (güzel), ama çay fazla sıcak (sorun).", "n": "'very' = çok (olumlu/nötr); 'too' = gereğinden fazla (olumsuz/sorun). 'too' de/da anlamında olumlu cümlede kullanılır, olumsuzda 'either' gelir." }
+    ]
+  },
+  "A1-0944": {
+    "ex": "She is still waiting for the bus.",
+    "ext": "Hâlâ otobüsü bekliyor.",
+    "exs": [
+      { "k": "q", "en": "Are you still at the office?", "tr": "Hâlâ ofiste misin?" },
+      { "k": "ex", "l": "ana fiille kullanım", "en": "My grandmother still lives in that village.", "tr": "Anneannem hâlâ o köyde yaşıyor." },
+      { "k": "sense", "l": "hareketsiz / sakin (sıfat)", "en": "Please sit still while I take your photo.", "tr": "Fotoğrafını çekerken lütfen kıpırdamadan otur." },
+      { "k": "sense", "l": "gazsız su (still water)", "en": "Would you like still or sparkling water?", "tr": "Gazsız mı yoksa maden suyu mu istersiniz?" },
+      { "k": "warn", "en": "He is still tired, and he still wants to sleep.", "tr": "Hâlâ yorgun ve hâlâ uyumak istiyor.", "n": "'still' 'be' fiilinden SONRA ('is still'), diğer ana fiillerden ÖNCE ('still wants') gelir." }
+    ]
+  },
+  "A1-1159": {
+    "ex": "I haven't finished my homework yet.",
+    "ext": "Ödevimi henüz bitirmedim.",
+    "exs": [
+      { "k": "q", "en": "Has the train arrived yet?", "tr": "Tren henüz geldi mi?" },
+      { "k": "q", "en": "Is dinner ready yet?", "tr": "Akşam yemeği hazır mı?" },
+      { "k": "ex", "l": "kısa yanıt", "en": "Are you ready to go? — Not yet, give me two minutes.", "tr": "Çıkmaya hazır mısın? — Henüz değil, iki dakika ver." },
+      { "k": "warn", "en": "She hasn't called me yet.", "tr": "Beni henüz aramadı.", "n": "'yet' (henüz) sadece olumsuz ve soru cümlelerinde ve genellikle cümlenin EN SONUNDA kullanılır." }
+    ]
+  }
+}
