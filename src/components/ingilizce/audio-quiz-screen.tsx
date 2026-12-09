@@ -152,6 +152,7 @@ export function AudioQuizScreen({
       const started = speakText(currentItem.w, {
         accent: settings.accent,
         rate: getRateForSpeakMode(mode),
+        partOfSpeech: currentItem.p,
         onLoading: () => {
           if (mountedRef.current) setAudioState("loading");
         },
@@ -192,7 +193,7 @@ export function AudioQuizScreen({
     }, 140);
 
     if (nextItem) {
-      prefetchSpeech(nextItem.w, settings.accent);
+      prefetchSpeech(nextItem.w, settings.accent, nextItem.p);
     }
 
     return () => clearTimeout(timer);
@@ -212,6 +213,7 @@ export function AudioQuizScreen({
       speakText(item.w, {
         accent: settings.accent,
         rate: 1,
+        partOfSpeech: item.p,
         onEnd: () => {
           if (mountedRef.current) {
             setSpeakingOptionId((prev) => (prev === item.id ? null : prev));
@@ -461,13 +463,23 @@ export function AudioQuizScreen({
 
         <div className="app-scroll min-h-0 flex-1 overflow-y-auto px-4 pb-[max(2rem,env(safe-area-inset-bottom))]">
           <div className="mx-auto w-full max-w-[560px] space-y-5 pt-2">
-            <div className="glass-card rounded-[28px] p-6 text-center">
+            <motion.div
+              initial={{ opacity: 0, y: 14, scale: 0.96 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              transition={{ type: "spring", stiffness: 320, damping: 28 }}
+              className="glass-card rounded-[28px] p-6 text-center"
+            >
               <p className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
                 Duy ve Seç Tamamlandı
               </p>
-              <div className="mt-3 font-mono text-4xl font-semibold tracking-tight text-foreground tabular-nums">
+              <motion.div
+                initial={{ opacity: 0, scale: 0.86 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ type: "spring", stiffness: 360, damping: 26, delay: 0.06 }}
+                className="mt-3 font-mono text-4xl font-semibold tracking-tight text-foreground tabular-nums"
+              >
                 %{accuracy}
-              </div>
+              </motion.div>
               <div className="mt-2 flex items-center justify-center gap-3 font-mono text-xs text-muted-foreground tabular-nums">
                 <span>
                   {numberFmt.format(correctCount)} / {numberFmt.format(answeredCount)} doğru
@@ -475,7 +487,7 @@ export function AudioQuizScreen({
                 <span aria-hidden="true">·</span>
                 <span>En iyi seri {bestRoundStreak}</span>
               </div>
-            </div>
+            </motion.div>
 
             {missedItems.length > 0 ? (
               <section className="space-y-2.5">
@@ -604,12 +616,16 @@ export function AudioQuizScreen({
           {streak >= 2 ? (
             <>
               <span aria-hidden="true">·</span>
-              <span
+              <motion.span
+                key={`streak-${streak}`}
+                initial={{ opacity: 0, scale: 0.78, y: 3 }}
+                animate={{ opacity: 1, scale: 1, y: 0 }}
+                transition={SPRING_BUTTON}
                 data-testid="audio-quiz-streak"
-                className="shrink-0 text-amber-700 dark:text-amber-300"
+                className="shrink-0 font-medium text-amber-700 dark:text-amber-300"
               >
                 Seri {streak}
-              </span>
+              </motion.span>
             </>
           ) : null}
         </div>
@@ -789,103 +805,146 @@ export function AudioQuizScreen({
             </AnimatePresence>
           </div>
 
-          {/* 4 Benzer Seçenek (2x2 masaüstü/tablet, tek sütun mobil) */}
-          {currentQuestion ? (
-            <div
-              data-testid="audio-quiz-options"
-              className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 sm:gap-3"
-            >
-              {currentQuestion.options.map((opt, idx) => {
-                const isSelected = selectedIdx === idx;
-                const showCorrect = isAnswered && opt.isCorrect;
-                const showWrong = isAnswered && isSelected && !opt.isCorrect;
-                const dimmed = isAnswered && !showCorrect && !showWrong;
+          {/* 4 Benzer Seçenek (sorular arası yatay akıcı geçiş + doğru/yanlış dokunsal tepki) */}
+          <AnimatePresence mode="wait" initial={false}>
+            {currentQuestion ? (
+              <motion.div
+                key={`quiz-q-${seed}-${index}-${currentQuestion.target.id}`}
+                initial={{ opacity: 0, x: 24 }}
+                animate={{ opacity: 1, x: 0 }}
+                exit={{ opacity: 0, x: -24 }}
+                transition={{ duration: 0.2, ease: EASE_OUT_EXPO }}
+                data-testid="audio-quiz-options"
+                className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 sm:gap-3"
+              >
+                {currentQuestion.options.map((opt, idx) => {
+                  const isSelected = selectedIdx === idx;
+                  const showCorrect = isAnswered && opt.isCorrect;
+                  const showWrong = isAnswered && isSelected && !opt.isCorrect;
+                  const dimmed = isAnswered && !showCorrect && !showWrong;
 
-                return (
-                  <motion.div
-                    key={`${currentQuestion.target.id}-${opt.item.id}`}
-                    initial={{ opacity: 0, y: 6 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{
-                      duration: 0.2,
-                      delay: idx * 0.03,
-                      ease: EASE_OUT_EXPO,
-                    }}
-                    className={cn(
-                      "relative flex min-h-[66px] items-center justify-between gap-2 rounded-[22px] border transition-colors",
-                      !isAnswered &&
-                        "glass-card border-border/75 hover:border-amber-500/55",
-                      showCorrect &&
-                        "border-emerald-500/70 bg-emerald-500/14 text-foreground",
-                      showWrong &&
-                        "border-rose-500/70 bg-rose-500/14 text-foreground",
-                      dimmed && "border-border/50 bg-background/35 opacity-60"
-                    )}
-                  >
-                    <button
-                      type="button"
-                      data-testid={`audio-quiz-option-${idx}`}
-                      data-correct={opt.isCorrect ? "true" : "false"}
-                      disabled={isAnswered}
-                      onClick={() => handleSelectOption(idx)}
-                      className="flex min-h-[66px] min-w-0 flex-1 items-center gap-3 px-4 py-3 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring disabled:cursor-default touch-manipulation"
+                  return (
+                    <motion.div
+                      key={`${currentQuestion.target.id}-${opt.item.id}`}
+                      initial={{ opacity: 0, y: 8 }}
+                      animate={
+                        showWrong
+                          ? { opacity: 1, y: 0, x: [0, -7, 7, -4, 3, 0], scale: 1 }
+                          : showCorrect
+                            ? { opacity: 1, y: 0, x: 0, scale: [1, 1.028, 1] }
+                            : { opacity: dimmed ? 0.56 : 1, y: 0, x: 0, scale: 1 }
+                      }
+                      whileTap={!isAnswered ? { scale: 0.975 } : undefined}
+                      transition={
+                        showWrong
+                          ? { duration: 0.3, ease: "easeOut" }
+                          : showCorrect
+                            ? { duration: 0.28, ease: EASE_OUT_EXPO }
+                            : {
+                                duration: 0.2,
+                                delay: isAnswered ? 0 : idx * 0.03,
+                                ease: EASE_OUT_EXPO,
+                              }
+                      }
+                      className={cn(
+                        "relative flex min-h-[66px] items-center justify-between gap-2 rounded-[22px] border transition-colors",
+                        !isAnswered &&
+                          "glass-card border-border/75 hover:border-amber-500/55",
+                        showCorrect &&
+                          "border-emerald-500/70 bg-emerald-500/14 text-foreground",
+                        showWrong &&
+                          "border-rose-500/70 bg-rose-500/14 text-foreground",
+                        dimmed && "border-border/50 bg-background/35"
+                      )}
                     >
-                      <span
-                        className={cn(
-                          "w-5 shrink-0 font-mono text-xs font-medium tabular-nums",
-                          showCorrect
-                            ? "text-emerald-700 dark:text-emerald-300"
-                            : showWrong
-                              ? "text-rose-700 dark:text-rose-300"
-                              : "text-muted-foreground"
-                        )}
-                      >
-                        {showCorrect ? (
-                          <Check className="h-4 w-4" aria-label="Doğru" />
-                        ) : showWrong ? (
-                          <X className="h-4 w-4" aria-label="Yanlış" />
-                        ) : (
-                          idx + 1
-                        )}
-                      </span>
-
-                      <span className="min-w-0 flex-1">
-                        <span className="block truncate text-[17px] font-semibold tracking-tight text-foreground">
-                          {opt.item.w}
-                        </span>
-                        {isAnswered ? (
-                          <span className="mt-0.5 block truncate text-xs text-muted-foreground">
-                            {opt.item.tr}
-                          </span>
-                        ) : null}
-                      </span>
-                    </button>
-
-                    {/* Cevaplandıktan sonra şıklar arası telaffuz farkını dinleyebilme */}
-                    {isAnswered ? (
                       <button
                         type="button"
-                        data-testid={`audio-quiz-option-speak-${idx}`}
-                        onClick={(e) => handleSpeakOption(opt.item, e)}
-                        aria-label={`${opt.item.w} telaffuzunu dinle`}
-                        title={`${opt.item.w} telaffuzunu karşılaştır`}
-                        className="mr-2 inline-flex h-10 w-10 min-h-[40px] min-w-[40px] shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-foreground/10 hover:text-foreground touch-manipulation"
+                        data-testid={`audio-quiz-option-${idx}`}
+                        data-correct={opt.isCorrect ? "true" : "false"}
+                        disabled={isAnswered}
+                        onClick={() => handleSelectOption(idx)}
+                        className="flex min-h-[66px] min-w-0 flex-1 items-center gap-3 px-4 py-3 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring disabled:cursor-default touch-manipulation"
                       >
-                        <Volume2
+                        <span
                           className={cn(
-                            "h-4 w-4",
-                            speakingOptionId === opt.item.id &&
-                              "animate-pulse text-amber-500"
+                            "w-5 shrink-0 font-mono text-xs font-medium tabular-nums",
+                            showCorrect
+                              ? "text-emerald-700 dark:text-emerald-300"
+                              : showWrong
+                                ? "text-rose-700 dark:text-rose-300"
+                                : "text-muted-foreground"
                           )}
-                          aria-hidden="true"
-                        />
+                        >
+                          {showCorrect ? (
+                            <motion.span
+                              initial={{ scale: 0.5, opacity: 0 }}
+                              animate={{ scale: 1, opacity: 1 }}
+                              transition={SPRING_BUTTON}
+                              className="inline-flex"
+                            >
+                              <Check className="h-4 w-4" aria-label="Doğru" />
+                            </motion.span>
+                          ) : showWrong ? (
+                            <motion.span
+                              initial={{ scale: 0.5, opacity: 0 }}
+                              animate={{ scale: 1, opacity: 1 }}
+                              transition={SPRING_BUTTON}
+                              className="inline-flex"
+                            >
+                              <X className="h-4 w-4" aria-label="Yanlış" />
+                            </motion.span>
+                          ) : (
+                            idx + 1
+                          )}
+                        </span>
+
+                        <span className="min-w-0 flex-1">
+                          <span className="block truncate text-[17px] font-semibold tracking-tight text-foreground">
+                            {opt.item.w}
+                          </span>
+                          {isAnswered ? (
+                            <motion.span
+                              initial={{ opacity: 0, y: 3 }}
+                              animate={{ opacity: 1, y: 0 }}
+                              transition={{ duration: 0.16, ease: EASE_OUT_EXPO }}
+                              className="mt-0.5 block truncate text-xs text-muted-foreground"
+                            >
+                              {opt.item.tr}
+                            </motion.span>
+                          ) : null}
+                        </span>
                       </button>
-                    ) : null}
-                  </motion.div>
-                );
-              })}
-            </div>
-          ) : null}
+
+                      {/* Cevaplandıktan sonra şıklar arası telaffuz farkını dinleyebilme */}
+                      {isAnswered ? (
+                        <motion.button
+                          type="button"
+                          initial={{ opacity: 0, scale: 0.8 }}
+                          animate={{ opacity: 1, scale: 1 }}
+                          whileTap={{ scale: 0.9 }}
+                          transition={SPRING_BUTTON}
+                          data-testid={`audio-quiz-option-speak-${idx}`}
+                          onClick={(e) => handleSpeakOption(opt.item, e)}
+                          aria-label={`${opt.item.w} telaffuzunu dinle`}
+                          title={`${opt.item.w} telaffuzunu karşılaştır`}
+                          className="mr-2 inline-flex h-10 w-10 min-h-[40px] min-w-[40px] shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-foreground/10 hover:text-foreground touch-manipulation"
+                        >
+                          <Volume2
+                            className={cn(
+                              "h-4 w-4",
+                              speakingOptionId === opt.item.id &&
+                                "animate-pulse text-amber-500"
+                            )}
+                            aria-hidden="true"
+                          />
+                        </motion.button>
+                      ) : null}
+                    </motion.div>
+                  );
+                })}
+              </motion.div>
+            ) : null}
+          </AnimatePresence>
 
           {/* Cevap sonrası altta rahat başparmak alanında Sonraki düğmesi */}
           <div className="min-h-[54px] pt-1">

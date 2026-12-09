@@ -481,18 +481,25 @@ async function inferChunkPcm(
   session: NativePiperSession,
   chunkText: string,
   lang: TtsSpeechLang,
-  requestedRate: number
+  requestedRate: number,
+  partOfSpeech?: string
 ): Promise<{ pcm: Float32Array; lengthScale: number }> {
-  const utteranceKind = classifyUtterance(chunkText);
-  const phonemizerInput = prepareTextForPhonemizer(chunkText, utteranceKind);
+  const initialKind = classifyUtterance(chunkText);
+  const phonemizerInput = prepareTextForPhonemizer(
+    chunkText,
+    initialKind,
+    lang
+  );
+  const utteranceKind = classifyUtterance(phonemizerInput);
   const rawResult = await phonemizeChunk(session, phonemizerInput);
 
   const rawPhonemes = Array.isArray(rawResult.phonemes) ? rawResult.phonemes : [];
   const refinedPhonemes = refinePhonemesForTeaching(
-    chunkText,
+    phonemizerInput,
     lang,
     rawPhonemes,
-    utteranceKind
+    utteranceKind,
+    partOfSpeech
   );
 
   let phonemeIds: number[] = [];
@@ -720,7 +727,8 @@ export async function synthesizeWithLocalNeural(
   lang: TtsSpeechLang,
   onProgress?: (progress: LocalNeuralDownloadProgress) => void,
   allowAutoDownload = true,
-  requestedRate = 1
+  requestedRate = 1,
+  partOfSpeech?: string
 ): Promise<LocalNeuralSynthesisResult> {
   const clean = sanitizeTextForLocalNeural(text);
   if (!clean) {
@@ -758,7 +766,8 @@ export async function synthesizeWithLocalNeural(
         session,
         chunk,
         lang,
-        requestedRate
+        requestedRate,
+        partOfSpeech
       );
       pcms.push(pcm);
       lastLengthScale = lengthScale;

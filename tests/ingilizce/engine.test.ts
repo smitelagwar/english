@@ -33,6 +33,12 @@ import {
   getSpeechSafetyTimeoutMs,
 } from "../../src/lib/ingilizce/listening";
 import {
+  computeCardExitTrajectory,
+  computeCardUndoEntry,
+  computeScreenTransitionVariants,
+  computeStackSlotPose,
+} from "../../src/lib/ingilizce/motion-presets";
+import {
   buildClozeDrills,
   getPhraseDna,
   getShortSectionLabel,
@@ -56,6 +62,7 @@ import {
   masterPcmToWav,
   planVitsScales,
   prepareBrowserSpeech,
+  prepareLexiconTextForSpeech,
   prepareTextForPhonemizer,
   refinePhonemesForTeaching,
 } from "../../src/lib/ingilizce/speech-pronunciation";
@@ -3066,9 +3073,10 @@ test("speech-pronunciation: 'ow' ve kısa kelimeler öğretmen tonlaması, doğa
     "sentence"
   );
 
-  // 2) Fonemleştirici metin hazırlığı (düşen öğretmen entonasyonu için nokta)
-  assert.equal(prepareTextForPhonemizer("ow", "ultra-short-word"), "ow.");
-  assert.equal(prepareTextForPhonemizer("abound", "word"), "abound.");
+  // 2) Fonemleştirici metin hazırlığı (kısaltma tuzağı olmaması için yapay nokta EKLENMEZ)
+  assert.equal(prepareTextForPhonemizer("ow", "ultra-short-word"), "ow");
+  assert.equal(prepareTextForPhonemizer("abound", "word"), "abound");
+  assert.equal(prepareTextForPhonemizer("apt", "ultra-short-word"), "apt");
   assert.equal(prepareTextForPhonemizer("Hello!", "sentence"), "Hello!");
 
   // 3) 'ow' eSpeak /oʊ/ hatası düzeltilir -> baskılı /ˈaːʊ./
@@ -3308,6 +3316,286 @@ test("audio-quiz: benzer sesli çeldiriciler, eşsesli elemesi, çok kelimeli ka
   assert.equal(weakQueue.length, 1);
   assert.equal(weakQueue[0]?.id, tableItem.id);
 });
+
+test("speech-pronunciation (9.452 tam sözlük denetimi): apt/kısaltma tuzağı, slash/dilbilgisi temizliği, POS homograph ve Türkçe okuma", () => {
+  const lexiconPath = path.resolve(
+    process.cwd(),
+    "public",
+    "data",
+    "ingilizce-lexicon.v1.json"
+  );
+  const fullBundle = JSON.parse(
+    fs.readFileSync(lexiconPath, "utf8")
+  ) as LexiconBundle;
+  assert.equal(fullBundle.items.length, 9452);
+
+  // 1) "apt" ve tüm kısaltma riskli kısa kelimelerde sonuna ASLA yapay nokta eklenmemeli
+  for (const risky of [
+    "apt",
+    "fig",
+    "art",
+    "no",
+    "sun",
+    "sat",
+    "wed",
+    "min",
+    "sec",
+    "in",
+    "pop",
+    "pro",
+    "pub",
+    "vet",
+    "vol",
+    "cap",
+    "col",
+  ]) {
+    const kind = classifyUtterance(risky);
+    assert.equal(
+      prepareTextForPhonemizer(risky, kind, "en-US"),
+      risky,
+      `Piper girişi '${risky}' sonuna nokta almamalı`
+    );
+    assert.equal(
+      prepareBrowserSpeech(risky, "en-US", 1).text,
+      risky,
+      `Cihaz Sesi girişi '${risky}' sonuna nokta almamalı`
+    );
+  }
+
+  // "apt" fonem override'ı kesinlikle /ˈæpt./ (US) ve /ˈapt./ (GB) olmalı ("apartment" değil)
+  assert.deepEqual(
+    refinePhonemesForTeaching("apt", "en-US", ["ˈ", "æ", "p", "t"], "ultra-short-word", "sıfat"),
+    ["ˈ", "æ", "p", "t", "."]
+  );
+  assert.deepEqual(
+    refinePhonemesForTeaching("apt", "en-GB", ["ˈ", "a", "p", "t"], "ultra-short-word", "sıfat"),
+    ["ˈ", "a", "p", "t", "."]
+  );
+
+  // 2) Özel slash / unvan / aksan seçimi ve dilbilgisi kalıpları
+  assert.equal(prepareLexiconTextForSpeech("a.m./A.M./am/AM", "en-US"), "A.M.");
+  assert.equal(prepareLexiconTextForSpeech("p.m./P.M./pm/PM", "en-US"), "P.M.");
+  assert.equal(classifyUtterance("A.M."), "ultra-short-word");
+  assert.equal(prepareLexiconTextForSpeech("Mr./Mr", "en-US"), "Mister");
+  assert.equal(prepareLexiconTextForSpeech("Mrs./Mrs", "en-US"), "Missus");
+  assert.equal(prepareLexiconTextForSpeech("Ms./Ms", "en-US"), "Miz");
+  assert.equal(prepareLexiconTextForSpeech("doctor/Dr./Dr", "en-US"), "doctor");
+  assert.equal(prepareLexiconTextForSpeech("OK/okay", "en-US"), "okay");
+  assert.equal(prepareLexiconTextForSpeech("color/colour", "en-US"), "color");
+  assert.equal(prepareLexiconTextForSpeech("color/colour", "en-GB"), "colour");
+  assert.equal(prepareLexiconTextForSpeech("aluminum/aluminium", "en-US"), "aluminum");
+  assert.equal(prepareLexiconTextForSpeech("aluminum/aluminium", "en-GB"), "aluminium");
+  assert.equal(prepareLexiconTextForSpeech("math/maths", "en-US"), "math");
+  assert.equal(prepareLexiconTextForSpeech("math/maths", "en-GB"), "maths");
+  assert.equal(
+    prepareLexiconTextForSpeech("driver's license/driving licence", "en-GB"),
+    "driving licence"
+  );
+  assert.equal(prepareLexiconTextForSpeech("cafe/café", "en-US"), "café");
+  assert.equal(prepareLexiconTextForSpeech("wornout/worn out/worn-out", "en-US"), "worn out");
+  assert.equal(prepareLexiconTextForSpeech("can't help + -ing", "en-US"), "can't help doing");
+  assert.equal(prepareLexiconTextForSpeech("decide to + fiil", "en-US"), "decide to do something");
+  assert.equal(prepareLexiconTextForSpeech("explain (something) to (someone)", "en-US"), "explain something to someone");
+  assert.equal(prepareLexiconTextForSpeech("whether ... or", "en-US"), "whether, or");
+  assert.equal(prepareLexiconTextForSpeech("used to vs be used to", "en-US"), "used to, versus, be used to");
+  assert.equal(prepareLexiconTextForSpeech("want + isim vs want to + fiil", "en-US"), "want something, or want to do something");
+  assert.equal(prepareBrowserSpeech("'m", "en-US", 1).text, "am");
+  assert.equal(prepareBrowserSpeech("'re", "en-US", 1).text, "are");
+  assert.equal(prepareBrowserSpeech("'s", "en-US", 1).text, "is");
+
+  // Örnek cümledeki "Ms." eSpeak için "Miz" olmalı
+  assert.equal(
+    prepareTextForPhonemizer("Ms. Rivera explained the schedule.", "sentence", "en-US"),
+    "Miz Rivera explained the schedule."
+  );
+
+  // 3) Sözcük türüne göre telaffuzu değişen (POS-aware) eşyazımlı kelimeler
+  assert.deepEqual(
+    refinePhonemesForTeaching("live", "en-US", ["l", "ˈ", "a", "ɪ", "v"], "word", "fiil"),
+    ["l", "ˈ", "ɪ", "v", "."]
+  );
+  assert.deepEqual(
+    refinePhonemesForTeaching("use", "en-US", ["j", "ˈ", "u", "ː", "s"], "ultra-short-word", "fiil"),
+    ["j", "ˈ", "u", "ː", "z", "."]
+  );
+  assert.deepEqual(
+    refinePhonemesForTeaching("close", "en-US", ["k", "l", "ˈ", "o", "ʊ", "s"], "word", "fiil"),
+    ["k", "l", "ˈ", "o", "ʊ", "z", "."]
+  );
+  assert.deepEqual(
+    refinePhonemesForTeaching("close", "en-US", ["k", "l", "ˈ", "o", "ʊ", "s"], "word", "sıfat"),
+    ["k", "l", "ˈ", "o", "ʊ", "s", "."]
+  );
+  assert.deepEqual(
+    refinePhonemesForTeaching("record", "en-US", ["ɹ", "ˈ", "ɛ", "k", "ɚ", "d"], "word", "fiil"),
+    ["ɹ", "ɪ", "k", "ˈ", "ɔ", "ː", "ɹ", "d", "."]
+  );
+  assert.deepEqual(
+    refinePhonemesForTeaching("convict", "en-US", ["k", "ˈ", "ɑ", "ː", "n", "v", "ɪ", "k", "t"], "word", "fiil / isim"),
+    ["k", "ə", "n", "v", "ˈ", "ɪ", "k", "t", "."]
+  );
+  assert.deepEqual(
+    refinePhonemesForTeaching("refund", "en-US", ["ɹ", "ᵻ", "f", "ˈ", "ʌ", "n", "d"], "word", "isim"),
+    ["ɹ", "ˈ", "i", "ː", "f", "ʌ", "n", "d", "."]
+  );
+  assert.deepEqual(
+    refinePhonemesForTeaching("duplicate", "en-US", ["d", "ˈ", "u", "ː", "p", "l", "ᵻ", "k", "ˌ", "e", "ɪ", "t"], "word", "isim"),
+    ["d", "ˈ", "u", "ː", "p", "l", "ɪ", "k", "ə", "t", "."]
+  );
+  assert.deepEqual(
+    refinePhonemesForTeaching("digest", "en-US", ["d", "a", "ɪ", "d", "ʒ", "ˈ", "ɛ", "s", "t"], "word", "isim"),
+    ["d", "ˈ", "a", "ɪ", "d", "ʒ", "ɛ", "s", "t", "."]
+  );
+  assert.deepEqual(
+    refinePhonemesForTeaching("than", "en-US", ["ð", "ɐ", "n"], "word", "bağlaç"),
+    ["ð", "ˈ", "æ", "n", "."]
+  );
+  assert.deepEqual(
+    refinePhonemesForTeaching("gonna", "en-US", ["ɡ", "ˌ", "ə", "n", "ə"], "word", "kısaltma"),
+    ["ɡ", "ˈ", "ɑ", "ː", "n", "ə", "."]
+  );
+
+  // 4) 9.452 kelimenin TAMAMINI her iki aksan ve her iki motor için doğrula
+  const turkishMetaWordRe = /\b(?:fiil|isim|cümle|şey|yalın|olumlu)\b/i;
+  for (const item of fullBundle.items) {
+    for (const lang of ["en-US", "en-GB"] as const) {
+      const phonText = prepareTextForPhonemizer(
+        item.w,
+        classifyUtterance(item.w),
+        lang
+      );
+      const browserPlan = prepareBrowserSpeech(item.w, lang, 1);
+
+      for (const [label, out] of [
+        ["Piper", phonText],
+        ["Cihaz", browserPlan.text],
+      ] as const) {
+        assert.ok(out.length > 0, `${item.id} (${item.w}) ${label} boş metin üretti`);
+        assert.ok(!out.includes("/"), `${item.id} (${item.w}) ${label} slash içeriyor: ${out}`);
+        assert.ok(!out.includes("+"), `${item.id} (${item.w}) ${label} '+' içeriyor: ${out}`);
+        assert.ok(!/[()]/.test(out), `${item.id} (${item.w}) ${label} parantez içeriyor: ${out}`);
+        assert.ok(!/\.{3}|…/.test(out), `${item.id} (${item.w}) ${label} üç nokta içeriyor: ${out}`);
+        assert.ok(
+          !turkishMetaWordRe.test(out),
+          `${item.id} (${item.w}) ${label} Türkçe dilbilgisi etiketi içeriyor: ${out}`
+        );
+        // A.M. ve P.M. dışında tek kelimelik başlık asla sonuna yapay nokta almamalı
+        if (!out.includes(" ") && out !== "A.M." && out !== "P.M.") {
+          assert.ok(
+            !out.endsWith("."),
+            `${item.id} (${item.w}) ${label} yapay nokta içeriyor: ${out}`
+          );
+        }
+      }
+    }
+
+    // 5) 9.452 Türkçe anlamın TAMAMI dinleme modu için temiz ve okunabilir olmalı
+    const trSpoken = formatTurkishMeaningForSpeech(item.tr);
+    assert.ok(trSpoken.length > 0, `${item.id} (${item.w}) Türkçe anlam okuma metni boş: ${item.tr}`);
+    assert.ok(!/[()→←…]|\.\.\./.test(trSpoken), `${item.id} Türkçe okuma kirli karakter içeriyor: ${trSpoken}`);
+    assert.ok(!/\b(?:vb|vs)\./i.test(trSpoken), `${item.id} Türkçe kısaltma açılmamış: ${trSpoken}`);
+  }
+});
+
+test("motion physics: kart çıkış yörüngesi, geri alma dönüşü, deste derinliği ve yönlü ekran geçişleri", () => {
+  // 1) Düğme ile geçiş (X / ✓) ışınlanma hissini önleyen ağırlıklı parabolik yörünge üretir
+  const rightBtn = computeCardExitTrajectory({
+    direction: 1,
+    startX: 0,
+    cardWidth: 360,
+    mode: "button",
+  });
+  const leftBtn = computeCardExitTrajectory({
+    direction: -1,
+    startX: 0,
+    cardWidth: 360,
+    mode: "button",
+  });
+  assert.ok(rightBtn.targetX >= 460);
+  assert.equal(leftBtn.targetX, -rightBtn.targetX);
+  assert.equal(leftBtn.targetRotate, -rightBtn.targetRotate);
+  assert.ok(rightBtn.peakY < 0, "Buton atışında hafif yukarı kalkış olmalı");
+  assert.ok(rightBtn.endY > 0, "Buton atışında doğal aşağı düşüş yayı olmalı");
+  assert.ok(
+    rightBtn.duration >= 0.34 && rightBtn.duration <= 0.44,
+    `Okunabilir geçiş süresi bekleniyordu: ${rightBtn.duration}`
+  );
+  assert.deepEqual(rightBtn.opacityKeyframes, [1, 0.95, 0]);
+  assert.ok(rightBtn.opacityTimes[1] >= 0.5, "Kart yolun yarısından önce görünmez olmamalı");
+
+  // 2) Sürükleme bırakıldığında yüksek hız daha seri çıkış verir ama asla anlık sıçrama yapmaz
+  const slowDrag = computeCardExitTrajectory({
+    direction: 1,
+    startX: 110,
+    releaseVelocityX: 120,
+    cardWidth: 360,
+    mode: "drag",
+  });
+  const fastFlick = computeCardExitTrajectory({
+    direction: 1,
+    startX: 180,
+    releaseVelocityX: 1400,
+    cardWidth: 360,
+    mode: "drag",
+  });
+  assert.ok(fastFlick.duration < slowDrag.duration);
+  assert.ok(fastFlick.duration >= 0.22);
+  assert.ok(fastFlick.targetRotate > slowDrag.targetRotate);
+
+  // 3) Dinleme modu yumuşak ve sakin kayma üretir
+  const listenExit = computeCardExitTrajectory({
+    direction: -1,
+    startX: 0,
+    cardWidth: 360,
+    mode: "listening",
+  });
+  assert.ok(listenExit.targetX < 0 && Math.abs(listenExit.targetX) < 200);
+  assert.ok(Math.abs(listenExit.targetRotate) <= 5);
+
+  // 4) Azaltılmış hareket (prefers-reduced-motion) minimal kayma ve sıfır dönme verir
+  const reduced = computeCardExitTrajectory({
+    direction: 1,
+    startX: 0,
+    cardWidth: 360,
+    mode: "button",
+    reducedMotion: true,
+  });
+  assert.equal(reduced.targetRotate, 0);
+  assert.equal(reduced.peakY, 0);
+  assert.equal(reduced.endY, 0);
+  assert.ok(reduced.duration <= 0.16);
+
+  // 5) Undo girişi kartın çıktığı yönden simetrik biçimde geri döner
+  const undoRight = computeCardUndoEntry(1, 380, false);
+  const undoLeft = computeCardUndoEntry(-1, 380, false);
+  assert.ok(undoRight.x > 0 && undoRight.rotate > 0);
+  assert.equal(undoLeft.x, -undoRight.x);
+  assert.equal(undoLeft.rotate, -undoRight.rotate);
+  const undoReduced = computeCardUndoEntry(1, 380, true);
+  assert.equal(undoReduced.rotate, 0);
+  assert.equal(undoReduced.y, 0);
+
+  // 6) Deste derinlik interpolasyonu sürükleme ilerledikçe (0 → 1) üst slota monoton yaklaşır
+  const slot1Idle = computeStackSlotPose(1, 0);
+  const slot1Half = computeStackSlotPose(1, 0.5);
+  const slot1Full = computeStackSlotPose(1, 1);
+  assert.ok(slot1Idle.scale < slot1Half.scale && slot1Half.scale < slot1Full.scale);
+  assert.equal(slot1Full.scale, 1);
+  assert.equal(slot1Full.y, 0);
+  assert.equal(slot1Full.opacity, 1);
+
+  const slot2Full = computeStackSlotPose(2, 1);
+  assert.deepEqual(slot2Full, slot1Idle);
+
+  // 7) Ekran geçişleri ileri (+1) ve geri (-1) navigasyonda ters yatay yön verir
+  const forward = computeScreenTransitionVariants(1);
+  const backward = computeScreenTransitionVariants(-1);
+  assert.ok(forward.initial.x > 0 && forward.exit.x < 0);
+  assert.ok(backward.initial.x < 0 && backward.exit.x > 0);
+  assert.equal(forward.animate.x, 0);
+  assert.equal(backward.animate.x, 0);
+});
+
 
 
 

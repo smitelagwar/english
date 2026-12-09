@@ -545,6 +545,7 @@ export function WordLookupProvider({
                       text={speakTarget}
                       accent={active.accent}
                       rate={active.rate}
+                      partOfSpeech={active.result.pos}
                       size="sm"
                       testId="word-lookup-speak"
                       ariaLabel={`${speakTarget} telaffuzunu dinle`}
@@ -679,6 +680,7 @@ export function WordLookupProvider({
                                       text={comp.surface}
                                       accent={active.accent}
                                       rate={active.rate}
+                                      partOfSpeech={comp.pos}
                                       size="sm"
                                       ariaLabel={`${comp.surface} telaffuzunu dinle`}
                                       title={`${comp.surface} dinle`}

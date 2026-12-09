@@ -322,6 +322,7 @@ export function CardFace({
               text={item.w}
               accent={accent}
               rate={rate}
+              partOfSpeech={item.p}
               onBeforeSpeak={onManualSpeak}
             />
           </div>

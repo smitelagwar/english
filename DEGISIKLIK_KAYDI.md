@@ -26,9 +26,11 @@
   - Tek tıkla indirme (ilerleme çubuklu), aktif ses seçme ve cihazdan silme + indirilen ses sayısı/boyut özeti.
 - **Öğretmen Telaffuzu & Ses Mastering Motoru (`src/lib/ingilizce/speech-pronunciation.ts`, `src/lib/ingilizce/local-neural-tts.ts`):**
   - Piper VITS ONNX doğrudan kontrol edilir (`length_scale`, `noise_w`, `phoneme_id_map`).
-  - Kısa kelimeler için öğretmen telaffuz düzeltmeleri (`ow` → `/ˈaːʊ./`, `the` → `/ðˈiː./`, vurgusuz kısa kelimelere birincil vurgu `ˈ` ve düşen entonasyon `.`).
-  - Yavaş modda tarayıcı zaman-germe bozulması yerine doğrudan VITS `length_scale` ile doğal yavaş sentez.
-  - Stüdyo PCM mastering: RMS ses seviyesi dengeleme, yumuşak sınırlayıcı, tıklama önleyici giriş/çıkış ve başa 95 ms + sona 175 ms sessizlik yastığı (hoparlörde ilk hecenin yutulmasını önler).
+  - Ham metne nokta eklenmez (kısaltma açılım hataları — ör. `apt.` → *"apartment"*, `fig.`, `no.`, `sun.`, `min.`, `sec.` — kökünden engellenir); düşen öğretmen entonasyonu (`.`) yalnızca fonemleştirme sonrasında fonem dizisine eklenir.
+  - 9.452 kelimelik tam sözlük normalizasyonu: 227 eğik çizgili kayıt (`a.m./A.M.`, `Mr./Mr`, `Ms./Ms`, `OK/okay`, US/UK aksan çiftleri vb.) ve 50 dilbilgisi/özel kalıp (`+ -ing`, `+ fiil`, `(...)`, `...`, `vs`) her iki motorda doğal konuşma metnine çevrilir.
+  - Kelime türüne (`partOfSpeech`) duyarlı eşyazımlı telaffuz kuralları (`live`, `use`, `close`, `record`, `permit`, `console`, `construct`, `exploit`, `increase`, `transfer`, `graduate`, `estimate`, `alternate`, `convict`, `duplicate`, `digest`, `refund` vb.) + kısa kelime düzeltmeleri (`apt`, `ow`, `the`, `than`, `gonna`, `'m`, `'re`, `'s`, `Ms.`).
+  - Dinleme modunda Türkçe anlamlar (`src/lib/ingilizce/listening.ts`) parantez içi notlardan, kısaltmalardan (`vb.`, `vs.`, `ör.`, `örn.`, `İng.`) ve sembollerden temizlenerek doğal Türkçe ile okunur.
+  - Yavaş modda tarayıcı zaman-germe bozulması yerine doğrudan VITS `length_scale` ile doğal yavaş sentez; stüdyo PCM mastering (RMS dengeleme, yumuşak sınırlayıcı, 95 ms baş + 175 ms son sessizlik yastığı).
 - **Normal ↔ Yavaş Hoparlör Geçişi (`src/components/ingilizce/speak-button.tsx`, `src/components/ingilizce/study-screen.tsx`):**
   - Karttaki hoparlör simgesi ve `A` / `E` kısayolları her basışta sırayla **normal (1×)** → **yavaş (0.68×)** → **normal (1×)** arasında geçiş yapar; yeni kelimeye geçilince normale döner.
 - **Dinleme Modu (`src/lib/ingilizce/listening.ts`, `src/components/ingilizce/study-screen.tsx`):**
@@ -45,6 +47,11 @@
   - Kulağa ve yazıma yakın 4 benzersiz seçenek üretir (*table → cable/stable/label*, *prince → since/province/price*, *water → crater/matter/later*); eşsesli İngilizce kelimeleri (*sea/see*, *write/right*, *hear/here*, *wear/where* vb.) aynı soruda bir araya getirmez.
   - Seçenek zorluğu (`Benzer sesli` / `Karışık`), tur uzunluğu (`10` / `20` / `Süresiz`), `Hızlı başla (A1–B2)` veya herhangi bir deste (`A1–C2`, `PV`, `GK`, `ED`, `Bilmediklerim`) desteği.
   - Cevap sonrası doğru/yanlış vurgusu, Türkçe anlamlar, örnek cümle, şıklar arası telaffuz karşılaştırma hoparlörleri, tek dokunuşla `Bilmediklerime ekle`, masaüstü klavye kısayolları (`1–4`, `R`/`A`, `Space`/`Enter`) ve tur sonu özeti.
+- **Fiziksel Kart Destesi ve Uygulama Geneli Animasyon Sistemi (`src/lib/ingilizce/motion-presets.ts`, `src/components/ingilizce/swipe-card.tsx`, `src/index.css`):**
+  - Kalıcı 3 katmanlı opak fiziksel kart destesi (`.study-deck-card` / `.study-deck-card-back`, alttan taşan derinlik katmanları, sıfır şeffaf metin sızması).
+  - `✓` / `✕` ve klavye oklarında ağırlıklı parabolik yaylı çıkış (`computeCardExitTrajectory`, 380 ms, zümrüt/gül-kırmızı kenar ışıması, `✓ Biliyorum` / `✕ Bilmiyorum` damgası, kırpılmasız sahne ve art arda 5 eşzamanlı hızlı tıklama desteği).
+  - `Geri Al (Z)` işleminde kartın tam ayrıldığı yönden ters yayla desteye oturması (`computeCardUndoEntry`), dinleme modunda sakin kayma, `Sıralı / Karışık` değişiminde deste oturma ritmi, dikey sayaç (odometre) ve dokunsal alt düğme halesi.
+  - Yönlü ekran geçişleri (`computeScreenTransitionVariants`), `Duy ve Seç` soru kayışı / yanlış şık mikro titreşimi / doğru şık yay vurgusu, `Ayarlar` kayan `layoutId` seçicileri ve `Kelime Listesi` mobil sürükleyerek kapatma paneli (`prefers-reduced-motion` uyumlu, yalnızca GPU `transform`/`opacity`).
 
 ---
 
@@ -58,6 +65,28 @@
 ---
 
 ## Kronolojik İşlem Kaydı
+
+### 2026-12-09 · 09:59 — Fiziksel Kart Destesi ve Uygulama Geneli Animasyon Sistemi
+- **Kullanıcı Talebi:** Çalışma ekranında `✕` veya `✓` düğmelerine basıldığında kartın sanki ışınlanıyormuş gibi atlaması bildirildi; hem bu geçişin hem de uygulamadaki diğer tüm animasyon senaryolarının profesyonel ve akıcı bir hareket sistemine kavuşturulması istendi.
+- **Kök Nedenler Düzeltildi:**
+  - Eski `SwipeCard` 200 ms `EASE_OUT_EXPO` eğrisiyle yolun ~%80'ini ilk birkaç karede atlayarak ışınlanma hissi veriyordu ve `StudyScreen` her kartta `<SwipeCard key="...:queueIndex">` anahtarını değiştirdiği için alttaki kart yeniden mount olup anlık göz kırpıyordu; orta sahnedeki `overflow-hidden` uçan kartın köşelerini kesiyordu.
+  - İlk canlı tarayıcı videosunda yakalanan şeffaf `.glass-card` arka planının alttaki kart yazısını göstermesi sorunu da 100% opak `.study-deck-card` / `.study-deck-card-back` katmanları ve alt-orta (`50% 100%`) ölçekleme ekseniyle kökünden çözüldü.
+- **Eklendi & Yenilendi:**
+  - `src/lib/ingilizce/motion-presets.ts`: Ağırlıklı kart atış eğrisi (`EASE_CARD_THROW`), sakin dinleme kayması (`EASE_GENTLE_GLIDE`), deste yükselme (`SPRING_DECK_PROMOTE`) ve geri alma (`SPRING_CARD_UNDO`) yayları ile birim testli saf fizik hesaplayıcıları (`computeCardExitTrajectory`, `computeCardUndoEntry`, `computeStackSlotPose`, `computeScreenTransitionVariants`) eklendi.
+  - `src/components/ingilizce/swipe-card.tsx`: Kalıcı 3 katmanlı fiziksel kart destesi (`depth 0 / 1 / 2`), bağımsız `ExitingCardLayer` (hızlı seri tıklamalarda 5 eşzamanlı uçan kart), parabolik çıkış yayı, yönlü `✓ Biliyorum` / `✕ Bilmiyorum` damgaları, gerçek zamanlı sürükleme derinlik bağlantısı, `Geri Al` ters yönlü dönüş yayı, `Dinleme` sakin geçişi ve `Karışık` deste oturma ritmi eklendi.
+  - `src/components/ingilizce/study-screen.tsx`: Kırpılmasız `overflow-visible` kart sahnesi, yönlü dikey sayaç (odometre), karıştırma/geri al ikon dönüşü, her ardışık basışta tekrarlanan dokunsal alt düğme hale halkası ve bitiş kartı koreografisi eklendi.
+  - `src/components/ingilizce/english-app.tsx`, `audio-quiz-screen.tsx`, `settings-sheet.tsx`, `word-list.tsx`, `src/index.css`: İleri/geri yönlü ekran geçişleri, `Duy ve Seç` yatay soru geçişi / yanlış şık mikro titreşimi / doğru şık yay vurgusu / seri pop animasyonu, `Ayarlar`'daki tüm seçicilerde kayan `layoutId` yay göstergesi ve `Kelime Listesi` detay panelinde mobil sürükleyerek kapatma eklendi.
+- **Doğrulama:** 32/32 birim testi (`motion physics` testi dahil), `tsc --noEmit`, üretim derlemesi ve canlı Chromium video (`r2-card-motion.webm`) + masaüstü (`1440×900`) / mobil (`390×844`) ekran görüntü doğrulamaları sıfır konsol hatası ve sıfır görsel sızma ile geçti.
+
+### 2026-12-09 · 08:34 — 9.452 Kelimelik Tam Sözlük Telaffuz Denetimi ve Köklü Düzeltme
+- **Kullanıcı Talebi:** C1 kartındaki `apt` kelimesinin *"apartment"* diye okunması bildirildi; bu ve benzeri tüm telaffuz hatalarının tüm sözlükte ve her iki çevrimdışı ses motorunda eksiksiz biçimde tespit edilip kalıcı olarak çözülmesi istendi.
+- **Kök Neden Düzeltildi (`apt` → *"apartment"* ve tüm kısaltma patlamaları):** `prepareTextForPhonemizer` ve `prepareBrowserSpeech` işlevlerinin tekil kelimelerin sonuna ham nokta (`.`) eklemesi, hem Cihaz Sesi (Web Speech API) hem eSpeak fonemleştiricisinin `"apt."` → *"apartment"*, `"fig."` → *"figure"*, `"no."` → *"number"*, `"sun."` → *"Sunday"* gibi kısaltma açılımları yapmasına yol açıyordu. Ham metne nokta ekleme tamamen kaldırıldı; düşen öğretmen entonasyonu yalnızca fonemleştirme sonrasında `refinePhonemesForTeaching` içinde fonem dizisine eklendi.
+- **Eklendi (Tam Sözlük Normalizasyonu):** `prepareLexiconTextForSpeech` ve `EXACT_LEXICON_SPEECH_OVERRIDES` ile 9.452 kaydın tamamındaki 227 eğik çizgili başlık (`a.m./A.M./am/AM` → `A.M.`, `p.m./P.M./pm/PM` → `P.M.`, `Mr./Mr` → `Mister`, `Mrs./Mrs` → `Missus`, `Ms./Ms` → `Miz`, `doctor/Dr./Dr` → `doctor`, `OK/okay` → `okay`, 200+ US/UK aksan çifti seçimi) ve 50 dilbilgisi/özel kalıp (`+ -ing`, `+ fiil`, `+ yalın fiil`, `+ isim`, `(...)`, `...`, `vs` → `versus`) her iki motor için pürüzsüz konuşma metnine dönüştürüldü.
+- **Eklendi (Kelime Türüne Duyarlı Eşyazımlı Telaffuz):** `POS_AWARE_ENGLISH_PHONEME_OVERRIDES` ve `resolvePrimaryPosCategory` eklendi; `partOfSpeech` bilgisi `SpeakButton`, `CardFace`, `StudyScreen`, `AudioQuizScreen`, `WordLookupPopover`, `speech.ts` ve `local-neural-tts.ts` üzerinden uçtan uca bağlandı. 17 doğrulanmış eşyazımlı sözlük kaydı (`live`, `use`, `close`, `record`, `permit`, `console`, `construct`, `exploit`, `increase`, `transfer`, `graduate`, `estimate`, `alternate`, `convict`, `duplicate`, `digest`, `refund`) ve ek savunma kayıtları karttaki dilbilgisi türüne (fiil / isim / sıfat) göre doğru okunur.
+- **Düzeltildi:** Örnek cümlelerdeki `"Ms."` unvanı `Miz` olarak düzeltildi; `VOWEL_PHONEMES` eksik IPA ünlüleriyle (`ɐ`, `ᵻ`, `ɝ`) tamamlandı; `A.M.`/`P.M.` kısaltmalarının cümle sanılması engellendi; `apt`, `than`, `gonna`, `ms`, `'m` (`am`), `'re` (`are`), `'s` (`is`) tekil kelime telaffuzları güvence altına alındı.
+- **İyileştirildi (Türkçe Anlam Okuması & Önbellek):** `formatTurkishMeaningForSpeech` (`src/lib/ingilizce/listening.ts`) tüm parantez içi açıklamaları, `vb.`/`vs.`/`ör.`/`örn.`/`İng.` kısaltmalarını, ok/eşittir/ek tirelerini ve ek notları temizleyecek şekilde güçlendirildi; eski hatalı ses kayıtlarının kalmaması için `CLIENT_CACHE_NAME` `ingilizce-tts-audio-v4` sürümüne yükseltildi (`v3` otomatik temizlenir).
+- **Değişen Dosyalar:** `src/lib/ingilizce/speech-pronunciation.ts`, `src/lib/ingilizce/local-neural-tts.ts`, `src/lib/ingilizce/speech.ts`, `src/lib/ingilizce/listening.ts`, `src/components/ingilizce/speak-button.tsx`, `src/components/ingilizce/card-face.tsx`, `src/components/ingilizce/study-screen.tsx`, `src/components/ingilizce/audio-quiz-screen.tsx`, `src/components/ingilizce/word-lookup-popover.tsx`, `tests/ingilizce/engine.test.ts`.
+- **Doğrulama:** Gerçek `piper_phonemize` WASM motoruyla 9.452 kelimenin tamamı × 2 aksan (`en-us` ve `en`, toplam 18.904 yol) tek tek denetlendi (`0` boş çıktı, `0` vurgusuz tekil kelime, tüm kritik kelimeler ve 17 eşyazımlı IPA doğrulandı); 31/31 birim testi (9.452 kelimenin tamamı + 9.452 Türkçe anlam testi dahil), `tsc --noEmit`, üretim derlemesi ve canlı Chromium doğrulaması sıfır hata/uyarı ile geçti.
 
 ### 2026-12-09 · 07:59 — "Duy ve Seç" Sesli Kelime Tanıma Modu + Ana Sayfa Mod Seçici
 - **Kullanıcı Talebi:** Yalnızca kelimenin telaffuzunun okunduğu ve kulağa yakın 4 seçenek arasından doğru kelimenin bulunduğu sesli bir çalışma modu (*ör. "table" duyup benzer kelimeler arasından bulma*) ile ana sayfada farklı modlar arasında geçiş yapılabilecek bir tasarım istendi.

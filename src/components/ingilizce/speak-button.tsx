@@ -17,6 +17,7 @@ export interface SpeakButtonProps {
   text: string;
   accent: "en-US" | "en-GB";
   rate: number;
+  partOfSpeech?: string;
   dialogue?: readonly TtsDialogueTurn[];
   size?: "md" | "sm";
   className?: string;
@@ -31,6 +32,7 @@ type SpeakVisualState = "idle" | "loading" | "speaking";
 export function SpeakButton({
   text,
   accent,
+  partOfSpeech,
   dialogue,
   size = "md",
   className,
@@ -91,6 +93,7 @@ export function SpeakButton({
     const started = speakText(text, {
       accent,
       rate: effectiveRate,
+      partOfSpeech,
       dialogue,
       onLoading: () => {
         if (mountedRef.current) {

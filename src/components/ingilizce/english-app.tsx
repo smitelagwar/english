@@ -9,7 +9,10 @@ import {
   nextShuffleSeed,
 } from "@/lib/ingilizce/deck";
 import { loadLexiconBundle } from "@/lib/ingilizce/lexicon-loader";
-import { SCREEN_TRANSITION } from "@/lib/ingilizce/motion-presets";
+import {
+  computeScreenTransitionVariants,
+  SCREEN_TRANSITION,
+} from "@/lib/ingilizce/motion-presets";
 import { configureSpeechPreferences } from "@/lib/ingilizce/speech";
 import { useEnglishStore } from "@/lib/ingilizce/storage";
 import {
@@ -69,6 +72,7 @@ export function EnglishApp() {
   const [bundle, setBundle] = useState<LexiconBundle | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [screen, setScreen] = useState<ScreenMode>("decks");
+  const [navDirection, setNavDirection] = useState<1 | -1>(1);
   const [homeMode, setHomeMode] = useState<HomeStudyMode>("cards");
   const [activeDeck, setActiveDeck] = useState<DeckId | null>(null);
   const [audioQuizDeck, setAudioQuizDeck] = useState<DeckId | "QUICK" | null>(
@@ -149,6 +153,7 @@ export function EnglishApp() {
 
   const handleOpenDeck = useCallback(
     (deckId: DeckId) => {
+      setNavDirection(1);
       if (homeMode === "audio-quiz") {
         setAudioQuizDeck(deckId);
         setAudioQuizSeed((prev) => nextShuffleSeed(prev));
@@ -168,6 +173,7 @@ export function EnglishApp() {
   );
 
   const handleStartAudioQuizQuick = useCallback(() => {
+    setNavDirection(1);
     setAudioQuizDeck("QUICK");
     setAudioQuizSeed((prev) => nextShuffleSeed(prev));
     setScreen("audio-quiz");
@@ -179,6 +185,7 @@ export function EnglishApp() {
   }, []);
 
   const handleBackToDecks = useCallback(() => {
+    setNavDirection(-1);
     setScreen("decks");
     setActiveDeck(null);
     setAudioQuizDeck(null);
@@ -186,6 +193,7 @@ export function EnglishApp() {
   }, []);
 
   const handleOpenList = useCallback(() => {
+    setNavDirection(1);
     setScreen("list");
     setActiveDeck(null);
     setAudioQuizDeck(null);
@@ -325,9 +333,7 @@ export function EnglishApp() {
               {screen === "decks" ? (
                 <motion.div
                   key="screen-decks"
-                  initial={{ opacity: 0, scale: 0.988, y: 6 }}
-                  animate={{ opacity: 1, scale: 1, y: 0 }}
-                  exit={{ opacity: 0, scale: 0.992, y: -6 }}
+                  {...computeScreenTransitionVariants(navDirection)}
                   transition={SCREEN_TRANSITION}
                   className="h-full w-full"
                 >
@@ -357,9 +363,7 @@ export function EnglishApp() {
               {screen === "study" && activeDeck ? (
                 <motion.div
                   key={`screen-study-${activeDeck}`}
-                  initial={{ opacity: 0, scale: 0.986, y: 8 }}
-                  animate={{ opacity: 1, scale: 1, y: 0 }}
-                  exit={{ opacity: 0, scale: 0.99, y: -6 }}
+                  {...computeScreenTransitionVariants(navDirection)}
                   transition={SCREEN_TRANSITION}
                   className="h-full w-full"
                 >
@@ -376,6 +380,7 @@ export function EnglishApp() {
                     onBackToDecks={handleBackToDecks}
                     onOpenSettings={() => setSettingsOpen(true)}
                     onOpenWeakDeck={() => {
+                      setNavDirection(1);
                       setHomeMode("cards");
                       setActiveDeck("WEAK");
                       setScreen("study");
@@ -395,9 +400,7 @@ export function EnglishApp() {
               {screen === "audio-quiz" && audioQuizDeck ? (
                 <motion.div
                   key={`screen-audio-quiz-${audioQuizDeck}`}
-                  initial={{ opacity: 0, scale: 0.986, y: 8 }}
-                  animate={{ opacity: 1, scale: 1, y: 0 }}
-                  exit={{ opacity: 0, scale: 0.99, y: -6 }}
+                  {...computeScreenTransitionVariants(navDirection)}
                   transition={SCREEN_TRANSITION}
                   className="h-full w-full"
                 >
@@ -422,9 +425,7 @@ export function EnglishApp() {
               {screen === "list" ? (
                 <motion.div
                   key="screen-list"
-                  initial={{ opacity: 0, scale: 0.986, y: 8 }}
-                  animate={{ opacity: 1, scale: 1, y: 0 }}
-                  exit={{ opacity: 0, scale: 0.99, y: -6 }}
+                  {...computeScreenTransitionVariants(navDirection)}
                   transition={SCREEN_TRANSITION}
                   className="h-full w-full"
                 >

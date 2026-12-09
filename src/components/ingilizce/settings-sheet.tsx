@@ -27,6 +27,7 @@ import {
   subscribeLocalNeuralStorage,
 } from "@/lib/ingilizce/local-neural-tts";
 import {
+  EASE_OUT_EXPO,
   SPRING_BUTTON,
   SPRING_SHEET,
   SPRING_TAB,
@@ -615,66 +616,76 @@ function SettingsSheetContent({
 
             <div className="flex items-center justify-between gap-3">
               <span className="text-sm text-foreground">Aksan</span>
-              <div className="glass-track inline-flex rounded-2xl p-1 font-mono text-xs">
-                <button
-                  type="button"
-                  onClick={() => onUpdateSettings({ accent: "en-US" })}
-                  aria-pressed={settings.accent === "en-US"}
-                  className={cn(
-                    "min-h-[36px] min-w-[48px] rounded-xl px-3 font-medium transition-colors",
-                    settings.accent === "en-US"
-                      ? "bg-background/95 text-foreground shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
-                      : "text-muted-foreground hover:text-foreground"
-                  )}
-                >
-                  US
-                </button>
-                <button
-                  type="button"
-                  onClick={() => onUpdateSettings({ accent: "en-GB" })}
-                  aria-pressed={settings.accent === "en-GB"}
-                  className={cn(
-                    "min-h-[36px] min-w-[48px] rounded-xl px-3 font-medium transition-colors",
-                    settings.accent === "en-GB"
-                      ? "bg-background/95 text-foreground shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
-                      : "text-muted-foreground hover:text-foreground"
-                  )}
-                >
-                  UK
-                </button>
+              <div className="glass-track relative inline-flex rounded-2xl p-1 font-mono text-xs">
+                {(
+                  [
+                    { id: "en-US" as const, label: "US" },
+                    { id: "en-GB" as const, label: "UK" },
+                  ] as const
+                ).map((opt) => {
+                  const active = settings.accent === opt.id;
+                  return (
+                    <button
+                      key={opt.id}
+                      type="button"
+                      onClick={() => onUpdateSettings({ accent: opt.id })}
+                      aria-pressed={active}
+                      className={cn(
+                        "relative z-10 min-h-[36px] min-w-[48px] rounded-xl px-3 font-medium transition-colors",
+                        active
+                          ? "text-foreground"
+                          : "text-muted-foreground hover:text-foreground"
+                      )}
+                    >
+                      {active ? (
+                        <motion.span
+                          layoutId="setting-accent-pill"
+                          transition={SPRING_TAB}
+                          className="absolute inset-0 -z-10 rounded-xl bg-background/95 shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
+                        />
+                      ) : null}
+                      {opt.label}
+                    </button>
+                  );
+                })}
               </div>
             </div>
 
             <div className="space-y-1">
               <div className="flex items-center justify-between gap-3">
                 <span className="text-sm text-foreground">Dinleme hızı</span>
-                <div className="glass-track inline-flex rounded-2xl p-1 font-mono text-xs">
-                  <button
-                    type="button"
-                    onClick={() => onUpdateSettings({ rate: 0.75 })}
-                    aria-pressed={settings.rate === 0.75}
-                    className={cn(
-                      "min-h-[36px] min-w-[54px] rounded-xl px-3 font-medium transition-colors",
-                      settings.rate === 0.75
-                        ? "bg-background/95 text-foreground shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
-                        : "text-muted-foreground hover:text-foreground"
-                    )}
-                  >
-                    0.75×
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => onUpdateSettings({ rate: 1 })}
-                    aria-pressed={settings.rate === 1}
-                    className={cn(
-                      "min-h-[36px] min-w-[54px] rounded-xl px-3 font-medium transition-colors",
-                      settings.rate === 1
-                        ? "bg-background/95 text-foreground shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
-                        : "text-muted-foreground hover:text-foreground"
-                    )}
-                  >
-                    1×
-                  </button>
+                <div className="glass-track relative inline-flex rounded-2xl p-1 font-mono text-xs">
+                  {(
+                    [
+                      { value: 0.75 as const, label: "0.75×" },
+                      { value: 1 as const, label: "1×" },
+                    ] as const
+                  ).map((opt) => {
+                    const active = settings.rate === opt.value;
+                    return (
+                      <button
+                        key={opt.value}
+                        type="button"
+                        onClick={() => onUpdateSettings({ rate: opt.value })}
+                        aria-pressed={active}
+                        className={cn(
+                          "relative z-10 min-h-[36px] min-w-[54px] rounded-xl px-3 font-medium transition-colors",
+                          active
+                            ? "text-foreground"
+                            : "text-muted-foreground hover:text-foreground"
+                        )}
+                      >
+                        {active ? (
+                          <motion.span
+                            layoutId="setting-rate-pill"
+                            transition={SPRING_TAB}
+                            className="absolute inset-0 -z-10 rounded-xl bg-background/95 shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
+                          />
+                        ) : null}
+                        {opt.label}
+                      </button>
+                    );
+                  })}
                 </div>
               </div>
               <p className="text-[11px] leading-snug text-muted-foreground">
@@ -702,79 +713,96 @@ function SettingsSheetContent({
                 testId="setting-listening-mode"
               />
 
-              {settings.listeningMode ? (
-                <div
-                  data-testid="setting-listening-options"
-                  className="mt-1 space-y-2.5 rounded-xl border border-border/70 bg-background/60 px-3.5 py-3"
-                >
-                  <div className="flex items-center justify-between gap-3">
-                    <span className="text-sm text-foreground">Bekleme süresi</span>
-                    <div className="inline-flex rounded-xl border border-border bg-muted/60 p-0.5 font-mono text-xs">
-                      {([2, 3, 4] as const).map((sec) => (
+              <AnimatePresence initial={false}>
+                {settings.listeningMode ? (
+                  <motion.div
+                    key="listening-options-panel"
+                    initial={{ opacity: 0, y: -6, scale: 0.985 }}
+                    animate={{ opacity: 1, y: 0, scale: 1 }}
+                    exit={{ opacity: 0, y: -6, scale: 0.985 }}
+                    transition={{ duration: 0.2, ease: EASE_OUT_EXPO }}
+                    data-testid="setting-listening-options"
+                    className="mt-1 space-y-2.5 rounded-xl border border-border/70 bg-background/60 px-3.5 py-3"
+                  >
+                    <div className="flex items-center justify-between gap-3">
+                      <span className="text-sm text-foreground">Bekleme süresi</span>
+                      <div className="relative inline-flex rounded-xl border border-border bg-muted/60 p-0.5 font-mono text-xs">
+                        {([2, 3, 4] as const).map((sec) => {
+                          const active = settings.listeningPauseSec === sec;
+                          return (
+                            <button
+                              key={sec}
+                              type="button"
+                              data-testid={`setting-pause-${sec}`}
+                              onClick={() =>
+                                onUpdateSettings({ listeningPauseSec: sec })
+                              }
+                              aria-pressed={active}
+                              className={cn(
+                                "relative z-10 min-h-[34px] min-w-[44px] rounded-lg px-2.5 font-medium whitespace-nowrap transition-colors",
+                                active
+                                  ? "text-foreground"
+                                  : "text-muted-foreground hover:text-foreground"
+                              )}
+                            >
+                              {active ? (
+                                <motion.span
+                                  layoutId="setting-pause-pill"
+                                  transition={SPRING_TAB}
+                                  className="absolute inset-0 -z-10 rounded-lg bg-card shadow-2xs"
+                                />
+                              ) : null}
+                              {sec} sn
+                            </button>
+                          );
+                        })}
+                      </div>
+                    </div>
+
+                    <div className="divide-y divide-border/60 border-t border-border/60 pt-1">
+                      <ToggleRow
+                        label="Türkçe anlamı seslendir"
+                        description="Kelimenin ardından Türkçe karşılığını okur"
+                        checked={settings.listeningSpeakTurkish}
+                        onChange={(listeningSpeakTurkish) =>
+                          onUpdateSettings({ listeningSpeakTurkish })
+                        }
+                        testId="setting-listening-turkish"
+                      />
+                      <ToggleRow
+                        label="Örnek cümleyi oku"
+                        description="Türkçe anlamın ardından İngilizce cümleyi okur"
+                        checked={settings.listeningSpeakExample}
+                        onChange={(listeningSpeakExample) =>
+                          onUpdateSettings({ listeningSpeakExample })
+                        }
+                        testId="setting-listening-example"
+                      />
+                    </div>
+
+                    {settings.listeningSpeakTurkish ? (
+                      <div className="flex items-center justify-between gap-2 border-t border-border/60 pt-2.5 text-xs">
+                        <span className="min-w-0 truncate text-muted-foreground">
+                          Türkçe ses:{" "}
+                          <strong className="font-medium text-foreground">
+                            {isTurkishVoiceStored && resolvedTurkishMeta
+                              ? `${resolvedTurkishMeta.shortName} (İnternetsiz)`
+                              : "Cihaz Sesi"}
+                          </strong>
+                        </span>
                         <button
-                          key={sec}
                           type="button"
-                          data-testid={`setting-pause-${sec}`}
-                          onClick={() =>
-                            onUpdateSettings({ listeningPauseSec: sec })
-                          }
-                          aria-pressed={settings.listeningPauseSec === sec}
-                          className={cn(
-                            "min-h-[34px] min-w-[44px] rounded-lg px-2.5 font-medium whitespace-nowrap transition-colors",
-                            settings.listeningPauseSec === sec
-                              ? "bg-card text-foreground shadow-2xs"
-                              : "text-muted-foreground hover:text-foreground"
-                          )}
+                          data-testid="listening-manage-tr-voices-btn"
+                          onClick={handleOpenTurkishVoicesInManager}
+                          className="shrink-0 font-medium text-amber-700 underline-offset-2 hover:underline dark:text-amber-300"
                         >
-                          {sec} sn
+                          {isTurkishVoiceStored ? "Değiştir" : "AI sesi indir"}
                         </button>
-                      ))}
-                    </div>
-                  </div>
-
-                  <div className="divide-y divide-border/60 border-t border-border/60 pt-1">
-                    <ToggleRow
-                      label="Türkçe anlamı seslendir"
-                      description="Kelimenin ardından Türkçe karşılığını okur"
-                      checked={settings.listeningSpeakTurkish}
-                      onChange={(listeningSpeakTurkish) =>
-                        onUpdateSettings({ listeningSpeakTurkish })
-                      }
-                      testId="setting-listening-turkish"
-                    />
-                    <ToggleRow
-                      label="Örnek cümleyi oku"
-                      description="Türkçe anlamın ardından İngilizce cümleyi okur"
-                      checked={settings.listeningSpeakExample}
-                      onChange={(listeningSpeakExample) =>
-                        onUpdateSettings({ listeningSpeakExample })
-                      }
-                      testId="setting-listening-example"
-                    />
-                  </div>
-
-                  {settings.listeningSpeakTurkish ? (
-                    <div className="flex items-center justify-between gap-2 border-t border-border/60 pt-2.5 text-xs">
-                      <span className="min-w-0 truncate text-muted-foreground">
-                        Türkçe ses:{" "}
-                        <strong className="font-medium text-foreground">
-                          {isTurkishVoiceStored && resolvedTurkishMeta
-                            ? `${resolvedTurkishMeta.shortName} (İnternetsiz)`
-                            : "Cihaz Sesi"}
-                        </strong>
-                      </span>
-                      <button
-                        type="button"
-                        data-testid="listening-manage-tr-voices-btn"
-                        onClick={handleOpenTurkishVoicesInManager}
-                        className="shrink-0 font-medium text-amber-700 underline-offset-2 hover:underline dark:text-amber-300"
-                      >
-                        {isTurkishVoiceStored ? "Değiştir" : "AI sesi indir"}
-                      </button>
-                    </div>
-                  ) : null}
-                </div>
-              ) : null}
+                      </div>
+                    ) : null}
+                  </motion.div>
+                ) : null}
+              </AnimatePresence>
             </div>
           </section>
 
@@ -786,69 +814,77 @@ function SettingsSheetContent({
 
             <div className="flex items-center justify-between gap-3">
               <span className="text-sm text-foreground">Kart yönü</span>
-              <div className="glass-track inline-flex rounded-2xl p-1 font-mono text-xs">
-                <button
-                  type="button"
-                  data-testid="setting-dir-en-tr"
-                  onClick={() => onUpdateSettings({ direction: "en-tr" })}
-                  aria-pressed={settings.direction === "en-tr"}
-                  className={cn(
-                    "min-h-[36px] rounded-xl px-2.5 font-medium whitespace-nowrap transition-colors",
-                    settings.direction === "en-tr"
-                      ? "bg-background/95 text-foreground shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
-                      : "text-muted-foreground hover:text-foreground"
-                  )}
-                >
-                  EN → TR
-                </button>
-                <button
-                  type="button"
-                  data-testid="setting-dir-tr-en"
-                  onClick={() => onUpdateSettings({ direction: "tr-en" })}
-                  aria-pressed={settings.direction === "tr-en"}
-                  className={cn(
-                    "min-h-[36px] rounded-xl px-2.5 font-medium whitespace-nowrap transition-colors",
-                    settings.direction === "tr-en"
-                      ? "bg-background/95 text-foreground shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
-                      : "text-muted-foreground hover:text-foreground"
-                  )}
-                >
-                  TR → EN
-                </button>
+              <div className="glass-track relative inline-flex rounded-2xl p-1 font-mono text-xs">
+                {(
+                  [
+                    { id: "en-tr" as const, label: "EN → TR", testId: "setting-dir-en-tr" },
+                    { id: "tr-en" as const, label: "TR → EN", testId: "setting-dir-tr-en" },
+                  ] as const
+                ).map((opt) => {
+                  const active = settings.direction === opt.id;
+                  return (
+                    <button
+                      key={opt.id}
+                      type="button"
+                      data-testid={opt.testId}
+                      onClick={() => onUpdateSettings({ direction: opt.id })}
+                      aria-pressed={active}
+                      className={cn(
+                        "relative z-10 min-h-[36px] rounded-xl px-2.5 font-medium whitespace-nowrap transition-colors",
+                        active
+                          ? "text-foreground"
+                          : "text-muted-foreground hover:text-foreground"
+                      )}
+                    >
+                      {active ? (
+                        <motion.span
+                          layoutId="setting-dir-pill"
+                          transition={SPRING_TAB}
+                          className="absolute inset-0 -z-10 rounded-xl bg-background/95 shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
+                        />
+                      ) : null}
+                      {opt.label}
+                    </button>
+                  );
+                })}
               </div>
             </div>
 
             <div className="flex items-center justify-between gap-3">
               <span className="text-sm text-foreground">Kart sırası</span>
-              <div className="glass-track inline-flex rounded-2xl p-1 text-xs">
-                <button
-                  type="button"
-                  data-testid="setting-order-sequential"
-                  onClick={() => onUpdateSettings({ order: "sequential" })}
-                  aria-pressed={settings.order === "sequential"}
-                  className={cn(
-                    "min-h-[36px] rounded-xl px-3 font-medium whitespace-nowrap transition-colors",
-                    settings.order === "sequential"
-                      ? "bg-background/95 text-foreground shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
-                      : "text-muted-foreground hover:text-foreground"
-                  )}
-                >
-                  Sıralı
-                </button>
-                <button
-                  type="button"
-                  data-testid="setting-order-shuffle"
-                  onClick={() => onUpdateSettings({ order: "shuffle" })}
-                  aria-pressed={settings.order === "shuffle"}
-                  className={cn(
-                    "min-h-[36px] rounded-xl px-3 font-medium whitespace-nowrap transition-colors",
-                    settings.order === "shuffle"
-                      ? "bg-background/95 text-foreground shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
-                      : "text-muted-foreground hover:text-foreground"
-                  )}
-                >
-                  Karışık
-                </button>
+              <div className="glass-track relative inline-flex rounded-2xl p-1 text-xs">
+                {(
+                  [
+                    { id: "sequential" as const, label: "Sıralı", testId: "setting-order-sequential" },
+                    { id: "shuffle" as const, label: "Karışık", testId: "setting-order-shuffle" },
+                  ] as const
+                ).map((opt) => {
+                  const active = settings.order === opt.id;
+                  return (
+                    <button
+                      key={opt.id}
+                      type="button"
+                      data-testid={opt.testId}
+                      onClick={() => onUpdateSettings({ order: opt.id })}
+                      aria-pressed={active}
+                      className={cn(
+                        "relative z-10 min-h-[36px] rounded-xl px-3 font-medium whitespace-nowrap transition-colors",
+                        active
+                          ? "text-foreground"
+                          : "text-muted-foreground hover:text-foreground"
+                      )}
+                    >
+                      {active ? (
+                        <motion.span
+                          layoutId="setting-order-pill"
+                          transition={SPRING_TAB}
+                          className="absolute inset-0 -z-10 rounded-xl bg-background/95 shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
+                        />
+                      ) : null}
+                      {opt.label}
+                    </button>
+                  );
+                })}
               </div>
             </div>
 
@@ -863,37 +899,39 @@ function SettingsSheetContent({
                     : "Tüm cümleler alt alta listelenir"}
                 </span>
               </div>
-              <div className="glass-track inline-flex shrink-0 rounded-2xl p-1 text-xs">
-                <button
-                  type="button"
-                  data-testid="setting-layout-carousel"
-                  onClick={() =>
-                    onUpdateSettings({ exampleLayout: "carousel" })
-                  }
-                  aria-pressed={settings.exampleLayout === "carousel"}
-                  className={cn(
-                    "min-h-[36px] rounded-xl px-2.5 font-medium whitespace-nowrap transition-colors touch-manipulation",
-                    settings.exampleLayout === "carousel"
-                      ? "bg-background/95 text-foreground shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
-                      : "text-muted-foreground hover:text-foreground"
-                  )}
-                >
-                  Yatay slayt
-                </button>
-                <button
-                  type="button"
-                  data-testid="setting-layout-list"
-                  onClick={() => onUpdateSettings({ exampleLayout: "list" })}
-                  aria-pressed={settings.exampleLayout === "list"}
-                  className={cn(
-                    "min-h-[36px] rounded-xl px-2.5 font-medium whitespace-nowrap transition-colors touch-manipulation",
-                    settings.exampleLayout === "list"
-                      ? "bg-background/95 text-foreground shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
-                      : "text-muted-foreground hover:text-foreground"
-                  )}
-                >
-                  Dikey liste
-                </button>
+              <div className="glass-track relative inline-flex shrink-0 rounded-2xl p-1 text-xs">
+                {(
+                  [
+                    { id: "carousel" as const, label: "Yatay slayt", testId: "setting-layout-carousel" },
+                    { id: "list" as const, label: "Dikey liste", testId: "setting-layout-list" },
+                  ] as const
+                ).map((opt) => {
+                  const active = settings.exampleLayout === opt.id;
+                  return (
+                    <button
+                      key={opt.id}
+                      type="button"
+                      data-testid={opt.testId}
+                      onClick={() => onUpdateSettings({ exampleLayout: opt.id })}
+                      aria-pressed={active}
+                      className={cn(
+                        "relative z-10 min-h-[36px] rounded-xl px-2.5 font-medium whitespace-nowrap transition-colors touch-manipulation",
+                        active
+                          ? "text-foreground"
+                          : "text-muted-foreground hover:text-foreground"
+                      )}
+                    >
+                      {active ? (
+                        <motion.span
+                          layoutId="setting-layout-pill"
+                          transition={SPRING_TAB}
+                          className="absolute inset-0 -z-10 rounded-xl bg-background/95 shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
+                        />
+                      ) : null}
+                      {opt.label}
+                    </button>
+                  );
+                })}
               </div>
             </div>
 
@@ -1034,43 +1072,57 @@ function SettingsSheetContent({
 
           {/* Tüm ilerlemeyi sıfırla (iki adımlı onay) */}
           <section className="border-t border-border/70 pt-4">
-            {!confirmReset ? (
-              <button
-                type="button"
-                data-testid="setting-reset-all"
-                onClick={() => setConfirmReset(true)}
-                className="flex min-h-[48px] w-full items-center justify-center rounded-2xl border border-rose-500/35 bg-rose-500/[0.06] px-4 text-sm font-medium text-rose-700 transition-colors hover:bg-rose-500/14 active:scale-[0.985] dark:border-rose-400/35 dark:text-rose-300 dark:hover:bg-rose-500/18"
-              >
-                Tüm ilerlemeyi sıfırla
-              </button>
-            ) : (
-              <div className="space-y-2.5 rounded-2xl border border-rose-500/40 bg-rose-500/[0.06] p-3.5">
-                <p className="text-xs text-muted-foreground">
-                  Tüm işaretlemeler ve deste konumları silinecek. Emin misiniz?
-                </p>
-                <div className="flex gap-2">
-                  <button
-                    type="button"
-                    data-testid="setting-reset-confirm"
-                    onClick={() => {
-                      onResetAll();
-                      setConfirmReset(false);
-                      onClose();
-                    }}
-                    className="flex min-h-[44px] flex-1 items-center justify-center rounded-xl bg-rose-600 px-3 text-sm font-medium text-white transition-colors hover:bg-rose-700"
-                  >
-                    Evet, sıfırla
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setConfirmReset(false)}
-                    className="glass-control flex min-h-[44px] flex-1 items-center justify-center rounded-xl px-3 text-sm font-medium text-foreground"
-                  >
-                    Vazgeç
-                  </button>
-                </div>
-              </div>
-            )}
+            <AnimatePresence mode="wait" initial={false}>
+              {!confirmReset ? (
+                <motion.button
+                  key="reset-trigger"
+                  type="button"
+                  initial={{ opacity: 0, y: 4 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -4 }}
+                  transition={{ duration: 0.16, ease: EASE_OUT_EXPO }}
+                  data-testid="setting-reset-all"
+                  onClick={() => setConfirmReset(true)}
+                  className="flex min-h-[48px] w-full items-center justify-center rounded-2xl border border-rose-500/35 bg-rose-500/[0.06] px-4 text-sm font-medium text-rose-700 transition-colors hover:bg-rose-500/14 active:scale-[0.985] dark:border-rose-400/35 dark:text-rose-300 dark:hover:bg-rose-500/18"
+                >
+                  Tüm ilerlemeyi sıfırla
+                </motion.button>
+              ) : (
+                <motion.div
+                  key="reset-confirm-box"
+                  initial={{ opacity: 0, y: 6, scale: 0.985 }}
+                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  exit={{ opacity: 0, y: -4, scale: 0.985 }}
+                  transition={{ duration: 0.18, ease: EASE_OUT_EXPO }}
+                  className="space-y-2.5 rounded-2xl border border-rose-500/40 bg-rose-500/[0.06] p-3.5"
+                >
+                  <p className="text-xs text-muted-foreground">
+                    Tüm işaretlemeler ve deste konumları silinecek. Emin misiniz?
+                  </p>
+                  <div className="flex gap-2">
+                    <button
+                      type="button"
+                      data-testid="setting-reset-confirm"
+                      onClick={() => {
+                        onResetAll();
+                        setConfirmReset(false);
+                        onClose();
+                      }}
+                      className="flex min-h-[44px] flex-1 items-center justify-center rounded-xl bg-rose-600 px-3 text-sm font-medium text-white transition-colors hover:bg-rose-700"
+                    >
+                      Evet, sıfırla
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setConfirmReset(false)}
+                      className="glass-control flex min-h-[44px] flex-1 items-center justify-center rounded-xl px-3 text-sm font-medium text-foreground"
+                    >
+                      Vazgeç
+                    </button>
+                  </div>
+                </motion.div>
+              )}
+            </AnimatePresence>
           </section>
 
           {/* Kaynak bilgisi */}

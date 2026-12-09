@@ -1,10 +1,16 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { AnimatePresence, motion } from "motion/react";
+import {
+  AnimatePresence,
+  motion,
+  useDragControls,
+  type PanInfo,
+} from "motion/react";
 import { useVirtualizer } from "@tanstack/react-virtual";
 import { ArrowLeft, Check, Search, X } from "lucide-react";
 import { filterLexicon, TRACK_META } from "@/lib/ingilizce/lexicon-loader";
+import { SPRING_BUTTON, SPRING_SHEET } from "@/lib/ingilizce/motion-presets";
 import {
   LEXICON_TRACKS,
   type EnglishSettings,
@@ -43,10 +49,30 @@ export function WordList({
   const [status, setStatus] = useState<MasteryStatus | "ALL">("ALL");
   const [selectedItem, setSelectedItem] = useState<LexiconItem | null>(null);
   const wordLookup = useWordLookup();
+  const sheetDragControls = useDragControls();
+  const [isMobileViewport, setIsMobileViewport] = useState(() =>
+    typeof window !== "undefined" ? window.innerWidth < 768 : true
+  );
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const onResize = () => setIsMobileViewport(window.innerWidth < 768);
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, []);
 
   const closeSheet = () => {
     wordLookup?.closeLookup();
     setSelectedItem(null);
+  };
+
+  const handleSheetDragEnd = (
+    _event: MouseEvent | TouchEvent | PointerEvent,
+    info: PanInfo
+  ) => {
+    if (info.offset.y > 84 || info.velocity.y > 420) {
+      closeSheet();
+    }
   };
 
   const scrollRef = useRef<HTMLDivElement | null>(null);
@@ -278,18 +304,33 @@ export function WordList({
               aria-modal="true"
               aria-label={selectedItem.w}
               data-testid="word-detail-sheet"
-              initial={{ opacity: 0, y: 36, scale: 0.98 }}
+              initial={{ opacity: 0, y: 38, scale: 0.98 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
-              exit={{ opacity: 0, y: 24, scale: 0.98 }}
-              transition={{ type: "spring", stiffness: 380, damping: 34 }}
+              exit={{ opacity: 0, y: 28, scale: 0.98 }}
+              transition={SPRING_SHEET}
+              drag={isMobileViewport ? "y" : false}
+              dragControls={sheetDragControls}
+              dragListener={false}
+              dragConstraints={{ top: 0, bottom: 0 }}
+              dragElastic={{ top: 0.05, bottom: 0.45 }}
+              onDragEnd={handleSheetDragEnd}
               onClick={(event) => event.stopPropagation()}
               className="glass-sheet flex max-h-[84dvh] w-full max-w-[480px] flex-col overflow-hidden rounded-t-[30px] md:rounded-[28px]"
             >
               {/* Mobil sürükleme tutamacı */}
               <div
-                aria-hidden="true"
-                className="mx-auto mt-2.5 h-1.5 w-11 shrink-0 rounded-full bg-foreground/20 md:hidden"
-              />
+                onPointerDown={(event) => {
+                  if (isMobileViewport) {
+                    sheetDragControls.start(event);
+                  }
+                }}
+                className="shrink-0 cursor-grab pt-2.5 pb-1 touch-none active:cursor-grabbing md:hidden"
+              >
+                <div
+                  aria-hidden="true"
+                  className="mx-auto h-1.5 w-11 rounded-full bg-foreground/20"
+                />
+              </div>
 
               <div className="app-scroll min-h-0 flex-1 overflow-y-auto overscroll-y-contain">
                 <CardFace
@@ -312,7 +353,8 @@ export function WordList({
               <div className="flex shrink-0 items-center justify-center gap-4 border-t border-border/70 px-5 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))]">
                 <motion.button
                   type="button"
-                  whileTap={{ scale: 0.97 }}
+                  whileTap={{ scale: 0.96 }}
+                  transition={SPRING_BUTTON}
                   data-testid="word-sheet-unknown"
                   onClick={() => {
                     onMarkItem(selectedItem.id, "bilmiyorum");
@@ -332,7 +374,8 @@ export function WordList({
 
                 <motion.button
                   type="button"
-                  whileTap={{ scale: 0.97 }}
+                  whileTap={{ scale: 0.96 }}
+                  transition={SPRING_BUTTON}
                   data-testid="word-sheet-known"
                   onClick={() => {
                     onMarkItem(selectedItem.id, "biliyorum");

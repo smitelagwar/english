@@ -45,6 +45,7 @@ export interface SpeakOptions {
   rate: number;
   engine?: TtsEngineId;
   voice?: string;
+  partOfSpeech?: string;
   dialogue?: readonly TtsDialogueTurn[];
   /**
    * true iken seçili motor başarısız olursa yedek motora geçmek yerine
@@ -89,8 +90,12 @@ interface SpeechPreferences {
   turkishVoice: string;
 }
 
-const CLIENT_CACHE_NAME = "ingilizce-tts-audio-v3";
-const LEGACY_CACHE_NAMES = ["ingilizce-hd-tts-v1", "ingilizce-tts-audio-v2"] as const;
+const CLIENT_CACHE_NAME = "ingilizce-tts-audio-v4";
+const LEGACY_CACHE_NAMES = [
+  "ingilizce-hd-tts-v1",
+  "ingilizce-tts-audio-v2",
+  "ingilizce-tts-audio-v3",
+] as const;
 const MAX_OBJECT_URL_CACHE = 160;
 const MAX_PERSISTENT_CACHE_ENTRIES = 600;
 
@@ -549,9 +554,11 @@ function buildClientCacheKey(
   voice: string,
   accent: TtsSpeechLang,
   rate: number,
-  text: string
+  text: string,
+  partOfSpeech?: string
 ): string {
-  return `local-neural-v3::${voice}::${accent}::r${normalizeRateBucket(rate)}::${text}`;
+  const posTag = partOfSpeech ? partOfSpeech.trim().toLowerCase() : "";
+  return `local-neural-v4::${voice}::${accent}::r${normalizeRateBucket(rate)}::p${posTag}::${text}`;
 }
 
 function rememberMemoryBlob(key: string, blob: Blob): void {
@@ -690,6 +697,7 @@ async function produceLocalNeuralBlob(
     accent: TtsSpeechLang;
     text: string;
     rate?: number;
+    partOfSpeech?: string;
     allowAutoDownload?: boolean;
   },
   onProgress?: (progress: LocalNeuralDownloadProgress) => void
@@ -718,7 +726,8 @@ async function produceLocalNeuralBlob(
     effectiveVoice,
     params.accent,
     requestedRate,
-    params.text
+    params.text,
+    params.partOfSpeech
   );
 
   const memHit = memoryAudioCache.get(cacheKey);
@@ -739,7 +748,8 @@ async function produceLocalNeuralBlob(
     params.accent,
     onProgress,
     params.allowAutoDownload ?? false,
-    requestedRate
+    requestedRate,
+    params.partOfSpeech
   );
 
   const validated = await normalizeValidatedAudioBlob(rawBlob);
@@ -1097,7 +1107,11 @@ async function tryAutomaticFallback(
  * Bir sonraki kartın kelimesini veya Türkçe anlamını yalnızca ilgili yerel AI
  * ses paketi cihazda indiriliyse arka planda önbelleğe alır; 0 ms geçiş sağlar.
  */
-export function prefetchSpeech(text: string, accent: TtsSpeechLang): void {
+export function prefetchSpeech(
+  text: string,
+  accent: TtsSpeechLang,
+  partOfSpeech?: string
+): void {
   const cleanText = text.replace(/\s+/g, " ").trim();
   if (!cleanText || typeof window === "undefined") return;
 
@@ -1119,7 +1133,13 @@ export function prefetchSpeech(text: string, accent: TtsSpeechLang): void {
       ? resolvedVoice
       : stored[0];
 
-    const key = buildClientCacheKey(effectiveVoice, accent, 1, cleanText);
+    const key = buildClientCacheKey(
+      effectiveVoice,
+      accent,
+      1,
+      cleanText,
+      partOfSpeech
+    );
     if (memoryAudioCache.has(key) || prefetchInFlight.has(key)) return;
     prefetchInFlight.add(key);
     try {
@@ -1128,6 +1148,7 @@ export function prefetchSpeech(text: string, accent: TtsSpeechLang): void {
         accent,
         text: cleanText,
         rate: 1,
+        partOfSpeech,
         allowAutoDownload: false,
       });
     } catch {
@@ -1178,6 +1199,7 @@ export function speakText(text: string, opts: SpeakOptions): boolean {
           accent: opts.accent,
           text: cleanText,
           rate: opts.rate,
+          partOfSpeech: opts.partOfSpeech,
           allowAutoDownload: false,
         },
         opts.onDownloadProgress
@@ -1206,6 +1228,7 @@ export function speakText(text: string, opts: SpeakOptions): boolean {
               accent: opts.accent,
               text: cleanText,
               rate: opts.rate,
+              partOfSpeech: opts.partOfSpeech,
               allowAutoDownload: false,
             },
             opts.onDownloadProgress
