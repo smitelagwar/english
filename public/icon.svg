@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#261f10" />
+      <stop offset="60%" stop-color="#11110f" />
+      <stop offset="100%" stop-color="#0a0a09" />
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcd34d" />
+      <stop offset="55%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bgGlow)" />
+  <circle cx="256" cy="256" r="172" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="20" />
+  <circle
+    cx="256"
+    cy="256"
+    r="172"
+    fill="none"
+    stroke="url(#ringGrad)"
+    stroke-width="20"
+    stroke-linecap="round"
+    stroke-dasharray="780 320"
+    transform="rotate(-110 256 256)"
+  />
+  <text
+    x="256"
+    y="286"
+    text-anchor="middle"
+    font-family="sans-serif"
+    font-weight="700"
+    font-size="148"
+    letter-spacing="-6"
+    fill="#f6f5f0"
+  >
+    EN
+  </text>
+</svg>

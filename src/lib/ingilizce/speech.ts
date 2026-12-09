@@ -1,18 +1,69 @@
 import {
+  isLocalNeuralSupported,
+  listStoredLocalNeuralEnglishVoices,
+  listStoredLocalNeuralTurkishVoices,
+  synthesizeWithLocalNeural,
+  type LocalNeuralDownloadProgress,
+} from "./local-neural-tts";
+import {
+  DEFAULT_LOCAL_NEURAL_TR_VOICE,
   DEFAULT_TTS_ENGINE,
   DEFAULT_TTS_VOICE,
+  getVoiceSampleUrl,
+  resolveLocalNeuralTurkishVoiceId,
+  resolveLocalNeuralVoiceId,
   resolveVoiceForEngine,
   type TtsAccent,
   type TtsDialogueTurn,
   type TtsEngineId,
+  type TtsSpeechLang,
 } from "./tts-catalog";
 
+export type SpeakSpeedMode = "normal" | "slow";
+
+export const NORMAL_SPEAK_RATE = 1;
+export const SLOW_SPEAK_RATE = 0.68;
+
+/**
+ * Hoparlör düğmesine ardışık basışlarda hızı sırayla değiştirir:
+ * 1. basış -> Normal (1×), 2. basış -> Yavaş ve anlaşılır (0.68×),
+ * 3. basış -> Normal (1×)...
+ */
+export function getNextAlternatingSpeakMode(
+  previousMode: SpeakSpeedMode | null
+): SpeakSpeedMode {
+  return previousMode === "normal" ? "slow" : "normal";
+}
+
+export function getRateForSpeakMode(mode: SpeakSpeedMode): number {
+  return mode === "slow" ? SLOW_SPEAK_RATE : NORMAL_SPEAK_RATE;
+}
+
 export interface SpeakOptions {
-  accent: TtsAccent;
+  accent: TtsSpeechLang;
   rate: number;
   engine?: TtsEngineId;
   voice?: string;
   dialogue?: readonly TtsDialogueTurn[];
+  /**
+   * true iken seçili motor başarısız olursa yedek motora geçmek yerine
+   * hatayı doğrudan bildirir.
+   */
+  strict?: boolean;
+  onLoading?: () => void;
+  onDownloadProgress?: (progress: LocalNeuralDownloadProgress) => void;
+  onStart?: () => void;
+  onEnd?: () => void;
+  onFallback?: (info: {
+    from: TtsEngineId;
+    to: TtsEngineId;
+    reason: string;
+  }) => void;
+  onError?: (message: string) => void;
+}
+
+export interface VoiceSampleOptions {
+  rate?: number;
   onLoading?: () => void;
   onStart?: () => void;
   onEnd?: () => void;
@@ -26,17 +77,26 @@ export interface BrowserVoiceInfo {
   isNatural: boolean;
 }
 
+export interface CachedAudioStats {
+  count: number;
+  bytes: number;
+}
+
 interface SpeechPreferences {
   engine: TtsEngineId;
   voice: string;
+  turkishVoice: string;
 }
 
-const CLIENT_CACHE_NAME = "ingilizce-hd-tts-v1";
-const MAX_OBJECT_URL_CACHE = 150;
+const CLIENT_CACHE_NAME = "ingilizce-tts-audio-v2";
+const LEGACY_CACHE_NAME = "ingilizce-hd-tts-v1";
+const MAX_OBJECT_URL_CACHE = 160;
+const MAX_PERSISTENT_CACHE_ENTRIES = 600;
 
 let activePrefs: SpeechPreferences = {
   engine: DEFAULT_TTS_ENGINE,
   voice: DEFAULT_TTS_VOICE,
+  turkishVoice: DEFAULT_LOCAL_NEURAL_TR_VOICE,
 };
 
 let cachedVoices: SpeechSynthesisVoice[] = [];
@@ -44,22 +104,108 @@ let voicesListenerAttached = false;
 let activeUtterance: SpeechSynthesisUtterance | null = null;
 const voiceSubscribers = new Set<() => void>();
 
-let sharedAudio: HTMLAudioElement | null = null;
+let activeAudioEl: HTMLAudioElement | null = null;
+let sharedAudioContext: AudioContext | null = null;
+let activeBufferSource: AudioBufferSourceNode | null = null;
 let activeAbortController: AbortController | null = null;
 let activeSessionId = 0;
+let legacyCacheCleaned = false;
 
-const memoryAudioCache = new Map<string, string>();
-const inFlightClientFetches = new Map<string, Promise<Blob>>();
+const memoryAudioCache = new Map<string, Blob>();
+const sampleMemoryCache = new Map<string, Blob>();
+const prefetchInFlight = new Set<string>();
 
-export function configureSpeechPreferences(prefs: Partial<SpeechPreferences>): void {
+/**
+ * Bayt imzasından geçerli ses biçimini tespit eder; HTML hata sayfalarını veya
+ * bozuk/başlıksız verileri reddederek "Failed to load because no supported source
+ * was found" oynatma hatasını kökten önler.
+ */
+export function detectValidatedAudioMime(
+  bytes: Uint8Array
+): "audio/wav" | "audio/mpeg" | "audio/ogg" | "audio/webm" | null {
+  if (!bytes || bytes.length < 64) return null;
+
+  // RIFF....WAVE
+  if (
+    bytes.length > 44 &&
+    bytes[0] === 0x52 &&
+    bytes[1] === 0x49 &&
+    bytes[2] === 0x46 &&
+    bytes[3] === 0x46 &&
+    bytes[8] === 0x57 &&
+    bytes[9] === 0x41 &&
+    bytes[10] === 0x56 &&
+    bytes[11] === 0x45
+  ) {
+    return "audio/wav";
+  }
+
+  // OggS
+  if (
+    bytes[0] === 0x4f &&
+    bytes[1] === 0x67 &&
+    bytes[2] === 0x67 &&
+    bytes[3] === 0x53
+  ) {
+    return "audio/ogg";
+  }
+
+  // WebM / EBML
+  if (
+    bytes[0] === 0x1a &&
+    bytes[1] === 0x45 &&
+    bytes[2] === 0xdf &&
+    bytes[3] === 0xa3
+  ) {
+    return "audio/webm";
+  }
+
+  // MP3: ID3 etiketi
+  if (bytes[0] === 0x49 && bytes[1] === 0x44 && bytes[2] === 0x33) {
+    return "audio/mpeg";
+  }
+
+  // MP3: Ham MPEG çerçeve sync word (0xFF 0xE0..0xFF)
+  const scanLimit = Math.min(bytes.length - 1, 32);
+  for (let i = 0; i < scanLimit; i += 1) {
+    if (bytes[i] === 0xff && (bytes[i + 1] & 0xe0) === 0xe0) {
+      return "audio/mpeg";
+    }
+  }
+
+  return null;
+}
+
+async function normalizeValidatedAudioBlob(blob: Blob): Promise<Blob | null> {
+  if (!blob || blob.size < 64) return null;
+  try {
+    const headerSlice = await blob.slice(0, 64).arrayBuffer();
+    const detectedMime = detectValidatedAudioMime(new Uint8Array(headerSlice));
+    if (!detectedMime) return null;
+    if (blob.type === detectedMime) {
+      return blob;
+    }
+    return new Blob([blob], { type: detectedMime });
+  } catch {
+    return null;
+  }
+}
+
+export function configureSpeechPreferences(
+  prefs: Partial<SpeechPreferences>
+): void {
   const nextEngine = prefs.engine ?? activePrefs.engine;
   const nextVoice = resolveVoiceForEngine(
     nextEngine,
     prefs.voice ?? activePrefs.voice
   );
+  const nextTurkishVoice = resolveLocalNeuralTurkishVoiceId(
+    prefs.turkishVoice ?? activePrefs.turkishVoice
+  );
   activePrefs = {
     engine: nextEngine,
     voice: nextVoice,
+    turkishVoice: nextTurkishVoice,
   };
 }
 
@@ -132,13 +278,53 @@ export function subscribeSpeechVoices(listener: () => void): () => void {
 
 function scoreVoice(
   voice: SpeechSynthesisVoice,
-  targetAccent: TtsAccent
+  targetAccent: TtsSpeechLang
 ): number {
   const targetLang = normalizeSpeechLang(targetAccent);
   const voiceLang = normalizeSpeechLang(voice.lang || "");
   const nameLower = (voice.name || "").toLowerCase();
 
   let score = 0;
+
+  if (targetLang.startsWith("tr")) {
+    if (voiceLang === "tr-tr") {
+      score += 120;
+    } else if (voiceLang.startsWith("tr-") || voiceLang === "tr") {
+      score += 105;
+    } else {
+      return -1000;
+    }
+
+    if (
+      nameLower.includes("natural") ||
+      nameLower.includes("neural") ||
+      nameLower.includes("online") ||
+      nameLower.includes("premium") ||
+      nameLower.includes("enhanced")
+    ) {
+      score += 38;
+    }
+    if (
+      nameLower.includes("google") ||
+      nameLower.includes("yelda") ||
+      nameLower.includes("cem") ||
+      nameLower.includes("emel") ||
+      nameLower.includes("ahmet") ||
+      nameLower.includes("siri")
+    ) {
+      score += 24;
+    }
+    if (nameLower.includes("compact") || nameLower.includes("espeak")) {
+      score -= 40;
+    }
+    if (voice.localService) {
+      score += 6;
+    }
+    if (voice.default) {
+      score += 4;
+    }
+    return score;
+  }
 
   if (voiceLang === targetLang) {
     score += 120;
@@ -199,14 +385,14 @@ function scoreVoice(
 
 export function selectBestVoice(
   voices: readonly SpeechSynthesisVoice[],
-  accent: TtsAccent,
+  accent: TtsSpeechLang,
   preferredName?: string
 ): SpeechSynthesisVoice | null {
   if (!voices || voices.length === 0) return null;
 
   if (preferredName && preferredName !== "auto") {
     const exact = voices.find((v) => v.name === preferredName);
-    if (exact) return exact;
+    if (exact && scoreVoice(exact, accent) > 0) return exact;
   }
 
   let best: SpeechSynthesisVoice | null = null;
@@ -258,14 +444,21 @@ export function listBrowserEnglishVoices(
     });
 }
 
-function getSharedAudioElement(): HTMLAudioElement | null {
-  if (!isAudioPlaybackSupported()) return null;
-  if (!sharedAudio) {
-    sharedAudio = new Audio();
-    sharedAudio.preload = "auto";
-    sharedAudio.setAttribute("playsinline", "true");
+function getOrCreateAudioContext(): AudioContext | null {
+  if (typeof window === "undefined") return null;
+  const AudioCtx =
+    window.AudioContext ||
+    (window as unknown as { webkitAudioContext?: typeof AudioContext })
+      .webkitAudioContext;
+  if (!AudioCtx) return null;
+  if (!sharedAudioContext || sharedAudioContext.state === "closed") {
+    try {
+      sharedAudioContext = new AudioCtx();
+    } catch {
+      return null;
+    }
   }
-  return sharedAudio;
+  return sharedAudioContext;
 }
 
 export function unlockAudioPlayback(): void {
@@ -276,20 +469,53 @@ export function unlockAudioPlayback(): void {
       // Sessiz geçilir.
     }
   }
-  const audio = getSharedAudioElement();
-  if (audio && audio.paused && !audio.src) {
+  const ctx = getOrCreateAudioContext();
+  if (ctx && ctx.state === "suspended") {
+    void ctx.resume().catch(() => {});
+  }
+}
+
+function cleanupLegacyCacheOnce(): void {
+  if (legacyCacheCleaned || typeof caches === "undefined") return;
+  legacyCacheCleaned = true;
+  void caches.delete(LEGACY_CACHE_NAME).catch(() => {});
+}
+
+function stopHtmlAudioElement(): void {
+  if (!activeAudioEl) return;
+  const el = activeAudioEl;
+  activeAudioEl = null;
+  el.onplaying = null;
+  el.onended = null;
+  el.onerror = null;
+  const prevSrc = el.src;
+  try {
+    el.pause();
+    el.removeAttribute("src");
+    el.load();
+  } catch {
+    // Sessiz geçilir.
+  }
+  if (prevSrc && prevSrc.startsWith("blob:")) {
     try {
-      audio.load();
+      URL.revokeObjectURL(prevSrc);
     } catch {
       // Sessiz geçilir.
     }
   }
 }
 
-function clearAudioHandlers(audio: HTMLAudioElement): void {
-  audio.onplaying = null;
-  audio.onended = null;
-  audio.onerror = null;
+function stopBufferAudioSource(): void {
+  if (!activeBufferSource) return;
+  const src = activeBufferSource;
+  activeBufferSource = null;
+  src.onended = null;
+  try {
+    src.stop();
+    src.disconnect();
+  } catch {
+    // Zaten durmuş olabilir.
+  }
 }
 
 export function stopSpeech(): void {
@@ -299,15 +525,8 @@ export function stopSpeech(): void {
     activeAbortController = null;
   }
 
-  if (sharedAudio) {
-    clearAudioHandlers(sharedAudio);
-    try {
-      sharedAudio.pause();
-      sharedAudio.currentTime = 0;
-    } catch {
-      // Sessiz geçilir.
-    }
-  }
+  stopHtmlAudioElement();
+  stopBufferAudioSource();
 
   activeUtterance = null;
   if (!isSpeechSupported()) return;
@@ -319,35 +538,23 @@ export function stopSpeech(): void {
 }
 
 function buildClientCacheKey(
-  engine: Exclude<TtsEngineId, "browser">,
   voice: string,
-  accent: TtsAccent,
-  text: string,
-  dialogue?: readonly TtsDialogueTurn[]
+  accent: TtsSpeechLang,
+  text: string
 ): string {
-  const dialogueSig =
-    engine === "gemini-studio" && dialogue && dialogue.length >= 2
-      ? dialogue.map((t) => `${t.speaker}:${t.text}`).join("|")
-      : "";
-  return `${engine}::${voice}::${accent}::${dialogueSig || text}`;
+  return `local-neural::${voice}::${accent}::${text}`;
 }
 
-function rememberObjectUrl(key: string, url: string): void {
-  const existing = memoryAudioCache.get(key);
-  if (existing && existing !== url) {
-    URL.revokeObjectURL(existing);
+function rememberMemoryBlob(key: string, blob: Blob): void {
+  if (memoryAudioCache.has(key)) {
     memoryAudioCache.delete(key);
   }
-  memoryAudioCache.set(key, url);
+  memoryAudioCache.set(key, blob);
 
   while (memoryAudioCache.size > MAX_OBJECT_URL_CACHE) {
     const oldestKey = memoryAudioCache.keys().next().value;
     if (oldestKey === undefined) break;
-    const oldestUrl = memoryAudioCache.get(oldestKey);
     memoryAudioCache.delete(oldestKey);
-    if (oldestUrl) {
-      URL.revokeObjectURL(oldestUrl);
-    }
   }
 }
 
@@ -362,22 +569,40 @@ async function toCacheRequestUrl(cacheKey: string): Promise<string> {
     const hex = Array.from(new Uint8Array(hashBuf))
       .map((b) => b.toString(16).padStart(2, "0"))
       .join("");
-    return `${origin}/__tts-cache/${hex}`;
+    return `${origin}/__tts-cache-v2/${hex}`;
   }
-  return `${origin}/__tts-cache/${encodeURIComponent(cacheKey.slice(0, 180))}`;
+  return `${origin}/__tts-cache-v2/${encodeURIComponent(cacheKey.slice(0, 180))}`;
 }
 
 async function readPersistentAudioBlob(cacheKey: string): Promise<Blob | null> {
+  cleanupLegacyCacheOnce();
   if (typeof caches === "undefined") return null;
   try {
     const cache = await caches.open(CLIENT_CACHE_NAME);
     const reqUrl = await toCacheRequestUrl(cacheKey);
     const match = await cache.match(reqUrl);
     if (!match) return null;
-    const blob = await match.blob();
-    return blob.size > 64 ? blob : null;
+    const rawBlob = await match.blob();
+    const valid = await normalizeValidatedAudioBlob(rawBlob);
+    if (!valid) {
+      void cache.delete(reqUrl).catch(() => {});
+      return null;
+    }
+    return valid;
   } catch {
     return null;
+  }
+}
+
+async function deletePersistentAudioBlob(cacheKey: string): Promise<void> {
+  memoryAudioCache.delete(cacheKey);
+  if (typeof caches === "undefined") return;
+  try {
+    const cache = await caches.open(CLIENT_CACHE_NAME);
+    const reqUrl = await toCacheRequestUrl(cacheKey);
+    await cache.delete(reqUrl);
+  } catch {
+    // Sessiz geçilir.
   }
 }
 
@@ -385,6 +610,7 @@ async function writePersistentAudioBlob(
   cacheKey: string,
   blob: Blob
 ): Promise<void> {
+  cleanupLegacyCacheOnce();
   if (typeof caches === "undefined" || blob.size < 64) return;
   try {
     const cache = await caches.open(CLIENT_CACHE_NAME);
@@ -394,95 +620,380 @@ async function writePersistentAudioBlob(
       new Response(blob, {
         headers: {
           "Content-Type": blob.type || "audio/wav",
+          "X-Audio-Size": String(blob.size),
         },
       })
     );
+
+    const keys = await cache.keys();
+    if (keys.length > MAX_PERSISTENT_CACHE_ENTRIES) {
+      const overflow = keys.length - MAX_PERSISTENT_CACHE_ENTRIES;
+      await Promise.allSettled(
+        keys.slice(0, overflow).map((req) => cache.delete(req))
+      );
+    }
   } catch {
     // Depolama kotası veya gizli sekme kısıtında bellek önbelleği yeterlidir.
   }
 }
 
-async function fetchServerAudioUrl(
+export async function getCachedAudioStats(): Promise<CachedAudioStats> {
+  if (typeof caches === "undefined") {
+    return { count: 0, bytes: 0 };
+  }
+  try {
+    const cache = await caches.open(CLIENT_CACHE_NAME);
+    const keys = await cache.keys();
+    let bytes = 0;
+    for (const req of keys) {
+      const res = await cache.match(req);
+      if (!res) continue;
+      const headerSize = Number(res.headers.get("X-Audio-Size") ?? 0);
+      if (Number.isFinite(headerSize) && headerSize > 0) {
+        bytes += headerSize;
+      } else {
+        const blob = await res.blob();
+        bytes += blob.size;
+      }
+    }
+    return { count: keys.length, bytes };
+  } catch {
+    return { count: 0, bytes: 0 };
+  }
+}
+
+export async function clearCachedAudio(): Promise<void> {
+  memoryAudioCache.clear();
+  if (typeof caches === "undefined") return;
+  try {
+    await Promise.allSettled([
+      caches.delete(CLIENT_CACHE_NAME),
+      caches.delete(LEGACY_CACHE_NAME),
+    ]);
+  } catch {
+    // Sessiz geçilir.
+  }
+}
+
+async function produceLocalNeuralBlob(
   params: {
-    engine: Exclude<TtsEngineId, "browser">;
     voice: string;
-    accent: TtsAccent;
+    accent: TtsSpeechLang;
     text: string;
-    dialogue?: readonly TtsDialogueTurn[];
+    allowAutoDownload?: boolean;
   },
-  signal: AbortSignal
-): Promise<{ url: string; fromCache: boolean }> {
+  onProgress?: (progress: LocalNeuralDownloadProgress) => void
+): Promise<{ blob: Blob; cacheKey: string; fromCache: boolean }> {
+  const storedForLang =
+    params.accent === "tr-TR"
+      ? await listStoredLocalNeuralTurkishVoices()
+      : await listStoredLocalNeuralEnglishVoices();
+
+  const resolvedVoice =
+    params.accent === "tr-TR"
+      ? resolveLocalNeuralTurkishVoiceId(params.voice, storedForLang)
+      : resolveLocalNeuralVoiceId(params.voice, params.accent, storedForLang);
+
+  // Kullanıcı belirli bir ses seçmişse ama henüz indirmediyse ve başka bir ses indirilmişse,
+  // akışı bozmamak için aynı dilde indirilmiş bir sesi kullan.
+  const effectiveVoice =
+    !params.allowAutoDownload &&
+    storedForLang.length > 0 &&
+    !storedForLang.includes(resolvedVoice)
+      ? storedForLang[0]
+      : resolvedVoice;
+
   const cacheKey = buildClientCacheKey(
-    params.engine,
-    params.voice,
+    effectiveVoice,
     params.accent,
-    params.text,
-    params.dialogue
+    params.text
   );
 
   const memHit = memoryAudioCache.get(cacheKey);
   if (memHit) {
-    memoryAudioCache.delete(cacheKey);
-    memoryAudioCache.set(cacheKey, memHit);
-    return { url: memHit, fromCache: true };
+    rememberMemoryBlob(cacheKey, memHit);
+    return { blob: memHit, cacheKey, fromCache: true };
   }
 
   const persistentBlob = await readPersistentAudioBlob(cacheKey);
   if (persistentBlob) {
-    const url = URL.createObjectURL(persistentBlob);
-    rememberObjectUrl(cacheKey, url);
-    return { url, fromCache: true };
+    rememberMemoryBlob(cacheKey, persistentBlob);
+    return { blob: persistentBlob, cacheKey, fromCache: true };
   }
 
-  let pending = inFlightClientFetches.get(cacheKey);
-  if (!pending) {
-    pending = (async () => {
-      const response = await fetch("/api/tts", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          text: params.text,
-          engine: params.engine,
-          voice: params.voice,
-          accent: params.accent,
-          ...(params.dialogue && params.dialogue.length >= 2
-            ? { dialogue: params.dialogue }
-            : {}),
-        }),
-        signal,
-      });
+  const { blob: rawBlob } = await synthesizeWithLocalNeural(
+    params.text,
+    effectiveVoice,
+    params.accent,
+    onProgress,
+    params.allowAutoDownload ?? false
+  );
 
-      if (!response.ok) {
-        let errMessage = `Ses sunucusu yanıt vermedi (${response.status}).`;
-        try {
-          const data = (await response.json()) as { error?: string };
-          if (typeof data?.error === "string" && data.error.trim()) {
-            errMessage = data.error;
+  const validated = await normalizeValidatedAudioBlob(rawBlob);
+  if (!validated) {
+    throw new Error("Yerel yapay zekâ ses verisi doğrulanamadı.");
+  }
+
+  rememberMemoryBlob(cacheKey, validated);
+  void writePersistentAudioBlob(cacheKey, validated);
+  return { blob: validated, cacheKey, fromCache: false };
+}
+
+/**
+ * Web Audio API üzerinden ArrayBuffer oynatma (HTMLAudioElement'in blob: URL
+ * veya kodek kısıtına takıldığı tarayıcı/WebView/iOS ortamlarında kusursuz yedek).
+ */
+async function playWithWebAudio(
+  blob: Blob,
+  rate: number,
+  sessionId: number,
+  onStart?: () => void,
+  onEnd?: () => void
+): Promise<void> {
+  const ctx = getOrCreateAudioContext();
+  if (!ctx) {
+    throw new Error("Web Audio API kullanılamıyor.");
+  }
+  if (ctx.state === "suspended") {
+    await ctx.resume();
+  }
+  const arrayBuffer = await blob.arrayBuffer();
+  const audioBuffer = await ctx.decodeAudioData(arrayBuffer.slice(0));
+
+  if (sessionId !== activeSessionId) {
+    return;
+  }
+
+  stopBufferAudioSource();
+  const source = ctx.createBufferSource();
+  source.buffer = audioBuffer;
+  source.playbackRate.value = Math.max(0.5, Math.min(1.5, rate));
+  source.connect(ctx.destination);
+  activeBufferSource = source;
+
+  let settled = false;
+  const finish = () => {
+    if (settled) return;
+    settled = true;
+    if (activeBufferSource === source) {
+      activeBufferSource = null;
+    }
+    if (sessionId === activeSessionId) {
+      onEnd?.();
+    }
+  };
+
+  source.onended = finish;
+  onStart?.();
+  source.start(0);
+}
+
+/**
+ * Doğrulanmış ses Blob'unu önce preservesPitch destekli HTMLAudioElement ile
+ * oynatır; NotSupportedError veya medya yükleme hatasında otomatik olarak
+ * Web Audio API (AudioContext.decodeAudioData) yoluna geçer.
+ */
+async function playValidatedBlob(
+  blob: Blob,
+  rate: number,
+  sessionId: number,
+  callbacks: {
+    onStart?: () => void;
+    onEnd?: () => void;
+  }
+): Promise<void> {
+  if (sessionId !== activeSessionId) return;
+
+  const safeRate = Math.max(0.5, Math.min(1.5, rate));
+
+  if (isAudioPlaybackSupported()) {
+    try {
+      await new Promise<void>((resolve, reject) => {
+        stopHtmlAudioElement();
+        const objectUrl = URL.createObjectURL(blob);
+        const audio = new Audio();
+        audio.preload = "auto";
+        audio.setAttribute("playsinline", "true");
+        activeAudioEl = audio;
+
+        let started = false;
+        let finished = false;
+
+        const revokeAndClean = () => {
+          audio.onplaying = null;
+          audio.onended = null;
+          audio.onerror = null;
+          if (activeAudioEl === audio) {
+            activeAudioEl = null;
           }
-        } catch {
-          // JSON değilse varsayılan hata mesajı korunur.
+          try {
+            URL.revokeObjectURL(objectUrl);
+          } catch {
+            // Sessiz geçilir.
+          }
+        };
+
+        const finish = () => {
+          if (finished) return;
+          finished = true;
+          revokeAndClean();
+          if (sessionId === activeSessionId) {
+            callbacks.onEnd?.();
+          }
+        };
+
+        audio.onplaying = () => {
+          if (sessionId !== activeSessionId) {
+            finish();
+            return;
+          }
+          if (!started) {
+            started = true;
+            callbacks.onStart?.();
+            resolve();
+          }
+        };
+
+        audio.onended = finish;
+        audio.onerror = () => {
+          if (!started) {
+            revokeAndClean();
+            reject(new Error("HTMLAudioElement medya kaynağını yükleyemedi."));
+          } else {
+            finish();
+          }
+        };
+
+        audio.src = objectUrl;
+        audio.defaultPlaybackRate = safeRate;
+        audio.playbackRate = safeRate;
+
+        const pitchedAudio = audio as HTMLAudioElement & {
+          preservesPitch?: boolean;
+          mozPreservesPitch?: boolean;
+          webkitPreservesPitch?: boolean;
+        };
+        if ("preservesPitch" in pitchedAudio) {
+          pitchedAudio.preservesPitch = true;
         }
-        throw new Error(errMessage);
-      }
+        if ("mozPreservesPitch" in pitchedAudio) {
+          pitchedAudio.mozPreservesPitch = true;
+        }
+        if ("webkitPreservesPitch" in pitchedAudio) {
+          pitchedAudio.webkitPreservesPitch = true;
+        }
 
-      const blob = await response.blob();
-      if (blob.size < 64) {
-        throw new Error("Sunucudan boş ses verisi döndü.");
+        audio.load();
+        const playPromise = audio.play();
+        if (playPromise && typeof playPromise.then === "function") {
+          playPromise
+            .then(() => {
+              if (!started && sessionId === activeSessionId) {
+                started = true;
+                callbacks.onStart?.();
+                resolve();
+              }
+            })
+            .catch((playErr: unknown) => {
+              if (!started) {
+                revokeAndClean();
+                reject(playErr);
+              }
+            });
+        }
+      });
+      return;
+    } catch (htmlErr: unknown) {
+      if (sessionId !== activeSessionId) return;
+      if (htmlErr instanceof DOMException && htmlErr.name === "AbortError") {
+        return;
       }
-      void writePersistentAudioBlob(cacheKey, blob);
-      return blob;
-    })();
-
-    inFlightClientFetches.set(cacheKey, pending);
-    void pending.finally(() => {
-      inFlightClientFetches.delete(cacheKey);
-    });
+      await playWithWebAudio(
+        blob,
+        safeRate,
+        sessionId,
+        callbacks.onStart,
+        callbacks.onEnd
+      );
+      return;
+    }
   }
 
-  const blob = await pending;
-  const url = URL.createObjectURL(blob);
-  rememberObjectUrl(cacheKey, url);
-  return { url, fromCache: false };
+  await playWithWebAudio(
+    blob,
+    safeRate,
+    sessionId,
+    callbacks.onStart,
+    callbacks.onEnd
+  );
+}
+
+/**
+ * Herhangi bir Piper sesinin gerçek önizleme kaydını (MP3, ~85 KB) 63 MB
+ * modeli indirmeye gerek kalmadan anında oynatır.
+ */
+export function playVoiceSample(
+  voiceId: string,
+  opts: VoiceSampleOptions = {}
+): boolean {
+  const sampleUrl = getVoiceSampleUrl(voiceId);
+  if (!sampleUrl || typeof window === "undefined") {
+    opts.onError?.("Bu ses için önizleme kaydı bulunamadı.");
+    opts.onEnd?.();
+    return false;
+  }
+
+  stopSpeech();
+  const sessionId = activeSessionId;
+  const controller = new AbortController();
+  activeAbortController = controller;
+
+  if (!sampleMemoryCache.has(voiceId)) {
+    opts.onLoading?.();
+  }
+
+  void (async () => {
+    try {
+      let blob = sampleMemoryCache.get(voiceId) ?? null;
+      if (!blob) {
+        const res = await fetch(sampleUrl, { signal: controller.signal });
+        if (!res.ok) {
+          throw new Error(`Ses önizlemesi yüklenemedi (${res.status}).`);
+        }
+        const raw = await res.blob();
+        const validated = await normalizeValidatedAudioBlob(raw);
+        if (!validated) {
+          throw new Error("Önizleme ses dosyası doğrulanamadı.");
+        }
+        blob = validated;
+        sampleMemoryCache.set(voiceId, blob);
+      }
+
+      if (sessionId !== activeSessionId || controller.signal.aborted) {
+        return;
+      }
+
+      await playValidatedBlob(blob, opts.rate ?? 1, sessionId, {
+        onStart: opts.onStart,
+        onEnd: opts.onEnd,
+      });
+    } catch (err: unknown) {
+      if (sessionId !== activeSessionId || controller.signal.aborted) {
+        return;
+      }
+      if (err instanceof DOMException && err.name === "AbortError") {
+        return;
+      }
+      opts.onError?.(
+        err instanceof Error && err.message
+          ? err.message
+          : "Ses önizlemesi oynatılamadı."
+      );
+      opts.onEnd?.();
+    }
+  })();
+
+  return true;
 }
 
 function speakWithBrowser(
@@ -547,6 +1058,71 @@ function speakWithBrowser(
   }
 }
 
+async function tryAutomaticFallback(
+  cleanText: string,
+  failedEngine: TtsEngineId,
+  reason: string,
+  opts: SpeakOptions,
+  sessionId: number,
+  signal: AbortSignal
+): Promise<boolean> {
+  if (sessionId !== activeSessionId || signal.aborted) {
+    return false;
+  }
+
+  // Yerel Nöral paket henüz indirilmemişse sessizce Cihaz Sesi'ne geç (%100 çevrimdışı).
+  if (failedEngine !== "browser" && isSpeechSupported()) {
+    opts.onFallback?.({ from: failedEngine, to: "browser", reason });
+    return speakWithBrowser(cleanText, opts, "auto", sessionId);
+  }
+
+  return false;
+}
+
+/**
+ * Bir sonraki kartın kelimesini veya Türkçe anlamını yalnızca ilgili yerel AI
+ * ses paketi cihazda indiriliyse arka planda önbelleğe alır; 0 ms geçiş sağlar.
+ */
+export function prefetchSpeech(text: string, accent: TtsSpeechLang): void {
+  const cleanText = text.replace(/\s+/g, " ").trim();
+  if (!cleanText || typeof window === "undefined") return;
+
+  const { engine, voice, turkishVoice } = activePrefs;
+  if (engine !== "local-neural" || !isLocalNeuralSupported()) return;
+
+  void (async () => {
+    const stored =
+      accent === "tr-TR"
+        ? await listStoredLocalNeuralTurkishVoices()
+        : await listStoredLocalNeuralEnglishVoices();
+    if (stored.length === 0) return;
+
+    const resolvedVoice =
+      accent === "tr-TR"
+        ? resolveLocalNeuralTurkishVoiceId(turkishVoice, stored)
+        : resolveLocalNeuralVoiceId(voice, accent, stored);
+    const effectiveVoice = stored.includes(resolvedVoice)
+      ? resolvedVoice
+      : stored[0];
+
+    const key = buildClientCacheKey(effectiveVoice, accent, cleanText);
+    if (memoryAudioCache.has(key) || prefetchInFlight.has(key)) return;
+    prefetchInFlight.add(key);
+    try {
+      await produceLocalNeuralBlob({
+        voice: effectiveVoice,
+        accent,
+        text: cleanText,
+        allowAutoDownload: false,
+      });
+    } catch {
+      // Arka plan ön-yükleme hatası sessiz geçilir.
+    } finally {
+      prefetchInFlight.delete(key);
+    }
+  })();
+}
+
 export function speakText(text: string, opts: SpeakOptions): boolean {
   const cleanText = text.replace(/\s+/g, " ").trim();
   if (!cleanText) {
@@ -554,98 +1130,78 @@ export function speakText(text: string, opts: SpeakOptions): boolean {
   }
 
   const engine = opts.engine ?? activePrefs.engine;
-  const voice = resolveVoiceForEngine(
-    engine,
-    opts.voice ?? (opts.engine ? undefined : activePrefs.voice)
-  );
+  const isTurkish = opts.accent === "tr-TR";
+  const voice =
+    engine === "local-neural" && isTurkish
+      ? resolveLocalNeuralTurkishVoiceId(opts.voice ?? activePrefs.turkishVoice)
+      : resolveVoiceForEngine(
+          engine,
+          opts.voice ?? (opts.engine ? undefined : activePrefs.voice)
+        );
 
   stopSpeech();
   const sessionId = activeSessionId;
 
   if (engine === "browser") {
-    return speakWithBrowser(cleanText, opts, voice, sessionId);
-  }
-
-  const audio = getSharedAudioElement();
-  if (!audio) {
-    return false;
+    return speakWithBrowser(
+      cleanText,
+      opts,
+      isTurkish ? "auto" : voice,
+      sessionId
+    );
   }
 
   const controller = new AbortController();
   activeAbortController = controller;
-
-  const cacheKey = buildClientCacheKey(
-    engine,
-    voice,
-    opts.accent,
-    cleanText,
-    opts.dialogue
-  );
-  if (!memoryAudioCache.has(cacheKey)) {
-    opts.onLoading?.();
-  }
+  opts.onLoading?.();
 
   void (async () => {
     try {
-      const { url } = await fetchServerAudioUrl(
+      const result = await produceLocalNeuralBlob(
         {
-          engine,
           voice,
           accent: opts.accent,
           text: cleanText,
-          dialogue: opts.dialogue,
+          allowAutoDownload: false,
         },
-        controller.signal
+        opts.onDownloadProgress
       );
 
       if (sessionId !== activeSessionId || controller.signal.aborted) {
         return;
       }
 
-      clearAudioHandlers(audio);
-      audio.src = url;
-      const safeRate = Math.max(0.5, Math.min(1.5, opts.rate));
-      audio.defaultPlaybackRate = safeRate;
-      audio.playbackRate = safeRate;
-      const pitchedAudio = audio as HTMLAudioElement & {
-        preservesPitch?: boolean;
-        mozPreservesPitch?: boolean;
-        webkitPreservesPitch?: boolean;
-      };
-      if ("preservesPitch" in pitchedAudio) {
-        pitchedAudio.preservesPitch = true;
-      }
-      if ("mozPreservesPitch" in pitchedAudio) {
-        pitchedAudio.mozPreservesPitch = true;
-      }
-      if ("webkitPreservesPitch" in pitchedAudio) {
-        pitchedAudio.webkitPreservesPitch = true;
-      }
-
-      let ended = false;
-      const finish = () => {
-        if (ended) return;
-        ended = true;
-        clearAudioHandlers(audio);
-        if (sessionId === activeSessionId) {
-          opts.onEnd?.();
+      try {
+        await playValidatedBlob(result.blob, opts.rate, sessionId, {
+          onStart: opts.onStart,
+          onEnd: opts.onEnd,
+        });
+      } catch (playErr: unknown) {
+        if (sessionId !== activeSessionId || controller.signal.aborted) {
+          return;
         }
-      };
-
-      audio.onplaying = () => {
-        if (sessionId === activeSessionId) {
-          opts.onStart?.();
+        if (result.fromCache) {
+          await deletePersistentAudioBlob(result.cacheKey);
+          const fresh = await produceLocalNeuralBlob(
+            {
+              voice,
+              accent: opts.accent,
+              text: cleanText,
+              allowAutoDownload: false,
+            },
+            opts.onDownloadProgress
+          );
+          if (sessionId !== activeSessionId || controller.signal.aborted) {
+            return;
+          }
+          await playValidatedBlob(fresh.blob, opts.rate, sessionId, {
+            onStart: opts.onStart,
+            onEnd: opts.onEnd,
+          });
+          return;
         }
-      };
-      audio.onended = finish;
-      audio.onerror = () => {
-        if (sessionId === activeSessionId) {
-          opts.onError?.("Ses dosyası oynatılamadı.");
-        }
-        finish();
-      };
-
-      await audio.play();
+        throw playErr;
+      }
     } catch (err: unknown) {
       if (sessionId !== activeSessionId || controller.signal.aborted) {
         return;
@@ -653,10 +1209,26 @@ export function speakText(text: string, opts: SpeakOptions): boolean {
       if (err instanceof DOMException && err.name === "AbortError") {
         return;
       }
+
       const message =
         err instanceof Error && err.message
           ? err.message
-          : "HD ses servisine ulaşılamadı.";
+          : "Ses oynatılamadı.";
+
+      if (!opts.strict) {
+        const recovered = await tryAutomaticFallback(
+          cleanText,
+          engine,
+          message,
+          opts,
+          sessionId,
+          controller.signal
+        );
+        if (recovered) {
+          return;
+        }
+      }
+
       opts.onError?.(message);
       opts.onEnd?.();
     }

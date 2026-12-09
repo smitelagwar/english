@@ -13,11 +13,6 @@ import { SCREEN_TRANSITION } from "@/lib/ingilizce/motion-presets";
 import { configureSpeechPreferences } from "@/lib/ingilizce/speech";
 import { useEnglishStore } from "@/lib/ingilizce/storage";
 import {
-  exportProgressJson,
-  formatUnknownForClipboard,
-  parseProgressJson,
-} from "@/lib/ingilizce/sync";
-import {
   applyThemeToDocument,
   getDocumentResolvedTheme,
   subscribeSystemTheme,
@@ -33,6 +28,7 @@ import type {
 } from "@/lib/ingilizce/types";
 import { DeckList } from "./deck-list";
 import { FreshStartLoader } from "./fresh-start-loader";
+import { OfflineBanner } from "./pwa-controls";
 import { SettingsSheet } from "./settings-sheet";
 import { StudyScreen } from "./study-screen";
 import { WordList } from "./word-list";
@@ -86,8 +82,13 @@ export function EnglishApp() {
     configureSpeechPreferences({
       engine: store.settings.ttsEngine,
       voice: store.settings.ttsVoice,
+      turkishVoice: store.settings.ttsTurkishVoice,
     });
-  }, [store.settings.ttsEngine, store.settings.ttsVoice]);
+  }, [
+    store.settings.ttsEngine,
+    store.settings.ttsTurkishVoice,
+    store.settings.ttsVoice,
+  ]);
 
   useEffect(() => {
     let active = true;
@@ -227,77 +228,6 @@ export function EnglishApp() {
     setSessionVersion((v) => v + 1);
   }, [activeDeck, store]);
 
-  const handleExportJson = useCallback(() => {
-    const json = exportProgressJson(
-      store.progress,
-      store.settings,
-      store.deckCursor
-    );
-    const blob = new Blob([json], { type: "application/json;charset=utf-8" });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement("a");
-    const stamp = new Date().toISOString().slice(0, 10);
-    link.href = url;
-    link.download = `ingilizce-yedek-${stamp}.json`;
-    document.body.appendChild(link);
-    link.click();
-    link.remove();
-    URL.revokeObjectURL(url);
-    toast.success("Yedek indirildi.");
-  }, [store.deckCursor, store.progress, store.settings]);
-
-  const handleImportJsonFile = useCallback(
-    (file: File) => {
-      void file
-        .text()
-        .then((raw) => {
-          const parsed = parseProgressJson(raw);
-          const { added, updated } = store.mergeImportedProgress(
-            parsed.progress,
-            parsed.settings,
-            parsed.deckCursor
-          );
-          if (screen === "study") {
-            setSessionVersion((v) => v + 1);
-          }
-          toast.success(
-            `Yedek birleştirildi (${added} yeni, ${updated} güncel).`
-          );
-        })
-        .catch((err: unknown) => {
-          toast.error(
-            err instanceof Error ? err.message : "Yedek dosyası okunamadı."
-          );
-        });
-    },
-    [screen, store]
-  );
-
-  const handleCopyUnknown = useCallback(() => {
-    if (!bundle) return;
-    const text = formatUnknownForClipboard(bundle, store.progress);
-    if (!text) {
-      toast.info("Bilmiyorum olarak işaretlenmiş kart yok.");
-      return;
-    }
-    if (
-      typeof navigator !== "undefined" &&
-      navigator.clipboard &&
-      typeof navigator.clipboard.writeText === "function"
-    ) {
-      void navigator.clipboard
-        .writeText(text)
-        .then(() => {
-          toast.success("Bilmediklerim listesi panoya kopyalandı.");
-        })
-        .catch(() => {
-          toast.error("Panoya kopyalanamadı.");
-        });
-    } else {
-      toast.error("Bu tarayıcı pano kopyalamayı desteklemiyor.");
-    }
-  }, [bundle, store.progress]);
-
   const handleResetAll = useCallback(() => {
     store.resetAllProgress();
     setSessionVersion((v) => v + 1);
@@ -338,8 +268,10 @@ export function EnglishApp() {
         <WordLookupProvider bundle={bundle}>
           <div
             data-testid="english-app"
-            className="app-atmosphere relative h-full w-full overflow-hidden text-foreground"
+            className="app-atmosphere relative flex h-full w-full flex-col overflow-hidden text-foreground"
           >
+            <OfflineBanner />
+            <div className="relative min-h-0 flex-1 overflow-hidden">
             <AnimatePresence mode="wait" initial={false}>
               {screen === "decks" ? (
                 <motion.div
@@ -417,6 +349,7 @@ export function EnglishApp() {
                 </motion.div>
               ) : null}
             </AnimatePresence>
+            </div>
 
             <SettingsSheet
               open={settingsOpen}
@@ -427,9 +360,6 @@ export function EnglishApp() {
               onUpdateSettings={handleUpdateSettings}
               onJumpToSection={handleJumpToSection}
               onRestartDeck={handleRestartDeck}
-              onExportJson={handleExportJson}
-              onImportJsonFile={handleImportJsonFile}
-              onCopyUnknown={handleCopyUnknown}
               onResetAll={handleResetAll}
             />
           </div>

@@ -3,12 +3,6 @@ import express from "express";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import {
-  hasGeminiTtsConfigured,
-  parseTtsRequest,
-  synthesizeSpeech,
-  TtsServiceError,
-} from "./src/server/tts-service.ts";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -18,45 +12,44 @@ const IS_PROD = process.env.NODE_ENV === "production";
 async function startServer() {
   const app = express();
   app.disable("x-powered-by");
-  app.use(express.json({ limit: "32kb" }));
 
-  app.get("/api/tts/status", (_req, res) => {
-    const geminiReady = hasGeminiTtsConfigured();
-    res.json({
-      engines: {
-        "gemini-hd": geminiReady,
-        "gemini-studio": geminiReady,
-        "google-neural": true,
-        browser: true,
+  const piperWasmDir = path.resolve(
+    __dirname,
+    IS_PROD ? "dist/piper-wasm" : "public/piper-wasm"
+  );
+  app.use(
+    "/piper-wasm",
+    express.static(piperWasmDir, {
+      maxAge: "365d",
+      immutable: true,
+      setHeaders: (res, filePath) => {
+        res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
+        if (filePath.endsWith(".mjs") || filePath.endsWith(".js")) {
+          res.setHeader("Content-Type", "text/javascript; charset=utf-8");
+        } else if (filePath.endsWith(".wasm")) {
+          res.setHeader("Content-Type", "application/wasm");
+        } else if (filePath.endsWith(".data")) {
+          res.setHeader("Content-Type", "application/octet-stream");
+        }
       },
-    });
-  });
+    })
+  );
 
-  app.post("/api/tts", async (req, res) => {
-    try {
-      const parsed = parseTtsRequest(req.body);
-      const result = await synthesizeSpeech(parsed);
-
-      res.status(200);
-      res.setHeader("Content-Type", result.mimeType);
-      res.setHeader("Content-Length", String(result.audio.length));
-      res.setHeader("Cache-Control", "public, max-age=86400");
-      res.setHeader("X-TTS-Engine", result.engine);
-      res.setHeader("X-TTS-Voice", result.voice);
-      res.setHeader("X-TTS-Cache", result.cacheHit ? "HIT" : "MISS");
-      res.send(result.audio);
-    } catch (err: unknown) {
-      if (err instanceof TtsServiceError) {
-        res.status(err.status).json({ error: err.message });
-        return;
-      }
-      const message =
-        err instanceof Error && err.message
-          ? err.message
-          : "Ses üretilirken beklenmeyen bir hata oluştu.";
-      res.status(500).json({ error: message });
-    }
-  });
+  const voiceSamplesDir = path.resolve(
+    __dirname,
+    IS_PROD ? "dist/voice-samples" : "public/voice-samples"
+  );
+  app.use(
+    "/voice-samples",
+    express.static(voiceSamplesDir, {
+      maxAge: "365d",
+      immutable: true,
+      setHeaders: (res) => {
+        res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
+        res.setHeader("Content-Type", "audio/mpeg");
+      },
+    })
+  );
 
   if (!IS_PROD) {
     const { createServer: createViteServer } = await import("vite");
@@ -73,11 +66,7 @@ async function startServer() {
         maxAge: "1d",
       })
     );
-    app.get("*", (req, res, next) => {
-      if (req.path.startsWith("/api/")) {
-        next();
-        return;
-      }
+    app.get("*", (_req, res) => {
       const indexFile = path.join(distDir, "index.html");
       if (fs.existsSync(indexFile)) {
         res.sendFile(indexFile);

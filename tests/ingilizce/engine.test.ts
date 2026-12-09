@@ -22,6 +22,7 @@ import {
 import {
   buildListeningPlan,
   estimateSpeechDurationMs,
+  formatTurkishMeaningForSpeech,
   getSpeechSafetyTimeoutMs,
 } from "../../src/lib/ingilizce/listening";
 import {
@@ -32,26 +33,33 @@ import {
   parseDialogueTurns,
 } from "../../src/lib/ingilizce/phrase-drill";
 import {
+  detectValidatedAudioMime,
+  getNextAlternatingSpeakMode,
+  getRateForSpeakMode,
   isSpeechSupported,
+  NORMAL_SPEAK_RATE,
   normalizeSpeechLang,
   selectBestVoice,
+  SLOW_SPEAK_RATE,
 } from "../../src/lib/ingilizce/speech";
+import { sanitizeTextForLocalNeural } from "../../src/lib/ingilizce/local-neural-tts";
 import {
+  ALL_DOWNLOADABLE_LOCAL_NEURAL_VOICES,
+  DEFAULT_LOCAL_NEURAL_TR_VOICE,
   DEFAULT_TTS_ENGINE,
   DEFAULT_TTS_VOICE,
+  DOWNLOADABLE_LOCAL_NEURAL_VOICES,
   getDefaultVoiceForEngine,
   getPresetVoicesForEngine,
-  pickDialoguePartnerVoice,
+  getVoiceSampleUrl,
+  isTtsEngineId,
+  LOCAL_NEURAL_TR_VOICES,
+  resolveLocalNeuralTurkishVoiceId,
+  resolveLocalNeuralVoiceId,
   resolveVoiceForEngine,
+  summarizeDownloadedVoices,
   TTS_ENGINES,
 } from "../../src/lib/ingilizce/tts-catalog";
-import {
-  buildGeminiStylePrompt,
-  buildTtsCacheKey,
-  parseTtsRequest,
-  splitTextForGoogleTts,
-  TtsServiceError,
-} from "../../src/server/tts-service";
 import {
   buildSentenceSlides,
   clampSlideIndex,
@@ -628,81 +636,128 @@ test("settings & sync: direction ve order ayarları korunur, eski v1 yedeklerle 
   assert.equal(parsed.settings?.order, "shuffle");
 });
 
-test("listening: EN→TR, TR→EN spoiler-siz sıra, revealImmediate, zamanlama ve ayar varsayılanları", () => {
+test("listening: EN→TR (İngilizce kelime → Türkçe anlam → İngilizce cümle), TR→EN, revealImmediate ve Türkçe temizleme", () => {
   const pvItem = {
     w: "get up",
+    tr: "kalkmak; uyanmak (yataktan) / ayağa kalkmak, doğrulmak",
     ex: "I hit snooze three times before I finally got up.",
   };
-  const plainItem = { w: "above" };
+  const plainItem = { w: "above", tr: "yukarıda, üstünde" };
 
-  // EN → TR (örnek cümleli + speakExample açık)
+  assert.equal(
+    formatTurkishMeaningForSpeech(pvItem.tr),
+    "kalkmak, uyanmak, ayağa kalkmak"
+  );
+  assert.equal(formatTurkishMeaningForSpeech("geçit (bilişim); giriş kapısı"), "geçit, giriş kapısı");
+  assert.equal(formatTurkishMeaningForSpeech(""), "");
+
+  // EN → TR (İngilizce kelime → bekle → aç → Türkçe anlam → İngilizce örnek cümle)
   const enTrWithEx = buildListeningPlan(pvItem, {
     direction: "en-tr",
     revealImmediate: false,
     pauseSec: 2,
+    speakTurkish: true,
     speakExample: true,
   });
   assert.deepEqual(enTrWithEx, [
-    { type: "speak", text: "get up", phase: "word" },
+    { type: "speak", text: "get up", phase: "word", lang: "en" },
     { type: "wait", ms: 2000, phase: "think" },
     { type: "reveal" },
-    { type: "wait", ms: 350, phase: "gap" },
+    { type: "wait", ms: 260, phase: "gap" },
+    {
+      type: "speak",
+      text: "kalkmak, uyanmak, ayağa kalkmak",
+      phase: "meaning",
+      lang: "tr",
+    },
+    { type: "wait", ms: 450, phase: "gap" },
     {
       type: "speak",
       text: "I hit snooze three times before I finally got up.",
       phase: "example",
+      lang: "en",
     },
-    { type: "wait", ms: 1600, phase: "reveal" },
+    { type: "wait", ms: 1500, phase: "reveal" },
   ]);
 
-  // EN → TR (örnek cümlesiz veya speakExample kapalı)
+  // EN → TR (örnek cümlesiz, Türkçe anlam okunur)
   const enTrPlain = buildListeningPlan(plainItem, {
     direction: "en-tr",
     revealImmediate: false,
     pauseSec: 3,
+    speakTurkish: true,
     speakExample: true,
   });
   assert.deepEqual(enTrPlain, [
-    { type: "speak", text: "above", phase: "word" },
+    { type: "speak", text: "above", phase: "word", lang: "en" },
     { type: "wait", ms: 3000, phase: "think" },
     { type: "reveal" },
-    { type: "wait", ms: 2000, phase: "reveal" },
+    { type: "wait", ms: 260, phase: "gap" },
+    { type: "speak", text: "yukarıda, üstünde", phase: "meaning", lang: "tr" },
+    { type: "wait", ms: 1800, phase: "reveal" },
   ]);
 
   const enTrNoExSpeak = buildListeningPlan(pvItem, {
     direction: "en-tr",
     revealImmediate: false,
     pauseSec: 4,
+    speakTurkish: false,
     speakExample: false,
   });
   assert.ok(!enTrNoExSpeak.some((s) => s.type === "speak" && s.phase === "example"));
+  assert.ok(!enTrNoExSpeak.some((s) => s.type === "speak" && s.phase === "meaning"));
   assert.deepEqual(enTrNoExSpeak[1], { type: "wait", ms: 4000, phase: "think" });
 
-  // TR → EN: önce bekleme (spoiler yok), sonra reveal, ancak ondan sonra İngilizce okuma
+  // TR → EN: önce Türkçe anlam okunur, sonra bekleme (İngilizce spoiler yok), sonra reveal ve İngilizce
   const trEnPlan = buildListeningPlan(pvItem, {
     direction: "tr-en",
     revealImmediate: false,
     pauseSec: 2,
+    speakTurkish: true,
     speakExample: true,
   });
-  assert.deepEqual(trEnPlan[0], { type: "wait", ms: 2000, phase: "think" });
-  assert.deepEqual(trEnPlan[1], { type: "reveal" });
-  assert.deepEqual(trEnPlan[2], { type: "speak", text: "get up", phase: "word" });
-  assert.deepEqual(trEnPlan[4], {
+  assert.deepEqual(trEnPlan[0], {
+    type: "speak",
+    text: "kalkmak, uyanmak, ayağa kalkmak",
+    phase: "meaning",
+    lang: "tr",
+  });
+  assert.deepEqual(trEnPlan[1], { type: "wait", ms: 2000, phase: "think" });
+  assert.deepEqual(trEnPlan[2], { type: "reveal" });
+  assert.deepEqual(trEnPlan[3], {
+    type: "speak",
+    text: "get up",
+    phase: "word",
+    lang: "en",
+  });
+  assert.deepEqual(trEnPlan[5], {
     type: "speak",
     text: "I hit snooze three times before I finally got up.",
     phase: "example",
+    lang: "en",
   });
 
-  // revealImmediate: reveal adımı yok, kelime + örnek okunur, sonra beklenir
+  // revealImmediate: reveal adımı yok; kelime → Türkçe anlam → örnek okunur, sonra beklenir
   const immediatePlan = buildListeningPlan(pvItem, {
     direction: "en-tr",
     revealImmediate: true,
     pauseSec: 3,
+    speakTurkish: true,
     speakExample: true,
   });
   assert.ok(!immediatePlan.some((s) => s.type === "reveal"));
-  assert.deepEqual(immediatePlan[0], { type: "speak", text: "get up", phase: "word" });
+  assert.deepEqual(immediatePlan[0], {
+    type: "speak",
+    text: "get up",
+    phase: "word",
+    lang: "en",
+  });
+  assert.deepEqual(immediatePlan[2], {
+    type: "speak",
+    text: "kalkmak, uyanmak, ayağa kalkmak",
+    phase: "meaning",
+    lang: "tr",
+  });
   assert.deepEqual(immediatePlan[immediatePlan.length - 1], {
     type: "wait",
     ms: 3000,
@@ -721,16 +776,23 @@ test("listening: EN→TR, TR→EN spoiler-siz sıra, revealImmediate, zamanlama 
   const safety = getSpeechSafetyTimeoutMs("get up", 1);
   assert.ok(safety >= 4500 && safety <= 14000);
 
-  // Varsayılan ayarlar: dinleme modu kesinlikle kapalı olmalı (varsayılan arayüz sade kalır)
+  // Varsayılan ayarlar: dinleme modu kapalı, Türkçe anlam okuma açık
   assert.equal(DEFAULT_ENGLISH_SETTINGS.listeningMode, false);
   assert.equal(DEFAULT_ENGLISH_SETTINGS.listeningPauseSec, 2);
+  assert.equal(DEFAULT_ENGLISH_SETTINGS.listeningSpeakTurkish, true);
   assert.equal(DEFAULT_ENGLISH_SETTINGS.listeningSpeakExample, true);
+  assert.equal(
+    DEFAULT_ENGLISH_SETTINGS.ttsTurkishVoice,
+    DEFAULT_LOCAL_NEURAL_TR_VOICE
+  );
 
-  // Eski ayarlardan normalize ve JSON yedek round-trip
+  // Eski ayarlardan normalize
   const fromLegacy = normalizeSettings({ accent: "en-US" });
   assert.equal(fromLegacy.listeningMode, false);
   assert.equal(fromLegacy.listeningPauseSec, 2);
+  assert.equal(fromLegacy.listeningSpeakTurkish, true);
   assert.equal(fromLegacy.listeningSpeakExample, true);
+  assert.equal(fromLegacy.ttsTurkishVoice, DEFAULT_LOCAL_NEURAL_TR_VOICE);
 
   const customListening = normalizeSettings({
     listeningMode: true,
@@ -2758,106 +2820,182 @@ test("phrase-chunks (Stage 4 & Global QA): C1-C2 kalıpları ve tüm 32.768 cüm
   );
 });
 
-test("tts: motor kataloğu, konuşmacı eşleştirme, ayar normalizasyonu ve yedekleme uyumu", () => {
-  assert.equal(TTS_ENGINES.length, 4);
-  assert.equal(DEFAULT_ENGLISH_SETTINGS.ttsEngine, DEFAULT_TTS_ENGINE);
-  assert.equal(DEFAULT_ENGLISH_SETTINGS.ttsVoice, DEFAULT_TTS_VOICE);
+test("tts: yalnızca çevrimdışı motorlar, anında önizleme örnekleri, ses yönetimi ve eski ayar geçişi", () => {
+  assert.equal(TTS_ENGINES.length, 2);
+  assert.deepEqual(
+    TTS_ENGINES.map((e) => e.id),
+    ["local-neural", "browser"]
+  );
+  assert.equal(DEFAULT_TTS_ENGINE, "local-neural");
+  assert.equal(DEFAULT_TTS_VOICE, "auto");
+  assert.equal(DEFAULT_LOCAL_NEURAL_TR_VOICE, "tr_TR-dfki-medium");
+  assert.equal(DEFAULT_ENGLISH_SETTINGS.ttsEngine, "local-neural");
+  assert.equal(DEFAULT_ENGLISH_SETTINGS.ttsVoice, "auto");
+
+  // İnternet/API anahtarı gerektiren eski motorlar artık reddedilip local-neural'a geçmeli
+  assert.equal(isTtsEngineId("local-neural"), true);
+  assert.equal(isTtsEngineId("browser"), true);
+  assert.equal(isTtsEngineId("google-neural"), false);
+  assert.equal(isTtsEngineId("gemini-hd"), false);
+  assert.equal(isTtsEngineId("gemini-studio"), false);
+
+  for (const legacyEngine of ["google-neural", "gemini-hd", "gemini-studio"]) {
+    const migrated = normalizeSettings({
+      ttsEngine: legacyEngine as unknown as "local-neural",
+      ttsVoice: "Kore",
+    });
+    assert.equal(migrated.ttsEngine, "local-neural");
+    assert.equal(migrated.ttsVoice, "auto");
+  }
 
   const fromLegacy = normalizeSettings({ accent: "en-GB", rate: 0.75 });
-  assert.equal(fromLegacy.ttsEngine, "gemini-hd");
-  assert.equal(fromLegacy.ttsVoice, "Kore");
+  assert.equal(fromLegacy.ttsEngine, "local-neural");
+  assert.equal(fromLegacy.ttsVoice, "auto");
 
-  const invalid = normalizeSettings({
-    ttsEngine: "invalid-engine" as unknown as "gemini-hd",
-    ttsVoice: "NonExistentVoice",
-  });
-  assert.equal(invalid.ttsEngine, "gemini-hd");
-  assert.equal(invalid.ttsVoice, "Kore");
-
-  const studio = normalizeSettings({
-    ttsEngine: "gemini-studio",
-    ttsVoice: "Puck",
-  });
-  assert.equal(studio.ttsEngine, "gemini-studio");
-  assert.equal(studio.ttsVoice, "Puck");
-  assert.notEqual(pickDialoguePartnerVoice("Puck"), "Puck");
-  assert.notEqual(pickDialoguePartnerVoice("Kore"), "Kore");
-  assert.equal(getPresetVoicesForEngine("gemini-hd").length, 8);
-  assert.equal(getPresetVoicesForEngine("google-neural").length, 6);
-  assert.equal(getDefaultVoiceForEngine("google-neural"), "auto");
-  assert.equal(resolveVoiceForEngine("google-neural", "en-AU"), "en-AU");
-  assert.equal(resolveVoiceForEngine("google-neural", "bad"), "auto");
+  assert.equal(getPresetVoicesForEngine("local-neural").length, 7);
+  assert.equal(DOWNLOADABLE_LOCAL_NEURAL_VOICES.length, 6);
+  assert.equal(LOCAL_NEURAL_TR_VOICES.length, 3);
+  assert.equal(ALL_DOWNLOADABLE_LOCAL_NEURAL_VOICES.length, 9);
+  assert.equal(getDefaultVoiceForEngine("local-neural"), "auto");
+  assert.equal(getDefaultVoiceForEngine("browser"), "auto");
+  assert.equal(
+    resolveVoiceForEngine("local-neural", "en_GB-alba-medium"),
+    "en_GB-alba-medium"
+  );
+  assert.equal(resolveVoiceForEngine("local-neural", "unknown"), "auto");
   assert.equal(resolveVoiceForEngine("browser", "Samantha"), "Samantha");
+
+  // Tüm 9 Piper sesi için indirmeden dinlenebilir gerçek MP3 örneği diskte mevcut ve geçerli olmalı
+  for (const voice of ALL_DOWNLOADABLE_LOCAL_NEURAL_VOICES) {
+    const url = getVoiceSampleUrl(voice.id);
+    assert.equal(url, `/voice-samples/${voice.id}.mp3`);
+    const diskPath = path.resolve(
+      process.cwd(),
+      "public",
+      "voice-samples",
+      `${voice.id}.mp3`
+    );
+    assert.equal(fs.existsSync(diskPath), true, `Örnek dosya eksik: ${diskPath}`);
+    const bytes = fs.readFileSync(diskPath);
+    assert.ok(bytes.length > 20_000, `Örnek dosya çok küçük: ${voice.id}`);
+    assert.equal(
+      detectValidatedAudioMime(bytes),
+      "audio/mpeg",
+      `Geçersiz MP3 imzası: ${voice.id}`
+    );
+  }
+  assert.equal(getVoiceSampleUrl("non-existent-voice"), null);
+
+  // Depolama özeti
+  const summary = summarizeDownloadedVoices([
+    "en_US-lessac-medium",
+    "en_GB-alba-medium",
+    "tr_TR-dfki-medium",
+  ]);
+  assert.deepEqual(summary, {
+    count: 3,
+    englishCount: 2,
+    turkishCount: 1,
+    estimatedMb: 189,
+  });
+
+  // Yerel nöral (Piper) otomatik aksan ve indirilmiş ses önceliği
+  assert.equal(resolveLocalNeuralVoiceId("auto", "en-US", []), "en_US-lessac-medium");
+  assert.equal(resolveLocalNeuralVoiceId("auto", "en-GB", []), "en_GB-alba-medium");
+  assert.equal(
+    resolveLocalNeuralVoiceId("auto", "en-US", ["en_US-ryan-medium"]),
+    "en_US-ryan-medium"
+  );
+  assert.equal(
+    resolveLocalNeuralVoiceId("auto", "en-GB", ["en_US-lessac-medium"]),
+    "en_US-lessac-medium"
+  );
+  assert.equal(
+    resolveLocalNeuralVoiceId("en_GB-alan-medium", "en-US", ["en_US-lessac-medium"]),
+    "en_GB-alan-medium"
+  );
+  assert.equal(resolveLocalNeuralTurkishVoiceId(undefined, []), "tr_TR-dfki-medium");
+  assert.equal(
+    resolveLocalNeuralTurkishVoiceId("tr_TR-fahrettin-medium", []),
+    "tr_TR-fahrettin-medium"
+  );
+  assert.equal(
+    resolveLocalNeuralTurkishVoiceId("invalid", ["tr_TR-fettah-medium"]),
+    "tr_TR-fettah-medium"
+  );
+
+  // Yerel nöral metin temizleme
+  assert.equal(
+    sanitizeTextForLocalNeural("  I’m “ready” — let’s\u0007 go!  "),
+    'I\'m "ready" ,  let\'s go!'.replace(/\s+/g, " ")
+  );
+
+  // İstemci ses bayt doğrulaması (bozuk HTML/JSON yanıtları reddetmeli)
+  const fakeWav = Buffer.alloc(128);
+  fakeWav.write("RIFF", 0, "ascii");
+  fakeWav.write("WAVE", 8, "ascii");
+  assert.equal(detectValidatedAudioMime(fakeWav), "audio/wav");
+
+  const fakeMp3Id3 = Buffer.concat([Buffer.from("ID3"), Buffer.alloc(128)]);
+  assert.equal(detectValidatedAudioMime(fakeMp3Id3), "audio/mpeg");
+
+  const fakeMp3Sync = Buffer.alloc(128);
+  fakeMp3Sync[0] = 0xff;
+  fakeMp3Sync[1] = 0xf3;
+  assert.equal(detectValidatedAudioMime(fakeMp3Sync), "audio/mpeg");
+
+  const fakeOgg = Buffer.concat([Buffer.from("OggS"), Buffer.alloc(128)]);
+  assert.equal(detectValidatedAudioMime(fakeOgg), "audio/ogg");
+
+  const fakeWebm = Buffer.concat([Buffer.from([0x1a, 0x45, 0xdf, 0xa3]), Buffer.alloc(128)]);
+  assert.equal(detectValidatedAudioMime(fakeWebm), "audio/webm");
+
+  const fakeHtml = Buffer.from("<!doctype html><html><body>Too Many Requests - 429</body></html>".repeat(2));
+  assert.equal(detectValidatedAudioMime(fakeHtml), null);
+  assert.equal(detectValidatedAudioMime(Buffer.alloc(20)), null);
+
+  const trVoicePick = selectBestVoice(
+    [
+      { name: "Samantha", lang: "en-US", localService: true, default: false } as SpeechSynthesisVoice,
+      { name: "Yelda", lang: "tr-TR", localService: true, default: false } as SpeechSynthesisVoice,
+    ],
+    "tr-TR"
+  );
+  assert.equal(trVoicePick?.name, "Yelda");
 
   const exported = exportProgressJson(
     {},
     {
       ...DEFAULT_ENGLISH_SETTINGS,
-      ttsEngine: "google-neural",
-      ttsVoice: "en-GB",
+      ttsEngine: "local-neural",
+      ttsVoice: "en_GB-alba-medium",
     },
     createDefaultDeckCursors()
   );
   const parsed = parseProgressJson(exported);
-  assert.equal(parsed.settings?.ttsEngine, "google-neural");
-  assert.equal(parsed.settings?.ttsVoice, "en-GB");
+  assert.equal(parsed.settings?.ttsEngine, "local-neural");
+  assert.equal(parsed.settings?.ttsVoice, "en_GB-alba-medium");
 });
 
-test("tts-server: istek doğrulama, önbellek anahtarı, stil istemi ve Google TTS parçalama", () => {
-  const single = parseTtsRequest({
-    text: "  I'm burned out — I really need to get away.  ",
-    engine: "gemini-hd",
-    voice: "Aoede",
-    accent: "en-GB",
-  });
-  assert.equal(single.engine, "gemini-hd");
-  assert.equal(single.voice, "Aoede");
-  assert.equal(single.accent, "en-GB");
-  assert.equal(single.text, "I'm burned out — I really need to get away.");
+test("speech: hoparlör her basışta normal (1×) ve yavaş (0.68×) arasında sırayla geçiş yapar", () => {
+  assert.equal(NORMAL_SPEAK_RATE, 1);
+  assert.ok(SLOW_SPEAK_RATE < 0.75 && SLOW_SPEAK_RATE >= 0.6);
 
-  const dialogueReq = parseTtsRequest({
-    text: "Are you coming? Honestly I am tired.",
-    engine: "gemini-studio",
-    voice: "Kore",
-    accent: "en-US",
-    dialogue: [
-      { speaker: "A", text: "Are you coming?" },
-      { speaker: "B", text: "Honestly I am tired." },
-    ],
-  });
-  assert.equal(dialogueReq.dialogue?.length, 2);
-  assert.notEqual(
-    buildTtsCacheKey(single),
-    buildTtsCacheKey(dialogueReq)
-  );
+  const click1 = getNextAlternatingSpeakMode(null);
+  assert.equal(click1, "normal");
+  assert.equal(getRateForSpeakMode(click1), NORMAL_SPEAK_RATE);
 
-  assert.throws(
-    () => parseTtsRequest({ text: "hello", engine: "browser" }),
-    (err: unknown) => err instanceof TtsServiceError && err.status === 400
-  );
-  assert.throws(
-    () => parseTtsRequest({ text: "   ", engine: "gemini-hd" }),
-    (err: unknown) => err instanceof TtsServiceError && err.status === 400
-  );
-  assert.throws(
-    () => parseTtsRequest({ text: "a".repeat(505), engine: "gemini-hd" }),
-    (err: unknown) => err instanceof TtsServiceError && err.status === 400
-  );
+  const click2 = getNextAlternatingSpeakMode(click1);
+  assert.equal(click2, "slow");
+  assert.equal(getRateForSpeakMode(click2), SLOW_SPEAK_RATE);
 
-  assert.match(buildGeminiStylePrompt("gemini-hd", "en-GB", "get away"), /British/);
-  assert.match(
-    buildGeminiStylePrompt("gemini-studio", "en-US", "We got slightly behind after the outage."),
-    /American/
-  );
+  const click3 = getNextAlternatingSpeakMode(click2);
+  assert.equal(click3, "normal");
+  assert.equal(getRateForSpeakMode(click3), NORMAL_SPEAK_RATE);
 
-  const longText =
-    "Missing just one week of lectures made it really tough to avoid getting behind on assignments, and even after staying up late every single night, I still felt completely overwhelmed by the sheer amount of reading left to catch up on before Friday.";
-  const chunks = splitTextForGoogleTts(longText, 120);
-  assert.ok(chunks.length >= 2);
-  for (const chunk of chunks) {
-    assert.ok(chunk.length <= 120, `Parça 120 karakteri aştı: ${chunk.length}`);
-  }
-  assert.equal(chunks.join(" "), longText);
+  const click4 = getNextAlternatingSpeakMode(click3);
+  assert.equal(click4, "slow");
+  assert.equal(getRateForSpeakMode(click4), SLOW_SPEAK_RATE);
 });
 
 test("theme: mod doğrulama, sistem çözümleme, ayar normalizasyonu ve yedekleme gidiş-dönüşü", () => {

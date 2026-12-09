@@ -8,35 +8,47 @@ import {
   type PanInfo,
 } from "motion/react";
 import {
+  HardDrive,
   Loader2,
   Monitor,
   Moon,
   Square,
   Sun,
   Volume2,
+  WifiOff,
   X,
 } from "lucide-react";
 import { toast } from "sonner";
 import { getDeckMeta, getDeckSections } from "@/lib/ingilizce/deck";
+import { isLexiconCachedOffline } from "@/lib/ingilizce/lexicon-loader";
+import {
+  isLocalNeuralSupported,
+  listStoredLocalNeuralVoices,
+  subscribeLocalNeuralStorage,
+} from "@/lib/ingilizce/local-neural-tts";
 import {
   SPRING_BUTTON,
   SPRING_SHEET,
   SPRING_TAB,
 } from "@/lib/ingilizce/motion-presets";
+import { useOnlineStatus } from "@/lib/ingilizce/pwa";
 import {
+  clearCachedAudio,
+  getCachedAudioStats,
   listBrowserEnglishVoices,
   speakText,
   stopSpeech,
   subscribeSpeechVoices,
   unlockAudioPlayback,
   type BrowserVoiceInfo,
+  type CachedAudioStats,
 } from "@/lib/ingilizce/speech";
 import {
   getDefaultVoiceForEngine,
-  getPresetVoicesForEngine,
+  getLocalNeuralVoiceMeta,
+  resolveLocalNeuralTurkishVoiceId,
   resolveVoiceForEngine,
   TTS_ENGINES,
-  TTS_PREVIEW_DIALOGUE,
   TTS_PREVIEW_SINGLE_TEXT,
   type TtsEngineId,
 } from "@/lib/ingilizce/tts-catalog";
@@ -46,6 +58,8 @@ import type {
   LexiconBundle,
 } from "@/lib/ingilizce/types";
 import { cn } from "@/lib/utils";
+import { PWAInstallButton } from "./pwa-controls";
+import { VoiceManager, type VoiceManagerTab } from "./voice-manager";
 
 export interface SettingsSheetProps {
   open: boolean;
@@ -56,9 +70,6 @@ export interface SettingsSheetProps {
   onUpdateSettings: (patch: Partial<EnglishSettings>) => void;
   onJumpToSection: (section: string) => void;
   onRestartDeck: () => void;
-  onExportJson: () => void;
-  onImportJsonFile: (file: File) => void;
-  onCopyUnknown: () => void;
   onResetAll: () => void;
 }
 
@@ -117,7 +128,9 @@ function ToggleRow({
 export function SettingsSheet(props: SettingsSheetProps) {
   return (
     <AnimatePresence>
-      {props.open ? <SettingsSheetContent key="settings-sheet-open" {...props} /> : null}
+      {props.open ? (
+        <SettingsSheetContent key="settings-sheet-open" {...props} />
+      ) : null}
     </AnimatePresence>
   );
 }
@@ -130,18 +143,26 @@ function SettingsSheetContent({
   onUpdateSettings,
   onJumpToSection,
   onRestartDeck,
-  onExportJson,
-  onImportJsonFile,
-  onCopyUnknown,
   onResetAll,
 }: SettingsSheetProps) {
   const [confirmReset, setConfirmReset] = useState(false);
-  const [previewState, setPreviewState] = useState<"idle" | "loading" | "playing">("idle");
+  const [browserPreviewState, setBrowserPreviewState] = useState<
+    "idle" | "loading" | "playing"
+  >("idle");
   const [browserVoices, setBrowserVoices] = useState<BrowserVoiceInfo[]>(() =>
     listBrowserEnglishVoices(settings.accent)
   );
-  const fileInputRef = useRef<HTMLInputElement | null>(null);
+  const [storedLocalVoices, setStoredLocalVoices] = useState<string[]>([]);
+  const [voiceManagerTab, setVoiceManagerTab] = useState<VoiceManagerTab>("en");
+  const [audioCacheStats, setAudioCacheStats] = useState<CachedAudioStats>({
+    count: 0,
+    bytes: 0,
+  });
+  const [lexiconOfflineReady, setLexiconOfflineReady] = useState(false);
+  const isOnline = useOnlineStatus();
+  const localNeuralSupported = isLocalNeuralSupported();
   const mountedRef = useRef(true);
+  const voiceManagerAnchorRef = useRef<HTMLDivElement | null>(null);
   const dragControls = useDragControls();
   const [isMobileViewport, setIsMobileViewport] = useState(() =>
     typeof window !== "undefined" ? window.innerWidth < 768 : true
@@ -178,6 +199,31 @@ function SettingsSheetContent({
     };
   }, [settings.accent]);
 
+  // Yerel indirilen Nöral sesleri ve çevrimdışı depolama istatistiklerini yükle.
+  useEffect(() => {
+    let active = true;
+
+    const refreshLocalState = () => {
+      void listStoredLocalNeuralVoices().then((ids) => {
+        if (active) setStoredLocalVoices(ids);
+      });
+      void getCachedAudioStats().then((stats) => {
+        if (active) setAudioCacheStats(stats);
+      });
+      void isLexiconCachedOffline().then((ready) => {
+        if (active) setLexiconOfflineReady(ready);
+      });
+    };
+
+    refreshLocalState();
+    const unsubStorage = subscribeLocalNeuralStorage(refreshLocalState);
+
+    return () => {
+      active = false;
+      unsubStorage();
+    };
+  }, []);
+
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
@@ -191,75 +237,90 @@ function SettingsSheetContent({
   const handleSelectEngine = (nextEngine: TtsEngineId) => {
     if (nextEngine === settings.ttsEngine) return;
     stopSpeech();
-    setPreviewState("idle");
-    const keepGeminiVoice =
-      (settings.ttsEngine === "gemini-hd" ||
-        settings.ttsEngine === "gemini-studio") &&
-      (nextEngine === "gemini-hd" || nextEngine === "gemini-studio");
-    const nextVoice = keepGeminiVoice
-      ? resolveVoiceForEngine(nextEngine, settings.ttsVoice)
-      : getDefaultVoiceForEngine(nextEngine);
-    onUpdateSettings({ ttsEngine: nextEngine, ttsVoice: nextVoice });
+    setBrowserPreviewState("idle");
+    onUpdateSettings({
+      ttsEngine: nextEngine,
+      ttsVoice: getDefaultVoiceForEngine(nextEngine),
+    });
   };
 
-  const handleSelectVoice = (nextVoice: string) => {
-    stopSpeech();
-    setPreviewState("idle");
-    onUpdateSettings({ ttsVoice: nextVoice });
+  const handleClearAudioCache = async () => {
+    await clearCachedAudio();
+    if (mountedRef.current) {
+      setAudioCacheStats({ count: 0, bytes: 0 });
+    }
+    toast.success("Ses önbelleği temizlendi.");
   };
 
-  const handlePreviewVoice = () => {
-    if (previewState !== "idle") {
+  const handlePreviewBrowserVoice = () => {
+    if (browserPreviewState !== "idle") {
       stopSpeech();
-      setPreviewState("idle");
+      setBrowserPreviewState("idle");
       return;
     }
 
     unlockAudioPlayback();
-    const isStudioDialogue = settings.ttsEngine === "gemini-studio";
-    const previewText = isStudioDialogue
-      ? TTS_PREVIEW_DIALOGUE.map((t) => t.text).join(" ")
-      : TTS_PREVIEW_SINGLE_TEXT;
-
-    const started = speakText(previewText, {
+    const started = speakText(TTS_PREVIEW_SINGLE_TEXT, {
       accent: settings.accent,
       rate: settings.rate,
-      engine: settings.ttsEngine,
+      engine: "browser",
       voice: settings.ttsVoice,
-      dialogue: isStudioDialogue ? TTS_PREVIEW_DIALOGUE : undefined,
+      strict: true,
       onLoading: () => {
         if (mountedRef.current) {
-          setPreviewState("loading");
+          setBrowserPreviewState("loading");
         }
       },
       onStart: () => {
         if (mountedRef.current) {
-          setPreviewState("playing");
+          setBrowserPreviewState("playing");
         }
       },
       onEnd: () => {
         if (mountedRef.current) {
-          setPreviewState("idle");
+          setBrowserPreviewState("idle");
         }
       },
       onError: (message) => {
         if (mountedRef.current) {
-          setPreviewState("idle");
+          setBrowserPreviewState("idle");
         }
         toast.error(message);
       },
     });
 
     if (started) {
-      setPreviewState((prev) => (prev === "idle" ? "playing" : prev));
+      setBrowserPreviewState((prev) => (prev === "idle" ? "playing" : prev));
     } else {
-      setPreviewState("idle");
+      setBrowserPreviewState("idle");
     }
   };
 
-  const presetVoices = getPresetVoicesForEngine(settings.ttsEngine);
-  const resolvedVoice = resolveVoiceForEngine(
-    settings.ttsEngine,
+  const handleOpenTurkishVoicesInManager = () => {
+    if (settings.ttsEngine !== "local-neural") {
+      onUpdateSettings({ ttsEngine: "local-neural" });
+    }
+    setVoiceManagerTab("tr");
+    requestAnimationFrame(() => {
+      voiceManagerAnchorRef.current?.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest",
+      });
+    });
+  };
+
+  const storedTurkishVoices = storedLocalVoices.filter((id) =>
+    id.startsWith("tr_TR-")
+  );
+  const resolvedTurkishId = resolveLocalNeuralTurkishVoiceId(
+    settings.ttsTurkishVoice,
+    storedTurkishVoices
+  );
+  const resolvedTurkishMeta = getLocalNeuralVoiceMeta(resolvedTurkishId);
+  const isTurkishVoiceStored = storedTurkishVoices.includes(resolvedTurkishId);
+
+  const resolvedBrowserVoice = resolveVoiceForEngine(
+    "browser",
     settings.ttsVoice
   );
   const activeEngineMeta = TTS_ENGINES.find((e) => e.id === settings.ttsEngine);
@@ -301,9 +362,9 @@ function SettingsSheetContent({
         dragElastic={{ top: 0.05, bottom: 0.48 }}
         onDragEnd={handleSheetDragEnd}
         onClick={(event) => event.stopPropagation()}
-        className="glass-sheet flex max-h-[88dvh] w-full flex-col overflow-hidden rounded-t-[30px] md:h-full md:max-h-none md:w-[396px] md:rounded-l-[28px] md:rounded-tr-none"
+        className="glass-sheet flex max-h-[88dvh] w-full flex-col overflow-hidden rounded-t-[30px] md:h-full md:max-h-none md:w-[412px] md:rounded-l-[28px] md:rounded-tr-none"
       >
-        {/* Vaul tarzı sürüklenebilir başlık ve tutamaç */}
+        {/* Sürüklenebilir başlık ve tutamaç */}
         <div
           onPointerDown={(event) => {
             if (isMobileViewport) {
@@ -391,12 +452,12 @@ function SettingsSheetContent({
           </section>
 
           {/* Ses */}
-          <section className="space-y-3.5 border-t border-border/70 pt-4">
+          <section className="space-y-4 border-t border-border/70 pt-4">
             <h3 className="text-xs font-medium tracking-wider text-muted-foreground uppercase">
               Ses
             </h3>
 
-            {/* Ses motoru seçimi */}
+            {/* Çevrimdışı Ses Motoru Seçimi (yalnızca internetsiz & anahtarsız 2 motor) */}
             <div className="space-y-2">
               <div className="flex items-baseline justify-between gap-2">
                 <span className="text-sm text-foreground">Ses motoru</span>
@@ -406,6 +467,7 @@ function SettingsSheetContent({
                   </span>
                 ) : null}
               </div>
+
               <div
                 role="radiogroup"
                 aria-label="Ses motoru"
@@ -422,15 +484,28 @@ function SettingsSheetContent({
                       data-testid={`setting-tts-engine-${engine.id}`}
                       onClick={() => handleSelectEngine(engine.id)}
                       className={cn(
-                        "flex min-h-[68px] flex-col items-start justify-between rounded-2xl border px-3.5 py-2.5 text-left transition-all touch-manipulation active:scale-[0.98]",
+                        "flex min-h-[76px] flex-col items-start justify-between rounded-2xl border px-3.5 py-2.5 text-left transition-all touch-manipulation active:scale-[0.985]",
                         selected
                           ? "border-amber-500/65 bg-amber-500/14 text-foreground shadow-xs"
                           : "glass-panel text-foreground/90 hover:border-foreground/20"
                       )}
                     >
-                      <span className="text-[13px] font-semibold leading-tight">
-                        {engine.label}
-                      </span>
+                      <div className="flex w-full items-center justify-between gap-1.5">
+                        <span className="text-[13px] font-semibold leading-tight">
+                          {engine.label}
+                        </span>
+                        {engine.id === "local-neural" ? (
+                          <WifiOff
+                            className={cn(
+                              "h-3.5 w-3.5 shrink-0",
+                              storedLocalVoices.length > 0
+                                ? "text-emerald-600 dark:text-emerald-400"
+                                : "text-muted-foreground/75"
+                            )}
+                            aria-hidden="true"
+                          />
+                        ) : null}
+                      </div>
                       <span className="mt-1 text-[11px] leading-snug text-muted-foreground">
                         {engine.description}
                       </span>
@@ -440,29 +515,55 @@ function SettingsSheetContent({
               </div>
             </div>
 
-            {/* Konuşmacı / Ses seçimi + Sesi dene */}
-            <div className="space-y-2">
-              <label
-                htmlFor="tts-voice-select"
-                className="block text-sm text-foreground"
-              >
-                {settings.ttsEngine === "google-neural"
-                  ? "Bölge sesi"
-                  : settings.ttsEngine === "browser"
-                    ? "Cihaz sesi"
-                    : "Konuşmacı"}
-              </label>
-              <div className="flex items-center gap-2">
-                <select
-                  id="tts-voice-select"
-                  data-testid="setting-tts-voice"
-                  value={resolvedVoice}
-                  onChange={(event) => handleSelectVoice(event.target.value)}
-                  className="glass-control h-11 min-h-[44px] min-w-0 flex-1 rounded-2xl px-3.5 text-sm text-foreground outline-none focus-visible:border-amber-500/80"
-                >
-                  {settings.ttsEngine === "browser" ? (
-                    <>
-                      <option value="auto" className="bg-background text-foreground">
+            {/* Nöral Çevrimdışı için tam Ses Yönetimi / Cihaz Sesi için ses seçici */}
+            <div ref={voiceManagerAnchorRef}>
+              {settings.ttsEngine === "local-neural" ? (
+                <VoiceManager
+                  activeTab={voiceManagerTab}
+                  onTabChange={setVoiceManagerTab}
+                  activeEnglishVoice={settings.ttsVoice}
+                  activeTurkishVoice={settings.ttsTurkishVoice}
+                  accent={settings.accent}
+                  storedVoices={storedLocalVoices}
+                  onStoredVoicesChange={setStoredLocalVoices}
+                  onSelectEnglishVoice={(voiceId, nextAccent) => {
+                    stopSpeech();
+                    onUpdateSettings({
+                      ttsVoice: voiceId,
+                      accent: nextAccent,
+                    });
+                  }}
+                  onSelectTurkishVoice={(voiceId) => {
+                    stopSpeech();
+                    onUpdateSettings({ ttsTurkishVoice: voiceId });
+                  }}
+                  isOnline={isOnline}
+                  isSupported={localNeuralSupported}
+                />
+              ) : (
+                <div className="space-y-2">
+                  <label
+                    htmlFor="tts-voice-select"
+                    className="block text-sm text-foreground"
+                  >
+                    Cihaz sesi
+                  </label>
+                  <div className="flex items-center gap-2">
+                    <select
+                      id="tts-voice-select"
+                      data-testid="setting-tts-voice"
+                      value={resolvedBrowserVoice}
+                      onChange={(event) => {
+                        stopSpeech();
+                        setBrowserPreviewState("idle");
+                        onUpdateSettings({ ttsVoice: event.target.value });
+                      }}
+                      className="glass-control h-11 min-h-[44px] min-w-0 flex-1 rounded-2xl px-3.5 text-sm text-foreground outline-none focus-visible:border-amber-500/80"
+                    >
+                      <option
+                        value="auto"
+                        className="bg-background text-foreground"
+                      >
                         Otomatik (en doğal ses)
                       </option>
                       {browserVoices.map((voice) => (
@@ -474,56 +575,42 @@ function SettingsSheetContent({
                           {voice.name} ({voice.lang})
                         </option>
                       ))}
-                    </>
-                  ) : (
-                    presetVoices.map((voice) => (
-                      <option
-                        key={voice.id}
-                        value={voice.id}
-                        className="bg-background text-foreground"
-                      >
-                        {voice.gender
-                          ? `${voice.label} · ${voice.tone} (${voice.gender === "F" ? "K" : "E"})`
-                          : `${voice.label} · ${voice.tone}`}
-                      </option>
-                    ))
-                  )}
-                </select>
-                <button
-                  type="button"
-                  data-testid="setting-tts-preview-btn"
-                  onClick={handlePreviewVoice}
-                  aria-busy={previewState === "loading"}
-                  className={cn(
-                    "inline-flex h-11 min-h-[44px] shrink-0 items-center justify-center gap-1.5 rounded-2xl px-3.5 text-xs font-medium whitespace-nowrap transition-colors touch-manipulation active:scale-95",
-                    previewState !== "idle"
-                      ? "border border-amber-500/65 bg-amber-500/16 text-amber-800 dark:text-amber-300"
-                      : "glass-control text-foreground"
-                  )}
-                >
-                  {previewState === "loading" ? (
-                    <>
-                      <Loader2 className="h-3.5 w-3.5 animate-spin" aria-hidden="true" />
-                      <span>Hazırlanıyor</span>
-                    </>
-                  ) : previewState === "playing" ? (
-                    <>
-                      <Square className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
-                      <span>Durdur</span>
-                    </>
-                  ) : (
-                    <>
-                      <Volume2 className="h-4 w-4" aria-hidden="true" />
-                      <span>Sesi dene</span>
-                    </>
-                  )}
-                </button>
-              </div>
-              {settings.ttsEngine === "gemini-studio" ? (
-                <p className="text-[11px] leading-relaxed text-muted-foreground">
-                  Mini diyalog kartlarında iki farklı konuşmacı otomatik eşlenir.
-                </p>
-              ) : null}
+                    </select>
+                    <button
+                      type="button"
+                      data-testid="setting-tts-preview-btn"
+                      onClick={handlePreviewBrowserVoice}
+                      aria-busy={browserPreviewState === "loading"}
+                      className={cn(
+                        "inline-flex h-11 min-h-[44px] shrink-0 items-center justify-center gap-1.5 rounded-2xl px-3.5 text-xs font-medium whitespace-nowrap transition-colors touch-manipulation active:scale-95",
+                        browserPreviewState !== "idle"
+                          ? "border border-amber-500/65 bg-amber-500/16 text-amber-800 dark:text-amber-300"
+                          : "glass-control text-foreground"
+                      )}
+                    >
+                      {browserPreviewState === "loading" ? (
+                        <Loader2
+                          className="h-3.5 w-3.5 animate-spin"
+                          aria-hidden="true"
+                        />
+                      ) : browserPreviewState === "playing" ? (
+                        <>
+                          <Square
+                            className="h-3.5 w-3.5 fill-current"
+                            aria-hidden="true"
+                          />
+                          <span>Durdur</span>
+                        </>
+                      ) : (
+                        <>
+                          <Volume2 className="h-4 w-4" aria-hidden="true" />
+                          <span>Sesi dene</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
+                </div>
+              )}
             </div>
 
             <div className="flex items-center justify-between gap-3">
@@ -558,36 +645,42 @@ function SettingsSheetContent({
               </div>
             </div>
 
-            <div className="flex items-center justify-between gap-3">
-              <span className="text-sm text-foreground">Hız</span>
-              <div className="glass-track inline-flex rounded-2xl p-1 font-mono text-xs">
-                <button
-                  type="button"
-                  onClick={() => onUpdateSettings({ rate: 0.75 })}
-                  aria-pressed={settings.rate === 0.75}
-                  className={cn(
-                    "min-h-[36px] min-w-[54px] rounded-xl px-3 font-medium transition-colors",
-                    settings.rate === 0.75
-                      ? "bg-background/95 text-foreground shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
-                      : "text-muted-foreground hover:text-foreground"
-                  )}
-                >
-                  0.75×
-                </button>
-                <button
-                  type="button"
-                  onClick={() => onUpdateSettings({ rate: 1 })}
-                  aria-pressed={settings.rate === 1}
-                  className={cn(
-                    "min-h-[36px] min-w-[54px] rounded-xl px-3 font-medium transition-colors",
-                    settings.rate === 1
-                      ? "bg-background/95 text-foreground shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
-                      : "text-muted-foreground hover:text-foreground"
-                  )}
-                >
-                  1×
-                </button>
+            <div className="space-y-1">
+              <div className="flex items-center justify-between gap-3">
+                <span className="text-sm text-foreground">Dinleme hızı</span>
+                <div className="glass-track inline-flex rounded-2xl p-1 font-mono text-xs">
+                  <button
+                    type="button"
+                    onClick={() => onUpdateSettings({ rate: 0.75 })}
+                    aria-pressed={settings.rate === 0.75}
+                    className={cn(
+                      "min-h-[36px] min-w-[54px] rounded-xl px-3 font-medium transition-colors",
+                      settings.rate === 0.75
+                        ? "bg-background/95 text-foreground shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
+                        : "text-muted-foreground hover:text-foreground"
+                    )}
+                  >
+                    0.75×
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => onUpdateSettings({ rate: 1 })}
+                    aria-pressed={settings.rate === 1}
+                    className={cn(
+                      "min-h-[36px] min-w-[54px] rounded-xl px-3 font-medium transition-colors",
+                      settings.rate === 1
+                        ? "bg-background/95 text-foreground shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
+                        : "text-muted-foreground hover:text-foreground"
+                    )}
+                  >
+                    1×
+                  </button>
+                </div>
               </div>
+              <p className="text-[11px] leading-snug text-muted-foreground">
+                Karttaki hoparlör simgesi her dokunuşta otomatik olarak normal ve
+                yavaş telaffuz arasında geçiş yapar.
+              </p>
             </div>
 
             <ToggleRow
@@ -601,7 +694,7 @@ function SettingsSheetContent({
             <div className="border-t border-border/60 pt-1">
               <ToggleRow
                 label="Dinleme modu"
-                description="Çalışma ekranında eller serbest oynatmayı açar"
+                description="İngilizce kelime → Türkçe anlam → İngilizce cümle"
                 checked={settings.listeningMode}
                 onChange={(listeningMode) =>
                   onUpdateSettings({ listeningMode })
@@ -639,10 +732,19 @@ function SettingsSheetContent({
                     </div>
                   </div>
 
-                  <div className="border-t border-border/60 pt-1">
+                  <div className="divide-y divide-border/60 border-t border-border/60 pt-1">
+                    <ToggleRow
+                      label="Türkçe anlamı seslendir"
+                      description="Kelimenin ardından Türkçe karşılığını okur"
+                      checked={settings.listeningSpeakTurkish}
+                      onChange={(listeningSpeakTurkish) =>
+                        onUpdateSettings({ listeningSpeakTurkish })
+                      }
+                      testId="setting-listening-turkish"
+                    />
                     <ToggleRow
                       label="Örnek cümleyi oku"
-                      description="Varsa örnek cümleyi de seslendirir"
+                      description="Türkçe anlamın ardından İngilizce cümleyi okur"
                       checked={settings.listeningSpeakExample}
                       onChange={(listeningSpeakExample) =>
                         onUpdateSettings({ listeningSpeakExample })
@@ -650,6 +752,27 @@ function SettingsSheetContent({
                       testId="setting-listening-example"
                     />
                   </div>
+
+                  {settings.listeningSpeakTurkish ? (
+                    <div className="flex items-center justify-between gap-2 border-t border-border/60 pt-2.5 text-xs">
+                      <span className="min-w-0 truncate text-muted-foreground">
+                        Türkçe ses:{" "}
+                        <strong className="font-medium text-foreground">
+                          {isTurkishVoiceStored && resolvedTurkishMeta
+                            ? `${resolvedTurkishMeta.shortName} (İnternetsiz)`
+                            : "Cihaz Sesi"}
+                        </strong>
+                      </span>
+                      <button
+                        type="button"
+                        data-testid="listening-manage-tr-voices-btn"
+                        onClick={handleOpenTurkishVoicesInManager}
+                        className="shrink-0 font-medium text-amber-700 underline-offset-2 hover:underline dark:text-amber-300"
+                      >
+                        {isTurkishVoiceStored ? "Değiştir" : "AI sesi indir"}
+                      </button>
+                    </div>
+                  ) : null}
                 </div>
               ) : null}
             </div>
@@ -855,51 +978,58 @@ function SettingsSheetContent({
             </section>
           ) : null}
 
-          {/* Yedek */}
-          <section className="space-y-2.5 border-t border-border/70 pt-4">
+          {/* Çevrimdışı ve Uygulama */}
+          <section
+            data-testid="setting-offline-section"
+            className="space-y-3 border-t border-border/70 pt-4"
+          >
             <h3 className="text-xs font-medium tracking-wider text-muted-foreground uppercase">
-              Yedek
+              Çevrimdışı & Uygulama
             </h3>
 
-            <button
-              type="button"
-              data-testid="setting-export-json"
-              onClick={onExportJson}
-              className="glass-control flex min-h-[48px] w-full items-center justify-center rounded-2xl px-4 text-sm font-medium text-foreground active:scale-[0.985]"
-            >
-              JSON indir
-            </button>
+            <div className="space-y-2 rounded-2xl border border-border/75 bg-background/55 px-3.5 py-3 text-xs">
+              <div className="flex items-center justify-between gap-2">
+                <span className="inline-flex items-center gap-1.5 text-muted-foreground">
+                  <HardDrive
+                    className="h-3.5 w-3.5 shrink-0"
+                    aria-hidden="true"
+                  />
+                  <span>Sözlük verisi</span>
+                </span>
+                <span className="font-medium text-emerald-700 dark:text-emerald-300">
+                  {lexiconOfflineReady
+                    ? "9.452 kayıt cihazda hazır"
+                    : "Önbelleğe alınıyor"}
+                </span>
+              </div>
 
-            <input
-              ref={fileInputRef}
-              type="file"
-              accept=".json,application/json"
-              className="hidden"
-              onChange={(event) => {
-                const file = event.target.files?.[0];
-                if (file) {
-                  onImportJsonFile(file);
-                }
-                event.target.value = "";
-              }}
-            />
-            <button
-              type="button"
-              data-testid="setting-import-json"
-              onClick={() => fileInputRef.current?.click()}
-              className="glass-control flex min-h-[48px] w-full items-center justify-center rounded-2xl px-4 text-sm font-medium text-foreground active:scale-[0.985]"
-            >
-              JSON yükle (birleştir)
-            </button>
+              <div className="flex items-center justify-between gap-2 border-t border-border/55 pt-2">
+                <span className="text-muted-foreground">
+                  Dinlenen ses önbelleği
+                </span>
+                <span className="font-mono tabular-nums text-foreground">
+                  {audioCacheStats.count} kayıt
+                  {audioCacheStats.bytes > 0
+                    ? ` · ${(audioCacheStats.bytes / (1024 * 1024)).toFixed(1)} MB`
+                    : ""}
+                </span>
+              </div>
 
-            <button
-              type="button"
-              data-testid="setting-copy-unknown"
-              onClick={onCopyUnknown}
-              className="glass-control flex min-h-[48px] w-full items-center justify-center rounded-2xl px-4 text-sm font-medium text-foreground active:scale-[0.985]"
-            >
-              Bilmediklerimi kopyala
-            </button>
+              {audioCacheStats.count > 0 ? (
+                <button
+                  type="button"
+                  data-testid="setting-clear-audio-cache"
+                  onClick={() => {
+                    void handleClearAudioCache();
+                  }}
+                  className="mt-1 inline-flex min-h-[36px] w-full items-center justify-center rounded-xl border border-border/80 bg-foreground/[0.04] px-3 text-xs font-medium text-muted-foreground transition-colors hover:bg-foreground/[0.08] hover:text-foreground"
+                >
+                  Ses önbelleğini temizle
+                </button>
+              ) : null}
+            </div>
+
+            <PWAInstallButton variant="full" />
           </section>
 
           {/* Tüm ilerlemeyi sıfırla (iki adımlı onay) */}

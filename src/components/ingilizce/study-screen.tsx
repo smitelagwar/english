@@ -4,7 +4,6 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { motion } from "motion/react";
 import {
   ArrowLeft,
-  ArrowLeftRight,
   Check,
   ListOrdered,
   MoreHorizontal,
@@ -23,6 +22,7 @@ import {
 import {
   buildListeningPlan,
   estimateSpeechDurationMs,
+  formatTurkishMeaningForSpeech,
   getSpeechSafetyTimeoutMs,
 } from "@/lib/ingilizce/listening";
 import {
@@ -34,9 +34,13 @@ import {
   isPhraseTrack,
 } from "@/lib/ingilizce/phrase-drill";
 import {
+  getNextAlternatingSpeakMode,
+  getRateForSpeakMode,
+  prefetchSpeech,
   speakText,
   stopSpeech,
   unlockAudioPlayback,
+  type SpeakSpeedMode,
 } from "@/lib/ingilizce/speech";
 import type { CursorAdvanceOptions } from "@/lib/ingilizce/storage";
 import type {
@@ -53,11 +57,12 @@ import { useWordLookup } from "./word-lookup-popover";
 
 const numberFmt = new Intl.NumberFormat("tr-TR");
 
-type ListeningPhase = "idle" | "word" | "think" | "reveal" | "example";
+type ListeningPhase = "idle" | "word" | "think" | "meaning" | "reveal" | "example";
 
 const LISTENING_PHASE_LABEL: Record<Exclude<ListeningPhase, "idle">, string> = {
   word: "Kelime",
   think: "Bekle",
+  meaning: "Türkçe",
   reveal: "Anlam",
   example: "Örnek",
 };
@@ -153,6 +158,10 @@ export function StudyScreen({
   const swipeCardRef = useRef<SwipeCardHandle | null>(null);
   const lastSpokenKeyRef = useRef<string | null>(null);
   const activeExampleTextRef = useRef<string | undefined>(undefined);
+  const keyboardSpeakModeRef = useRef<{
+    text: string;
+    mode: SpeakSpeedMode;
+  } | null>(null);
 
   const handleActiveExampleChange = useCallback((text: string | undefined) => {
     activeExampleTextRef.current = text;
@@ -305,8 +314,20 @@ export function StudyScreen({
       direction: settings.direction,
       revealImmediate: settings.revealImmediate,
       pauseSec: settings.listeningPauseSec,
+      speakTurkish: settings.listeningSpeakTurkish,
       speakExample: settings.listeningSpeakExample,
     });
+
+    // Geçişlerde sıfır bekleme için bu kartın Türkçe anlamı ve örnek cümlesini hemen önbelleğe al.
+    if (settings.listeningSpeakTurkish) {
+      const trSpeech = formatTurkishMeaningForSpeech(currentEntry.item.tr);
+      if (trSpeech) {
+        prefetchSpeech(trSpeech, "tr-TR");
+      }
+    }
+    if (settings.listeningSpeakExample && currentEntry.item.ex) {
+      prefetchSpeech(currentEntry.item.ex, settings.accent);
+    }
 
     const runStep = (stepIndex: number) => {
       if (cancelled) return;
@@ -348,8 +369,9 @@ export function StudyScreen({
         runStep(stepIndex + 1);
       };
 
+      const targetLang = step.lang === "tr" ? "tr-TR" : settings.accent;
       const started = speakText(step.text, {
-        accent: settings.accent,
+        accent: targetLang,
         rate: settings.rate,
         onEnd: done,
       });
@@ -385,9 +407,11 @@ export function StudyScreen({
     settings.direction,
     settings.listeningPauseSec,
     settings.listeningSpeakExample,
+    settings.listeningSpeakTurkish,
     settings.rate,
     settings.revealImmediate,
     settings.ttsEngine,
+    settings.ttsTurkishVoice,
     settings.ttsVoice,
   ]);
 
@@ -419,6 +443,30 @@ export function StudyScreen({
     settings.autoSpeak,
     settings.direction,
     settings.rate,
+  ]);
+
+  // Sıradaki kartın telaffuzunu arka planda önbelleğe al (0 ms geçiş gecikmesi).
+  useEffect(() => {
+    if (!nextEntry || settingsOpen) return;
+    const timer = setTimeout(() => {
+      prefetchSpeech(nextEntry.item.w, settings.accent);
+      if (settings.listeningMode && settings.listeningSpeakTurkish) {
+        const nextTr = formatTurkishMeaningForSpeech(nextEntry.item.tr);
+        if (nextTr) {
+          prefetchSpeech(nextTr, "tr-TR");
+        }
+      }
+    }, 350);
+    return () => clearTimeout(timer);
+  }, [
+    nextEntry,
+    settings.accent,
+    settings.listeningMode,
+    settings.listeningSpeakTurkish,
+    settings.ttsEngine,
+    settings.ttsTurkishVoice,
+    settings.ttsVoice,
+    settingsOpen,
   ]);
 
   // Ekrandan çıkarken aktif seslendirmeyi durdur.
@@ -562,9 +610,18 @@ export function StudyScreen({
         if (currentEntry && (!isReverse || revealed)) {
           event.preventDefault();
           handleManualSpeak();
+          const prevMode =
+            keyboardSpeakModeRef.current?.text === currentEntry.item.w
+              ? keyboardSpeakModeRef.current.mode
+              : null;
+          const nextMode = getNextAlternatingSpeakMode(prevMode);
+          keyboardSpeakModeRef.current = {
+            text: currentEntry.item.w,
+            mode: nextMode,
+          };
           speakText(currentEntry.item.w, {
             accent: settings.accent,
-            rate: settings.rate,
+            rate: getRateForSpeakMode(nextMode),
           });
         }
       } else if (event.code === "KeyE") {
@@ -573,9 +630,18 @@ export function StudyScreen({
         if (speakCandidate && revealed) {
           event.preventDefault();
           handleManualSpeak();
+          const prevMode =
+            keyboardSpeakModeRef.current?.text === speakCandidate
+              ? keyboardSpeakModeRef.current.mode
+              : null;
+          const nextMode = getNextAlternatingSpeakMode(prevMode);
+          keyboardSpeakModeRef.current = {
+            text: speakCandidate,
+            mode: nextMode,
+          };
           speakText(speakCandidate, {
             accent: settings.accent,
-            rate: settings.rate,
+            rate: getRateForSpeakMode(nextMode),
           });
         }
       } else if (event.code === "KeyP") {
@@ -646,8 +712,8 @@ export function StudyScreen({
       data-testid="study-screen"
       className="flex h-full w-full flex-col overflow-hidden"
     >
-      {/* Üst başlık: şeffaf cam geri ve ayarlar düğmeleri */}
-      <header className="mx-auto flex h-14 w-full max-w-[560px] shrink-0 items-center justify-between px-3 sm:px-5">
+      {/* Üst başlık: geri, deste konumu + sıralı/karışık ve ayarlar */}
+      <header className="mx-auto flex h-14 w-full max-w-[560px] shrink-0 items-center justify-between gap-2 px-3 sm:px-5">
         <motion.button
           type="button"
           whileTap={{ scale: 0.91 }}
@@ -655,74 +721,29 @@ export function StudyScreen({
           data-testid="study-back-btn"
           onClick={onBackToDecks}
           aria-label="Destelere dön"
-          className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+          className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
         >
           <ArrowLeft className="h-5 w-5" aria-hidden="true" />
         </motion.button>
 
-        <div
-          data-testid="study-position"
-          className="truncate px-3 font-mono text-[13px] font-medium tabular-nums text-muted-foreground"
-        >
-          {totalForDisplay > 0
-            ? `${deckMeta.shortLabel} · ${numberFmt.format(positionCurrent)} / ${numberFmt.format(totalForDisplay)}`
-            : deckMeta.shortLabel}
-        </div>
+        <div className="flex min-w-0 items-center justify-center gap-1.5 sm:gap-2">
+          <div
+            data-testid="study-position"
+            className="truncate font-mono text-[13px] font-medium tabular-nums text-muted-foreground"
+          >
+            {totalForDisplay > 0
+              ? `${deckMeta.shortLabel} · ${numberFmt.format(positionCurrent)} / ${numberFmt.format(totalForDisplay)}`
+              : deckMeta.shortLabel}
+          </div>
 
-        <motion.button
-          type="button"
-          whileTap={{ scale: 0.91 }}
-          transition={SPRING_BUTTON}
-          data-testid="settings-open-btn"
-          onClick={onOpenSettings}
-          aria-label="Ayarlar"
-          className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-        >
-          <MoreHorizontal className="h-5 w-5" aria-hidden="true" />
-        </motion.button>
-      </header>
-
-      {/* İnce 2.5px ışıklı ilerleme çizgisi */}
-      <div className="mx-auto h-[2.5px] w-full max-w-[520px] shrink-0 overflow-hidden rounded-full bg-foreground/[0.07] px-4 sm:px-6">
-        <div className="h-full w-full overflow-hidden rounded-full bg-foreground/[0.06]">
-          <motion.div
-            animate={{ scaleX: progressRatio }}
-            transition={{ duration: 0.34, ease: EASE_OUT_EXPO }}
-            className="h-full w-full origin-left rounded-full bg-gradient-to-r from-amber-500 to-amber-400 shadow-[0_0_10px_var(--dial-glow)]"
+          <span
+            aria-hidden="true"
+            className="h-3.5 w-px shrink-0 bg-border/80"
           />
-        </div>
-      </div>
 
-      {/* Hızlı yön & sıra çubuğu */}
-      <div className="mx-auto flex w-full max-w-[520px] shrink-0 items-center justify-between gap-2 px-4 pt-2.5 sm:px-6 sm:pt-3">
-        <motion.button
-          type="button"
-          whileTap={{ scale: 0.95 }}
-          transition={SPRING_BUTTON}
-          data-testid="study-direction-toggle"
-          onClick={handleDirectionSwitch}
-          aria-pressed={isReverse}
-          aria-label={
-            isReverse
-              ? "Kart yönü: Türkçeden İngilizceye. Değiştirmek için dokun"
-              : "Kart yönü: İngilizceden Türkçeye. Değiştirmek için dokun"
-          }
-          title="Kart yönünü değiştir (D)"
-          className={cn(
-            "inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-2xl px-3.5 font-mono text-xs font-medium whitespace-nowrap transition-colors touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
-            isReverse
-              ? "border border-amber-500/45 bg-amber-500/14 text-amber-800 dark:text-amber-300"
-              : "glass-control text-muted-foreground hover:text-foreground"
-          )}
-        >
-          <ArrowLeftRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-          <span>{isReverse ? "TR → EN" : "EN → TR"}</span>
-        </motion.button>
-
-        <div className="flex shrink-0 items-center gap-1.5">
           <motion.button
             type="button"
-            whileTap={{ scale: 0.95 }}
+            whileTap={{ scale: 0.94 }}
             transition={SPRING_BUTTON}
             data-testid="study-order-toggle"
             onClick={handleOrderSwitch}
@@ -734,7 +755,7 @@ export function StudyScreen({
             }
             title="Sıralı / Karışık (S)"
             className={cn(
-              "inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-2xl px-3.5 text-xs font-medium whitespace-nowrap transition-colors touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+              "inline-flex h-8 min-h-[32px] shrink-0 items-center gap-1 rounded-full px-2.5 text-[12px] font-medium whitespace-nowrap transition-colors touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
               isShuffle
                 ? "border border-amber-500/45 bg-amber-500/14 text-amber-800 dark:text-amber-300"
                 : "glass-control text-muted-foreground hover:text-foreground"
@@ -751,17 +772,40 @@ export function StudyScreen({
           {isShuffle && activeQueue.length > 1 ? (
             <motion.button
               type="button"
-              whileTap={{ scale: 0.91 }}
+              whileTap={{ scale: 0.9 }}
               transition={SPRING_BUTTON}
               data-testid="study-reshuffle-btn"
               onClick={handleReshuffleClick}
               aria-label="Yeniden karıştır"
               title="Yeniden karıştır"
-              className="glass-control inline-flex h-10 w-10 min-h-[40px] min-w-[40px] shrink-0 items-center justify-center rounded-2xl text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              className="glass-control inline-flex h-8 w-8 min-h-[32px] min-w-[32px] shrink-0 items-center justify-center rounded-full text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
               <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
             </motion.button>
           ) : null}
+        </div>
+
+        <motion.button
+          type="button"
+          whileTap={{ scale: 0.91 }}
+          transition={SPRING_BUTTON}
+          data-testid="settings-open-btn"
+          onClick={onOpenSettings}
+          aria-label="Ayarlar"
+          className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+        >
+          <MoreHorizontal className="h-5 w-5" aria-hidden="true" />
+        </motion.button>
+      </header>
+
+      {/* İnce 2.5px ışıklı ilerleme çizgisi */}
+      <div className="mx-auto h-[2.5px] w-full max-w-[520px] shrink-0 overflow-hidden rounded-full bg-foreground/[0.07] px-4 sm:px-6">
+        <div className="h-full w-full overflow-hidden rounded-full bg-foreground/[0.06]">
+          <motion.div
+            animate={{ scaleX: progressRatio }}
+            transition={{ duration: 0.34, ease: EASE_OUT_EXPO }}
+            className="h-full w-full origin-left rounded-full bg-gradient-to-r from-amber-500 to-amber-400 shadow-[0_0_10px_var(--dial-glow)]"
+          />
         </div>
       </div>
 

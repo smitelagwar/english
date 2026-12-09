@@ -26,6 +26,7 @@ import type {
 } from "@/lib/ingilizce/types";
 import { cn } from "@/lib/utils";
 import { MasteryDial } from "./mastery-dial";
+import { PWAInstallButton } from "./pwa-controls";
 
 const numberFmt = new Intl.NumberFormat("tr-TR");
 
@@ -164,6 +165,7 @@ export function DeckList({
         </div>
 
         <div className="flex items-center gap-2">
+          <PWAInstallButton variant="compact" />
           <motion.button
             type="button"
             whileTap={{ scale: 0.91 }}

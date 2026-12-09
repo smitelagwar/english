@@ -4,9 +4,11 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { mergeProgressMaps } from "./sync";
 import { isThemeMode } from "./theme";
 import {
+  DEFAULT_LOCAL_NEURAL_TR_VOICE,
   DEFAULT_TTS_ENGINE,
   DEFAULT_TTS_VOICE,
   isTtsEngineId,
+  resolveLocalNeuralTurkishVoiceId,
   resolveVoiceForEngine,
 } from "./tts-catalog";
 import {
@@ -34,6 +36,7 @@ export const DEFAULT_ENGLISH_SETTINGS: EnglishSettings = {
   rate: 1,
   ttsEngine: DEFAULT_TTS_ENGINE,
   ttsVoice: DEFAULT_TTS_VOICE,
+  ttsTurkishVoice: DEFAULT_LOCAL_NEURAL_TR_VOICE,
   autoSpeak: false,
   revealImmediate: false,
   skipKnown: true,
@@ -41,6 +44,7 @@ export const DEFAULT_ENGLISH_SETTINGS: EnglishSettings = {
   order: "sequential",
   listeningMode: false,
   listeningPauseSec: 2,
+  listeningSpeakTurkish: true,
   listeningSpeakExample: true,
   exampleLayout: "carousel",
 };
@@ -109,12 +113,14 @@ export function normalizeSettings(
     ? raw.ttsEngine
     : DEFAULT_TTS_ENGINE;
   const ttsVoice = resolveVoiceForEngine(ttsEngine, raw.ttsVoice);
+  const ttsTurkishVoice = resolveLocalNeuralTurkishVoiceId(raw.ttsTurkishVoice);
   return {
     theme: isThemeMode(raw.theme) ? raw.theme : DEFAULT_ENGLISH_SETTINGS.theme,
     accent: raw.accent === "en-GB" ? "en-GB" : "en-US",
     rate: raw.rate === 0.75 ? 0.75 : 1,
     ttsEngine,
     ttsVoice,
+    ttsTurkishVoice,
     autoSpeak: Boolean(raw.autoSpeak),
     revealImmediate: Boolean(raw.revealImmediate),
     skipKnown: raw.skipKnown === undefined ? true : Boolean(raw.skipKnown),
@@ -125,6 +131,10 @@ export function normalizeSettings(
       raw.listeningPauseSec === 3 || raw.listeningPauseSec === 4
         ? raw.listeningPauseSec
         : 2,
+    listeningSpeakTurkish:
+      raw.listeningSpeakTurkish === undefined
+        ? true
+        : Boolean(raw.listeningSpeakTurkish),
     listeningSpeakExample:
       raw.listeningSpeakExample === undefined
         ? true

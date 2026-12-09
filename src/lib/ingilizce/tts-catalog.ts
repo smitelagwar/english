@@ -1,26 +1,29 @@
-export type TtsEngineId =
-  | "gemini-hd"
-  | "gemini-studio"
-  | "google-neural"
-  | "browser";
+export type TtsEngineId = "local-neural" | "browser";
 
 export type TtsAccent = "en-US" | "en-GB";
+export type TtsSpeechLang = TtsAccent | "tr-TR";
 
 export interface TtsEngineOption {
   id: TtsEngineId;
   label: string;
   shortBadge: string;
   description: string;
-  requiresNetwork: boolean;
 }
 
 export interface TtsVoiceOption {
   id: string;
   label: string;
+  shortName: string;
   tone: string;
   gender?: "F" | "M";
-  /** Google Doğal motorunda aksan kodu (ör. en-US, en-GB, en-AU) */
-  lang?: string;
+  /** Bölge/aksan kodu (ör. en-US, en-GB, tr-TR) */
+  lang?: TtsSpeechLang;
+  /** Kısa bölge etiketi (US, UK, TR) */
+  regionTag?: "US" | "UK" | "TR";
+  /** Yerel Nöral (Piper) modeli için yaklaşık boyut (MB) */
+  sizeMb?: number;
+  /** İndirmeden anında dinlenebilen gerçek Piper ses örneği */
+  sampleUrl?: string;
 }
 
 export interface TtsDialogueTurn {
@@ -29,105 +32,177 @@ export interface TtsDialogueTurn {
 }
 
 export const TTS_ENGINE_IDS: readonly TtsEngineId[] = [
-  "gemini-hd",
-  "gemini-studio",
-  "google-neural",
+  "local-neural",
   "browser",
 ];
 
-export const DEFAULT_TTS_ENGINE: TtsEngineId = "gemini-hd";
-export const DEFAULT_TTS_VOICE = "Kore";
+/**
+ * %100 çevrimdışı, kotasız ve API anahtarı gerektirmeyen Nöral Çevrimdışı
+ * motoru varsayılan olarak seçilir; indirilmiş ses paketi yoksa sessizce
+ * Cihaz Sesi yedeğine geçer.
+ */
+export const DEFAULT_TTS_ENGINE: TtsEngineId = "local-neural";
+export const DEFAULT_TTS_VOICE = "auto";
+
+export const DEFAULT_LOCAL_NEURAL_US_VOICE = "en_US-lessac-medium";
+export const DEFAULT_LOCAL_NEURAL_GB_VOICE = "en_GB-alba-medium";
+export const DEFAULT_LOCAL_NEURAL_TR_VOICE = "tr_TR-dfki-medium";
 
 export const TTS_ENGINES: readonly TtsEngineOption[] = [
   {
-    id: "gemini-hd",
-    label: "Gemini HD",
-    shortBadge: "24 kHz WAV",
-    description: "Stüdyo kalitesinde doğal, net telaffuz",
-    requiresNetwork: true,
-  },
-  {
-    id: "gemini-studio",
-    label: "Gemini Stüdyo",
-    shortBadge: "Çift ses",
-    description: "Canlı vurgu ve 2 konuşmacılı diyalog",
-    requiresNetwork: true,
-  },
-  {
-    id: "google-neural",
-    label: "Google Doğal",
-    shortBadge: "Çok hızlı",
-    description: "Düşük gecikmeli akıcı MP3 (US/UK/AU)",
-    requiresNetwork: true,
+    id: "local-neural",
+    label: "Nöral Çevrimdışı",
+    shortBadge: "AI · İnternetsiz",
+    description: "Cihaz içi doğal yapay zekâ sesleri · Kotasız",
   },
   {
     id: "browser",
     label: "Cihaz Sesi",
-    shortBadge: "Çevrimdışı",
-    description: "Telefon/tarayıcı sesleri · İnternetsiz",
-    requiresNetwork: false,
+    shortBadge: "Kurulumsuz",
+    description: "Telefon ve tarayıcı sesleri · İndirme gerektirmez",
   },
 ];
 
-export const GEMINI_VOICES: readonly TtsVoiceOption[] = [
-  { id: "Kore", label: "Kore", tone: "Net ve doğal", gender: "F" },
-  { id: "Puck", label: "Puck", tone: "Canlı ve akıcı", gender: "M" },
-  { id: "Zephyr", label: "Zephyr", tone: "Sıcak ve yumuşak", gender: "F" },
-  { id: "Fenrir", label: "Fenrir", tone: "Tok ve kendinden emin", gender: "M" },
-  { id: "Aoede", label: "Aoede", tone: "Berrak ve sakin", gender: "F" },
-  { id: "Charon", label: "Charon", tone: "Derin ve dengeli", gender: "M" },
-  { id: "Orus", label: "Orus", tone: "Modern ve dinamik", gender: "M" },
-  { id: "Gacrux", label: "Gacrux", tone: "Olgun ve anlaşılır", gender: "F" },
+export const LOCAL_NEURAL_VOICES: readonly TtsVoiceOption[] = [
+  {
+    id: "auto",
+    label: "Otomatik",
+    shortName: "Otomatik",
+    tone: "Seçili aksana göre indirilen ses",
+    sizeMb: 63,
+  },
+  {
+    id: "en_US-lessac-medium",
+    label: "Lessac (US)",
+    shortName: "Lessac",
+    tone: "Net ve doğal stüdyo",
+    gender: "F",
+    lang: "en-US",
+    regionTag: "US",
+    sizeMb: 63,
+    sampleUrl: "/voice-samples/en_US-lessac-medium.mp3",
+  },
+  {
+    id: "en_US-ryan-medium",
+    label: "Ryan (US)",
+    shortName: "Ryan",
+    tone: "Tok ve akıcı",
+    gender: "M",
+    lang: "en-US",
+    regionTag: "US",
+    sizeMb: 63,
+    sampleUrl: "/voice-samples/en_US-ryan-medium.mp3",
+  },
+  {
+    id: "en_US-hfc_female-medium",
+    label: "Clara (US)",
+    shortName: "Clara",
+    tone: "Sıcak ve yumuşak",
+    gender: "F",
+    lang: "en-US",
+    regionTag: "US",
+    sizeMb: 63,
+    sampleUrl: "/voice-samples/en_US-hfc_female-medium.mp3",
+  },
+  {
+    id: "en_US-joe-medium",
+    label: "Joe (US)",
+    shortName: "Joe",
+    tone: "Dengeli ve anlaşılır",
+    gender: "M",
+    lang: "en-US",
+    regionTag: "US",
+    sizeMb: 63,
+    sampleUrl: "/voice-samples/en_US-joe-medium.mp3",
+  },
+  {
+    id: "en_GB-alba-medium",
+    label: "Alba (UK)",
+    shortName: "Alba",
+    tone: "Berrak İngiliz aksanı",
+    gender: "F",
+    lang: "en-GB",
+    regionTag: "UK",
+    sizeMb: 63,
+    sampleUrl: "/voice-samples/en_GB-alba-medium.mp3",
+  },
+  {
+    id: "en_GB-alan-medium",
+    label: "Alan (UK)",
+    shortName: "Alan",
+    tone: "Klasik İngiliz aksanı",
+    gender: "M",
+    lang: "en-GB",
+    regionTag: "UK",
+    sizeMb: 63,
+    sampleUrl: "/voice-samples/en_GB-alan-medium.mp3",
+  },
 ];
 
-export const GOOGLE_NEURAL_VOICES: readonly TtsVoiceOption[] = [
-  { id: "auto", label: "Otomatik", tone: "Seçili aksana göre (US / UK)" },
-  { id: "en-US", label: "Amerikan", tone: "Doğal US aksanı", lang: "en-US" },
-  { id: "en-GB", label: "İngiliz", tone: "Doğal UK aksanı", lang: "en-GB" },
-  { id: "en-AU", label: "Avustralya", tone: "Doğal AU aksanı", lang: "en-AU" },
-  { id: "en-CA", label: "Kanada", tone: "Doğal CA aksanı", lang: "en-CA" },
-  { id: "en-IN", label: "Hint", tone: "Akıcı IN aksanı", lang: "en-IN" },
+export const DOWNLOADABLE_LOCAL_NEURAL_VOICES: readonly TtsVoiceOption[] =
+  LOCAL_NEURAL_VOICES.filter((v) => v.id !== "auto");
+
+export const LOCAL_NEURAL_TR_VOICES: readonly TtsVoiceOption[] = [
+  {
+    id: "tr_TR-dfki-medium",
+    label: "DFKI (Türkçe)",
+    shortName: "DFKI",
+    tone: "Net ve doğal stüdyo",
+    gender: "M",
+    lang: "tr-TR",
+    regionTag: "TR",
+    sizeMb: 63,
+    sampleUrl: "/voice-samples/tr_TR-dfki-medium.mp3",
+  },
+  {
+    id: "tr_TR-fahrettin-medium",
+    label: "Fahrettin (Türkçe)",
+    shortName: "Fahrettin",
+    tone: "Tok ve akıcı anlatım",
+    gender: "M",
+    lang: "tr-TR",
+    regionTag: "TR",
+    sizeMb: 63,
+    sampleUrl: "/voice-samples/tr_TR-fahrettin-medium.mp3",
+  },
+  {
+    id: "tr_TR-fettah-medium",
+    label: "Fettah (Türkçe)",
+    shortName: "Fettah",
+    tone: "Sıcak ve dengeli ton",
+    gender: "M",
+    lang: "tr-TR",
+    regionTag: "TR",
+    sizeMb: 63,
+    sampleUrl: "/voice-samples/tr_TR-fettah-medium.mp3",
+  },
+];
+
+export const ALL_DOWNLOADABLE_LOCAL_NEURAL_VOICES: readonly TtsVoiceOption[] = [
+  ...DOWNLOADABLE_LOCAL_NEURAL_VOICES,
+  ...LOCAL_NEURAL_TR_VOICES,
 ];
 
 export const TTS_PREVIEW_SINGLE_TEXT =
   "I'm burned out — I really need to get away for a few days.";
 
-export const TTS_PREVIEW_DIALOGUE: readonly TtsDialogueTurn[] = [
-  {
-    speaker: "A",
-    text: "Are you still coming tonight?",
-  },
-  {
-    speaker: "B",
-    text: "Honestly, I'm burned out — let's catch up over coffee tomorrow.",
-  },
-];
+export const TTS_PREVIEW_TURKISH_TEXT =
+  "Sakin ol, düzenli pratikle İngilizceyi akıcı şekilde öğrenebilirsin.";
 
 export function isTtsEngineId(value: unknown): value is TtsEngineId {
-  return (
-    value === "gemini-hd" ||
-    value === "gemini-studio" ||
-    value === "google-neural" ||
-    value === "browser"
-  );
+  return value === "local-neural" || value === "browser";
 }
 
 export function getPresetVoicesForEngine(
   engine: TtsEngineId
 ): readonly TtsVoiceOption[] {
-  if (engine === "gemini-hd" || engine === "gemini-studio") {
-    return GEMINI_VOICES;
-  }
-  if (engine === "google-neural") {
-    return GOOGLE_NEURAL_VOICES;
+  if (engine === "local-neural") {
+    return LOCAL_NEURAL_VOICES;
   }
   return [];
 }
 
-export function getDefaultVoiceForEngine(engine: TtsEngineId): string {
-  if (engine === "gemini-hd" || engine === "gemini-studio") {
-    return DEFAULT_TTS_VOICE;
-  }
+export function getDefaultVoiceForEngine(_engine: TtsEngineId): string {
   return "auto";
 }
 
@@ -136,26 +211,114 @@ export function resolveVoiceForEngine(
   voice: string | undefined
 ): string {
   const clean = typeof voice === "string" ? voice.trim() : "";
-  if (engine === "gemini-hd" || engine === "gemini-studio") {
-    const match = GEMINI_VOICES.find((v) => v.id === clean);
-    return match ? match.id : DEFAULT_TTS_VOICE;
-  }
-  if (engine === "google-neural") {
-    const match = GOOGLE_NEURAL_VOICES.find((v) => v.id === clean);
+  if (engine === "local-neural") {
+    const match = LOCAL_NEURAL_VOICES.find((v) => v.id === clean);
     return match ? match.id : "auto";
   }
   return clean || "auto";
 }
 
-/**
- * Gemini Stüdyo çift konuşmacılı diyaloglar için birincil sesin karşısına
- * zıt tonda/cinsiyette doğal bir ikinci konuşmacı seçer.
- */
-export function pickDialoguePartnerVoice(primaryVoice: string): string {
-  const resolved = resolveVoiceForEngine("gemini-studio", primaryVoice);
-  const current = GEMINI_VOICES.find((v) => v.id === resolved);
-  if (current?.gender === "F") {
-    return resolved === "Zephyr" ? "Fenrir" : "Puck";
+export function getVoiceSampleUrl(voiceId: string): string | null {
+  const match = ALL_DOWNLOADABLE_LOCAL_NEURAL_VOICES.find(
+    (v) => v.id === voiceId
+  );
+  return match?.sampleUrl ?? null;
+}
+
+export function getLocalNeuralVoiceMeta(voiceId: string): TtsVoiceOption | null {
+  return (
+    ALL_DOWNLOADABLE_LOCAL_NEURAL_VOICES.find((v) => v.id === voiceId) ?? null
+  );
+}
+
+export function summarizeDownloadedVoices(storedVoiceIds: readonly string[]): {
+  count: number;
+  englishCount: number;
+  turkishCount: number;
+  estimatedMb: number;
+} {
+  let englishCount = 0;
+  let turkishCount = 0;
+  let estimatedMb = 0;
+
+  for (const id of storedVoiceIds) {
+    const meta = getLocalNeuralVoiceMeta(id);
+    if (!meta) continue;
+    estimatedMb += meta.sizeMb ?? 63;
+    if (meta.lang === "tr-TR") {
+      turkishCount += 1;
+    } else {
+      englishCount += 1;
+    }
   }
-  return resolved === "Fenrir" ? "Zephyr" : "Kore";
+
+  return {
+    count: englishCount + turkishCount,
+    englishCount,
+    turkishCount,
+    estimatedMb,
+  };
+}
+
+/**
+ * Yerel Nöral (Piper) motorunda "auto" seçiliyse hedef aksana ve cihazda
+ * indirilmiş ses paketlerine göre en uygun gerçek model kimliğini döndürür.
+ */
+export function resolveLocalNeuralVoiceId(
+  voice: string | undefined,
+  accent: TtsAccent,
+  storedVoices: readonly string[] = []
+): string {
+  const normalized = resolveVoiceForEngine("local-neural", voice);
+  if (normalized !== "auto") {
+    return normalized;
+  }
+
+  const preferred =
+    accent === "en-GB"
+      ? DEFAULT_LOCAL_NEURAL_GB_VOICE
+      : DEFAULT_LOCAL_NEURAL_US_VOICE;
+
+  if (storedVoices.includes(preferred)) {
+    return preferred;
+  }
+
+  const prefix = accent === "en-GB" ? "en_GB-" : "en_US-";
+  const sameAccentStored = storedVoices.find((id) => id.startsWith(prefix));
+  if (sameAccentStored) {
+    return sameAccentStored;
+  }
+
+  const anySupportedStored = storedVoices.find((id) =>
+    DOWNLOADABLE_LOCAL_NEURAL_VOICES.some((v) => v.id === id)
+  );
+  if (anySupportedStored) {
+    return anySupportedStored;
+  }
+
+  return preferred;
+}
+
+/**
+ * Yerel Nöral (Piper) Türkçe ses kimliğini doğrular; tercih geçersizse cihazda
+ * indirilmiş Türkçe modele veya varsayılan DFKI (tr_TR-dfki-medium) sesine döner.
+ */
+export function resolveLocalNeuralTurkishVoiceId(
+  voice: string | undefined,
+  storedVoices: readonly string[] = []
+): string {
+  const clean = typeof voice === "string" ? voice.trim() : "";
+  if (LOCAL_NEURAL_TR_VOICES.some((v) => v.id === clean)) {
+    return clean;
+  }
+  if (storedVoices.includes(DEFAULT_LOCAL_NEURAL_TR_VOICE)) {
+    return DEFAULT_LOCAL_NEURAL_TR_VOICE;
+  }
+  const anyStoredTr = storedVoices.find((id) =>
+    LOCAL_NEURAL_TR_VOICES.some((v) => v.id === id)
+  );
+  if (anyStoredTr) {
+    return anyStoredTr;
+  }
+  return DEFAULT_LOCAL_NEURAL_TR_VOICE;
 }

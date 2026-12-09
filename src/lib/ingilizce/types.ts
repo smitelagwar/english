@@ -39,6 +39,7 @@ export interface EnglishSettings {
   rate: 0.75 | 1;
   ttsEngine: TtsEngineId;
   ttsVoice: string;
+  ttsTurkishVoice: string;
   autoSpeak: boolean;
   revealImmediate: boolean;
   skipKnown: boolean;
@@ -46,6 +47,7 @@ export interface EnglishSettings {
   order: DeckOrder;
   listeningMode: boolean;
   listeningPauseSec: ListeningPauseSec;
+  listeningSpeakTurkish: boolean;
   listeningSpeakExample: boolean;
   exampleLayout: ExampleLayoutMode;
 }
