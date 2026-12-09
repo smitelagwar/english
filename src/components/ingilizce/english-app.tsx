@@ -19,6 +19,10 @@ import {
   type ResolvedTheme,
 } from "@/lib/ingilizce/theme";
 import type {
+  AudioQuizDifficulty,
+  AudioQuizLength,
+} from "@/lib/ingilizce/audio-quiz";
+import type {
   CardDirection,
   DeckId,
   DeckOrder,
@@ -26,7 +30,8 @@ import type {
   LexiconBundle,
   MasteryStatus,
 } from "@/lib/ingilizce/types";
-import { DeckList } from "./deck-list";
+import { AudioQuizScreen } from "./audio-quiz-screen";
+import { DeckList, type HomeStudyMode } from "./deck-list";
 import { FreshStartLoader } from "./fresh-start-loader";
 import { OfflineBanner } from "./pwa-controls";
 import { SettingsSheet } from "./settings-sheet";
@@ -34,9 +39,12 @@ import { StudyScreen } from "./study-screen";
 import { WordList } from "./word-list";
 import { WordLookupProvider } from "./word-lookup-popover";
 
-type ScreenMode = "decks" | "study" | "list";
+type ScreenMode = "decks" | "study" | "audio-quiz" | "list";
 
-function updateUrlDeckParam(deckId: DeckId | null): void {
+function updateUrlParams(
+  deckId: DeckId | "QUICK" | null,
+  mode?: "audio-quiz" | null
+): void {
   if (typeof window === "undefined") return;
   try {
     const url = new URL(window.location.href);
@@ -44,6 +52,11 @@ function updateUrlDeckParam(deckId: DeckId | null): void {
       url.searchParams.set("deck", deckId);
     } else {
       url.searchParams.delete("deck");
+    }
+    if (mode === "audio-quiz") {
+      url.searchParams.set("mode", "audio-quiz");
+    } else {
+      url.searchParams.delete("mode");
     }
     const nextUrl = `${url.pathname}${url.search}${url.hash}`;
     window.history.replaceState(window.history.state, "", nextUrl);
@@ -56,7 +69,17 @@ export function EnglishApp() {
   const [bundle, setBundle] = useState<LexiconBundle | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [screen, setScreen] = useState<ScreenMode>("decks");
+  const [homeMode, setHomeMode] = useState<HomeStudyMode>("cards");
   const [activeDeck, setActiveDeck] = useState<DeckId | null>(null);
+  const [audioQuizDeck, setAudioQuizDeck] = useState<DeckId | "QUICK" | null>(
+    null
+  );
+  const [audioQuizDifficulty, setAudioQuizDifficulty] =
+    useState<AudioQuizDifficulty>("similar");
+  const [audioQuizLength, setAudioQuizLength] = useState<AudioQuizLength>(10);
+  const [audioQuizSeed, setAudioQuizSeed] = useState<number>(() =>
+    nextShuffleSeed(17)
+  );
   const [sessionVersion, setSessionVersion] = useState(0);
   const [shuffleSeed, setShuffleSeed] = useState<number>(() =>
     nextShuffleSeed(0)
@@ -98,10 +121,16 @@ export function EnglishApp() {
         setBundle(data);
         setLoadError(null);
         if (typeof window !== "undefined") {
-          const paramDeck = new URLSearchParams(window.location.search).get(
-            "deck"
-          );
-          if (isDeckId(paramDeck)) {
+          const params = new URLSearchParams(window.location.search);
+          const paramDeck = params.get("deck");
+          const paramMode = params.get("mode");
+          if (paramMode === "audio-quiz") {
+            setHomeMode("audio-quiz");
+            if (paramDeck === "QUICK" || isDeckId(paramDeck)) {
+              setAudioQuizDeck(paramDeck);
+              setScreen("audio-quiz");
+            }
+          } else if (isDeckId(paramDeck)) {
             setActiveDeck(paramDeck);
             setScreen("study");
           }
@@ -120,27 +149,47 @@ export function EnglishApp() {
 
   const handleOpenDeck = useCallback(
     (deckId: DeckId) => {
+      if (homeMode === "audio-quiz") {
+        setAudioQuizDeck(deckId);
+        setAudioQuizSeed((prev) => nextShuffleSeed(prev));
+        setScreen("audio-quiz");
+        updateUrlParams(deckId, "audio-quiz");
+        return;
+      }
       if (store.settings.order === "shuffle") {
         setShuffleSeed((prev) => nextShuffleSeed(prev));
       }
       setActiveDeck(deckId);
       setScreen("study");
       setSessionVersion((v) => v + 1);
-      updateUrlDeckParam(deckId);
+      updateUrlParams(deckId, null);
     },
-    [store.settings.order]
+    [homeMode, store.settings.order]
   );
+
+  const handleStartAudioQuizQuick = useCallback(() => {
+    setAudioQuizDeck("QUICK");
+    setAudioQuizSeed((prev) => nextShuffleSeed(prev));
+    setScreen("audio-quiz");
+    updateUrlParams("QUICK", "audio-quiz");
+  }, []);
+
+  const handleRestartAudioQuiz = useCallback(() => {
+    setAudioQuizSeed((prev) => nextShuffleSeed(prev));
+  }, []);
 
   const handleBackToDecks = useCallback(() => {
     setScreen("decks");
     setActiveDeck(null);
-    updateUrlDeckParam(null);
+    setAudioQuizDeck(null);
+    updateUrlParams(null, null);
   }, []);
 
   const handleOpenList = useCallback(() => {
     setScreen("list");
     setActiveDeck(null);
-    updateUrlDeckParam(null);
+    setAudioQuizDeck(null);
+    updateUrlParams(null, null);
   }, []);
 
   const handleUpdateSettings = useCallback(
@@ -285,9 +334,16 @@ export function EnglishApp() {
                   <DeckList
                     bundle={bundle}
                     progress={store.progress}
+                    homeMode={homeMode}
+                    audioQuizDifficulty={audioQuizDifficulty}
+                    audioQuizLength={audioQuizLength}
                     direction={store.settings.direction}
                     order={store.settings.order}
                     resolvedTheme={resolvedTheme}
+                    onChangeHomeMode={setHomeMode}
+                    onChangeAudioQuizDifficulty={setAudioQuizDifficulty}
+                    onChangeAudioQuizLength={setAudioQuizLength}
+                    onStartAudioQuizQuick={handleStartAudioQuizQuick}
                     onToggleTheme={handleQuickToggleTheme}
                     onChangeDirection={handleChangeDirection}
                     onChangeOrder={handleChangeOrder}
@@ -319,13 +375,46 @@ export function EnglishApp() {
                     settingsOpen={settingsOpen}
                     onBackToDecks={handleBackToDecks}
                     onOpenSettings={() => setSettingsOpen(true)}
-                    onOpenWeakDeck={() => handleOpenDeck("WEAK")}
+                    onOpenWeakDeck={() => {
+                      setHomeMode("cards");
+                      setActiveDeck("WEAK");
+                      setScreen("study");
+                      setSessionVersion((v) => v + 1);
+                      updateUrlParams("WEAK", null);
+                    }}
                     onRestartDeck={handleRestartDeck}
                     onToggleDirection={handleToggleDirection}
                     onToggleOrder={handleToggleOrder}
                     onReshuffle={handleReshuffle}
                     onCommitStatus={store.setStatus}
                     onUndo={store.undo}
+                  />
+                </motion.div>
+              ) : null}
+
+              {screen === "audio-quiz" && audioQuizDeck ? (
+                <motion.div
+                  key={`screen-audio-quiz-${audioQuizDeck}`}
+                  initial={{ opacity: 0, scale: 0.986, y: 8 }}
+                  animate={{ opacity: 1, scale: 1, y: 0 }}
+                  exit={{ opacity: 0, scale: 0.99, y: -6 }}
+                  transition={SCREEN_TRANSITION}
+                  className="h-full w-full"
+                >
+                  <AudioQuizScreen
+                    key={`${audioQuizDeck}:${audioQuizSeed}`}
+                    bundle={bundle}
+                    deckId={audioQuizDeck}
+                    difficulty={audioQuizDifficulty}
+                    roundLength={audioQuizLength}
+                    seed={audioQuizSeed}
+                    progress={store.progress}
+                    settings={store.settings}
+                    settingsOpen={settingsOpen}
+                    onBackToDecks={handleBackToDecks}
+                    onOpenSettings={() => setSettingsOpen(true)}
+                    onRestartRound={handleRestartAudioQuiz}
+                    onMarkStatus={handleMarkListItem}
                   />
                 </motion.div>
               ) : null}

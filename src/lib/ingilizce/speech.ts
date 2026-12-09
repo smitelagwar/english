@@ -5,6 +5,7 @@ import {
   synthesizeWithLocalNeural,
   type LocalNeuralDownloadProgress,
 } from "./local-neural-tts";
+import { prepareBrowserSpeech } from "./speech-pronunciation";
 import {
   DEFAULT_LOCAL_NEURAL_TR_VOICE,
   DEFAULT_TTS_ENGINE,
@@ -88,8 +89,8 @@ interface SpeechPreferences {
   turkishVoice: string;
 }
 
-const CLIENT_CACHE_NAME = "ingilizce-tts-audio-v2";
-const LEGACY_CACHE_NAME = "ingilizce-hd-tts-v1";
+const CLIENT_CACHE_NAME = "ingilizce-tts-audio-v3";
+const LEGACY_CACHE_NAMES = ["ingilizce-hd-tts-v1", "ingilizce-tts-audio-v2"] as const;
 const MAX_OBJECT_URL_CACHE = 160;
 const MAX_PERSISTENT_CACHE_ENTRIES = 600;
 
@@ -478,7 +479,9 @@ export function unlockAudioPlayback(): void {
 function cleanupLegacyCacheOnce(): void {
   if (legacyCacheCleaned || typeof caches === "undefined") return;
   legacyCacheCleaned = true;
-  void caches.delete(LEGACY_CACHE_NAME).catch(() => {});
+  for (const name of LEGACY_CACHE_NAMES) {
+    void caches.delete(name).catch(() => {});
+  }
 }
 
 function stopHtmlAudioElement(): void {
@@ -537,12 +540,18 @@ export function stopSpeech(): void {
   }
 }
 
+function normalizeRateBucket(rate: number): number {
+  const safe = Number.isFinite(rate) ? Math.max(0.55, Math.min(1.35, rate)) : 1;
+  return Math.round(safe * 100);
+}
+
 function buildClientCacheKey(
   voice: string,
   accent: TtsSpeechLang,
+  rate: number,
   text: string
 ): string {
-  return `local-neural::${voice}::${accent}::${text}`;
+  return `local-neural-v3::${voice}::${accent}::r${normalizeRateBucket(rate)}::${text}`;
 }
 
 function rememberMemoryBlob(key: string, blob: Blob): void {
@@ -668,7 +677,7 @@ export async function clearCachedAudio(): Promise<void> {
   try {
     await Promise.allSettled([
       caches.delete(CLIENT_CACHE_NAME),
-      caches.delete(LEGACY_CACHE_NAME),
+      ...LEGACY_CACHE_NAMES.map((name) => caches.delete(name)),
     ]);
   } catch {
     // Sessiz geçilir.
@@ -680,10 +689,12 @@ async function produceLocalNeuralBlob(
     voice: string;
     accent: TtsSpeechLang;
     text: string;
+    rate?: number;
     allowAutoDownload?: boolean;
   },
   onProgress?: (progress: LocalNeuralDownloadProgress) => void
 ): Promise<{ blob: Blob; cacheKey: string; fromCache: boolean }> {
+  const requestedRate = params.rate ?? 1;
   const storedForLang =
     params.accent === "tr-TR"
       ? await listStoredLocalNeuralTurkishVoices()
@@ -706,6 +717,7 @@ async function produceLocalNeuralBlob(
   const cacheKey = buildClientCacheKey(
     effectiveVoice,
     params.accent,
+    requestedRate,
     params.text
   );
 
@@ -726,7 +738,8 @@ async function produceLocalNeuralBlob(
     effectiveVoice,
     params.accent,
     onProgress,
-    params.allowAutoDownload ?? false
+    params.allowAutoDownload ?? false,
+    requestedRate
   );
 
   const validated = await normalizeValidatedAudioBlob(rawBlob);
@@ -1012,7 +1025,8 @@ function speakWithBrowser(
 
   try {
     const synth = window.speechSynthesis;
-    const utterance = new SpeechSynthesisUtterance(cleanText);
+    const plan = prepareBrowserSpeech(cleanText, opts.accent, opts.rate);
+    const utterance = new SpeechSynthesisUtterance(plan.text);
     const voices = readVoicesSafe();
     const bestVoice = selectBestVoice(voices, opts.accent, voiceName);
 
@@ -1020,7 +1034,7 @@ function speakWithBrowser(
     if (bestVoice) {
       utterance.voice = bestVoice;
     }
-    utterance.rate = Math.max(0.5, Math.min(1.5, opts.rate));
+    utterance.rate = Math.max(0.5, Math.min(1.5, plan.rate));
     utterance.pitch = 1;
     utterance.volume = 1;
 
@@ -1105,7 +1119,7 @@ export function prefetchSpeech(text: string, accent: TtsSpeechLang): void {
       ? resolvedVoice
       : stored[0];
 
-    const key = buildClientCacheKey(effectiveVoice, accent, cleanText);
+    const key = buildClientCacheKey(effectiveVoice, accent, 1, cleanText);
     if (memoryAudioCache.has(key) || prefetchInFlight.has(key)) return;
     prefetchInFlight.add(key);
     try {
@@ -1113,6 +1127,7 @@ export function prefetchSpeech(text: string, accent: TtsSpeechLang): void {
         voice: effectiveVoice,
         accent,
         text: cleanText,
+        rate: 1,
         allowAutoDownload: false,
       });
     } catch {
@@ -1162,6 +1177,7 @@ export function speakText(text: string, opts: SpeakOptions): boolean {
           voice,
           accent: opts.accent,
           text: cleanText,
+          rate: opts.rate,
           allowAutoDownload: false,
         },
         opts.onDownloadProgress
@@ -1171,8 +1187,10 @@ export function speakText(text: string, opts: SpeakOptions): boolean {
         return;
       }
 
+      // Yerel VITS modeli hız ve öğretmen süresini doğrudan sinir ağı içinden
+      // doğal olarak ürettiği için oynatma hızı 1.0'da (bozulmasız) kalır.
       try {
-        await playValidatedBlob(result.blob, opts.rate, sessionId, {
+        await playValidatedBlob(result.blob, 1, sessionId, {
           onStart: opts.onStart,
           onEnd: opts.onEnd,
         });
@@ -1187,6 +1205,7 @@ export function speakText(text: string, opts: SpeakOptions): boolean {
               voice,
               accent: opts.accent,
               text: cleanText,
+              rate: opts.rate,
               allowAutoDownload: false,
             },
             opts.onDownloadProgress
@@ -1194,7 +1213,7 @@ export function speakText(text: string, opts: SpeakOptions): boolean {
           if (sessionId !== activeSessionId || controller.signal.aborted) {
             return;
           }
-          await playValidatedBlob(fresh.blob, opts.rate, sessionId, {
+          await playValidatedBlob(fresh.blob, 1, sessionId, {
             onStart: opts.onStart,
             onEnd: opts.onEnd,
           });

@@ -4,6 +4,13 @@ import fs from "node:fs";
 import path from "node:path";
 
 import {
+  areEnglishHomophones,
+  buildAudioQuizQuestion,
+  buildAudioQuizQueue,
+  scoreAudioDistractorSimilarity,
+  toEnglishPhoneticKey,
+} from "../../src/lib/ingilizce/audio-quiz";
+import {
   buildDeckSession,
   computeDeckSummaries,
   findSectionStartCursor,
@@ -43,6 +50,15 @@ import {
   SLOW_SPEAK_RATE,
 } from "../../src/lib/ingilizce/speech";
 import { sanitizeTextForLocalNeural } from "../../src/lib/ingilizce/local-neural-tts";
+import {
+  classifyUtterance,
+  encodePhonemesToIds,
+  masterPcmToWav,
+  planVitsScales,
+  prepareBrowserSpeech,
+  prepareTextForPhonemizer,
+  refinePhonemesForTeaching,
+} from "../../src/lib/ingilizce/speech-pronunciation";
 import {
   ALL_DOWNLOADABLE_LOCAL_NEURAL_VOICES,
   DEFAULT_LOCAL_NEURAL_TR_VOICE,
@@ -3037,6 +3053,262 @@ test("theme: mod doğrulama, sistem çözümleme, ayar normalizasyonu ve yedekle
   const parsedSystem = parseProgressJson(exportedSystem);
   assert.equal(parsedSystem.settings?.theme, "system");
 });
+
+test("speech-pronunciation: 'ow' ve kısa kelimeler öğretmen tonlaması, doğal VITS süresi ve stüdyo mastering ile üretilir", () => {
+  // 1) Utterance sınıflandırması
+  assert.equal(classifyUtterance("ow"), "ultra-short-word");
+  assert.equal(classifyUtterance("at"), "ultra-short-word");
+  assert.equal(classifyUtterance("a"), "ultra-short-word");
+  assert.equal(classifyUtterance("abound"), "word");
+  assert.equal(classifyUtterance("let out"), "short-phrase");
+  assert.equal(
+    classifyUtterance("He let out a sharp 'ow' when the rose thorn pricked his thumb."),
+    "sentence"
+  );
+
+  // 2) Fonemleştirici metin hazırlığı (düşen öğretmen entonasyonu için nokta)
+  assert.equal(prepareTextForPhonemizer("ow", "ultra-short-word"), "ow.");
+  assert.equal(prepareTextForPhonemizer("abound", "word"), "abound.");
+  assert.equal(prepareTextForPhonemizer("Hello!", "sentence"), "Hello!");
+
+  // 3) 'ow' eSpeak /oʊ/ hatası düzeltilir -> baskılı /ˈaːʊ./
+  assert.deepEqual(
+    refinePhonemesForTeaching("ow", "en-US", ["ˈ", "o", "ʊ"], "ultra-short-word"),
+    ["ˈ", "a", "ː", "ʊ", "."]
+  );
+  assert.deepEqual(
+    refinePhonemesForTeaching("ow", "en-GB", ["ˈ", "ə", "ʊ"], "ultra-short-word"),
+    ["ˈ", "a", "ː", "ʊ", "."]
+  );
+
+  // 4) 'the' ve vurgusuz kısa kelimeler ('at', 'he', 'of', 'us') birincil vurgu kazanır
+  assert.deepEqual(
+    refinePhonemesForTeaching("the", "en-US", ["ð", "ə"], "ultra-short-word"),
+    ["ð", "ˈ", "i", "ː", "."]
+  );
+  assert.deepEqual(
+    refinePhonemesForTeaching("at", "en-US", ["æ", "t"], "ultra-short-word"),
+    ["ˈ", "æ", "t", "."]
+  );
+  assert.deepEqual(
+    refinePhonemesForTeaching("he", "en-US", ["h", "i", "ː"], "ultra-short-word"),
+    ["h", "ˈ", "i", "ː", "."]
+  );
+  assert.deepEqual(
+    refinePhonemesForTeaching("us", "en-US", ["ˌ", "ʌ", "s"], "ultra-short-word"),
+    ["ˈ", "ʌ", "s", "."]
+  );
+
+  // Cümle içinde 'ow' geçse bile cümleye zorla override uygulanmaz
+  const sentPhonemes = ["h", "i", "ː", " ", "s", "ˈ", "ɛ", "d", " ", "ˈ", "a", "ʊ", "."];
+  assert.deepEqual(
+    refinePhonemesForTeaching("He said ow.", "en-US", sentPhonemes, "sentence"),
+    sentPhonemes
+  );
+
+  // 5) Fonem ID kodlaması (BOS/PAD/EOS çerçevesi + bilinmeyen sembol güvenli atlama)
+  const sampleMap: Record<string, number[]> = {
+    "^": [1],
+    _: [0],
+    $: [2],
+    "ˈ": [120],
+    a: [14],
+    "ː": [122],
+    "ʊ": [100],
+    ".": [10],
+  };
+  assert.deepEqual(encodePhonemesToIds(["ˈ", "a", "ː", "ʊ", "."], sampleMap), [
+    1, 0, 120, 0, 14, 0, 122, 0, 100, 0, 10, 0, 2,
+  ]);
+  assert.deepEqual(encodePhonemesToIds(["ˈ", "a", "UNKNOWN", "."], sampleMap), [
+    1, 0, 120, 0, 14, 0, 10, 0, 2,
+  ]);
+
+  // 6) VITS süre ölçekleme (normal ve yavaş tıklamada doğal artış)
+  const owNormal = planVitsScales({
+    baseNoiseScale: 0.667,
+    baseLengthScale: 1,
+    baseNoiseW: 0.8,
+    utteranceKind: "ultra-short-word",
+    phonemeCount: 5,
+    requestedRate: 1,
+    lang: "en-US",
+  });
+  const owSlow = planVitsScales({
+    baseNoiseScale: 0.667,
+    baseLengthScale: 1,
+    baseNoiseW: 0.8,
+    utteranceKind: "ultra-short-word",
+    phonemeCount: 5,
+    requestedRate: SLOW_SPEAK_RATE,
+    lang: "en-US",
+  });
+  const wordNormal = planVitsScales({
+    baseNoiseScale: 0.667,
+    baseLengthScale: 1,
+    baseNoiseW: 0.8,
+    utteranceKind: "word",
+    phonemeCount: 8,
+    requestedRate: 1,
+    lang: "en-US",
+  });
+  const sentNormal = planVitsScales({
+    baseNoiseScale: 0.667,
+    baseLengthScale: 1,
+    baseNoiseW: 0.8,
+    utteranceKind: "sentence",
+    phonemeCount: 40,
+    requestedRate: 1,
+    lang: "en-US",
+  });
+  assert.ok(owNormal.lengthScale >= 1.4, `ow normal lengthScale >= 1.4 olmalı: ${owNormal.lengthScale}`);
+  assert.ok(owSlow.lengthScale > owNormal.lengthScale, "ow slow > ow normal olmalı");
+  assert.ok(wordNormal.lengthScale > sentNormal.lengthScale, "tek kelime cümleden daha tane tane olmalı");
+  assert.equal(sentNormal.lengthScale, 1);
+
+  // 7) Cihaz Sesi (Web Speech API) kısa kelime planlaması
+  const browserOwNormal = prepareBrowserSpeech("ow", "en-US", 1);
+  assert.equal(browserOwNormal.text, "Ow!");
+  assert.ok(browserOwNormal.rate <= 0.85);
+  const browserOwSlow = prepareBrowserSpeech("ow", "en-US", SLOW_SPEAK_RATE);
+  assert.equal(browserOwSlow.text, "Ow!");
+  assert.ok(browserOwSlow.rate < browserOwNormal.rate);
+
+  // 8) Stüdyo PCM mastering: baş/son sessizlik yastığı + RMS güçlendirme + kırpmasız WAV
+  const sr = 22050;
+  const voicedSamples = Math.round(0.25 * sr); // 250 ms hafif sesli sinüs dalgası
+  const raw = new Float32Array(voicedSamples);
+  for (let i = 0; i < voicedSamples; i += 1) {
+    raw[i] = 0.08 * Math.sin((2 * Math.PI * 240 * i) / sr);
+  }
+  const mastered = masterPcmToWav(raw, sr);
+  assert.equal(detectValidatedAudioMime(new Uint8Array(mastered.wavBuffer)), "audio/wav");
+  assert.ok(mastered.appliedGain > 1.5, `Düşük sesli kısa kelime güçlendirilmeli: ${mastered.appliedGain}`);
+  assert.ok(mastered.peakAfter <= 0.96, `Dijital kırpma olmamalı: ${mastered.peakAfter}`);
+  assert.ok(
+    mastered.totalDurationMs >= mastered.voicedDurationMs + 250,
+    `Baş+son sessizlik yastığı (~270ms) eklenmeli: total=${mastered.totalDurationMs}, voiced=${mastered.voicedDurationMs}`
+  );
+});
+
+test("audio-quiz: benzer sesli çeldiriciler, eşsesli elemesi, çok kelimeli kalıp eşleşmesi ve kuyruk kurulumu", () => {
+  // 1) Fonetik anahtar & eşsesli (homophone) tespiti
+  assert.equal(areEnglishHomophones("sea", "see"), true);
+  assert.equal(areEnglishHomophones("write", "right"), true);
+  assert.equal(areEnglishHomophones("owe", "oh"), true);
+  assert.equal(areEnglishHomophones("wear", "where"), true);
+  assert.equal(areEnglishHomophones("table", "cable"), false);
+  assert.equal(toEnglishPhoneticKey("table").endsWith("bl"), true);
+  assert.equal(toEnglishPhoneticKey("cable").endsWith("bl"), true);
+
+  // 2) Gerçek 9.452 kelimelik sözlük üzerinde "table" testi
+  const lexiconPath = path.resolve(
+    process.cwd(),
+    "public",
+    "data",
+    "ingilizce-lexicon.v1.json"
+  );
+  const fullBundle = JSON.parse(
+    fs.readFileSync(lexiconPath, "utf8")
+  ) as LexiconBundle;
+
+  const tableItem = fullBundle.items.find((i) => i.w.toLowerCase() === "table");
+  assert.ok(tableItem, "'table' sözlükte bulunmalı");
+
+  const tableQ = buildAudioQuizQuestion(tableItem, fullBundle.items, {
+    difficulty: "similar",
+    seed: 42,
+  });
+  assert.equal(tableQ.options.length, 4);
+  assert.equal(tableQ.options[tableQ.correctIndex]?.item.id, tableItem.id);
+  assert.equal(
+    tableQ.options.filter((o) => o.isCorrect).length,
+    1,
+    "Tam olarak 1 doğru şık olmalı"
+  );
+
+  const uniqueOptionWords = new Set(tableQ.options.map((o) => o.item.w.toLowerCase()));
+  assert.equal(uniqueOptionWords.size, 4, "4 seçenek benzersiz olmalı");
+
+  const distractors = tableQ.options.filter((o) => !o.isCorrect);
+  for (const d of distractors) {
+    assert.ok(!d.item.w.includes(" "), `Tek kelime için tek kelime çeldirici beklenir: ${d.item.w}`);
+    assert.ok(
+      d.similarityScore >= 55,
+      `'table' çeldiricisi güçlü ses/yazım benzerliğine sahip olmalı: ${d.item.w} (${d.similarityScore})`
+    );
+    assert.equal(areEnglishHomophones(tableItem.w, d.item.w), false);
+  }
+
+  // "table" vs "cable" veya "stable" benzerliği, ilgisiz "umbrella" benzerliğinden katbekat yüksek olmalı
+  const cableItem = fullBundle.items.find((i) => i.w.toLowerCase() === "cable");
+  const umbrellaItem = fullBundle.items.find((i) => i.w.toLowerCase() === "umbrella");
+  if (cableItem && umbrellaItem) {
+    assert.ok(
+      scoreAudioDistractorSimilarity(tableItem, cableItem) >
+        scoreAudioDistractorSimilarity(tableItem, umbrellaItem) + 35,
+      "table-cable benzerliği table-umbrella benzerliğinden belirgin yüksek olmalı"
+    );
+  }
+
+  // 3) Eşsesli (homophone) elemesi: "sea", "write", "hear" sorularında eşsesliler asla şık olmamalı
+  for (const [targetWord, forbidden] of [
+    ["sea", "see"],
+    ["write", "right"],
+    ["hear", "here"],
+    ["wear", "where"],
+  ] as const) {
+    const item = fullBundle.items.find((i) => i.w.toLowerCase() === targetWord);
+    if (!item) continue;
+    for (const seed of [1, 17, 99, 2026]) {
+      const q = buildAudioQuizQuestion(item, fullBundle.items, {
+        difficulty: "similar",
+        seed,
+      });
+      assert.equal(q.options.length, 4);
+      assert.ok(
+        !q.options.some((o) => o.item.w.toLowerCase() === forbidden),
+        `${targetWord} sorusunda eşsesli '${forbidden}' şık olarak çıkmamalı`
+      );
+    }
+  }
+
+  // 4) Çok kelimeli phrasal verb sorusunda tüm çeldiriciler çok kelimeli olmalı
+  const pvItem = fullBundle.items.find((i) => i.t === "PV" && i.w.includes(" "));
+  assert.ok(pvItem, "PV çok kelimeli kayıt bulunmalı");
+  const pvQ = buildAudioQuizQuestion(pvItem, fullBundle.items, {
+    difficulty: "similar",
+    seed: 101,
+  });
+  assert.equal(pvQ.options.length, 4);
+  for (const opt of pvQ.options) {
+    assert.ok(opt.item.w.includes(" "), `Çok kelimeli soru için çok kelimeli şık: ${opt.item.w}`);
+  }
+
+  // 5) Karışık (mixed) mod ve kuyruk kurulumu (QUICK / B2 / WEAK / 10 / 20 / 0)
+  const quick10 = buildAudioQuizQueue(fullBundle, {}, "QUICK", 10, 7);
+  assert.equal(quick10.length, 10);
+  assert.ok(
+    quick10.every((i) => ["A1", "A2", "B1", "B2"].includes(i.t)),
+    "QUICK kuyruğu A1-B2 aralığından gelmeli"
+  );
+
+  const b2Unlimited = buildAudioQuizQueue(fullBundle, {}, "B2", 0, 7);
+  assert.equal(b2Unlimited.length, fullBundle.counts.B2);
+
+  const weakQueue = buildAudioQuizQueue(
+    fullBundle,
+    {
+      [tableItem.id]: { id: tableItem.id, status: "bilmiyorum", updatedAt: BASE_TIME },
+    },
+    "WEAK",
+    20,
+    7
+  );
+  assert.equal(weakQueue.length, 1);
+  assert.equal(weakQueue[0]?.id, tableItem.id);
+});
+
 
 
 
