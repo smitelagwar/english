@@ -5,6 +5,13 @@ import {
   synthesizeWithLocalNeural,
   type LocalNeuralDownloadProgress,
 } from "./local-neural-tts";
+import {
+  buildSentenceWordTimeline,
+  estimateSentenceDurationMs,
+  findActiveWordAtTime,
+  findWordIndexByCharOffset,
+  type SentenceWordTimeline,
+} from "./sentence-tracker";
 import { prepareBrowserSpeech } from "./speech-pronunciation";
 import {
   DEFAULT_LOCAL_NEURAL_TR_VOICE,
@@ -40,6 +47,18 @@ export function getRateForSpeakMode(mode: SpeakSpeedMode): number {
   return mode === "slow" ? SLOW_SPEAK_RATE : NORMAL_SPEAK_RATE;
 }
 
+export interface SpeechProgressSnapshot {
+  sessionId: number;
+  text: string;
+  trackingId?: string;
+  status: "loading" | "playing";
+  speedMode: SpeakSpeedMode;
+  activeWordIndex: number;
+  totalWords: number;
+  progress: number;
+  timingSource: "boundary" | "audio" | "estimated";
+}
+
 export interface SpeakOptions {
   accent: TtsSpeechLang;
   rate: number;
@@ -47,6 +66,11 @@ export interface SpeakOptions {
   voice?: string;
   partOfSpeech?: string;
   dialogue?: readonly TtsDialogueTurn[];
+  /**
+   * Aktif okunan cümleyi/diyaloğu ekrandaki birebir doğru bileşenle eşleştirmek
+   * için isteğe bağlı kapsam kimliği.
+   */
+  trackingId?: string;
   /**
    * true iken seçili motor başarısız olursa yedek motora geçmek yerine
    * hatayı doğrudan bildirir.
@@ -117,9 +141,179 @@ let activeAbortController: AbortController | null = null;
 let activeSessionId = 0;
 let legacyCacheCleaned = false;
 
+const LOCAL_NEURAL_LEAD_SILENCE_MS = 95;
+const LOCAL_NEURAL_TAIL_SILENCE_MS = 175;
+
+let activeSpeechProgress: SpeechProgressSnapshot | null = null;
+let activeTrackingRafId: number | null = null;
+const speechProgressSubscribers = new Set<
+  (snapshot: SpeechProgressSnapshot | null) => void
+>();
+
 const memoryAudioCache = new Map<string, Blob>();
 const sampleMemoryCache = new Map<string, Blob>();
 const prefetchInFlight = new Set<string>();
+
+function cancelTrackingRaf(): void {
+  if (
+    activeTrackingRafId !== null &&
+    typeof window !== "undefined" &&
+    typeof window.cancelAnimationFrame === "function"
+  ) {
+    window.cancelAnimationFrame(activeTrackingRafId);
+  }
+  activeTrackingRafId = null;
+}
+
+function publishSpeechProgress(next: SpeechProgressSnapshot | null): void {
+  if (
+    next === activeSpeechProgress ||
+    (next &&
+      activeSpeechProgress &&
+      next.sessionId === activeSpeechProgress.sessionId &&
+      next.status === activeSpeechProgress.status &&
+      next.activeWordIndex === activeSpeechProgress.activeWordIndex &&
+      next.timingSource === activeSpeechProgress.timingSource &&
+      Math.abs(next.progress - activeSpeechProgress.progress) < 0.015)
+  ) {
+    return;
+  }
+
+  activeSpeechProgress = next;
+  for (const listener of speechProgressSubscribers) {
+    try {
+      listener(activeSpeechProgress);
+    } catch {
+      // Abone hatası diğerlerini etkilemesin.
+    }
+  }
+}
+
+export function getSpeechProgressSnapshot(): SpeechProgressSnapshot | null {
+  return activeSpeechProgress;
+}
+
+export function subscribeSpeechProgress(
+  listener: (snapshot: SpeechProgressSnapshot | null) => void
+): () => void {
+  speechProgressSubscribers.add(listener);
+  return () => {
+    speechProgressSubscribers.delete(listener);
+  };
+}
+
+interface SpeechWordTrackContext {
+  sessionId: number;
+  text: string;
+  trackingId?: string;
+  speedMode: SpeakSpeedMode;
+  rate: number;
+  leadSilenceMs: number;
+  tailSilenceMs: number;
+}
+
+function shouldTrackSentence(
+  cleanText: string,
+  opts: SpeakOptions
+): boolean {
+  if (opts.accent === "tr-TR") return false;
+  if (opts.trackingId) return true;
+  // Başlık tekil kelimelerinde gereksiz cümle takibi açma; 2+ kelimeli ifadelerde aç.
+  return cleanText.split(/\s+/).filter(Boolean).length >= 2;
+}
+
+function createTrackContext(
+  cleanText: string,
+  opts: SpeakOptions,
+  sessionId: number,
+  isLocalNeural: boolean
+): SpeechWordTrackContext | null {
+  if (!shouldTrackSentence(cleanText, opts)) return null;
+  const speedMode: SpeakSpeedMode =
+    opts.rate < 0.85 ? "slow" : "normal";
+  return {
+    sessionId,
+    text: cleanText,
+    trackingId: opts.trackingId,
+    speedMode,
+    rate: opts.rate,
+    leadSilenceMs: isLocalNeural ? LOCAL_NEURAL_LEAD_SILENCE_MS : 0,
+    tailSilenceMs: isLocalNeural ? LOCAL_NEURAL_TAIL_SILENCE_MS : 0,
+  };
+}
+
+function startClockWordTracker(
+  ctx: SpeechWordTrackContext,
+  getClock: () => {
+    elapsedMs: number;
+    durationMs?: number;
+    timingSource: "audio" | "estimated";
+  }
+): () => void {
+  cancelTrackingRaf();
+
+  let timeline: SentenceWordTimeline = buildSentenceWordTimeline(ctx.text, {
+    totalDurationMs: estimateSentenceDurationMs(ctx.text, ctx.rate),
+    leadSilenceMs: ctx.leadSilenceMs,
+    tailSilenceMs: ctx.tailSilenceMs,
+  });
+
+  if (timeline.words.length === 0) {
+    return () => {};
+  }
+
+  let knownDurationMs = 0;
+  let stopped = false;
+
+  const tick = () => {
+    if (stopped || ctx.sessionId !== activeSessionId) {
+      cancelTrackingRaf();
+      return;
+    }
+
+    const sample = getClock();
+    if (
+      sample.durationMs &&
+      Number.isFinite(sample.durationMs) &&
+      sample.durationMs > 120 &&
+      Math.abs(sample.durationMs - knownDurationMs) > 25
+    ) {
+      knownDurationMs = sample.durationMs;
+      timeline = buildSentenceWordTimeline(ctx.text, {
+        totalDurationMs: sample.durationMs,
+        leadSilenceMs: ctx.leadSilenceMs,
+        tailSilenceMs: ctx.tailSilenceMs,
+      });
+    }
+
+    const pos = findActiveWordAtTime(timeline, sample.elapsedMs);
+    publishSpeechProgress({
+      sessionId: ctx.sessionId,
+      text: ctx.text,
+      trackingId: ctx.trackingId,
+      status: "playing",
+      speedMode: ctx.speedMode,
+      activeWordIndex: pos.activeWordIndex,
+      totalWords: timeline.words.length,
+      progress: pos.progress,
+      timingSource: sample.timingSource,
+    });
+
+    if (
+      typeof window !== "undefined" &&
+      typeof window.requestAnimationFrame === "function"
+    ) {
+      activeTrackingRafId = window.requestAnimationFrame(tick);
+    }
+  };
+
+  tick();
+
+  return () => {
+    stopped = true;
+    cancelTrackingRaf();
+  };
+}
 
 /**
  * Bayt imzasından geçerli ses biçimini tespit eder; HTML hata sayfalarını veya
@@ -528,6 +722,9 @@ function stopBufferAudioSource(): void {
 
 export function stopSpeech(): void {
   activeSessionId += 1;
+  cancelTrackingRaf();
+  publishSpeechProgress(null);
+
   if (activeAbortController) {
     activeAbortController.abort();
     activeAbortController = null;
@@ -771,7 +968,8 @@ async function playWithWebAudio(
   rate: number,
   sessionId: number,
   onStart?: () => void,
-  onEnd?: () => void
+  onEnd?: () => void,
+  trackContext?: SpeechWordTrackContext | null
 ): Promise<void> {
   const ctx = getOrCreateAudioContext();
   if (!ctx) {
@@ -789,24 +987,38 @@ async function playWithWebAudio(
 
   stopBufferAudioSource();
   const source = ctx.createBufferSource();
+  const safeRate = Math.max(0.5, Math.min(1.5, rate));
   source.buffer = audioBuffer;
-  source.playbackRate.value = Math.max(0.5, Math.min(1.5, rate));
+  source.playbackRate.value = safeRate;
   source.connect(ctx.destination);
   activeBufferSource = source;
 
+  let stopTracker: (() => void) | null = null;
   let settled = false;
   const finish = () => {
     if (settled) return;
     settled = true;
+    stopTracker?.();
+    stopTracker = null;
     if (activeBufferSource === source) {
       activeBufferSource = null;
     }
     if (sessionId === activeSessionId) {
+      publishSpeechProgress(null);
       onEnd?.();
     }
   };
 
   source.onended = finish;
+  const startedAtCtxTime = ctx.currentTime;
+  const totalDurationMs = Math.round((audioBuffer.duration / safeRate) * 1000);
+  if (trackContext) {
+    stopTracker = startClockWordTracker(trackContext, () => ({
+      elapsedMs: Math.max(0, (ctx.currentTime - startedAtCtxTime) * 1000),
+      durationMs: totalDurationMs,
+      timingSource: "audio",
+    }));
+  }
   onStart?.();
   source.start(0);
 }
@@ -823,6 +1035,7 @@ async function playValidatedBlob(
   callbacks: {
     onStart?: () => void;
     onEnd?: () => void;
+    trackContext?: SpeechWordTrackContext | null;
   }
 ): Promise<void> {
   if (sessionId !== activeSessionId) return;
@@ -841,8 +1054,11 @@ async function playValidatedBlob(
 
         let started = false;
         let finished = false;
+        let stopTracker: (() => void) | null = null;
 
         const revokeAndClean = () => {
+          stopTracker?.();
+          stopTracker = null;
           audio.onplaying = null;
           audio.onended = null;
           audio.onerror = null;
@@ -861,8 +1077,35 @@ async function playValidatedBlob(
           finished = true;
           revokeAndClean();
           if (sessionId === activeSessionId) {
+            publishSpeechProgress(null);
             callbacks.onEnd?.();
           }
+        };
+
+        const beginTracking = () => {
+          if (stopTracker || !callbacks.trackContext) return;
+          const fallbackStartPerf =
+            typeof performance !== "undefined" ? performance.now() : Date.now();
+          stopTracker = startClockWordTracker(callbacks.trackContext, () => {
+            const hasRealDuration =
+              Number.isFinite(audio.duration) && audio.duration > 0;
+            const elapsedMs =
+              audio.currentTime > 0
+                ? audio.currentTime * 1000
+                : Math.max(
+                    0,
+                    (typeof performance !== "undefined"
+                      ? performance.now()
+                      : Date.now()) - fallbackStartPerf
+                  );
+            return {
+              elapsedMs,
+              durationMs: hasRealDuration
+                ? (audio.duration / safeRate) * 1000
+                : undefined,
+              timingSource: hasRealDuration ? "audio" : "estimated",
+            };
+          });
         };
 
         audio.onplaying = () => {
@@ -872,6 +1115,7 @@ async function playValidatedBlob(
           }
           if (!started) {
             started = true;
+            beginTracking();
             callbacks.onStart?.();
             resolve();
           }
@@ -913,6 +1157,7 @@ async function playValidatedBlob(
             .then(() => {
               if (!started && sessionId === activeSessionId) {
                 started = true;
+                beginTracking();
                 callbacks.onStart?.();
                 resolve();
               }
@@ -936,7 +1181,8 @@ async function playValidatedBlob(
         safeRate,
         sessionId,
         callbacks.onStart,
-        callbacks.onEnd
+        callbacks.onEnd,
+        callbacks.trackContext
       );
       return;
     }
@@ -947,7 +1193,8 @@ async function playValidatedBlob(
     safeRate,
     sessionId,
     callbacks.onStart,
-    callbacks.onEnd
+    callbacks.onEnd,
+    callbacks.trackContext
   );
 }
 
@@ -1044,24 +1291,113 @@ function speakWithBrowser(
     if (bestVoice) {
       utterance.voice = bestVoice;
     }
-    utterance.rate = Math.max(0.5, Math.min(1.5, plan.rate));
+    const effectiveRate = Math.max(0.5, Math.min(1.5, plan.rate));
+    utterance.rate = effectiveRate;
     utterance.pitch = 1;
     utterance.volume = 1;
 
+    const trackContext = createTrackContext(cleanText, opts, sessionId, false);
+    const boundaryTimeline = trackContext
+      ? buildSentenceWordTimeline(plan.text, {
+          totalDurationMs: estimateSentenceDurationMs(plan.text, effectiveRate),
+        })
+      : null;
+
+    let hasNativeBoundary = false;
+    let hasStarted = false;
+    let stopFallbackTracker: (() => void) | null = null;
+    let noStartTimer: ReturnType<typeof setTimeout> | null = null;
+    let silentFinishTimer: ReturnType<typeof setTimeout> | null = null;
     let finished = false;
+    const estDuration = estimateSentenceDurationMs(plan.text, effectiveRate);
+
+    const clearSafetyTimers = () => {
+      if (noStartTimer !== null) {
+        clearTimeout(noStartTimer);
+        noStartTimer = null;
+      }
+      if (silentFinishTimer !== null) {
+        clearTimeout(silentFinishTimer);
+        silentFinishTimer = null;
+      }
+    };
+
     const finish = () => {
       if (finished) return;
       finished = true;
+      clearSafetyTimers();
+      stopFallbackTracker?.();
+      stopFallbackTracker = null;
       if (activeUtterance === utterance) {
         activeUtterance = null;
       }
       if (sessionId === activeSessionId) {
+        publishSpeechProgress(null);
         opts.onEnd?.();
       }
     };
 
+    const startFallbackClock = () => {
+      if (!trackContext || hasNativeBoundary || stopFallbackTracker) return;
+      const startedAt =
+        typeof performance !== "undefined" ? performance.now() : Date.now();
+      stopFallbackTracker = startClockWordTracker(
+        { ...trackContext, rate: effectiveRate },
+        () => ({
+          elapsedMs: Math.max(
+            0,
+            (typeof performance !== "undefined"
+              ? performance.now()
+              : Date.now()) - startedAt
+          ),
+          durationMs: estDuration,
+          timingSource: "estimated",
+        })
+      );
+    };
+
+    utterance.onboundary = (event: SpeechSynthesisEvent) => {
+      if (
+        finished ||
+        sessionId !== activeSessionId ||
+        !trackContext ||
+        !boundaryTimeline ||
+        boundaryTimeline.words.length === 0
+      ) {
+        return;
+      }
+      if (event.name && event.name !== "word") {
+        return;
+      }
+      if (typeof event.charIndex !== "number") {
+        return;
+      }
+      hasStarted = true;
+      clearSafetyTimers();
+      if (!hasNativeBoundary) {
+        hasNativeBoundary = true;
+        stopFallbackTracker?.();
+        stopFallbackTracker = null;
+      }
+      const mapped = findWordIndexByCharOffset(boundaryTimeline, event.charIndex);
+      publishSpeechProgress({
+        sessionId,
+        text: trackContext.text,
+        trackingId: trackContext.trackingId,
+        status: "playing",
+        speedMode: trackContext.speedMode,
+        activeWordIndex: mapped.activeWordIndex,
+        totalWords: boundaryTimeline.words.length,
+        progress: mapped.progress,
+        timingSource: "boundary",
+      });
+    };
+
     utterance.onstart = () => {
+      hasStarted = true;
+      clearSafetyTimers();
       if (sessionId === activeSessionId) {
+        startFallbackClock();
         opts.onStart?.();
       }
     };
@@ -1073,9 +1409,37 @@ function speakWithBrowser(
     if (synth.paused) {
       synth.resume();
     }
+    // Bazı tarayıcılarda (özellikle başsız/mobil WebView) onstart geç tetiklenebilir;
+    // takip kapsamı varsa anında ilk kelimeye hazırlan ve onstart hiç gelmezse saati başlat.
+    if (trackContext && boundaryTimeline && boundaryTimeline.words.length > 0) {
+      publishSpeechProgress({
+        sessionId,
+        text: trackContext.text,
+        trackingId: trackContext.trackingId,
+        status: "playing",
+        speedMode: trackContext.speedMode,
+        activeWordIndex: 0,
+        totalWords: boundaryTimeline.words.length,
+        progress: 0.02,
+        timingSource: "estimated",
+      });
+
+      noStartTimer = setTimeout(() => {
+        noStartTimer = null;
+        if (finished || hasStarted || sessionId !== activeSessionId) return;
+        startFallbackClock();
+        silentFinishTimer = setTimeout(() => {
+          silentFinishTimer = null;
+          if (!finished && !hasStarted && sessionId === activeSessionId) {
+            finish();
+          }
+        }, estDuration + 250);
+      }, 240);
+    }
     return true;
   } catch {
     activeUtterance = null;
+    publishSpeechProgress(null);
     opts.onError?.("Cihaz sesi başlatılamadı.");
     opts.onEnd?.();
     return false;
@@ -1189,6 +1553,30 @@ export function speakText(text: string, opts: SpeakOptions): boolean {
 
   const controller = new AbortController();
   activeAbortController = controller;
+  const localNeuralTrackContext = createTrackContext(
+    cleanText,
+    opts,
+    sessionId,
+    true
+  );
+  if (localNeuralTrackContext) {
+    const preTimeline = buildSentenceWordTimeline(cleanText, {
+      totalDurationMs: estimateSentenceDurationMs(cleanText, opts.rate),
+    });
+    if (preTimeline.words.length > 0) {
+      publishSpeechProgress({
+        sessionId,
+        text: localNeuralTrackContext.text,
+        trackingId: localNeuralTrackContext.trackingId,
+        status: "loading",
+        speedMode: localNeuralTrackContext.speedMode,
+        activeWordIndex: -1,
+        totalWords: preTimeline.words.length,
+        progress: 0,
+        timingSource: "audio",
+      });
+    }
+  }
   opts.onLoading?.();
 
   void (async () => {
@@ -1215,6 +1603,7 @@ export function speakText(text: string, opts: SpeakOptions): boolean {
         await playValidatedBlob(result.blob, 1, sessionId, {
           onStart: opts.onStart,
           onEnd: opts.onEnd,
+          trackContext: localNeuralTrackContext,
         });
       } catch (playErr: unknown) {
         if (sessionId !== activeSessionId || controller.signal.aborted) {
@@ -1239,6 +1628,7 @@ export function speakText(text: string, opts: SpeakOptions): boolean {
           await playValidatedBlob(fresh.blob, 1, sessionId, {
             onStart: opts.onStart,
             onEnd: opts.onEnd,
+            trackContext: localNeuralTrackContext,
           });
           return;
         }
@@ -1271,6 +1661,7 @@ export function speakText(text: string, opts: SpeakOptions): boolean {
         }
       }
 
+      publishSpeechProgress(null);
       opts.onError?.(message);
       opts.onEnd?.();
     }

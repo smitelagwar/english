@@ -19,6 +19,7 @@ export interface SpeakButtonProps {
   rate: number;
   partOfSpeech?: string;
   dialogue?: readonly TtsDialogueTurn[];
+  trackingId?: string;
   size?: "md" | "sm";
   className?: string;
   ariaLabel?: string;
@@ -34,6 +35,7 @@ export function SpeakButton({
   accent,
   partOfSpeech,
   dialogue,
+  trackingId,
   size = "md",
   className,
   ariaLabel,
@@ -95,6 +97,7 @@ export function SpeakButton({
       rate: effectiveRate,
       partOfSpeech,
       dialogue,
+      trackingId,
       onLoading: () => {
         if (mountedRef.current) {
           setVisualState("loading");

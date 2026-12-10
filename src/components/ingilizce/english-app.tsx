@@ -1,7 +1,13 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { AnimatePresence, motion, MotionConfig } from "motion/react";
+import {
+  AnimatePresence,
+  domMax,
+  LazyMotion,
+  m,
+  MotionConfig,
+} from "motion/react";
 import { toast } from "sonner";
 import {
   findSectionStartCursor,
@@ -10,8 +16,8 @@ import {
 } from "@/lib/ingilizce/deck";
 import { loadLexiconBundle } from "@/lib/ingilizce/lexicon-loader";
 import {
-  computeScreenTransitionVariants,
   SCREEN_TRANSITION,
+  SCREEN_VARIANTS,
 } from "@/lib/ingilizce/motion-presets";
 import { configureSpeechPreferences } from "@/lib/ingilizce/speech";
 import { useEnglishStore } from "@/lib/ingilizce/storage";
@@ -298,6 +304,23 @@ export function EnglishApp() {
     [store]
   );
 
+  const handleOpenSettings = useCallback(() => {
+    setSettingsOpen(true);
+  }, []);
+
+  const handleCloseSettings = useCallback(() => {
+    setSettingsOpen(false);
+  }, []);
+
+  const handleOpenWeakDeck = useCallback(() => {
+    setNavDirection(1);
+    setHomeMode("cards");
+    setActiveDeck("WEAK");
+    setScreen("study");
+    setSessionVersion((v) => v + 1);
+    updateUrlParams("WEAK", null);
+  }, []);
+
   if (loadError) {
     return (
       <div className="app-atmosphere flex h-full w-full flex-col items-center justify-center px-6 text-center">
@@ -319,24 +342,29 @@ export function EnglishApp() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <FreshStartLoader ready={isAppReady} totalWords={bundle?.total} />
+      <LazyMotion features={domMax} strict>
+        <FreshStartLoader ready={isAppReady} totalWords={bundle?.total} />
 
-      {isAppReady && bundle ? (
-        <WordLookupProvider bundle={bundle}>
-          <div
-            data-testid="english-app"
-            className="app-atmosphere relative flex h-full w-full flex-col overflow-hidden text-foreground"
-          >
-            <OfflineBanner />
-            <div className="relative min-h-0 flex-1 overflow-hidden">
-            <AnimatePresence mode="wait" initial={false}>
-              {screen === "decks" ? (
-                <motion.div
-                  key="screen-decks"
-                  {...computeScreenTransitionVariants(navDirection)}
-                  transition={SCREEN_TRANSITION}
-                  className="h-full w-full"
-                >
+        {isAppReady && bundle ? (
+          <WordLookupProvider bundle={bundle}>
+            <div
+              data-testid="english-app"
+              className="app-atmosphere relative flex h-full w-full flex-col overflow-hidden text-foreground"
+            >
+              <OfflineBanner />
+              <div className="relative min-h-0 flex-1 overflow-hidden">
+              <AnimatePresence mode="popLayout" initial={false} custom={navDirection}>
+                {screen === "decks" ? (
+                  <m.div
+                    key="screen-decks"
+                    custom={navDirection}
+                    variants={SCREEN_VARIANTS}
+                    initial="initial"
+                    animate="animate"
+                    exit="exit"
+                    transition={SCREEN_TRANSITION}
+                    className="absolute inset-0 h-full w-full"
+                  >
                   <DeckList
                     bundle={bundle}
                     progress={store.progress}
@@ -355,18 +383,22 @@ export function EnglishApp() {
                     onChangeOrder={handleChangeOrder}
                     onSelectDeck={handleOpenDeck}
                     onOpenList={handleOpenList}
-                    onOpenSettings={() => setSettingsOpen(true)}
+                    onOpenSettings={handleOpenSettings}
                   />
-                </motion.div>
-              ) : null}
+                  </m.div>
+                ) : null}
 
-              {screen === "study" && activeDeck ? (
-                <motion.div
-                  key={`screen-study-${activeDeck}`}
-                  {...computeScreenTransitionVariants(navDirection)}
-                  transition={SCREEN_TRANSITION}
-                  className="h-full w-full"
-                >
+                {screen === "study" && activeDeck ? (
+                  <m.div
+                    key={`screen-study-${activeDeck}`}
+                    custom={navDirection}
+                    variants={SCREEN_VARIANTS}
+                    initial="initial"
+                    animate="animate"
+                    exit="exit"
+                    transition={SCREEN_TRANSITION}
+                    className="absolute inset-0 h-full w-full"
+                  >
                   <StudyScreen
                     key={`${activeDeck}:${sessionVersion}`}
                     bundle={bundle}
@@ -378,15 +410,8 @@ export function EnglishApp() {
                     undoStack={store.undoStack}
                     settingsOpen={settingsOpen}
                     onBackToDecks={handleBackToDecks}
-                    onOpenSettings={() => setSettingsOpen(true)}
-                    onOpenWeakDeck={() => {
-                      setNavDirection(1);
-                      setHomeMode("cards");
-                      setActiveDeck("WEAK");
-                      setScreen("study");
-                      setSessionVersion((v) => v + 1);
-                      updateUrlParams("WEAK", null);
-                    }}
+                    onOpenSettings={handleOpenSettings}
+                    onOpenWeakDeck={handleOpenWeakDeck}
                     onRestartDeck={handleRestartDeck}
                     onToggleDirection={handleToggleDirection}
                     onToggleOrder={handleToggleOrder}
@@ -394,16 +419,20 @@ export function EnglishApp() {
                     onCommitStatus={store.setStatus}
                     onUndo={store.undo}
                   />
-                </motion.div>
-              ) : null}
+                  </m.div>
+                ) : null}
 
-              {screen === "audio-quiz" && audioQuizDeck ? (
-                <motion.div
-                  key={`screen-audio-quiz-${audioQuizDeck}`}
-                  {...computeScreenTransitionVariants(navDirection)}
-                  transition={SCREEN_TRANSITION}
-                  className="h-full w-full"
-                >
+                {screen === "audio-quiz" && audioQuizDeck ? (
+                  <m.div
+                    key={`screen-audio-quiz-${audioQuizDeck}`}
+                    custom={navDirection}
+                    variants={SCREEN_VARIANTS}
+                    initial="initial"
+                    animate="animate"
+                    exit="exit"
+                    transition={SCREEN_TRANSITION}
+                    className="absolute inset-0 h-full w-full"
+                  >
                   <AudioQuizScreen
                     key={`${audioQuizDeck}:${audioQuizSeed}`}
                     bundle={bundle}
@@ -415,46 +444,51 @@ export function EnglishApp() {
                     settings={store.settings}
                     settingsOpen={settingsOpen}
                     onBackToDecks={handleBackToDecks}
-                    onOpenSettings={() => setSettingsOpen(true)}
+                    onOpenSettings={handleOpenSettings}
                     onRestartRound={handleRestartAudioQuiz}
                     onMarkStatus={handleMarkListItem}
                   />
-                </motion.div>
-              ) : null}
+                  </m.div>
+                ) : null}
 
-              {screen === "list" ? (
-                <motion.div
-                  key="screen-list"
-                  {...computeScreenTransitionVariants(navDirection)}
-                  transition={SCREEN_TRANSITION}
-                  className="h-full w-full"
-                >
-                  <WordList
-                    bundle={bundle}
-                    progress={store.progress}
-                    settings={store.settings}
-                    onBack={handleBackToDecks}
-                    onMarkItem={handleMarkListItem}
-                  />
-                </motion.div>
-              ) : null}
-            </AnimatePresence>
+                {screen === "list" ? (
+                  <m.div
+                    key="screen-list"
+                    custom={navDirection}
+                    variants={SCREEN_VARIANTS}
+                    initial="initial"
+                    animate="animate"
+                    exit="exit"
+                    transition={SCREEN_TRANSITION}
+                    className="absolute inset-0 h-full w-full"
+                  >
+                    <WordList
+                      bundle={bundle}
+                      progress={store.progress}
+                      settings={store.settings}
+                      onBack={handleBackToDecks}
+                      onMarkItem={handleMarkListItem}
+                    />
+                  </m.div>
+                ) : null}
+              </AnimatePresence>
+              </div>
+
+              <SettingsSheet
+                open={settingsOpen}
+                onClose={handleCloseSettings}
+                bundle={bundle}
+                activeDeck={screen === "study" ? activeDeck : null}
+                settings={store.settings}
+                onUpdateSettings={handleUpdateSettings}
+                onJumpToSection={handleJumpToSection}
+                onRestartDeck={handleRestartDeck}
+                onResetAll={handleResetAll}
+              />
             </div>
-
-            <SettingsSheet
-              open={settingsOpen}
-              onClose={() => setSettingsOpen(false)}
-              bundle={bundle}
-              activeDeck={screen === "study" ? activeDeck : null}
-              settings={store.settings}
-              onUpdateSettings={handleUpdateSettings}
-              onJumpToSection={handleJumpToSection}
-              onRestartDeck={handleRestartDeck}
-              onResetAll={handleResetAll}
-            />
-          </div>
-        </WordLookupProvider>
-      ) : null}
+          </WordLookupProvider>
+        ) : null}
+      </LazyMotion>
     </MotionConfig>
   );
 }

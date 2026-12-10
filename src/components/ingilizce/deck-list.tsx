@@ -1,7 +1,7 @@
 "use client";
 
-import { useMemo } from "react";
-import { AnimatePresence, motion } from "motion/react";
+import { memo, useCallback, useMemo } from "react";
+import { AnimatePresence, m } from "motion/react";
 import {
   BookOpen,
   ChevronRight,
@@ -61,7 +61,7 @@ export interface DeckListProps {
   onOpenSettings: () => void;
 }
 
-export function DeckList({
+export const DeckList = memo(function DeckList({
   bundle,
   progress,
   homeMode,
@@ -114,6 +114,10 @@ export function DeckList({
   );
 
   const isAudioQuizMode = homeMode === "audio-quiz";
+  const handleOpenWeak = useCallback(
+    () => onSelectDeck("WEAK"),
+    [onSelectDeck]
+  );
 
   const renderDeckGroup = (items: typeof decks, groupOffset: number) => (
     <div className="glass-card overflow-hidden rounded-[26px]">
@@ -123,7 +127,7 @@ export function DeckList({
             deck.totalCount > 0 ? deck.knownCount / deck.totalCount : 0;
 
           return (
-            <motion.li
+            <m.li
               key={deck.id}
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
@@ -133,7 +137,7 @@ export function DeckList({
                 ease: EASE_OUT_EXPO,
               }}
             >
-              <motion.button
+              <m.button
                 type="button"
                 whileTap={{ scale: 0.99 }}
                 transition={SPRING_BUTTON}
@@ -165,7 +169,7 @@ export function DeckList({
                 {!isAudioQuizMode ? (
                   <div className="mt-2.5 h-[3px] w-full overflow-hidden rounded-full bg-foreground/[0.07]">
                     {ratio > 0 ? (
-                      <motion.div
+                      <m.div
                         initial={{ scaleX: 0 }}
                         animate={{ scaleX: Math.max(0.02, ratio) }}
                         transition={{
@@ -177,8 +181,8 @@ export function DeckList({
                     ) : null}
                   </div>
                 ) : null}
-              </motion.button>
-            </motion.li>
+              </m.button>
+            </m.li>
           );
         })}
       </ul>
@@ -205,7 +209,7 @@ export function DeckList({
 
         <div className="flex items-center gap-2">
           <PWAInstallButton variant="compact" />
-          <motion.button
+          <m.button
             type="button"
             whileTap={{ scale: 0.91 }}
             transition={SPRING_BUTTON}
@@ -219,40 +223,40 @@ export function DeckList({
             title={resolvedTheme === "dark" ? "Açık tema" : "Koyu tema"}
             className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
           >
-            <AnimatePresence mode="wait" initial={false}>
+            <AnimatePresence mode="popLayout" initial={false}>
               {resolvedTheme === "dark" ? (
-                <motion.span
+                <m.span
                   key="icon-sun"
                   initial={{ opacity: 0, rotate: -40, scale: 0.75 }}
                   animate={{ opacity: 1, rotate: 0, scale: 1 }}
                   exit={{ opacity: 0, rotate: 40, scale: 0.75 }}
-                  transition={{ duration: 0.2, ease: EASE_OUT_EXPO }}
+                  transition={{ duration: 0.18, ease: EASE_OUT_EXPO }}
                   className="inline-flex"
                 >
                   <Sun
                     className="h-[18px] w-[18px] text-amber-300"
                     aria-hidden="true"
                   />
-                </motion.span>
+                </m.span>
               ) : (
-                <motion.span
+                <m.span
                   key="icon-moon"
                   initial={{ opacity: 0, rotate: 40, scale: 0.75 }}
                   animate={{ opacity: 1, rotate: 0, scale: 1 }}
                   exit={{ opacity: 0, rotate: -40, scale: 0.75 }}
-                  transition={{ duration: 0.2, ease: EASE_OUT_EXPO }}
+                  transition={{ duration: 0.18, ease: EASE_OUT_EXPO }}
                   className="inline-flex"
                 >
                   <Moon
                     className="h-[18px] w-[18px] text-amber-700"
                     aria-hidden="true"
                   />
-                </motion.span>
+                </m.span>
               )}
             </AnimatePresence>
-          </motion.button>
+          </m.button>
 
-          <motion.button
+          <m.button
             type="button"
             whileTap={{ scale: 0.91 }}
             transition={SPRING_BUTTON}
@@ -262,7 +266,7 @@ export function DeckList({
             className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
           >
             <MoreHorizontal className="h-5 w-5" aria-hidden="true" />
-          </motion.button>
+          </m.button>
         </div>
       </header>
 
@@ -309,7 +313,7 @@ export function DeckList({
                   )}
                 >
                   {selected ? (
-                    <motion.span
+                    <m.span
                       layoutId="home-mode-indicator"
                       transition={SPRING_TAB}
                       className={cn(
@@ -330,23 +334,22 @@ export function DeckList({
           <div className="grid grid-cols-1 gap-5 lg:grid-cols-[340px_1fr] lg:items-start lg:gap-7">
             {/* Sol / Üst Sütun: Seçili moda göre İlerleme Kadranı veya Duy ve Seç Paneli */}
             <div className="space-y-4 lg:sticky lg:top-2">
-              <AnimatePresence mode="wait" initial={false}>
-                {!isAudioQuizMode ? (
-                  <motion.div
-                    key="home-panel-cards"
-                    initial={{ opacity: 0, y: 6 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -4 }}
-                    transition={{ duration: 0.18, ease: EASE_OUT_EXPO }}
-                    className="space-y-4"
-                  >
+              <div className="relative">
+                <AnimatePresence mode="popLayout" initial={false}>
+                  {!isAudioQuizMode ? (
+                    <m.div
+                      key="home-panel-cards"
+                      initial={{ opacity: 0, y: 6 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: -4, pointerEvents: "none" }}
+                      transition={{ duration: 0.18, ease: EASE_OUT_EXPO }}
+                      className="w-full space-y-4"
+                    >
                     <MasteryDial
                       knownCount={totalKnown}
                       unknownCount={weakCount}
                       totalCount={bundle.total}
-                      onOpenWeak={
-                        weakCount > 0 ? () => onSelectDeck("WEAK") : undefined
-                      }
+                      onOpenWeak={weakCount > 0 ? handleOpenWeak : undefined}
                     />
 
                     {/* Çalışma modu: Yön & Sıra */}
@@ -372,7 +375,7 @@ export function DeckList({
                           )}
                         >
                           {direction === "en-tr" ? (
-                            <motion.span
+                            <m.span
                               layoutId="deck-dir-indicator"
                               transition={SPRING_TAB}
                               className="absolute inset-0 -z-10 rounded-xl bg-background/95 shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
@@ -393,7 +396,7 @@ export function DeckList({
                           )}
                         >
                           {direction === "tr-en" ? (
-                            <motion.span
+                            <m.span
                               layoutId="deck-dir-indicator"
                               transition={SPRING_TAB}
                               className="absolute inset-0 -z-10 rounded-xl bg-amber-500/18 shadow-xs ring-1 ring-amber-500/40"
@@ -421,7 +424,7 @@ export function DeckList({
                           )}
                         >
                           {order === "sequential" ? (
-                            <motion.span
+                            <m.span
                               layoutId="deck-order-indicator"
                               transition={SPRING_TAB}
                               className="absolute inset-0 -z-10 rounded-xl bg-background/95 shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
@@ -442,7 +445,7 @@ export function DeckList({
                           )}
                         >
                           {order === "shuffle" ? (
-                            <motion.span
+                            <m.span
                               layoutId="deck-order-indicator"
                               transition={SPRING_TAB}
                               className="absolute inset-0 -z-10 rounded-xl bg-amber-500/18 shadow-xs ring-1 ring-amber-500/40"
@@ -452,17 +455,17 @@ export function DeckList({
                         </button>
                       </div>
                     </div>
-                  </motion.div>
-                ) : (
-                  <motion.div
-                    key="home-panel-audio-quiz"
-                    data-testid="audio-quiz-setup-card"
-                    initial={{ opacity: 0, y: 6 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -4 }}
-                    transition={{ duration: 0.18, ease: EASE_OUT_EXPO }}
-                    className="glass-card space-y-4 rounded-[26px] p-5"
-                  >
+                  </m.div>
+                  ) : (
+                    <m.div
+                      key="home-panel-audio-quiz"
+                      data-testid="audio-quiz-setup-card"
+                      initial={{ opacity: 0, y: 6 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: -4, pointerEvents: "none" }}
+                      transition={{ duration: 0.18, ease: EASE_OUT_EXPO }}
+                      className="glass-card w-full space-y-4 rounded-[26px] p-5"
+                    >
                     <div className="space-y-1.5">
                       <h2 className="text-[17px] font-semibold tracking-tight text-foreground">
                         Duy ve Seç
@@ -517,7 +520,7 @@ export function DeckList({
                               )}
                             >
                               {active ? (
-                                <motion.span
+                                <m.span
                                   layoutId="audio-quiz-diff-bg"
                                   transition={SPRING_TAB}
                                   className="absolute inset-0 -z-10 rounded-xl bg-background/95 shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/14"
@@ -563,7 +566,7 @@ export function DeckList({
                               )}
                             >
                               {active ? (
-                                <motion.span
+                                <m.span
                                   layoutId="audio-quiz-len-bg"
                                   transition={SPRING_TAB}
                                   className="absolute inset-0 -z-10 rounded-xl bg-background/95 shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/14"
@@ -576,7 +579,7 @@ export function DeckList({
                       </div>
                     </div>
 
-                    <motion.button
+                    <m.button
                       type="button"
                       whileTap={{ scale: 0.98 }}
                       transition={SPRING_BUTTON}
@@ -586,18 +589,19 @@ export function DeckList({
                     >
                       <Play className="h-4 w-4 fill-current" aria-hidden="true" />
                       <span>Hızlı başla (A1–B2)</span>
-                    </motion.button>
+                    </m.button>
 
                     <p className="text-[11.5px] leading-relaxed text-muted-foreground">
                       Belirli bir seviye için listeden istediğin desteye dokun.
                     </p>
-                  </motion.div>
-                )}
-              </AnimatePresence>
+                    </m.div>
+                  )}
+                </AnimatePresence>
+              </div>
 
               {/* Masaüstünde sol sütunda şık cam Kelime Listesi düğmesi */}
               <div className="hidden lg:block">
-                <motion.button
+                <m.button
                   type="button"
                   whileTap={{ scale: 0.985 }}
                   transition={SPRING_BUTTON}
@@ -619,7 +623,7 @@ export function DeckList({
                       aria-hidden="true"
                     />
                   </span>
-                </motion.button>
+                </m.button>
               </div>
             </div>
 
@@ -648,7 +652,7 @@ export function DeckList({
 
               {/* Bilmediklerim destesi */}
               <div className="glass-card overflow-hidden rounded-[26px]">
-                <motion.button
+                <m.button
                   type="button"
                   whileTap={{ scale: 0.99 }}
                   transition={SPRING_BUTTON}
@@ -674,12 +678,12 @@ export function DeckList({
                       aria-hidden="true"
                     />
                   </span>
-                </motion.button>
+                </m.button>
               </div>
 
               {/* Mobilde altta şeffaf cam Kelime Listesi düğmesi */}
               <div className="flex justify-center pt-1 lg:hidden">
-                <motion.button
+                <m.button
                   type="button"
                   whileTap={{ scale: 0.96 }}
                   transition={SPRING_BUTTON}
@@ -692,7 +696,7 @@ export function DeckList({
                     aria-hidden="true"
                   />
                   <span>Kelime listesi</span>
-                </motion.button>
+                </m.button>
               </div>
             </div>
           </div>
@@ -700,4 +704,4 @@ export function DeckList({
       </div>
     </div>
   );
-}
+});

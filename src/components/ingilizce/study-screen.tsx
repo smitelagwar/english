@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { AnimatePresence, motion } from "motion/react";
+import { AnimatePresence, m } from "motion/react";
 import {
   ArrowLeft,
   Check,
@@ -52,6 +52,7 @@ import type {
   UndoEntry,
 } from "@/lib/ingilizce/types";
 import { cn } from "@/lib/utils";
+import type { ActiveExampleTarget } from "./sentence-carousel";
 import {
   SwipeCard,
   type StackEntry,
@@ -170,7 +171,7 @@ export function StudyScreen({
 
   const swipeCardRef = useRef<SwipeCardHandle | null>(null);
   const lastSpokenKeyRef = useRef<string | null>(null);
-  const activeExampleTextRef = useRef<string | undefined>(undefined);
+  const activeExampleRef = useRef<ActiveExampleTarget | undefined>(undefined);
   const dismissDirectionsRef = useRef<Array<1 | -1>>([]);
   const pulseSeqRef = useRef(0);
   const keyboardSpeakModeRef = useRef<{
@@ -183,9 +184,12 @@ export function StudyScreen({
     setActionPulse({ kind, seq: pulseSeqRef.current });
   }, []);
 
-  const handleActiveExampleChange = useCallback((text: string | undefined) => {
-    activeExampleTextRef.current = text;
-  }, []);
+  const handleActiveExampleChange = useCallback(
+    (target: ActiveExampleTarget | undefined) => {
+      activeExampleRef.current = target;
+    },
+    []
+  );
 
   const deckMeta = useMemo(() => getDeckMeta(deckId), [deckId]);
   const isPhraseDeck = isPhraseTrack(deckId);
@@ -227,12 +231,11 @@ export function StudyScreen({
   const isShuffle = session.order === "shuffle";
   const isSectionFiltered = isPhraseDeck && selectedSection !== "ALL";
 
+  const currentTrack = currentEntry?.item.t;
   const sameDeckItems = useMemo(() => {
-    if (!currentEntry) return undefined;
-    const track = currentEntry.item.t;
-    if (!isPhraseTrack(track)) return undefined;
-    return bundle.items.filter((it) => it.t === track);
-  }, [bundle.items, currentEntry]);
+    if (!currentTrack || !isPhraseTrack(currentTrack)) return undefined;
+    return bundle.items.filter((it) => it.t === currentTrack);
+  }, [bundle.items, currentTrack]);
   const isReverse = settings.direction === "tr-en";
   const listeningActive =
     isListening && settings.listeningMode && !settingsOpen && !isFinished;
@@ -703,8 +706,8 @@ export function StudyScreen({
           });
         }
       } else if (event.code === "KeyE") {
-        const speakCandidate =
-          activeExampleTextRef.current ?? currentEntry?.item.ex;
+        const activeTarget = activeExampleRef.current;
+        const speakCandidate = activeTarget?.text ?? currentEntry?.item.ex;
         if (speakCandidate && revealed) {
           event.preventDefault();
           handleManualSpeak();
@@ -720,6 +723,8 @@ export function StudyScreen({
           speakText(speakCandidate, {
             accent: settings.accent,
             rate: getRateForSpeakMode(nextMode),
+            trackingId: activeTarget?.trackingId,
+            dialogue: activeTarget?.dialogue,
           });
         }
       } else if (event.code === "KeyP") {
@@ -792,7 +797,7 @@ export function StudyScreen({
     >
       {/* Üst başlık: geri, deste konumu + sıralı/karışık ve ayarlar */}
       <header className="mx-auto flex h-14 w-full max-w-[560px] shrink-0 items-center justify-between gap-2 px-3 sm:px-5">
-        <motion.button
+        <m.button
           type="button"
           whileTap={{ scale: 0.91 }}
           transition={SPRING_BUTTON}
@@ -802,7 +807,7 @@ export function StudyScreen({
           className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
         >
           <ArrowLeft className="h-5 w-5" aria-hidden="true" />
-        </motion.button>
+        </m.button>
 
         <div className="flex min-w-0 items-center justify-center gap-1.5 sm:gap-2">
           <div
@@ -814,7 +819,7 @@ export function StudyScreen({
                 <span>{deckMeta.shortLabel} ·&nbsp;</span>
                 <span className="relative inline-flex h-[1.25em] items-center overflow-hidden">
                   <AnimatePresence mode="popLayout" initial={false}>
-                    <motion.span
+                    <m.span
                       key={positionCurrent}
                       initial={{ y: positionDir * 9, opacity: 0 }}
                       animate={{ y: 0, opacity: 1 }}
@@ -823,7 +828,7 @@ export function StudyScreen({
                       className="inline-block text-foreground/90"
                     >
                       {numberFmt.format(positionCurrent)}
-                    </motion.span>
+                    </m.span>
                   </AnimatePresence>
                 </span>
                 <span>&nbsp;/ {numberFmt.format(totalForDisplay)}</span>
@@ -838,7 +843,7 @@ export function StudyScreen({
             className="h-3.5 w-px shrink-0 bg-border/80"
           />
 
-          <motion.button
+          <m.button
             type="button"
             whileTap={{ scale: 0.94 }}
             transition={SPRING_BUTTON}
@@ -864,10 +869,10 @@ export function StudyScreen({
               <ListOrdered className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
             )}
             <span>{isShuffle ? "Karışık" : "Sıralı"}</span>
-          </motion.button>
+          </m.button>
 
           {isShuffle && activeQueue.length > 1 ? (
-            <motion.button
+            <m.button
               type="button"
               whileTap={{ scale: 0.9 }}
               transition={SPRING_BUTTON}
@@ -877,7 +882,7 @@ export function StudyScreen({
               title="Yeniden karıştır"
               className="glass-control inline-flex h-8 w-8 min-h-[32px] min-w-[32px] shrink-0 items-center justify-center rounded-full text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
-              <motion.span
+              <m.span
                 key={reshuffleSpin}
                 initial={reshuffleSpin > 0 ? { rotate: 0 } : false}
                 animate={{ rotate: reshuffleSpin > 0 ? 360 : 0 }}
@@ -885,12 +890,12 @@ export function StudyScreen({
                 className="inline-flex"
               >
                 <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
-              </motion.span>
-            </motion.button>
+              </m.span>
+            </m.button>
           ) : null}
         </div>
 
-        <motion.button
+        <m.button
           type="button"
           whileTap={{ scale: 0.91 }}
           transition={SPRING_BUTTON}
@@ -900,13 +905,13 @@ export function StudyScreen({
           className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
         >
           <MoreHorizontal className="h-5 w-5" aria-hidden="true" />
-        </motion.button>
+        </m.button>
       </header>
 
       {/* İnce 2.5px ışıklı ilerleme çizgisi */}
       <div className="mx-auto h-[2.5px] w-full max-w-[520px] shrink-0 overflow-hidden rounded-full bg-foreground/[0.07] px-4 sm:px-6">
         <div className="h-full w-full overflow-hidden rounded-full bg-foreground/[0.06]">
-          <motion.div
+          <m.div
             animate={{ scaleX: progressRatio }}
             transition={{ duration: 0.34, ease: EASE_OUT_EXPO }}
             className="h-full w-full origin-left rounded-full bg-gradient-to-r from-amber-500 to-amber-400 shadow-[0_0_10px_var(--dial-glow)]"
@@ -952,21 +957,21 @@ export function StudyScreen({
       {/* Orta alan: kart yığını veya deste sonu (overflow-visible sayesinde kart kenardan kesilmeden süzülür) */}
       <div className="flex min-h-0 flex-1 items-center justify-center overflow-visible px-4 pt-2.5 pb-5 sm:px-6 sm:pt-4 sm:pb-6">
         {isFinished ? (
-          <motion.div
+          <m.div
             data-testid="study-finished"
             initial={{ opacity: 0, scale: 0.94, y: 18 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ type: "spring", stiffness: 320, damping: 28, mass: 0.92 }}
             className="glass-card mx-auto flex w-full max-w-[420px] flex-col items-center rounded-[28px] px-6 py-10 text-center"
           >
-            <motion.div
+            <m.div
               initial={{ scale: 0.65, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ type: "spring", stiffness: 380, damping: 24, delay: 0.06 }}
               className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-full border border-emerald-500/40 bg-emerald-500/14 text-emerald-600 dark:border-emerald-400/40 dark:text-emerald-300"
             >
               <Check className="h-6 w-6" aria-hidden="true" />
-            </motion.div>
+            </m.div>
             <h2 className="text-xl font-semibold tracking-tight text-foreground">
               {deckMeta.shortLabel} bitti.
             </h2>
@@ -985,7 +990,7 @@ export function StudyScreen({
 
             <div className="mt-7 flex w-full flex-col gap-2.5 sm:flex-row sm:justify-center">
               {deckId !== "WEAK" && summaryCounts && summaryCounts.unknown > 0 ? (
-                <motion.button
+                <m.button
                   type="button"
                   whileTap={{ scale: 0.96 }}
                   transition={SPRING_BUTTON}
@@ -993,9 +998,9 @@ export function StudyScreen({
                   className="inline-flex min-h-[48px] items-center justify-center rounded-2xl bg-foreground px-5 text-sm font-medium text-background transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
                 >
                   Bilmediklerimi çalış
-                </motion.button>
+                </m.button>
               ) : totalForDisplay > 0 ? (
-                <motion.button
+                <m.button
                   type="button"
                   whileTap={{ scale: 0.96 }}
                   transition={SPRING_BUTTON}
@@ -1003,10 +1008,10 @@ export function StudyScreen({
                   className="inline-flex min-h-[48px] items-center justify-center rounded-2xl bg-foreground px-5 text-sm font-medium text-background transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
                 >
                   {isShuffle ? "Yeniden karıştır" : "Baştan başla"}
-                </motion.button>
+                </m.button>
               ) : null}
 
-              <motion.button
+              <m.button
                 type="button"
                 whileTap={{ scale: 0.96 }}
                 transition={SPRING_BUTTON}
@@ -1014,9 +1019,9 @@ export function StudyScreen({
                 className="glass-control inline-flex min-h-[48px] items-center justify-center rounded-2xl px-5 text-sm font-medium text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
               >
                 Desteler
-              </motion.button>
+              </m.button>
             </div>
-          </motion.div>
+          </m.div>
         ) : stackEntries.length > 0 ? (
           <div className="relative h-full max-h-[600px] w-full max-w-[520px]">
             <SwipeCard
@@ -1030,6 +1035,7 @@ export function StudyScreen({
               rate={settings.rate}
               direction={settings.direction}
               exampleLayout={settings.exampleLayout}
+              sentenceReadingMode={settings.sentenceReadingMode}
               sameDeckItems={sameDeckItems}
               undoArrival={undoArrival}
               riffleNonce={riffleNonce}
@@ -1044,7 +1050,7 @@ export function StudyScreen({
       {settings.listeningMode && !isFinished ? (
         <div className="shrink-0 px-6 pb-2">
           <div className="mx-auto flex w-full max-w-[340px] justify-center">
-            <motion.button
+            <m.button
               type="button"
               whileTap={{ scale: 0.95 }}
               transition={SPRING_BUTTON}
@@ -1078,7 +1084,7 @@ export function StudyScreen({
                   <span>Dinle</span>
                 </>
               )}
-            </motion.button>
+            </m.button>
           </div>
         </div>
       ) : null}
@@ -1086,7 +1092,7 @@ export function StudyScreen({
       {/* Runmo tarzı yüzen şeffaf cam alt kontrol kapsülü */}
       <footer className="relative z-30 shrink-0 px-5 pt-1.5 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
         <div className="glass-dock mx-auto flex w-fit items-center justify-center gap-5 rounded-full px-4 py-2">
-          <motion.button
+          <m.button
             type="button"
             whileTap={{ scale: 0.86 }}
             transition={SPRING_BUTTON}
@@ -1104,7 +1110,7 @@ export function StudyScreen({
             )}
           >
             {actionPulse?.kind === "unknown" ? (
-              <motion.span
+              <m.span
                 key={actionPulse.seq}
                 aria-hidden="true"
                 initial={{ scale: 0.84, opacity: 0.7 }}
@@ -1113,7 +1119,7 @@ export function StudyScreen({
                 className="pointer-events-none absolute inset-0 rounded-full border-2 border-rose-500/70 dark:border-rose-400/70"
               />
             ) : null}
-            <motion.span
+            <m.span
               key={actionPulse?.kind === "unknown" ? `x-${actionPulse.seq}` : "x-idle"}
               initial={actionPulse?.kind === "unknown" ? { scale: 0.82 } : false}
               animate={{ scale: 1 }}
@@ -1121,10 +1127,10 @@ export function StudyScreen({
               className="inline-flex"
             >
               <X className="h-6 w-6" aria-hidden="true" />
-            </motion.span>
-          </motion.button>
+            </m.span>
+          </m.button>
 
-          <motion.button
+          <m.button
             type="button"
             whileTap={{ scale: 0.86 }}
             transition={SPRING_BUTTON}
@@ -1140,7 +1146,7 @@ export function StudyScreen({
               "disabled:pointer-events-none disabled:opacity-30"
             )}
           >
-            <motion.span
+            <m.span
               key={actionPulse?.kind === "undo" ? actionPulse.seq : "undo-idle"}
               initial={actionPulse?.kind === "undo" ? { rotate: 0 } : false}
               animate={{ rotate: actionPulse?.kind === "undo" ? -360 : 0 }}
@@ -1148,10 +1154,10 @@ export function StudyScreen({
               className="inline-flex"
             >
               <RotateCcw className="h-[18px] w-[18px]" aria-hidden="true" />
-            </motion.span>
-          </motion.button>
+            </m.span>
+          </m.button>
 
-          <motion.button
+          <m.button
             type="button"
             whileTap={{ scale: 0.86 }}
             transition={SPRING_BUTTON}
@@ -1169,7 +1175,7 @@ export function StudyScreen({
             )}
           >
             {actionPulse?.kind === "known" ? (
-              <motion.span
+              <m.span
                 key={actionPulse.seq}
                 aria-hidden="true"
                 initial={{ scale: 0.84, opacity: 0.7 }}
@@ -1178,7 +1184,7 @@ export function StudyScreen({
                 className="pointer-events-none absolute inset-0 rounded-full border-2 border-emerald-500/70 dark:border-emerald-400/70"
               />
             ) : null}
-            <motion.span
+            <m.span
               key={actionPulse?.kind === "known" ? `ok-${actionPulse.seq}` : "ok-idle"}
               initial={actionPulse?.kind === "known" ? { scale: 0.82 } : false}
               animate={{ scale: 1 }}
@@ -1186,8 +1192,8 @@ export function StudyScreen({
               className="inline-flex"
             >
               <Check className="h-6 w-6" aria-hidden="true" />
-            </motion.span>
-          </motion.button>
+            </m.span>
+          </m.button>
         </div>
       </footer>
     </div>

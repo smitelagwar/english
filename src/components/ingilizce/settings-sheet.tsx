@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { memo, useEffect, useRef, useState } from "react";
 import {
   AnimatePresence,
-  motion,
+  m,
   useDragControls,
   type PanInfo,
 } from "motion/react";
@@ -28,6 +28,7 @@ import {
 } from "@/lib/ingilizce/local-neural-tts";
 import {
   EASE_OUT_EXPO,
+  shouldDismissSheetDrag,
   SPRING_BUTTON,
   SPRING_SHEET,
   SPRING_TAB,
@@ -82,7 +83,7 @@ interface ToggleRowProps {
   testId: string;
 }
 
-function ToggleRow({
+const ToggleRow = memo(function ToggleRow({
   label,
   description,
   checked,
@@ -96,7 +97,7 @@ function ToggleRow({
       aria-checked={checked}
       data-testid={testId}
       onClick={() => onChange(!checked)}
-      className="flex min-h-[52px] w-full items-center justify-between gap-4 py-2 text-left"
+      className="flex min-h-[52px] w-full items-center justify-between gap-4 py-2 text-left touch-manipulation"
     >
       <div className="min-w-0">
         <div className="text-sm font-medium text-foreground">{label}</div>
@@ -113,18 +114,16 @@ function ToggleRow({
             : "bg-foreground/14"
         )}
       >
-        <motion.span
-          layout
+        <m.span
+          initial={false}
+          animate={{ x: checked ? 20 : 0 }}
           transition={SPRING_TAB}
-          className={cn(
-            "inline-block h-6 w-6 rounded-full bg-white shadow-sm",
-            checked ? "translate-x-5" : "translate-x-0"
-          )}
+          className="inline-block h-6 w-6 rounded-full bg-white shadow-sm"
         />
       </span>
     </button>
   );
-}
+});
 
 export function SettingsSheet(props: SettingsSheetProps) {
   return (
@@ -166,21 +165,31 @@ function SettingsSheetContent({
   const voiceManagerAnchorRef = useRef<HTMLDivElement | null>(null);
   const dragControls = useDragControls();
   const [isMobileViewport, setIsMobileViewport] = useState(() =>
-    typeof window !== "undefined" ? window.innerWidth < 768 : true
+    typeof window !== "undefined"
+      ? window.matchMedia("(max-width: 767px)").matches
+      : true
   );
 
   useEffect(() => {
     if (typeof window === "undefined") return;
-    const onResize = () => setIsMobileViewport(window.innerWidth < 768);
-    window.addEventListener("resize", onResize);
-    return () => window.removeEventListener("resize", onResize);
+    const mq = window.matchMedia("(max-width: 767px)");
+    const onChange = (event: MediaQueryListEvent) =>
+      setIsMobileViewport(event.matches);
+    setIsMobileViewport(mq.matches);
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
   }, []);
 
   const handleSheetDragEnd = (
     _event: MouseEvent | TouchEvent | PointerEvent,
     info: PanInfo
   ) => {
-    if (info.offset.y > 90 || info.velocity.y > 420) {
+    if (
+      shouldDismissSheetDrag(info.offset.y, info.velocity.y, {
+        distanceThreshold: 90,
+        velocityThreshold: 420,
+      })
+    ) {
       onClose();
     }
   };
@@ -339,15 +348,15 @@ function SettingsSheetContent({
   const deckMeta = activeDeck ? getDeckMeta(activeDeck) : null;
 
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      transition={{ duration: 0.2 }}
-      className="fixed inset-0 z-50 flex items-end justify-center bg-black/40 backdrop-blur-[6px] md:items-stretch md:justify-end"
+      transition={{ duration: 0.18 }}
+      className="fixed inset-0 z-50 flex items-end justify-center bg-black/45 md:items-stretch md:justify-end md:bg-black/40 md:backdrop-blur-[6px]"
       onClick={onClose}
     >
-      <motion.div
+      <m.div
         role="dialog"
         aria-modal="true"
         aria-label="Ayarlar"
@@ -382,7 +391,7 @@ function SettingsSheetContent({
             <h2 className="text-[17px] font-semibold tracking-tight text-foreground">
               Ayarlar
             </h2>
-            <motion.button
+            <m.button
               type="button"
               whileTap={{ scale: 0.9 }}
               transition={SPRING_BUTTON}
@@ -392,7 +401,7 @@ function SettingsSheetContent({
               className="glass-control inline-flex h-10 w-10 min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-muted-foreground hover:text-foreground"
             >
               <X className="h-4.5 w-4.5" aria-hidden="true" />
-            </motion.button>
+            </m.button>
           </div>
         </div>
 
@@ -432,7 +441,7 @@ function SettingsSheetContent({
                     )}
                   >
                     {active ? (
-                      <motion.span
+                      <m.span
                         layoutId="setting-theme-pill"
                         transition={SPRING_TAB}
                         className="absolute inset-0 -z-10 rounded-xl bg-background/95 shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/14"
@@ -638,7 +647,7 @@ function SettingsSheetContent({
                       )}
                     >
                       {active ? (
-                        <motion.span
+                        <m.span
                           layoutId="setting-accent-pill"
                           transition={SPRING_TAB}
                           className="absolute inset-0 -z-10 rounded-xl bg-background/95 shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
@@ -676,7 +685,7 @@ function SettingsSheetContent({
                         )}
                       >
                         {active ? (
-                          <motion.span
+                          <m.span
                             layoutId="setting-rate-pill"
                             transition={SPRING_TAB}
                             className="absolute inset-0 -z-10 rounded-xl bg-background/95 shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
@@ -715,7 +724,7 @@ function SettingsSheetContent({
 
               <AnimatePresence initial={false}>
                 {settings.listeningMode ? (
-                  <motion.div
+                  <m.div
                     key="listening-options-panel"
                     initial={{ opacity: 0, y: -6, scale: 0.985 }}
                     animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -746,7 +755,7 @@ function SettingsSheetContent({
                               )}
                             >
                               {active ? (
-                                <motion.span
+                                <m.span
                                   layoutId="setting-pause-pill"
                                   transition={SPRING_TAB}
                                   className="absolute inset-0 -z-10 rounded-lg bg-card shadow-2xs"
@@ -800,7 +809,7 @@ function SettingsSheetContent({
                         </button>
                       </div>
                     ) : null}
-                  </motion.div>
+                  </m.div>
                 ) : null}
               </AnimatePresence>
             </div>
@@ -837,7 +846,7 @@ function SettingsSheetContent({
                       )}
                     >
                       {active ? (
-                        <motion.span
+                        <m.span
                           layoutId="setting-dir-pill"
                           transition={SPRING_TAB}
                           className="absolute inset-0 -z-10 rounded-xl bg-background/95 shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
@@ -875,7 +884,7 @@ function SettingsSheetContent({
                       )}
                     >
                       {active ? (
-                        <motion.span
+                        <m.span
                           layoutId="setting-order-pill"
                           transition={SPRING_TAB}
                           className="absolute inset-0 -z-10 rounded-xl bg-background/95 shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
@@ -922,8 +931,77 @@ function SettingsSheetContent({
                       )}
                     >
                       {active ? (
-                        <motion.span
+                        <m.span
                           layoutId="setting-layout-pill"
+                          transition={SPRING_TAB}
+                          className="absolute inset-0 -z-10 rounded-xl bg-background/95 shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
+                        />
+                      ) : null}
+                      {opt.label}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="space-y-2 pt-1">
+              <div className="min-w-0">
+                <span className="block text-sm text-foreground">
+                  Cümle okuma rehberi
+                </span>
+                <span className="block text-xs text-muted-foreground">
+                  {settings.sentenceReadingMode === "color-sync"
+                    ? "Önemli kelimeler renklenir, dinlerken okunan kelime canlı aydınlanır"
+                    : settings.sentenceReadingMode === "sync-only"
+                      ? "Cümle sade kalır, yalnızca dinlerken okunan kelime takip edilir"
+                      : "Cümlede renk ve canlı kelime takibi kapalıdır"}
+                </span>
+              </div>
+              <div
+                role="radiogroup"
+                aria-label="Cümle okuma rehberi"
+                className="glass-track relative grid grid-cols-3 gap-1 rounded-2xl p-1 text-xs"
+              >
+                {(
+                  [
+                    {
+                      id: "color-sync" as const,
+                      label: "Renkli + Takip",
+                      testId: "setting-reading-color-sync",
+                    },
+                    {
+                      id: "sync-only" as const,
+                      label: "Yalnızca takip",
+                      testId: "setting-reading-sync-only",
+                    },
+                    {
+                      id: "off" as const,
+                      label: "Kapalı",
+                      testId: "setting-reading-off",
+                    },
+                  ] as const
+                ).map((opt) => {
+                  const active = settings.sentenceReadingMode === opt.id;
+                  return (
+                    <button
+                      key={opt.id}
+                      type="button"
+                      role="radio"
+                      aria-checked={active}
+                      data-testid={opt.testId}
+                      onClick={() =>
+                        onUpdateSettings({ sentenceReadingMode: opt.id })
+                      }
+                      className={cn(
+                        "relative z-10 min-h-[38px] rounded-xl px-2 font-medium whitespace-nowrap transition-colors touch-manipulation select-none",
+                        active
+                          ? "text-foreground"
+                          : "text-muted-foreground hover:text-foreground"
+                      )}
+                    >
+                      {active ? (
+                        <m.span
+                          layoutId="setting-reading-mode-pill"
                           transition={SPRING_TAB}
                           className="absolute inset-0 -z-10 rounded-xl bg-background/95 shadow-xs ring-1 ring-border/90 dark:bg-white/12 dark:ring-white/12"
                         />
@@ -1074,7 +1152,7 @@ function SettingsSheetContent({
           <section className="border-t border-border/70 pt-4">
             <AnimatePresence mode="wait" initial={false}>
               {!confirmReset ? (
-                <motion.button
+                <m.button
                   key="reset-trigger"
                   type="button"
                   initial={{ opacity: 0, y: 4 }}
@@ -1086,9 +1164,9 @@ function SettingsSheetContent({
                   className="flex min-h-[48px] w-full items-center justify-center rounded-2xl border border-rose-500/35 bg-rose-500/[0.06] px-4 text-sm font-medium text-rose-700 transition-colors hover:bg-rose-500/14 active:scale-[0.985] dark:border-rose-400/35 dark:text-rose-300 dark:hover:bg-rose-500/18"
                 >
                   Tüm ilerlemeyi sıfırla
-                </motion.button>
+                </m.button>
               ) : (
-                <motion.div
+                <m.div
                   key="reset-confirm-box"
                   initial={{ opacity: 0, y: 6, scale: 0.985 }}
                   animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -1120,7 +1198,7 @@ function SettingsSheetContent({
                       Vazgeç
                     </button>
                   </div>
-                </motion.div>
+                </m.div>
               )}
             </AnimatePresence>
           </section>
@@ -1130,7 +1208,7 @@ function SettingsSheetContent({
             CEFR-J v1.6 ve Octanove C1/C2 (CC BY-SA 4.0)
           </p>
         </div>
-      </motion.div>
-    </motion.div>
+      </m.div>
+    </m.div>
   );
 }

@@ -49,12 +49,20 @@ export const SPRING_CARD_UNDO: Transition = {
   mass: 0.95,
 };
 
-/** Fluid spring for Vaul-style bottom sheets and popovers */
+/** Fluid spring for Vaul-style bottom sheets */
 export const SPRING_SHEET: Transition = {
   type: "spring",
   stiffness: 380,
   damping: 34,
   mass: 0.95,
+};
+
+/** Crisp critically-damped spring for floating popovers and word lookup cards */
+export const SPRING_POPOVER: Transition = {
+  type: "spring",
+  stiffness: 460,
+  damping: 36,
+  mass: 0.8,
 };
 
 /** Shared-element segmented tab indicator spring */
@@ -81,15 +89,45 @@ export const SPRING_CARD_RETURN = {
   mass: 0.85,
 };
 
+/** Unified critically-damped spring for card header layout & back-panel reveal */
+export const SPRING_CARD_REVEAL: Transition = {
+  type: "spring",
+  stiffness: 360,
+  damping: 32,
+  mass: 0.85,
+};
+
+/** Snappy compositor spring for horizontal sentence carousel slides */
+export const SPRING_CAROUSEL_SLIDE = {
+  type: "spring" as const,
+  stiffness: 460,
+  damping: 36,
+  mass: 0.72,
+};
+
+/** Unified slide transition for horizontal sentence carousel */
+export const CAROUSEL_SLIDE_TRANSITION: Transition = {
+  x: SPRING_CAROUSEL_SLIDE,
+  opacity: { duration: 0.14, ease: "easeOut" },
+  scale: { duration: 0.16, ease: "easeOut" },
+};
+
+/** Spring config for useSpring(dragProgress) depth-card breathing inertia */
+export const SPRING_STACK_BREATHE = {
+  stiffness: 340,
+  damping: 30,
+  mass: 0.65,
+};
+
 /** Runmo dial arc drawing spring */
 export const SPRING_DIAL_DRAW: Transition = {
   duration: 1.05,
   ease: EASE_OUT_EXPO,
 };
 
-/** Screen transition timing (directional forward/back navigation, GPU-only) */
+/** Screen transition timing (simultaneous directional cross-glide, GPU-only) */
 export const SCREEN_TRANSITION: Transition = {
-  duration: 0.22,
+  duration: 0.24,
   ease: EASE_OUT_EXPO,
 };
 
@@ -296,4 +334,38 @@ export function computeScreenTransitionVariants(direction: 1 | -1) {
       scale: direction === 1 ? 0.986 : 0.99,
     },
   };
+}
+
+/**
+ * Dynamic screen variants consumed via `<AnimatePresence mode="popLayout" custom={navDirection}>`
+ * so exiting screens always glide out in the latest navigation direction with zero blank-frame gap.
+ */
+export const SCREEN_VARIANTS = {
+  initial: (direction: 1 | -1) =>
+    computeScreenTransitionVariants(direction).initial,
+  animate: {
+    opacity: 1,
+    x: 0,
+    scale: 1,
+  },
+  exit: (direction: 1 | -1) => computeScreenTransitionVariants(direction).exit,
+};
+
+/**
+ * Shared physics threshold for mobile drag-to-dismiss bottom sheets and docks.
+ * Requires intentional downward drag distance OR brisk downward flick velocity.
+ */
+export function shouldDismissSheetDrag(
+  offsetY: number,
+  velocityY: number,
+  options?: {
+    distanceThreshold?: number;
+    velocityThreshold?: number;
+  }
+): boolean {
+  const distanceThreshold = options?.distanceThreshold ?? 84;
+  const velocityThreshold = options?.velocityThreshold ?? 400;
+  if (offsetY > distanceThreshold) return true;
+  if (velocityY > velocityThreshold && offsetY >= 16) return true;
+  return false;
 }

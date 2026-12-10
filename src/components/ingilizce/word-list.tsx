@@ -1,16 +1,28 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  memo,
+  useCallback,
+  useDeferredValue,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import {
   AnimatePresence,
-  motion,
+  m,
   useDragControls,
   type PanInfo,
 } from "motion/react";
 import { useVirtualizer } from "@tanstack/react-virtual";
 import { ArrowLeft, Check, Search, X } from "lucide-react";
 import { filterLexicon, TRACK_META } from "@/lib/ingilizce/lexicon-loader";
-import { SPRING_BUTTON, SPRING_SHEET } from "@/lib/ingilizce/motion-presets";
+import {
+  shouldDismissSheetDrag,
+  SPRING_BUTTON,
+  SPRING_SHEET,
+} from "@/lib/ingilizce/motion-presets";
 import {
   LEXICON_TRACKS,
   type EnglishSettings,
@@ -37,7 +49,7 @@ export interface WordListProps {
   ) => void;
 }
 
-export function WordList({
+export const WordList = memo(function WordList({
   bundle,
   progress,
   settings,
@@ -51,35 +63,54 @@ export function WordList({
   const wordLookup = useWordLookup();
   const sheetDragControls = useDragControls();
   const [isMobileViewport, setIsMobileViewport] = useState(() =>
-    typeof window !== "undefined" ? window.innerWidth < 768 : true
+    typeof window !== "undefined"
+      ? window.matchMedia("(max-width: 767px)").matches
+      : true
   );
 
   useEffect(() => {
     if (typeof window === "undefined") return;
-    const onResize = () => setIsMobileViewport(window.innerWidth < 768);
-    window.addEventListener("resize", onResize);
-    return () => window.removeEventListener("resize", onResize);
+    const mq = window.matchMedia("(max-width: 767px)");
+    const onChange = (event: MediaQueryListEvent) =>
+      setIsMobileViewport(event.matches);
+    setIsMobileViewport(mq.matches);
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
   }, []);
 
-  const closeSheet = () => {
+  const closeSheet = useCallback(() => {
     wordLookup?.closeLookup();
     setSelectedItem(null);
-  };
+  }, [wordLookup]);
 
-  const handleSheetDragEnd = (
-    _event: MouseEvent | TouchEvent | PointerEvent,
-    info: PanInfo
-  ) => {
-    if (info.offset.y > 84 || info.velocity.y > 420) {
-      closeSheet();
+  const handleSheetDragEnd = useCallback(
+    (_event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => {
+      if (shouldDismissSheetDrag(info.offset.y, info.velocity.y)) {
+        closeSheet();
+      }
+    },
+    [closeSheet]
+  );
+
+  const selectedTrack = selectedItem?.t;
+  const selectedSameDeckItems = useMemo(() => {
+    if (
+      selectedTrack !== "PV" &&
+      selectedTrack !== "GK" &&
+      selectedTrack !== "ED"
+    ) {
+      return undefined;
     }
-  };
+    return bundle.items.filter((it) => it.t === selectedTrack);
+  }, [bundle.items, selectedTrack]);
 
   const scrollRef = useRef<HTMLDivElement | null>(null);
 
+  const deferredQuery = useDeferredValue(query);
+
   const filtered = useMemo(
-    () => filterLexicon(bundle, progress, { deck, status, query }),
-    [bundle, deck, progress, query, status]
+    () => filterLexicon(bundle, progress, { deck, status, query: deferredQuery }),
+    [bundle, deck, deferredQuery, progress, status]
   );
 
   // eslint-disable-next-line react-hooks/incompatible-library
@@ -250,7 +281,8 @@ export function WordList({
                       left: 0,
                       width: "100%",
                       height: `${vRow.size}px`,
-                      transform: `translateY(${vRow.start}px)`,
+                      transform: `translate3d(0, ${vRow.start}px, 0)`,
+                      contain: "layout style paint",
                     }}
                     className="flex items-center justify-between gap-3 border-b border-border/60 px-4 text-left transition-colors hover:bg-muted/50 focus-visible:bg-muted/60 focus-visible:outline-none"
                   >
@@ -289,16 +321,16 @@ export function WordList({
       {/* Satıra dokununca alttan açılan animasyonlu kart paneli */}
       <AnimatePresence>
         {selectedItem ? (
-          <motion.div
+          <m.div
             key="word-sheet-backdrop"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.16 }}
-            className="fixed inset-0 z-50 flex items-end justify-center bg-black/40 backdrop-blur-[6px] md:items-center md:p-4"
+            className="fixed inset-0 z-50 flex items-end justify-center bg-black/45 md:items-center md:bg-black/40 md:p-4 md:backdrop-blur-[6px]"
             onClick={closeSheet}
           >
-            <motion.div
+            <m.div
               key={selectedItem.id}
               role="dialog"
               aria-modal="true"
@@ -339,19 +371,14 @@ export function WordList({
                   revealed={true}
                   accent={settings.accent}
                   rate={settings.rate}
+                  sentenceReadingMode={settings.sentenceReadingMode}
                   compact
-                  sameDeckItems={
-                    selectedItem.t === "PV" ||
-                    selectedItem.t === "GK" ||
-                    selectedItem.t === "ED"
-                      ? bundle.items.filter((it) => it.t === selectedItem.t)
-                      : undefined
-                  }
+                  sameDeckItems={selectedSameDeckItems}
                 />
               </div>
 
               <div className="flex shrink-0 items-center justify-center gap-4 border-t border-border/70 px-5 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))]">
-                <motion.button
+                <m.button
                   type="button"
                   whileTap={{ scale: 0.96 }}
                   transition={SPRING_BUTTON}
@@ -362,7 +389,7 @@ export function WordList({
                   }}
                   aria-label="Bilmiyorum"
                   className={cn(
-                    "inline-flex h-12 min-h-[48px] flex-1 items-center justify-center gap-2 rounded-xl border text-sm font-medium transition-colors",
+                    "inline-flex h-12 min-h-[48px] flex-1 items-center justify-center gap-2 rounded-xl border text-sm font-medium transition-colors touch-manipulation",
                     selectedStatus === "bilmiyorum"
                       ? "border-rose-600 bg-rose-600 text-white dark:border-rose-500 dark:bg-rose-600"
                       : "border-rose-300/80 bg-card text-rose-700 hover:bg-rose-50 dark:border-rose-500/35 dark:text-rose-400 dark:hover:bg-rose-950/40"
@@ -370,9 +397,9 @@ export function WordList({
                 >
                   <X className="h-4 w-4" aria-hidden="true" />
                   <span>Bilmiyorum</span>
-                </motion.button>
+                </m.button>
 
-                <motion.button
+                <m.button
                   type="button"
                   whileTap={{ scale: 0.96 }}
                   transition={SPRING_BUTTON}
@@ -383,7 +410,7 @@ export function WordList({
                   }}
                   aria-label="Biliyorum"
                   className={cn(
-                    "inline-flex h-12 min-h-[48px] flex-1 items-center justify-center gap-2 rounded-xl border text-sm font-medium transition-colors",
+                    "inline-flex h-12 min-h-[48px] flex-1 items-center justify-center gap-2 rounded-xl border text-sm font-medium transition-colors touch-manipulation",
                     selectedStatus === "biliyorum"
                       ? "border-emerald-600 bg-emerald-600 text-white dark:border-emerald-500 dark:bg-emerald-600"
                       : "border-emerald-300/80 bg-card text-emerald-700 hover:bg-emerald-50 dark:border-emerald-500/35 dark:text-emerald-400 dark:hover:bg-emerald-950/40"
@@ -391,12 +418,12 @@ export function WordList({
                 >
                   <Check className="h-4 w-4" aria-hidden="true" />
                   <span>Biliyorum</span>
-                </motion.button>
+                </m.button>
               </div>
-            </motion.div>
-          </motion.div>
+            </m.div>
+          </m.div>
         ) : null}
       </AnimatePresence>
     </div>
   );
-}
+});

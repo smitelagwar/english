@@ -1,7 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { AnimatePresence, motion } from "motion/react";
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { AnimatePresence, m, useReducedMotion } from "motion/react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -69,7 +69,7 @@ export interface AudioQuizScreenProps {
 
 type AudioVisualState = "idle" | "loading" | "speaking";
 
-export function AudioQuizScreen({
+export const AudioQuizScreen = memo(function AudioQuizScreen({
   bundle,
   deckId,
   difficulty,
@@ -83,6 +83,7 @@ export function AudioQuizScreen({
   onRestartRound,
   onMarkStatus,
 }: AudioQuizScreenProps) {
+  const prefersReduced = Boolean(useReducedMotion());
   const queue = useMemo(
     () => buildAudioQuizQueue(bundle, progress, deckId, roundLength, seed),
     // Oturum boyunca kuyruk kaymasın diye progress değişiminde sıfırlanmaz.
@@ -435,8 +436,10 @@ export function AudioQuizScreen({
         className="flex h-full w-full flex-col overflow-hidden"
       >
         <header className="mx-auto flex h-16 w-full max-w-[640px] shrink-0 items-center justify-between px-4">
-          <button
+          <m.button
             type="button"
+            whileTap={{ scale: 0.92 }}
+            transition={SPRING_BUTTON}
             data-testid="audio-quiz-back-btn"
             onClick={() => {
               stopSpeech();
@@ -446,24 +449,26 @@ export function AudioQuizScreen({
             className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-foreground/85 hover:text-foreground"
           >
             <ArrowLeft className="h-5 w-5" aria-hidden="true" />
-          </button>
+          </m.button>
           <span className="text-sm font-medium text-foreground">
             {deckLabel} · Tur Özeti
           </span>
-          <button
+          <m.button
             type="button"
+            whileTap={{ scale: 0.92 }}
+            transition={SPRING_BUTTON}
             data-testid="settings-open-btn"
             onClick={onOpenSettings}
             aria-label="Ayarlar"
             className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-foreground/85 hover:text-foreground"
           >
             <MoreHorizontal className="h-5 w-5" aria-hidden="true" />
-          </button>
+          </m.button>
         </header>
 
         <div className="app-scroll min-h-0 flex-1 overflow-y-auto px-4 pb-[max(2rem,env(safe-area-inset-bottom))]">
           <div className="mx-auto w-full max-w-[560px] space-y-5 pt-2">
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 14, scale: 0.96 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               transition={{ type: "spring", stiffness: 320, damping: 28 }}
@@ -472,14 +477,14 @@ export function AudioQuizScreen({
               <p className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
                 Duy ve Seç Tamamlandı
               </p>
-              <motion.div
+              <m.div
                 initial={{ opacity: 0, scale: 0.86 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ type: "spring", stiffness: 360, damping: 26, delay: 0.06 }}
                 className="mt-3 font-mono text-4xl font-semibold tracking-tight text-foreground tabular-nums"
               >
                 %{accuracy}
-              </motion.div>
+              </m.div>
               <div className="mt-2 flex items-center justify-center gap-3 font-mono text-xs text-muted-foreground tabular-nums">
                 <span>
                   {numberFmt.format(correctCount)} / {numberFmt.format(answeredCount)} doğru
@@ -487,7 +492,7 @@ export function AudioQuizScreen({
                 <span aria-hidden="true">·</span>
                 <span>En iyi seri {bestRoundStreak}</span>
               </div>
-            </motion.div>
+            </m.div>
 
             {missedItems.length > 0 ? (
               <section className="space-y-2.5">
@@ -545,7 +550,7 @@ export function AudioQuizScreen({
             )}
 
             <div className="grid grid-cols-2 gap-3 pt-1">
-              <motion.button
+              <m.button
                 type="button"
                 whileTap={{ scale: 0.97 }}
                 transition={SPRING_BUTTON}
@@ -555,8 +560,8 @@ export function AudioQuizScreen({
               >
                 <RotateCcw className="h-4 w-4" aria-hidden="true" />
                 <span>Yeni tur</span>
-              </motion.button>
-              <motion.button
+              </m.button>
+              <m.button
                 type="button"
                 whileTap={{ scale: 0.97 }}
                 transition={SPRING_BUTTON}
@@ -564,7 +569,7 @@ export function AudioQuizScreen({
                 className="glass-control inline-flex min-h-[52px] items-center justify-center rounded-2xl px-4 text-sm font-medium text-foreground"
               >
                 Ana sayfa
-              </motion.button>
+              </m.button>
             </div>
           </div>
         </div>
@@ -589,7 +594,7 @@ export function AudioQuizScreen({
     >
       {/* Üst başlık: tek satır, sıfır kalabalık */}
       <header className="mx-auto flex h-16 w-full max-w-[640px] shrink-0 items-center justify-between gap-2 px-4">
-        <motion.button
+        <m.button
           type="button"
           whileTap={{ scale: 0.92 }}
           transition={SPRING_BUTTON}
@@ -602,7 +607,7 @@ export function AudioQuizScreen({
           className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
         >
           <ArrowLeft className="h-5 w-5" aria-hidden="true" />
-        </motion.button>
+        </m.button>
 
         <div className="flex min-w-0 items-center gap-2 font-mono text-[13px] tabular-nums text-muted-foreground">
           <span className="truncate font-sans text-sm font-medium text-foreground">
@@ -616,7 +621,7 @@ export function AudioQuizScreen({
           {streak >= 2 ? (
             <>
               <span aria-hidden="true">·</span>
-              <motion.span
+              <m.span
                 key={`streak-${streak}`}
                 initial={{ opacity: 0, scale: 0.78, y: 3 }}
                 animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -625,12 +630,12 @@ export function AudioQuizScreen({
                 className="shrink-0 font-medium text-amber-700 dark:text-amber-300"
               >
                 Seri {streak}
-              </motion.span>
+              </m.span>
             </>
           ) : null}
         </div>
 
-        <motion.button
+        <m.button
           type="button"
           whileTap={{ scale: 0.92 }}
           transition={SPRING_BUTTON}
@@ -640,13 +645,13 @@ export function AudioQuizScreen({
           className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
         >
           <MoreHorizontal className="h-5 w-5" aria-hidden="true" />
-        </motion.button>
+        </m.button>
       </header>
 
       {/* İnce 2px ilerleme çizgisi */}
       <div className="mx-auto w-full max-w-[640px] shrink-0 px-4">
         <div className="h-[2px] w-full overflow-hidden rounded-full bg-foreground/[0.08]">
-          <motion.div
+          <m.div
             initial={false}
             animate={{ scaleX: progressRatio }}
             transition={{ duration: 0.35, ease: EASE_OUT_EXPO }}
@@ -661,8 +666,8 @@ export function AudioQuizScreen({
           {/* Odak noktası: Merkezi Dinleme Sahnesi */}
           <div className="glass-card relative flex flex-col items-center justify-center rounded-[28px] px-6 py-7 text-center">
             <div className="relative flex items-center justify-center">
-              {audioState === "speaking" ? (
-                <motion.span
+              {!prefersReduced && audioState === "speaking" ? (
+                <m.span
                   aria-hidden="true"
                   initial={{ scale: 0.95, opacity: 0.5 }}
                   animate={{ scale: 1.38, opacity: 0 }}
@@ -671,6 +676,7 @@ export function AudioQuizScreen({
                     repeat: Infinity,
                     ease: "easeOut",
                   }}
+                  style={{ willChange: "transform, opacity" }}
                   className={cn(
                     "pointer-events-none absolute inset-0 rounded-full border-2",
                     isSlowPlaying
@@ -680,7 +686,7 @@ export function AudioQuizScreen({
                 />
               ) : null}
 
-              <motion.button
+              <m.button
                 type="button"
                 whileTap={{ scale: 0.94 }}
                 transition={SPRING_BUTTON}
@@ -720,12 +726,12 @@ export function AudioQuizScreen({
                     ) : null}
                   </span>
                 )}
-              </motion.button>
+              </m.button>
             </div>
 
             <AnimatePresence mode="wait" initial={false}>
               {!isAnswered ? (
-                <motion.div
+                <m.div
                   key="quiz-prompt-hint"
                   initial={{ opacity: 0, y: 4 }}
                   animate={{ opacity: 1, y: 0 }}
@@ -739,9 +745,9 @@ export function AudioQuizScreen({
                   <p className="text-xs text-muted-foreground">
                     Tekrar dokun: normal ve yavaş hız arasında geçiş yapar
                   </p>
-                </motion.div>
+                </m.div>
               ) : targetItem ? (
-                <motion.div
+                <m.div
                   key={`quiz-reveal-${targetItem.id}`}
                   initial={{ opacity: 0, y: 6 }}
                   animate={{ opacity: 1, y: 0 }}
@@ -800,7 +806,7 @@ export function AudioQuizScreen({
                       </button>
                     </div>
                   ) : null}
-                </motion.div>
+                </m.div>
               ) : null}
             </AnimatePresence>
           </div>
@@ -808,7 +814,7 @@ export function AudioQuizScreen({
           {/* 4 Benzer Seçenek (sorular arası yatay akıcı geçiş + doğru/yanlış dokunsal tepki) */}
           <AnimatePresence mode="wait" initial={false}>
             {currentQuestion ? (
-              <motion.div
+              <m.div
                 key={`quiz-q-${seed}-${index}-${currentQuestion.target.id}`}
                 initial={{ opacity: 0, x: 24 }}
                 animate={{ opacity: 1, x: 0 }}
@@ -824,7 +830,7 @@ export function AudioQuizScreen({
                   const dimmed = isAnswered && !showCorrect && !showWrong;
 
                   return (
-                    <motion.div
+                    <m.div
                       key={`${currentQuestion.target.id}-${opt.item.id}`}
                       initial={{ opacity: 0, y: 8 }}
                       animate={
@@ -876,23 +882,23 @@ export function AudioQuizScreen({
                           )}
                         >
                           {showCorrect ? (
-                            <motion.span
+                            <m.span
                               initial={{ scale: 0.5, opacity: 0 }}
                               animate={{ scale: 1, opacity: 1 }}
                               transition={SPRING_BUTTON}
                               className="inline-flex"
                             >
                               <Check className="h-4 w-4" aria-label="Doğru" />
-                            </motion.span>
+                            </m.span>
                           ) : showWrong ? (
-                            <motion.span
+                            <m.span
                               initial={{ scale: 0.5, opacity: 0 }}
                               animate={{ scale: 1, opacity: 1 }}
                               transition={SPRING_BUTTON}
                               className="inline-flex"
                             >
                               <X className="h-4 w-4" aria-label="Yanlış" />
-                            </motion.span>
+                            </m.span>
                           ) : (
                             idx + 1
                           )}
@@ -903,21 +909,21 @@ export function AudioQuizScreen({
                             {opt.item.w}
                           </span>
                           {isAnswered ? (
-                            <motion.span
+                            <m.span
                               initial={{ opacity: 0, y: 3 }}
                               animate={{ opacity: 1, y: 0 }}
                               transition={{ duration: 0.16, ease: EASE_OUT_EXPO }}
                               className="mt-0.5 block truncate text-xs text-muted-foreground"
                             >
                               {opt.item.tr}
-                            </motion.span>
+                            </m.span>
                           ) : null}
                         </span>
                       </button>
 
                       {/* Cevaplandıktan sonra şıklar arası telaffuz farkını dinleyebilme */}
                       {isAnswered ? (
-                        <motion.button
+                        <m.button
                           type="button"
                           initial={{ opacity: 0, scale: 0.8 }}
                           animate={{ opacity: 1, scale: 1 }}
@@ -937,19 +943,19 @@ export function AudioQuizScreen({
                             )}
                             aria-hidden="true"
                           />
-                        </motion.button>
+                        </m.button>
                       ) : null}
-                    </motion.div>
+                    </m.div>
                   );
                 })}
-              </motion.div>
+              </m.div>
             ) : null}
           </AnimatePresence>
 
           {/* Cevap sonrası altta rahat başparmak alanında Sonraki düğmesi */}
           <div className="min-h-[54px] pt-1">
             {isAnswered ? (
-              <motion.button
+              <m.button
                 type="button"
                 initial={{ opacity: 0, y: 6 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -963,7 +969,7 @@ export function AudioQuizScreen({
                   {index + 1 >= queue.length ? "Turu bitir" : "Sonraki kelime"}
                 </span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </motion.button>
+              </m.button>
             ) : (
               <div className="flex items-center justify-center gap-2 pt-2 text-xs text-muted-foreground">
                 <Headphones className="h-3.5 w-3.5" aria-hidden="true" />
@@ -979,4 +985,4 @@ export function AudioQuizScreen({
       </div>
     </div>
   );
-}
+});

@@ -2,6 +2,7 @@
 
 import {
   forwardRef,
+  memo,
   useCallback,
   useEffect,
   useImperativeHandle,
@@ -10,9 +11,10 @@ import {
 } from "react";
 import {
   animate,
-  motion,
+  m,
   useMotionValue,
   useReducedMotion,
+  useSpring,
   useTransform,
   type MotionValue,
   type PanInfo,
@@ -26,6 +28,7 @@ import {
   SPRING_CARD_RETURN,
   SPRING_CARD_UNDO,
   SPRING_DECK_PROMOTE,
+  SPRING_STACK_BREATHE,
   type CardExitMode,
 } from "@/lib/ingilizce/motion-presets";
 import type {
@@ -33,9 +36,11 @@ import type {
   ExampleLayoutMode,
   LexiconItem,
   MasteryStatus,
+  SentenceReadingMode,
 } from "@/lib/ingilizce/types";
 import { cn } from "@/lib/utils";
 import { CardFace } from "./card-face";
+import type { ActiveExampleTarget } from "./sentence-carousel";
 import { useWordLookup } from "./word-lookup-popover";
 
 export interface SwipeCardHandle {
@@ -68,11 +73,12 @@ export interface SwipeCardProps {
   rate: 0.75 | 1;
   direction: CardDirection;
   exampleLayout?: ExampleLayoutMode;
+  sentenceReadingMode?: SentenceReadingMode;
   sameDeckItems?: readonly LexiconItem[];
   undoArrival?: UndoArrivalHint | null;
   riffleNonce?: number;
   onManualSpeak?: () => void;
-  onActiveExampleChange?: (text: string | undefined) => void;
+  onActiveExampleChange?: (target: ActiveExampleTarget | undefined) => void;
 }
 
 interface ExitingCardSnapshot {
@@ -106,7 +112,7 @@ function getFrontSizeClass(frontText: string): string {
  * Lightweight, GPU-composited snapshot of a departing card that glides out along
  * a physical parabolic arc while the next card beneath it promotes smoothly.
  */
-function ExitingCardLayer({
+const ExitingCardLayer = memo(function ExitingCardLayer({
   snapshot,
   reducedMotion,
   onDone,
@@ -148,7 +154,7 @@ function ExitingCardLayer({
   const frontSizeClass = getFrontSizeClass(frontText);
 
   return (
-    <motion.div
+    <m.div
       aria-hidden="true"
       data-testid="study-card-exiting"
       data-exit-direction={isKnown ? "known" : "unknown"}
@@ -187,7 +193,7 @@ function ExitingCardLayer({
     >
       {/* Yön renk ışıması (Dinleme modu hariç) */}
       {!isListening ? (
-        <motion.div
+        <m.div
           initial={{ opacity: snapshot.mode === "drag" ? 0.85 : 0.15 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.13, ease: EASE_OUT_EXPO }}
@@ -202,15 +208,15 @@ function ExitingCardLayer({
 
       {/* Karar damgası (Biliyorum ✓ / Bilmiyorum ✕) */}
       {!isListening ? (
-        <motion.div
+        <m.div
           initial={{ opacity: snapshot.mode === "drag" ? 0.9 : 0, scale: 0.88 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.14, ease: EASE_OUT_EXPO }}
           className={cn(
-            "pointer-events-none absolute top-4 z-20 inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold tracking-tight backdrop-blur-md",
+            "pointer-events-none absolute top-4 z-20 inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold tracking-tight shadow-sm",
             isKnown
-              ? "left-4 border-emerald-500/55 bg-emerald-500/18 text-emerald-700 dark:border-emerald-400/55 dark:bg-emerald-400/18 dark:text-emerald-200"
-              : "right-4 border-rose-500/55 bg-rose-500/18 text-rose-700 dark:border-rose-400/55 dark:bg-rose-400/18 dark:text-rose-200"
+              ? "left-4 border-emerald-500/60 bg-emerald-50/95 text-emerald-700 dark:border-emerald-400/60 dark:bg-emerald-950/92 dark:text-emerald-200"
+              : "right-4 border-rose-500/60 bg-rose-50/95 text-rose-700 dark:border-rose-400/60 dark:bg-rose-950/92 dark:text-rose-200"
           )}
         >
           {isKnown ? (
@@ -224,7 +230,7 @@ function ExitingCardLayer({
               <span>Bilmiyorum</span>
             </>
           )}
-        </motion.div>
+        </m.div>
       ) : null}
 
       {/* Ayrılan kartın görsel içeriği */}
@@ -280,9 +286,9 @@ function ExitingCardLayer({
           </div>
         ) : null}
       </div>
-    </motion.div>
+    </m.div>
   );
-}
+});
 
 interface StackCardSurfaceProps {
   entry: StackEntry;
@@ -292,6 +298,7 @@ interface StackCardSurfaceProps {
   rate: 0.75 | 1;
   direction: CardDirection;
   exampleLayout: ExampleLayoutMode;
+  sentenceReadingMode: SentenceReadingMode;
   sameDeckItems?: readonly LexiconItem[];
   dragProgress: MotionValue<number>;
   undoArrival?: UndoArrivalHint | null;
@@ -303,13 +310,13 @@ interface StackCardSurfaceProps {
     snapshot: { startX: number; startY: number; startRotate: number; velocityX: number; cardWidth: number }
   ) => void;
   onManualSpeak?: () => void;
-  onActiveExampleChange?: (text: string | undefined) => void;
+  onActiveExampleChange?: (target: ActiveExampleTarget | undefined) => void;
   registerActiveReadout?: (
     getter: (() => { x: number; y: number; rotate: number; width: number }) | null
   ) => void;
 }
 
-function StackCardSurface({
+const StackCardSurface = memo(function StackCardSurface({
   entry,
   depth,
   revealed,
@@ -317,6 +324,7 @@ function StackCardSurface({
   rate,
   direction,
   exampleLayout,
+  sentenceReadingMode,
   sameDeckItems,
   dragProgress,
   undoArrival,
@@ -329,6 +337,7 @@ function StackCardSurface({
   registerActiveReadout,
 }: StackCardSurfaceProps) {
   const cardRef = useRef<HTMLDivElement | null>(null);
+  const cardWidthRef = useRef<number>(360);
   const draggedRef = useRef(false);
   const wordLookup = useWordLookup();
   const isActive = depth === 0;
@@ -344,7 +353,7 @@ function StackCardSurface({
   const knownStampScale = useTransform(x, [32, 118], [0.84, 1]);
   const unknownStampScale = useTransform(x, [-118, -32], [1, 0.84]);
 
-  // Background depth cards smoothly breathe upward in real-time as the active card is dragged.
+  // Background depth cards smoothly breathe upward with spring inertia as the active card is dragged.
   const boostScale = useTransform(
     dragProgress,
     [0, 1],
@@ -356,13 +365,35 @@ function StackCardSurface({
     depth === 1 ? [0, -10] : depth === 2 ? [0, -9] : [0, 0]
   );
 
-  // Sync live drag progress from active card to stack depth layers.
+  // Cache card width via ResizeObserver so x.on("change") never triggers forced synchronous layout reflow.
+  useEffect(() => {
+    if (!isActive) return;
+    const node = cardRef.current;
+    if (!node) return;
+    const updateWidth = () => {
+      const measured = node.getBoundingClientRect().width;
+      if (measured > 0) {
+        cardWidthRef.current = measured;
+      }
+    };
+    updateWidth();
+    if (typeof ResizeObserver === "undefined") return;
+    const observer = new ResizeObserver((entries) => {
+      const w = entries[0]?.contentRect.width;
+      if (w && w > 0) {
+        cardWidthRef.current = w;
+      }
+    });
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [isActive]);
+
+  // Sync live drag progress from active card to stack depth layers (zero DOM reads per frame).
   useEffect(() => {
     if (!isActive) return;
     x.set(0);
     const unsub = x.on("change", (latest) => {
-      const cardWidth = cardRef.current?.offsetWidth ?? 340;
-      const threshold = Math.max(110, cardWidth * 0.42);
+      const threshold = Math.max(110, cardWidthRef.current * 0.42);
       dragProgress.set(Math.min(1, Math.abs(latest) / threshold));
     });
     return () => {
@@ -377,7 +408,7 @@ function StackCardSurface({
       x: x.get(),
       y: dragY.get(),
       rotate: rotate.get(),
-      width: cardRef.current?.offsetWidth ?? 360,
+      width: cardWidthRef.current,
     }));
     return () => registerActiveReadout(null);
   }, [dragY, isActive, registerActiveReadout, rotate, x]);
@@ -395,7 +426,7 @@ function StackCardSurface({
     info: PanInfo
   ) => {
     if (!outerSwipeEnabled) return;
-    const cardWidth = cardRef.current?.offsetWidth ?? 340;
+    const cardWidth = cardWidthRef.current;
     const distanceThreshold = Math.max(94, cardWidth * 0.32);
     const absOffset = Math.abs(info.offset.x);
     const absVelocity = Math.abs(info.velocity.x);
@@ -448,7 +479,7 @@ function StackCardSurface({
   const initialPose = isUndoArrival
     ? computeCardUndoEntry(
         undoArrival.direction,
-        cardRef.current?.offsetWidth ?? 360,
+        cardWidthRef.current,
         reducedMotion
       )
     : depth === 0
@@ -475,7 +506,7 @@ function StackCardSurface({
       : `${entry.item.w}. Anlamı görmek için dokun`;
 
   return (
-    <motion.div
+    <m.div
       data-stack-depth={depth}
       initial={initialPose}
       animate={targetPose}
@@ -483,7 +514,7 @@ function StackCardSurface({
       style={{
         zIndex: depth === 0 ? 20 : depth === 1 ? 10 : 5,
         transformOrigin: "50% 100%",
-        willChange: "transform, opacity",
+        willChange: depth < 2 ? "transform, opacity" : undefined,
       }}
       className={cn(
         "absolute inset-0",
@@ -491,7 +522,7 @@ function StackCardSurface({
       )}
     >
       {/* Subtle riffle settle when deck order/shuffle refreshes */}
-      <motion.div
+      <m.div
         key={`riffle-${riffleNonce}`}
         initial={
           riffleNonce > 0 && !reducedMotion
@@ -512,7 +543,7 @@ function StackCardSurface({
         className="h-full w-full"
       >
         {isActive ? (
-          <motion.div
+          <m.div
             ref={cardRef}
             data-testid="study-card-active"
             data-item-id={entry.item.id}
@@ -543,7 +574,7 @@ function StackCardSurface({
           >
             {/* Geri al (Undo) ile dönüşte kısa bir renk yankısı */}
             {isUndoArrival ? (
-              <motion.div
+              <m.div
                 key={`undo-echo-${undoArrival.nonce}`}
                 aria-hidden="true"
                 initial={{ opacity: 0.7 }}
@@ -559,34 +590,34 @@ function StackCardSurface({
             ) : null}
 
             {/* Sağa kaydırırken zümrüt kenar ışıması + Biliyorum damgası */}
-            <motion.div
+            <m.div
               aria-hidden="true"
               style={{ opacity: knownTintOpacity }}
               className="pointer-events-none absolute inset-0 rounded-[28px] border-2 border-emerald-500/80 bg-emerald-500/[0.07] dark:border-emerald-400/80 dark:bg-emerald-400/[0.08]"
             />
-            <motion.div
+            <m.div
               aria-hidden="true"
               style={{ opacity: knownStampOpacity, scale: knownStampScale }}
-              className="pointer-events-none absolute top-4 left-4 z-30 inline-flex items-center gap-1.5 rounded-full border border-emerald-500/55 bg-emerald-500/18 px-3 py-1 text-xs font-semibold tracking-tight text-emerald-700 backdrop-blur-md dark:border-emerald-400/55 dark:bg-emerald-400/18 dark:text-emerald-200"
+              className="pointer-events-none absolute top-4 left-4 z-30 inline-flex items-center gap-1.5 rounded-full border border-emerald-500/60 bg-emerald-50/95 px-3 py-1 text-xs font-semibold tracking-tight text-emerald-700 shadow-sm dark:border-emerald-400/60 dark:bg-emerald-950/92 dark:text-emerald-200"
             >
               <Check className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Biliyorum</span>
-            </motion.div>
+            </m.div>
 
             {/* Sola kaydırırken gül-kırmızı kenar ışıması + Bilmiyorum damgası */}
-            <motion.div
+            <m.div
               aria-hidden="true"
               style={{ opacity: unknownTintOpacity }}
               className="pointer-events-none absolute inset-0 rounded-[28px] border-2 border-rose-500/80 bg-rose-500/[0.07] dark:border-rose-400/80 dark:bg-rose-400/[0.08]"
             />
-            <motion.div
+            <m.div
               aria-hidden="true"
               style={{ opacity: unknownStampOpacity, scale: unknownStampScale }}
-              className="pointer-events-none absolute top-4 right-4 z-30 inline-flex items-center gap-1.5 rounded-full border border-rose-500/55 bg-rose-500/18 px-3 py-1 text-xs font-semibold tracking-tight text-rose-700 backdrop-blur-md dark:border-rose-400/55 dark:bg-rose-400/18 dark:text-rose-200"
+              className="pointer-events-none absolute top-4 right-4 z-30 inline-flex items-center gap-1.5 rounded-full border border-rose-500/60 bg-rose-50/95 px-3 py-1 text-xs font-semibold tracking-tight text-rose-700 shadow-sm dark:border-rose-400/60 dark:bg-rose-950/92 dark:text-rose-200"
             >
               <X className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Bilmiyorum</span>
-            </motion.div>
+            </m.div>
 
             <div className="relative z-10 flex h-full w-full flex-col overflow-hidden rounded-[28px]">
               <CardFace
@@ -597,13 +628,14 @@ function StackCardSurface({
                 rate={rate}
                 direction={direction}
                 exampleLayout={exampleLayout}
+                sentenceReadingMode={sentenceReadingMode}
                 sameDeckItems={sameDeckItems}
                 onHeaderCollapse={revealed ? handleHeaderCollapse : undefined}
                 onManualSpeak={onManualSpeak}
                 onActiveExampleChange={onActiveExampleChange}
               />
             </div>
-          </motion.div>
+          </m.div>
         ) : (
           /* Arkadaki fiziksel kart katmanları (depth 1 ve depth 2) */
           <div
@@ -640,10 +672,10 @@ function StackCardSurface({
             ) : null}
           </div>
         )}
-      </motion.div>
-    </motion.div>
+      </m.div>
+    </m.div>
   );
-}
+});
 
 export const SwipeCard = forwardRef<SwipeCardHandle, SwipeCardProps>(
   function SwipeCard(
@@ -656,6 +688,7 @@ export const SwipeCard = forwardRef<SwipeCardHandle, SwipeCardProps>(
       rate,
       direction,
       exampleLayout = "carousel",
+      sentenceReadingMode = "color-sync",
       sameDeckItems,
       undoArrival,
       riffleNonce = 0,
@@ -667,9 +700,21 @@ export const SwipeCard = forwardRef<SwipeCardHandle, SwipeCardProps>(
     const prefersReduced = Boolean(useReducedMotion());
     const wordLookup = useWordLookup();
     const dragProgress = useMotionValue(0);
+    const smoothDragProgress = useSpring(dragProgress, SPRING_STACK_BREATHE);
+    const depthDragProgress = prefersReduced ? dragProgress : smoothDragProgress;
     const activeReadoutRef = useRef<
       (() => { x: number; y: number; rotate: number; width: number }) | null
     >(null);
+    const registerActiveReadout = useCallback(
+      (
+        getter:
+          | (() => { x: number; y: number; rotate: number; width: number })
+          | null
+      ) => {
+        activeReadoutRef.current = getter;
+      },
+      []
+    );
     const exitSeqRef = useRef(0);
     const [exitingCards, setExitingCards] = useState<ExitingCardSnapshot[]>([]);
 
@@ -808,8 +853,9 @@ export const SwipeCard = forwardRef<SwipeCardHandle, SwipeCardProps>(
               rate={rate}
               direction={direction}
               exampleLayout={exampleLayout}
+              sentenceReadingMode={sentenceReadingMode}
               sameDeckItems={sameDeckItems}
-              dragProgress={dragProgress}
+              dragProgress={depth === 0 ? dragProgress : depthDragProgress}
               undoArrival={undoArrival}
               riffleNonce={riffleNonce}
               reducedMotion={prefersReduced}
@@ -818,11 +864,7 @@ export const SwipeCard = forwardRef<SwipeCardHandle, SwipeCardProps>(
               onManualSpeak={onManualSpeak}
               onActiveExampleChange={onActiveExampleChange}
               registerActiveReadout={
-                depth === 0
-                  ? (getter) => {
-                      activeReadoutRef.current = getter;
-                    }
-                  : undefined
+                depth === 0 ? registerActiveReadout : undefined
               }
             />
           );

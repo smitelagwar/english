@@ -2,6 +2,7 @@
 
 import {
   createContext,
+  memo,
   useCallback,
   useContext,
   useEffect,
@@ -11,28 +12,70 @@ import {
   type ReactNode,
 } from "react";
 import { createPortal } from "react-dom";
-import { AnimatePresence, motion } from "motion/react";
+import {
+  AnimatePresence,
+  m,
+  useDragControls,
+  type PanInfo,
+} from "motion/react";
 import { ArrowLeft, ChevronRight, X } from "lucide-react";
+import {
+  shouldDismissSheetDrag,
+  SPRING_POPOVER,
+  SPRING_SHEET,
+} from "@/lib/ingilizce/motion-presets";
 import {
   analyzeSentenceChunks,
   lookupPhraseChunk,
   type SentenceChunkSpan,
 } from "@/lib/ingilizce/phrase-chunks";
 import {
+  assignImportantWordTones,
+  resolveWordReadingState,
+  type ImportantWordTone,
+} from "@/lib/ingilizce/sentence-tracker";
+import type { SpeakSpeedMode } from "@/lib/ingilizce/speech";
+import {
+  alignSelectionToTurkish,
+  tokenizeTurkishSentence,
+  type TurkishAlignmentTone,
+} from "@/lib/ingilizce/turkish-alignment";
+import {
   lookupEnglishWord,
   type WordComponentBreakdown,
   type WordLookupResult,
 } from "@/lib/ingilizce/word-lookup";
-import type { LexiconBundle, LexiconItem } from "@/lib/ingilizce/types";
+import type {
+  LexiconBundle,
+  LexiconItem,
+  SentenceReadingMode,
+} from "@/lib/ingilizce/types";
 import { cn } from "@/lib/utils";
 import { SpeakButton } from "./speak-button";
 
 const LOOKUP_HINT_SEEN_KEY = "ingilizce.wordLookupSeen.v1";
 
-interface ActiveWordLookup {
-  id: string;
+export interface ActiveWordSelection {
+  scopeKey: string;
+  tokenId: string;
+  tone: TurkishAlignmentTone;
   result: WordLookupResult;
   sentence: string;
+  wordIndex?: number;
+  isHighlighted?: boolean;
+  contextItem?: LexiconItem;
+  chunk?: SentenceChunkSpan;
+}
+
+interface ActiveWordLookup {
+  id: string;
+  scopeKey: string;
+  selectionTone: TurkishAlignmentTone;
+  result: WordLookupResult;
+  sentence: string;
+  wordIndex?: number;
+  isHighlighted?: boolean;
+  contextItem?: LexiconItem;
   chunk?: SentenceChunkSpan;
   /** Kullanıcı parça kırılımından tek kelimeye indiyse geri dönmek için üst kalıp */
   parentPhrase?: {
@@ -49,12 +92,13 @@ interface ActiveWordLookup {
   rate: 0.75 | 1;
 }
 
-interface WordLookupContextValue {
+interface WordLookupActionsValue {
   bundle: LexiconBundle | null;
-  activeTokenId: string | null;
   hasUsedLookup: boolean;
   openLookup: (params: {
     tokenId: string;
+    scopeKey: string;
+    selectionTone: TurkishAlignmentTone;
     word: string;
     sentence: string;
     wordIndex: number;
@@ -66,8 +110,12 @@ interface WordLookupContextValue {
   }) => void;
   openChunkLookup: (params: {
     selectionId: string;
+    scopeKey: string;
+    selectionTone: TurkishAlignmentTone;
     chunk: SentenceChunkSpan;
     sentence: string;
+    isHighlighted?: boolean;
+    contextItem?: LexiconItem;
     anchorEl: HTMLElement;
     accent: "en-US" | "en-GB";
     rate: 0.75 | 1;
@@ -75,10 +123,31 @@ interface WordLookupContextValue {
   closeLookup: () => void;
 }
 
-const WordLookupContext = createContext<WordLookupContextValue | null>(null);
+interface WordLookupSelectionValue {
+  activeTokenId: string | null;
+  activeSelection: ActiveWordSelection | null;
+}
 
-export function useWordLookup(): WordLookupContextValue | null {
-  return useContext(WordLookupContext);
+const WordLookupActionsContext = createContext<WordLookupActionsValue | null>(
+  null
+);
+const WordLookupSelectionContext =
+  createContext<WordLookupSelectionValue | null>(null);
+
+/**
+ * Kararlı eylem ve sözlük bağlamı: kelime tıklandığında StudyScreen, SwipeCard,
+ * CardFace ve SentenceCarousel gereksiz yere yeniden çizilmez.
+ */
+export function useWordLookup(): WordLookupActionsValue | null {
+  return useContext(WordLookupActionsContext);
+}
+
+/**
+ * Yalnızca seçili kelime/karşılık vurgusunu gösteren bileşenler (InteractiveSentence
+ * ve AlignedTurkishSentence) tarafından dinlenen hafif seçim bağlamı.
+ */
+function useWordLookupSelection(): WordLookupSelectionValue | null {
+  return useContext(WordLookupSelectionContext);
 }
 
 export interface WordLookupProviderProps {
@@ -100,6 +169,7 @@ export function WordLookupProvider({
     }
   });
   const popoverRef = useRef<HTMLDivElement | null>(null);
+  const sheetDragControls = useDragControls();
 
   const markLookupUsed = useCallback(() => {
     if (!hasUsedLookup) {
@@ -116,9 +186,25 @@ export function WordLookupProvider({
     setActive(null);
   }, []);
 
+  const handleMobileDockDragEnd = useCallback(
+    (_event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => {
+      if (
+        shouldDismissSheetDrag(info.offset.y, info.velocity.y, {
+          distanceThreshold: 68,
+          velocityThreshold: 360,
+        })
+      ) {
+        closeLookup();
+      }
+    },
+    [closeLookup]
+  );
+
   const openLookup = useCallback(
     ({
       tokenId,
+      scopeKey,
+      selectionTone,
       word,
       sentence,
       wordIndex,
@@ -129,6 +215,8 @@ export function WordLookupProvider({
       rate,
     }: {
       tokenId: string;
+      scopeKey: string;
+      selectionTone: TurkishAlignmentTone;
       word: string;
       sentence: string;
       wordIndex: number;
@@ -153,8 +241,13 @@ export function WordLookupProvider({
         });
         return {
           id: tokenId,
+          scopeKey,
+          selectionTone,
           result,
           sentence,
+          wordIndex,
+          isHighlighted,
+          contextItem,
           anchorRect: {
             top: rect.top,
             bottom: rect.bottom,
@@ -172,15 +265,23 @@ export function WordLookupProvider({
   const openChunkLookup = useCallback(
     ({
       selectionId,
+      scopeKey,
+      selectionTone,
       chunk,
       sentence,
+      isHighlighted,
+      contextItem,
       anchorEl,
       accent,
       rate,
     }: {
       selectionId: string;
+      scopeKey: string;
+      selectionTone: TurkishAlignmentTone;
       chunk: SentenceChunkSpan;
       sentence: string;
+      isHighlighted?: boolean;
+      contextItem?: LexiconItem;
       anchorEl: HTMLElement;
       accent: "en-US" | "en-GB";
       rate: 0.75 | 1;
@@ -195,8 +296,13 @@ export function WordLookupProvider({
         const result = lookupPhraseChunk(chunk, bundle, sentence);
         return {
           id: selectionId,
+          scopeKey,
+          selectionTone,
           result,
           sentence,
+          wordIndex: chunk.wordIndices[0],
+          isHighlighted,
+          contextItem,
           chunk,
           anchorRect: {
             top: rect.top,
@@ -223,6 +329,7 @@ export function WordLookupProvider({
         });
         return {
           ...prev,
+          wordIndex,
           parentPhrase: {
             result: prev.result,
             chunk: prev.chunk,
@@ -239,6 +346,7 @@ export function WordLookupProvider({
       if (!prev?.parentPhrase) return prev;
       return {
         ...prev,
+        wordIndex: prev.parentPhrase.chunk.wordIndices[0],
         result: prev.parentPhrase.result,
         chunk: prev.parentPhrase.chunk,
         parentPhrase: undefined,
@@ -290,16 +398,38 @@ export function WordLookupProvider({
     };
   }, [active]);
 
-  const contextValue = useMemo<WordLookupContextValue>(
+  const activeSelection = useMemo<ActiveWordSelection | null>(() => {
+    if (!active) return null;
+    return {
+      scopeKey: active.scopeKey,
+      tokenId: active.id,
+      tone: active.selectionTone,
+      result: active.result,
+      sentence: active.sentence,
+      wordIndex: active.wordIndex,
+      isHighlighted: active.isHighlighted,
+      contextItem: active.contextItem,
+      chunk: active.parentPhrase ? undefined : active.chunk,
+    };
+  }, [active]);
+
+  const actionsValue = useMemo<WordLookupActionsValue>(
     () => ({
       bundle,
-      activeTokenId: active?.id ?? null,
       hasUsedLookup,
       openLookup,
       openChunkLookup,
       closeLookup,
     }),
-    [active?.id, bundle, closeLookup, hasUsedLookup, openChunkLookup, openLookup]
+    [bundle, closeLookup, hasUsedLookup, openChunkLookup, openLookup]
+  );
+
+  const selectionValue = useMemo<WordLookupSelectionValue>(
+    () => ({
+      activeTokenId: active?.id ?? null,
+      activeSelection,
+    }),
+    [active?.id, activeSelection]
   );
 
   // Masaüstünde kelimeye/kalıba yapışık yüzen kart; mobilde (<640px) alt sabit sözlük kartı
@@ -411,7 +541,7 @@ export function WordLookupProvider({
       ? createPortal(
           <AnimatePresence>
             {active && layout ? (
-              <motion.div
+              <m.div
                 key={
                   layout.isMobileSheet
                     ? "mobile-lookup-dock"
@@ -425,7 +555,7 @@ export function WordLookupProvider({
                 data-is-phrase={active.result.isPhrase ? "true" : "false"}
                 initial={
                   layout.isMobileSheet
-                    ? { opacity: 0, y: 24, scale: 0.98 }
+                    ? { opacity: 0, y: 28, scale: 0.985 }
                     : {
                         opacity: 0,
                         scale: 0.94,
@@ -435,19 +565,24 @@ export function WordLookupProvider({
                 animate={{ opacity: 1, scale: 1, y: 0 }}
                 exit={
                   layout.isMobileSheet
-                    ? { opacity: 0, y: 20, scale: 0.98 }
+                    ? { opacity: 0, y: 24, scale: 0.985 }
                     : {
                         opacity: 0,
                         scale: 0.96,
                         y: layout.placeAbove ? 4 : -4,
                       }
                 }
-                transition={{
-                  type: "spring",
-                  stiffness: 480,
-                  damping: 36,
-                  mass: 0.8,
-                }}
+                transition={
+                  layout.isMobileSheet ? SPRING_SHEET : SPRING_POPOVER
+                }
+                drag={layout.isMobileSheet ? "y" : false}
+                dragControls={sheetDragControls}
+                dragListener={false}
+                dragConstraints={{ top: 0, bottom: 0 }}
+                dragElastic={{ top: 0.04, bottom: 0.45 }}
+                onDragEnd={
+                  layout.isMobileSheet ? handleMobileDockDragEnd : undefined
+                }
                 onClick={(event) => event.stopPropagation()}
                 onPointerDown={(event) => event.stopPropagation()}
                 style={
@@ -474,7 +609,7 @@ export function WordLookupProvider({
                   "glass-sheet z-[70] flex flex-col rounded-[24px] px-4 py-3.5 text-popover-foreground"
                 )}
               >
-                {/* Masaüstü yüzen kart ok işareti */}
+                {/* Masaüstü yüzen kart ok işareti / Mobil sürükleyerek kapatma tutamacı */}
                 {!layout.isMobileSheet ? (
                   <span
                     aria-hidden="true"
@@ -488,9 +623,18 @@ export function WordLookupProvider({
                   />
                 ) : (
                   <div
-                    aria-hidden="true"
-                    className="mx-auto mb-2.5 h-1.5 w-10 shrink-0 rounded-full bg-foreground/20"
-                  />
+                    data-testid="word-lookup-drag-handle"
+                    onPointerDown={(event) => {
+                      event.stopPropagation();
+                      sheetDragControls.start(event);
+                    }}
+                    className="-mx-4 -mt-3.5 mb-1 shrink-0 cursor-grab px-4 pt-3 pb-2 touch-none active:cursor-grabbing"
+                  >
+                    <div
+                      aria-hidden="true"
+                      className="mx-auto h-1.5 w-10 rounded-full bg-foreground/22"
+                    />
+                  </div>
                 )}
 
                 {/* Üst kalıba geri dönüş şeridi (parça incelemesindeyken) */}
@@ -567,12 +711,12 @@ export function WordLookupProvider({
                 {/* Kaydırılabilir Gövde */}
                 <div className="app-scroll mt-2 min-h-0 flex-1 overflow-y-auto border-t border-border/65 pt-2.5 pr-0.5">
                   <AnimatePresence mode="wait" initial={false}>
-                    <motion.div
+                    <m.div
                       key={`${active.id}-${active.parentPhrase ? `detail-${active.result.surface}` : "main"}`}
                       initial={{ opacity: 0, y: 4 }}
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0, y: -3 }}
-                      transition={{ duration: 0.16, ease: "easeOut" }}
+                      transition={{ duration: 0.14, ease: "easeOut" }}
                     >
                       {/* Birincil Türkçe anlam */}
                       <p
@@ -745,10 +889,10 @@ export function WordLookupProvider({
                           ))}
                         </div>
                       ) : null}
-                    </motion.div>
+                    </m.div>
                   </AnimatePresence>
                 </div>
-              </motion.div>
+              </m.div>
             ) : null}
           </AnimatePresence>,
           document.body
@@ -756,12 +900,42 @@ export function WordLookupProvider({
       : null;
 
   return (
-    <WordLookupContext.Provider value={contextValue}>
-      {children}
-      {popoverNode}
-    </WordLookupContext.Provider>
+    <WordLookupActionsContext.Provider value={actionsValue}>
+      <WordLookupSelectionContext.Provider value={selectionValue}>
+        {children}
+        {popoverNode}
+      </WordLookupSelectionContext.Provider>
+    </WordLookupActionsContext.Provider>
   );
 }
+
+const IMPORTANT_WORD_TONE_CLASS: Record<ImportantWordTone, string> = {
+  0: "text-sky-700 dark:text-sky-300/95",
+  1: "text-emerald-700 dark:text-emerald-300/95",
+  2: "text-violet-700 dark:text-violet-300/95",
+  3: "text-rose-700 dark:text-rose-300/95",
+};
+
+/**
+ * Seçilen İngilizce kelime/kalıp ile altındaki Türkçe karşılığının birebir aynı
+ * renk kutusunda aydınlanması için paylaşımlı seçim vurgusu sınıfları.
+ */
+const SELECTION_TONE_CLASS: Record<TurkishAlignmentTone, string> = {
+  0: "bg-sky-500/22 text-sky-950 no-underline ring-1 ring-sky-500/55 dark:bg-sky-400/24 dark:text-sky-100 dark:ring-sky-400/65",
+  1: "bg-emerald-500/22 text-emerald-950 no-underline ring-1 ring-emerald-500/55 dark:bg-emerald-400/24 dark:text-emerald-100 dark:ring-emerald-400/65",
+  2: "bg-violet-500/22 text-violet-950 no-underline ring-1 ring-violet-500/55 dark:bg-violet-400/24 dark:text-violet-100 dark:ring-violet-400/65",
+  3: "bg-rose-500/22 text-rose-950 no-underline ring-1 ring-rose-500/55 dark:bg-rose-400/24 dark:text-rose-100 dark:ring-rose-400/65",
+  target:
+    "bg-amber-500/24 text-amber-950 no-underline ring-1 ring-amber-500/55 dark:bg-amber-400/26 dark:text-amber-100 dark:ring-amber-400/65",
+  default:
+    "bg-amber-500/24 text-amber-950 no-underline ring-1 ring-amber-500/55 dark:bg-amber-400/26 dark:text-amber-100 dark:ring-amber-400/65",
+};
+
+const ACTIVE_SPOKEN_WORD_CLASS: Record<SpeakSpeedMode, string> = {
+  normal:
+    "bg-amber-500/26 text-amber-950 no-underline ring-1 ring-amber-500/60 shadow-[0_0_12px_rgba(245,184,0,0.22)] dark:bg-amber-400/28 dark:text-amber-50 dark:ring-amber-400/70",
+  slow: "bg-sky-500/24 text-sky-950 no-underline ring-1 ring-sky-500/60 shadow-[0_0_12px_rgba(56,189,248,0.22)] dark:bg-sky-400/28 dark:text-sky-50 dark:ring-sky-400/70",
+};
 
 export interface InteractiveSentenceProps {
   sentence: string;
@@ -770,22 +944,37 @@ export interface InteractiveSentenceProps {
   accent: "en-US" | "en-GB";
   rate: 0.75 | 1;
   scopeKey: string;
+  /** Cümle okuma rehberi modu: önemli kelime renklendirmesi + canlı ses takibi */
+  readingMode?: SentenceReadingMode;
+  /** Aktif seslendirilen küresel kelime indeksi (seslendirme yoksa null) */
+  activeWordIndex?: number | null;
+  /** Mini diyaloglarda satır başlangıç kelime ofseti (varsayılan 0) */
+  wordIndexOffset?: number;
+  /** Normal (amber) veya yavaş 0.68× (gök mavisi) canlı takip vurgusu */
+  readingSpeedMode?: SpeakSpeedMode;
 }
 
 /**
  * Cümleyi hedef ifade vurgusunu koruyarak hem tekil kelimelere hem de çok kelimeli
  * kalıp/deyim/phrasal verb bloklarına ayırır. Kalıp içindeki herhangi bir kelimeye
  * dokunulduğunda tüm parçalar birlikte seçilir ve alt kısımda parça parça kırılım açılır.
+ * Ayrıca önemli kelimeleri sakin 4 tonlu renk kodlarıyla ayırır ve sesli okuma
+ * sırasında bulunulan kelimeyi canlı olarak aydınlatır.
  */
-export function InteractiveSentence({
+export const InteractiveSentence = memo(function InteractiveSentence({
   sentence,
   targetWord,
   contextItem,
   accent,
   rate,
   scopeKey,
+  readingMode = "color-sync",
+  activeWordIndex = null,
+  wordIndexOffset = 0,
+  readingSpeedMode = "normal",
 }: InteractiveSentenceProps) {
   const lookup = useWordLookup();
+  const selection = useWordLookupSelection();
   const [hoveredChunkId, setHoveredChunkId] = useState<string | null>(null);
 
   const analyzed = useMemo(
@@ -798,6 +987,14 @@ export function InteractiveSentence({
   );
 
   const { tokens, chunks } = analyzed;
+  const showColorGuide = readingMode === "color-sync";
+  const effectiveActiveWordIndex =
+    readingMode === "off" ? null : activeWordIndex;
+
+  const wordTones = useMemo(
+    () => assignImportantWordTones(tokens, chunks),
+    [tokens, chunks]
+  );
 
   // Bitişik aynı çok kelimeli kalıba ait ardışık tokenları tek bir kesintisiz sarmalayıcıda grupla
   type RenderSegment =
@@ -840,19 +1037,66 @@ export function InteractiveSentence({
     return out;
   }, [tokens, chunks]);
 
+  const getWordToneClass = (wordIndex: number, isHighlighted: boolean): string => {
+    if (!showColorGuide) {
+      return isHighlighted ? "font-semibold text-foreground" : "";
+    }
+    const assigned = wordTones.get(wordIndex);
+    if (!assigned || isHighlighted || assigned.role === "target") {
+      return isHighlighted
+        ? "font-semibold text-amber-800 dark:text-amber-300"
+        : "";
+    }
+    if (assigned.role === "important" && assigned.tone !== undefined) {
+      return IMPORTANT_WORD_TONE_CLASS[assigned.tone];
+    }
+    return "text-foreground/62";
+  };
+
+  const resolveSelectionTone = (
+    wordIndex: number,
+    isHighlighted: boolean
+  ): TurkishAlignmentTone => {
+    if (!showColorGuide) return "default";
+    const assigned = wordTones.get(wordIndex);
+    if (isHighlighted || assigned?.role === "target") return "target";
+    if (assigned?.role === "important" && assigned.tone !== undefined) {
+      return assigned.tone;
+    }
+    return "default";
+  };
+
   return (
     <>
       {segments.map((seg, segIdx) => {
         if (seg.kind === "contiguousChunk") {
           const { chunk, tokenIndices } = seg;
           const selectionId = `${scopeKey}-${chunk.id}`;
-          const isSelected = lookup?.activeTokenId === selectionId;
+          const isSelected = selection?.activeTokenId === selectionId;
           const isChunkHovered = hoveredChunkId === chunk.id && !isSelected;
           const isTargetChunk = tokenIndices.some((ti) => tokens[ti].isHighlighted);
+          const firstWordToken = tokenIndices
+            .map((ti) => tokens[ti])
+            .find((t) => t.isWord);
+          const chunkToneInfo = firstWordToken
+            ? wordTones.get(firstWordToken.wordIndex)
+            : undefined;
+          const chunkSelectionTone: TurkishAlignmentTone = firstWordToken
+            ? resolveSelectionTone(firstWordToken.wordIndex, isTargetChunk)
+            : isTargetChunk
+              ? "target"
+              : "default";
+          const chunkColorClass =
+            showColorGuide && !isTargetChunk && chunkToneInfo?.tone !== undefined
+              ? IMPORTANT_WORD_TONE_CLASS[chunkToneInfo.tone]
+              : undefined;
 
           return (
             <span
               key={`${scopeKey}-grp-${segIdx}-${chunk.id}`}
+              data-selection-tone={
+                isSelected ? String(chunkSelectionTone) : undefined
+              }
               onMouseEnter={() => setHoveredChunkId(chunk.id)}
               onMouseLeave={() =>
                 setHoveredChunkId((prev) => (prev === chunk.id ? null : prev))
@@ -860,11 +1104,15 @@ export function InteractiveSentence({
               className={cn(
                 "inline rounded-[6px] px-[3px] -mx-[3px] py-[0.5px] transition-colors duration-150 [box-decoration-break:clone]",
                 isTargetChunk
-                  ? "font-semibold text-foreground underline decoration-amber-500/55 decoration-[1.5px] underline-offset-[4px]"
-                  : "underline decoration-dotted decoration-foreground/30 decoration-[1.25px] underline-offset-[4px]",
-                isChunkHovered && "bg-amber-500/14 text-foreground",
-                isSelected &&
-                  "bg-amber-500/24 text-amber-900 no-underline ring-1 ring-amber-500/45 dark:bg-amber-500/24 dark:text-amber-300"
+                  ? showColorGuide
+                    ? "font-semibold text-amber-800 dark:text-amber-300 underline decoration-amber-500/65 decoration-[1.5px] underline-offset-[4px]"
+                    : "font-semibold text-foreground underline decoration-amber-500/55 decoration-[1.5px] underline-offset-[4px]"
+                  : cn(
+                      chunkColorClass,
+                      "underline decoration-dotted decoration-foreground/30 decoration-[1.25px] underline-offset-[4px]"
+                    ),
+                !isSelected && isChunkHovered && "bg-amber-500/14 text-foreground",
+                isSelected && SELECTION_TONE_CLASS[chunkSelectionTone]
               )}
             >
               {tokenIndices.map((ti) => {
@@ -872,6 +1120,12 @@ export function InteractiveSentence({
                 if (!token.isWord) {
                   return <span key={`${scopeKey}-t-${ti}`}>{token.text}</span>;
                 }
+                const globalWordIndex = wordIndexOffset + token.wordIndex;
+                const readingState = resolveWordReadingState(
+                  globalWordIndex,
+                  effectiveActiveWordIndex
+                );
+                const toneInfo = wordTones.get(token.wordIndex);
                 return (
                   <button
                     key={`${scopeKey}-w-${ti}-${token.text.toLowerCase()}`}
@@ -880,14 +1134,29 @@ export function InteractiveSentence({
                     data-chunk-id={chunk.id}
                     data-chunk-canonical={chunk.canonical}
                     data-phrase-selected={isSelected ? "true" : undefined}
+                    data-word-selected={isSelected ? "true" : undefined}
+                    data-selection-tone={
+                      isSelected ? String(chunkSelectionTone) : undefined
+                    }
+                    data-reading-state={readingState}
+                    data-word-role={toneInfo?.role}
+                    data-word-tone={
+                      showColorGuide && toneInfo?.tone !== undefined
+                        ? String(toneInfo.tone)
+                        : undefined
+                    }
                     aria-label={`${chunk.surface} kalıbının anlamını gör`}
                     onPointerDown={(event) => event.stopPropagation()}
                     onClick={(event) => {
                       event.stopPropagation();
                       lookup?.openChunkLookup({
                         selectionId,
+                        scopeKey,
+                        selectionTone: chunkSelectionTone,
                         chunk,
                         sentence,
+                        isHighlighted: isTargetChunk,
+                        contextItem,
                         anchorEl:
                           (event.currentTarget.parentElement as HTMLElement) ??
                           event.currentTarget,
@@ -895,7 +1164,13 @@ export function InteractiveSentence({
                         rate,
                       });
                     }}
-                    className="inline cursor-pointer bg-transparent align-baseline text-inherit [font:inherit] [text-decoration:inherit] touch-manipulation focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring"
+                    className={cn(
+                      "inline cursor-pointer rounded-[5px] bg-transparent px-[1.5px] -mx-[1.5px] align-baseline text-inherit [font:inherit] [text-decoration:inherit] transition-[background-color,color,opacity,box-shadow] duration-150 touch-manipulation focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
+                      !isSelected &&
+                        readingState === "active" &&
+                        ACTIVE_SPOKEN_WORD_CLASS[readingSpeedMode],
+                      !isSelected && readingState === "spoken" && "opacity-48"
+                    )}
                   >
                     {token.text}
                   </button>
@@ -908,15 +1183,42 @@ export function InteractiveSentence({
         const idx = seg.tokenIndex;
         const token = tokens[idx];
         if (!token.isWord) {
+          // Okunan kelimenin arkasındaki noktalama/boşlukları da aynı yumuşaklıkla geride bırak
+          let prevWordGlobalIdx = -1;
+          for (let back = idx - 1; back >= 0; back -= 1) {
+            if (tokens[back].isWord) {
+              prevWordGlobalIdx = wordIndexOffset + tokens[back].wordIndex;
+              break;
+            }
+          }
+          const isSpokenTrail =
+            effectiveActiveWordIndex !== null &&
+            prevWordGlobalIdx >= 0 &&
+            prevWordGlobalIdx < effectiveActiveWordIndex;
+
           return token.isHighlighted ? (
             <strong
               key={`${scopeKey}-t-${idx}`}
-              className="font-semibold text-foreground"
+              className={cn(
+                "font-semibold transition-opacity duration-150",
+                showColorGuide
+                  ? "text-amber-800 dark:text-amber-300"
+                  : "text-foreground",
+                isSpokenTrail && "opacity-48"
+              )}
             >
               {token.text}
             </strong>
           ) : (
-            <span key={`${scopeKey}-t-${idx}`}>{token.text}</span>
+            <span
+              key={`${scopeKey}-t-${idx}`}
+              className={cn(
+                "transition-opacity duration-150",
+                isSpokenTrail && "opacity-48"
+              )}
+            >
+              {token.text}
+            </span>
           );
         }
 
@@ -924,9 +1226,20 @@ export function InteractiveSentence({
         const selectionId = chunk
           ? `${scopeKey}-${chunk.id}`
           : `${scopeKey}-w-${idx}-${token.text.toLowerCase()}`;
-        const isSelected = lookup?.activeTokenId === selectionId;
+        const isSelected = selection?.activeTokenId === selectionId;
         const isChunkHovered = Boolean(
           chunk && hoveredChunkId === chunk.id && !isSelected
+        );
+        const globalWordIndex = wordIndexOffset + token.wordIndex;
+        const readingState = resolveWordReadingState(
+          globalWordIndex,
+          effectiveActiveWordIndex
+        );
+        const toneInfo = wordTones.get(token.wordIndex);
+        const toneClass = getWordToneClass(token.wordIndex, token.isHighlighted);
+        const selectionTone = resolveSelectionTone(
+          token.wordIndex,
+          token.isHighlighted
         );
 
         return (
@@ -937,6 +1250,15 @@ export function InteractiveSentence({
             data-chunk-id={chunk?.id}
             data-chunk-canonical={chunk?.canonical}
             data-phrase-selected={chunk && isSelected ? "true" : undefined}
+            data-word-selected={isSelected ? "true" : undefined}
+            data-selection-tone={isSelected ? String(selectionTone) : undefined}
+            data-reading-state={readingState}
+            data-word-role={toneInfo?.role}
+            data-word-tone={
+              showColorGuide && toneInfo?.tone !== undefined
+                ? String(toneInfo.tone)
+                : undefined
+            }
             aria-label={
               chunk
                 ? `${chunk.surface} kalıbının anlamını gör`
@@ -956,8 +1278,12 @@ export function InteractiveSentence({
               if (chunk) {
                 lookup?.openChunkLookup({
                   selectionId,
+                  scopeKey,
+                  selectionTone,
                   chunk,
                   sentence,
+                  isHighlighted: token.isHighlighted,
+                  contextItem,
                   anchorEl: event.currentTarget,
                   accent,
                   rate,
@@ -965,6 +1291,8 @@ export function InteractiveSentence({
               } else {
                 lookup?.openLookup({
                   tokenId: selectionId,
+                  scopeKey,
+                  selectionTone,
                   word: token.text,
                   sentence,
                   wordIndex: token.wordIndex,
@@ -977,16 +1305,30 @@ export function InteractiveSentence({
               }
             }}
             className={cn(
-              "inline cursor-pointer rounded-[6px] px-[2px] -mx-[2px] align-baseline transition-colors duration-150 touch-manipulation",
+              "inline cursor-pointer rounded-[6px] px-[2px] -mx-[2px] align-baseline transition-[background-color,color,opacity,box-shadow] duration-150 touch-manipulation",
               "focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
+              toneClass,
               token.isHighlighted
-                ? "font-semibold text-foreground underline decoration-amber-500/55 decoration-[1.5px] underline-offset-[4px] hover:bg-amber-500/18 hover:decoration-amber-500"
+                ? cn(
+                    "underline decoration-amber-500/60 decoration-[1.5px] underline-offset-[4px]",
+                    !isSelected && "hover:bg-amber-500/18 hover:decoration-amber-500"
+                  )
                 : chunk
-                  ? "underline decoration-dotted decoration-foreground/30 decoration-[1.25px] underline-offset-[4px] hover:bg-amber-500/14 hover:text-foreground"
-                  : "hover:bg-amber-500/14 hover:text-foreground",
-              isChunkHovered && "bg-amber-500/14 text-foreground",
+                  ? cn(
+                      "underline decoration-dotted decoration-foreground/30 decoration-[1.25px] underline-offset-[4px]",
+                      !isSelected && "hover:bg-amber-500/14 hover:text-foreground"
+                    )
+                  : !isSelected && "hover:bg-amber-500/14 hover:text-foreground",
+              !isSelected && isChunkHovered && "bg-amber-500/14 text-foreground",
+              !isSelected &&
+                readingState === "active" &&
+                ACTIVE_SPOKEN_WORD_CLASS[readingSpeedMode],
+              !isSelected && readingState === "spoken" && "opacity-48",
               isSelected &&
-                "bg-amber-500/24 text-amber-900 no-underline ring-1 ring-amber-500/45 dark:bg-amber-500/24 dark:text-amber-300"
+                cn(
+                  "px-[3px] -mx-[1px] py-[0.5px]",
+                  SELECTION_TONE_CLASS[selectionTone]
+                )
             )}
           >
             {token.text}
@@ -995,4 +1337,120 @@ export function InteractiveSentence({
       })}
     </>
   );
+});
+
+export interface AlignedTurkishSentenceProps {
+  text: string;
+  scopeKey: string;
 }
+
+/**
+ * İngilizce cümlede seçilen kelime veya kalıbın Türkçe çevirideki karşılığını
+ * birebir aynı renkte anında aydınlatır. Bitişik eşleşen kelimeleri tek bir
+ * bütün vurgu kutusu hâlinde (örn. "akustik açıdan", "odak noktası") gösterir.
+ */
+export const AlignedTurkishSentence = memo(function AlignedTurkishSentence({
+  text,
+  scopeKey,
+}: AlignedTurkishSentenceProps) {
+  const lookup = useWordLookup();
+  const selection = useWordLookupSelection();
+  const activeSelection = selection?.activeSelection ?? null;
+  const isScopeActive = Boolean(
+    activeSelection && activeSelection.scopeKey === scopeKey
+  );
+
+  const alignment = useMemo(() => {
+    if (!isScopeActive || !activeSelection) return null;
+    return alignSelectionToTurkish({
+      turkish: text,
+      result: activeSelection.result,
+      bundle: lookup?.bundle ?? null,
+      englishSentence: activeSelection.sentence,
+      wordIndex: activeSelection.wordIndex,
+      isHighlighted: activeSelection.isHighlighted,
+      contextItem: activeSelection.contextItem,
+      chunk: activeSelection.chunk,
+    });
+  }, [activeSelection, isScopeActive, lookup?.bundle, text]);
+
+  const tokens = useMemo(
+    () =>
+      alignment && alignment.matchedWordIndices.length > 0
+        ? tokenizeTurkishSentence(text)
+        : null,
+    [alignment, text]
+  );
+
+  if (
+    !isScopeActive ||
+    !activeSelection ||
+    !alignment ||
+    alignment.matchedWordIndices.length === 0 ||
+    !tokens
+  ) {
+    return <>{text}</>;
+  }
+
+  const matchedSet = new Set(alignment.matchedWordIndices);
+  const toneClass = SELECTION_TONE_CLASS[activeSelection.tone];
+  const toneAttr = String(activeSelection.tone);
+
+  // Bitişik eşleşen kelimeleri ve aralarındaki boşlukları tek kesintisiz vurgu bloğunda birleştir
+  const segments: Array<{ highlighted: boolean; text: string }> = [];
+  let i = 0;
+  while (i < tokens.length) {
+    const tok = tokens[i];
+    if (tok.isWord && matchedSet.has(tok.wordIndex)) {
+      let combined = tok.text;
+      let j = i + 1;
+      while (j + 1 < tokens.length) {
+        const sep = tokens[j];
+        const nextTok = tokens[j + 1];
+        if (
+          !sep.isWord &&
+          /^\s+$/.test(sep.text) &&
+          nextTok.isWord &&
+          matchedSet.has(nextTok.wordIndex)
+        ) {
+          combined += sep.text + nextTok.text;
+          j += 2;
+        } else {
+          break;
+        }
+      }
+      segments.push({ highlighted: true, text: combined });
+      i = j;
+    } else {
+      const last = segments[segments.length - 1];
+      if (last && !last.highlighted) {
+        last.text += tok.text;
+      } else {
+        segments.push({ highlighted: false, text: tok.text });
+      }
+      i += 1;
+    }
+  }
+
+  return (
+    <>
+      {segments.map((seg, idx) =>
+        seg.highlighted ? (
+          <mark
+            key={`${scopeKey}-tr-m-${idx}`}
+            data-tr-aligned="true"
+            data-tr-tone={toneAttr}
+            className={cn(
+              "inline rounded-[6px] px-[3px] -mx-[1px] py-[0.5px] font-medium transition-[background-color,color,box-shadow] duration-150 [box-decoration-break:clone]",
+              toneClass
+            )}
+          >
+            {seg.text}
+          </mark>
+        ) : (
+          <span key={`${scopeKey}-tr-t-${idx}`}>{seg.text}</span>
+        )
+      )}
+    </>
+  );
+});

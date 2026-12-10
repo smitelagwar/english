@@ -137,6 +137,19 @@
   --dial-glow: rgba(217, 119, 6, 0.32);
   --deck-card-bg: #fcfbf8;
   --deck-card-back-bg: #f1efe8;
+  --glass-blur-card: 20px;
+  --glass-blur-control: 14px;
+  --glass-blur-dock: 20px;
+  --glass-blur-sheet: 22px;
+}
+
+@media (max-width: 767px), (hover: none) and (pointer: coarse) {
+  :root {
+    --glass-blur-card: 12px;
+    --glass-blur-control: 10px;
+    --glass-blur-dock: 14px;
+    --glass-blur-sheet: 14px;
+  }
 }
 
 .dark {
@@ -200,6 +213,7 @@
   #root {
     height: 100%;
     overflow: hidden;
+    overscroll-behavior: none;
   }
 
   body {
@@ -224,6 +238,7 @@
   select,
   textarea {
     @apply font-sans;
+    -webkit-tap-highlight-color: transparent;
   }
 }
 
@@ -250,11 +265,11 @@
   box-shadow:
     inset 0 1px 0 var(--glass-highlight),
     var(--glass-shadow);
-  backdrop-filter: blur(22px) saturate(165%);
-  -webkit-backdrop-filter: blur(22px) saturate(165%);
+  backdrop-filter: blur(var(--glass-blur-card)) saturate(155%);
+  -webkit-backdrop-filter: blur(var(--glass-blur-card)) saturate(155%);
 }
 
-/* Solid opaque physical flashcard surface (prevents stacked cards bleeding through) */
+/* Solid opaque physical flashcard surface (prevents stacked cards bleeding through & isolates paint) */
 .study-deck-card {
   background-color: var(--deck-card-bg);
   background-image: linear-gradient(
@@ -266,6 +281,9 @@
   box-shadow:
     inset 0 1px 0 var(--glass-highlight),
     var(--glass-shadow);
+  contain: layout paint;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
 }
 
 .study-deck-card-back {
@@ -274,6 +292,9 @@
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.05),
     0 14px 32px -18px rgba(0, 0, 0, 0.52);
+  contain: layout paint;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
 }
 
 /* Nested subtle translucent panel (slides, tips, stat strips) */
@@ -297,17 +318,19 @@
   box-shadow:
     inset 0 1px 0 var(--glass-highlight),
     0 4px 14px -6px rgba(0, 0, 0, 0.16);
-  backdrop-filter: blur(16px) saturate(150%);
-  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  backdrop-filter: blur(var(--glass-blur-control)) saturate(145%);
+  -webkit-backdrop-filter: blur(var(--glass-blur-control)) saturate(145%);
   transition:
     background-color 180ms ease,
     border-color 180ms ease,
     color 180ms ease;
 }
 
-.glass-control:hover {
-  background-color: var(--glass-control-hover);
-  border-color: var(--glass-border-strong);
+@media (hover: hover) and (pointer: fine) {
+  .glass-control:hover {
+    background-color: var(--glass-control-hover);
+    border-color: var(--glass-border-strong);
+  }
 }
 
 /* Floating bottom dock (Runmo pill dock) */
@@ -317,8 +340,8 @@
   box-shadow:
     inset 0 1px 0 var(--glass-highlight),
     var(--glass-shadow-float);
-  backdrop-filter: blur(24px) saturate(175%);
-  -webkit-backdrop-filter: blur(24px) saturate(175%);
+  backdrop-filter: blur(var(--glass-blur-dock)) saturate(165%);
+  -webkit-backdrop-filter: blur(var(--glass-blur-dock)) saturate(165%);
 }
 
 /* Bottom sheet & popover frosted surface */
@@ -328,12 +351,13 @@
   box-shadow:
     inset 0 1px 0 var(--glass-highlight),
     var(--glass-shadow-float);
-  backdrop-filter: blur(26px) saturate(180%);
-  -webkit-backdrop-filter: blur(26px) saturate(180%);
+  backdrop-filter: blur(var(--glass-blur-sheet)) saturate(165%);
+  -webkit-backdrop-filter: blur(var(--glass-blur-sheet)) saturate(165%);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  body {
+  body,
+  .glass-control {
     transition: none;
   }
 }

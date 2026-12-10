@@ -1,9 +1,14 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
-import { AnimatePresence, LayoutGroup, motion } from "motion/react";
+import { memo, useEffect, useMemo, useState } from "react";
+import { AnimatePresence, LayoutGroup, m } from "motion/react";
 import { ChevronDown, ChevronUp } from "lucide-react";
 import { formatTurkishPrompt } from "@/lib/ingilizce/highlight";
+import {
+  EASE_OUT_EXPO,
+  SPRING_CARD_REVEAL,
+  SPRING_TAB,
+} from "@/lib/ingilizce/motion-presets";
 import {
   buildClozeDrills,
   getPhraseDna,
@@ -11,18 +16,25 @@ import {
   parseDialogueTurns,
 } from "@/lib/ingilizce/phrase-drill";
 import { buildSentenceSlides } from "@/lib/ingilizce/sentence-slides";
+import { computeDialogueTurnWordOffsets } from "@/lib/ingilizce/sentence-tracker";
 import type {
   CardDirection,
   ExampleKind,
   ExampleLayoutMode,
   LexiconExample,
   LexiconItem,
+  SentenceReadingMode,
 } from "@/lib/ingilizce/types";
 import { cn } from "@/lib/utils";
 import { PhraseClozeDrill } from "./phrase-cloze-drill";
-import { SentenceCarousel } from "./sentence-carousel";
-import { SpeakButton } from "./speak-button";
 import {
+  SentenceCarousel,
+  type ActiveExampleTarget,
+} from "./sentence-carousel";
+import { SpeakButton } from "./speak-button";
+import { useSentenceSpeechProgress } from "./use-speech-progress";
+import {
+  AlignedTurkishSentence,
   InteractiveSentence,
   useWordLookup,
 } from "./word-lookup-popover";
@@ -53,12 +65,13 @@ const EXAMPLE_KIND_META: Record<
   },
 };
 
-function ExtraExampleRow({
+const ExtraExampleRow = memo(function ExtraExampleRow({
   example,
   index,
   item,
   accent,
   rate,
+  readingMode,
   onManualSpeak,
 }: {
   example: LexiconExample;
@@ -66,15 +79,28 @@ function ExtraExampleRow({
   item: LexiconItem;
   accent: "en-US" | "en-GB";
   rate: 0.75 | 1;
+  readingMode: SentenceReadingMode;
   onManualSpeak?: () => void;
 }) {
   const meta = EXAMPLE_KIND_META[example.k];
   const heading = example.l ? `${meta.label} · ${example.l}` : meta.label;
   const dialogueTurns =
     example.k === "dial" ? parseDialogueTurns(example.en, example.tr) : null;
+  const trackingId = `${item.id}-extra-${index}`;
+  const speakableText = dialogueTurns
+    ? dialogueTurns.map((t) => t.en).join(" ")
+    : example.en;
+  const speechProgress = useSentenceSpeechProgress({
+    trackingId,
+    text: speakableText,
+    enabled: readingMode !== "off",
+  });
+  const dialogueTurnRanges = useMemo(
+    () => (dialogueTurns ? computeDialogueTurnWordOffsets(dialogueTurns) : []),
+    [dialogueTurns]
+  );
 
   if (example.k === "dial" && dialogueTurns) {
-    const speakableDialogue = dialogueTurns.map((t) => t.en).join(" ");
     return (
       <div
         data-testid="study-card-extra-dial"
@@ -87,14 +113,34 @@ function ExtraExampleRow({
               meta.labelClass
             )}
           >
-            {heading}
+            <span>{heading}</span>
+            {speechProgress.isReading &&
+            speechProgress.activeWordIndex !== null &&
+            speechProgress.totalWords > 0 ? (
+              <span
+                className={cn(
+                  "ml-1.5 font-semibold tabular-nums",
+                  speechProgress.speedMode === "slow"
+                    ? "text-sky-600 dark:text-sky-300"
+                    : "text-amber-600 dark:text-amber-300"
+                )}
+              >
+                ·{" "}
+                {Math.min(
+                  speechProgress.totalWords,
+                  speechProgress.activeWordIndex + 1
+                )}
+                /{speechProgress.totalWords}
+              </span>
+            ) : null}
           </p>
           <SpeakButton
-            text={speakableDialogue}
+            text={speakableText}
             dialogue={dialogueTurns.map((t) => ({
               speaker: t.speaker,
               text: t.en,
             }))}
+            trackingId={trackingId}
             accent={accent}
             rate={rate}
             size="sm"
@@ -107,31 +153,72 @@ function ExtraExampleRow({
         </div>
 
         <div className="mt-1.5 space-y-2">
-          {dialogueTurns.map((turn) => (
-            <div key={turn.speaker} className="flex items-start gap-2">
-              <span
-                aria-hidden="true"
-                className="mt-0.5 w-4 shrink-0 font-mono text-[11px] font-semibold text-muted-foreground"
+          {dialogueTurns.map((turn, turnIdx) => {
+            const range = dialogueTurnRanges[turnIdx];
+            const activeIdx = speechProgress.activeWordIndex;
+            const isTurnActive = Boolean(
+              speechProgress.isReading &&
+                range &&
+                activeIdx !== null &&
+                activeIdx >= range.startWordIndex &&
+                activeIdx <= range.endWordIndex
+            );
+            const isTurnSpoken = Boolean(
+              speechProgress.isReading &&
+                range &&
+                activeIdx !== null &&
+                activeIdx > range.endWordIndex
+            );
+            return (
+              <div
+                key={turn.speaker}
+                className={cn(
+                  "flex items-start gap-2 rounded-xl px-2 py-1 -mx-2 transition-[background-color,opacity,box-shadow] duration-150",
+                  isTurnActive &&
+                    (speechProgress.speedMode === "slow"
+                      ? "bg-sky-500/[0.08] ring-1 ring-sky-500/25"
+                      : "bg-amber-500/[0.08] ring-1 ring-amber-500/25"),
+                  isTurnSpoken && "opacity-60"
+                )}
               >
-                {turn.speaker}:
-              </span>
-              <div className="min-w-0 flex-1">
-                <p className="text-[14px] leading-relaxed text-foreground/92">
-                  <InteractiveSentence
-                    sentence={turn.en}
-                    targetWord={item.w}
-                    contextItem={item}
-                    accent={accent}
-                    rate={rate}
-                    scopeKey={`${item.id}-dial-${index}-${turn.speaker}`}
-                  />
-                </p>
-                <p className="mt-0.5 text-[12.5px] leading-relaxed text-muted-foreground">
-                  {turn.tr}
-                </p>
+                <span
+                  aria-hidden="true"
+                  className={cn(
+                    "mt-0.5 w-4 shrink-0 font-mono text-[11px] font-semibold transition-colors",
+                    isTurnActive
+                      ? speechProgress.speedMode === "slow"
+                        ? "text-sky-600 dark:text-sky-300"
+                        : "text-amber-600 dark:text-amber-300"
+                      : "text-muted-foreground"
+                  )}
+                >
+                  {turn.speaker}:
+                </span>
+                <div className="min-w-0 flex-1">
+                  <p className="text-[14px] leading-relaxed text-foreground/92">
+                    <InteractiveSentence
+                      sentence={turn.en}
+                      targetWord={item.w}
+                      contextItem={item}
+                      accent={accent}
+                      rate={rate}
+                      scopeKey={`${item.id}-dial-${index}-${turn.speaker}`}
+                      readingMode={readingMode}
+                      activeWordIndex={speechProgress.activeWordIndex}
+                      wordIndexOffset={range?.startWordIndex ?? 0}
+                      readingSpeedMode={speechProgress.speedMode}
+                    />
+                  </p>
+                  <p className="mt-0.5 text-[12.5px] leading-relaxed text-muted-foreground">
+                    <AlignedTurkishSentence
+                      text={turn.tr}
+                      scopeKey={`${item.id}-dial-${index}-${turn.speaker}`}
+                    />
+                  </p>
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     );
@@ -154,7 +241,26 @@ function ExtraExampleRow({
               meta.labelClass
             )}
           >
-            {heading}
+            <span>{heading}</span>
+            {speechProgress.isReading &&
+            speechProgress.activeWordIndex !== null &&
+            speechProgress.totalWords > 0 ? (
+              <span
+                className={cn(
+                  "ml-1.5 font-semibold tabular-nums",
+                  speechProgress.speedMode === "slow"
+                    ? "text-sky-600 dark:text-sky-300"
+                    : "text-amber-600 dark:text-amber-300"
+                )}
+              >
+                ·{" "}
+                {Math.min(
+                  speechProgress.totalWords,
+                  speechProgress.activeWordIndex + 1
+                )}
+                /{speechProgress.totalWords}
+              </span>
+            ) : null}
           </p>
 
           {example.bad && example.good ? (
@@ -181,10 +287,16 @@ function ExtraExampleRow({
               accent={accent}
               rate={rate}
               scopeKey={`${item.id}-ex-${index}`}
+              readingMode={readingMode}
+              activeWordIndex={speechProgress.activeWordIndex}
+              readingSpeedMode={speechProgress.speedMode}
             />
           </p>
           <p className="mt-0.5 text-[13px] leading-relaxed text-muted-foreground">
-            {example.tr}
+            <AlignedTurkishSentence
+              text={example.tr}
+              scopeKey={`${item.id}-ex-${index}`}
+            />
           </p>
           {example.n ? (
             <p className="mt-1 text-xs leading-relaxed text-amber-700 dark:text-amber-300/85">
@@ -194,6 +306,7 @@ function ExtraExampleRow({
         </div>
         <SpeakButton
           text={example.en}
+          trackingId={trackingId}
           accent={accent}
           rate={rate}
           size="sm"
@@ -206,7 +319,7 @@ function ExtraExampleRow({
       </div>
     </div>
   );
-}
+});
 
 export interface CardFaceProps {
   item: LexiconItem;
@@ -215,20 +328,22 @@ export interface CardFaceProps {
   rate: 0.75 | 1;
   direction?: CardDirection;
   exampleLayout?: ExampleLayoutMode;
+  sentenceReadingMode?: SentenceReadingMode;
   compact?: boolean;
   sameDeckItems?: readonly LexiconItem[];
   onHeaderCollapse?: () => void;
   onManualSpeak?: () => void;
-  onActiveExampleChange?: (text: string | undefined) => void;
+  onActiveExampleChange?: (target: ActiveExampleTarget | undefined) => void;
 }
 
-export function CardFace({
+export const CardFace = memo(function CardFace({
   item,
   revealed,
   accent,
   rate,
   direction = "en-tr",
   exampleLayout = "carousel",
+  sentenceReadingMode = "color-sync",
   compact = false,
   sameDeckItems,
   onHeaderCollapse,
@@ -293,12 +408,29 @@ export function CardFace({
           ? "Aynı fiil ailesinden"
           : "Aynı gruptan";
 
+  const primaryListTrackingId = `${item.id}-primary`;
+  const primaryListSpeech = useSentenceSpeechProgress({
+    trackingId: primaryListTrackingId,
+    text: item.ex ?? "",
+    enabled: !useCarousel && Boolean(item.ex) && sentenceReadingMode !== "off",
+  });
+
   // Dikey liste modunda veya slayt yokken E kısayolunu ana örnekle senkron tut.
   useEffect(() => {
     if (!useCarousel || activeTab !== "examples") {
-      onActiveExampleChange?.(item.ex);
+      onActiveExampleChange?.(
+        item.ex
+          ? { text: item.ex, trackingId: primaryListTrackingId }
+          : undefined
+      );
     }
-  }, [activeTab, item.ex, onActiveExampleChange, useCarousel]);
+  }, [
+    activeTab,
+    item.ex,
+    onActiveExampleChange,
+    primaryListTrackingId,
+    useCarousel,
+  ]);
 
   const handleTabSwitch = (nextTab: "examples" | "drill") => {
     wordLookup?.closeLookup();
@@ -329,17 +461,9 @@ export function CardFace({
         ) : null}
 
         {/* Ön yüz / Üst kelime başlığı (anlam açıkken yalnızca bu başlığa dokununca ön yüze döner) */}
-        <motion.div
+        <m.div
           layout="position"
-          transition={{
-            layout: {
-              type: "spring",
-              stiffness: 320,
-              damping: 31,
-              mass: 0.9,
-            },
-          }}
-          style={{ willChange: "transform" }}
+          transition={{ layout: SPRING_CARD_REVEAL }}
           className={cn(
             "relative z-10 flex shrink-0 flex-col items-center px-10 text-center",
             revealed ? "pt-0.5 pb-2" : "my-auto py-6"
@@ -384,45 +508,46 @@ export function CardFace({
               {item.p ? (
                 <p className="mt-1.5 text-sm text-muted-foreground">{item.p}</p>
               ) : isPhrase && !revealed && phraseDna ? (
-                <motion.p
+                <m.p
                   initial={{ opacity: 0, y: 4 }}
                   animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
+                  transition={{ duration: 0.2, ease: EASE_OUT_EXPO }}
                   className="mt-1.5 text-xs text-muted-foreground"
                 >
                   {phraseDna.metaParts[0]}
-                </motion.p>
+                </m.p>
               ) : null}
 
               {!revealed && !compact ? (
-                <motion.p
+                <m.p
                   initial={{ opacity: 0, y: 6 }}
                   animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.22, delay: 0.04, ease: [0.16, 1, 0.3, 1] }}
+                  transition={{ duration: 0.22, delay: 0.04, ease: EASE_OUT_EXPO }}
                   className="mt-5 text-xs text-muted-foreground/60"
                 >
                   Anlamı görmek için dokun
-                </motion.p>
+                </m.p>
               ) : null}
             </div>
           )}
-        </motion.div>
+        </m.div>
 
         {/* Arka yüz: popLayout ile kapanırken akıştan anında çıkar, üst başlık merkeze pürüzsüz kayar */}
         <AnimatePresence mode="popLayout" initial={false}>
           {revealed ? (
-            <motion.div
+            <m.div
               key="card-back-panel"
               data-testid="study-card-back"
               data-example-layout={useCarousel ? "carousel" : "list"}
-              initial={{ opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0, y: 10, scale: 0.992 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{
                 opacity: 0,
-                y: 12,
-                transition: { duration: 0.14, ease: "easeOut" },
+                y: 8,
+                scale: 0.992,
+                transition: { duration: 0.13, ease: "easeOut" },
               }}
-              transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
+              transition={SPRING_CARD_REVEAL}
               style={{ willChange: "transform, opacity" }}
               className={cn(
                 "flex w-full flex-col border-t border-border/70 pt-2.5 text-left",
@@ -504,13 +629,9 @@ export function CardFace({
                       )}
                     >
                       {activeTab === "examples" ? (
-                        <motion.span
+                        <m.span
                           layoutId={`card-tab-bg-${item.id}`}
-                          transition={{
-                            type: "spring",
-                            stiffness: 480,
-                            damping: 38,
-                          }}
+                          transition={SPRING_TAB}
                           className="absolute inset-0 -z-10 rounded-xl bg-white/95 shadow-sm ring-1 ring-black/[0.06] dark:bg-white/14 dark:ring-white/14"
                         />
                       ) : null}
@@ -530,13 +651,9 @@ export function CardFace({
                       )}
                     >
                       {activeTab === "drill" ? (
-                        <motion.span
+                        <m.span
                           layoutId={`card-tab-bg-${item.id}`}
-                          transition={{
-                            type: "spring",
-                            stiffness: 480,
-                            damping: 38,
-                          }}
+                          transition={SPRING_TAB}
                           className="absolute inset-0 -z-10 rounded-xl bg-amber-500/18 shadow-sm ring-1 ring-amber-500/40"
                         />
                       ) : null}
@@ -588,7 +705,7 @@ export function CardFace({
               >
                 <AnimatePresence mode="wait" initial={false}>
                   {hasDrillTab && activeTab === "drill" ? (
-                    <motion.div
+                    <m.div
                       key="tab-drill"
                       initial={{ opacity: 0, x: 10 }}
                       animate={{ opacity: 1, x: 0 }}
@@ -603,9 +720,9 @@ export function CardFace({
                         rate={rate}
                         onManualSpeak={onManualSpeak}
                       />
-                    </motion.div>
+                    </m.div>
                   ) : useCarousel ? (
-                    <motion.div
+                    <m.div
                       key="tab-examples-carousel"
                       initial={{ opacity: 0, x: -10 }}
                       animate={{ opacity: 1, x: 0 }}
@@ -619,6 +736,7 @@ export function CardFace({
                         slides={slides}
                         accent={accent}
                         rate={rate}
+                        readingMode={sentenceReadingMode}
                         onManualSpeak={onManualSpeak}
                         onActiveSpeakTextChange={onActiveExampleChange}
                       />
@@ -626,7 +744,7 @@ export function CardFace({
                       {/* İpucu ve aile açılır katmanı: cümle sahnesini sıkıştırmadan ferah bir okuma alanı sunar */}
                       <AnimatePresence>
                         {tipOpen && hasTipOrSiblings ? (
-                          <motion.div
+                          <m.div
                             key="carousel-tip-overlay"
                             data-testid="card-tip-overlay"
                             initial={{ opacity: 0, y: 8, scale: 0.985 }}
@@ -682,12 +800,12 @@ export function CardFace({
                                 </ul>
                               </div>
                             ) : null}
-                          </motion.div>
+                          </m.div>
                         ) : null}
                       </AnimatePresence>
-                    </motion.div>
+                    </m.div>
                   ) : (
-                    <motion.div
+                    <m.div
                       key="tab-examples-list"
                       initial={{ opacity: 0, x: -10 }}
                       animate={{ opacity: 1, x: 0 }}
@@ -708,12 +826,18 @@ export function CardFace({
                                 contextItem={item}
                                 accent={accent}
                                 rate={rate}
-                                scopeKey={`${item.id}-primary`}
+                                scopeKey={primaryListTrackingId}
+                                readingMode={sentenceReadingMode}
+                                activeWordIndex={
+                                  primaryListSpeech.activeWordIndex
+                                }
+                                readingSpeedMode={primaryListSpeech.speedMode}
                               />
                               &rdquo;
                             </p>
                             <SpeakButton
                               text={item.ex}
+                              trackingId={primaryListTrackingId}
                               accent={accent}
                               rate={rate}
                               size="sm"
@@ -724,9 +848,35 @@ export function CardFace({
                               className="shrink-0"
                             />
                           </div>
+                          {primaryListSpeech.isReading ? (
+                            <div
+                              aria-hidden="true"
+                              data-testid="sentence-reading-progress"
+                              data-active="true"
+                              className="mx-auto h-[2px] w-full max-w-[320px] overflow-hidden rounded-full bg-foreground/[0.08]"
+                            >
+                              <div
+                                style={{
+                                  transform: `scaleX(${Math.max(0.03, Math.min(1, primaryListSpeech.progress))})`,
+                                }}
+                                className={cn(
+                                  "h-full w-full origin-left rounded-full transition-transform duration-100 ease-out",
+                                  primaryListSpeech.speedMode === "slow"
+                                    ? "bg-sky-500 dark:bg-sky-400"
+                                    : "bg-amber-500 dark:bg-amber-400"
+                                )}
+                              />
+                            </div>
+                          ) : null}
                           {item.ext ? (
-                            <p className="text-sm leading-relaxed text-muted-foreground">
-                              {item.ext}
+                            <p
+                              data-testid="study-card-example-tr"
+                              className="text-sm leading-relaxed text-muted-foreground"
+                            >
+                              <AlignedTurkishSentence
+                                text={item.ext}
+                                scopeKey={primaryListTrackingId}
+                              />
                             </p>
                           ) : null}
                           {!wordLookup?.hasUsedLookup ? (
@@ -768,6 +918,7 @@ export function CardFace({
                               item={item}
                               accent={accent}
                               rate={rate}
+                              readingMode={sentenceReadingMode}
                               onManualSpeak={onManualSpeak}
                             />
                           ))}
@@ -832,7 +983,7 @@ export function CardFace({
                           </button>
                           <AnimatePresence initial={false}>
                             {tipOpen ? (
-                              <motion.p
+                              <m.p
                                 key="cefr-tip-body"
                                 data-testid="study-card-tip"
                                 initial={{ opacity: 0, y: -4 }}
@@ -842,20 +993,20 @@ export function CardFace({
                                 className="mt-1.5 text-sm leading-relaxed text-muted-foreground"
                               >
                                 {item.tip}
-                              </motion.p>
+                              </m.p>
                             ) : null}
                           </AnimatePresence>
                         </div>
                       ) : null}
-                    </motion.div>
+                    </m.div>
                   )}
                 </AnimatePresence>
               </div>
             </div>
-          </motion.div>
+          </m.div>
         ) : null}
         </AnimatePresence>
       </div>
     </LayoutGroup>
   );
-}
+});
