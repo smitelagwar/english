@@ -213,6 +213,12 @@ const ExtraExampleRow = memo(function ExtraExampleRow({
                     <AlignedTurkishSentence
                       text={turn.tr}
                       scopeKey={`${item.id}-dial-${index}-${turn.speaker}`}
+                      englishSentence={turn.en}
+                      targetWord={item.w}
+                      contextItem={item}
+                      accent={accent}
+                      rate={rate}
+                      readingMode={readingMode}
                     />
                   </p>
                 </div>
@@ -296,6 +302,12 @@ const ExtraExampleRow = memo(function ExtraExampleRow({
             <AlignedTurkishSentence
               text={example.tr}
               scopeKey={`${item.id}-ex-${index}`}
+              englishSentence={example.en}
+              targetWord={item.w}
+              contextItem={item}
+              accent={accent}
+              rate={rate}
+              readingMode={readingMode}
             />
           </p>
           {example.n ? (
@@ -876,6 +888,12 @@ export const CardFace = memo(function CardFace({
                               <AlignedTurkishSentence
                                 text={item.ext}
                                 scopeKey={primaryListTrackingId}
+                                englishSentence={item.ex}
+                                targetWord={item.w}
+                                contextItem={item}
+                                accent={accent}
+                                rate={rate}
+                                readingMode={sentenceReadingMode}
                               />
                             </p>
                           ) : null}
@@ -884,7 +902,7 @@ export const CardFace = memo(function CardFace({
                               data-testid="word-tap-hint"
                               className="pt-1 text-[11px] text-muted-foreground/70"
                             >
-                              Anlamı için cümledeki kelimelere dokun
+                              İngilizce veya Türkçe kelimelere dokun
                             </p>
                           ) : null}
                         </div>

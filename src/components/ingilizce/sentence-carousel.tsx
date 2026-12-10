@@ -357,6 +357,12 @@ export const SentenceCarousel = memo(function SentenceCarousel({
                             <AlignedTurkishSentence
                               text={turn.tr}
                               scopeKey={`${activeSlide.id}-${turn.speaker}`}
+                              englishSentence={turn.en}
+                              targetWord={item.w}
+                              contextItem={item}
+                              accent={accent}
+                              rate={rate}
+                              readingMode={readingMode}
                             />
                           </p>
                         </div>
@@ -422,6 +428,12 @@ export const SentenceCarousel = memo(function SentenceCarousel({
                       <AlignedTurkishSentence
                         text={activeSlide.tr}
                         scopeKey={activeSlide.id}
+                        englishSentence={activeSlide.en}
+                        targetWord={item.w}
+                        contextItem={item}
+                        accent={accent}
+                        rate={rate}
+                        readingMode={readingMode}
                       />
                     </p>
                   ) : null}
@@ -437,7 +449,7 @@ export const SentenceCarousel = memo(function SentenceCarousel({
                       data-testid="word-tap-hint"
                       className="pt-1 text-[11px] text-muted-foreground/70"
                     >
-                      Anlamı için cümledeki kelimelere dokun
+                      İngilizce veya Türkçe kelimelere dokun
                     </p>
                   ) : null}
                 </div>

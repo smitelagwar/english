@@ -1,8 +1,15 @@
-import type { SentenceChunkSpan } from "./phrase-chunks";
-import type { ImportantWordTone } from "./sentence-tracker";
+import {
+  analyzeSentenceChunks,
+  lookupPhraseChunk,
+  type SentenceChunkSpan,
+} from "./phrase-chunks";
+import {
+  assignImportantWordTones,
+  type ImportantWordTone,
+} from "./sentence-tracker";
 import { EXTRA_SENSES, SUPPLEMENTAL_GLOSSARY } from "./supplemental-glossary";
 import type { LexiconBundle, LexiconItem } from "./types";
-import type { WordLookupResult } from "./word-lookup";
+import { lookupEnglishWord, type WordLookupResult } from "./word-lookup";
 
 export type TurkishAlignmentTone = "target" | ImportantWordTone | "default";
 
@@ -1502,17 +1509,6 @@ const TURKISH_GLOSS_META_WORDS = new Set([
   "çekimli",
   "hâli",
   "hali",
-  "konuşma",
-  "erkek",
-  "kadın",
-  "cansız",
-  "hayvan",
-  "durum",
-  "tekil",
-  "çoğul",
-  "ünlü",
-  "önünde",
-  "olumsuz",
   "renkte",
   "birini",
   "birine",
@@ -1532,7 +1528,6 @@ const TURKISH_GLOSS_META_WORDS = new Set([
   "sth",
   "mec",
   "argo",
-  "resmi",
   "fiil",
   "isim",
   "sıfat",
@@ -1630,6 +1625,15 @@ const TURKISH_EXACT_ONLY_STOPWORDS = new Set([
   "kadar",
   "olarak",
   "olan",
+  "on",
+  "ben",
+  "beni",
+  "benim",
+  "sen",
+  "seni",
+  "senin",
+  "onu",
+  "onun",
 ]);
 
 /**
@@ -1653,6 +1657,8 @@ const STRICT_GRAMMAR_PARTICLES = new Set([
   "at",
   "from",
   "by",
+  "for",
+  "than",
   "don't",
   "doesn't",
   "didn't",
@@ -1762,6 +1768,7 @@ const BILINGUAL_BRIDGE: Record<string, readonly string[]> = {
   by: ["tarafından", "ile", "yanında", "kadar"],
   with: ["ile", "birlikte", "beraber"],
   for: ["için", "boyunca", "adına"],
+  than: ["göre", "kıyasla"],
   and: ["ve", "ile"],
   or: ["veya", "ya da", "yoksa"],
   but: ["ama", "fakat", "ancak", "lakin", "oysa"],
@@ -1901,6 +1908,101 @@ const BILINGUAL_BRIDGE: Record<string, readonly string[]> = {
   erased: ["silmek"],
   erasing: ["silmek"],
   "how long": ["ne kadar sürer", "ne kadar süre", "ne kadar"],
+  // Kişi/iyelik/nesne zamirleri, soru kelimeleri, yer-zaman ve sayılar (TR→EN çift yönlü hizalama için)
+  i: ["ben"],
+  me: ["beni", "bana"],
+  my: ["benim"],
+  myself: ["kendim", "kendimi"],
+  you: ["sen", "siz", "seni", "sana", "sizi", "size"],
+  your: ["senin", "sizin"],
+  yourself: ["kendin", "kendini"],
+  yourselves: ["kendiniz", "kendinizi"],
+  he: ["o"],
+  him: ["onu", "ona"],
+  his: ["onun"],
+  himself: ["kendisi", "kendini"],
+  she: ["o"],
+  her: ["onun", "onu", "ona"],
+  herself: ["kendisi", "kendini"],
+  it: ["o", "onu", "ona"],
+  its: ["onun"],
+  itself: ["kendisi", "kendini"],
+  we: ["biz"],
+  us: ["bizi", "bize"],
+  our: ["bizim"],
+  ourselves: ["kendimiz", "kendimizi"],
+  they: ["onlar"],
+  them: ["onları", "onlara"],
+  their: ["onların"],
+  themselves: ["kendileri", "kendilerini"],
+  who: ["kim", "kimi", "kime"],
+  what: ["ne", "neyi"],
+  where: ["nerede", "nereye", "nereden"],
+  when: ["ne zaman"],
+  why: ["neden", "niçin", "niye"],
+  how: ["nasıl"],
+  which: ["hangi", "hangisi"],
+  whose: ["kimin"],
+  here: ["burada", "buraya", "buradan"],
+  there: ["orada", "oraya", "oradan", "var"],
+  now: ["şimdi", "şu an"],
+  then: ["sonra", "o zaman"],
+  today: ["bugün"],
+  tomorrow: ["yarın"],
+  yesterday: ["dün"],
+  tonight: ["bu gece", "bu akşam"],
+  under: ["altında", "altına", "altından"],
+  below: ["altında", "aşağısında"],
+  over: ["üzerinde", "üzerinden", "boyunca", "fazla"],
+  near: ["yakın", "yakınında", "yanında"],
+  beside: ["yanında"],
+  behind: ["arkasında", "gerisinde"],
+  inside: ["içinde", "içeride", "içine"],
+  outside: ["dışında", "dışarıda", "dışına"],
+  into: ["içine", "haline"],
+  onto: ["üzerine", "üstüne"],
+  toward: ["doğru", "yönelik"],
+  towards: ["doğru", "yönelik"],
+  along: ["boyunca"],
+  instead: ["yerine"],
+  if: ["eğer"],
+  two: ["iki"],
+  three: ["üç"],
+  four: ["dört"],
+  five: ["beş"],
+  six: ["altı"],
+  seven: ["yedi"],
+  eight: ["sekiz"],
+  nine: ["dokuz"],
+  ten: ["on"],
+  eleven: ["on bir"],
+  twelve: ["on iki"],
+  twenty: ["yirmi"],
+  thirty: ["otuz"],
+  fifty: ["elli"],
+  hundred: ["yüz"],
+  thousand: ["bin"],
+  million: ["milyon"],
+  first: ["ilk", "birinci"],
+  second: ["ikinci", "saniye"],
+  third: ["üçüncü"],
+  interesting: ["ilginç", "ilgi çekici"],
+  headlight: ["far", "ön far"],
+  headlights: ["far", "farlar"],
+  coat: ["mont", "kaban", "palto", "ceket"],
+  employ: ["istihdam etmek", "çalıştırmak"],
+  employs: ["istihdam etmek", "çalıştırmak"],
+  employed: ["istihdam etmek", "çalıştırmak"],
+  dark: ["karanlık", "koyu", "kara"],
+  younger: ["küçük", "genç"],
+  crisp: ["serin", "taze", "gevrek", "çıtır"],
+  friendly: ["sevimli", "samimi", "arkadaş canlısı", "cana yakın"],
+  save: ["tasarruf etmek", "tasarruf", "kurtarmak", "biriktirmek", "kaydetmek"],
+  saves: ["tasarruf etmek", "tasarruf", "kurtarmak", "biriktirmek"],
+  saved: ["tasarruf etmek", "kurtarmak", "biriktirmek"],
+  take: ["almak", "sürmek", "götürmek"],
+  takes: ["almak", "sürmek", "götürmek"],
+  took: ["almak", "sürmek", "götürmek"],
 };
 
 interface TurkishCandidate {
@@ -2548,6 +2650,17 @@ function toTurkishPhoneticSkeleton(englishWord: string): string {
     s = englishWord.toLowerCase().replace(/[^a-z]/g, "");
   }
   return s
+    .replace(/archae/g, "arke")
+    .replace(/arch/g, "ark")
+    .replace(/tech/g, "tek")
+    .replace(/psych/g, "psik")
+    .replace(/chron/g, "kron")
+    .replace(/mech/g, "mek")
+    .replace(/chem/g, "kem")
+    .replace(/logical$/g, "lojik")
+    .replace(/ical$/g, "ik")
+    .replace(/ae/g, "e")
+    .replace(/oe/g, "o")
     .replace(/ph/g, "f")
     .replace(/sh/g, "s")
     .replace(/ch/g, "c")
@@ -3163,3 +3276,824 @@ export function alignSelectionToTurkish(
     matchedPhrase,
   };
 }
+
+// ============================================================================
+// Çift Yönlü Hizalama Motoru (TR -> EN & Tüm Cümle Haritası)
+// ============================================================================
+
+export type BidirectionalMatchSource =
+  | "forward"
+  | "light-verb"
+  | "degree-modifier"
+  | "reverse-rescue";
+
+export interface BidirectionalEnglishTarget {
+  /** analyzeSentenceChunks tokens[] içindeki ilk kelime token dizini */
+  tokenIndex: number;
+  /** 0-tabanlı İngilizce kelime dizinleri (çok kelimeli kalıplarda birden fazla) */
+  enWordIndices: number[];
+  /** Çok kelimeli kalıp / phrasal verb / eşdizim ise chunk nesnesi */
+  chunk?: SentenceChunkSpan;
+  /** İngilizce yüzey metin (örn. "woodworking" veya "get up") */
+  surface: string;
+  /** Kartın hedef kelimesi vurgusunda mı */
+  isHighlighted: boolean;
+  /** Cümle okuma rehberi renk tonu ("target" | 0 | 1 | 2 | 3 | "default") */
+  tone: TurkishAlignmentTone;
+  /** Sözlük veya kalıp arama sonucu */
+  lookupResult: WordLookupResult;
+  /** Bu İngilizce birime karşılık gelen tüm Türkçe kelime dizinleri (artan sırada) */
+  matchedTurkishWordIndices: number[];
+  /** Eşleşen Türkçe ifade metni (örn. "ahşap işleri", "yataktan kalkmadan") */
+  matchedTurkishPhrase: string;
+  /** 0..1 güven skoru */
+  confidence: number;
+  /** Eşleşmenin üretildiği aşama */
+  matchSource: BidirectionalMatchSource;
+}
+
+export interface BidirectionalSentenceAlignment {
+  /** Cümledeki tüm çözümlenmiş İngilizce birimler */
+  englishUnits: BidirectionalEnglishTarget[];
+  /** Türkçe 0-tabanlı wordIndex -> kazanan İngilizce hedef eşleşmesi */
+  turkishToEnglish: Map<number, BidirectionalEnglishTarget>;
+  /** Türkçe 0-tabanlı wordIndex -> birlikte yanması gereken Türkçe kelime dizinleri */
+  turkishGroupByIndex: Map<number, number[]>;
+}
+
+export interface BidirectionalAlignmentParams {
+  englishSentence: string;
+  turkishSentence: string;
+  bundle: LexiconBundle | null;
+  targetWord?: string;
+  contextItem?: LexiconItem;
+}
+
+/**
+ * InteractiveSentence ve AlignedTurkishSentence arasında birebir aynı seçim kimliğini
+ * (activeTokenId) üretir; böylece Türkçe tıklandığında yukarıdaki İngilizce kelime
+ * veya çok kelimeli kalıp (ayrılabilir dahil) sıfır sapmayla aydınlanır.
+ */
+export function buildEnglishSelectionId(
+  scopeKey: string,
+  tokenIndex: number,
+  tokenText: string,
+  chunkId?: string
+): string {
+  if (chunkId) {
+    return `${scopeKey}-${chunkId}`;
+  }
+  return `${scopeKey}-w-${tokenIndex}-${tokenText.toLowerCase()}`;
+}
+
+const TURKISH_LIGHT_VERB_CORE_PATTERNS: readonly RegExp[] = [
+  // olmak çekimleri (oluşan/olay/olası/olgun vb. isim-fiil dışlanır; "olarak" ayrı yönetilir)
+  /^ol(?:du|dum|dun|duk|dunuz|dular|duğu|duğum|duğun|duğumuz|duğunuz|dukları|duğunu|duğuna|duğundan|dukça|duktan|uyor|uyorum|uyorsun|uyoruz|uyorsunuz|uyorlar|uyordu|ur|urum|ursun|uruz|ursunuz|urlar|ursa|ursan|acak|acağım|acaksın|acağız|acaksınız|acaklar|acağı|acağını|acağına|muş|muştu|sa|sam|san|sak|salar|mak|maktan|ması|masını|masına|masından|maması|madan|mayan|mayacak|maz|madı|madığı|madığını|an|anın|anı|ana|up|unca|malı|malıdır|abilir|abilirdi|amaz|amıyor|sun|alım|ayım)$/,
+  // etmek çekimleri (etüt/etki/etek/etraf vb. kesinlikle dışlanır)
+  /^et(?:ti|tim|tin|tik|tiniz|tiler|tiği|tiğim|tiğin|tiğimiz|tiğiniz|tikleri|tiğini|tiğine|tiğinden|tikçe|tikten|miş|mişti|me|mek|mekten|mesi|mesini|mesine|mesinden|memesi|meden|meyen|meyecek|mez|medi|mediği|mediğini|mediğim|se|sem|sen|sek|seler|sin|meli|melidir|meliydi)$/,
+  // etmek yumuşamış kök (ed-) çekimleri (edebiyat/edisyon dışlanır)
+  /^ed(?:er|erim|ersin|eriz|ersiniz|erler|erse|iyor|iyorum|iyorsun|iyoruz|iyorsunuz|iyorlar|iyordu|ecek|eceğim|eceksin|eceğiz|eceksiniz|ecekler|eceği|eceğini|eceğine|en|eni|ene|enin|ip|ince|erek|il|ildi|ildiği|ildiğini|ildikten|ilen|ilir|iliyor|ilecek|ilmiş|ilmesi|ilmesini|ilmesine|ilmek|ilmeden|ebil|ebilir|ebildi|emez|emedi|elim|eyim|in|iniz)$/,
+  // kılmak çekimleri (kılıç/kılık dışlanır)
+  /^kıl(?:dı|dım|dın|dık|dılar|dığı|dığını|dıktan|ıyor|ıyordu|ar|acak|mış|sa|mak|ması|masını|madan|an|ıp|ınca|arak|ın|ındı|ınan|ınır|ınıyor|ınacak|ınmış|ınması|ınmak)$/,
+  // eylemek çekimleri
+  /^eyle(?:di|diği|dikten|r|yecek|miş|se|mek|mesi|meden|yen|yip|yince|yerek)$/,
+];
+
+const TURKISH_LIGHT_VERB_YAP_PATTERN =
+  /^yap(?:tı|tım|tın|tık|tınız|tılar|tığı|tığım|tığın|tığımız|tığınız|tıkları|tığını|tığına|tığından|tıkça|tıktan|ıyor|ıyorum|ıyorsun|ıyoruz|ıyorsunuz|ıyorlar|ıyordu|ar|arım|arsın|arız|arsınız|arlar|arsa|acak|acağım|acaksın|acağız|acaksınız|acaklar|acağı|acağını|acağına|mış|mıştı|sa|mak|maktan|ması|masını|masına|masından|manın|madan|mayan|mayacak|maz|madı|madığı|madığını|an|anı|ana|anın|ıp|ınca|arak|malı|abilir|amaz|ıl|ıldı|ıldığı|ılan|ılır|ılıyor|ılacak|ılmış|ılması|ılmak|alım|ayım)$/;
+
+/**
+ * Türkçe bir token'ın "emekli olduktan", "kabul etti", "yardım ediyor", "teslim edildi"
+ * gibi birleşik fiil yardımcı parçası veya zarf eki ("kasıtlı olarak" -> deliberately)
+ * olup olmadığını kesin çekim kalıplarıyla kontrol eder.
+ */
+function classifyTurkishLightVerb(
+  tok: TurkishSentenceToken
+): "core" | "yap" | "adverb-olarak" | null {
+  const norm = tok.stemBeforeApostrophe;
+  if (norm === "olarak") {
+    return "adverb-olarak";
+  }
+  if (norm.length < 3) {
+    return null;
+  }
+  for (const re of TURKISH_LIGHT_VERB_CORE_PATTERNS) {
+    if (re.test(norm)) return "core";
+  }
+  if (TURKISH_LIGHT_VERB_YAP_PATTERN.test(norm)) {
+    return "yap";
+  }
+  return null;
+}
+
+const IRREGULAR_COMPARATIVES = new Set([
+  "better",
+  "worse",
+  "less",
+  "more",
+  "further",
+  "farther",
+  "older",
+  "elder",
+]);
+
+const IRREGULAR_SUPERLATIVES = new Set([
+  "best",
+  "worst",
+  "least",
+  "most",
+  "furthest",
+  "farthest",
+  "oldest",
+  "eldest",
+]);
+
+const NOT_COMPARATIVE_ER_WORDS = new Set([
+  "water",
+  "paper",
+  "mother",
+  "father",
+  "sister",
+  "brother",
+  "teacher",
+  "winter",
+  "summer",
+  "dinner",
+  "river",
+  "flower",
+  "letter",
+  "center",
+  "centre",
+  "corner",
+  "number",
+  "member",
+  "finger",
+  "silver",
+  "master",
+  "doctor",
+  "player",
+  "worker",
+  "driver",
+  "writer",
+  "leader",
+  "farmer",
+  "singer",
+  "dancer",
+  "runner",
+  "winner",
+  "owner",
+  "buyer",
+  "seller",
+  "helper",
+  "walker",
+  "speaker",
+  "listener",
+  "reader",
+  "painter",
+  "builder",
+  "designer",
+  "manager",
+  "officer",
+  "partner",
+  "stranger",
+  "passenger",
+  "customer",
+  "computer",
+  "printer",
+  "chapter",
+  "quarter",
+  "weather",
+  "feather",
+  "leather",
+  "sweater",
+  "butter",
+  "pepper",
+  "copper",
+  "hammer",
+  "ladder",
+  "drawer",
+  "shower",
+  "tower",
+  "power",
+  "order",
+  "border",
+  "danger",
+  "anger",
+  "hunger",
+  "finger",
+  "matter",
+  "manner",
+  "answer",
+  "wonder",
+  "under",
+  "over",
+  "after",
+  "never",
+  "ever",
+  "other",
+  "either",
+  "neither",
+  "together",
+  "whether",
+  "rather",
+  "however",
+  "whatever",
+  "whenever",
+  "wherever",
+  "forever",
+  "proper",
+  "clever",
+  "sober",
+  "bitter",
+  "slender",
+  "tender",
+  "inner",
+  "outer",
+  "upper",
+  "former",
+  "latter",
+]);
+
+function isEnglishComparativeUnit(unit: BidirectionalEnglishTarget): boolean {
+  if (unit.chunk) return false;
+  const lower = unit.surface.toLowerCase();
+  if (IRREGULAR_COMPARATIVES.has(lower)) return true;
+  if (unit.lookupResult.inflectionLabel?.toLowerCase().includes("karşılaştırma")) {
+    return true;
+  }
+  if (
+    lower.length >= 5 &&
+    lower.endsWith("er") &&
+    !NOT_COMPARATIVE_ER_WORDS.has(lower) &&
+    (unit.lookupResult.pos === "sıfat" ||
+      unit.lookupResult.pos === "zarf" ||
+      unit.lookupResult.isInflected)
+  ) {
+    return true;
+  }
+  return false;
+}
+
+function isEnglishSuperlativeUnit(unit: BidirectionalEnglishTarget): boolean {
+  if (unit.chunk) return false;
+  const lower = unit.surface.toLowerCase();
+  if (IRREGULAR_SUPERLATIVES.has(lower)) return true;
+  if (unit.lookupResult.inflectionLabel?.toLowerCase().includes("üstünlük")) {
+    return true;
+  }
+  if (
+    lower.length >= 6 &&
+    lower.endsWith("est") &&
+    lower !== "forest" &&
+    lower !== "honest" &&
+    lower !== "modest" &&
+    lower !== "interest" &&
+    lower !== "contest" &&
+    lower !== "protest" &&
+    lower !== "request" &&
+    lower !== "suggest" &&
+    lower !== "harvest" &&
+    lower !== "invest" &&
+    lower !== "arrest" &&
+    lower !== "digest" &&
+    (unit.lookupResult.pos === "sıfat" ||
+      unit.lookupResult.pos === "zarf" ||
+      unit.lookupResult.isInflected)
+  ) {
+    return true;
+  }
+  return false;
+}
+
+const LIGHT_VERB_BLOCKED_POS = new Set([
+  "bağlaç",
+  "edat",
+  "tanımlık",
+  "zamir",
+  "iyelik",
+  "işaret",
+  "belirleyici",
+  "belirteç",
+  "soru",
+  "ünlem",
+]);
+
+const ENGLISH_DO_MAKE_WORDS = new Set([
+  "do",
+  "does",
+  "did",
+  "done",
+  "doing",
+  "make",
+  "makes",
+  "made",
+  "making",
+]);
+
+const ENGLISH_NEGATIVE_MARKERS = new Set([
+  "not",
+  "no",
+  "never",
+  "without",
+  "none",
+  "nothing",
+  "nobody",
+  "nowhere",
+  "neither",
+  "nor",
+  "isn't",
+  "aren't",
+  "wasn't",
+  "weren't",
+  "don't",
+  "doesn't",
+  "didn't",
+  "won't",
+  "wouldn't",
+  "can't",
+  "cannot",
+  "couldn't",
+  "shouldn't",
+  "mustn't",
+  "haven't",
+  "hasn't",
+  "hadn't",
+]);
+
+const bidirectionalCacheByBundle = new WeakMap<
+  LexiconBundle,
+  Map<string, BidirectionalSentenceAlignment>
+>();
+const bidirectionalCacheNoBundle = new Map<
+  string,
+  BidirectionalSentenceAlignment
+>();
+const BIDIRECTIONAL_CACHE_LIMIT = 128;
+
+function getBidirectionalCache(
+  bundle: LexiconBundle | null
+): Map<string, BidirectionalSentenceAlignment> {
+  if (!bundle) return bidirectionalCacheNoBundle;
+  let cache = bidirectionalCacheByBundle.get(bundle);
+  if (!cache) {
+    cache = new Map<string, BidirectionalSentenceAlignment>();
+    bidirectionalCacheByBundle.set(bundle, cache);
+  }
+  return cache;
+}
+
+/**
+ * İngilizce ve Türkçe cümle arasındaki tam çift yönlü hizalama haritasını
+ * (LRU önbellekli olarak) üretir:
+ * 1) Tüm İngilizce kelime ve çok kelimeli kalıp birimlerini çıkarır ve ileri hizalar.
+ * 2) Çakışan Türkçe kelime sahipliklerini içerik önceliği + güven skoruyla çözer.
+ * 3) Türkçe birleşik yardımcı fiil ("emekli olduktan", "kabul etti") ve derece zarfı
+ *    ("daha büyük" ↔ bigger, "en sıcak" ↔ warmest) bağlamalarını ekler.
+ * 4) Kalan sahipsiz Türkçe içerik kelimeleri için yüksek eşikli ters kurtarma taraması yapar.
+ */
+export function buildBidirectionalSentenceAlignment(
+  params: BidirectionalAlignmentParams
+): BidirectionalSentenceAlignment {
+  const { englishSentence, turkishSentence, bundle, targetWord, contextItem } =
+    params;
+
+  const empty: BidirectionalSentenceAlignment = {
+    englishUnits: [],
+    turkishToEnglish: new Map(),
+    turkishGroupByIndex: new Map(),
+  };
+
+  if (!englishSentence?.trim() || !turkishSentence?.trim()) {
+    return empty;
+  }
+
+  const cacheKey = `${englishSentence}\0${turkishSentence}\0${targetWord ?? ""}\0${contextItem?.id ?? ""}`;
+  const cache = getBidirectionalCache(bundle);
+  const cached = cache.get(cacheKey);
+  if (cached) {
+    // LRU dokunuşu
+    cache.delete(cacheKey);
+    cache.set(cacheKey, cached);
+    return cached;
+  }
+
+  const trTokens = tokenizeTurkishSentence(turkishSentence);
+  const trWordTokens = trTokens.filter((t) => t.isWord);
+  if (trWordTokens.length === 0) {
+    return empty;
+  }
+
+  const analyzed = analyzeSentenceChunks(englishSentence, bundle, {
+    targetWord,
+    contextItem,
+  });
+  const { tokens: enTokens, chunks } = analyzed;
+  const wordTones = assignImportantWordTones(enTokens, chunks);
+
+  const resolveTone = (
+    wordIndex: number,
+    isHighlighted: boolean
+  ): TurkishAlignmentTone => {
+    const assigned = wordTones.get(wordIndex);
+    if (isHighlighted || assigned?.role === "target") return "target";
+    if (assigned?.role === "important" && assigned.tone !== undefined) {
+      return assigned.tone;
+    }
+    return "default";
+  };
+
+  // Aşama 1: İngilizce anlamsal birimleri (çok kelimeli kalıplar + tekil kelimeler) topla
+  interface WorkingUnit {
+    unit: BidirectionalEnglishTarget;
+    rawMatchedTr: number[];
+    rawConfidence: number;
+    isStrictGrammar: boolean;
+  }
+
+  const workingUnits: WorkingUnit[] = [];
+  const seenChunkIds = new Set<string>();
+
+  for (let ti = 0; ti < enTokens.length; ti += 1) {
+    const tok = enTokens[ti];
+    if (!tok.isWord) continue;
+
+    if (tok.chunkId) {
+      if (seenChunkIds.has(tok.chunkId)) continue;
+      seenChunkIds.add(tok.chunkId);
+      const chunk = chunks.get(tok.chunkId);
+      if (!chunk) continue;
+
+      const isHighlighted = enTokens.some(
+        (et) => et.isWord && et.chunkId === chunk.id && et.isHighlighted
+      );
+      const lookupResult = lookupPhraseChunk(chunk, bundle, englishSentence);
+      const alignment = alignSelectionToTurkish({
+        turkish: turkishSentence,
+        result: lookupResult,
+        bundle,
+        englishSentence,
+        wordIndex: chunk.wordIndices[0],
+        isHighlighted,
+        contextItem,
+        chunk,
+      });
+
+      const tone = resolveTone(chunk.wordIndices[0], isHighlighted);
+      const target: BidirectionalEnglishTarget = {
+        tokenIndex: ti,
+        enWordIndices: [...chunk.wordIndices],
+        chunk,
+        surface: chunk.surface,
+        isHighlighted,
+        tone,
+        lookupResult,
+        matchedTurkishWordIndices: [...alignment.matchedWordIndices],
+        matchedTurkishPhrase: alignment.matchedPhrase ?? "",
+        confidence: alignment.confidence,
+        matchSource: "forward",
+      };
+      workingUnits.push({
+        unit: target,
+        rawMatchedTr: alignment.matchedWordIndices,
+        rawConfidence: alignment.confidence,
+        isStrictGrammar: false,
+      });
+    } else {
+      const lookupResult = lookupEnglishWord(tok.text, bundle, {
+        sentence: englishSentence,
+        wordIndex: tok.wordIndex,
+        isHighlighted: tok.isHighlighted,
+        contextItem,
+      });
+      const alignment = alignSelectionToTurkish({
+        turkish: turkishSentence,
+        result: lookupResult,
+        bundle,
+        englishSentence,
+        wordIndex: tok.wordIndex,
+        isHighlighted: tok.isHighlighted,
+        contextItem,
+      });
+
+      const surfaceLower = tok.text.toLowerCase().replace(/’/g, "'");
+      const lemmaLower = lookupResult.lemma.toLowerCase().replace(/’/g, "'");
+      const isStrictGrammar =
+        STRICT_GRAMMAR_PARTICLES.has(surfaceLower) ||
+        STRICT_GRAMMAR_PARTICLES.has(lemmaLower);
+
+      const tone = resolveTone(tok.wordIndex, tok.isHighlighted);
+      const target: BidirectionalEnglishTarget = {
+        tokenIndex: ti,
+        enWordIndices: [tok.wordIndex],
+        surface: tok.text,
+        isHighlighted: tok.isHighlighted,
+        tone,
+        lookupResult,
+        matchedTurkishWordIndices: [...alignment.matchedWordIndices],
+        matchedTurkishPhrase: alignment.matchedPhrase ?? "",
+        confidence: alignment.confidence,
+        matchSource: "forward",
+      };
+      workingUnits.push({
+        unit: target,
+        rawMatchedTr: alignment.matchedWordIndices,
+        rawConfidence: alignment.confidence,
+        isStrictGrammar,
+      });
+    }
+  }
+
+  // Aşama 2: Çakışma çözümleme — her Türkçe kelimeyi en güçlü, en anlamlı İngilizce birime ata
+  const trWinner = new Map<
+    number,
+    { working: WorkingUnit; rankScore: number }
+  >();
+
+  for (const w of workingUnits) {
+    if (w.rawMatchedTr.length === 0 || w.rawConfidence < 0.66) continue;
+    let rankScore = w.rawConfidence;
+    if (w.isStrictGrammar) rankScore -= 0.24;
+    if (w.unit.chunk) rankScore += 0.055;
+    if (w.unit.isHighlighted) rankScore += 0.03;
+    if (w.rawMatchedTr.length >= 2 && w.rawConfidence >= 0.84) {
+      rankScore += 0.02;
+    }
+
+    for (const trIdx of w.rawMatchedTr) {
+      const existing = trWinner.get(trIdx);
+      if (!existing || rankScore > existing.rankScore) {
+        trWinner.set(trIdx, { working: w, rankScore });
+      }
+    }
+  }
+
+  // Her birimin sahiplendiği temiz Türkçe indeks kümesini oluştur
+  const ownedByUnit = new Map<WorkingUnit, Set<number>>();
+  const ownerOfTr = new Map<number, WorkingUnit>();
+  const sourceOfTr = new Map<number, BidirectionalMatchSource>();
+
+  for (const [trIdx, entry] of trWinner.entries()) {
+    ownerOfTr.set(trIdx, entry.working);
+    sourceOfTr.set(trIdx, "forward");
+    let set = ownedByUnit.get(entry.working);
+    if (!set) {
+      set = new Set<number>();
+      ownedByUnit.set(entry.working, set);
+    }
+    set.add(trIdx);
+  }
+
+  const bindTurkishTokenToUnit = (
+    trIdx: number,
+    w: WorkingUnit,
+    source: BidirectionalMatchSource
+  ) => {
+    ownerOfTr.set(trIdx, w);
+    sourceOfTr.set(trIdx, source);
+    let set = ownedByUnit.get(w);
+    if (!set) {
+      set = new Set<number>();
+      ownedByUnit.set(w, set);
+    }
+    set.add(trIdx);
+  };
+
+  // Aşama 3A: Türkçe birleşik yardımcı fiil bağlama ("emekli olduktan", "kabul etti", "yardım ediyor")
+  const hasUnclaimedDoMake = workingUnits.some((w) => {
+    const owned = ownedByUnit.get(w);
+    if (owned && owned.size > 0) return false;
+    return ENGLISH_DO_MAKE_WORDS.has(w.unit.surface.toLowerCase());
+  });
+
+  for (let i = 1; i < trWordTokens.length; i += 1) {
+    const tok = trWordTokens[i];
+    if (ownerOfTr.has(tok.wordIndex)) continue;
+
+    const lvKind = classifyTurkishLightVerb(tok);
+    if (!lvKind) continue;
+    if (lvKind === "yap" && hasUnclaimedDoMake) continue;
+
+    const prevTok = trWordTokens[i - 1];
+    if (lvKind === "yap" && /(?:ları|leri)$/.test(prevTok.stemBeforeApostrophe)) {
+      continue;
+    }
+
+    const prevOwner = ownerOfTr.get(prevTok.wordIndex);
+    if (!prevOwner) continue;
+    if (prevOwner.isStrictGrammar) continue;
+    if (lvKind === "adverb-olarak") {
+      // "kasıtlı olarak" -> deliberately gibi yalnızca İngilizce zarflara (-ly / zarf) bağla
+      const isEnAdverb =
+        prevOwner.unit.lookupResult.pos === "zarf" ||
+        prevOwner.unit.surface.toLowerCase().endsWith("ly");
+      if (!isEnAdverb) continue;
+    } else if (
+      !prevOwner.unit.chunk &&
+      prevOwner.unit.lookupResult.pos &&
+      LIGHT_VERB_BLOCKED_POS.has(prevOwner.unit.lookupResult.pos)
+    ) {
+      continue;
+    }
+
+    bindTurkishTokenToUnit(tok.wordIndex, prevOwner, "light-verb");
+  }
+
+  // Aşama 3B: Karşılaştırma/üstünlük zarfı bağlama ("daha büyük" <-> bigger, "en sıcak" <-> warmest)
+  for (let i = 0; i < trWordTokens.length - 1; i += 1) {
+    const tok = trWordTokens[i];
+    if (ownerOfTr.has(tok.wordIndex)) continue;
+
+    const nextOwner = ownerOfTr.get(trWordTokens[i + 1].wordIndex);
+    if (!nextOwner) continue;
+
+    if (tok.normalized === "daha" && isEnglishComparativeUnit(nextOwner.unit)) {
+      bindTurkishTokenToUnit(tok.wordIndex, nextOwner, "degree-modifier");
+    } else if (
+      tok.normalized === "en" &&
+      isEnglishSuperlativeUnit(nextOwner.unit)
+    ) {
+      bindTurkishTokenToUnit(tok.wordIndex, nextOwner, "degree-modifier");
+    }
+  }
+
+  // Aşama 3C: Açık Türkçe olumsuzluk ("değil" / "yok") <-> sahipsiz İngilizce olumsuzluk belirteci
+  for (const tok of trWordTokens) {
+    if (ownerOfTr.has(tok.wordIndex)) continue;
+    if (
+      tok.stemBeforeApostrophe !== "değil" &&
+      tok.stemBeforeApostrophe !== "yok" &&
+      tok.stemBeforeApostrophe !== "yoktur" &&
+      tok.stemBeforeApostrophe !== "yoktu"
+    ) {
+      continue;
+    }
+    const negUnit = workingUnits.find((w) => {
+      const owned = ownedByUnit.get(w);
+      if (owned && owned.size > 0) return false;
+      const lower = w.unit.surface.toLowerCase().replace(/’/g, "'");
+      return ENGLISH_NEGATIVE_MARKERS.has(lower);
+    });
+    if (negUnit) {
+      bindTurkishTokenToUnit(tok.wordIndex, negUnit, "reverse-rescue");
+    }
+  }
+
+  // Aşama 4: Sahipsiz Türkçe içerik kelimeleri için yüksek hassasiyetli ters kurtarma taraması
+  const unclaimedEnUnits = workingUnits.filter((w) => {
+    const owned = ownedByUnit.get(w);
+    return !owned || owned.size === 0;
+  });
+
+  if (unclaimedEnUnits.length > 0) {
+    const rescueCandidatesByUnit = new Map<WorkingUnit, TurkishCandidate[]>();
+    for (const w of unclaimedEnUnits) {
+      if (w.isStrictGrammar) continue;
+      const cands = collectCandidates({
+        turkish: turkishSentence,
+        result: w.unit.lookupResult,
+        bundle,
+        englishSentence,
+        wordIndex: w.unit.enWordIndices[0],
+        isHighlighted: w.unit.isHighlighted,
+        contextItem,
+        chunk: w.unit.chunk,
+      });
+      rescueCandidatesByUnit.set(w, cands);
+    }
+
+    const totalTrWords = trWordTokens.length;
+    const totalEnWords = enTokens.filter((t) => t.isWord).length;
+
+    for (const tok of trWordTokens) {
+      if (ownerOfTr.has(tok.wordIndex)) continue;
+      if (tok.stemBeforeApostrophe.length < 2) continue;
+
+      const trRatio =
+        totalTrWords > 1 ? tok.wordIndex / (totalTrWords - 1) : 0.5;
+      let bestRescue: { working: WorkingUnit; score: number } | null = null;
+
+      for (const w of unclaimedEnUnits) {
+        if (w.isStrictGrammar) continue;
+        // Daha önce başka bir Türkçe kelimeyi kurtardıysa çift sahiplenmeyi engelle
+        const alreadyOwned = ownedByUnit.get(w);
+        if (alreadyOwned && alreadyOwned.size > 0) continue;
+
+        const cands = rescueCandidatesByUnit.get(w);
+        if (!cands || cands.length === 0) continue;
+
+        const enRatio =
+          totalEnWords > 1 ? w.unit.enWordIndices[0] / (totalEnWords - 1) : 0.5;
+        const posBonus = (1 - Math.abs(trRatio - enRatio)) * 0.025;
+
+        let unitBest = 0;
+        for (const cand of cands) {
+          if (cand.words.length === 1) {
+            const cw = cand.words[0];
+            const isExactOnly = TURKISH_EXACT_ONLY_STOPWORDS.has(cw);
+            if (isExactOnly && !cand.allowStopwordOnly) continue;
+            const sc = scoreSingleWordMatch(cw, tok);
+            if (sc < 0.76) continue;
+            if (isExactOnly && sc < 0.96) continue;
+            const weighted = sc * cand.weight + posBonus;
+            if (weighted > unitBest) unitBest = weighted;
+          } else if (cand.words.length <= 3) {
+            // Çok kelimeli Türkçe aday içindeki güçlü çekirdek kelimelerle (zayıf alt-kelime hariç) güvenli kontrol
+            for (const cw of cand.words) {
+              if (
+                cw.length < 4 ||
+                TURKISH_WEAK_SUBWORDS.has(cw) ||
+                TURKISH_EXACT_ONLY_STOPWORDS.has(cw)
+              ) {
+                continue;
+              }
+              const sc = scoreSingleWordMatch(cw, tok);
+              if (sc < 0.84) continue;
+              const weighted = sc * cand.weight * 0.84 + posBonus;
+              if (weighted > unitBest) unitBest = weighted;
+            }
+          }
+        }
+
+        // Fonetik alıntı / özel isim yedeği
+        if (unitBest < 0.72 && !w.unit.chunk) {
+          const cog = findCognateMatch(w.unit.surface, [tok]);
+          if (cog && cog.score >= 0.74) {
+            unitBest = Math.max(unitBest, cog.score + posBonus);
+          }
+        }
+
+        if (unitBest >= 0.74 && (!bestRescue || unitBest > bestRescue.score)) {
+          bestRescue = { working: w, score: unitBest };
+        }
+      }
+
+      if (bestRescue) {
+        bestRescue.working.unit.confidence = Math.max(
+          bestRescue.working.unit.confidence,
+          Math.min(1, bestRescue.score)
+        );
+        bindTurkishTokenToUnit(
+          tok.wordIndex,
+          bestRescue.working,
+          "reverse-rescue"
+        );
+      }
+    }
+  }
+
+  // Aşama 5: Kesin haritaları inşa et ve her birimin eşleştiği Türkçe grubunu güncelle
+  const turkishToEnglish = new Map<number, BidirectionalEnglishTarget>();
+  const turkishGroupByIndex = new Map<number, number[]>();
+
+  for (const w of workingUnits) {
+    const ownedSet = ownedByUnit.get(w);
+    if (!ownedSet || ownedSet.size === 0) {
+      w.unit.matchedTurkishWordIndices = [];
+      w.unit.matchedTurkishPhrase = "";
+      continue;
+    }
+    const sorted = Array.from(ownedSet).sort((a, b) => a - b);
+    const phrase = sorted
+      .map((wi) => trWordTokens[wi]?.text ?? "")
+      .filter(Boolean)
+      .join(" ");
+
+    w.unit.matchedTurkishWordIndices = sorted;
+    w.unit.matchedTurkishPhrase = phrase;
+
+    for (const trIdx of sorted) {
+      const trSource = sourceOfTr.get(trIdx) ?? "forward";
+      const targetForToken: BidirectionalEnglishTarget =
+        trSource === w.unit.matchSource
+          ? w.unit
+          : { ...w.unit, matchSource: trSource };
+      turkishToEnglish.set(trIdx, targetForToken);
+      turkishGroupByIndex.set(trIdx, sorted);
+    }
+  }
+
+  const result: BidirectionalSentenceAlignment = {
+    englishUnits: workingUnits.map((w) => w.unit),
+    turkishToEnglish,
+    turkishGroupByIndex,
+  };
+
+  if (cache.size >= BIDIRECTIONAL_CACHE_LIMIT) {
+    const firstKey = cache.keys().next().value;
+    if (firstKey !== undefined) cache.delete(firstKey);
+  }
+  cache.set(cacheKey, result);
+  return result;
+}
+
+/**
+ * Türkçe çeviri cümlesinde tıklanan tek bir kelimenin İngilizce cümledeki karşılığını
+ * (tekil kelime veya çok kelimeli kalıp + birlikte yanması gereken Türkçe grubu) döndürür.
+ */
+export function alignTurkishWordToEnglish(
+  params: BidirectionalAlignmentParams & { turkishWordIndex: number }
+): BidirectionalEnglishTarget | null {
+  const map = buildBidirectionalSentenceAlignment(params);
+  return map.turkishToEnglish.get(params.turkishWordIndex) ?? null;
+}
+

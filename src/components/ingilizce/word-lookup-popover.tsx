@@ -37,7 +37,11 @@ import {
 import type { SpeakSpeedMode } from "@/lib/ingilizce/speech";
 import {
   alignSelectionToTurkish,
+  buildBidirectionalSentenceAlignment,
+  buildEnglishSelectionId,
   tokenizeTurkishSentence,
+  type BidirectionalEnglishTarget,
+  type BidirectionalSentenceAlignment,
   type TurkishAlignmentTone,
 } from "@/lib/ingilizce/turkish-alignment";
 import {
@@ -65,6 +69,9 @@ export interface ActiveWordSelection {
   isHighlighted?: boolean;
   contextItem?: LexiconItem;
   chunk?: SentenceChunkSpan;
+  sourceDirection?: "en-to-tr" | "tr-to-en";
+  matchedTurkishWordIndices?: number[];
+  matchedTurkishPhrase?: string;
 }
 
 interface ActiveWordLookup {
@@ -77,10 +84,16 @@ interface ActiveWordLookup {
   isHighlighted?: boolean;
   contextItem?: LexiconItem;
   chunk?: SentenceChunkSpan;
+  sourceDirection: "en-to-tr" | "tr-to-en";
+  matchedTurkishWordIndices?: number[];
+  matchedTurkishPhrase?: string;
+  preferBelow?: boolean;
   /** Kullanıcı parça kırılımından tek kelimeye indiyse geri dönmek için üst kalıp */
   parentPhrase?: {
     result: WordLookupResult;
     chunk: SentenceChunkSpan;
+    matchedTurkishWordIndices?: number[];
+    matchedTurkishPhrase?: string;
   };
   anchorRect: {
     top: number;
@@ -115,6 +128,16 @@ interface WordLookupActionsValue {
     chunk: SentenceChunkSpan;
     sentence: string;
     isHighlighted?: boolean;
+    contextItem?: LexiconItem;
+    anchorEl: HTMLElement;
+    accent: "en-US" | "en-GB";
+    rate: 0.75 | 1;
+  }) => void;
+  openReverseLookup: (params: {
+    target: BidirectionalEnglishTarget;
+    scopeKey: string;
+    readingMode: SentenceReadingMode;
+    sentence: string;
     contextItem?: LexiconItem;
     anchorEl: HTMLElement;
     accent: "en-US" | "en-GB";
@@ -248,6 +271,7 @@ export function WordLookupProvider({
           wordIndex,
           isHighlighted,
           contextItem,
+          sourceDirection: "en-to-tr",
           anchorRect: {
             top: rect.top,
             bottom: rect.bottom,
@@ -304,6 +328,7 @@ export function WordLookupProvider({
           isHighlighted,
           contextItem,
           chunk,
+          sourceDirection: "en-to-tr",
           anchorRect: {
             top: rect.top,
             bottom: rect.bottom,
@@ -318,6 +343,78 @@ export function WordLookupProvider({
     [bundle, markLookupUsed]
   );
 
+  const openReverseLookup = useCallback(
+    ({
+      target,
+      scopeKey,
+      readingMode,
+      sentence,
+      contextItem,
+      anchorEl,
+      accent,
+      rate,
+    }: {
+      target: BidirectionalEnglishTarget;
+      scopeKey: string;
+      readingMode: SentenceReadingMode;
+      sentence: string;
+      contextItem?: LexiconItem;
+      anchorEl: HTMLElement;
+      accent: "en-US" | "en-GB";
+      rate: 0.75 | 1;
+    }) => {
+      markLookupUsed();
+
+      const selectionId = buildEnglishSelectionId(
+        scopeKey,
+        target.tokenIndex,
+        target.surface,
+        target.chunk?.id
+      );
+      const selectionTone: TurkishAlignmentTone =
+        readingMode === "color-sync" ? target.tone : "default";
+
+      setActive((prev) => {
+        if (prev && prev.id === selectionId && !prev.parentPhrase) {
+          return null;
+        }
+        const rect = anchorEl.getBoundingClientRect();
+        const sentenceEl = anchorEl.closest("p");
+        const sentenceBottom = sentenceEl
+          ? sentenceEl.getBoundingClientRect().bottom
+          : rect.bottom;
+        const effectiveBottom =
+          sentenceBottom > rect.bottom && sentenceBottom - rect.bottom <= 72
+            ? sentenceBottom
+            : rect.bottom;
+        return {
+          id: selectionId,
+          scopeKey,
+          selectionTone,
+          result: target.lookupResult,
+          sentence,
+          wordIndex: target.enWordIndices[0],
+          isHighlighted: target.isHighlighted,
+          contextItem,
+          chunk: target.chunk,
+          sourceDirection: "tr-to-en",
+          matchedTurkishWordIndices: target.matchedTurkishWordIndices,
+          matchedTurkishPhrase: target.matchedTurkishPhrase,
+          preferBelow: true,
+          anchorRect: {
+            top: rect.top,
+            bottom: effectiveBottom,
+            left: rect.left,
+            width: rect.width,
+          },
+          accent,
+          rate,
+        };
+      });
+    },
+    [markLookupUsed]
+  );
+
   const inspectComponent = useCallback(
     (component: WordComponentBreakdown, componentPos: number) => {
       setActive((prev) => {
@@ -330,9 +427,12 @@ export function WordLookupProvider({
         return {
           ...prev,
           wordIndex,
+          matchedTurkishWordIndices: undefined,
           parentPhrase: {
             result: prev.result,
             chunk: prev.chunk,
+            matchedTurkishWordIndices: prev.matchedTurkishWordIndices,
+            matchedTurkishPhrase: prev.matchedTurkishPhrase,
           },
           result: detailResult,
         };
@@ -349,6 +449,8 @@ export function WordLookupProvider({
         wordIndex: prev.parentPhrase.chunk.wordIndices[0],
         result: prev.parentPhrase.result,
         chunk: prev.parentPhrase.chunk,
+        matchedTurkishWordIndices: prev.parentPhrase.matchedTurkishWordIndices,
+        matchedTurkishPhrase: prev.parentPhrase.matchedTurkishPhrase,
         parentPhrase: undefined,
       };
     });
@@ -363,7 +465,12 @@ export function WordLookupProvider({
       const target = event.target as HTMLElement | null;
       if (!target) return;
       if (popoverRef.current?.contains(target)) return;
-      if (target.closest('[data-word-token="true"]')) return;
+      if (
+        target.closest('[data-word-token="true"]') ||
+        target.closest('[data-tr-word-token="true"]')
+      ) {
+        return;
+      }
       setActive(null);
     };
 
@@ -410,6 +517,13 @@ export function WordLookupProvider({
       isHighlighted: active.isHighlighted,
       contextItem: active.contextItem,
       chunk: active.parentPhrase ? undefined : active.chunk,
+      sourceDirection: active.sourceDirection,
+      matchedTurkishWordIndices: active.parentPhrase
+        ? undefined
+        : active.matchedTurkishWordIndices,
+      matchedTurkishPhrase: active.parentPhrase
+        ? undefined
+        : active.matchedTurkishPhrase,
     };
   }, [active]);
 
@@ -419,9 +533,17 @@ export function WordLookupProvider({
       hasUsedLookup,
       openLookup,
       openChunkLookup,
+      openReverseLookup,
       closeLookup,
     }),
-    [bundle, closeLookup, hasUsedLookup, openChunkLookup, openLookup]
+    [
+      bundle,
+      closeLookup,
+      hasUsedLookup,
+      openChunkLookup,
+      openLookup,
+      openReverseLookup,
+    ]
   );
 
   const selectionValue = useMemo<WordLookupSelectionValue>(
@@ -466,8 +588,10 @@ export function WordLookupProvider({
     const spaceAbove = active.anchorRect.top - margin - 10;
     const spaceBelow = vh - active.anchorRect.bottom - margin - 10;
     const neededHeight = isPhraseCard ? 320 : 210;
-    const placeAbove =
-      spaceAbove >= neededHeight || spaceAbove >= spaceBelow;
+    // Türkçe kelimeden açıldığında yukarıdaki aydınlanan İngilizce cümleyi örtmemek için alta açmayı tercih et
+    const placeAbove = active.preferBelow
+      ? spaceBelow < 170 && spaceAbove > spaceBelow
+      : spaceAbove >= neededHeight || spaceAbove >= spaceBelow;
     const bottom = vh - active.anchorRect.top + 10;
     const top = active.anchorRect.bottom + 10;
     const availableSpace = placeAbove ? spaceAbove : spaceBelow;
@@ -655,6 +779,28 @@ export function WordLookupProvider({
                 {/* Sabit Başlık Satırı */}
                 <div className="flex shrink-0 items-start justify-between gap-2">
                   <div className="min-w-0 flex-1 pt-0.5">
+                    {active.sourceDirection === "tr-to-en" &&
+                    active.matchedTurkishPhrase &&
+                    !active.parentPhrase ? (
+                      <p
+                        data-testid="word-lookup-reverse-bridge"
+                        className="mb-1 flex items-center gap-1.5 text-[11.5px] leading-none text-muted-foreground"
+                      >
+                        <span
+                          aria-hidden="true"
+                          className={cn(
+                            "h-1.5 w-1.5 shrink-0 rounded-full",
+                            SELECTION_TONE_DOT_CLASS[active.selectionTone]
+                          )}
+                        />
+                        <span className="truncate font-medium text-foreground/75">
+                          {active.matchedTurkishPhrase}
+                        </span>
+                        <span aria-hidden="true" className="opacity-55">
+                          →
+                        </span>
+                      </p>
+                    ) : null}
                     <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
                       <p
                         data-testid="word-lookup-headword"
@@ -929,6 +1075,15 @@ const SELECTION_TONE_CLASS: Record<TurkishAlignmentTone, string> = {
     "bg-amber-500/24 text-amber-950 no-underline ring-1 ring-amber-500/55 dark:bg-amber-400/26 dark:text-amber-100 dark:ring-amber-400/65",
   default:
     "bg-amber-500/24 text-amber-950 no-underline ring-1 ring-amber-500/55 dark:bg-amber-400/26 dark:text-amber-100 dark:ring-amber-400/65",
+};
+
+const SELECTION_TONE_DOT_CLASS: Record<TurkishAlignmentTone, string> = {
+  0: "bg-sky-500 dark:bg-sky-400",
+  1: "bg-emerald-500 dark:bg-emerald-400",
+  2: "bg-violet-500 dark:bg-violet-400",
+  3: "bg-rose-500 dark:bg-rose-400",
+  target: "bg-amber-500 dark:bg-amber-400",
+  default: "bg-amber-500 dark:bg-amber-400",
 };
 
 const ACTIVE_SPOKEN_WORD_CLASS: Record<SpeakSpeedMode, string> = {
@@ -1223,9 +1378,12 @@ export const InteractiveSentence = memo(function InteractiveSentence({
         }
 
         const chunk = token.chunkId ? chunks.get(token.chunkId) : undefined;
-        const selectionId = chunk
-          ? `${scopeKey}-${chunk.id}`
-          : `${scopeKey}-w-${idx}-${token.text.toLowerCase()}`;
+        const selectionId = buildEnglishSelectionId(
+          scopeKey,
+          idx,
+          token.text,
+          chunk?.id
+        );
         const isSelected = selection?.activeTokenId === selectionId;
         const isChunkHovered = Boolean(
           chunk && hoveredChunkId === chunk.id && !isSelected
@@ -1342,16 +1500,31 @@ export const InteractiveSentence = memo(function InteractiveSentence({
 export interface AlignedTurkishSentenceProps {
   text: string;
   scopeKey: string;
+  englishSentence?: string;
+  targetWord?: string;
+  contextItem?: LexiconItem;
+  accent?: "en-US" | "en-GB";
+  rate?: 0.75 | 1;
+  readingMode?: SentenceReadingMode;
 }
 
 /**
- * İngilizce cümlede seçilen kelime veya kalıbın Türkçe çevirideki karşılığını
- * birebir aynı renkte anında aydınlatır. Bitişik eşleşen kelimeleri tek bir
- * bütün vurgu kutusu hâlinde (örn. "akustik açıdan", "odak noktası") gösterir.
+ * Çift yönlü hizalanmış Türkçe çeviri cümlesi:
+ * - İngilizce kelime/kalıp seçildiğinde Türkçe karşılığını birebir aynı renkte aydınlatır.
+ * - Türkçe kelimelere dokunulduğunda (TR → EN) hem tüm Türkçe öbeği hem de yukarıdaki
+ *   İngilizce karşılığını (çok kelimeli kalıplar dahil) birebir aynı renkte aydınlatıp
+ *   telaffuz + anlam kartını yukarıdaki cümleyi kapatmadan açar.
+ * - Kart açılışında sıfır ek maliyet: çift yönlü harita yalnızca ilk hover/dokunuşta tembel hesaplanır.
  */
 export const AlignedTurkishSentence = memo(function AlignedTurkishSentence({
   text,
   scopeKey,
+  englishSentence,
+  targetWord,
+  contextItem,
+  accent = "en-US",
+  rate = 1,
+  readingMode = "color-sync",
 }: AlignedTurkishSentenceProps) {
   const lookup = useWordLookup();
   const selection = useWordLookupSelection();
@@ -1359,10 +1532,69 @@ export const AlignedTurkishSentence = memo(function AlignedTurkishSentence({
   const isScopeActive = Boolean(
     activeSelection && activeSelection.scopeKey === scopeKey
   );
+  const canReverseAlign = Boolean(englishSentence?.trim());
 
-  const alignment = useMemo(() => {
-    if (!isScopeActive || !activeSelection) return null;
-    return alignSelectionToTurkish({
+  const [hoveredGroup, setHoveredGroup] = useState<number[] | null>(null);
+  const [unalignedNotice, setUnalignedNotice] = useState<{
+    wordIndex: number;
+    text: string;
+  } | null>(null);
+  const noticeTimerRef = useRef<number | null>(null);
+
+  // Tembel çift yönlü harita önbelleği (ilk hover/tıklamada dolar, kart açılışında 0 ms maliyet)
+  const bidirCacheRef = useRef<{
+    key: string;
+    map: BidirectionalSentenceAlignment;
+  } | null>(null);
+
+  const resolveBidirectionalMap = useCallback((): BidirectionalSentenceAlignment | null => {
+    if (!englishSentence?.trim()) return null;
+    const key = `${englishSentence}\0${text}\0${targetWord ?? ""}\0${contextItem?.id ?? ""}\0${lookup?.bundle ? "b" : "0"}`;
+    if (bidirCacheRef.current?.key === key) {
+      return bidirCacheRef.current.map;
+    }
+    const computed = buildBidirectionalSentenceAlignment({
+      englishSentence,
+      turkishSentence: text,
+      bundle: lookup?.bundle ?? null,
+      targetWord,
+      contextItem,
+    });
+    bidirCacheRef.current = { key, map: computed };
+    return computed;
+  }, [contextItem, englishSentence, lookup?.bundle, targetWord, text]);
+
+  // Cümle değiştiğinde geçici bildirim ve hover durumunu temizle
+  useEffect(() => {
+    setHoveredGroup(null);
+    setUnalignedNotice(null);
+    if (noticeTimerRef.current !== null) {
+      window.clearTimeout(noticeTimerRef.current);
+      noticeTimerRef.current = null;
+    }
+  }, [scopeKey, text]);
+
+  useEffect(() => {
+    return () => {
+      if (noticeTimerRef.current !== null) {
+        window.clearTimeout(noticeTimerRef.current);
+      }
+    };
+  }, []);
+
+  const tokens = useMemo(() => tokenizeTurkishSentence(text), [text]);
+
+  // Aktif seçimin Türkçe karşılık indeksleri:
+  // TR→EN'de doğrudan önceden hesaplanmış kesin grup gelir; EN→TR'de anlık ileri hizalanır.
+  const matchedWordIndices = useMemo<number[]>(() => {
+    if (!isScopeActive || !activeSelection) return [];
+    if (
+      activeSelection.matchedTurkishWordIndices &&
+      activeSelection.matchedTurkishWordIndices.length > 0
+    ) {
+      return activeSelection.matchedTurkishWordIndices;
+    }
+    const forward = alignSelectionToTurkish({
       turkish: text,
       result: activeSelection.result,
       bundle: lookup?.bundle ?? null,
@@ -1372,37 +1604,94 @@ export const AlignedTurkishSentence = memo(function AlignedTurkishSentence({
       contextItem: activeSelection.contextItem,
       chunk: activeSelection.chunk,
     });
+    return forward.matchedWordIndices;
   }, [activeSelection, isScopeActive, lookup?.bundle, text]);
 
-  const tokens = useMemo(
-    () =>
-      alignment && alignment.matchedWordIndices.length > 0
-        ? tokenizeTurkishSentence(text)
-        : null,
-    [alignment, text]
+  const handleTurkishWordClick = useCallback(
+    (
+      wordIndex: number,
+      wordText: string,
+      anchorEl: HTMLElement
+    ) => {
+      if (!englishSentence?.trim() || !lookup) return;
+      const map = resolveBidirectionalMap();
+      const target = map?.turkishToEnglish.get(wordIndex) ?? null;
+
+      if (target) {
+        if (noticeTimerRef.current !== null) {
+          window.clearTimeout(noticeTimerRef.current);
+          noticeTimerRef.current = null;
+        }
+        setUnalignedNotice(null);
+        lookup.openReverseLookup({
+          target,
+          scopeKey,
+          readingMode,
+          sentence: englishSentence,
+          contextItem,
+          anchorEl,
+          accent,
+          rate,
+        });
+        return;
+      }
+
+      // Doğrudan İngilizce tekil karşılığı olmayan Türkçe dilbilgisi/akış kelimesi:
+      // Sahte eşleşme üretmek yerine dürüst ve sessiz kısa bilgi göster.
+      lookup.closeLookup();
+      setUnalignedNotice({ wordIndex, text: wordText });
+      if (noticeTimerRef.current !== null) {
+        window.clearTimeout(noticeTimerRef.current);
+      }
+      noticeTimerRef.current = window.setTimeout(() => {
+        setUnalignedNotice(null);
+        noticeTimerRef.current = null;
+      }, 2200);
+    },
+    [
+      accent,
+      contextItem,
+      englishSentence,
+      lookup,
+      rate,
+      readingMode,
+      resolveBidirectionalMap,
+      scopeKey,
+    ]
   );
 
-  if (
-    !isScopeActive ||
-    !activeSelection ||
-    !alignment ||
-    alignment.matchedWordIndices.length === 0 ||
-    !tokens
-  ) {
+  const handleTurkishWordPointerEnter = useCallback(
+    (wordIndex: number, pointerType: string) => {
+      if (!canReverseAlign || pointerType !== "mouse") return;
+      const map = resolveBidirectionalMap();
+      const group = map?.turkishGroupByIndex.get(wordIndex) ?? null;
+      setHoveredGroup(group);
+    },
+    [canReverseAlign, resolveBidirectionalMap]
+  );
+
+  if (!canReverseAlign && matchedWordIndices.length === 0) {
     return <>{text}</>;
   }
 
-  const matchedSet = new Set(alignment.matchedWordIndices);
-  const toneClass = SELECTION_TONE_CLASS[activeSelection.tone];
-  const toneAttr = String(activeSelection.tone);
+  const matchedSet = new Set(matchedWordIndices);
+  const hoveredSet = hoveredGroup ? new Set(hoveredGroup) : null;
+  const toneClass = activeSelection
+    ? SELECTION_TONE_CLASS[activeSelection.tone]
+    : "";
+  const toneAttr = activeSelection ? String(activeSelection.tone) : undefined;
 
-  // Bitişik eşleşen kelimeleri ve aralarındaki boşlukları tek kesintisiz vurgu bloğunda birleştir
-  const segments: Array<{ highlighted: boolean; text: string }> = [];
+  // Bitişik eşleşen kelimeleri tek kesintisiz vurgu bloğunda birleştirirken her kelimeyi tıklanabilir tut
+  type TurkishRenderSegment =
+    | { kind: "highlighted-group"; tokenIndices: number[] }
+    | { kind: "token"; tokenIndex: number };
+
+  const segments: TurkishRenderSegment[] = [];
   let i = 0;
   while (i < tokens.length) {
     const tok = tokens[i];
     if (tok.isWord && matchedSet.has(tok.wordIndex)) {
-      let combined = tok.text;
+      const groupIndices: number[] = [i];
       let j = i + 1;
       while (j + 1 < tokens.length) {
         const sep = tokens[j];
@@ -1413,44 +1702,115 @@ export const AlignedTurkishSentence = memo(function AlignedTurkishSentence({
           nextTok.isWord &&
           matchedSet.has(nextTok.wordIndex)
         ) {
-          combined += sep.text + nextTok.text;
+          groupIndices.push(j, j + 1);
           j += 2;
         } else {
           break;
         }
       }
-      segments.push({ highlighted: true, text: combined });
+      segments.push({ kind: "highlighted-group", tokenIndices: groupIndices });
       i = j;
     } else {
-      const last = segments[segments.length - 1];
-      if (last && !last.highlighted) {
-        last.text += tok.text;
-      } else {
-        segments.push({ highlighted: false, text: tok.text });
-      }
+      segments.push({ kind: "token", tokenIndex: i });
       i += 1;
     }
   }
 
+  const renderWordButton = (
+    tokIdx: number,
+    inHighlightedGroup: boolean
+  ) => {
+    const tok = tokens[tokIdx];
+    const isHovered =
+      !inHighlightedGroup && Boolean(hoveredSet?.has(tok.wordIndex));
+    const isUnalignedPulse = unalignedNotice?.wordIndex === tok.wordIndex;
+
+    if (!canReverseAlign) {
+      return <span key={`${scopeKey}-tr-w-${tokIdx}`}>{tok.text}</span>;
+    }
+
+    return (
+      <button
+        key={`${scopeKey}-tr-w-${tokIdx}`}
+        type="button"
+        data-tr-word-token="true"
+        data-tr-word-index={tok.wordIndex}
+        data-tr-selected={inHighlightedGroup ? "true" : undefined}
+        aria-label={`${tok.text} kelimesinin İngilizce karşılığını gör`}
+        onPointerDown={(event) => event.stopPropagation()}
+        onPointerEnter={(event) =>
+          handleTurkishWordPointerEnter(tok.wordIndex, event.pointerType)
+        }
+        onPointerLeave={() => setHoveredGroup(null)}
+        onClick={(event) => {
+          event.stopPropagation();
+          const anchor =
+            inHighlightedGroup && event.currentTarget.parentElement
+              ? event.currentTarget.parentElement
+              : event.currentTarget;
+          handleTurkishWordClick(tok.wordIndex, tok.text, anchor);
+        }}
+        className={cn(
+          "inline cursor-pointer align-baseline transition-[background-color,color,box-shadow] duration-150 touch-manipulation focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
+          inHighlightedGroup
+            ? "rounded-[4px] bg-transparent text-inherit [font:inherit]"
+            : cn(
+                "rounded-[5px] px-[1.5px] -mx-[1.5px]",
+                isHovered && "bg-foreground/[0.08] text-foreground",
+                isUnalignedPulse &&
+                  "bg-foreground/[0.07] text-foreground/75 ring-1 ring-foreground/15"
+              )
+        )}
+      >
+        {tok.text}
+      </button>
+    );
+  };
+
   return (
     <>
-      {segments.map((seg, idx) =>
-        seg.highlighted ? (
-          <mark
-            key={`${scopeKey}-tr-m-${idx}`}
-            data-tr-aligned="true"
-            data-tr-tone={toneAttr}
-            className={cn(
-              "inline rounded-[6px] px-[3px] -mx-[1px] py-[0.5px] font-medium transition-[background-color,color,box-shadow] duration-150 [box-decoration-break:clone]",
-              toneClass
-            )}
-          >
-            {seg.text}
-          </mark>
-        ) : (
-          <span key={`${scopeKey}-tr-t-${idx}`}>{seg.text}</span>
-        )
-      )}
+      {segments.map((seg, segIdx) => {
+        if (seg.kind === "highlighted-group") {
+          return (
+            <mark
+              key={`${scopeKey}-tr-m-${segIdx}`}
+              data-tr-aligned="true"
+              data-tr-tone={toneAttr}
+              className={cn(
+                "inline rounded-[6px] px-[3px] -mx-[1px] py-[0.5px] font-medium transition-[background-color,color,box-shadow] duration-150 [box-decoration-break:clone]",
+                toneClass
+              )}
+            >
+              {seg.tokenIndices.map((ti) =>
+                tokens[ti].isWord ? (
+                  renderWordButton(ti, true)
+                ) : (
+                  <span key={`${scopeKey}-tr-s-${ti}`}>{tokens[ti].text}</span>
+                )
+              )}
+            </mark>
+          );
+        }
+
+        const tok = tokens[seg.tokenIndex];
+        if (!tok.isWord) {
+          return (
+            <span key={`${scopeKey}-tr-t-${seg.tokenIndex}`}>{tok.text}</span>
+          );
+        }
+        return renderWordButton(seg.tokenIndex, false);
+      })}
+      {unalignedNotice ? (
+        <span
+          data-testid="tr-unaligned-note"
+          role="status"
+          aria-live="polite"
+          className="mt-1 block text-[11px] leading-snug text-muted-foreground/80"
+        >
+          “{unalignedNotice.text}” cümle akışından geliyor — tekil İngilizce
+          karşılığı yok.
+        </span>
+      ) : null}
     </>
   );
 });

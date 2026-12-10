@@ -12,6 +12,9 @@ import {
 } from "../../src/lib/ingilizce/audio-quiz";
 import {
   alignSelectionToTurkish,
+  alignTurkishWordToEnglish,
+  buildBidirectionalSentenceAlignment,
+  buildEnglishSelectionId,
   isValidTurkishSuffixChain,
   normalizeTurkish,
   tokenizeTurkishSentence,
@@ -4368,5 +4371,279 @@ test("motion-presets (phase 2): SPRING_POPOVER kritik sönümü ve shouldDismiss
     false
   );
 });
+
+test("bidirectional-alignment (Stage 1): Türkçe kelimeden İngilizce karşılığa tam ters hizalama, öbek grupları, ayrılabilir PV ve koruma kuralları", () => {
+  const lexiconPath = path.resolve(
+    process.cwd(),
+    "public",
+    "data",
+    "ingilizce-lexicon.v1.json"
+  );
+  const fullBundle = JSON.parse(
+    fs.readFileSync(lexiconPath, "utf8")
+  ) as LexiconBundle;
+
+  // 1) B2 retirement: her Türkçe kelime birebir doğru İngilizce karşılığına ve doğru gruba bağlanmalı
+  const retirementEn =
+    "Shortly after her retirement from civil engineering, she opened a community woodworking studio.";
+  const retirementTr =
+    "İnşaat mühendisliğinden emekli olduktan kısa süre sonra bir mahalle ahşap işleri atölyesi açtı.";
+  const retirementItem = fullBundle.items.find(
+    (it) => it.t === "B2" && it.w === "retirement"
+  );
+  const retMap = buildBidirectionalSentenceAlignment({
+    englishSentence: retirementEn,
+    turkishSentence: retirementTr,
+    bundle: fullBundle,
+    targetWord: "retirement",
+    contextItem: retirementItem,
+  });
+
+  // LRU önbelleği aynı girdi için O(1) nesne kimliği döndürmeli
+  const retMapCached = buildBidirectionalSentenceAlignment({
+    englishSentence: retirementEn,
+    turkishSentence: retirementTr,
+    bundle: fullBundle,
+    targetWord: "retirement",
+    contextItem: retirementItem,
+  });
+  assert.equal(retMap, retMapCached, "Çift yönlü hizalama LRU önbelleği aynı nesneyi döndürmeli");
+
+  const retToks = tokenizeTurkishSentence(retirementTr).filter((t) => t.isWord);
+  const findTrIdx = (toks: ReturnType<typeof tokenizeTurkishSentence>, surface: string) => {
+    const found = toks.find(
+      (t) => t.isWord && t.text.toLocaleLowerCase("tr-TR") === surface.toLocaleLowerCase("tr-TR")
+    );
+    assert.ok(found, `Türkçe kelime bulunamadı: ${surface}`);
+    return found!.wordIndex;
+  };
+
+  const expectRet = [
+    ["İnşaat", "civil", "İnşaat"],
+    ["mühendisliğinden", "engineering", "mühendisliğinden"],
+    ["emekli", "retirement", "emekli olduktan"],
+    ["olduktan", "retirement", "emekli olduktan"],
+    ["kısa", "Shortly", "kısa süre"],
+    ["süre", "Shortly", "kısa süre"],
+    ["sonra", "after", "sonra"],
+    ["bir", "a", "bir"],
+    ["mahalle", "community", "mahalle"],
+    ["ahşap", "woodworking", "ahşap işleri"],
+    ["işleri", "woodworking", "ahşap işleri"],
+    ["atölyesi", "studio", "atölyesi"],
+    ["açtı", "opened", "açtı"],
+  ] as const;
+
+  for (const [trWord, expectedEn, expectedGroup] of expectRet) {
+    const wi = findTrIdx(retToks, trWord);
+    const hit = retMap.turkishToEnglish.get(wi);
+    assert.ok(hit, `B2 retirement: "${trWord}" eşleşmedi`);
+    assert.equal(
+      hit!.surface.toLowerCase(),
+      expectedEn.toLowerCase(),
+      `B2 retirement: "${trWord}" -> "${expectedEn}" bekleniyordu, gelen: "${hit!.surface}"`
+    );
+    assert.equal(
+      hit!.matchedTurkishPhrase.toLocaleLowerCase("tr-TR"),
+      expectedGroup.toLocaleLowerCase("tr-TR"),
+      `B2 retirement: "${trWord}" grubu "${expectedGroup}" olmalı, gelen: "${hit!.matchedTurkishPhrase}"`
+    );
+  }
+
+  // "ahşap" ve "işleri" aynı İngilizce renk tonunu ve aynı selectionId'yi paylaşmalı
+  const ahsapHit = retMap.turkishToEnglish.get(findTrIdx(retToks, "ahşap"))!;
+  const isleriHit = retMap.turkishToEnglish.get(findTrIdx(retToks, "işleri"))!;
+  assert.equal(ahsapHit.tone, isleriHit.tone);
+  assert.equal(
+    buildEnglishSelectionId("s1", ahsapHit.tokenIndex, ahsapHit.surface, ahsapHit.chunk?.id),
+    buildEnglishSelectionId("s1", isleriHit.tokenIndex, isleriHit.surface, isleriHit.chunk?.id)
+  );
+
+  // 2) C1 acoustically: tüm önemli kelimeler + "akustik açıdan" çift kelimeli hedef grubu
+  const acoustEn =
+    "The renovated theater is acoustically balanced from the front row to the upper balcony.";
+  const acoustTr =
+    "Yenilenen tiyatro ön sıradan üst balkona kadar akustik açıdan dengelidir.";
+  const acoustMap = buildBidirectionalSentenceAlignment({
+    englishSentence: acoustEn,
+    turkishSentence: acoustTr,
+    bundle: fullBundle,
+    targetWord: "acoustically",
+  });
+  const acoustToks = tokenizeTurkishSentence(acoustTr).filter((t) => t.isWord);
+  const tiyatroHit = acoustMap.turkishToEnglish.get(findTrIdx(acoustToks, "tiyatro"));
+  assert.equal(tiyatroHit?.surface, "theater");
+  const akustikHit = acoustMap.turkishToEnglish.get(findTrIdx(acoustToks, "akustik"));
+  const acidanHit = acoustMap.turkishToEnglish.get(findTrIdx(acoustToks, "açıdan"));
+  assert.equal(akustikHit?.surface, "acoustically");
+  assert.equal(akustikHit?.tone, "target");
+  assert.equal(acidanHit?.surface, "acoustically");
+  assert.equal(akustikHit?.matchedTurkishPhrase, "akustik açıdan");
+
+  // 3) Çok kelimeli PV chunk ("get up") ve ayrılabilir PV ("Put ... on") ters eşleşmesi
+  const pvEn =
+    "I usually read the news on my phone for ten minutes before I actually get up.";
+  const pvTr =
+    "Yataktan gerçekten kalkmadan önce telefonumda genellikle on dakika haber okurum.";
+  const pvHit = alignTurkishWordToEnglish({
+    englishSentence: pvEn,
+    turkishSentence: pvTr,
+    turkishWordIndex: 0, // "Yataktan"
+    bundle: fullBundle,
+    targetWord: "get up",
+  });
+  assert.ok(pvHit, '"Yataktan" ters eşleşmeli');
+  assert.equal(pvHit!.chunk?.canonical, "get up");
+  assert.equal(pvHit!.lookupResult.isPhrase, true);
+  assert.ok(
+    pvHit!.lookupResult.components && pvHit!.lookupResult.components.length === 2,
+    "PV ters seçiminde parça kırılımı eksiksiz gelmeli"
+  );
+  assert.deepEqual(pvHit!.matchedTurkishWordIndices, [0, 2]);
+  assert.equal(
+    buildEnglishSelectionId("pv-1", pvHit!.tokenIndex, pvHit!.surface, pvHit!.chunk?.id),
+    `pv-1-${pvHit!.chunk!.id}`
+  );
+
+  const sepEn = "Put your warm coat on before going outside.";
+  const sepTr = "Dışarı çıkmadan önce kalın montunu giy.";
+  const sepToks = tokenizeTurkishSentence(sepTr).filter((t) => t.isWord);
+  const giyHit = alignTurkishWordToEnglish({
+    englishSentence: sepEn,
+    turkishSentence: sepTr,
+    turkishWordIndex: findTrIdx(sepToks, "giy"),
+    bundle: fullBundle,
+    targetWord: "put on",
+  });
+  assert.ok(giyHit?.chunk, '"giy" ayrılabilir PV "put on" kalıbına bağlanmalı');
+  assert.equal(giyHit!.chunk!.canonical, "put on");
+  assert.equal(giyHit!.chunk!.isSeparable, true);
+
+  // 4) Karşılaştırma ve üstünlük zarfı bağlaması ("daha büyük" <-> bigger, "en sıcak" <-> hottest)
+  const compEn = "This room is much bigger and warmer than our old apartment.";
+  const compTr = "Bu oda eski dairemizden çok daha büyük ve daha sıcak.";
+  const compMap = buildBidirectionalSentenceAlignment({
+    englishSentence: compEn,
+    turkishSentence: compTr,
+    bundle: fullBundle,
+  });
+  const compToks = tokenizeTurkishSentence(compTr).filter((t) => t.isWord);
+  assert.equal(
+    compMap.turkishToEnglish.get(5)?.surface,
+    "bigger",
+    '"daha" ("daha büyük") "than" yerine "bigger" ile eşleşmeli'
+  );
+  assert.deepEqual(compMap.turkishGroupByIndex.get(5), [5, 6]);
+  assert.equal(compMap.turkishToEnglish.get(8)?.surface, "warmer");
+  assert.deepEqual(compMap.turkishGroupByIndex.get(8), [8, 9]);
+
+  const supEn = "August is usually the hottest month of the year here.";
+  const supTr = "Ağustos genellikle burada yılın en sıcak ayıdır.";
+  const supToks = tokenizeTurkishSentence(supTr).filter((t) => t.isWord);
+  const enHit = alignTurkishWordToEnglish({
+    englishSentence: supEn,
+    turkishSentence: supTr,
+    turkishWordIndex: findTrIdx(supToks, "en"),
+    bundle: fullBundle,
+  });
+  assert.equal(enHit?.surface, "hottest");
+  assert.equal(enHit?.matchedTurkishPhrase, "en sıcak");
+
+  // 5) Yanlış-pozitif korumaları: "etütlerini", "vizyon olarak", "for/sürdü", "your/seni", "animal/hayvan", "archaeological/arkeolojik"
+  const animalHit = alignTurkishWordToEnglish({
+    englishSentence: "The children sat quietly to color the animal drawings.",
+    turkishSentence: "Çocuklar hayvan çizimlerini boyamak için sessizce oturdular.",
+    turkishWordIndex: 1, // "hayvan"
+    bundle: fullBundle,
+  });
+  assert.equal(animalHit?.surface, "animal", '"hayvan" meta-word filtresine takılmadan "animal" ile eşleşmeli');
+
+  const archHit = alignTurkishWordToEnglish({
+    englishSentence: "Students joined an archaeological dig near Ephesus.",
+    turkishSentence: "Öğrenciler Efes yakınlarında bir arkeolojik kazıya katıldı.",
+    turkishWordIndex: 4, // "arkeolojik"
+    bundle: fullBundle,
+  });
+  assert.equal(archHit?.surface, "archaeological");
+
+  const etutMap = buildBidirectionalSentenceAlignment({
+    englishSentence:
+      "At this early stage, the cross-border hydrogen corridor remains an inchoate vision awaiting firm engineering studies.",
+    turkishSentence:
+      "Bu erken aşamada sınır ötesi hidrojen koridoru, sağlam mühendislik etütlerini bekleyen henüz şekillenmemiş bir vizyon olarak kalmaktadır.",
+    bundle: fullBundle,
+  });
+  const etutToks = tokenizeTurkishSentence(
+    "Bu erken aşamada sınır ötesi hidrojen koridoru, sağlam mühendislik etütlerini bekleyen henüz şekillenmemiş bir vizyon olarak kalmaktadır."
+  ).filter((t) => t.isWord);
+  assert.notEqual(
+    etutMap.turkishToEnglish.get(findTrIdx(etutToks, "etütlerini"))?.surface,
+    "engineering",
+    '"etütlerini" asla "et-" yardımcı fiili sanılıp engineering ile birleşmemeli'
+  );
+  assert.equal(
+    etutMap.turkishToEnglish.get(findTrIdx(etutToks, "olarak")),
+    undefined,
+    'İsim sonrasındaki saf akış kelimesi "olarak" (vizyon olarak) sahte eşleşme üretmemeli'
+  );
+
+  // "for" asla "sürdü" fiilini çalmamalı; "took" eşleşmeli
+  const surduHit = alignTurkishWordToEnglish({
+    englishSentence: "It took months for them to work through their trust issues.",
+    turkishSentence: "Güven sorunlarını aşmaları aylar sürdü.",
+    turkishWordIndex: 4, // "sürdü"
+    bundle: fullBundle,
+  });
+  assert.equal(surduHit?.surface, "took");
+
+  // "onun" asla "ten" (on) sayısıyla eşleşmemeli
+  const tenMap = buildBidirectionalSentenceAlignment({
+    englishSentence: "Ten birds sat on his roof.",
+    turkishSentence: "Onun çatısında on kuş oturdu.",
+    bundle: fullBundle,
+  });
+  assert.notEqual(tenMap.turkishToEnglish.get(0)?.surface?.toLowerCase(), "ten");
+  assert.equal(tenMap.turkishToEnglish.get(2)?.surface?.toLowerCase(), "ten");
+
+  // 6) 9 kulvardan 450 gerçek cümlede kapsama ve performans kalite kapısı
+  const tracks = ["A1", "A2", "B1", "B2", "C1", "C2", "PV", "GK", "ED"] as const;
+  let totalContentTr = 0;
+  let alignedContentTr = 0;
+  const TR_GLUE = new Set([
+    "ve", "ile", "ki", "de", "da", "mi", "mı", "mu", "mü", "olarak",
+    "bir", "bu", "şu", "o", "için", "gibi", "kadar", "göre",
+  ]);
+  for (const tr of tracks) {
+    const items = fullBundle.items.filter((it) => it.t === tr && it.ex && it.ext);
+    const step = Math.max(1, Math.floor(items.length / 50));
+    let seen = 0;
+    for (let i = 0; i < items.length && seen < 50; i += step) {
+      const it = items[i];
+      const map = buildBidirectionalSentenceAlignment({
+        englishSentence: it.ex!,
+        turkishSentence: it.ext!,
+        bundle: fullBundle,
+        targetWord: it.w,
+        contextItem: it,
+      });
+      const toks = tokenizeTurkishSentence(it.ext!).filter((t) => t.isWord);
+      for (const tok of toks) {
+        const lower = tok.text.toLocaleLowerCase("tr-TR");
+        if (lower.length < 4 || TR_GLUE.has(lower)) continue;
+        totalContentTr += 1;
+        if (map.turkishToEnglish.has(tok.wordIndex)) {
+          alignedContentTr += 1;
+        }
+      }
+      seen += 1;
+    }
+  }
+  const contentCoverage = alignedContentTr / Math.max(1, totalContentTr);
+  assert.ok(
+    contentCoverage >= 0.74,
+    `450 gerçek cümlede Türkçe içerik kelimesi ters eşleşme kapsamı >= %74 olmalı, ölçülen: %${(contentCoverage * 100).toFixed(1)} (${alignedContentTr}/${totalContentTr})`
+  );
+});
+
 
 
