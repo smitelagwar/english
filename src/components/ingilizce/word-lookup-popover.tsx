@@ -18,7 +18,7 @@ import {
   useDragControls,
   type PanInfo,
 } from "motion/react";
-import { ArrowLeft, ChevronRight, X } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, ChevronRight, X } from "lucide-react";
 import {
   shouldDismissSheetDrag,
   SPRING_POPOVER,
@@ -49,6 +49,10 @@ import {
   type WordComponentBreakdown,
   type WordLookupResult,
 } from "@/lib/ingilizce/word-lookup";
+import {
+  resolveLexiconCardForLookup,
+  type NetworkJumpReason,
+} from "@/lib/ingilizce/word-network";
 import type {
   LexiconBundle,
   LexiconItem,
@@ -105,6 +109,11 @@ interface ActiveWordLookup {
   rate: 0.75 | 1;
 }
 
+export type WordLookupCardNavigator = (
+  item: LexiconItem,
+  via: NetworkJumpReason
+) => void;
+
 interface WordLookupActionsValue {
   bundle: LexiconBundle | null;
   hasUsedLookup: boolean;
@@ -144,6 +153,8 @@ interface WordLookupActionsValue {
     rate: 0.75 | 1;
   }) => void;
   closeLookup: () => void;
+  isLookupOpen: () => boolean;
+  registerCardNavigator: (handler: WordLookupCardNavigator) => () => void;
 }
 
 interface WordLookupSelectionValue {
@@ -166,6 +177,21 @@ export function useWordLookup(): WordLookupActionsValue | null {
 }
 
 /**
+ * Aktif ekranın (StudyScreen / WordList) cümle içi sözlük popover'ından
+ * doğrudan ilgili kelime kartına zıplamayı açmasını sağlar.
+ */
+export function useRegisterWordLookupCardNavigator(
+  handler: WordLookupCardNavigator | null
+): void {
+  const lookup = useWordLookup();
+  const register = lookup?.registerCardNavigator;
+  useEffect(() => {
+    if (!register || !handler) return;
+    return register(handler);
+  }, [handler, register]);
+}
+
+/**
  * Yalnızca seçili kelime/karşılık vurgusunu gösteren bileşenler (InteractiveSentence
  * ve AlignedTurkishSentence) tarafından dinlenen hafif seçim bağlamı.
  */
@@ -183,6 +209,8 @@ export function WordLookupProvider({
   children,
 }: WordLookupProviderProps) {
   const [active, setActive] = useState<ActiveWordLookup | null>(null);
+  const activeRef = useRef<ActiveWordLookup | null>(null);
+  activeRef.current = active;
   const [hasUsedLookup, setHasUsedLookup] = useState<boolean>(() => {
     if (typeof window === "undefined") return false;
     try {
@@ -193,6 +221,22 @@ export function WordLookupProvider({
   });
   const popoverRef = useRef<HTMLDivElement | null>(null);
   const sheetDragControls = useDragControls();
+  const navigatorStackRef = useRef<WordLookupCardNavigator[]>([]);
+  const [navigatorVersion, setNavigatorVersion] = useState(0);
+
+  const registerCardNavigator = useCallback(
+    (handler: WordLookupCardNavigator) => {
+      navigatorStackRef.current = [...navigatorStackRef.current, handler];
+      setNavigatorVersion((v) => v + 1);
+      return () => {
+        navigatorStackRef.current = navigatorStackRef.current.filter(
+          (fn) => fn !== handler
+        );
+        setNavigatorVersion((v) => v + 1);
+      };
+    },
+    []
+  );
 
   const markLookupUsed = useCallback(() => {
     if (!hasUsedLookup) {
@@ -206,8 +250,11 @@ export function WordLookupProvider({
   }, [hasUsedLookup]);
 
   const closeLookup = useCallback(() => {
+    activeRef.current = null;
     setActive(null);
   }, []);
+
+  const isLookupOpen = useCallback(() => Boolean(activeRef.current), []);
 
   const handleMobileDockDragEnd = useCallback(
     (_event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => {
@@ -471,13 +518,14 @@ export function WordLookupProvider({
       ) {
         return;
       }
-      setActive(null);
+      closeLookup();
     };
 
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
-        event.stopPropagation();
-        setActive(null);
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        closeLookup();
       }
     };
 
@@ -485,11 +533,11 @@ export function WordLookupProvider({
       if (Date.now() - openedAt < 220) return;
       const target = event.target as Node | null;
       if (target && popoverRef.current?.contains(target)) return;
-      setActive(null);
+      closeLookup();
     };
 
     const handleResize = () => {
-      setActive(null);
+      closeLookup();
     };
 
     document.addEventListener("pointerdown", handlePointerDown, true);
@@ -503,7 +551,7 @@ export function WordLookupProvider({
       window.removeEventListener("scroll", handleScroll, true);
       window.removeEventListener("resize", handleResize);
     };
-  }, [active]);
+  }, [active, closeLookup]);
 
   const activeSelection = useMemo<ActiveWordSelection | null>(() => {
     if (!active) return null;
@@ -535,14 +583,18 @@ export function WordLookupProvider({
       openChunkLookup,
       openReverseLookup,
       closeLookup,
+      isLookupOpen,
+      registerCardNavigator,
     }),
     [
       bundle,
       closeLookup,
       hasUsedLookup,
+      isLookupOpen,
       openChunkLookup,
       openLookup,
       openReverseLookup,
+      registerCardNavigator,
     ]
   );
 
@@ -659,6 +711,25 @@ export function WordLookupProvider({
   const speakTarget = active
     ? active.result.speakText ?? active.result.surface
     : "";
+
+  const resolvedLexiconCard = useMemo(() => {
+    if (!active || !bundle || navigatorVersion < 0) return null;
+    if (navigatorStackRef.current.length === 0) return null;
+    return resolveLexiconCardForLookup(
+      active.result,
+      bundle,
+      active.contextItem?.id
+    );
+  }, [active, bundle, navigatorVersion]);
+
+  const handleOpenResolvedCard = useCallback(() => {
+    if (!resolvedLexiconCard) return;
+    const nav =
+      navigatorStackRef.current[navigatorStackRef.current.length - 1];
+    if (!nav) return;
+    closeLookup();
+    nav(resolvedLexiconCard, "lookup");
+  }, [closeLookup, resolvedLexiconCard]);
 
   const popoverNode =
     typeof document !== "undefined"
@@ -1038,6 +1109,33 @@ export function WordLookupProvider({
                     </m.div>
                   </AnimatePresence>
                 </div>
+
+                {/* Sözlük içi kart köprüsü: bulunan kelimenin gerçek kartına tek dokunuşla zıpla */}
+                {resolvedLexiconCard ? (
+                  <div className="mt-2.5 shrink-0 border-t border-border/60 pt-2">
+                    <button
+                      type="button"
+                      data-testid="word-lookup-open-card"
+                      data-target-word={resolvedLexiconCard.w}
+                      onClick={handleOpenResolvedCard}
+                      className="group flex min-h-[40px] w-full items-center justify-between gap-2 rounded-xl border border-amber-500/30 bg-amber-500/[0.08] px-3 py-1.5 text-left text-[12.5px] font-medium text-amber-900 transition-colors hover:border-amber-500/50 hover:bg-amber-500/[0.14] active:scale-[0.99] dark:border-amber-400/30 dark:bg-amber-400/[0.1] dark:text-amber-200 dark:hover:bg-amber-400/[0.18] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                    >
+                      <span className="flex min-w-0 items-baseline gap-1.5">
+                        <span className="truncate font-semibold">
+                          {resolvedLexiconCard.w}
+                        </span>
+                        <span className="shrink-0 opacity-80">kartına git</span>
+                      </span>
+                      <span className="flex shrink-0 items-center gap-1 font-mono text-[10.5px] opacity-80">
+                        <span>{resolvedLexiconCard.t}</span>
+                        <ArrowUpRight
+                          className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                          aria-hidden="true"
+                        />
+                      </span>
+                    </button>
+                  </div>
+                ) : null}
               </m.div>
             ) : null}
           </AnimatePresence>,

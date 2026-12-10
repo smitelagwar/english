@@ -36,8 +36,10 @@ import type {
   ExampleLayoutMode,
   LexiconItem,
   MasteryStatus,
+  ProgressRecord,
   SentenceReadingMode,
 } from "@/lib/ingilizce/types";
+import type { NetworkJumpReason } from "@/lib/ingilizce/word-network";
 import { cn } from "@/lib/utils";
 import { CardFace } from "./card-face";
 import type { ActiveExampleTarget } from "./sentence-carousel";
@@ -75,8 +77,10 @@ export interface SwipeCardProps {
   exampleLayout?: ExampleLayoutMode;
   sentenceReadingMode?: SentenceReadingMode;
   sameDeckItems?: readonly LexiconItem[];
+  progress?: Record<string, ProgressRecord>;
   undoArrival?: UndoArrivalHint | null;
   riffleNonce?: number;
+  onOpenNetworkCard?: (item: LexiconItem, via: NetworkJumpReason) => void;
   onManualSpeak?: () => void;
   onActiveExampleChange?: (target: ActiveExampleTarget | undefined) => void;
 }
@@ -300,6 +304,7 @@ interface StackCardSurfaceProps {
   exampleLayout: ExampleLayoutMode;
   sentenceReadingMode: SentenceReadingMode;
   sameDeckItems?: readonly LexiconItem[];
+  progress?: Record<string, ProgressRecord>;
   dragProgress: MotionValue<number>;
   undoArrival?: UndoArrivalHint | null;
   riffleNonce: number;
@@ -309,6 +314,7 @@ interface StackCardSurfaceProps {
     directionSign: 1 | -1,
     snapshot: { startX: number; startY: number; startRotate: number; velocityX: number; cardWidth: number }
   ) => void;
+  onOpenNetworkCard?: (item: LexiconItem, via: NetworkJumpReason) => void;
   onManualSpeak?: () => void;
   onActiveExampleChange?: (target: ActiveExampleTarget | undefined) => void;
   registerActiveReadout?: (
@@ -326,12 +332,14 @@ const StackCardSurface = memo(function StackCardSurface({
   exampleLayout,
   sentenceReadingMode,
   sameDeckItems,
+  progress,
   dragProgress,
   undoArrival,
   riffleNonce,
   reducedMotion,
   onToggleReveal,
   onDragCommit,
+  onOpenNetworkCard,
   onManualSpeak,
   onActiveExampleChange,
   registerActiveReadout,
@@ -630,6 +638,8 @@ const StackCardSurface = memo(function StackCardSurface({
                 exampleLayout={exampleLayout}
                 sentenceReadingMode={sentenceReadingMode}
                 sameDeckItems={sameDeckItems}
+                progress={progress}
+                onOpenNetworkCard={onOpenNetworkCard}
                 onHeaderCollapse={revealed ? handleHeaderCollapse : undefined}
                 onManualSpeak={onManualSpeak}
                 onActiveExampleChange={onActiveExampleChange}
@@ -690,8 +700,10 @@ export const SwipeCard = forwardRef<SwipeCardHandle, SwipeCardProps>(
       exampleLayout = "carousel",
       sentenceReadingMode = "color-sync",
       sameDeckItems,
+      progress,
       undoArrival,
       riffleNonce = 0,
+      onOpenNetworkCard,
       onManualSpeak,
       onActiveExampleChange,
     },
@@ -855,12 +867,14 @@ export const SwipeCard = forwardRef<SwipeCardHandle, SwipeCardProps>(
               exampleLayout={exampleLayout}
               sentenceReadingMode={sentenceReadingMode}
               sameDeckItems={sameDeckItems}
+              progress={depth === 0 ? progress : undefined}
               dragProgress={depth === 0 ? dragProgress : depthDragProgress}
               undoArrival={undoArrival}
               riffleNonce={riffleNonce}
               reducedMotion={prefersReduced}
               onToggleReveal={onToggleReveal}
               onDragCommit={handleDragCommit}
+              onOpenNetworkCard={depth === 0 ? onOpenNetworkCard : undefined}
               onManualSpeak={onManualSpeak}
               onActiveExampleChange={onActiveExampleChange}
               registerActiveReadout={

@@ -2,7 +2,13 @@
 
 import { memo, useEffect, useMemo, useState } from "react";
 import { AnimatePresence, LayoutGroup, m } from "motion/react";
-import { ChevronDown, ChevronUp } from "lucide-react";
+import {
+  ChevronDown,
+  ChevronRight,
+  ChevronUp,
+  GitBranch,
+  Layers,
+} from "lucide-react";
 import { formatTurkishPrompt } from "@/lib/ingilizce/highlight";
 import {
   EASE_OUT_EXPO,
@@ -15,7 +21,11 @@ import {
   isPhraseTrack,
   parseDialogueTurns,
 } from "@/lib/ingilizce/phrase-drill";
-import { buildSentenceSlides } from "@/lib/ingilizce/sentence-slides";
+import { canAnalyzeSentenceBlocks } from "@/lib/ingilizce/sentence-blocks";
+import {
+  buildSentenceSlides,
+  type SentenceSlide,
+} from "@/lib/ingilizce/sentence-slides";
 import { computeDialogueTurnWordOffsets } from "@/lib/ingilizce/sentence-tracker";
 import type {
   CardDirection,
@@ -23,14 +33,20 @@ import type {
   ExampleLayoutMode,
   LexiconExample,
   LexiconItem,
+  ProgressRecord,
   SentenceReadingMode,
 } from "@/lib/ingilizce/types";
+import {
+  getWordNetworkPreviewCount,
+  type NetworkJumpReason,
+} from "@/lib/ingilizce/word-network";
 import { cn } from "@/lib/utils";
 import { PhraseClozeDrill } from "./phrase-cloze-drill";
 import {
   SentenceCarousel,
   type ActiveExampleTarget,
 } from "./sentence-carousel";
+import { SentenceXrayPanel } from "./sentence-xray-panel";
 import { SpeakButton } from "./speak-button";
 import { useSentenceSpeechProgress } from "./use-speech-progress";
 import {
@@ -38,6 +54,7 @@ import {
   InteractiveSentence,
   useWordLookup,
 } from "./word-lookup-popover";
+import { WordNetworkPanel } from "./word-network-panel";
 
 const EXAMPLE_KIND_META: Record<
   ExampleKind,
@@ -343,6 +360,8 @@ export interface CardFaceProps {
   sentenceReadingMode?: SentenceReadingMode;
   compact?: boolean;
   sameDeckItems?: readonly LexiconItem[];
+  progress?: Record<string, ProgressRecord>;
+  onOpenNetworkCard?: (item: LexiconItem, via: NetworkJumpReason) => void;
   onHeaderCollapse?: () => void;
   onManualSpeak?: () => void;
   onActiveExampleChange?: (target: ActiveExampleTarget | undefined) => void;
@@ -358,12 +377,19 @@ export const CardFace = memo(function CardFace({
   sentenceReadingMode = "color-sync",
   compact = false,
   sameDeckItems,
+  progress,
+  onOpenNetworkCard,
   onHeaderCollapse,
   onManualSpeak,
   onActiveExampleChange,
 }: CardFaceProps) {
   const [tipOpen, setTipOpen] = useState(false);
+  const [networkOpen, setNetworkOpen] = useState(false);
+  const [xrayOpen, setXrayOpen] = useState(false);
   const [activeTab, setActiveTab] = useState<"examples" | "drill">("examples");
+  const [activeCarouselSlide, setActiveCarouselSlide] = useState<
+    SentenceSlide | undefined
+  >(undefined);
   const wordLookup = useWordLookup();
 
   const isPhrase = isPhraseTrack(item.t);
@@ -427,6 +453,76 @@ export const CardFace = memo(function CardFace({
     enabled: !useCarousel && Boolean(item.ex) && sentenceReadingMode !== "off",
   });
 
+  const canShowNetwork = Boolean(onOpenNetworkCard && wordLookup?.bundle);
+
+  const networkPreview = useMemo(() => {
+    if (!revealed || !canShowNetwork || !wordLookup?.bundle) return null;
+    return getWordNetworkPreviewCount(item, wordLookup.bundle);
+  }, [canShowNetwork, item, revealed, wordLookup?.bundle]);
+
+  const sameDeckById = useMemo(() => {
+    if (!sameDeckItems) return null;
+    const map = new Map<string, LexiconItem>();
+    for (const it of sameDeckItems) {
+      map.set(it.id, it);
+    }
+    return map;
+  }, [sameDeckItems]);
+
+  const activeSlideForXray = activeCarouselSlide ?? slides[0];
+  const canShowCarouselXray = useMemo(() => {
+    if (!activeSlideForXray) return false;
+    if (activeSlideForXray.kind === "dial" && activeSlideForXray.dialogueTurns) {
+      return activeSlideForXray.dialogueTurns.some((t) =>
+        canAnalyzeSentenceBlocks(t.en, t.tr)
+      );
+    }
+    return canAnalyzeSentenceBlocks(
+      activeSlideForXray.en,
+      activeSlideForXray.tr
+    );
+  }, [activeSlideForXray]);
+
+  const canShowInlineXray = useMemo(
+    () => canAnalyzeSentenceBlocks(item.ex, item.ext),
+    [item.ex, item.ext]
+  );
+
+  useEffect(() => {
+    setTipOpen(false);
+    setNetworkOpen(false);
+    setXrayOpen(false);
+    setActiveCarouselSlide(slides[0]);
+  }, [item.id, slides]);
+
+  // Kart ön yüze kapatıldığında açık katmanları temizle (tekrar açılınca temiz başlasın).
+  useEffect(() => {
+    if (!revealed) {
+      setTipOpen(false);
+      setNetworkOpen(false);
+      setXrayOpen(false);
+    }
+  }, [revealed]);
+
+  // Yatay slayt modunda açık katman (Blok röntgeni / Kelime ağı / İpucu) ESC ile kapanır.
+  const hasOpenCarouselOverlay =
+    useCarousel && revealed && (tipOpen || networkOpen || xrayOpen);
+  useEffect(() => {
+    if (!hasOpenCarouselOverlay) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== "Escape") return;
+      // Üstte cümle içi sözlük penceresi açıksa önce o kapansın.
+      if (wordLookup?.isLookupOpen()) return;
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      setTipOpen(false);
+      setNetworkOpen(false);
+      setXrayOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown, true);
+    return () => window.removeEventListener("keydown", onKeyDown, true);
+  }, [hasOpenCarouselOverlay, wordLookup]);
+
   // Dikey liste modunda veya slayt yokken E kısayolunu ana örnekle senkron tut.
   useEffect(() => {
     if (!useCarousel || activeTab !== "examples") {
@@ -446,6 +542,9 @@ export const CardFace = memo(function CardFace({
 
   const handleTabSwitch = (nextTab: "examples" | "drill") => {
     wordLookup?.closeLookup();
+    setTipOpen(false);
+    setNetworkOpen(false);
+    setXrayOpen(false);
     setActiveTab(nextTab);
   };
 
@@ -674,37 +773,131 @@ export const CardFace = memo(function CardFace({
                   </div>
                 ) : null}
 
-                {/* Yatay slayt düzeninde kompakt açılır İpucu / Aile tetikleyicisi */}
-                {useCarousel && activeTab === "examples" && hasTipOrSiblings ? (
-                  <div className="mt-2 flex justify-center">
-                    <button
-                      type="button"
-                      data-testid="card-tip-disclosure"
-                      onClick={(event) => {
-                        event.stopPropagation();
-                        wordLookup?.closeLookup();
-                        setTipOpen((prev) => !prev);
-                      }}
-                      onPointerDown={(event) => event.stopPropagation()}
-                      aria-expanded={tipOpen}
-                      className={cn(
-                        "inline-flex min-h-[38px] items-center gap-1.5 rounded-full px-3.5 text-xs font-medium transition-all touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
-                        tipOpen
-                          ? "bg-amber-500/16 text-amber-800 ring-1 ring-amber-500/35 dark:text-amber-300"
-                          : "glass-control text-muted-foreground hover:text-foreground"
-                      )}
-                    >
-                      <span>{tipDisclosureLabel}</span>
-                      <ChevronDown
+                {/* Yatay slayt düzeninde kompakt açılır İpucu, Kelime ağı ve Blok röntgeni tetikleyicileri */}
+                {useCarousel &&
+                activeTab === "examples" &&
+                (hasTipOrSiblings || canShowNetwork || canShowCarouselXray) ? (() => {
+                  const allThreeTriggers =
+                    hasTipOrSiblings && canShowCarouselXray && canShowNetwork;
+                  const triggerSizing = allThreeTriggers
+                    ? "px-2.5 sm:px-3 text-[11.5px] sm:text-xs gap-1 sm:gap-1.5"
+                    : "px-3 text-xs gap-1.5";
+                  return (
+                  <div
+                    data-testid="card-disclosure-strip"
+                    className={cn(
+                      "mt-2 flex flex-wrap items-center justify-center",
+                      allThreeTriggers ? "gap-1 sm:gap-1.5" : "gap-1.5"
+                    )}
+                  >
+                    {hasTipOrSiblings ? (
+                      <button
+                        type="button"
+                        data-testid="card-tip-disclosure"
+                        onClick={(event) => {
+                          event.stopPropagation();
+                          wordLookup?.closeLookup();
+                          setNetworkOpen(false);
+                          setXrayOpen(false);
+                          setTipOpen((prev) => !prev);
+                        }}
+                        onPointerDown={(event) => event.stopPropagation()}
+                        aria-expanded={tipOpen}
                         className={cn(
-                          "h-3.5 w-3.5 transition-transform duration-200",
-                          tipOpen && "rotate-180"
+                          "inline-flex min-h-[36px] items-center rounded-full font-medium whitespace-nowrap transition-all touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                          triggerSizing,
+                          tipOpen
+                            ? "bg-amber-500/16 text-amber-800 ring-1 ring-amber-500/35 dark:text-amber-300"
+                            : "glass-control text-muted-foreground hover:text-foreground"
                         )}
-                        aria-hidden="true"
-                      />
-                    </button>
+                      >
+                        {allThreeTriggers && tipDisclosureLabel.length > 8 ? (
+                          <>
+                            <span className="sm:hidden">
+                              {hasTip ? "İpucu" : "Aile"}
+                            </span>
+                            <span className="hidden sm:inline">
+                              {tipDisclosureLabel}
+                            </span>
+                          </>
+                        ) : (
+                          <span>{tipDisclosureLabel}</span>
+                        )}
+                        <ChevronDown
+                          className={cn(
+                            "h-3.5 w-3.5 transition-transform duration-200",
+                            tipOpen && "rotate-180"
+                          )}
+                          aria-hidden="true"
+                        />
+                      </button>
+                    ) : null}
+
+                    {canShowCarouselXray ? (
+                      <button
+                        type="button"
+                        data-testid="card-xray-disclosure"
+                        onClick={(event) => {
+                          event.stopPropagation();
+                          wordLookup?.closeLookup();
+                          setTipOpen(false);
+                          setNetworkOpen(false);
+                          setXrayOpen((prev) => !prev);
+                        }}
+                        onPointerDown={(event) => event.stopPropagation()}
+                        aria-expanded={xrayOpen}
+                        className={cn(
+                          "inline-flex min-h-[36px] items-center rounded-full font-medium whitespace-nowrap transition-all touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                          triggerSizing,
+                          xrayOpen
+                            ? "bg-sky-500/16 text-sky-800 ring-1 ring-sky-500/35 dark:text-sky-300"
+                            : "glass-control text-muted-foreground hover:text-foreground"
+                        )}
+                      >
+                        <Layers
+                          className="h-3.5 w-3.5 shrink-0"
+                          aria-hidden="true"
+                        />
+                        <span>Blok röntgeni</span>
+                      </button>
+                    ) : null}
+
+                    {canShowNetwork ? (
+                      <button
+                        type="button"
+                        data-testid="card-network-disclosure"
+                        onClick={(event) => {
+                          event.stopPropagation();
+                          wordLookup?.closeLookup();
+                          setTipOpen(false);
+                          setXrayOpen(false);
+                          setNetworkOpen((prev) => !prev);
+                        }}
+                        onPointerDown={(event) => event.stopPropagation()}
+                        aria-expanded={networkOpen}
+                        className={cn(
+                          "inline-flex min-h-[36px] items-center rounded-full font-medium whitespace-nowrap transition-all touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                          triggerSizing,
+                          networkOpen
+                            ? "bg-amber-500/16 text-amber-800 ring-1 ring-amber-500/35 dark:text-amber-300"
+                            : "glass-control text-muted-foreground hover:text-foreground"
+                        )}
+                      >
+                        <GitBranch
+                          className="h-3.5 w-3.5 shrink-0"
+                          aria-hidden="true"
+                        />
+                        <span>Kelime ağı</span>
+                        {networkPreview && networkPreview.quickCount > 0 ? (
+                          <span className="font-mono text-[11px] tabular-nums opacity-75">
+                            · {networkPreview.quickCount}
+                          </span>
+                        ) : null}
+                      </button>
+                    ) : null}
                   </div>
-                ) : null}
+                  );
+                })() : null}
               </div>
 
               <div
@@ -742,16 +935,28 @@ export const CardFace = memo(function CardFace({
                       transition={{ duration: 0.16, ease: [0.16, 1, 0.3, 1] }}
                       className="relative flex min-h-0 flex-1 flex-col"
                     >
-                      <SentenceCarousel
-                        key={item.id}
-                        item={item}
-                        slides={slides}
-                        accent={accent}
-                        rate={rate}
-                        readingMode={sentenceReadingMode}
-                        onManualSpeak={onManualSpeak}
-                        onActiveSpeakTextChange={onActiveExampleChange}
-                      />
+                      <div
+                        aria-hidden={
+                          tipOpen || networkOpen || xrayOpen || undefined
+                        }
+                        className={cn(
+                          "flex min-h-0 flex-1 flex-col transition-opacity duration-150",
+                          (tipOpen || networkOpen || xrayOpen) &&
+                            "pointer-events-none opacity-0"
+                        )}
+                      >
+                        <SentenceCarousel
+                          key={item.id}
+                          item={item}
+                          slides={slides}
+                          accent={accent}
+                          rate={rate}
+                          readingMode={sentenceReadingMode}
+                          onManualSpeak={onManualSpeak}
+                          onActiveSpeakTextChange={onActiveExampleChange}
+                          onActiveSlideChange={setActiveCarouselSlide}
+                        />
+                      </div>
 
                       {/* İpucu ve aile açılır katmanı: cümle sahnesini sıkıştırmadan ferah bir okuma alanı sunar */}
                       <AnimatePresence>
@@ -769,7 +974,7 @@ export const CardFace = memo(function CardFace({
                             onClick={(event) => event.stopPropagation()}
                             onPointerDown={(event) => event.stopPropagation()}
                             style={{ willChange: "transform, opacity" }}
-                            className="glass-sheet app-scroll absolute inset-0 z-20 flex flex-col overflow-y-auto overscroll-y-contain rounded-[22px] px-4 py-3.5 text-left"
+                            className="app-scroll absolute inset-0 z-20 flex flex-col overflow-y-auto overscroll-y-contain rounded-[22px] border border-border/80 bg-card px-4 py-3.5 text-left shadow-sm dark:bg-[#191916]"
                           >
                             {item.tip ? (
                               <div data-testid="study-card-tip">
@@ -796,22 +1001,120 @@ export const CardFace = memo(function CardFace({
                                     : "Aynı gruptan"}
                                 </p>
                                 <ul className="mt-2 space-y-1.5 text-[13px]">
-                                  {phraseDna.siblings.map((sib) => (
-                                    <li
-                                      key={sib.id}
-                                      className="flex items-baseline justify-between gap-3 text-muted-foreground"
-                                    >
-                                      <span className="font-medium text-foreground/92">
-                                        {sib.w}
-                                      </span>
-                                      <span className="truncate text-right">
-                                        {sib.shortTr}
-                                      </span>
-                                    </li>
-                                  ))}
+                                  {phraseDna.siblings.map((sib) => {
+                                    const targetItem = sameDeckById?.get(sib.id);
+                                    if (targetItem && onOpenNetworkCard) {
+                                      return (
+                                        <li key={sib.id}>
+                                          <button
+                                            type="button"
+                                            onClick={() => {
+                                              wordLookup?.closeLookup();
+                                              setTipOpen(false);
+                                              onOpenNetworkCard(
+                                                targetItem,
+                                                "sibling"
+                                              );
+                                            }}
+                                            className="group flex min-h-[36px] w-full items-center justify-between gap-2 rounded-xl px-2 -mx-2 text-left text-muted-foreground transition-colors hover:bg-foreground/[0.05] hover:text-foreground"
+                                          >
+                                            <span className="font-medium text-foreground/92">
+                                              {sib.w}
+                                            </span>
+                                            <span className="flex min-w-0 items-center gap-1">
+                                              <span className="truncate text-right">
+                                                {sib.shortTr}
+                                              </span>
+                                              <ChevronRight
+                                                className="h-3.5 w-3.5 shrink-0 opacity-60 transition-transform group-hover:translate-x-0.5"
+                                                aria-hidden="true"
+                                              />
+                                            </span>
+                                          </button>
+                                        </li>
+                                      );
+                                    }
+                                    return (
+                                      <li
+                                        key={sib.id}
+                                        className="flex items-baseline justify-between gap-3 text-muted-foreground"
+                                      >
+                                        <span className="font-medium text-foreground/92">
+                                          {sib.w}
+                                        </span>
+                                        <span className="truncate text-right">
+                                          {sib.shortTr}
+                                        </span>
+                                      </li>
+                                    );
+                                  })}
                                 </ul>
                               </div>
                             ) : null}
+                          </m.div>
+                        ) : null}
+
+                        {networkOpen &&
+                        canShowNetwork &&
+                        wordLookup?.bundle &&
+                        onOpenNetworkCard ? (
+                          <m.div
+                            key="carousel-network-overlay"
+                            initial={{ opacity: 0, y: 8, scale: 0.985 }}
+                            animate={{ opacity: 1, y: 0, scale: 1 }}
+                            exit={{ opacity: 0, y: 6, scale: 0.985 }}
+                            transition={{
+                              duration: 0.18,
+                              ease: [0.16, 1, 0.3, 1],
+                            }}
+                            style={{ willChange: "transform, opacity" }}
+                            className="absolute inset-0 z-20 flex flex-col overflow-hidden rounded-[22px] border border-border/80 bg-card px-4 py-3 text-left shadow-sm dark:bg-[#191916]"
+                          >
+                            <WordNetworkPanel
+                              item={item}
+                              bundle={wordLookup.bundle}
+                              progress={progress}
+                              accent={accent}
+                              rate={rate}
+                              readingMode={sentenceReadingMode}
+                              onSelectCard={(target, via) => {
+                                setNetworkOpen(false);
+                                onOpenNetworkCard(target, via);
+                              }}
+                              onManualSpeak={onManualSpeak}
+                              onClose={() => setNetworkOpen(false)}
+                              variant="overlay"
+                            />
+                          </m.div>
+                        ) : null}
+                        {xrayOpen &&
+                        canShowCarouselXray &&
+                        activeSlideForXray ? (
+                          <m.div
+                            key="carousel-xray-overlay"
+                            initial={{ opacity: 0, y: 8, scale: 0.985 }}
+                            animate={{ opacity: 1, y: 0, scale: 1 }}
+                            exit={{ opacity: 0, y: 6, scale: 0.985 }}
+                            transition={{
+                              duration: 0.18,
+                              ease: [0.16, 1, 0.3, 1],
+                            }}
+                            style={{ willChange: "transform, opacity" }}
+                            className="absolute inset-0 z-20 flex flex-col overflow-hidden rounded-[22px] border border-border/80 bg-card px-4 py-3 text-left shadow-sm dark:bg-[#191916]"
+                          >
+                            <SentenceXrayPanel
+                              englishSentence={activeSlideForXray.en}
+                              turkishSentence={activeSlideForXray.tr ?? ""}
+                              dialogueTurns={activeSlideForXray.dialogueTurns}
+                              targetWord={item.w}
+                              contextItem={item}
+                              bundle={wordLookup?.bundle ?? null}
+                              accent={accent}
+                              rate={rate}
+                              onManualSpeak={onManualSpeak}
+                              onClose={() => setXrayOpen(false)}
+                              variant="overlay"
+                            />
                           </m.div>
                         ) : null}
                       </AnimatePresence>
@@ -905,6 +1208,76 @@ export const CardFace = memo(function CardFace({
                               İngilizce veya Türkçe kelimelere dokun
                             </p>
                           ) : null}
+
+                          {canShowInlineXray && item.ex && item.ext ? (
+                            <div className="pt-2 text-left">
+                              <button
+                                type="button"
+                                data-testid="card-xray-disclosure"
+                                onClick={(event) => {
+                                  event.stopPropagation();
+                                  wordLookup?.closeLookup();
+                                  setXrayOpen((prev) => !prev);
+                                }}
+                                onPointerDown={(event) =>
+                                  event.stopPropagation()
+                                }
+                                aria-expanded={xrayOpen}
+                                className={cn(
+                                  "inline-flex min-h-[38px] w-full items-center justify-between gap-2 rounded-2xl px-3.5 text-xs font-medium transition-colors touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                                  xrayOpen
+                                    ? "bg-sky-500/14 text-sky-800 ring-1 ring-sky-500/35 dark:text-sky-300"
+                                    : "glass-control text-muted-foreground hover:text-foreground"
+                                )}
+                              >
+                                <span className="inline-flex items-center gap-2">
+                                  <Layers
+                                    className="h-3.5 w-3.5 shrink-0"
+                                    aria-hidden="true"
+                                  />
+                                  <span>
+                                    Blok röntgeni · Cümleyi öbeklere ayır
+                                  </span>
+                                </span>
+                                {xrayOpen ? (
+                                  <ChevronUp
+                                    className="h-4 w-4 shrink-0"
+                                    aria-hidden="true"
+                                  />
+                                ) : (
+                                  <ChevronDown
+                                    className="h-4 w-4 shrink-0"
+                                    aria-hidden="true"
+                                  />
+                                )}
+                              </button>
+
+                              <AnimatePresence initial={false}>
+                                {xrayOpen ? (
+                                  <m.div
+                                    key="inline-xray-body"
+                                    initial={{ opacity: 0, y: -4 }}
+                                    animate={{ opacity: 1, y: 0 }}
+                                    exit={{ opacity: 0, y: -4 }}
+                                    transition={{ duration: 0.16 }}
+                                    className="mt-2 rounded-2xl border border-border/70 bg-card/90 px-3.5 py-3 dark:bg-[#191916]"
+                                  >
+                                    <SentenceXrayPanel
+                                      englishSentence={item.ex}
+                                      turkishSentence={item.ext}
+                                      targetWord={item.w}
+                                      contextItem={item}
+                                      bundle={wordLookup?.bundle ?? null}
+                                      accent={accent}
+                                      rate={rate}
+                                      onManualSpeak={onManualSpeak}
+                                      variant="inline"
+                                    />
+                                  </m.div>
+                                ) : null}
+                              </AnimatePresence>
+                            </div>
+                          ) : null}
                         </div>
                       ) : null}
 
@@ -955,19 +1328,49 @@ export const CardFace = memo(function CardFace({
                               : "Aynı gruptan"}
                           </p>
                           <ul className="mt-1.5 space-y-1 text-xs">
-                            {phraseDna.siblings.map((sib) => (
-                              <li
-                                key={sib.id}
-                                className="flex items-baseline justify-between gap-3 text-muted-foreground"
-                              >
-                                <span className="font-medium text-foreground/90">
-                                  {sib.w}
-                                </span>
-                                <span className="truncate text-right">
-                                  {sib.shortTr}
-                                </span>
-                              </li>
-                            ))}
+                            {phraseDna.siblings.map((sib) => {
+                              const targetItem = sameDeckById?.get(sib.id);
+                              if (targetItem && onOpenNetworkCard) {
+                                return (
+                                  <li key={sib.id}>
+                                    <button
+                                      type="button"
+                                      onClick={() => {
+                                        wordLookup?.closeLookup();
+                                        onOpenNetworkCard(targetItem, "sibling");
+                                      }}
+                                      className="group flex min-h-[36px] w-full items-center justify-between gap-2 rounded-xl px-2 -mx-2 text-left text-muted-foreground transition-colors hover:bg-foreground/[0.05] hover:text-foreground"
+                                    >
+                                      <span className="font-medium text-foreground/90">
+                                        {sib.w}
+                                      </span>
+                                      <span className="flex min-w-0 items-center gap-1">
+                                        <span className="truncate text-right">
+                                          {sib.shortTr}
+                                        </span>
+                                        <ChevronRight
+                                          className="h-3.5 w-3.5 shrink-0 opacity-60 transition-transform group-hover:translate-x-0.5"
+                                          aria-hidden="true"
+                                        />
+                                      </span>
+                                    </button>
+                                  </li>
+                                );
+                              }
+                              return (
+                                <li
+                                  key={sib.id}
+                                  className="flex items-baseline justify-between gap-3 text-muted-foreground"
+                                >
+                                  <span className="font-medium text-foreground/90">
+                                    {sib.w}
+                                  </span>
+                                  <span className="truncate text-right">
+                                    {sib.shortTr}
+                                  </span>
+                                </li>
+                              );
+                            })}
                           </ul>
                         </div>
                       ) : null}
@@ -1012,6 +1415,80 @@ export const CardFace = memo(function CardFace({
                               >
                                 {item.tip}
                               </m.p>
+                            ) : null}
+                          </AnimatePresence>
+                        </div>
+                      ) : null}
+
+                      {/* Dikey liste / Kelime listesi detayında açılır Kelime ağı bölümü */}
+                      {canShowNetwork &&
+                      wordLookup?.bundle &&
+                      onOpenNetworkCard ? (
+                        <div className="mt-4 border-t border-border/50 pt-3">
+                          <button
+                            type="button"
+                            data-testid="card-network-disclosure"
+                            onClick={(event) => {
+                              event.stopPropagation();
+                              wordLookup.closeLookup();
+                              setNetworkOpen((prev) => !prev);
+                            }}
+                            onPointerDown={(event) => event.stopPropagation()}
+                            aria-expanded={networkOpen}
+                            className={cn(
+                              "inline-flex min-h-[40px] w-full items-center justify-between gap-2 rounded-2xl px-3.5 text-xs font-medium transition-colors touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                              networkOpen
+                                ? "bg-amber-500/14 text-amber-800 ring-1 ring-amber-500/35 dark:text-amber-300"
+                                : "glass-control text-muted-foreground hover:text-foreground"
+                            )}
+                          >
+                            <span className="inline-flex items-center gap-2">
+                              <GitBranch
+                                className="h-3.5 w-3.5 shrink-0"
+                                aria-hidden="true"
+                              />
+                              <span>Kelime ağı · Aile ve bağlam</span>
+                              {networkPreview &&
+                              networkPreview.quickCount > 0 ? (
+                                <span className="font-mono text-[11px] tabular-nums opacity-75">
+                                  ({networkPreview.quickCount})
+                                </span>
+                              ) : null}
+                            </span>
+                            {networkOpen ? (
+                              <ChevronUp
+                                className="h-4 w-4 shrink-0"
+                                aria-hidden="true"
+                              />
+                            ) : (
+                              <ChevronDown
+                                className="h-4 w-4 shrink-0"
+                                aria-hidden="true"
+                              />
+                            )}
+                          </button>
+
+                          <AnimatePresence initial={false}>
+                            {networkOpen ? (
+                              <m.div
+                                key="inline-network-body"
+                                initial={{ opacity: 0, y: -4 }}
+                                animate={{ opacity: 1, y: 0 }}
+                                exit={{ opacity: 0, y: -4 }}
+                                transition={{ duration: 0.16 }}
+                              >
+                                <WordNetworkPanel
+                                  item={item}
+                                  bundle={wordLookup.bundle}
+                                  progress={progress}
+                                  accent={accent}
+                                  rate={rate}
+                                  readingMode={sentenceReadingMode}
+                                  onSelectCard={onOpenNetworkCard}
+                                  onManualSpeak={onManualSpeak}
+                                  variant="inline"
+                                />
+                              </m.div>
                             ) : null}
                           </AnimatePresence>
                         </div>

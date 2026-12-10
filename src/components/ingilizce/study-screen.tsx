@@ -5,6 +5,7 @@ import { AnimatePresence, m } from "motion/react";
 import {
   ArrowLeft,
   Check,
+  CornerUpLeft,
   ListOrdered,
   MoreHorizontal,
   Pause,
@@ -47,11 +48,23 @@ import type {
   DeckId,
   EnglishSettings,
   LexiconBundle,
+  LexiconItem,
   MasteryStatus,
   ProgressRecord,
   UndoEntry,
 } from "@/lib/ingilizce/types";
+import {
+  createNetworkTrail,
+  getActiveTrailItem,
+  jumpToNetworkTrailIndex,
+  popNetworkTrail,
+  pushNetworkTrail,
+  type NetworkJumpReason,
+  type NetworkTrailState,
+} from "@/lib/ingilizce/word-network";
 import { cn } from "@/lib/utils";
+import { CardFace } from "./card-face";
+import { NetworkBreadcrumbBar } from "./network-breadcrumb-bar";
 import type { ActiveExampleTarget } from "./sentence-carousel";
 import {
   SwipeCard,
@@ -59,7 +72,10 @@ import {
   type SwipeCardHandle,
   type UndoArrivalHint,
 } from "./swipe-card";
-import { useWordLookup } from "./word-lookup-popover";
+import {
+  useRegisterWordLookupCardNavigator,
+  useWordLookup,
+} from "./word-lookup-popover";
 
 const numberFmt = new Intl.NumberFormat("tr-TR");
 
@@ -102,6 +118,10 @@ export interface StudyScreenProps {
     status: Extract<MasteryStatus, "biliyorum" | "bilmiyorum">,
     cursorAdvance: CursorAdvanceOptions
   ) => void;
+  onMarkNetworkStatus: (
+    id: string,
+    status: Extract<MasteryStatus, "biliyorum" | "bilmiyorum">
+  ) => void;
   onUndo: () => UndoEntry | undefined;
 }
 
@@ -122,6 +142,7 @@ export function StudyScreen({
   onToggleOrder,
   onReshuffle,
   onCommitStatus,
+  onMarkNetworkStatus,
   onUndo,
 }: StudyScreenProps) {
   const wordLookup = useWordLookup();
@@ -163,15 +184,29 @@ export function StudyScreen({
     seq: number;
   } | null>(null);
   const [reshuffleSpin, setReshuffleSpin] = useState(0);
+  const [networkTrail, setNetworkTrail] = useState<NetworkTrailState | null>(
+    null
+  );
+  const [trailDirection, setTrailDirection] = useState<1 | -1>(1);
 
   // Ayarlar'dan "Anlamı doğrudan göster" değiştirilirse aktif görünümü eşitle.
   useEffect(() => {
     setViewRevealed(settings.revealImmediate);
   }, [settings.revealImmediate]);
 
+  // Deste, bölüm veya sıra değiştiğinde keşif geçmişini temizle.
+  useEffect(() => {
+    setNetworkTrail(null);
+  }, [deckId, queueIndex, selectedSection]);
+
   const swipeCardRef = useRef<SwipeCardHandle | null>(null);
   const lastSpokenKeyRef = useRef<string | null>(null);
-  const activeExampleRef = useRef<ActiveExampleTarget | undefined>(undefined);
+  const deckActiveExampleRef = useRef<ActiveExampleTarget | undefined>(
+    undefined
+  );
+  const exploredActiveExampleRef = useRef<ActiveExampleTarget | undefined>(
+    undefined
+  );
   const dismissDirectionsRef = useRef<Array<1 | -1>>([]);
   const pulseSeqRef = useRef(0);
   const keyboardSpeakModeRef = useRef<{
@@ -184,9 +219,16 @@ export function StudyScreen({
     setActionPulse({ kind, seq: pulseSeqRef.current });
   }, []);
 
-  const handleActiveExampleChange = useCallback(
+  const handleDeckActiveExampleChange = useCallback(
     (target: ActiveExampleTarget | undefined) => {
-      activeExampleRef.current = target;
+      deckActiveExampleRef.current = target;
+    },
+    []
+  );
+
+  const handleExploredActiveExampleChange = useCallback(
+    (target: ActiveExampleTarget | undefined) => {
+      exploredActiveExampleRef.current = target;
     },
     []
   );
@@ -236,9 +278,26 @@ export function StudyScreen({
     if (!currentTrack || !isPhraseTrack(currentTrack)) return undefined;
     return bundle.items.filter((it) => it.t === currentTrack);
   }, [bundle.items, currentTrack]);
+
+  const isExploring = Boolean(networkTrail && networkTrail.stack.length > 0);
+  const exploredItem =
+    isExploring && networkTrail ? getActiveTrailItem(networkTrail) : null;
+  const exploredTrack = exploredItem?.t;
+  const exploredSameDeckItems = useMemo(() => {
+    if (!exploredTrack || !isPhraseTrack(exploredTrack)) return undefined;
+    return bundle.items.filter((it) => it.t === exploredTrack);
+  }, [bundle.items, exploredTrack]);
+  const exploredStatus: MasteryStatus = exploredItem
+    ? (progress[exploredItem.id]?.status ?? "none")
+    : "none";
+
   const isReverse = settings.direction === "tr-en";
   const listeningActive =
-    isListening && settings.listeningMode && !settingsOpen && !isFinished;
+    isListening &&
+    settings.listeningMode &&
+    !settingsOpen &&
+    !isFinished &&
+    !isExploring;
 
   const currentCardKey = currentEntry
     ? `${currentEntry.item.id}:${queueIndex}:${settings.direction}:${settings.revealImmediate ? "1" : "0"}`
@@ -256,8 +315,65 @@ export function StudyScreen({
     stopSpeech();
   }, []);
 
+  const handleOpenNetworkCard = useCallback(
+    (targetItem: LexiconItem, via: NetworkJumpReason) => {
+      if (!currentEntry || isFinished) return;
+      closeWordLookup?.();
+      stopListening();
+      setTrailDirection(1);
+      setNetworkTrail((prev) => {
+        const base = prev ?? createNetworkTrail(currentEntry.item);
+        const next = pushNetworkTrail(base, targetItem, via);
+        return next.stack.length === 0 ? null : next;
+      });
+    },
+    [closeWordLookup, currentEntry, isFinished, stopListening]
+  );
+
+  const handleNetworkStepBack = useCallback(() => {
+    closeWordLookup?.();
+    stopSpeech();
+    setTrailDirection(-1);
+    setNetworkTrail((prev) => {
+      if (!prev) return null;
+      const next = popNetworkTrail(prev);
+      return next.stack.length === 0 ? null : next;
+    });
+  }, [closeWordLookup]);
+
+  const handleNetworkReturnToAnchor = useCallback(() => {
+    closeWordLookup?.();
+    stopSpeech();
+    exploredActiveExampleRef.current = undefined;
+    setTrailDirection(-1);
+    setNetworkTrail(null);
+  }, [closeWordLookup]);
+
+  const handleNetworkJumpToIndex = useCallback(
+    (stackIndex: number) => {
+      closeWordLookup?.();
+      stopSpeech();
+      setTrailDirection(-1);
+      setNetworkTrail((prev) => {
+        if (!prev) return null;
+        const next = jumpToNetworkTrailIndex(prev, stackIndex);
+        if (next.stack.length === 0) {
+          exploredActiveExampleRef.current = undefined;
+          return null;
+        }
+        return next;
+      });
+    },
+    [closeWordLookup]
+  );
+
+  useRegisterWordLookupCardNavigator(
+    !isFinished && currentEntry && !settingsOpen ? handleOpenNetworkCard : null
+  );
+
   const toggleReveal = useCallback(() => {
     if (!currentCardKey) return;
+    closeWordLookup?.();
     if (isListening) {
       setIsListening(false);
       setListeningPhase("idle");
@@ -271,7 +387,7 @@ export function StudyScreen({
       }
       return nextValue;
     });
-  }, [currentCardKey, isListening, settings.direction]);
+  }, [closeWordLookup, currentCardKey, isListening, settings.direction]);
 
   const handleManualSpeak = useCallback(() => {
     if (isListening) {
@@ -459,11 +575,11 @@ export function StudyScreen({
     settings.ttsVoice,
   ]);
 
-  // Otomatik seslendir (dinleme modu aktifken çakışmaması için devredışı):
+  // Otomatik seslendir (dinleme modu veya keşif modu aktifken çakışmaması için devredışı):
   // - EN → TR: yeni kart gelince kelimeyi okur.
   // - TR → EN: cevabı açık etmemek için yalnızca kart açıldığında (revealed) okur.
   useEffect(() => {
-    if (listeningActive || !currentEntry) return;
+    if (listeningActive || isExploring || !currentEntry) return;
     if (settings.direction === "tr-en" && !revealed) {
       stopSpeech();
       return;
@@ -481,6 +597,7 @@ export function StudyScreen({
     });
   }, [
     currentEntry,
+    isExploring,
     listeningActive,
     queueIndex,
     revealed,
@@ -489,6 +606,16 @@ export function StudyScreen({
     settings.direction,
     settings.rate,
   ]);
+
+  // Keşif modunda yeni bir akraba/bağlam kartına zıplandığında otomatik seslendir.
+  useEffect(() => {
+    if (!exploredItem || !settings.autoSpeak || settingsOpen) return;
+    speakText(exploredItem.w, {
+      accent: settings.accent,
+      rate: settings.rate,
+      partOfSpeech: exploredItem.p,
+    });
+  }, [exploredItem, settings.accent, settings.autoSpeak, settings.rate, settingsOpen]);
 
   // Sıradaki kartın telaffuzunu arka planda önbelleğe al (0 ms geçiş gecikmesi).
   useEffect(() => {
@@ -536,6 +663,7 @@ export function StudyScreen({
   const handleCommit = useCallback(
     (status: Extract<MasteryStatus, "biliyorum" | "bilmiyorum">) => {
       if (!currentEntry) return;
+      closeWordLookup?.();
       stopSpeech();
       lastSpokenKeyRef.current = null;
       const dir: 1 | -1 = status === "biliyorum" ? 1 : -1;
@@ -572,6 +700,7 @@ export function StudyScreen({
       setQueueIndex((prev) => prev + 1);
     },
     [
+      closeWordLookup,
       currentEntry,
       deckId,
       fireActionPulse,
@@ -594,6 +723,7 @@ export function StudyScreen({
     if (!canUndo) return;
     const undone = onUndo();
     if (!undone) return;
+    closeWordLookup?.();
     stopListening();
     lastSpokenKeyRef.current = null;
     const prevIdx = Math.max(0, queueIndex - 1);
@@ -614,6 +744,7 @@ export function StudyScreen({
   }, [
     activeQueue,
     canUndo,
+    closeWordLookup,
     deckId,
     fireActionPulse,
     onUndo,
@@ -623,25 +754,28 @@ export function StudyScreen({
   ]);
 
   const handleDirectionSwitch = useCallback(() => {
+    closeWordLookup?.();
     stopListening();
     lastSpokenKeyRef.current = null;
     onToggleDirection();
-  }, [onToggleDirection, stopListening]);
+  }, [closeWordLookup, onToggleDirection, stopListening]);
 
   const handleOrderSwitch = useCallback(() => {
+    closeWordLookup?.();
     stopListening();
     lastSpokenKeyRef.current = null;
     setRiffleNonce((n) => n + 1);
     onToggleOrder();
-  }, [onToggleOrder, stopListening]);
+  }, [closeWordLookup, onToggleOrder, stopListening]);
 
   const handleReshuffleClick = useCallback(() => {
+    closeWordLookup?.();
     stopListening();
     lastSpokenKeyRef.current = null;
     setReshuffleSpin((s) => s + 1);
     setRiffleNonce((n) => n + 1);
     onReshuffle();
-  }, [onReshuffle, stopListening]);
+  }, [closeWordLookup, onReshuffle, stopListening]);
 
   const triggerMark = useCallback(
     (status: Extract<MasteryStatus, "biliyorum" | "bilmiyorum">) => {
@@ -669,6 +803,51 @@ export function StudyScreen({
           target.tagName === "SELECT" ||
           target.isContentEditable)
       ) {
+        return;
+      }
+
+      if (isExploring && exploredItem) {
+        if (event.key === "Escape" || event.code === "Backspace") {
+          event.preventDefault();
+          handleNetworkStepBack();
+        } else if (event.code === "KeyA") {
+          event.preventDefault();
+          const prevMode =
+            keyboardSpeakModeRef.current?.text === exploredItem.w
+              ? keyboardSpeakModeRef.current.mode
+              : null;
+          const nextMode = getNextAlternatingSpeakMode(prevMode);
+          keyboardSpeakModeRef.current = {
+            text: exploredItem.w,
+            mode: nextMode,
+          };
+          speakText(exploredItem.w, {
+            accent: settings.accent,
+            rate: getRateForSpeakMode(nextMode),
+            partOfSpeech: exploredItem.p,
+          });
+        } else if (event.code === "KeyE") {
+          const activeTarget = exploredActiveExampleRef.current;
+          const speakCandidate = activeTarget?.text ?? exploredItem.ex;
+          if (speakCandidate) {
+            event.preventDefault();
+            const prevMode =
+              keyboardSpeakModeRef.current?.text === speakCandidate
+                ? keyboardSpeakModeRef.current.mode
+                : null;
+            const nextMode = getNextAlternatingSpeakMode(prevMode);
+            keyboardSpeakModeRef.current = {
+              text: speakCandidate,
+              mode: nextMode,
+            };
+            speakText(speakCandidate, {
+              accent: settings.accent,
+              rate: getRateForSpeakMode(nextMode),
+              trackingId: activeTarget?.trackingId,
+              dialogue: activeTarget?.dialogue,
+            });
+          }
+        }
         return;
       }
 
@@ -706,7 +885,7 @@ export function StudyScreen({
           });
         }
       } else if (event.code === "KeyE") {
-        const activeTarget = activeExampleRef.current;
+        const activeTarget = deckActiveExampleRef.current;
         const speakCandidate = activeTarget?.text ?? currentEntry?.item.ex;
         if (speakCandidate && revealed) {
           event.preventDefault();
@@ -745,11 +924,14 @@ export function StudyScreen({
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [
     currentEntry,
+    exploredItem,
     handleDirectionSwitch,
     handleManualSpeak,
+    handleNetworkStepBack,
     handleOrderSwitch,
     handleToggleListening,
     handleUndo,
+    isExploring,
     isFinished,
     isReverse,
     revealed,
@@ -795,121 +977,170 @@ export function StudyScreen({
       data-testid="study-screen"
       className="flex h-full w-full flex-col overflow-hidden"
     >
-      {/* Üst başlık: geri, deste konumu + sıralı/karışık ve ayarlar */}
-      <header className="mx-auto flex h-14 w-full max-w-[560px] shrink-0 items-center justify-between gap-2 px-3 sm:px-5">
-        <m.button
-          type="button"
-          whileTap={{ scale: 0.91 }}
-          transition={SPRING_BUTTON}
-          data-testid="study-back-btn"
-          onClick={onBackToDecks}
-          aria-label="Destelere dön"
-          className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+      {/* Üst başlık: normal çalışma veya Kelime ağı keşif modu */}
+      {isExploring && exploredItem && networkTrail ? (
+        <header
+          data-testid="study-network-header"
+          className="mx-auto flex h-14 w-full max-w-[560px] shrink-0 items-center justify-between gap-2 px-3 sm:px-5"
         >
-          <ArrowLeft className="h-5 w-5" aria-hidden="true" />
-        </m.button>
-
-        <div className="flex min-w-0 items-center justify-center gap-1.5 sm:gap-2">
-          <div
-            data-testid="study-position"
-            className="flex items-center truncate font-mono text-[13px] font-medium tabular-nums text-muted-foreground"
+          <m.button
+            type="button"
+            whileTap={{ scale: 0.91 }}
+            transition={SPRING_BUTTON}
+            data-testid="network-step-back-btn"
+            onClick={handleNetworkStepBack}
+            aria-label="Önceki karta dön"
+            title="Bir adım geri (Esc)"
+            className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
           >
-            {totalForDisplay > 0 ? (
-              <>
-                <span>{deckMeta.shortLabel} ·&nbsp;</span>
-                <span className="relative inline-flex h-[1.25em] items-center overflow-hidden">
-                  <AnimatePresence mode="popLayout" initial={false}>
-                    <m.span
-                      key={positionCurrent}
-                      initial={{ y: positionDir * 9, opacity: 0 }}
-                      animate={{ y: 0, opacity: 1 }}
-                      exit={{ y: positionDir * -9, opacity: 0 }}
-                      transition={{ duration: 0.18, ease: EASE_OUT_EXPO }}
-                      className="inline-block text-foreground/90"
-                    >
-                      {numberFmt.format(positionCurrent)}
-                    </m.span>
-                  </AnimatePresence>
-                </span>
-                <span>&nbsp;/ {numberFmt.format(totalForDisplay)}</span>
-              </>
-            ) : (
-              deckMeta.shortLabel
-            )}
-          </div>
+            <ArrowLeft className="h-5 w-5" aria-hidden="true" />
+          </m.button>
 
-          <span
-            aria-hidden="true"
-            className="h-3.5 w-px shrink-0 bg-border/80"
-          />
+          <p
+            data-testid="network-header-meta"
+            className="min-w-0 truncate font-mono text-[12.5px] font-medium tabular-nums text-muted-foreground"
+          >
+            <span className="text-foreground/90">{exploredItem.t}</span>
+            <span> · Keşif</span>
+            {networkTrail.stack.length > 1 ? (
+              <span> ({networkTrail.stack.length})</span>
+            ) : null}
+          </p>
 
           <m.button
             type="button"
-            whileTap={{ scale: 0.94 }}
+            whileTap={{ scale: 0.95 }}
             transition={SPRING_BUTTON}
-            data-testid="study-order-toggle"
-            onClick={handleOrderSwitch}
-            aria-pressed={isShuffle}
-            aria-label={
-              isShuffle
-                ? "Kart sırası: Karışık. Sıralı moda geçmek için dokun"
-                : "Kart sırası: Sıralı. Karışık moda geçmek için dokun"
-            }
-            title="Sıralı / Karışık (S)"
-            className={cn(
-              "inline-flex h-8 min-h-[32px] shrink-0 items-center gap-1 rounded-full px-2.5 text-[12px] font-medium whitespace-nowrap transition-colors touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
-              isShuffle
-                ? "border border-amber-500/45 bg-amber-500/14 text-amber-800 dark:text-amber-300"
-                : "glass-control text-muted-foreground hover:text-foreground"
-            )}
+            data-testid="network-return-anchor-btn"
+            onClick={handleNetworkReturnToAnchor}
+            aria-label={`Kalınan yere dön: ${networkTrail.anchor.w}`}
+            className="inline-flex h-10 min-h-[40px] shrink-0 items-center gap-1.5 rounded-full border border-amber-500/40 bg-amber-500/14 px-3 text-[12px] font-medium whitespace-nowrap text-amber-900 transition-colors hover:bg-amber-500/22 dark:border-amber-400/40 dark:bg-amber-400/16 dark:text-amber-200 dark:hover:bg-amber-400/24 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
           >
-            {isShuffle ? (
-              <Shuffle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            ) : (
-              <ListOrdered className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            )}
-            <span>{isShuffle ? "Karışık" : "Sıralı"}</span>
+            <CornerUpLeft className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+            <span>Kalınan yere dön</span>
+          </m.button>
+        </header>
+      ) : (
+        <header className="mx-auto flex h-14 w-full max-w-[560px] shrink-0 items-center justify-between gap-2 px-3 sm:px-5">
+          <m.button
+            type="button"
+            whileTap={{ scale: 0.91 }}
+            transition={SPRING_BUTTON}
+            data-testid="study-back-btn"
+            onClick={onBackToDecks}
+            aria-label="Destelere dön"
+            className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+          >
+            <ArrowLeft className="h-5 w-5" aria-hidden="true" />
           </m.button>
 
-          {isShuffle && activeQueue.length > 1 ? (
+          <div className="flex min-w-0 items-center justify-center gap-1.5 sm:gap-2">
+            <div
+              data-testid="study-position"
+              className="flex items-center truncate font-mono text-[13px] font-medium tabular-nums text-muted-foreground"
+            >
+              {totalForDisplay > 0 ? (
+                <>
+                  <span>{deckMeta.shortLabel} ·&nbsp;</span>
+                  <span className="relative inline-flex h-[1.25em] items-center overflow-hidden">
+                    <AnimatePresence mode="popLayout" initial={false}>
+                      <m.span
+                        key={positionCurrent}
+                        initial={{ y: positionDir * 9, opacity: 0 }}
+                        animate={{ y: 0, opacity: 1 }}
+                        exit={{ y: positionDir * -9, opacity: 0 }}
+                        transition={{ duration: 0.18, ease: EASE_OUT_EXPO }}
+                        className="inline-block text-foreground/90"
+                      >
+                        {numberFmt.format(positionCurrent)}
+                      </m.span>
+                    </AnimatePresence>
+                  </span>
+                  <span>&nbsp;/ {numberFmt.format(totalForDisplay)}</span>
+                </>
+              ) : (
+                deckMeta.shortLabel
+              )}
+            </div>
+
+            <span
+              aria-hidden="true"
+              className="h-3.5 w-px shrink-0 bg-border/80"
+            />
+
             <m.button
               type="button"
-              whileTap={{ scale: 0.9 }}
+              whileTap={{ scale: 0.94 }}
               transition={SPRING_BUTTON}
-              data-testid="study-reshuffle-btn"
-              onClick={handleReshuffleClick}
-              aria-label="Yeniden karıştır"
-              title="Yeniden karıştır"
-              className="glass-control inline-flex h-8 w-8 min-h-[32px] min-w-[32px] shrink-0 items-center justify-center rounded-full text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              data-testid="study-order-toggle"
+              onClick={handleOrderSwitch}
+              aria-pressed={isShuffle}
+              aria-label={
+                isShuffle
+                  ? "Kart sırası: Karışık. Sıralı moda geçmek için dokun"
+                  : "Kart sırası: Sıralı. Karışık moda geçmek için dokun"
+              }
+              title="Sıralı / Karışık (S)"
+              className={cn(
+                "inline-flex h-8 min-h-[32px] shrink-0 items-center gap-1 rounded-full px-2.5 text-[12px] font-medium whitespace-nowrap transition-colors touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                isShuffle
+                  ? "border border-amber-500/45 bg-amber-500/14 text-amber-800 dark:text-amber-300"
+                  : "glass-control text-muted-foreground hover:text-foreground"
+              )}
             >
-              <m.span
-                key={reshuffleSpin}
-                initial={reshuffleSpin > 0 ? { rotate: 0 } : false}
-                animate={{ rotate: reshuffleSpin > 0 ? 360 : 0 }}
-                transition={{ duration: 0.42, ease: EASE_OUT_EXPO }}
-                className="inline-flex"
-              >
-                <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
-              </m.span>
+              {isShuffle ? (
+                <Shuffle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              ) : (
+                <ListOrdered className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              )}
+              <span>{isShuffle ? "Karışık" : "Sıralı"}</span>
             </m.button>
-          ) : null}
-        </div>
 
-        <m.button
-          type="button"
-          whileTap={{ scale: 0.91 }}
-          transition={SPRING_BUTTON}
-          data-testid="settings-open-btn"
-          onClick={onOpenSettings}
-          aria-label="Ayarlar"
-          className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-        >
-          <MoreHorizontal className="h-5 w-5" aria-hidden="true" />
-        </m.button>
-      </header>
+            {isShuffle && activeQueue.length > 1 ? (
+              <m.button
+                type="button"
+                whileTap={{ scale: 0.9 }}
+                transition={SPRING_BUTTON}
+                data-testid="study-reshuffle-btn"
+                onClick={handleReshuffleClick}
+                aria-label="Yeniden karıştır"
+                title="Yeniden karıştır"
+                className="glass-control inline-flex h-8 w-8 min-h-[32px] min-w-[32px] shrink-0 items-center justify-center rounded-full text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              >
+                <m.span
+                  key={reshuffleSpin}
+                  initial={reshuffleSpin > 0 ? { rotate: 0 } : false}
+                  animate={{ rotate: reshuffleSpin > 0 ? 360 : 0 }}
+                  transition={{ duration: 0.42, ease: EASE_OUT_EXPO }}
+                  className="inline-flex"
+                >
+                  <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
+                </m.span>
+              </m.button>
+            ) : null}
+          </div>
+
+          <m.button
+            type="button"
+            whileTap={{ scale: 0.91 }}
+            transition={SPRING_BUTTON}
+            data-testid="settings-open-btn"
+            onClick={onOpenSettings}
+            aria-label="Ayarlar"
+            className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+          >
+            <MoreHorizontal className="h-5 w-5" aria-hidden="true" />
+          </m.button>
+        </header>
+      )}
 
       {/* İnce 2.5px ışıklı ilerleme çizgisi */}
-      <div className="mx-auto h-[2.5px] w-full max-w-[520px] shrink-0 overflow-hidden rounded-full bg-foreground/[0.07] px-4 sm:px-6">
+      <div
+        className={cn(
+          "mx-auto h-[2.5px] w-full max-w-[520px] shrink-0 overflow-hidden rounded-full bg-foreground/[0.07] px-4 transition-opacity sm:px-6",
+          isExploring && "opacity-45"
+        )}
+      >
         <div className="h-full w-full overflow-hidden rounded-full bg-foreground/[0.06]">
           <m.div
             animate={{ scaleX: progressRatio }}
@@ -919,8 +1150,17 @@ export function StudyScreen({
         </div>
       </div>
 
-      {/* PV / GK / ED için tek satırlık şeffaf cam aile & konu seçicisi */}
-      {isPhraseDeck && sectionOptions.length > 1 ? (
+      {/* Keşif geçmişi şeridi (aktifken) veya PV/GK/ED bölüm seçicisi */}
+      {isExploring && networkTrail ? (
+        <div className="mx-auto w-full max-w-[520px] shrink-0 px-4 pt-2 sm:px-6">
+          <NetworkBreadcrumbBar
+            trail={networkTrail}
+            anchorBadge={`${deckMeta.shortLabel} #${numberFmt.format(positionCurrent)}`}
+            onJumpToAnchor={handleNetworkReturnToAnchor}
+            onJumpToIndex={handleNetworkJumpToIndex}
+          />
+        </div>
+      ) : isPhraseDeck && sectionOptions.length > 1 ? (
         <div className="mx-auto w-full max-w-[520px] shrink-0 px-4 pt-2 sm:px-6">
           <select
             aria-label="Konu veya aile filtresi"
@@ -1024,30 +1264,71 @@ export function StudyScreen({
           </m.div>
         ) : stackEntries.length > 0 ? (
           <div className="relative h-full max-h-[600px] w-full max-w-[520px]">
-            <SwipeCard
-              ref={swipeCardRef}
-              key={`${deckId}:${selectedSection}`}
-              stackEntries={stackEntries}
-              revealed={revealed}
-              onToggleReveal={toggleReveal}
-              onSwipeCommit={handleCommit}
-              accent={settings.accent}
-              rate={settings.rate}
-              direction={settings.direction}
-              exampleLayout={settings.exampleLayout}
-              sentenceReadingMode={settings.sentenceReadingMode}
-              sameDeckItems={sameDeckItems}
-              undoArrival={undoArrival}
-              riffleNonce={riffleNonce}
-              onManualSpeak={handleManualSpeak}
-              onActiveExampleChange={handleActiveExampleChange}
-            />
+            <div
+              aria-hidden={isExploring || undefined}
+              className={cn(
+                "h-full w-full",
+                isExploring && "invisible pointer-events-none"
+              )}
+            >
+              <SwipeCard
+                ref={swipeCardRef}
+                key={`${deckId}:${selectedSection}`}
+                stackEntries={stackEntries}
+                revealed={revealed}
+                onToggleReveal={toggleReveal}
+                onSwipeCommit={handleCommit}
+                accent={settings.accent}
+                rate={settings.rate}
+                direction={settings.direction}
+                exampleLayout={settings.exampleLayout}
+                sentenceReadingMode={settings.sentenceReadingMode}
+                sameDeckItems={sameDeckItems}
+                progress={progress}
+                undoArrival={undoArrival}
+                riffleNonce={riffleNonce}
+                onOpenNetworkCard={handleOpenNetworkCard}
+                onManualSpeak={handleManualSpeak}
+                onActiveExampleChange={handleDeckActiveExampleChange}
+              />
+            </div>
+
+            <AnimatePresence mode="wait" initial={false}>
+              {isExploring && exploredItem ? (
+                <m.div
+                  key={`network-explore-${exploredItem.id}`}
+                  data-testid="study-network-card"
+                  data-item-id={exploredItem.id}
+                  initial={{ opacity: 0, x: trailDirection * 22, scale: 0.985 }}
+                  animate={{ opacity: 1, x: 0, scale: 1 }}
+                  exit={{ opacity: 0, x: trailDirection * -16, scale: 0.985 }}
+                  transition={{ duration: 0.2, ease: EASE_OUT_EXPO }}
+                  className="study-deck-card absolute inset-0 z-30 flex h-full w-full flex-col overflow-hidden rounded-[28px] ring-1 ring-amber-500/30 dark:ring-amber-400/25"
+                >
+                  <CardFace
+                    key={exploredItem.id}
+                    item={exploredItem}
+                    revealed={true}
+                    accent={settings.accent}
+                    rate={settings.rate}
+                    direction="en-tr"
+                    exampleLayout={settings.exampleLayout}
+                    sentenceReadingMode={settings.sentenceReadingMode}
+                    sameDeckItems={exploredSameDeckItems}
+                    progress={progress}
+                    onOpenNetworkCard={handleOpenNetworkCard}
+                    onManualSpeak={handleManualSpeak}
+                    onActiveExampleChange={handleExploredActiveExampleChange}
+                  />
+                </m.div>
+              ) : null}
+            </AnimatePresence>
           </div>
         ) : null}
       </div>
 
-      {/* İsteğe bağlı Dinleme Modu çubuğu */}
-      {settings.listeningMode && !isFinished ? (
+      {/* İsteğe bağlı Dinleme Modu çubuğu (keşif modunda gizlenir) */}
+      {settings.listeningMode && !isFinished && !isExploring ? (
         <div className="shrink-0 px-6 pb-2">
           <div className="mx-auto flex w-full max-w-[340px] justify-center">
             <m.button
@@ -1091,110 +1372,168 @@ export function StudyScreen({
 
       {/* Runmo tarzı yüzen şeffaf cam alt kontrol kapsülü */}
       <footer className="relative z-30 shrink-0 px-5 pt-1.5 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
-        <div className="glass-dock mx-auto flex w-fit items-center justify-center gap-5 rounded-full px-4 py-2">
-          <m.button
-            type="button"
-            whileTap={{ scale: 0.86 }}
-            transition={SPRING_BUTTON}
-            data-testid="btn-unknown"
-            disabled={isFinished}
-            onClick={() => triggerMark("bilmiyorum")}
-            aria-label="Bilmiyorum"
-            title="Bilmiyorum (←)"
-            className={cn(
-              "relative inline-flex h-13 w-13 min-h-[52px] min-w-[52px] items-center justify-center rounded-full border border-rose-500/35 bg-rose-500/[0.08] text-rose-600 transition-colors touch-manipulation select-none",
-              "hover:border-rose-500/65 hover:bg-rose-500/15",
-              "dark:border-rose-400/35 dark:bg-rose-400/[0.1] dark:text-rose-300 dark:hover:border-rose-400/70 dark:hover:bg-rose-400/20",
-              "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
-              "disabled:pointer-events-none disabled:opacity-35"
-            )}
+        {isExploring && exploredItem ? (
+          <div
+            data-testid="network-explore-dock"
+            className="glass-dock mx-auto flex w-fit items-center justify-center gap-3.5 rounded-full px-3.5 py-2"
           >
-            {actionPulse?.kind === "unknown" ? (
-              <m.span
-                key={actionPulse.seq}
-                aria-hidden="true"
-                initial={{ scale: 0.84, opacity: 0.7 }}
-                animate={{ scale: 1.55, opacity: 0 }}
-                transition={{ duration: 0.36, ease: EASE_OUT_EXPO }}
-                className="pointer-events-none absolute inset-0 rounded-full border-2 border-rose-500/70 dark:border-rose-400/70"
-              />
-            ) : null}
-            <m.span
-              key={actionPulse?.kind === "unknown" ? `x-${actionPulse.seq}` : "x-idle"}
-              initial={actionPulse?.kind === "unknown" ? { scale: 0.82 } : false}
-              animate={{ scale: 1 }}
+            <m.button
+              type="button"
+              whileTap={{ scale: 0.88 }}
               transition={SPRING_BUTTON}
-              className="inline-flex"
+              data-testid="network-btn-unknown"
+              aria-pressed={exploredStatus === "bilmiyorum"}
+              onClick={() => onMarkNetworkStatus(exploredItem.id, "bilmiyorum")}
+              aria-label="Bu kartı Bilmiyorum olarak işaretle"
+              title="Bilmiyorum olarak işaretle (deste sırası değişmez)"
+              className={cn(
+                "inline-flex h-12 w-12 min-h-[48px] min-w-[48px] items-center justify-center rounded-full border transition-colors touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                exploredStatus === "bilmiyorum"
+                  ? "border-rose-600 bg-rose-600 text-white dark:border-rose-500 dark:bg-rose-500"
+                  : "border-rose-500/35 bg-rose-500/[0.08] text-rose-600 hover:border-rose-500/65 hover:bg-rose-500/15 dark:border-rose-400/35 dark:bg-rose-400/[0.1] dark:text-rose-300 dark:hover:border-rose-400/70"
+              )}
             >
-              <X className="h-6 w-6" aria-hidden="true" />
-            </m.span>
-          </m.button>
+              <X className="h-5 w-5" aria-hidden="true" />
+            </m.button>
 
-          <m.button
-            type="button"
-            whileTap={{ scale: 0.86 }}
-            transition={SPRING_BUTTON}
-            data-testid="btn-undo"
-            disabled={!canUndo}
-            onClick={handleUndo}
-            aria-label="Geri al"
-            title="Geri al (Z)"
-            className={cn(
-              "relative inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-full border border-border bg-foreground/[0.04] text-muted-foreground transition-colors touch-manipulation select-none",
-              "hover:bg-foreground/[0.09] hover:text-foreground",
-              "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
-              "disabled:pointer-events-none disabled:opacity-30"
-            )}
-          >
-            <m.span
-              key={actionPulse?.kind === "undo" ? actionPulse.seq : "undo-idle"}
-              initial={actionPulse?.kind === "undo" ? { rotate: 0 } : false}
-              animate={{ rotate: actionPulse?.kind === "undo" ? -360 : 0 }}
-              transition={{ duration: 0.38, ease: EASE_OUT_EXPO }}
-              className="inline-flex"
-            >
-              <RotateCcw className="h-[18px] w-[18px]" aria-hidden="true" />
-            </m.span>
-          </m.button>
-
-          <m.button
-            type="button"
-            whileTap={{ scale: 0.86 }}
-            transition={SPRING_BUTTON}
-            data-testid="btn-known"
-            disabled={isFinished}
-            onClick={() => triggerMark("biliyorum")}
-            aria-label="Biliyorum"
-            title="Biliyorum (→)"
-            className={cn(
-              "relative inline-flex h-13 w-13 min-h-[52px] min-w-[52px] items-center justify-center rounded-full border border-emerald-500/35 bg-emerald-500/[0.08] text-emerald-600 transition-colors touch-manipulation select-none",
-              "hover:border-emerald-500/65 hover:bg-emerald-500/15",
-              "dark:border-emerald-400/35 dark:bg-emerald-400/[0.1] dark:text-emerald-300 dark:hover:border-emerald-400/70 dark:hover:bg-emerald-400/20",
-              "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
-              "disabled:pointer-events-none disabled:opacity-35"
-            )}
-          >
-            {actionPulse?.kind === "known" ? (
-              <m.span
-                key={actionPulse.seq}
-                aria-hidden="true"
-                initial={{ scale: 0.84, opacity: 0.7 }}
-                animate={{ scale: 1.55, opacity: 0 }}
-                transition={{ duration: 0.36, ease: EASE_OUT_EXPO }}
-                className="pointer-events-none absolute inset-0 rounded-full border-2 border-emerald-500/70 dark:border-emerald-400/70"
-              />
-            ) : null}
-            <m.span
-              key={actionPulse?.kind === "known" ? `ok-${actionPulse.seq}` : "ok-idle"}
-              initial={actionPulse?.kind === "known" ? { scale: 0.82 } : false}
-              animate={{ scale: 1 }}
+            <m.button
+              type="button"
+              whileTap={{ scale: 0.94 }}
               transition={SPRING_BUTTON}
-              className="inline-flex"
+              data-testid="network-dock-return"
+              onClick={handleNetworkReturnToAnchor}
+              aria-label="Kalınan karta dön"
+              className="inline-flex h-11 min-h-[44px] items-center gap-1.5 rounded-full border border-amber-500/40 bg-amber-500/14 px-4 text-xs font-medium whitespace-nowrap text-amber-900 transition-colors hover:bg-amber-500/22 dark:border-amber-400/40 dark:bg-amber-400/16 dark:text-amber-200 dark:hover:bg-amber-400/24 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
-              <Check className="h-6 w-6" aria-hidden="true" />
-            </m.span>
-          </m.button>
-        </div>
+              <CornerUpLeft className="h-4 w-4 shrink-0" aria-hidden="true" />
+              <span>Kalınan yer</span>
+            </m.button>
+
+            <m.button
+              type="button"
+              whileTap={{ scale: 0.88 }}
+              transition={SPRING_BUTTON}
+              data-testid="network-btn-known"
+              aria-pressed={exploredStatus === "biliyorum"}
+              onClick={() => onMarkNetworkStatus(exploredItem.id, "biliyorum")}
+              aria-label="Bu kartı Biliyorum olarak işaretle"
+              title="Biliyorum olarak işaretle (deste sırası değişmez)"
+              className={cn(
+                "inline-flex h-12 w-12 min-h-[48px] min-w-[48px] items-center justify-center rounded-full border transition-colors touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                exploredStatus === "biliyorum"
+                  ? "border-emerald-600 bg-emerald-600 text-white dark:border-emerald-500 dark:bg-emerald-500"
+                  : "border-emerald-500/35 bg-emerald-500/[0.08] text-emerald-600 hover:border-emerald-500/65 hover:bg-emerald-500/15 dark:border-emerald-400/35 dark:bg-emerald-400/[0.1] dark:text-emerald-300 dark:hover:border-emerald-400/70"
+              )}
+            >
+              <Check className="h-5 w-5" aria-hidden="true" />
+            </m.button>
+          </div>
+        ) : (
+          <div className="glass-dock mx-auto flex w-fit items-center justify-center gap-5 rounded-full px-4 py-2">
+            <m.button
+              type="button"
+              whileTap={{ scale: 0.86 }}
+              transition={SPRING_BUTTON}
+              data-testid="btn-unknown"
+              disabled={isFinished}
+              onClick={() => triggerMark("bilmiyorum")}
+              aria-label="Bilmiyorum"
+              title="Bilmiyorum (←)"
+              className={cn(
+                "relative inline-flex h-13 w-13 min-h-[52px] min-w-[52px] items-center justify-center rounded-full border border-rose-500/35 bg-rose-500/[0.08] text-rose-600 transition-colors touch-manipulation select-none",
+                "hover:border-rose-500/65 hover:bg-rose-500/15",
+                "dark:border-rose-400/35 dark:bg-rose-400/[0.1] dark:text-rose-300 dark:hover:border-rose-400/70 dark:hover:bg-rose-400/20",
+                "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                "disabled:pointer-events-none disabled:opacity-35"
+              )}
+            >
+              {actionPulse?.kind === "unknown" ? (
+                <m.span
+                  key={actionPulse.seq}
+                  aria-hidden="true"
+                  initial={{ scale: 0.84, opacity: 0.7 }}
+                  animate={{ scale: 1.55, opacity: 0 }}
+                  transition={{ duration: 0.36, ease: EASE_OUT_EXPO }}
+                  className="pointer-events-none absolute inset-0 rounded-full border-2 border-rose-500/70 dark:border-rose-400/70"
+                />
+              ) : null}
+              <m.span
+                key={actionPulse?.kind === "unknown" ? `x-${actionPulse.seq}` : "x-idle"}
+                initial={actionPulse?.kind === "unknown" ? { scale: 0.82 } : false}
+                animate={{ scale: 1 }}
+                transition={SPRING_BUTTON}
+                className="inline-flex"
+              >
+                <X className="h-6 w-6" aria-hidden="true" />
+              </m.span>
+            </m.button>
+
+            <m.button
+              type="button"
+              whileTap={{ scale: 0.86 }}
+              transition={SPRING_BUTTON}
+              data-testid="btn-undo"
+              disabled={!canUndo}
+              onClick={handleUndo}
+              aria-label="Geri al"
+              title="Geri al (Z)"
+              className={cn(
+                "relative inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-full border border-border bg-foreground/[0.04] text-muted-foreground transition-colors touch-manipulation select-none",
+                "hover:bg-foreground/[0.09] hover:text-foreground",
+                "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                "disabled:pointer-events-none disabled:opacity-30"
+              )}
+            >
+              <m.span
+                key={actionPulse?.kind === "undo" ? actionPulse.seq : "undo-idle"}
+                initial={actionPulse?.kind === "undo" ? { rotate: 0 } : false}
+                animate={{ rotate: actionPulse?.kind === "undo" ? -360 : 0 }}
+                transition={{ duration: 0.38, ease: EASE_OUT_EXPO }}
+                className="inline-flex"
+              >
+                <RotateCcw className="h-[18px] w-[18px]" aria-hidden="true" />
+              </m.span>
+            </m.button>
+
+            <m.button
+              type="button"
+              whileTap={{ scale: 0.86 }}
+              transition={SPRING_BUTTON}
+              data-testid="btn-known"
+              disabled={isFinished}
+              onClick={() => triggerMark("biliyorum")}
+              aria-label="Biliyorum"
+              title="Biliyorum (→)"
+              className={cn(
+                "relative inline-flex h-13 w-13 min-h-[52px] min-w-[52px] items-center justify-center rounded-full border border-emerald-500/35 bg-emerald-500/[0.08] text-emerald-600 transition-colors touch-manipulation select-none",
+                "hover:border-emerald-500/65 hover:bg-emerald-500/15",
+                "dark:border-emerald-400/35 dark:bg-emerald-400/[0.1] dark:text-emerald-300 dark:hover:border-emerald-400/70 dark:hover:bg-emerald-400/20",
+                "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                "disabled:pointer-events-none disabled:opacity-35"
+              )}
+            >
+              {actionPulse?.kind === "known" ? (
+                <m.span
+                  key={actionPulse.seq}
+                  aria-hidden="true"
+                  initial={{ scale: 0.84, opacity: 0.7 }}
+                  animate={{ scale: 1.55, opacity: 0 }}
+                  transition={{ duration: 0.36, ease: EASE_OUT_EXPO }}
+                  className="pointer-events-none absolute inset-0 rounded-full border-2 border-emerald-500/70 dark:border-emerald-400/70"
+                />
+              ) : null}
+              <m.span
+                key={actionPulse?.kind === "known" ? `ok-${actionPulse.seq}` : "ok-idle"}
+                initial={actionPulse?.kind === "known" ? { scale: 0.82 } : false}
+                animate={{ scale: 1 }}
+                transition={SPRING_BUTTON}
+                className="inline-flex"
+              >
+                <Check className="h-6 w-6" aria-hidden="true" />
+              </m.span>
+            </m.button>
+          </div>
+        )}
       </footer>
     </div>
   );

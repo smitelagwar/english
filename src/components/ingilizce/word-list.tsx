@@ -23,6 +23,7 @@ import {
   SPRING_BUTTON,
   SPRING_SHEET,
 } from "@/lib/ingilizce/motion-presets";
+import { stopSpeech } from "@/lib/ingilizce/speech";
 import {
   LEXICON_TRACKS,
   type EnglishSettings,
@@ -32,9 +33,22 @@ import {
   type MasteryStatus,
   type ProgressRecord,
 } from "@/lib/ingilizce/types";
+import {
+  createNetworkTrail,
+  getActiveTrailItem,
+  jumpToNetworkTrailIndex,
+  popNetworkTrail,
+  pushNetworkTrail,
+  type NetworkJumpReason,
+  type NetworkTrailState,
+} from "@/lib/ingilizce/word-network";
 import { cn } from "@/lib/utils";
 import { CardFace } from "./card-face";
-import { useWordLookup } from "./word-lookup-popover";
+import { NetworkBreadcrumbBar } from "./network-breadcrumb-bar";
+import {
+  useRegisterWordLookupCardNavigator,
+  useWordLookup,
+} from "./word-lookup-popover";
 
 const numberFmt = new Intl.NumberFormat("tr-TR");
 
@@ -59,7 +73,8 @@ export const WordList = memo(function WordList({
   const [query, setQuery] = useState("");
   const [deck, setDeck] = useState<LexiconTrack | "ALL">("ALL");
   const [status, setStatus] = useState<MasteryStatus | "ALL">("ALL");
-  const [selectedItem, setSelectedItem] = useState<LexiconItem | null>(null);
+  const [sheetTrail, setSheetTrail] = useState<NetworkTrailState | null>(null);
+  const sheetBodyRef = useRef<HTMLDivElement | null>(null);
   const wordLookup = useWordLookup();
   const sheetDragControls = useDragControls();
   const [isMobileViewport, setIsMobileViewport] = useState(() =>
@@ -67,6 +82,9 @@ export const WordList = memo(function WordList({
       ? window.matchMedia("(max-width: 767px)").matches
       : true
   );
+
+  const selectedItem = sheetTrail ? getActiveTrailItem(sheetTrail) : null;
+  const isTrailExploring = Boolean(sheetTrail && sheetTrail.stack.length > 0);
 
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -80,8 +98,61 @@ export const WordList = memo(function WordList({
 
   const closeSheet = useCallback(() => {
     wordLookup?.closeLookup();
-    setSelectedItem(null);
+    stopSpeech();
+    setSheetTrail(null);
   }, [wordLookup]);
+
+  const handleOpenNetworkCard = useCallback(
+    (targetItem: LexiconItem, via: NetworkJumpReason) => {
+      wordLookup?.closeLookup();
+      stopSpeech();
+      setSheetTrail((prev) =>
+        prev
+          ? pushNetworkTrail(prev, targetItem, via)
+          : createNetworkTrail(targetItem)
+      );
+    },
+    [wordLookup]
+  );
+
+  const handleSheetStepBack = useCallback(() => {
+    wordLookup?.closeLookup();
+    stopSpeech();
+    setSheetTrail((prev) => (prev ? popNetworkTrail(prev) : null));
+  }, [wordLookup]);
+
+  const handleSheetJumpToAnchor = useCallback(() => {
+    wordLookup?.closeLookup();
+    stopSpeech();
+    setSheetTrail((prev) =>
+      prev ? jumpToNetworkTrailIndex(prev, -1) : null
+    );
+  }, [wordLookup]);
+
+  const handleSheetJumpToIndex = useCallback(
+    (stackIndex: number) => {
+      wordLookup?.closeLookup();
+      stopSpeech();
+      setSheetTrail((prev) =>
+        prev ? jumpToNetworkTrailIndex(prev, stackIndex) : null
+      );
+    },
+    [wordLookup]
+  );
+
+  useEffect(() => {
+    return () => {
+      stopSpeech();
+    };
+  }, []);
+
+  useRegisterWordLookupCardNavigator(sheetTrail ? handleOpenNetworkCard : null);
+
+  useEffect(() => {
+    if (selectedItem?.id) {
+      sheetBodyRef.current?.scrollTo({ top: 0 });
+    }
+  }, [selectedItem?.id]);
 
   const handleSheetDragEnd = useCallback(
     (_event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => {
@@ -126,17 +197,21 @@ export const WordList = memo(function WordList({
     scrollRef.current?.scrollTo({ top: 0 });
   }, [deck, status, query]);
 
-  // Seçili kart paneli ESC ile kapanır
+  // Seçili kart paneli: keşifteyken ESC bir adım geri döner, kökteyken paneli kapatır
   useEffect(() => {
-    if (!selectedItem) return;
+    if (!sheetTrail) return;
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
-        setSelectedItem(null);
+        if (sheetTrail.stack.length > 0) {
+          handleSheetStepBack();
+        } else {
+          closeSheet();
+        }
       }
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [selectedItem]);
+  }, [closeSheet, handleSheetStepBack, sheetTrail]);
 
   const selectedStatus: MasteryStatus = selectedItem
     ? (progress[selectedItem.id]?.status ?? "none")
@@ -274,7 +349,7 @@ export const WordList = memo(function WordList({
                     key={item.id}
                     type="button"
                     data-testid="word-list-row"
-                    onClick={() => setSelectedItem(item)}
+                    onClick={() => setSheetTrail(createNetworkTrail(item))}
                     style={{
                       position: "absolute",
                       top: 0,
@@ -320,7 +395,7 @@ export const WordList = memo(function WordList({
 
       {/* Satıra dokununca alttan açılan animasyonlu kart paneli */}
       <AnimatePresence>
-        {selectedItem ? (
+        {selectedItem && sheetTrail ? (
           <m.div
             key="word-sheet-backdrop"
             initial={{ opacity: 0 }}
@@ -331,11 +406,12 @@ export const WordList = memo(function WordList({
             onClick={closeSheet}
           >
             <m.div
-              key={selectedItem.id}
+              key={sheetTrail.anchor.id}
               role="dialog"
               aria-modal="true"
               aria-label={selectedItem.w}
               data-testid="word-detail-sheet"
+              data-item-id={selectedItem.id}
               initial={{ opacity: 0, y: 38, scale: 0.98 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 28, scale: 0.98 }}
@@ -364,7 +440,30 @@ export const WordList = memo(function WordList({
                 />
               </div>
 
-              <div className="app-scroll min-h-0 flex-1 overflow-y-auto overscroll-y-contain">
+              {/* Kelime ağı gezinme geçmişi (detay kartında akrabaya geçildiğinde) */}
+              {isTrailExploring ? (
+                <div className="flex shrink-0 items-center gap-2 border-b border-border/60 px-3.5 py-2">
+                  <button
+                    type="button"
+                    data-testid="word-sheet-step-back"
+                    onClick={handleSheetStepBack}
+                    aria-label="Önceki karta dön"
+                    className="glass-control inline-flex h-9 w-9 min-h-[36px] min-w-[36px] shrink-0 items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                  >
+                    <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+                  </button>
+                  <NetworkBreadcrumbBar
+                    trail={sheetTrail}
+                    onJumpToAnchor={handleSheetJumpToAnchor}
+                    onJumpToIndex={handleSheetJumpToIndex}
+                  />
+                </div>
+              ) : null}
+
+              <div
+                ref={sheetBodyRef}
+                className="app-scroll min-h-0 flex-1 overflow-y-auto overscroll-y-contain"
+              >
                 <CardFace
                   key={selectedItem.id}
                   item={selectedItem}
@@ -374,6 +473,8 @@ export const WordList = memo(function WordList({
                   sentenceReadingMode={settings.sentenceReadingMode}
                   compact
                   sameDeckItems={selectedSameDeckItems}
+                  progress={progress}
+                  onOpenNetworkCard={handleOpenNetworkCard}
                 />
               </div>
 
@@ -385,7 +486,9 @@ export const WordList = memo(function WordList({
                   data-testid="word-sheet-unknown"
                   onClick={() => {
                     onMarkItem(selectedItem.id, "bilmiyorum");
-                    closeSheet();
+                    if (!isTrailExploring) {
+                      closeSheet();
+                    }
                   }}
                   aria-label="Bilmiyorum"
                   className={cn(
@@ -406,7 +509,9 @@ export const WordList = memo(function WordList({
                   data-testid="word-sheet-known"
                   onClick={() => {
                     onMarkItem(selectedItem.id, "biliyorum");
-                    closeSheet();
+                    if (!isTrailExploring) {
+                      closeSheet();
+                    }
                   }}
                   aria-label="Biliyorum"
                   className={cn(

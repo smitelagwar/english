@@ -62,6 +62,11 @@ import {
   parseDialogueTurns,
 } from "../../src/lib/ingilizce/phrase-drill";
 import {
+  analyzeSentenceBlocks,
+  canAnalyzeSentenceBlocks,
+} from "../../src/lib/ingilizce/sentence-blocks";
+import {
+  computeBlockPauseMs,
   detectValidatedAudioMime,
   getNextAlternatingSpeakMode,
   getRateForSpeakMode,
@@ -123,6 +128,18 @@ import {
   lookupEnglishWord,
   tokenizeTextChunk,
 } from "../../src/lib/ingilizce/word-lookup";
+import {
+  createNetworkTrail,
+  formatShortGloss,
+  getActiveTrailItem,
+  getWordNetwork,
+  getWordNetworkPreviewCount,
+  jumpToNetworkTrailIndex,
+  MAX_NETWORK_TRAIL_DEPTH,
+  popNetworkTrail,
+  pushNetworkTrail,
+  resolveLexiconCardForLookup,
+} from "../../src/lib/ingilizce/word-network";
 import {
   applyStatusMutation,
   applyUndoMutation,
@@ -4644,6 +4661,459 @@ test("bidirectional-alignment (Stage 1): Türkçe kelimeden İngilizce karşıl�
     `450 gerçek cümlede Türkçe içerik kelimesi ters eşleşme kapsamı >= %74 olmalı, ölçülen: %${(contentCoverage * 100).toFixed(1)} (${alignedContentTr}/${totalContentTr})`
   );
 });
+
+test("Stage 2 word-network: kelime ailesi, eşyazımlı türler, ilgili kalıplar, bağlam köprüsü ve yanlış pozitif korumaları", () => {
+  const lexiconPath = path.resolve(
+    process.cwd(),
+    "public",
+    "data",
+    "ingilizce-lexicon.v1.json"
+  );
+  const fullBundle = JSON.parse(
+    fs.readFileSync(lexiconPath, "utf8")
+  ) as LexiconBundle;
+
+  const findCard = (word: string, track?: string) =>
+    fullBundle.items.find(
+      (it) =>
+        it.w.toLowerCase() === word.toLowerCase() &&
+        (!track || it.t === track)
+    );
+
+  // 1) retirement ↔ retire ↔ retired (asla 'tire' içermemeli)
+  const retirement = findCard("retirement");
+  assert.ok(retirement, "retirement kartı bulunamadı");
+  const retNet = getWordNetwork(retirement, fullBundle);
+  const retFamilyWords = retNet.family.map((f) => f.item.w.toLowerCase());
+  assert.ok(retFamilyWords.includes("retire"), "retirement → retire içermeli");
+  assert.ok(retFamilyWords.includes("retired"), "retirement → retired içermeli");
+  assert.ok(!retFamilyWords.includes("tire"), "retirement asla 'tire' ile bağlanmamalı");
+  assert.ok(retNet.contextExamples.length >= 5, "retirement başka kartlarda en az 5 cümlede geçmeli");
+  assert.ok(
+    retNet.contextExamples.every((ctx) => ctx.sourceItem.id !== retirement.id),
+    "Bağlam cümleleri kartın kendi cümlelerini içermemeli"
+  );
+  // Tekil kaynak kart tekilleştirmesi
+  const sourceIds = new Set(retNet.contextExamples.map((c) => c.sourceItem.id));
+  assert.equal(sourceIds.size, retNet.contextExamples.length);
+
+  // 2) decide → decision, decisive + make a decision
+  const decide = findCard("decide");
+  assert.ok(decide);
+  const decideNet = getWordNetwork(decide, fullBundle);
+  const decideFamily = decideNet.family.map((f) => f.item.w.toLowerCase());
+  assert.ok(decideFamily.includes("decision"));
+  assert.ok(decideFamily.includes("decisive"));
+  assert.ok(
+    decideNet.relatedPhrases.some((p) => p.w.toLowerCase() === "make a decision"),
+    "decide → 'make a decision' kalıbına bağlanmalı"
+  );
+  assert.ok(decideNet.totalContextCount >= 40);
+
+  // 3) employ → employee, employer, employment, unemployed, unemployment
+  const employ = findCard("employ");
+  assert.ok(employ);
+  const employFamily = new Set(
+    getWordNetwork(employ, fullBundle).family.map((f) => f.item.w.toLowerCase())
+  );
+  for (const expected of ["employee", "employer", "employment", "unemployed", "unemployment"]) {
+    assert.ok(employFamily.has(expected), `employ ailesinde '${expected}' bulunmalı`);
+  }
+
+  // 4) Eşyazımlı farklı tür: close (fiil/sıfat) + closed, closely, closeness
+  const closeCard = findCard("close");
+  assert.ok(closeCard);
+  const closeNet = getWordNetwork(closeCard, fullBundle);
+  assert.ok(
+    closeNet.family.some((f) => f.relation === "same-headword" && f.item.w.toLowerCase() === "close"),
+    "close aynı yazımlı farklı tür kartına bağlanmalı"
+  );
+  assert.ok(closeNet.family.some((f) => f.item.w.toLowerCase() === "closed"));
+  assert.ok(closeNet.family.some((f) => f.item.w.toLowerCase() === "closely"));
+
+  // 5) discover → discovery, rediscover
+  const discover = findCard("discover");
+  assert.ok(discover);
+  const discoverFamily = new Set(
+    getWordNetwork(discover, fullBundle).family.map((f) => f.item.w.toLowerCase())
+  );
+  assert.ok(discoverFamily.has("discovery"));
+  assert.ok(discoverFamily.has("rediscover"));
+
+  // 6) PV kartı (give up) → çekirdek kelime (give), kardeş kalıplar ve bağlam cümleleri
+  const giveUp = findCard("give up", "PV");
+  assert.ok(giveUp);
+  const giveUpNet = getWordNetwork(giveUp, fullBundle);
+  assert.ok(
+    giveUpNet.relatedPhrases.some((c) => c.w.toLowerCase() === "give"),
+    "give up çekirdek kelime olarak 'give' kartına bağlanmalı"
+  );
+  assert.ok(giveUpNet.phraseSiblings.length >= 3, "give up kardeş PV kalıpları içermeli");
+  assert.ok(giveUpNet.contextExamples.length >= 5, "give up başka kartların cümlelerinde bulunmalı");
+
+  // 7) ED kartı (make a decision) → çekirdek kelimeler (make, decision)
+  const makeDecision = findCard("make a decision", "ED");
+  assert.ok(makeDecision);
+  const mdNet = getWordNetwork(makeDecision, fullBundle);
+  const mdCore = new Set(mdNet.relatedPhrases.map((c) => c.w.toLowerCase()));
+  assert.ok(mdCore.has("make") && mdCore.has("decision"));
+
+  // 8) Yanlış pozitif korumaları (asla sahte akraba oluşmamalı)
+  const forbiddenPairs: Array<[string, string]> = [
+    ["retire", "tire"],
+    ["disease", "ease"],
+    ["dismiss", "miss"],
+    ["party", "part"],
+    ["party", "partial"],
+    ["war", "wary"],
+    ["letter", "let"],
+    ["flower", "flow"],
+    ["winter", "win"],
+    ["unit", "united"],
+    ["unit", "it"],
+    ["matter", "mat"],
+    ["number", "numb"],
+  ];
+  for (const [wA, wB] of forbiddenPairs) {
+    const cardA = findCard(wA);
+    if (!cardA) continue;
+    const famA = new Set(
+      getWordNetwork(cardA, fullBundle).family.map((f) => f.item.w.toLowerCase())
+    );
+    assert.ok(
+      !famA.has(wB),
+      `Yanlış pozitif tespit edildi: '${wA}' ailesinde '${wB}' olmamalı`
+    );
+  }
+
+  // 9) Hızlı önizleme sayısı (2-adımlı kardeşler dahil tam eşitlik) ve kısa Türkçe özet
+  const retPreview = getWordNetworkPreviewCount(retirement, fullBundle);
+  assert.equal(retPreview.hasFamilyOrPhrases, true);
+  assert.equal(
+    retPreview.quickCount,
+    retNet.family.length + retNet.relatedPhrases.length + retNet.phraseSiblings.length,
+    "retirement önizleme sayısı açılan ağ paneliyle birebir eşit olmalı"
+  );
+  assert.equal(retPreview.quickCount, 2);
+
+  const preview = getWordNetworkPreviewCount(decide, fullBundle);
+  assert.equal(preview.hasFamilyOrPhrases, true);
+  assert.equal(
+    preview.quickCount,
+    decideNet.family.length + decideNet.relatedPhrases.length + decideNet.phraseSiblings.length,
+    "decide önizleme sayısı açılan ağ paneliyle birebir eşit olmalı"
+  );
+  assert.equal(formatShortGloss("emekli olmak; işten ayrılmak; çekilmek", 26).length <= 26, true);
+
+  // 10) WordLookup → gerçek kart eşleştiricisi (resolveLexiconCardForLookup)
+  const engLookup = lookupEnglishWord("engineering", fullBundle);
+  const engCard = resolveLexiconCardForLookup(engLookup, fullBundle);
+  assert.ok(engCard && engCard.w.toLowerCase() === "engineering");
+  assert.equal(
+    resolveLexiconCardForLookup(engLookup, fullBundle, engCard.id),
+    null,
+    "Aktif kartın kendisi excludeItemId ile elenmeli"
+  );
+
+  const decidedLookup = lookupEnglishWord("decided", fullBundle);
+  const decidedCard = resolveLexiconCardForLookup(decidedLookup, fullBundle);
+  assert.ok(decidedCard && decidedCard.w.toLowerCase() === "decide");
+
+  // Tamamlayıcı sözlükte olup 9.452 kartlık destede bulunmayan kelimeler için sahte kart bağı üretmemeli
+  const renovLookup = lookupEnglishWord("renovated", fullBundle);
+  assert.equal(renovLookup.found, true);
+  assert.equal(resolveLexiconCardForLookup(renovLookup, fullBundle), null);
+});
+
+test("Stage 2 network trail & undo preservation: çok adımlı gezinme, döngü önleme, kalınan yere dönüş ve undoStack koruması", () => {
+  const sample = makeSampleBundle();
+  const [a, b, c, d] = sample.items;
+
+  // Başlangıç (anchor = a)
+  let trail = createNetworkTrail(a);
+  assert.equal(getActiveTrailItem(trail).id, a.id);
+  assert.equal(trail.stack.length, 0);
+
+  // 3 adım ileri: a -> b -> c -> d
+  trail = pushNetworkTrail(trail, b, "family");
+  trail = pushNetworkTrail(trail, c, "context");
+  trail = pushNetworkTrail(trail, d, "lookup");
+  assert.equal(getActiveTrailItem(trail).id, d.id);
+  assert.equal(trail.stack.length, 3);
+
+  // Aynı karta tekrar tıklamak yığını büyütmemeli
+  const sameTrail = pushNetworkTrail(trail, d, "family");
+  assert.equal(sameTrail.stack.length, 3);
+
+  // Ara adıma (b) tekrar tıklamak döngü oluşturmadan b'ye geri sarmalı
+  const unwound = pushNetworkTrail(trail, b, "family");
+  assert.equal(unwound.stack.length, 1);
+  assert.equal(getActiveTrailItem(unwound).id, b.id);
+
+  // Anchor'a (a) tıklamak doğrudan kalınan yere dönmeli
+  const backToAnchor = pushNetworkTrail(trail, a, "family");
+  assert.equal(backToAnchor.stack.length, 0);
+  assert.equal(getActiveTrailItem(backToAnchor).id, a.id);
+
+  // Tek adım geri (pop) ve breadcrumb indeksine zıplama
+  const popped = popNetworkTrail(trail);
+  assert.equal(popped.stack.length, 2);
+  assert.equal(getActiveTrailItem(popped).id, c.id);
+
+  const jumped = jumpToNetworkTrailIndex(trail, 0);
+  assert.equal(jumped.stack.length, 1);
+  assert.equal(getActiveTrailItem(jumped).id, b.id);
+
+  const jumpedAnchor = jumpToNetworkTrailIndex(trail, -1);
+  assert.equal(jumpedAnchor.stack.length, 0);
+  assert.equal(getActiveTrailItem(jumpedAnchor).id, a.id);
+
+  // Derinlik sınırı (MAX_NETWORK_TRAIL_DEPTH) aşıldığında anchor asla kaybolmamalı
+  let deepTrail = createNetworkTrail(a);
+  for (let i = 0; i < MAX_NETWORK_TRAIL_DEPTH + 5; i += 1) {
+    const fakeItem = { ...b, id: `HOP-${i}`, w: `hop-${i}` };
+    deepTrail = pushNetworkTrail(deepTrail, fakeItem, "lookup");
+  }
+  assert.equal(deepTrail.anchor.id, a.id);
+  assert.equal(deepTrail.stack.length, MAX_NETWORK_TRAIL_DEPTH);
+
+  // Keşif modunda kart işaretleme (recordUndo = false) aktif destenin undoStack ve deckCursor'ını bozmamalı
+  const initialState = {
+    progress: {} as Record<string, ProgressRecord>,
+    deckCursor: createDefaultDeckCursors(),
+    undoStack: [],
+  };
+  const afterDeckSwipe = applyStatusMutation(
+    initialState,
+    a.id,
+    "biliyorum",
+    { deckId: "A1", prevCursor: 0, nextCursor: 1 },
+    BASE_TIME,
+    true
+  );
+  assert.equal(afterDeckSwipe.undoStack.length, 1);
+  assert.equal(afterDeckSwipe.undoStack[0].deckId, "A1");
+  assert.equal(afterDeckSwipe.deckCursor.A1, 1);
+
+  const afterNetworkMark = applyStatusMutation(
+    afterDeckSwipe,
+    b.id,
+    "bilmiyorum",
+    undefined,
+    BASE_TIME + 1000,
+    false
+  );
+  assert.equal(afterNetworkMark.progress[b.id]?.status, "bilmiyorum");
+  assert.equal(afterNetworkMark.deckCursor.A1, 1, "Keşif işaretlemesi deste konumunu değiştirmemeli");
+  assert.equal(afterNetworkMark.undoStack.length, 1, "Keşif işaretlemesi undoStack'i bozmamalı");
+  assert.equal(afterNetworkMark.undoStack[0].deckId, "A1");
+
+  // Kalınan yere dönünce Geri Al (Undo) hâlâ A1'deki son kartı geri alabilmeli
+  const { nextState: afterUndo, undone } = applyUndoMutation(afterNetworkMark);
+  assert.equal(undone?.id, a.id);
+  assert.equal(afterUndo.deckCursor.A1, 0);
+  assert.equal(afterUndo.progress[b.id]?.status, "bilmiyorum", "Keşifte işaretlenen kartın durumu korunmalı");
+});
+
+test("Stage 3 sentence-blocks (Blok Röntgeni): B2–C2 anlam blokları, EN→TR ters sıra haritası, rol doğruluğu ve 400 cümle korpus kapısı", () => {
+  const lexiconPath = path.resolve(
+    process.cwd(),
+    "public",
+    "data",
+    "ingilizce-lexicon.v1.json"
+  );
+  const fullBundle = JSON.parse(
+    fs.readFileSync(lexiconPath, "utf8")
+  ) as LexiconBundle;
+
+  const findCard = (word: string, track?: string) =>
+    fullBundle.items.find(
+      (it) =>
+        it.w.toLowerCase() === word.toLowerCase() &&
+        (!track || it.t === track)
+    );
+
+  // 1) Kısa cümle koruması ve blok duraklama süresi
+  assert.equal(canAnalyzeSentenceBlocks("Good morning.", "Günaydın."), false);
+  assert.equal(canAnalyzeSentenceBlocks("She opened the door.", "Kapıyı açtı."), false);
+  assert.equal(computeBlockPauseMs(NORMAL_SPEAK_RATE), 380);
+  assert.equal(computeBlockPauseMs(SLOW_SPEAK_RATE), 520);
+
+  // 2) B2 retirement — kullanıcının birebir örnek cümlesi:
+  // "Shortly after her retirement" · "from civil engineering," · "she opened" · "a community woodworking studio."
+  const retirement = findCard("retirement");
+  assert.ok(retirement);
+  assert.equal(canAnalyzeSentenceBlocks(retirement.ex, retirement.ext), true);
+  const retXray = analyzeSentenceBlocks({
+    englishSentence: retirement.ex ?? "",
+    turkishSentence: retirement.ext ?? "",
+    targetWord: retirement.w,
+    bundle: fullBundle,
+    contextItem: retirement,
+  });
+  assert.equal(retXray.blocks.length, 4);
+  assert.equal(retXray.blocks[0].enText, "Shortly after her retirement");
+  assert.equal(retXray.blocks[1].enText, "from civil engineering,");
+  assert.equal(retXray.blocks[2].enText, "she opened");
+  assert.equal(retXray.blocks[3].enText, "a community woodworking studio.");
+  assert.ok(retXray.blocks[0].trText.toLowerCase().includes("emekli"));
+  assert.ok(retXray.blocks[1].trText.toLowerCase().includes("mühendis"));
+  assert.ok(retXray.blocks[2].trText.toLowerCase().includes("açtı"));
+  assert.ok(retXray.blocks[3].trText.toLowerCase().includes("ahşap"));
+  assert.equal(retXray.hasInvertedOrder, true);
+  assert.deepEqual(retXray.turkishReadingOrder, [2, 1, 4, 3]);
+
+  // 3) C1 acoustically — 4 blok ve 1·3·4·2 ters okuma sırası
+  const acoustically = findCard("acoustically");
+  assert.ok(acoustically);
+  const acXray = analyzeSentenceBlocks({
+    englishSentence: acoustically.ex ?? "",
+    turkishSentence: acoustically.ext ?? "",
+    targetWord: acoustically.w,
+    bundle: fullBundle,
+    contextItem: acoustically,
+  });
+  assert.equal(acXray.blocks.length, 4);
+  assert.equal(acXray.blocks[0].enText, "The renovated theater");
+  assert.equal(acXray.blocks[1].enText, "is acoustically balanced");
+  assert.equal(acXray.blocks[2].enText, "from the front row");
+  assert.equal(acXray.blocks[3].enText, "to the upper balcony.");
+  assert.equal(acXray.hasInvertedOrder, true);
+  assert.deepEqual(acXray.turkishReadingOrder, [1, 3, 4, 2]);
+
+  // 4) B2 accumulate — tam 3·2·1 ters okuma sırası
+  const accumulate = findCard("accumulate");
+  assert.ok(accumulate);
+  const accXray = analyzeSentenceBlocks({
+    englishSentence: accumulate.ex ?? "",
+    turkishSentence: accumulate.ext ?? "",
+    targetWord: accumulate.w,
+    bundle: fullBundle,
+    contextItem: accumulate,
+  });
+  assert.equal(accXray.blocks.length, 3);
+  assert.equal(accXray.blocks[2].role, "condition");
+  assert.deepEqual(accXray.turkishReadingOrder, [3, 2, 1]);
+
+  // 5) Rol doğruluğu: participial adjective ("the abandoned stone lighthouse") asla fiil sanılmamalı,
+  // determiner + sonlu fiil ("The airline sent") ise Özne + Eylem olmalı
+  const abandoned = findCard("abandoned");
+  assert.ok(abandoned);
+  const abXray = analyzeSentenceBlocks({
+    englishSentence: abandoned.ex ?? "",
+    turkishSentence: abandoned.ext ?? "",
+    targetWord: abandoned.w,
+    bundle: fullBundle,
+    contextItem: abandoned,
+  });
+  const lighthouseBlock = abXray.blocks.find((b) =>
+    b.enText.toLowerCase().includes("lighthouse")
+  );
+  assert.ok(lighthouseBlock);
+  assert.equal(lighthouseBlock.role, "complement");
+
+  const acknowledge = findCard("acknowledge");
+  assert.ok(acknowledge);
+  const ackXray = analyzeSentenceBlocks({
+    englishSentence: acknowledge.ex ?? "",
+    turkishSentence: acknowledge.ext ?? "",
+    targetWord: acknowledge.w,
+    bundle: fullBundle,
+    contextItem: acknowledge,
+  });
+  assert.equal(ackXray.blocks[0].role, "subject-action");
+  assert.equal(ackXray.blocks[1].role, "complement");
+  assert.equal(ackXray.blocks[2].role, "purpose");
+
+  // 6) Atomik kalıp bütünlüğü: PV "give up" ve ED "make a decision" iki farklı bloğa bölünmemeli
+  const giveUp = findCard("give up", "PV");
+  assert.ok(giveUp);
+  const guXray = analyzeSentenceBlocks({
+    englishSentence: giveUp.ex ?? "",
+    turkishSentence: giveUp.ext ?? "",
+    targetWord: giveUp.w,
+    bundle: fullBundle,
+    contextItem: giveUp,
+  });
+  assert.ok(
+    guXray.blocks.some((b) => b.enText.toLowerCase().includes("gave up")),
+    "give up deyimsel fiili tek blok içinde bütün kalmalı"
+  );
+
+  // 6b) Tırnak ve uzun çizgi (em-dash) koruma: blok sınırlarında tek tırnak/uzun çizgi kaybolmamalı
+  const quotedRes = analyzeSentenceBlocks({
+    englishSentence:
+      "We say 'Good afternoon' between noon and about five p.m.",
+    turkishSentence:
+      "Öğle ile akşamüstü beş civarı arasında 'İyi öğleden sonralar' deriz.",
+    bundle: fullBundle,
+  });
+  assert.equal(
+    quotedRes.blocks.map((b) => b.enText).join("").replace(/\s+/g, ""),
+    "We say 'Good afternoon' between noon and about five p.m.".replace(/\s+/g, ""),
+    "Tek tırnaklar blok sınırında kaybolmamalı"
+  );
+
+  const dashRes = analyzeSentenceBlocks({
+    englishSentence: "Be careful — don't break that glass!",
+    turkishSentence: "Dikkatli ol — o bardağı kırma!",
+    bundle: fullBundle,
+  });
+  assert.equal(
+    dashRes.blocks.map((b) => b.enText).join("").replace(/\s+/g, ""),
+    "Be careful — don't break that glass!".replace(/\s+/g, ""),
+    "Boşluklu uzun çizgi (—) blok sınırında kaybolmamalı"
+  );
+
+  // 7) 400 gerçek B1–C2 cümlede kalite kapısı
+  const corpusSlice = fullBundle.items
+    .filter(
+      (it) =>
+        (it.t === "B1" || it.t === "B2" || it.t === "C1" || it.t === "C2") &&
+        canAnalyzeSentenceBlocks(it.ex, it.ext)
+    )
+    .slice(0, 400);
+
+  let multiBlock = 0;
+  let totalBlocks = 0;
+  let alignedBlocks = 0;
+  let oneWordOrphans = 0;
+  let enCharLoss = 0;
+
+  for (const it of corpusSlice) {
+    const r = analyzeSentenceBlocks({
+      englishSentence: it.ex ?? "",
+      turkishSentence: it.ext ?? "",
+      targetWord: it.w,
+      bundle: fullBundle,
+      contextItem: it,
+    });
+    if (r.blocks.length >= 2) multiBlock += 1;
+    if (
+      r.blocks.map((b) => b.enText).join("").replace(/\s+/g, "") !==
+      (it.ex ?? "").replace(/\s+/g, "")
+    ) {
+      enCharLoss += 1;
+    }
+    for (const b of r.blocks) {
+      totalBlocks += 1;
+      if (b.trText.length > 0) alignedBlocks += 1;
+      if (b.enWordIndices.length === 1) oneWordOrphans += 1;
+    }
+  }
+
+  assert.equal(enCharLoss, 0, "Hiçbir cümlede blok ayrımı karakter/noktalama kaybetmemeli");
+  assert.equal(oneWordOrphans, 0, "Hiçbir cümlede 1 kelimelik kopuk blok oluşmamalı");
+  assert.ok(
+    multiBlock / corpusSlice.length >= 0.95,
+    `Çoklu blok oranı %95 üstünde olmalı (${((multiBlock / corpusSlice.length) * 100).toFixed(1)}%)`
+  );
+  assert.ok(
+    alignedBlocks / totalBlocks >= 0.95,
+    `Türkçe blok eşleşme oranı %95 üstünde olmalı (${((alignedBlocks / totalBlocks) * 100).toFixed(1)}%)`
+  );
+});
+
 
 
 

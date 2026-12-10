@@ -66,6 +66,7 @@ export interface SentenceCarouselProps {
   readingMode?: SentenceReadingMode;
   onManualSpeak?: () => void;
   onActiveSpeakTextChange?: (target: ActiveExampleTarget | undefined) => void;
+  onActiveSlideChange?: (slide: SentenceSlide | undefined) => void;
 }
 
 /**
@@ -80,6 +81,7 @@ export const SentenceCarousel = memo(function SentenceCarousel({
   readingMode = "color-sync",
   onManualSpeak,
   onActiveSpeakTextChange,
+  onActiveSlideChange,
 }: SentenceCarouselProps) {
   const [navState, setNavState] = useState<{ index: number; direction: number }>({
     index: 0,
@@ -106,6 +108,7 @@ export const SentenceCarousel = memo(function SentenceCarousel({
   );
 
   useEffect(() => {
+    onActiveSlideChange?.(activeSlide);
     if (!activeSlide) {
       onActiveSpeakTextChange?.(undefined);
       return;
@@ -118,7 +121,7 @@ export const SentenceCarousel = memo(function SentenceCarousel({
         text: t.en,
       })),
     });
-  }, [activeSlide, onActiveSpeakTextChange]);
+  }, [activeSlide, onActiveSlideChange, onActiveSpeakTextChange]);
 
   const goTo = useCallback(
     (targetIndex: number) => {

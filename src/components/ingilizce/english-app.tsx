@@ -304,6 +304,13 @@ export function EnglishApp() {
     [store]
   );
 
+  const handleMarkNetworkStatus = useCallback(
+    (id: string, status: Extract<MasteryStatus, "biliyorum" | "bilmiyorum">) => {
+      store.setStatus(id, status, undefined, { recordUndo: false });
+    },
+    [store]
+  );
+
   const handleOpenSettings = useCallback(() => {
     setSettingsOpen(true);
   }, []);
@@ -417,6 +424,7 @@ export function EnglishApp() {
                     onToggleOrder={handleToggleOrder}
                     onReshuffle={handleReshuffle}
                     onCommitStatus={store.setStatus}
+                    onMarkNetworkStatus={handleMarkNetworkStatus}
                     onUndo={store.undo}
                   />
                   </m.div>

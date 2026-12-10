@@ -139,6 +139,9 @@ let sharedAudioContext: AudioContext | null = null;
 let activeBufferSource: AudioBufferSourceNode | null = null;
 let activeAbortController: AbortController | null = null;
 let activeSessionId = 0;
+let activeBlockSequenceId = 0;
+let activeBlockPauseTimer: ReturnType<typeof setTimeout> | null = null;
+let activeBlockSequenceCleanup: (() => void) | null = null;
 let legacyCacheCleaned = false;
 
 const LOCAL_NEURAL_LEAD_SILENCE_MS = 95;
@@ -720,7 +723,24 @@ function stopBufferAudioSource(): void {
   }
 }
 
-export function stopSpeech(): void {
+function cancelActiveBlockSequence(): void {
+  activeBlockSequenceId += 1;
+  if (activeBlockPauseTimer !== null) {
+    clearTimeout(activeBlockPauseTimer);
+    activeBlockPauseTimer = null;
+  }
+  const cleanup = activeBlockSequenceCleanup;
+  activeBlockSequenceCleanup = null;
+  if (cleanup) {
+    try {
+      cleanup();
+    } catch {
+      // Abone temizleme hatası akışı kesmesin.
+    }
+  }
+}
+
+function stopPlaybackPrimitives(): void {
   activeSessionId += 1;
   cancelTrackingRaf();
   publishSpeechProgress(null);
@@ -740,6 +760,11 @@ export function stopSpeech(): void {
   } catch {
     // Sessiz geçilir.
   }
+}
+
+export function stopSpeech(): void {
+  cancelActiveBlockSequence();
+  stopPlaybackPrimitives();
 }
 
 function normalizeRateBucket(rate: number): number {
@@ -1524,6 +1549,14 @@ export function prefetchSpeech(
 }
 
 export function speakText(text: string, opts: SpeakOptions): boolean {
+  return speakTextInternal(text, opts, true);
+}
+
+function speakTextInternal(
+  text: string,
+  opts: SpeakOptions,
+  cancelBlockSeq: boolean
+): boolean {
   const cleanText = text.replace(/\s+/g, " ").trim();
   if (!cleanText) {
     return false;
@@ -1539,7 +1572,11 @@ export function speakText(text: string, opts: SpeakOptions): boolean {
           opts.voice ?? (opts.engine ? undefined : activePrefs.voice)
         );
 
-  stopSpeech();
+  if (cancelBlockSeq) {
+    stopSpeech();
+  } else {
+    stopPlaybackPrimitives();
+  }
   const sessionId = activeSessionId;
 
   if (engine === "browser") {
@@ -1665,6 +1702,125 @@ export function speakText(text: string, opts: SpeakOptions): boolean {
       opts.onError?.(message);
       opts.onEnd?.();
     }
+  })();
+
+  return true;
+}
+
+export interface SpeakBlocksOptions {
+  accent: TtsAccent;
+  rate: number;
+  pauseMs?: number;
+  startIndex?: number;
+  onBlockStart?: (index: number) => void;
+  onBlockEnd?: (index: number) => void;
+  onFinish?: () => void;
+}
+
+/**
+ * Blok Röntgeni duraksamalı okuma için konuşma hızına göre doğal nefes boşluğu (ms).
+ */
+export function computeBlockPauseMs(rate: number): number {
+  return rate < 0.85 ? 520 : 380;
+}
+
+/**
+ * Cümle anlam bloklarını aralarında doğal nefes boşluğuyla sırayla seslendirir.
+ * Herhangi bir `stopSpeech()` çağrısı (kart değiştirme, kapatma, başka hoparlör) akışı anında keser.
+ */
+export function speakBlocksSequentially(
+  blocks: readonly string[],
+  opts: SpeakBlocksOptions
+): boolean {
+  const cleaned = blocks.map((b) => b.replace(/\s+/g, " ").trim());
+  if (cleaned.length === 0 || cleaned.every((b) => !b)) {
+    return false;
+  }
+
+  stopSpeech();
+  const seqId = activeBlockSequenceId;
+  const pauseMs = opts.pauseMs ?? computeBlockPauseMs(opts.rate);
+  const startIdx = Math.max(0, Math.min(cleaned.length - 1, opts.startIndex ?? 0));
+
+  let finished = false;
+  const notifyFinish = () => {
+    if (finished) return;
+    finished = true;
+    if (activeBlockSequenceCleanup === notifyFinish) {
+      activeBlockSequenceCleanup = null;
+    }
+    opts.onFinish?.();
+  };
+  activeBlockSequenceCleanup = notifyFinish;
+
+  const waitPause = (ms: number): Promise<boolean> =>
+    new Promise((resolve) => {
+      if (seqId !== activeBlockSequenceId) {
+        resolve(false);
+        return;
+      }
+      activeBlockPauseTimer = setTimeout(() => {
+        activeBlockPauseTimer = null;
+        resolve(seqId === activeBlockSequenceId);
+      }, ms);
+    });
+
+  const playOneBlock = (text: string, blockIdx: number): Promise<boolean> =>
+    new Promise((resolve) => {
+      if (seqId !== activeBlockSequenceId) {
+        resolve(false);
+        return;
+      }
+      if (!text) {
+        resolve(true);
+        return;
+      }
+
+      let settled = false;
+      const done = () => {
+        if (settled) return;
+        settled = true;
+        opts.onBlockEnd?.(blockIdx);
+        resolve(seqId === activeBlockSequenceId);
+      };
+
+      const started = speakTextInternal(
+        text,
+        {
+          accent: opts.accent,
+          rate: opts.rate,
+          onEnd: done,
+          onError: done,
+        },
+        false
+      );
+      if (!started) {
+        done();
+      }
+    });
+
+  void (async () => {
+    for (let i = startIdx; i < cleaned.length; i += 1) {
+      if (seqId !== activeBlockSequenceId) break;
+      const text = cleaned[i];
+      if (!text) continue;
+
+      opts.onBlockStart?.(i);
+
+      // Sonraki bloğu yerel nöral önbellekte önceden hazırla (0 ms geçiş için)
+      if (i + 1 < cleaned.length && cleaned[i + 1]) {
+        prefetchSpeech(cleaned[i + 1], opts.accent);
+      }
+
+      const ok = await playOneBlock(text, i);
+      if (!ok || seqId !== activeBlockSequenceId) break;
+
+      if (i < cleaned.length - 1) {
+        const cont = await waitPause(pauseMs);
+        if (!cont) break;
+      }
+    }
+    notifyFinish();
   })();
 
   return true;

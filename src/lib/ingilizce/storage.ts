@@ -315,7 +315,8 @@ export function applyStatusMutation(
   id: string,
   status: MasteryStatus,
   cursorAdvance?: CursorAdvanceOptions,
-  now = Date.now()
+  now = Date.now(),
+  recordUndo = true
 ): ProgressMutationState {
   const prev = state.progress[id];
   const nextRecord: ProgressRecord = {
@@ -340,6 +341,14 @@ export function applyStatusMutation(
           ),
         }
       : state.deckCursor;
+
+  if (!recordUndo) {
+    return {
+      progress: nextProgress,
+      deckCursor: nextCursors,
+      undoStack: state.undoStack,
+    };
+  }
 
   const entry: UndoEntry = {
     id,
@@ -412,7 +421,8 @@ export interface UseEnglishStoreResult {
   setStatus: (
     id: string,
     status: MasteryStatus,
-    cursorAdvance?: CursorAdvanceOptions
+    cursorAdvance?: CursorAdvanceOptions,
+    options?: { recordUndo?: boolean }
   ) => void;
   setDeckCursor: (deckId: DeckId, cursor: number) => void;
   undo: () => UndoEntry | undefined;
@@ -570,7 +580,8 @@ export function useEnglishStore(): UseEnglishStoreResult {
     (
       id: string,
       status: MasteryStatus,
-      cursorAdvance?: CursorAdvanceOptions
+      cursorAdvance?: CursorAdvanceOptions,
+      options?: { recordUndo?: boolean }
     ) => {
       const next = applyStatusMutation(
         {
@@ -580,7 +591,9 @@ export function useEnglishStore(): UseEnglishStoreResult {
         },
         id,
         status,
-        cursorAdvance
+        cursorAdvance,
+        Date.now(),
+        options?.recordUndo ?? true
       );
 
       stateRef.current.progress = next.progress;
