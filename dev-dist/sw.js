@@ -78,12 +78,12 @@ define(['./workbox-5d155c7a'], (function (workbox) { 'use strict';
    */
   workbox.precacheAndRoute([{
     "url": "/index.html",
-    "revision": "0.6therr1rmcg"
+    "revision": "0.1fooo56bm5g"
   }], {});
   workbox.cleanupOutdatedCaches();
   workbox.registerRoute(new workbox.NavigationRoute(workbox.createHandlerBoundToURL("/index.html"), {
     allowlist: [/^\/$/],
-    denylist: [/^\/api\//]
+    denylist: [/^\/api\//, /^\/piper-wasm\//, /^\/voice-samples\//]
   }));
   workbox.registerRoute(/\/data\/ingilizce-lexicon\.v1\.json/i, new workbox.CacheFirst({
     "cacheName": "ingilizce-lexicon-v1",
@@ -104,7 +104,7 @@ define(['./workbox-5d155c7a'], (function (workbox) { 'use strict';
     })]
   }), 'GET');
   workbox.registerRoute(/\/piper-wasm\/.*/i, new workbox.CacheFirst({
-    "cacheName": "piper-wasm-runtime-v1",
+    "cacheName": "piper-wasm-runtime-v2",
     "matchOptions": {
       "ignoreSearch": true
     },

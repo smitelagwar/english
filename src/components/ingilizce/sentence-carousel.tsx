@@ -126,6 +126,7 @@ export const SentenceCarousel = memo(function SentenceCarousel({
   const goTo = useCallback(
     (targetIndex: number) => {
       const clamped = clampSlideIndex(targetIndex, total);
+      if (clamped === activeIndex) return;
       setNavState((prev) => {
         if (clamped === prev.index) return prev;
         return {
@@ -145,7 +146,7 @@ export const SentenceCarousel = memo(function SentenceCarousel({
         }
       }
     },
-    [total, wordLookup]
+    [activeIndex, total, wordLookup]
   );
 
   const handleDragStart = useCallback(() => {

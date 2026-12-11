@@ -1,6 +1,6 @@
 "use client";
 
-import { memo, useEffect, useRef, useState } from "react";
+import { memo, useEffect, useId, useRef, useState } from "react";
 import {
   animate,
   m,
@@ -54,6 +54,8 @@ export const MasteryDial = memo(function MasteryDial({
   onOpenWeak,
 }: MasteryDialProps) {
   const prefersReduced = useReducedMotion();
+  const uid = useId();
+  const gradientId = `runmo-dial-grad-${uid}`;
   const remainingCount = Math.max(0, totalCount - knownCount);
   const rawRatio = totalCount > 0 ? Math.min(1, knownCount / totalCount) : 0;
   // Küçük ilerlemeler bile dial üzerinde parlak bir başlangıç kıvılcımı gösterir.
@@ -130,7 +132,7 @@ export const MasteryDial = memo(function MasteryDial({
           >
             <defs>
               <linearGradient
-                id="runmo-dial-gradient"
+                id={gradientId}
                 x1="0%"
                 y1="0%"
                 x2="100%"
@@ -140,21 +142,6 @@ export const MasteryDial = memo(function MasteryDial({
                 <stop offset="55%" stopColor="#f59e0b" />
                 <stop offset="100%" stopColor="#eab308" />
               </linearGradient>
-              <filter
-                id="runmo-dial-glow"
-                x="-25%"
-                y="-25%"
-                width="150%"
-                height="150%"
-              >
-                <feDropShadow
-                  dx="0"
-                  dy="0"
-                  stdDeviation="4.5"
-                  floodColor="#f5b800"
-                  floodOpacity="0.42"
-                />
-              </filter>
             </defs>
 
             {/* Outer subtle perimeter tick marks (module-level precomputed) */}
@@ -187,32 +174,57 @@ export const MasteryDial = memo(function MasteryDial({
               className="text-foreground/[0.07]"
             />
 
-            {/* Illuminated animated amber progress arc (or luminous 12-o'clock starter spark) */}
+            {/* Illuminated animated amber progress arc (lightweight double-stroke halo — zero CPU SVG feDropShadow) */}
             {visualRatio > 0 ? (
-              <m.circle
-                cx={CENTER}
-                cy={CENTER}
-                r={RADIUS}
-                fill="none"
-                stroke="url(#runmo-dial-gradient)"
-                strokeWidth={STROKE_WIDTH}
-                strokeLinecap="round"
-                filter="url(#runmo-dial-glow)"
-                initial={{ pathLength: prefersReduced ? visualRatio : 0 }}
-                animate={{ pathLength: visualRatio }}
-                transition={SPRING_DIAL_DRAW}
-              />
+              <>
+                <m.circle
+                  cx={CENTER}
+                  cy={CENTER}
+                  r={RADIUS}
+                  fill="none"
+                  stroke={`url(#${gradientId})`}
+                  strokeWidth={STROKE_WIDTH + 6}
+                  strokeLinecap="round"
+                  opacity={0.18}
+                  initial={{ pathLength: prefersReduced ? visualRatio : 0 }}
+                  animate={{ pathLength: visualRatio }}
+                  transition={SPRING_DIAL_DRAW}
+                />
+                <m.circle
+                  cx={CENTER}
+                  cy={CENTER}
+                  r={RADIUS}
+                  fill="none"
+                  stroke={`url(#${gradientId})`}
+                  strokeWidth={STROKE_WIDTH}
+                  strokeLinecap="round"
+                  initial={{ pathLength: prefersReduced ? visualRatio : 0 }}
+                  animate={{ pathLength: visualRatio }}
+                  transition={SPRING_DIAL_DRAW}
+                />
+              </>
             ) : (
-              <m.circle
-                cx={CENTER + RADIUS}
-                cy={CENTER}
-                r={4.2}
-                fill="url(#runmo-dial-gradient)"
-                filter="url(#runmo-dial-glow)"
-                initial={prefersReduced ? false : { scale: 0.4, opacity: 0 }}
-                animate={{ scale: 1, opacity: 1 }}
-                transition={{ duration: 0.48, delay: 0.14, ease: EASE_OUT_EXPO }}
-              />
+              <>
+                <m.circle
+                  cx={CENTER + RADIUS}
+                  cy={CENTER}
+                  r={8.5}
+                  fill={`url(#${gradientId})`}
+                  opacity={0.22}
+                  initial={prefersReduced ? false : { scale: 0.4, opacity: 0 }}
+                  animate={{ scale: 1, opacity: 0.22 }}
+                  transition={{ duration: 0.44, delay: 0.1, ease: EASE_OUT_EXPO }}
+                />
+                <m.circle
+                  cx={CENTER + RADIUS}
+                  cy={CENTER}
+                  r={4.2}
+                  fill={`url(#${gradientId})`}
+                  initial={prefersReduced ? false : { scale: 0.4, opacity: 0 }}
+                  animate={{ scale: 1, opacity: 1 }}
+                  transition={{ duration: 0.44, delay: 0.1, ease: EASE_OUT_EXPO }}
+                />
+              </>
             )}
           </svg>
 

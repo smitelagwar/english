@@ -1,7 +1,9 @@
 "use client";
 
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { m, useReducedMotion } from "motion/react";
 import { Play, Square, Volume2, X } from "lucide-react";
+import { EASE_OUT_EXPO, SPRING_BUTTON } from "@/lib/ingilizce/motion-presets";
 import {
   analyzeSentenceBlocks,
   canAnalyzeSentenceBlocks,
@@ -147,6 +149,7 @@ export const SentenceXrayPanel = memo(function SentenceXrayPanel({
   onClose,
   variant = "overlay",
 }: SentenceXrayPanelProps) {
+  const prefersReduced = Boolean(useReducedMotion());
   const eligibleTurns = useMemo(
     () =>
       dialogueTurns
@@ -366,8 +369,10 @@ export const SentenceXrayPanel = memo(function SentenceXrayPanel({
 
         <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
           {/* Hız geçişi: 1× / 0.68× */}
-          <button
+          <m.button
             type="button"
+            whileTap={prefersReduced ? undefined : { scale: 0.93 }}
+            transition={SPRING_BUTTON}
             data-testid="xray-speed-toggle"
             onClick={() => setSlowBlocks((prev) => !prev)}
             aria-pressed={slowBlocks}
@@ -377,22 +382,24 @@ export const SentenceXrayPanel = memo(function SentenceXrayPanel({
                 : "Normal blok hızı (1×) — yavaşa geç"
             }
             className={cn(
-              "inline-flex min-h-[32px] items-center justify-center rounded-lg px-2 font-mono text-[11px] font-medium tabular-nums whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
+              "inline-flex min-h-[32px] cursor-pointer items-center justify-center rounded-lg px-2 font-mono text-[11px] font-medium tabular-nums whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
               slowBlocks
                 ? "bg-sky-500/15 text-sky-700 ring-1 ring-sky-500/35 dark:text-sky-300"
                 : "bg-foreground/[0.05] text-muted-foreground hover:text-foreground"
             )}
           >
             {slowBlocks ? "0.68×" : "1×"}
-          </button>
+          </m.button>
 
           {/* Duraksamalı blok blok dinle / Durdur */}
-          <button
+          <m.button
             type="button"
+            whileTap={prefersReduced ? undefined : { scale: 0.95 }}
+            transition={SPRING_BUTTON}
             data-testid="xray-play-blocks-btn"
             onClick={handleToggleSequence}
             className={cn(
-              "inline-flex min-h-[32px] items-center gap-1.5 rounded-lg px-2 sm:px-2.5 text-xs font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
+              "inline-flex min-h-[32px] cursor-pointer items-center gap-1.5 rounded-lg px-2 sm:px-2.5 text-xs font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
               isSequencePlaying
                 ? "bg-amber-500/18 text-amber-800 ring-1 ring-amber-500/40 dark:text-amber-200"
                 : "bg-foreground/[0.07] text-foreground hover:bg-foreground/[0.12]"
@@ -410,18 +417,20 @@ export const SentenceXrayPanel = memo(function SentenceXrayPanel({
                 <span className="hidden sm:inline">Blok blok dinle</span>
               </>
             )}
-          </button>
+          </m.button>
 
           {isOverlay && onClose ? (
-            <button
+            <m.button
               type="button"
+              whileTap={prefersReduced ? undefined : { scale: 0.92 }}
+              transition={SPRING_BUTTON}
               data-testid="card-xray-close"
               onClick={onClose}
               aria-label="Blok röntgenini kapat"
-              className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-foreground/[0.06] hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring"
+              className="inline-flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-foreground/[0.06] hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring"
             >
               <X className="h-4 w-4" aria-hidden="true" />
-            </button>
+            </m.button>
           ) : null}
         </div>
       </div>
@@ -623,13 +632,23 @@ export const SentenceXrayPanel = memo(function SentenceXrayPanel({
           data-testid="xray-block-list"
           className="divide-y divide-border/50 pt-1"
         >
-          {analysis.blocks.map((block) => {
+          {analysis.blocks.map((block, rowIdx) => {
             const toneStyle = TONE_STYLES[block.tone];
             const isActive = focusedBlockIndex === block.index;
             const isSpeakingThis = playingBlockIndex === block.index;
 
             return (
-              <li key={block.index} className="py-1">
+              <m.li
+                key={block.index}
+                initial={prefersReduced ? false : { opacity: 0, y: 5 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{
+                  duration: 0.16,
+                  delay: prefersReduced ? 0 : Math.min(0.11, rowIdx * 0.022),
+                  ease: EASE_OUT_EXPO,
+                }}
+                className="py-1"
+              >
                 <div
                   data-testid={`xray-row-${block.index}`}
                   data-active={isActive ? "true" : "false"}
@@ -687,16 +706,27 @@ export const SentenceXrayPanel = memo(function SentenceXrayPanel({
                     aria-label={`${block.number}. bloğu dinle: ${block.enText}`}
                     title="Bu bloğu dinle"
                     className={cn(
-                      "mt-0.5 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
+                      "mt-0.5 inline-flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center rounded-full transition-colors focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
                       isSpeakingThis
                         ? "bg-amber-500/18 text-amber-700 dark:text-amber-300"
                         : "text-muted-foreground/75 hover:bg-foreground/[0.07] hover:text-foreground"
                     )}
                   >
-                    <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
+                    {isSpeakingThis && !prefersReduced ? (
+                      <span
+                        aria-hidden="true"
+                        className="inline-flex h-3 w-3.5 items-end justify-center gap-[2px]"
+                      >
+                        <span className="audio-eq-bar audio-eq-bar-1 h-full w-[2px] rounded-full bg-current" />
+                        <span className="audio-eq-bar audio-eq-bar-2 h-full w-[2px] rounded-full bg-current" />
+                        <span className="audio-eq-bar audio-eq-bar-3 h-full w-[2px] rounded-full bg-current" />
+                      </span>
+                    ) : (
+                      <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
+                    )}
                   </button>
                 </div>
-              </li>
+              </m.li>
             );
           })}
         </ul>

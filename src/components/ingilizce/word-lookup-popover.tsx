@@ -20,6 +20,7 @@ import {
 } from "motion/react";
 import { ArrowLeft, ArrowUpRight, ChevronRight, X } from "lucide-react";
 import {
+  shouldCloseOnViewportResize,
   shouldDismissSheetDrag,
   SPRING_POPOVER,
   SPRING_SHEET,
@@ -219,6 +220,8 @@ export function WordLookupProvider({
       return false;
     }
   });
+  const hasUsedLookupRef = useRef(hasUsedLookup);
+  hasUsedLookupRef.current = hasUsedLookup;
   const popoverRef = useRef<HTMLDivElement | null>(null);
   const sheetDragControls = useDragControls();
   const navigatorStackRef = useRef<WordLookupCardNavigator[]>([]);
@@ -239,7 +242,8 @@ export function WordLookupProvider({
   );
 
   const markLookupUsed = useCallback(() => {
-    if (!hasUsedLookup) {
+    if (!hasUsedLookupRef.current) {
+      hasUsedLookupRef.current = true;
       setHasUsedLookup(true);
       try {
         window.localStorage.setItem(LOOKUP_HINT_SEEN_KEY, "1");
@@ -247,7 +251,7 @@ export function WordLookupProvider({
         // Depolama erişilemiyorsa sessizce geç
       }
     }
-  }, [hasUsedLookup]);
+  }, []);
 
   const closeLookup = useCallback(() => {
     activeRef.current = null;
@@ -298,37 +302,41 @@ export function WordLookupProvider({
     }) => {
       markLookupUsed();
 
-      setActive((prev) => {
-        if (prev && prev.id === tokenId && !prev.parentPhrase) {
-          return null;
-        }
-        const rect = anchorEl.getBoundingClientRect();
-        const result = lookupEnglishWord(word, bundle, {
-          sentence,
-          wordIndex,
-          isHighlighted,
-          contextItem,
-        });
-        return {
-          id: tokenId,
-          scopeKey,
-          selectionTone,
-          result,
-          sentence,
-          wordIndex,
-          isHighlighted,
-          contextItem,
-          sourceDirection: "en-to-tr",
-          anchorRect: {
-            top: rect.top,
-            bottom: rect.bottom,
-            left: rect.left,
-            width: rect.width,
-          },
-          accent,
-          rate,
-        };
+      const current = activeRef.current;
+      if (current && current.id === tokenId && !current.parentPhrase) {
+        activeRef.current = null;
+        setActive(null);
+        return;
+      }
+
+      const rect = anchorEl.getBoundingClientRect();
+      const result = lookupEnglishWord(word, bundle, {
+        sentence,
+        wordIndex,
+        isHighlighted,
+        contextItem,
       });
+      const next: ActiveWordLookup = {
+        id: tokenId,
+        scopeKey,
+        selectionTone,
+        result,
+        sentence,
+        wordIndex,
+        isHighlighted,
+        contextItem,
+        sourceDirection: "en-to-tr",
+        anchorRect: {
+          top: rect.top,
+          bottom: rect.bottom,
+          left: rect.left,
+          width: rect.width,
+        },
+        accent,
+        rate,
+      };
+      activeRef.current = next;
+      setActive(next);
     },
     [bundle, markLookupUsed]
   );
@@ -359,33 +367,37 @@ export function WordLookupProvider({
     }) => {
       markLookupUsed();
 
-      setActive((prev) => {
-        if (prev && prev.id === selectionId && !prev.parentPhrase) {
-          return null;
-        }
-        const rect = anchorEl.getBoundingClientRect();
-        const result = lookupPhraseChunk(chunk, bundle, sentence);
-        return {
-          id: selectionId,
-          scopeKey,
-          selectionTone,
-          result,
-          sentence,
-          wordIndex: chunk.wordIndices[0],
-          isHighlighted,
-          contextItem,
-          chunk,
-          sourceDirection: "en-to-tr",
-          anchorRect: {
-            top: rect.top,
-            bottom: rect.bottom,
-            left: rect.left,
-            width: rect.width,
-          },
-          accent,
-          rate,
-        };
-      });
+      const current = activeRef.current;
+      if (current && current.id === selectionId && !current.parentPhrase) {
+        activeRef.current = null;
+        setActive(null);
+        return;
+      }
+
+      const rect = anchorEl.getBoundingClientRect();
+      const result = lookupPhraseChunk(chunk, bundle, sentence);
+      const next: ActiveWordLookup = {
+        id: selectionId,
+        scopeKey,
+        selectionTone,
+        result,
+        sentence,
+        wordIndex: chunk.wordIndices[0],
+        isHighlighted,
+        contextItem,
+        chunk,
+        sourceDirection: "en-to-tr",
+        anchorRect: {
+          top: rect.top,
+          bottom: rect.bottom,
+          left: rect.left,
+          width: rect.width,
+        },
+        accent,
+        rate,
+      };
+      activeRef.current = next;
+      setActive(next);
     },
     [bundle, markLookupUsed]
   );
@@ -421,43 +433,47 @@ export function WordLookupProvider({
       const selectionTone: TurkishAlignmentTone =
         readingMode === "color-sync" ? target.tone : "default";
 
-      setActive((prev) => {
-        if (prev && prev.id === selectionId && !prev.parentPhrase) {
-          return null;
-        }
-        const rect = anchorEl.getBoundingClientRect();
-        const sentenceEl = anchorEl.closest("p");
-        const sentenceBottom = sentenceEl
-          ? sentenceEl.getBoundingClientRect().bottom
+      const current = activeRef.current;
+      if (current && current.id === selectionId && !current.parentPhrase) {
+        activeRef.current = null;
+        setActive(null);
+        return;
+      }
+
+      const rect = anchorEl.getBoundingClientRect();
+      const sentenceEl = anchorEl.closest("p");
+      const sentenceBottom = sentenceEl
+        ? sentenceEl.getBoundingClientRect().bottom
+        : rect.bottom;
+      const effectiveBottom =
+        sentenceBottom > rect.bottom && sentenceBottom - rect.bottom <= 72
+          ? sentenceBottom
           : rect.bottom;
-        const effectiveBottom =
-          sentenceBottom > rect.bottom && sentenceBottom - rect.bottom <= 72
-            ? sentenceBottom
-            : rect.bottom;
-        return {
-          id: selectionId,
-          scopeKey,
-          selectionTone,
-          result: target.lookupResult,
-          sentence,
-          wordIndex: target.enWordIndices[0],
-          isHighlighted: target.isHighlighted,
-          contextItem,
-          chunk: target.chunk,
-          sourceDirection: "tr-to-en",
-          matchedTurkishWordIndices: target.matchedTurkishWordIndices,
-          matchedTurkishPhrase: target.matchedTurkishPhrase,
-          preferBelow: true,
-          anchorRect: {
-            top: rect.top,
-            bottom: effectiveBottom,
-            left: rect.left,
-            width: rect.width,
-          },
-          accent,
-          rate,
-        };
-      });
+      const next: ActiveWordLookup = {
+        id: selectionId,
+        scopeKey,
+        selectionTone,
+        result: target.lookupResult,
+        sentence,
+        wordIndex: target.enWordIndices[0],
+        isHighlighted: target.isHighlighted,
+        contextItem,
+        chunk: target.chunk,
+        sourceDirection: "tr-to-en",
+        matchedTurkishWordIndices: target.matchedTurkishWordIndices,
+        matchedTurkishPhrase: target.matchedTurkishPhrase,
+        preferBelow: true,
+        anchorRect: {
+          top: rect.top,
+          bottom: effectiveBottom,
+          left: rect.left,
+          width: rect.width,
+        },
+        accent,
+        rate,
+      };
+      activeRef.current = next;
+      setActive(next);
     },
     [markLookupUsed]
   );
@@ -536,8 +552,20 @@ export function WordLookupProvider({
       closeLookup();
     };
 
+    const initialViewport = {
+      width: window.innerWidth,
+      height: window.innerHeight,
+    };
+
     const handleResize = () => {
-      closeLookup();
+      if (
+        shouldCloseOnViewportResize(initialViewport, {
+          width: window.innerWidth,
+          height: window.innerHeight,
+        })
+      ) {
+        closeLookup();
+      }
     };
 
     document.addEventListener("pointerdown", handlePointerDown, true);

@@ -1,6 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { configureSpeechPreferences } from "./speech";
 import { mergeProgressMaps } from "./sync";
 import { isThemeMode } from "./theme";
 import {
@@ -531,6 +532,11 @@ export function useEnglishStore(): UseEnglishStoreResult {
         const nextProgress = migrateProgressMap(snap.progress);
         const nextSettings = normalizeSettings(snap.settings);
         const nextCursors = normalizeDeckCursors(snap.deckCursor);
+        configureSpeechPreferences({
+          engine: nextSettings.ttsEngine,
+          voice: nextSettings.ttsVoice,
+          turkishVoice: nextSettings.ttsTurkishVoice,
+        });
         stateRef.current = {
           progress: nextProgress,
           settings: nextSettings,
@@ -611,6 +617,7 @@ export function useEnglishStore(): UseEnglishStoreResult {
   const setDeckCursor = useCallback(
     (deckId: DeckId, cursor: number) => {
       const safe = Math.max(0, Math.floor(cursor));
+      if (stateRef.current.deckCursor[deckId] === safe) return;
       const nextCursors: DeckCursorMap = {
         ...stateRef.current.deckCursor,
         [deckId]: safe,
@@ -647,6 +654,11 @@ export function useEnglishStore(): UseEnglishStoreResult {
         ...stateRef.current.settings,
         ...patch,
       });
+      configureSpeechPreferences({
+        engine: nextSettings.ttsEngine,
+        voice: nextSettings.ttsVoice,
+        turkishVoice: nextSettings.ttsTurkishVoice,
+      });
       stateRef.current.settings = nextSettings;
       setSettings(nextSettings);
       schedulePersist();
@@ -671,6 +683,11 @@ export function useEnglishStore(): UseEnglishStoreResult {
         const nextSettings = normalizeSettings({
           ...stateRef.current.settings,
           ...incomingSettings,
+        });
+        configureSpeechPreferences({
+          engine: nextSettings.ttsEngine,
+          voice: nextSettings.ttsVoice,
+          turkishVoice: nextSettings.ttsTurkishVoice,
         });
         stateRef.current.settings = nextSettings;
         setSettings(nextSettings);
@@ -705,17 +722,32 @@ export function useEnglishStore(): UseEnglishStoreResult {
     flushPersist();
   }, [flushPersist]);
 
-  return {
-    hydrated,
-    progress,
-    settings,
-    deckCursor,
-    undoStack,
-    setStatus,
-    setDeckCursor,
-    undo,
-    updateSettings,
-    mergeImportedProgress,
-    resetAllProgress,
-  };
+  return useMemo(
+    () => ({
+      hydrated,
+      progress,
+      settings,
+      deckCursor,
+      undoStack,
+      setStatus,
+      setDeckCursor,
+      undo,
+      updateSettings,
+      mergeImportedProgress,
+      resetAllProgress,
+    }),
+    [
+      hydrated,
+      progress,
+      settings,
+      deckCursor,
+      undoStack,
+      setStatus,
+      setDeckCursor,
+      undo,
+      updateSettings,
+      mergeImportedProgress,
+      resetAllProgress,
+    ]
+  );
 }

@@ -80,6 +80,11 @@ export interface SpeakOptions {
   onDownloadProgress?: (progress: LocalNeuralDownloadProgress) => void;
   onStart?: () => void;
   onEnd?: () => void;
+  /**
+   * Başka bir seslendirme başladığında veya stopSpeech() çağrıldığında
+   * (doğal bitiş yerine kesintide) çağrılır; hoparlör UI durumunu anında sıfırlar.
+   */
+  onCancel?: () => void;
   onFallback?: (info: {
     from: TtsEngineId;
     to: TtsEngineId;
@@ -93,6 +98,7 @@ export interface VoiceSampleOptions {
   onLoading?: () => void;
   onStart?: () => void;
   onEnd?: () => void;
+  onCancel?: () => void;
   onError?: (message: string) => void;
 }
 
@@ -139,6 +145,7 @@ let sharedAudioContext: AudioContext | null = null;
 let activeBufferSource: AudioBufferSourceNode | null = null;
 let activeAbortController: AbortController | null = null;
 let activeSessionId = 0;
+let activeSessionCancelCallback: (() => void) | null = null;
 let activeBlockSequenceId = 0;
 let activeBlockPauseTimer: ReturnType<typeof setTimeout> | null = null;
 let activeBlockSequenceCleanup: (() => void) | null = null;
@@ -745,6 +752,16 @@ function stopPlaybackPrimitives(): void {
   cancelTrackingRaf();
   publishSpeechProgress(null);
 
+  const prevCancel = activeSessionCancelCallback;
+  activeSessionCancelCallback = null;
+  if (prevCancel) {
+    try {
+      prevCancel();
+    } catch {
+      // Önceki oturumun iptal geri çağrısı yeni seslendirmeyi engellemesin.
+    }
+  }
+
   if (activeAbortController) {
     activeAbortController.abort();
     activeAbortController = null;
@@ -846,20 +863,25 @@ async function deletePersistentAudioBlob(cacheKey: string): Promise<void> {
 
 async function writePersistentAudioBlob(
   cacheKey: string,
-  blob: Blob
+  blob: Blob,
+  voiceId?: string
 ): Promise<void> {
   cleanupLegacyCacheOnce();
   if (typeof caches === "undefined" || blob.size < 64) return;
   try {
     const cache = await caches.open(CLIENT_CACHE_NAME);
     const reqUrl = await toCacheRequestUrl(cacheKey);
+    const headers: Record<string, string> = {
+      "Content-Type": blob.type || "audio/wav",
+      "X-Audio-Size": String(blob.size),
+    };
+    if (voiceId) {
+      headers["X-Voice-Id"] = voiceId;
+    }
     await cache.put(
       reqUrl,
       new Response(blob, {
-        headers: {
-          "Content-Type": blob.type || "audio/wav",
-          "X-Audio-Size": String(blob.size),
-        },
+        headers,
       })
     );
 
@@ -908,6 +930,37 @@ export async function clearCachedAudio(): Promise<void> {
       caches.delete(CLIENT_CACHE_NAME),
       ...LEGACY_CACHE_NAMES.map((name) => caches.delete(name)),
     ]);
+  } catch {
+    // Sessiz geçilir.
+  }
+}
+
+/**
+ * Belirli bir ses modeli silindiğinde o sese ait bellek ve kalıcı ses
+ * önbelleği kayıtlarını temizler; böylece silinen ses önbellekten çalmaya devam etmez.
+ */
+export async function clearCachedAudioForVoice(voiceId: string): Promise<void> {
+  const prefix = `local-neural|${voiceId}|`;
+  for (const key of Array.from(memoryAudioCache.keys())) {
+    if (key.startsWith(prefix)) {
+      memoryAudioCache.delete(key);
+    }
+  }
+  if (typeof caches === "undefined") return;
+  try {
+    const cache = await caches.open(CLIENT_CACHE_NAME);
+    const keys = await cache.keys();
+    await Promise.allSettled(
+      keys.map(async (req) => {
+        const res = await cache.match(req);
+        const cachedVoice = res?.headers.get("X-Voice-Id");
+        // Eski (etiketsiz) kayıtların da silinen sesi sızdırmaması için ya eşleşen
+        // ya da X-Voice-Id taşımayan eski kayıtları temizle.
+        if (!cachedVoice || cachedVoice === voiceId) {
+          await cache.delete(req);
+        }
+      })
+    );
   } catch {
     // Sessiz geçilir.
   }
@@ -980,7 +1033,7 @@ async function produceLocalNeuralBlob(
   }
 
   rememberMemoryBlob(cacheKey, validated);
-  void writePersistentAudioBlob(cacheKey, validated);
+  void writePersistentAudioBlob(cacheKey, validated, effectiveVoice);
   return { blob: validated, cacheKey, fromCache: false };
 }
 
@@ -1029,6 +1082,7 @@ async function playWithWebAudio(
       activeBufferSource = null;
     }
     if (sessionId === activeSessionId) {
+      activeSessionCancelCallback = null;
       publishSpeechProgress(null);
       onEnd?.();
     }
@@ -1102,6 +1156,7 @@ async function playValidatedBlob(
           finished = true;
           revokeAndClean();
           if (sessionId === activeSessionId) {
+            activeSessionCancelCallback = null;
             publishSpeechProgress(null);
             callbacks.onEnd?.();
           }
@@ -1240,6 +1295,7 @@ export function playVoiceSample(
 
   stopSpeech();
   const sessionId = activeSessionId;
+  activeSessionCancelCallback = opts.onCancel ?? null;
   const controller = new AbortController();
   activeAbortController = controller;
 
@@ -1279,6 +1335,7 @@ export function playVoiceSample(
       if (err instanceof DOMException && err.name === "AbortError") {
         return;
       }
+      activeSessionCancelCallback = null;
       opts.onError?.(
         err instanceof Error && err.message
           ? err.message
@@ -1357,6 +1414,7 @@ function speakWithBrowser(
         activeUtterance = null;
       }
       if (sessionId === activeSessionId) {
+        activeSessionCancelCallback = null;
         publishSpeechProgress(null);
         opts.onEnd?.();
       }
@@ -1499,13 +1557,16 @@ async function tryAutomaticFallback(
 export function prefetchSpeech(
   text: string,
   accent: TtsSpeechLang,
-  partOfSpeech?: string
+  partOfSpeech?: string,
+  rate = 1
 ): void {
   const cleanText = text.replace(/\s+/g, " ").trim();
   if (!cleanText || typeof window === "undefined") return;
 
   const { engine, voice, turkishVoice } = activePrefs;
   if (engine !== "local-neural" || !isLocalNeuralSupported()) return;
+
+  const safeRate = Math.max(0.5, Math.min(1.5, rate || 1));
 
   void (async () => {
     const stored =
@@ -1514,18 +1575,16 @@ export function prefetchSpeech(
         : await listStoredLocalNeuralEnglishVoices();
     if (stored.length === 0) return;
 
-    const resolvedVoice =
+    const effectiveVoice =
       accent === "tr-TR"
         ? resolveLocalNeuralTurkishVoiceId(turkishVoice, stored)
         : resolveLocalNeuralVoiceId(voice, accent, stored);
-    const effectiveVoice = stored.includes(resolvedVoice)
-      ? resolvedVoice
-      : stored[0];
+    if (!stored.includes(effectiveVoice)) return;
 
     const key = buildClientCacheKey(
       effectiveVoice,
       accent,
-      1,
+      safeRate,
       cleanText,
       partOfSpeech
     );
@@ -1536,7 +1595,7 @@ export function prefetchSpeech(
         voice: effectiveVoice,
         accent,
         text: cleanText,
-        rate: 1,
+        rate: safeRate,
         partOfSpeech,
         allowAutoDownload: false,
       });
@@ -1578,6 +1637,7 @@ function speakTextInternal(
     stopPlaybackPrimitives();
   }
   const sessionId = activeSessionId;
+  activeSessionCancelCallback = opts.onCancel ?? null;
 
   if (engine === "browser") {
     return speakWithBrowser(
@@ -1684,6 +1744,19 @@ function speakTextInternal(
           ? err.message
           : "Ses oynatılamadı.";
 
+      // İndirilmiş bir yerel ses paketi varken çalışma zamanı hatası oluşursa
+      // tanılama için konsola net uyarı düş (paketin hiç indirilmemesi normaldir).
+      if (
+        engine === "local-neural" &&
+        !message.includes("cihazda yüklü değil") &&
+        typeof console !== "undefined"
+      ) {
+        console.warn(
+          `[TTS] Yerel nöral ses (${opts.accent}, ${voice}) başarısız oldu, Cihaz Sesi'ne geçiliyor:`,
+          message
+        );
+      }
+
       if (!opts.strict) {
         const recovered = await tryAutomaticFallback(
           cleanText,
@@ -1698,6 +1771,7 @@ function speakTextInternal(
         }
       }
 
+      activeSessionCancelCallback = null;
       publishSpeechProgress(null);
       opts.onError?.(message);
       opts.onEnd?.();
@@ -1809,7 +1883,7 @@ export function speakBlocksSequentially(
 
       // Sonraki bloğu yerel nöral önbellekte önceden hazırla (0 ms geçiş için)
       if (i + 1 < cleaned.length && cleaned[i + 1]) {
-        prefetchSpeech(cleaned[i + 1], opts.accent);
+        prefetchSpeech(cleaned[i + 1], opts.accent, undefined, opts.rate);
       }
 
       const ok = await playOneBlock(text, i);

@@ -1,11 +1,12 @@
 "use client";
 
-import { memo, useCallback, useRef, useState } from "react";
+import { memo, useCallback, useEffect, useRef, useState } from "react";
 import { AnimatePresence, m, type PanInfo } from "motion/react";
 import { Check, RefreshCw, X } from "lucide-react";
 import {
   CAROUSEL_SLIDE_TRANSITION,
   SPRING_BUTTON,
+  SPRING_MICRO_POP,
   SPRING_TAB,
 } from "@/lib/ingilizce/motion-presets";
 import type { ClozeDrillQuestion } from "@/lib/ingilizce/phrase-drill";
@@ -58,7 +59,16 @@ export const PhraseClozeDrill = memo(function PhraseClozeDrill({
   const [wrongAttempts, setWrongAttempts] = useState<string[]>([]);
   const [shakeKey, setShakeKey] = useState<string | null>(null);
   const draggedRef = useRef(false);
+  const dragResetTimerRef = useRef<number | null>(null);
   const wordLookup = useWordLookup();
+
+  useEffect(() => {
+    return () => {
+      if (dragResetTimerRef.current !== null) {
+        window.clearTimeout(dragResetTimerRef.current);
+      }
+    };
+  }, []);
 
   const total = drills.length;
   const activeIndex = clampSlideIndex(navState.index, total);
@@ -125,8 +135,12 @@ export const PhraseClozeDrill = memo(function PhraseClozeDrill({
         goToDrill(activeIndex - 1, -1);
       }
 
-      window.setTimeout(() => {
+      if (dragResetTimerRef.current !== null) {
+        window.clearTimeout(dragResetTimerRef.current);
+      }
+      dragResetTimerRef.current = window.setTimeout(() => {
         draggedRef.current = false;
+        dragResetTimerRef.current = null;
       }, 60);
     },
     [activeIndex, goToDrill, total]
@@ -226,9 +240,9 @@ export const PhraseClozeDrill = memo(function PhraseClozeDrill({
                   />
                   {isSolved ? (
                     <m.strong
-                      initial={{ opacity: 0, scale: 0.92 }}
+                      initial={{ opacity: 0, scale: 0.88 }}
                       animate={{ opacity: 1, scale: 1 }}
-                      transition={{ duration: 0.18, ease: [0.16, 1, 0.3, 1] }}
+                      transition={SPRING_MICRO_POP}
                       className="inline-block rounded bg-emerald-500/15 px-1.5 py-0.5 font-semibold text-emerald-700 dark:text-emerald-300"
                     >
                       {drill.answer}
@@ -323,7 +337,7 @@ export const PhraseClozeDrill = memo(function PhraseClozeDrill({
             </div>
 
             {/* Açık metinli geri bildirim */}
-            <AnimatePresence mode="wait">
+            <AnimatePresence mode="popLayout" initial={false}>
               {isSolved ? (
                 <m.div
                   key="solved-feedback"

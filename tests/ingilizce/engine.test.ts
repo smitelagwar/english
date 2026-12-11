@@ -22,7 +22,9 @@ import {
 import {
   buildDeckSession,
   computeDeckSummaries,
+  computeSingleDeckCounts,
   findSectionStartCursor,
+  getTrackItems,
   nextShuffleSeed,
 } from "../../src/lib/ingilizce/deck";
 import {
@@ -42,18 +44,38 @@ import {
   getSpeechSafetyTimeoutMs,
 } from "../../src/lib/ingilizce/listening";
 import {
+  canUndoQueueEntry,
   CAROUSEL_SLIDE_TRANSITION,
   computeCardExitTrajectory,
   computeCardUndoEntry,
+  computeFreshLoaderDurations,
   computeScreenTransitionVariants,
+  computeSettingsDrillVariants,
   computeStackSlotPose,
   SCREEN_VARIANTS,
+  shouldCloseOnViewportResize,
   shouldDismissSheetDrag,
   SPRING_CARD_REVEAL,
   SPRING_CAROUSEL_SLIDE,
+  SPRING_MICRO_POP,
+  SPRING_OVERLAY,
   SPRING_POPOVER,
+  SPRING_SETTINGS_DRILL,
   SPRING_STACK_BREATHE,
 } from "../../src/lib/ingilizce/motion-presets";
+import {
+  buildSettingsCategorySummaries,
+  canGoBackSettings,
+  computeSettingsProgressStats,
+  createInitialSettingsNav,
+  getCurrentSettingsRoute,
+  getSettingsBackLabel,
+  getSettingsRouteTitle,
+  normalizeTurkishSearchText,
+  popSettingsCategory,
+  pushSettingsCategory,
+  searchSettingsEntries,
+} from "../../src/lib/ingilizce/settings-navigation";
 import {
   buildClozeDrills,
   getPhraseDna,
@@ -67,16 +89,24 @@ import {
 } from "../../src/lib/ingilizce/sentence-blocks";
 import {
   computeBlockPauseMs,
+  configureSpeechPreferences,
   detectValidatedAudioMime,
   getNextAlternatingSpeakMode,
   getRateForSpeakMode,
+  getSpeechPreferences,
   isSpeechSupported,
   NORMAL_SPEAK_RATE,
   normalizeSpeechLang,
   selectBestVoice,
   SLOW_SPEAK_RATE,
+  speakText,
+  stopSpeech,
 } from "../../src/lib/ingilizce/speech";
-import { sanitizeTextForLocalNeural } from "../../src/lib/ingilizce/local-neural-tts";
+import { doesSnapshotMatchSentence } from "../../src/components/ingilizce/use-speech-progress";
+import {
+  parsePhonemizerRunResult,
+  sanitizeTextForLocalNeural,
+} from "../../src/lib/ingilizce/local-neural-tts";
 import {
   classifyUtterance,
   encodePhonemesToIds,
@@ -100,6 +130,7 @@ import {
   LOCAL_NEURAL_TR_VOICES,
   resolveLocalNeuralTurkishVoiceId,
   resolveLocalNeuralVoiceId,
+  resolveVoiceForAccentSwitch,
   resolveVoiceForEngine,
   summarizeDownloadedVoices,
   TTS_ENGINES,
@@ -2979,8 +3010,15 @@ test("tts: yalnızca çevrimdışı motorlar, anında önizleme örnekleri, ses 
     "en_US-lessac-medium"
   );
   assert.equal(
-    resolveLocalNeuralVoiceId("en_GB-alan-medium", "en-US", ["en_US-lessac-medium"]),
+    resolveLocalNeuralVoiceId("en_GB-alan-medium", "en-US", [
+      "en_US-lessac-medium",
+      "en_GB-alan-medium",
+    ]),
     "en_GB-alan-medium"
+  );
+  assert.equal(
+    resolveLocalNeuralVoiceId("en_GB-alan-medium", "en-US", ["en_US-lessac-medium"]),
+    "en_US-lessac-medium"
   );
   assert.equal(resolveLocalNeuralTurkishVoiceId(undefined, []), "tr_TR-dfki-medium");
   assert.equal(
@@ -5113,6 +5151,605 @@ test("Stage 3 sentence-blocks (Blok Röntgeni): B2–C2 anlam blokları, EN→TR
     `Türkçe blok eşleşme oranı %95 üstünde olmalı (${((alignedBlocks / totalBlocks) * 100).toFixed(1)}%)`
   );
 });
+
+test("stabilizasyon & performans: WeakMap track önbelleği, hızlı fonetik audio-quiz indeksi, resize/undo/loader ve speech onCancel", () => {
+  const lexiconPath = path.resolve(
+    process.cwd(),
+    "public",
+    "data",
+    "ingilizce-lexicon.v1.json"
+  );
+  const fullBundle = JSON.parse(
+    fs.readFileSync(lexiconPath, "utf8")
+  ) as LexiconBundle;
+
+  // 1) WeakMap track önbelleği referans kararlılığı ve veri doğruluğu
+  const a1First = getTrackItems(fullBundle, "A1");
+  const a1Second = getTrackItems(fullBundle, "A1");
+  assert.strictEqual(a1First, a1Second, "getTrackItems aynı bundle için aynı önbellek dizisini dönmeli");
+  assert.equal(
+    a1First.length,
+    fullBundle.items.filter((i) => i.t === "A1").length,
+    "A1 önbellek uzunluğu tam eşleşmeli"
+  );
+  const singleCounts = computeSingleDeckCounts(fullBundle, {}, "PV");
+  assert.ok(singleCounts && singleCounts.total === getTrackItems(fullBundle, "PV").length);
+
+  // 2) Audio Quiz WeakMap fonetik indeksi: 25 'similar' sorusu hatasız ve hızlı üretilmeli
+  const t0 = performance.now();
+  const sampleTargets = getTrackItems(fullBundle, "B1").slice(0, 25);
+  for (let i = 0; i < sampleTargets.length; i++) {
+    const q = buildAudioQuizQuestion(sampleTargets[i], fullBundle.items, {
+      difficulty: "similar",
+      seed: 1000 + i * 37,
+      preferredDeckItems: sampleTargets,
+    });
+    assert.equal(q.options.length, 4);
+    assert.equal(q.options.filter((o) => o.isCorrect).length, 1);
+    for (const opt of q.options) {
+      if (!opt.isCorrect) {
+        assert.equal(
+          areEnglishHomophones(q.target.w, opt.item.w),
+          false,
+          `Çeldirici '${opt.item.w}' hedef '${q.target.w}' ile eşsesli olmamalı`
+        );
+      }
+    }
+  }
+  const elapsedMs = performance.now() - t0;
+  assert.ok(
+    elapsedMs < 2500,
+    `25 fonetik quiz sorusu hızlı üretilmeli (ölçülen: ${elapsedMs.toFixed(1)}ms)`
+  );
+
+  // 3) Mobil URL çubuğu resize filtresi: küçük dikey değişimler popover'ı kapatmamalı
+  assert.equal(
+    shouldCloseOnViewportResize(
+      { width: 390, height: 844 },
+      { width: 390, height: 780 }
+    ),
+    false,
+    "64px mobil adres çubuğu değişimi popover'ı kapatmamalı"
+  );
+  assert.equal(
+    shouldCloseOnViewportResize(
+      { width: 390, height: 844 },
+      { width: 398, height: 844 }
+    ),
+    false,
+    "8px mikro genişlik oynaması popover'ı kapatmamalı"
+  );
+  assert.equal(
+    shouldCloseOnViewportResize(
+      { width: 390, height: 844 },
+      { width: 844, height: 390 }
+    ),
+    true,
+    "Ekran döndürme (yatay/dikey) popover'ı kapatmalı"
+  );
+  assert.equal(
+    shouldCloseOnViewportResize(
+      { width: 390, height: 844 },
+      { width: 390, height: 520 }
+    ),
+    true,
+    "Büyük yükseklik değişimi (sanal klavye/bölünmüş ekran) popover'ı kapatmalı"
+  );
+
+  // 4) Uyarlanabilir açılış koreografisi: sıcak önbellekte hızlı, soğuk yüklemede dengeli, reduced-motion'da minimum
+  const warm = computeFreshLoaderDurations(45, false);
+  const cold = computeFreshLoaderDurations(620, false);
+  const reduced = computeFreshLoaderDurations(620, true);
+  assert.ok(
+    warm.readyDelayMs + warm.exitDelayMs < cold.readyDelayMs + cold.exitDelayMs,
+    "Sıcak önbellek açılışı soğuk yüklemeden belirgin şekilde daha kısa olmalı"
+  );
+  assert.ok(
+    warm.readyDelayMs + warm.exitDelayMs <= 260,
+    "Sıcak önbellek açılışı <= 260ms olmalı"
+  );
+  assert.ok(
+    reduced.readyDelayMs + reduced.exitDelayMs <= 140,
+    "Reduced-motion açılışı <= 140ms olmalı"
+  );
+
+  // 5) Bölüm filtresi değişiminde güvenli geri al (canUndoQueueEntry)
+  const sampleLastUndo = {
+    id: "PV-005",
+    deckId: "PV" as const,
+  };
+  assert.equal(
+    canUndoQueueEntry({
+      lastUndo: sampleLastUndo,
+      deckId: "PV",
+      queueIndex: 1,
+      previousQueueItemId: "PV-005",
+    }),
+    true
+  );
+  assert.equal(
+    canUndoQueueEntry({
+      lastUndo: sampleLastUndo,
+      deckId: "PV",
+      queueIndex: 1,
+      previousQueueItemId: "PV-001",
+    }),
+    false,
+    "Önceki sıradaki kart ID'si son undo kaydıyla uyuşmuyorsa geri alma engellenmeli"
+  );
+  assert.equal(
+    canUndoQueueEntry({
+      lastUndo: sampleLastUndo,
+      deckId: "PV",
+      queueIndex: 0,
+      previousQueueItemId: "PV-005",
+    }),
+    false
+  );
+  assert.equal(
+    canUndoQueueEntry({
+      lastUndo: sampleLastUndo,
+      deckId: "A1",
+      queueIndex: 1,
+      previousQueueItemId: "PV-005",
+    }),
+    false
+  );
+
+  // 6) Yeni spring presetleri fiziksel tutarlılık kontrolü
+  const overlaySpring = SPRING_OVERLAY as { stiffness: number; damping: number };
+  const microPopSpring = SPRING_MICRO_POP as { stiffness: number; damping: number };
+  assert.ok(overlaySpring.stiffness > 300 && overlaySpring.damping >= 28);
+  assert.ok(microPopSpring.stiffness > 350 && microPopSpring.damping >= 24);
+
+  // 7) Cümle kapsamlı konuşma takip eşleştiricisi (gereksiz re-render engeli)
+  const activeSnap = {
+    sessionId: 1,
+    status: "playing" as const,
+    trackingId: "card-1:slide-0",
+    text: "Keep up the good work.",
+    activeWordIndex: 2,
+    totalWords: 5,
+    progress: 0.4,
+    speedMode: "normal" as const,
+    timingSource: "audio" as const,
+  };
+  assert.equal(
+    doesSnapshotMatchSentence(activeSnap, "card-1:slide-0", "keep up the good work."),
+    true
+  );
+  assert.equal(
+    doesSnapshotMatchSentence(activeSnap, "card-2:slide-0", "keep up the good work."),
+    false,
+    "Farklı trackingId'li bileşen aynı metne sahip olsa bile tetiklenmemeli"
+  );
+  assert.equal(
+    doesSnapshotMatchSentence(
+      { ...activeSnap, trackingId: undefined },
+      undefined,
+      "keep up the good work."
+    ),
+    true
+  );
+  assert.equal(
+    doesSnapshotMatchSentence(null, "card-1:slide-0", "keep up the good work."),
+    false
+  );
+
+  // 8) speech.ts onCancel sözleşmesi: stopSpeech() aktif oturumu iptal edince onCancel çalışmalı, onEnd çalışmamalı
+  const prevWindow = (globalThis as Record<string, unknown>).window;
+  const prevUtterance = (globalThis as Record<string, unknown>).SpeechSynthesisUtterance;
+  let cancelCalled = 0;
+  let endCalled = 0;
+  try {
+    class MockUtterance {
+      text: string;
+      lang = "";
+      rate = 1;
+      pitch = 1;
+      volume = 1;
+      voice: unknown = null;
+      onstart: (() => void) | null = null;
+      onend: (() => void) | null = null;
+      onerror: ((ev: { error?: string }) => void) | null = null;
+      onboundary: ((ev: { charIndex?: number; name?: string }) => void) | null = null;
+      constructor(t: string) {
+        this.text = t;
+      }
+    }
+    const mockSynth = {
+      speaking: false,
+      pending: false,
+      paused: false,
+      getVoices: () => [],
+      cancel: () => {
+        mockSynth.speaking = false;
+      },
+      speak: () => {
+        mockSynth.speaking = true;
+      },
+      resume: () => {},
+      addEventListener: () => {},
+      removeEventListener: () => {},
+    };
+    (globalThis as Record<string, unknown>).SpeechSynthesisUtterance = MockUtterance;
+    (globalThis as Record<string, unknown>).window = {
+      speechSynthesis: mockSynth,
+    };
+
+    const started = speakText("testing", {
+      accent: "en-US",
+      rate: 1,
+      onEnd: () => {
+        endCalled += 1;
+      },
+      onCancel: () => {
+        cancelCalled += 1;
+      },
+    });
+    assert.equal(started, true);
+    stopSpeech();
+    assert.equal(cancelCalled, 1, "stopSpeech() aktif oturumun onCancel geri çağrısını tetiklemeli");
+    assert.equal(endCalled, 0, "İptal edilen oturumda onEnd çağrılmamalı");
+  } finally {
+    stopSpeech();
+    if (prevWindow === undefined) {
+      delete (globalThis as Record<string, unknown>).window;
+    } else {
+      (globalThis as Record<string, unknown>).window = prevWindow;
+    }
+    if (prevUtterance === undefined) {
+      delete (globalThis as Record<string, unknown>).SpeechSynthesisUtterance;
+    } else {
+      (globalThis as Record<string, unknown>).SpeechSynthesisUtterance = prevUtterance;
+    }
+  }
+});
+
+test("Offline Piper TTS & Türkçe ses tutarlılığı: WASM bütünlüğü, ses eşleme, aksan geçişi, stderr toleransı ve yedekleme", () => {
+  // 1) Piper WASM çalışma zamanı ikili dosyalarının eksiksiz ve geçerli olduğunu doğrula
+  const piperDir = path.resolve(process.cwd(), "public", "piper-wasm");
+  const expectedFiles = [
+    "ort-wasm-simd-threaded.mjs",
+    "ort-wasm-simd-threaded.wasm",
+    "piper_phonemize.mjs",
+    "piper_phonemize.wasm",
+    "piper_phonemize.data",
+  ];
+  for (const filename of expectedFiles) {
+    const fullPath = path.join(piperDir, filename);
+    assert.ok(fs.existsSync(fullPath), `Eksik Piper çalışma zamanı dosyası: ${filename}`);
+    const stat = fs.statSync(fullPath);
+    assert.ok(stat.size > 10_000, `${filename} boş veya bozuk (${stat.size} bayt)`);
+    if (filename.endsWith(".wasm")) {
+      const head = fs.readFileSync(fullPath).subarray(0, 4);
+      assert.equal(
+        head.toString("hex"),
+        "0061736d",
+        `${filename} geçerli WebAssembly (\\0asm) başlığına sahip olmalı`
+      );
+    }
+  }
+  const piperDataSize = fs.statSync(path.join(piperDir, "piper_phonemize.data")).size;
+  assert.equal(
+    piperDataSize,
+    18077249,
+    "piper_phonemize.data boyutu piper_phonemize.mjs remote_package_size ile birebir eşleşmeli"
+  );
+
+  // 2) Türkçe ses çözümleme: UI (VoiceManager/Settings) ve çalışma zamanı %100 aynı sesi seçmeli
+  assert.equal(
+    resolveLocalNeuralTurkishVoiceId("tr_TR-fahrettin-medium", []),
+    "tr_TR-fahrettin-medium",
+    "OPFS listesi henüz yokken kayıtlı tercih korunmalı"
+  );
+  assert.equal(
+    resolveLocalNeuralTurkishVoiceId("tr_TR-dfki-medium", ["tr_TR-fahrettin-medium"]),
+    "tr_TR-fahrettin-medium",
+    "Varsayılan DFKI yüklü değilse yalnızca indirilmiş Fahrettin sesi seçilmeli"
+  );
+  assert.equal(
+    resolveLocalNeuralTurkishVoiceId("tr_TR-fettah-medium", [
+      "tr_TR-dfki-medium",
+      "tr_TR-fettah-medium",
+    ]),
+    "tr_TR-fettah-medium",
+    "Birden fazla Türkçe ses yüklüyse kullanıcının seçtiği Fettah korunmalı"
+  );
+  assert.equal(
+    resolveLocalNeuralTurkishVoiceId("tr_TR-fettah-medium", ["tr_TR-fahrettin-medium"]),
+    "tr_TR-fahrettin-medium",
+    "Seçili Türkçe ses silindiyse kalan indirilmiş Türkçe sese geçilmeli"
+  );
+
+  // 3) İngilizce ses çözümleme + Aksan (US ↔ UK) geçişi tutarlılığı
+  assert.equal(
+    resolveLocalNeuralVoiceId("en_US-lessac-medium", "en-GB", ["en_GB-alba-medium"]),
+    "en_GB-alba-medium",
+    "Yüklü olmayan US sesi yerine cihazda yüklü UK sesi çözülmeli"
+  );
+  assert.equal(
+    resolveVoiceForAccentSwitch("en_US-lessac-medium", "en-GB", ["en_US-lessac-medium"]),
+    "auto",
+    "UK aksanına geçince yalnızca US yüklüyse ses 'auto'ya geçip US sesinde takılı kalmamalı"
+  );
+  assert.equal(
+    resolveVoiceForAccentSwitch("en_US-lessac-medium", "en-GB", [
+      "en_US-lessac-medium",
+      "en_GB-alan-medium",
+    ]),
+    "en_GB-alan-medium",
+    "UK aksanına geçince cihazda yüklü UK sesi otomatik seçilmeli"
+  );
+  assert.equal(
+    resolveVoiceForAccentSwitch("en_GB-alba-medium", "en-GB", ["en_GB-alba-medium"]),
+    "en_GB-alba-medium",
+    "Aynı aksandaki ses seçimi korunmalı"
+  );
+
+  // 4) eSpeak-ng stderr uyarıları geçerli JSON çıktı varken fonemleştirmeyi bozmamalı
+  const parsedWithWarn = parsePhonemizerRunResult(
+    ['{"phonemes":["m","ˈ","e","ɾ","h","a","b","a"]}'],
+    ["Warning: unknown symbol or locale hint"]
+  );
+  assert.deepEqual(parsedWithWarn.phonemes, ["m", "ˈ", "e", "ɾ", "h", "a", "b", "a"]);
+
+  assert.throws(
+    () => parsePhonemizerRunResult([], ["fatal: espeak data missing"]),
+    /fatal: espeak data missing/,
+    "Geçerli JSON yoksa stderr detayıyla hata fırlatmalı"
+  );
+
+  // 5) Senkron tercih güncellemesi ve yedekleme roundtrip'i Türkçe sesi korumalı
+  configureSpeechPreferences({
+    engine: "local-neural",
+    voice: "en_GB-alba-medium",
+    turkishVoice: "tr_TR-fettah-medium",
+  });
+  const prefs = getSpeechPreferences();
+  assert.equal(prefs.engine, "local-neural");
+  assert.equal(prefs.voice, "en_GB-alba-medium");
+  assert.equal(prefs.turkishVoice, "tr_TR-fettah-medium");
+
+  const exported = exportProgressJson(
+    {},
+    normalizeSettings({
+      ttsEngine: "local-neural",
+      ttsVoice: "en_GB-alba-medium",
+      ttsTurkishVoice: "tr_TR-fahrettin-medium",
+      listeningSpeakTurkish: false,
+    }),
+    createDefaultDeckCursors()
+  );
+  const imported = parseProgressJson(exported);
+  assert.equal(imported.settings?.ttsTurkishVoice, "tr_TR-fahrettin-medium");
+  assert.equal(imported.settings?.listeningSpeakTurkish, false);
+});
+
+test("settings-navigation: kategorili gezinme yığını, canlı özetler, Türkçe arama ve drill-down animasyonu", () => {
+  // 1) Navigation stack push / pop / cycle guard / back labels
+  let nav = createInitialSettingsNav();
+  assert.equal(getCurrentSettingsRoute(nav), "root");
+  assert.equal(canGoBackSettings(nav), false);
+  assert.equal(getSettingsRouteTitle("root"), "Ayarlar");
+
+  // Pop at root is a safe no-op
+  assert.deepEqual(popSettingsCategory(nav), nav);
+
+  // Drill into listening
+  nav = pushSettingsCategory(nav, "listening");
+  assert.equal(getCurrentSettingsRoute(nav), "listening");
+  assert.equal(nav.direction, 1);
+  assert.equal(canGoBackSettings(nav), true);
+  assert.equal(getSettingsBackLabel(nav), "Ayarlar");
+  assert.equal(getSettingsRouteTitle("listening"), "Dinleme Modu");
+
+  // Duplicate push is a no-op
+  assert.equal(pushSettingsCategory(nav, "listening"), nav);
+
+  // Deep-link from listening -> audio (e.g. Turkish AI voice button)
+  nav = pushSettingsCategory(nav, "audio");
+  assert.deepEqual(nav.stack, ["root", "listening", "audio"]);
+  assert.equal(nav.direction, 1);
+  assert.equal(getSettingsBackLabel(nav), "Dinleme");
+
+  // Ancestor jump prevents stack cycles
+  const backToListening = pushSettingsCategory(nav, "listening");
+  assert.deepEqual(backToListening.stack, ["root", "listening"]);
+  assert.equal(backToListening.direction, -1);
+
+  // Standard pop walks back audio -> listening -> root
+  nav = popSettingsCategory(nav);
+  assert.equal(getCurrentSettingsRoute(nav), "listening");
+  assert.equal(nav.direction, -1);
+  nav = popSettingsCategory(nav);
+  assert.equal(getCurrentSettingsRoute(nav), "root");
+  assert.equal(canGoBackSettings(nav), false);
+
+  // 2) Turkish-normalized instant settings search
+  assert.equal(normalizeTurkishSearchText("TÜRKÇE Hız Işık"), "turkce hiz isik");
+
+  const trHits = searchSettingsEntries("turkce", false);
+  assert.ok(trHits.some((h) => h.id === "turkish-voices" && h.category === "audio" && h.voiceTab === "tr"));
+
+  const themeHits = searchSettingsEntries("koyu tema", false);
+  assert.ok(themeHits.some((h) => h.id === "theme" && h.category === "general"));
+
+  const resetHits = searchSettingsEntries("sıfırla", false);
+  assert.ok(resetHits.some((h) => h.id === "reset-progress" && h.category === "data"));
+
+  // Active-deck entries appear only when studying a deck
+  assert.equal(searchSettingsEntries("harf", false).length, 0);
+  assert.ok(searchSettingsEntries("harf", true).some((h) => h.id === "section-jump" && h.category === "deck"));
+  assert.equal(searchSettingsEntries("   ", true).length, 0);
+
+  // 3) Real progress stats & live category summaries
+  const stats = computeSettingsProgressStats({
+    "A1-0001": { id: "A1-0001", status: "biliyorum", updatedAt: 1 },
+    "A1-0002": { id: "A1-0002", status: "biliyorum", updatedAt: 2 },
+    "A1-0003": { id: "A1-0003", status: "bilmiyorum", updatedAt: 3 },
+  });
+  assert.deepEqual(stats, { knownCount: 2, unknownCount: 1, reviewedCount: 3 });
+
+  const summaries = buildSettingsCategorySummaries({
+    settings: normalizeSettings({
+      theme: "dark",
+      direction: "tr-en",
+      order: "shuffle",
+      exampleLayout: "list",
+      sentenceReadingMode: "sync-only",
+      ttsEngine: "local-neural",
+      ttsVoice: "en_GB-alba-medium",
+      accent: "en-GB",
+      rate: 0.75,
+      autoSpeak: true,
+      listeningMode: true,
+      listeningPauseSec: 3,
+      listeningSpeakTurkish: true,
+      listeningSpeakExample: false,
+      revealImmediate: true,
+      skipKnown: true,
+    }),
+    activeDeck: "A1",
+    storedLocalVoices: ["en_GB-alba-medium", "tr_TR-fettah-medium"],
+    lexiconOfflineReady: true,
+    audioCacheCount: 4,
+    audioCacheBytes: 512_000,
+    knownCount: 2,
+    unknownCount: 1,
+  });
+
+  assert.ok(summaries.deck.includes("A1") && summaries.deck.includes("Karışık"));
+  assert.ok(summaries.general.includes("Koyu tema") && summaries.general.includes("Dikey liste"));
+  assert.ok(summaries.study.includes("TR → EN") && summaries.study.includes("Hemen göster"));
+  assert.ok(summaries.audio.includes("Alba") && summaries.audio.includes("UK") && summaries.audio.includes("0.75×"));
+  assert.ok(summaries.listening.includes("Açık") && summaries.listening.includes("3 sn") && summaries.listening.includes("TR anlam"));
+  assert.ok(summaries.data.includes("2 bilinen") && summaries.data.includes("2 ses paketi") && summaries.data.includes("Çevrimdışı hazır"));
+
+  // 4) Drill-down animation variants respect direction & reduced motion
+  const fwd = computeSettingsDrillVariants(1, false);
+  const back = computeSettingsDrillVariants(-1, false);
+  const reduced = computeSettingsDrillVariants(1, true);
+  assert.ok(fwd.initial.x > 0 && fwd.exit.x < 0);
+  assert.ok(back.initial.x < 0 && back.exit.x > 0);
+  assert.equal(reduced.initial.x, 0);
+  assert.equal(reduced.exit.x, 0);
+  assert.equal(SPRING_SETTINGS_DRILL.type, "spring");
+});
+
+
+test("settings-navigation: kategorili gezinme yığını, canlı özetler, Türkçe arama ve drill-down animasyonu", () => {
+  // 1) Navigation stack push / pop / cycle guard / back labels
+  let nav = createInitialSettingsNav();
+  assert.equal(getCurrentSettingsRoute(nav), "root");
+  assert.equal(canGoBackSettings(nav), false);
+  assert.equal(getSettingsRouteTitle("root"), "Ayarlar");
+
+  // Pop at root is a safe no-op
+  assert.deepEqual(popSettingsCategory(nav), nav);
+
+  // Drill into listening
+  nav = pushSettingsCategory(nav, "listening");
+  assert.equal(getCurrentSettingsRoute(nav), "listening");
+  assert.equal(nav.direction, 1);
+  assert.equal(canGoBackSettings(nav), true);
+  assert.equal(getSettingsBackLabel(nav), "Ayarlar");
+  assert.equal(getSettingsRouteTitle("listening"), "Dinleme Modu");
+
+  // Duplicate push is a no-op
+  assert.equal(pushSettingsCategory(nav, "listening"), nav);
+
+  // Deep-link from listening -> audio (e.g. Turkish AI voice button)
+  nav = pushSettingsCategory(nav, "audio");
+  assert.deepEqual(nav.stack, ["root", "listening", "audio"]);
+  assert.equal(nav.direction, 1);
+  assert.equal(getSettingsBackLabel(nav), "Dinleme");
+
+  // Ancestor jump prevents stack cycles
+  const backToListening = pushSettingsCategory(nav, "listening");
+  assert.deepEqual(backToListening.stack, ["root", "listening"]);
+  assert.equal(backToListening.direction, -1);
+
+  // Standard pop walks back audio -> listening -> root
+  nav = popSettingsCategory(nav);
+  assert.equal(getCurrentSettingsRoute(nav), "listening");
+  assert.equal(nav.direction, -1);
+  nav = popSettingsCategory(nav);
+  assert.equal(getCurrentSettingsRoute(nav), "root");
+  assert.equal(canGoBackSettings(nav), false);
+
+  // 2) Turkish-normalized instant settings search
+  assert.equal(normalizeTurkishSearchText("TÜRKÇE Hız Işık"), "turkce hiz isik");
+
+  const trHits = searchSettingsEntries("turkce", false);
+  assert.ok(trHits.some((h) => h.id === "turkish-voices" && h.category === "audio" && h.voiceTab === "tr"));
+
+  const themeHits = searchSettingsEntries("koyu tema", false);
+  assert.ok(themeHits.some((h) => h.id === "theme" && h.category === "general"));
+
+  const resetHits = searchSettingsEntries("sıfırla", false);
+  assert.ok(resetHits.some((h) => h.id === "reset-progress" && h.category === "data"));
+
+  // Active-deck entries appear only when studying a deck
+  assert.equal(searchSettingsEntries("harf", false).length, 0);
+  assert.ok(searchSettingsEntries("harf", true).some((h) => h.id === "section-jump" && h.category === "deck"));
+  assert.equal(searchSettingsEntries("   ", true).length, 0);
+
+  // 3) Real progress stats & live category summaries
+  const stats = computeSettingsProgressStats({
+    "A1-0001": { id: "A1-0001", status: "biliyorum", updatedAt: 1 },
+    "A1-0002": { id: "A1-0002", status: "biliyorum", updatedAt: 2 },
+    "A1-0003": { id: "A1-0003", status: "bilmiyorum", updatedAt: 3 },
+  });
+  assert.deepEqual(stats, { knownCount: 2, unknownCount: 1, reviewedCount: 3 });
+
+  const summaries = buildSettingsCategorySummaries({
+    settings: normalizeSettings({
+      theme: "dark",
+      direction: "tr-en",
+      order: "shuffle",
+      exampleLayout: "list",
+      sentenceReadingMode: "sync-only",
+      ttsEngine: "local-neural",
+      ttsVoice: "en_GB-alba-medium",
+      accent: "en-GB",
+      rate: 0.75,
+      autoSpeak: true,
+      listeningMode: true,
+      listeningPauseSec: 3,
+      listeningSpeakTurkish: true,
+      listeningSpeakExample: false,
+      revealImmediate: true,
+      skipKnown: true,
+    }),
+    activeDeck: "A1",
+    storedLocalVoices: ["en_GB-alba-medium", "tr_TR-fettah-medium"],
+    lexiconOfflineReady: true,
+    audioCacheCount: 4,
+    audioCacheBytes: 512_000,
+    knownCount: 2,
+    unknownCount: 1,
+  });
+
+  assert.ok(summaries.deck.includes("A1") && summaries.deck.includes("Karışık"));
+  assert.ok(summaries.general.includes("Koyu tema") && summaries.general.includes("Dikey liste"));
+  assert.ok(summaries.study.includes("TR → EN") && summaries.study.includes("Hemen göster"));
+  assert.ok(summaries.audio.includes("Alba") && summaries.audio.includes("UK") && summaries.audio.includes("0.75×"));
+  assert.ok(summaries.listening.includes("Açık") && summaries.listening.includes("3 sn") && summaries.listening.includes("TR anlam"));
+  assert.ok(summaries.data.includes("2 bilinen") && summaries.data.includes("2 ses paketi") && summaries.data.includes("Çevrimdışı hazır"));
+
+  // 4) Drill-down animation variants respect direction & reduced motion
+  const fwd = computeSettingsDrillVariants(1, false);
+  const back = computeSettingsDrillVariants(-1, false);
+  const reduced = computeSettingsDrillVariants(1, true);
+  assert.ok(fwd.initial.x > 0 && fwd.exit.x < 0);
+  assert.ok(back.initial.x < 0 && back.exit.x > 0);
+  assert.equal(reduced.initial.x, 0);
+  assert.equal(reduced.exit.x, 0);
+  assert.equal(SPRING_SETTINGS_DRILL.type, "spring");
+});
+
+
 
 
 

@@ -12,7 +12,9 @@ import {
 import { formatTurkishPrompt } from "@/lib/ingilizce/highlight";
 import {
   EASE_OUT_EXPO,
+  SPRING_BUTTON,
   SPRING_CARD_REVEAL,
+  SPRING_OVERLAY,
   SPRING_TAB,
 } from "@/lib/ingilizce/motion-presets";
 import {
@@ -791,8 +793,10 @@ export const CardFace = memo(function CardFace({
                     )}
                   >
                     {hasTipOrSiblings ? (
-                      <button
+                      <m.button
                         type="button"
+                        whileTap={{ scale: 0.95 }}
+                        transition={SPRING_BUTTON}
                         data-testid="card-tip-disclosure"
                         onClick={(event) => {
                           event.stopPropagation();
@@ -804,7 +808,7 @@ export const CardFace = memo(function CardFace({
                         onPointerDown={(event) => event.stopPropagation()}
                         aria-expanded={tipOpen}
                         className={cn(
-                          "inline-flex min-h-[36px] items-center rounded-full font-medium whitespace-nowrap transition-all touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                          "inline-flex min-h-[36px] items-center rounded-full font-medium whitespace-nowrap transition-colors touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
                           triggerSizing,
                           tipOpen
                             ? "bg-amber-500/16 text-amber-800 ring-1 ring-amber-500/35 dark:text-amber-300"
@@ -830,12 +834,14 @@ export const CardFace = memo(function CardFace({
                           )}
                           aria-hidden="true"
                         />
-                      </button>
+                      </m.button>
                     ) : null}
 
                     {canShowCarouselXray ? (
-                      <button
+                      <m.button
                         type="button"
+                        whileTap={{ scale: 0.95 }}
+                        transition={SPRING_BUTTON}
                         data-testid="card-xray-disclosure"
                         onClick={(event) => {
                           event.stopPropagation();
@@ -847,7 +853,7 @@ export const CardFace = memo(function CardFace({
                         onPointerDown={(event) => event.stopPropagation()}
                         aria-expanded={xrayOpen}
                         className={cn(
-                          "inline-flex min-h-[36px] items-center rounded-full font-medium whitespace-nowrap transition-all touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                          "inline-flex min-h-[36px] items-center rounded-full font-medium whitespace-nowrap transition-colors touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
                           triggerSizing,
                           xrayOpen
                             ? "bg-sky-500/16 text-sky-800 ring-1 ring-sky-500/35 dark:text-sky-300"
@@ -859,12 +865,14 @@ export const CardFace = memo(function CardFace({
                           aria-hidden="true"
                         />
                         <span>Blok röntgeni</span>
-                      </button>
+                      </m.button>
                     ) : null}
 
                     {canShowNetwork ? (
-                      <button
+                      <m.button
                         type="button"
+                        whileTap={{ scale: 0.95 }}
+                        transition={SPRING_BUTTON}
                         data-testid="card-network-disclosure"
                         onClick={(event) => {
                           event.stopPropagation();
@@ -876,7 +884,7 @@ export const CardFace = memo(function CardFace({
                         onPointerDown={(event) => event.stopPropagation()}
                         aria-expanded={networkOpen}
                         className={cn(
-                          "inline-flex min-h-[36px] items-center rounded-full font-medium whitespace-nowrap transition-all touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                          "inline-flex min-h-[36px] items-center rounded-full font-medium whitespace-nowrap transition-colors touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
                           triggerSizing,
                           networkOpen
                             ? "bg-amber-500/16 text-amber-800 ring-1 ring-amber-500/35 dark:text-amber-300"
@@ -893,7 +901,7 @@ export const CardFace = memo(function CardFace({
                             · {networkPreview.quickCount}
                           </span>
                         ) : null}
-                      </button>
+                      </m.button>
                     ) : null}
                   </div>
                   );
@@ -908,14 +916,14 @@ export const CardFace = memo(function CardFace({
                     "relative flex min-h-0 flex-1 flex-col"
                 )}
               >
-                <AnimatePresence mode="wait" initial={false}>
+                <AnimatePresence mode="popLayout" initial={false}>
                   {hasDrillTab && activeTab === "drill" ? (
                     <m.div
                       key="tab-drill"
                       initial={{ opacity: 0, x: 10 }}
                       animate={{ opacity: 1, x: 0 }}
                       exit={{ opacity: 0, x: -10 }}
-                      transition={{ duration: 0.16, ease: [0.16, 1, 0.3, 1] }}
+                      transition={{ duration: 0.16, ease: EASE_OUT_EXPO }}
                     >
                       <PhraseClozeDrill
                         key={item.id}
@@ -932,7 +940,7 @@ export const CardFace = memo(function CardFace({
                       initial={{ opacity: 0, x: -10 }}
                       animate={{ opacity: 1, x: 0 }}
                       exit={{ opacity: 0, x: 10 }}
-                      transition={{ duration: 0.16, ease: [0.16, 1, 0.3, 1] }}
+                      transition={{ duration: 0.16, ease: EASE_OUT_EXPO }}
                       className="relative flex min-h-0 flex-1 flex-col"
                     >
                       <div
@@ -964,13 +972,10 @@ export const CardFace = memo(function CardFace({
                           <m.div
                             key="carousel-tip-overlay"
                             data-testid="card-tip-overlay"
-                            initial={{ opacity: 0, y: 8, scale: 0.985 }}
+                            initial={{ opacity: 0, y: 10, scale: 0.98 }}
                             animate={{ opacity: 1, y: 0, scale: 1 }}
                             exit={{ opacity: 0, y: 6, scale: 0.985 }}
-                            transition={{
-                              duration: 0.18,
-                              ease: [0.16, 1, 0.3, 1],
-                            }}
+                            transition={SPRING_OVERLAY}
                             onClick={(event) => event.stopPropagation()}
                             onPointerDown={(event) => event.stopPropagation()}
                             style={{ willChange: "transform, opacity" }}
@@ -1060,13 +1065,10 @@ export const CardFace = memo(function CardFace({
                         onOpenNetworkCard ? (
                           <m.div
                             key="carousel-network-overlay"
-                            initial={{ opacity: 0, y: 8, scale: 0.985 }}
+                            initial={{ opacity: 0, y: 10, scale: 0.98 }}
                             animate={{ opacity: 1, y: 0, scale: 1 }}
                             exit={{ opacity: 0, y: 6, scale: 0.985 }}
-                            transition={{
-                              duration: 0.18,
-                              ease: [0.16, 1, 0.3, 1],
-                            }}
+                            transition={SPRING_OVERLAY}
                             style={{ willChange: "transform, opacity" }}
                             className="absolute inset-0 z-20 flex flex-col overflow-hidden rounded-[22px] border border-border/80 bg-card px-4 py-3 text-left shadow-sm dark:bg-[#191916]"
                           >
@@ -1092,13 +1094,10 @@ export const CardFace = memo(function CardFace({
                         activeSlideForXray ? (
                           <m.div
                             key="carousel-xray-overlay"
-                            initial={{ opacity: 0, y: 8, scale: 0.985 }}
+                            initial={{ opacity: 0, y: 10, scale: 0.98 }}
                             animate={{ opacity: 1, y: 0, scale: 1 }}
                             exit={{ opacity: 0, y: 6, scale: 0.985 }}
-                            transition={{
-                              duration: 0.18,
-                              ease: [0.16, 1, 0.3, 1],
-                            }}
+                            transition={SPRING_OVERLAY}
                             style={{ willChange: "transform, opacity" }}
                             className="absolute inset-0 z-20 flex flex-col overflow-hidden rounded-[22px] border border-border/80 bg-card px-4 py-3 text-left shadow-sm dark:bg-[#191916]"
                           >
@@ -1125,7 +1124,7 @@ export const CardFace = memo(function CardFace({
                       initial={{ opacity: 0, x: -10 }}
                       animate={{ opacity: 1, x: 0 }}
                       exit={{ opacity: 0, x: 10 }}
-                      transition={{ duration: 0.16, ease: [0.16, 1, 0.3, 1] }}
+                      transition={{ duration: 0.16, ease: EASE_OUT_EXPO }}
                     >
                       {item.ex ? (
                         <div

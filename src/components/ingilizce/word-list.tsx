@@ -17,6 +17,7 @@ import {
 } from "motion/react";
 import { useVirtualizer } from "@tanstack/react-virtual";
 import { ArrowLeft, Check, Search, X } from "lucide-react";
+import { getTrackItems } from "@/lib/ingilizce/deck";
 import { filterLexicon, TRACK_META } from "@/lib/ingilizce/lexicon-loader";
 import {
   shouldDismissSheetDrag,
@@ -172,8 +173,8 @@ export const WordList = memo(function WordList({
     ) {
       return undefined;
     }
-    return bundle.items.filter((it) => it.t === selectedTrack);
-  }, [bundle.items, selectedTrack]);
+    return getTrackItems(bundle, selectedTrack);
+  }, [bundle, selectedTrack]);
 
   const scrollRef = useRef<HTMLDivElement | null>(null);
 
@@ -225,15 +226,17 @@ export const WordList = memo(function WordList({
       {/* Üst başlık */}
       <header className="mx-auto flex h-15 w-full max-w-[680px] shrink-0 items-center justify-between px-3 sm:px-4">
         <div className="flex items-center gap-2.5">
-          <button
+          <m.button
             type="button"
+            whileTap={{ scale: 0.92 }}
+            transition={SPRING_BUTTON}
             data-testid="list-back-btn"
             onClick={onBack}
             aria-label="Destelere dön"
-            className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-foreground/85 hover:text-foreground active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+            className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] cursor-pointer items-center justify-center rounded-full text-foreground/85 hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
           >
             <ArrowLeft className="h-5 w-5" aria-hidden="true" />
-          </button>
+          </m.button>
           <h1 className="text-[17px] font-semibold tracking-tight text-foreground">
             Kelime listesi
           </h1>
@@ -251,7 +254,7 @@ export const WordList = memo(function WordList({
       <div className="mx-auto w-full max-w-[680px] shrink-0 space-y-2.5 px-4 pt-1 pb-3">
         <div className="relative flex items-center">
           <Search
-            className="pointer-events-none absolute left-3.5 h-4 w-4 text-muted-foreground"
+            className="pointer-events-none absolute left-3.5 z-10 h-4 w-4 text-muted-foreground"
             aria-hidden="true"
           />
           <input
@@ -268,7 +271,7 @@ export const WordList = memo(function WordList({
               type="button"
               onClick={() => setQuery("")}
               aria-label="Aramayı temizle"
-              className="absolute right-1 inline-flex h-10 w-10 items-center justify-center rounded-xl text-muted-foreground hover:text-foreground"
+              className="absolute right-1 z-10 inline-flex h-10 w-10 items-center justify-center rounded-xl text-muted-foreground hover:text-foreground"
             >
               <X className="h-4 w-4" aria-hidden="true" />
             </button>
@@ -337,7 +340,7 @@ export const WordList = memo(function WordList({
             </div>
           ) : (
             <div
-              className="glass-card relative w-full overflow-hidden rounded-[26px]"
+              className="virtual-list-surface relative w-full overflow-hidden rounded-[26px]"
               style={{ height: `${virtualizer.getTotalSize()}px` }}
             >
               {virtualizer.getVirtualItems().map((vRow) => {

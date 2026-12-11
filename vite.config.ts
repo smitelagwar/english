@@ -57,7 +57,11 @@ export default defineConfig(() => {
           globIgnores: ["**/piper-wasm/**", "**/assets/aistudio/**"],
           maximumFileSizeToCacheInBytes: 16 * 1024 * 1024,
           navigateFallback: "/index.html",
-          navigateFallbackDenylist: [/^\/api\//],
+          navigateFallbackDenylist: [
+            /^\/api\//,
+            /^\/piper-wasm\//,
+            /^\/voice-samples\//,
+          ],
           runtimeCaching: [
             {
               urlPattern: /\/data\/ingilizce-lexicon\.v1\.json/i,
@@ -91,7 +95,7 @@ export default defineConfig(() => {
               urlPattern: /\/piper-wasm\/.*/i,
               handler: "CacheFirst",
               options: {
-                cacheName: "piper-wasm-runtime-v1",
+                cacheName: "piper-wasm-runtime-v2",
                 matchOptions: {
                   ignoreSearch: true,
                 },

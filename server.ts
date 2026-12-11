@@ -17,23 +17,41 @@ async function startServer() {
     __dirname,
     IS_PROD ? "dist/piper-wasm" : "public/piper-wasm"
   );
+  const ortDistDir = path.resolve(
+    __dirname,
+    "node_modules/onnxruntime-web/dist"
+  );
+  const setPiperHeaders = (res: express.Response, filePath: string) => {
+    res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
+    if (filePath.endsWith(".mjs") || filePath.endsWith(".js")) {
+      res.setHeader("Content-Type", "text/javascript; charset=utf-8");
+    } else if (filePath.endsWith(".wasm")) {
+      res.setHeader("Content-Type", "application/wasm");
+    } else if (filePath.endsWith(".data")) {
+      res.setHeader("Content-Type", "application/octet-stream");
+    }
+  };
   app.use(
     "/piper-wasm",
     express.static(piperWasmDir, {
       maxAge: "365d",
       immutable: true,
-      setHeaders: (res, filePath) => {
-        res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
-        if (filePath.endsWith(".mjs") || filePath.endsWith(".js")) {
-          res.setHeader("Content-Type", "text/javascript; charset=utf-8");
-        } else if (filePath.endsWith(".wasm")) {
-          res.setHeader("Content-Type", "application/wasm");
-        } else if (filePath.endsWith(".data")) {
-          res.setHeader("Content-Type", "application/octet-stream");
-        }
-      },
+      setHeaders: setPiperHeaders,
     })
   );
+  if (fs.existsSync(ortDistDir)) {
+    app.use(
+      "/piper-wasm",
+      express.static(ortDistDir, {
+        maxAge: "365d",
+        immutable: true,
+        setHeaders: setPiperHeaders,
+      })
+    );
+  }
+  app.use("/piper-wasm", (_req, res) => {
+    res.status(404).type("text/plain").send("Piper runtime asset not found");
+  });
 
   const voiceSamplesDir = path.resolve(
     __dirname,
@@ -50,6 +68,9 @@ async function startServer() {
       },
     })
   );
+  app.use("/voice-samples", (_req, res) => {
+    res.status(404).type("text/plain").send("Voice sample not found");
+  });
 
   if (!IS_PROD) {
     const { createServer: createViteServer } = await import("vite");

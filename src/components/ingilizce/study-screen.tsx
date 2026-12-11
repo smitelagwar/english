@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, m } from "motion/react";
 import {
   ArrowLeft,
@@ -19,6 +19,7 @@ import {
   buildDeckSession,
   computeSingleDeckCounts,
   getDeckMeta,
+  getTrackItems,
 } from "@/lib/ingilizce/deck";
 import {
   buildListeningPlan,
@@ -27,8 +28,10 @@ import {
   getSpeechSafetyTimeoutMs,
 } from "@/lib/ingilizce/listening";
 import {
+  canUndoQueueEntry,
   EASE_OUT_EXPO,
   SPRING_BUTTON,
+  SPRING_MICRO_POP,
 } from "@/lib/ingilizce/motion-presets";
 import {
   getShortSectionLabel,
@@ -125,7 +128,7 @@ export interface StudyScreenProps {
   onUndo: () => UndoEntry | undefined;
 }
 
-export function StudyScreen({
+export const StudyScreen = memo(function StudyScreen({
   bundle,
   deckId,
   initialCursor,
@@ -276,8 +279,8 @@ export function StudyScreen({
   const currentTrack = currentEntry?.item.t;
   const sameDeckItems = useMemo(() => {
     if (!currentTrack || !isPhraseTrack(currentTrack)) return undefined;
-    return bundle.items.filter((it) => it.t === currentTrack);
-  }, [bundle.items, currentTrack]);
+    return getTrackItems(bundle, currentTrack);
+  }, [bundle, currentTrack]);
 
   const isExploring = Boolean(networkTrail && networkTrail.stack.length > 0);
   const exploredItem =
@@ -285,8 +288,8 @@ export function StudyScreen({
   const exploredTrack = exploredItem?.t;
   const exploredSameDeckItems = useMemo(() => {
     if (!exploredTrack || !isPhraseTrack(exploredTrack)) return undefined;
-    return bundle.items.filter((it) => it.t === exploredTrack);
-  }, [bundle.items, exploredTrack]);
+    return getTrackItems(bundle, exploredTrack);
+  }, [bundle, exploredTrack]);
   const exploredStatus: MasteryStatus = exploredItem
     ? (progress[exploredItem.id]?.status ?? "none")
     : "none";
@@ -470,15 +473,15 @@ export function StudyScreen({
       speakExample: settings.listeningSpeakExample,
     });
 
-    // Geçişlerde sıfır bekleme için bu kartın Türkçe anlamı ve örnek cümlesini hemen önbelleğe al.
+    // Geçişlerde sıfır bekleme için bu kartın Türkçe anlamı ve örnek cümlesini aktif hızla önbelleğe al.
     if (settings.listeningSpeakTurkish) {
       const trSpeech = formatTurkishMeaningForSpeech(currentEntry.item.tr);
       if (trSpeech) {
-        prefetchSpeech(trSpeech, "tr-TR");
+        prefetchSpeech(trSpeech, "tr-TR", undefined, settings.rate);
       }
     }
     if (settings.listeningSpeakExample && currentEntry.item.ex) {
-      prefetchSpeech(currentEntry.item.ex, settings.accent);
+      prefetchSpeech(currentEntry.item.ex, settings.accent, undefined, settings.rate);
     }
 
     const runStep = (stepIndex: number) => {
@@ -529,20 +532,35 @@ export function StudyScreen({
       };
 
       const targetLang = step.lang === "tr" ? "tr-TR" : settings.accent;
+      const explicitVoice =
+        step.lang === "tr"
+          ? settings.ttsEngine === "local-neural"
+            ? settings.ttsTurkishVoice
+            : "auto"
+          : settings.ttsVoice;
+      const playbackSafetyMs = getSpeechSafetyTimeoutMs(step.text, settings.rate);
+      const loadingSafetyMs = Math.max(22_000, playbackSafetyMs);
+
       const started = speakText(step.text, {
         accent: targetLang,
         rate: settings.rate,
+        engine: settings.ttsEngine,
+        voice: explicitVoice,
         partOfSpeech: step.phase === "word" ? currentEntry.item.p : undefined,
+        onStart: () => {
+          if (settled || cancelled) return;
+          // Ses fiilen başladığında zaman aşımını okuma süresine göre yeniden kur.
+          clearTimer();
+          timerId = setTimeout(done, playbackSafetyMs);
+        },
         onEnd: done,
       });
 
       clearTimer();
       if (started) {
-        // Bazı tarayıcılarda onend hiç tetiklenmezse döngü donmasın diye üst zaman aşımı.
-        timerId = setTimeout(
-          done,
-          getSpeechSafetyTimeoutMs(step.text, settings.rate)
-        );
+        // İlk yerel AI model yüklemesi (63 MB ONNX) kısa kelimelerde kesilmesin diye
+        // başlangıçta geniş yükleme zaman aşımı kullan; ses başlayınca playbackSafetyMs'e iner.
+        timerId = setTimeout(done, loadingSafetyMs);
       } else {
         // Ses motoru desteklenmiyorsa tahmini okuma süresi kadar bekleyip akışı sürdür.
         timerId = setTimeout(
@@ -593,6 +611,8 @@ export function StudyScreen({
     speakText(currentEntry.item.w, {
       accent: settings.accent,
       rate: settings.rate,
+      engine: settings.ttsEngine,
+      voice: settings.ttsVoice,
       partOfSpeech: currentEntry.item.p,
     });
   }, [
@@ -605,6 +625,8 @@ export function StudyScreen({
     settings.autoSpeak,
     settings.direction,
     settings.rate,
+    settings.ttsEngine,
+    settings.ttsVoice,
   ]);
 
   // Keşif modunda yeni bir akraba/bağlam kartına zıplandığında otomatik seslendir.
@@ -613,19 +635,34 @@ export function StudyScreen({
     speakText(exploredItem.w, {
       accent: settings.accent,
       rate: settings.rate,
+      engine: settings.ttsEngine,
+      voice: settings.ttsVoice,
       partOfSpeech: exploredItem.p,
     });
-  }, [exploredItem, settings.accent, settings.autoSpeak, settings.rate, settingsOpen]);
+  }, [
+    exploredItem,
+    settings.accent,
+    settings.autoSpeak,
+    settings.rate,
+    settings.ttsEngine,
+    settings.ttsVoice,
+    settingsOpen,
+  ]);
 
   // Sıradaki kartın telaffuzunu arka planda önbelleğe al (0 ms geçiş gecikmesi).
   useEffect(() => {
     if (!nextEntry || settingsOpen) return;
     const timer = setTimeout(() => {
-      prefetchSpeech(nextEntry.item.w, settings.accent, nextEntry.item.p);
+      prefetchSpeech(
+        nextEntry.item.w,
+        settings.accent,
+        nextEntry.item.p,
+        settings.rate
+      );
       if (settings.listeningMode && settings.listeningSpeakTurkish) {
         const nextTr = formatTurkishMeaningForSpeech(nextEntry.item.tr);
         if (nextTr) {
-          prefetchSpeech(nextTr, "tr-TR");
+          prefetchSpeech(nextTr, "tr-TR", undefined, settings.rate);
         }
       }
     }, 350);
@@ -635,6 +672,7 @@ export function StudyScreen({
     settings.accent,
     settings.listeningMode,
     settings.listeningSpeakTurkish,
+    settings.rate,
     settings.ttsEngine,
     settings.ttsTurkishVoice,
     settings.ttsVoice,
@@ -714,10 +752,15 @@ export function StudyScreen({
   );
 
   const canUndo = useMemo(() => {
-    if (queueIndex <= 0 || undoStack.length === 0) return false;
-    const last = undoStack[undoStack.length - 1];
-    return last.deckId === deckId;
-  }, [deckId, queueIndex, undoStack]);
+    const previousQueueItemId =
+      queueIndex > 0 ? activeQueue[queueIndex - 1]?.item.id : undefined;
+    return canUndoQueueEntry({
+      lastUndo: undoStack[undoStack.length - 1],
+      deckId,
+      queueIndex,
+      previousQueueItemId,
+    });
+  }, [activeQueue, deckId, queueIndex, undoStack]);
 
   const handleUndo = useCallback(() => {
     if (!canUndo) return;
@@ -824,6 +867,8 @@ export function StudyScreen({
           speakText(exploredItem.w, {
             accent: settings.accent,
             rate: getRateForSpeakMode(nextMode),
+            engine: settings.ttsEngine,
+            voice: settings.ttsVoice,
             partOfSpeech: exploredItem.p,
           });
         } else if (event.code === "KeyE") {
@@ -843,6 +888,8 @@ export function StudyScreen({
             speakText(speakCandidate, {
               accent: settings.accent,
               rate: getRateForSpeakMode(nextMode),
+              engine: settings.ttsEngine,
+              voice: settings.ttsVoice,
               trackingId: activeTarget?.trackingId,
               dialogue: activeTarget?.dialogue,
             });
@@ -881,6 +928,8 @@ export function StudyScreen({
           speakText(currentEntry.item.w, {
             accent: settings.accent,
             rate: getRateForSpeakMode(nextMode),
+            engine: settings.ttsEngine,
+            voice: settings.ttsVoice,
             partOfSpeech: currentEntry.item.p,
           });
         }
@@ -902,6 +951,8 @@ export function StudyScreen({
           speakText(speakCandidate, {
             accent: settings.accent,
             rate: getRateForSpeakMode(nextMode),
+            engine: settings.ttsEngine,
+            voice: settings.ttsVoice,
             trackingId: activeTarget?.trackingId,
             dialogue: activeTarget?.dialogue,
           });
@@ -938,6 +989,8 @@ export function StudyScreen({
     settings.accent,
     settings.listeningMode,
     settings.rate,
+    settings.ttsEngine,
+    settings.ttsVoice,
     settingsOpen,
     toggleReveal,
     triggerMark,
@@ -1207,10 +1260,26 @@ export function StudyScreen({
             <m.div
               initial={{ scale: 0.65, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
-              transition={{ type: "spring", stiffness: 380, damping: 24, delay: 0.06 }}
+              transition={{ ...SPRING_MICRO_POP, delay: 0.05 }}
               className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-full border border-emerald-500/40 bg-emerald-500/14 text-emerald-600 dark:border-emerald-400/40 dark:text-emerald-300"
             >
-              <Check className="h-6 w-6" aria-hidden="true" />
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                className="h-6 w-6"
+                aria-hidden="true"
+              >
+                <m.path
+                  d="M5 13l4 4L19 7"
+                  stroke="currentColor"
+                  strokeWidth={2.5}
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  initial={{ pathLength: 0, opacity: 0 }}
+                  animate={{ pathLength: 1, opacity: 1 }}
+                  transition={{ duration: 0.36, delay: 0.14, ease: EASE_OUT_EXPO }}
+                />
+              </svg>
             </m.div>
             <h2 className="text-xl font-semibold tracking-tight text-foreground">
               {deckMeta.shortLabel} bitti.
@@ -1293,7 +1362,7 @@ export function StudyScreen({
               />
             </div>
 
-            <AnimatePresence mode="wait" initial={false}>
+            <AnimatePresence mode="popLayout" initial={false}>
               {isExploring && exploredItem ? (
                 <m.div
                   key={`network-explore-${exploredItem.id}`}
@@ -1537,4 +1606,4 @@ export function StudyScreen({
       </footer>
     </div>
   );
-}
+});

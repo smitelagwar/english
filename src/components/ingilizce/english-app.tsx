@@ -99,29 +99,36 @@ export function EnglishApp() {
     getDocumentResolvedTheme()
   );
 
-  const store = useEnglishStore();
+  const {
+    hydrated,
+    progress,
+    settings,
+    deckCursor,
+    undoStack,
+    setStatus,
+    setDeckCursor,
+    undo,
+    updateSettings,
+    resetAllProgress,
+  } = useEnglishStore();
 
   // Tema ayarını belgeye uygula; "system" seçiliyse işletim sistemi değişikliklerini dinle.
   useEffect(() => {
-    if (!store.hydrated) return;
-    setResolvedTheme(applyThemeToDocument(store.settings.theme));
-    if (store.settings.theme !== "system") return;
+    if (!hydrated) return;
+    setResolvedTheme(applyThemeToDocument(settings.theme));
+    if (settings.theme !== "system") return;
     return subscribeSystemTheme(() => {
       setResolvedTheme(applyThemeToDocument("system"));
     });
-  }, [store.hydrated, store.settings.theme]);
+  }, [hydrated, settings.theme]);
 
   useEffect(() => {
     configureSpeechPreferences({
-      engine: store.settings.ttsEngine,
-      voice: store.settings.ttsVoice,
-      turkishVoice: store.settings.ttsTurkishVoice,
+      engine: settings.ttsEngine,
+      voice: settings.ttsVoice,
+      turkishVoice: settings.ttsTurkishVoice,
     });
-  }, [
-    store.settings.ttsEngine,
-    store.settings.ttsTurkishVoice,
-    store.settings.ttsVoice,
-  ]);
+  }, [settings.ttsEngine, settings.ttsTurkishVoice, settings.ttsVoice]);
 
   useEffect(() => {
     let active = true;
@@ -167,7 +174,7 @@ export function EnglishApp() {
         updateUrlParams(deckId, "audio-quiz");
         return;
       }
-      if (store.settings.order === "shuffle") {
+      if (settings.order === "shuffle") {
         setShuffleSeed((prev) => nextShuffleSeed(prev));
       }
       setActiveDeck(deckId);
@@ -175,7 +182,7 @@ export function EnglishApp() {
       setSessionVersion((v) => v + 1);
       updateUrlParams(deckId, null);
     },
-    [homeMode, store.settings.order]
+    [homeMode, settings.order]
   );
 
   const handleStartAudioQuizQuick = useCallback(() => {
@@ -210,15 +217,15 @@ export function EnglishApp() {
     (patch: Partial<EnglishSettings>) => {
       const skipKnownChanged =
         patch.skipKnown !== undefined &&
-        patch.skipKnown !== store.settings.skipKnown;
+        patch.skipKnown !== settings.skipKnown;
       const orderChanged =
-        patch.order !== undefined && patch.order !== store.settings.order;
+        patch.order !== undefined && patch.order !== settings.order;
 
       if (patch.order === "shuffle" && orderChanged) {
         setShuffleSeed((prev) => nextShuffleSeed(prev));
       }
 
-      store.updateSettings(patch);
+      updateSettings(patch);
 
       // Yön (EN → TR / TR → EN) değişiminde mevcut kart korunur;
       // sıra veya bildiklerimi atla değişiminde oturum kuyruğu yeniden kurulur.
@@ -226,14 +233,14 @@ export function EnglishApp() {
         setSessionVersion((v) => v + 1);
       }
     },
-    [screen, store]
+    [screen, settings.order, settings.skipKnown, updateSettings]
   );
 
   const handleQuickToggleTheme = useCallback(() => {
     const nextTheme = resolvedTheme === "dark" ? "light" : "dark";
     setResolvedTheme(applyThemeToDocument(nextTheme));
-    store.updateSettings({ theme: nextTheme });
-  }, [resolvedTheme, store]);
+    updateSettings({ theme: nextTheme });
+  }, [resolvedTheme, updateSettings]);
 
   const handleChangeDirection = useCallback(
     (direction: CardDirection) => {
@@ -251,15 +258,15 @@ export function EnglishApp() {
 
   const handleToggleDirection = useCallback(() => {
     handleUpdateSettings({
-      direction: store.settings.direction === "en-tr" ? "tr-en" : "en-tr",
+      direction: settings.direction === "en-tr" ? "tr-en" : "en-tr",
     });
-  }, [handleUpdateSettings, store.settings.direction]);
+  }, [handleUpdateSettings, settings.direction]);
 
   const handleToggleOrder = useCallback(() => {
     handleUpdateSettings({
-      order: store.settings.order === "sequential" ? "shuffle" : "sequential",
+      order: settings.order === "sequential" ? "shuffle" : "sequential",
     });
-  }, [handleUpdateSettings, store.settings.order]);
+  }, [handleUpdateSettings, settings.order]);
 
   const handleReshuffle = useCallback(() => {
     setShuffleSeed((prev) => nextShuffleSeed(prev));
@@ -270,45 +277,45 @@ export function EnglishApp() {
     (section: string) => {
       if (!bundle || !activeDeck || activeDeck === "WEAK") return;
       const cursor = findSectionStartCursor(bundle, activeDeck, section);
-      if (store.settings.order === "shuffle") {
-        store.updateSettings({ order: "sequential" });
+      if (settings.order === "shuffle") {
+        updateSettings({ order: "sequential" });
       }
-      store.setDeckCursor(activeDeck, cursor);
+      setDeckCursor(activeDeck, cursor);
       setSessionVersion((v) => v + 1);
     },
-    [activeDeck, bundle, store]
+    [activeDeck, bundle, setDeckCursor, settings.order, updateSettings]
   );
 
   const handleRestartDeck = useCallback(() => {
     if (!activeDeck) return;
-    if (store.settings.order === "shuffle") {
+    if (settings.order === "shuffle") {
       // Karışık modda yeniden başlatma yeni bir karıştırma turu açar; sıralı konum korunur.
       setShuffleSeed((prev) => nextShuffleSeed(prev));
       setSessionVersion((v) => v + 1);
       return;
     }
-    store.setDeckCursor(activeDeck, 0);
+    setDeckCursor(activeDeck, 0);
     setSessionVersion((v) => v + 1);
-  }, [activeDeck, store]);
+  }, [activeDeck, setDeckCursor, settings.order]);
 
   const handleResetAll = useCallback(() => {
-    store.resetAllProgress();
+    resetAllProgress();
     setSessionVersion((v) => v + 1);
     toast.success("Tüm ilerleme sıfırlandı.");
-  }, [store]);
+  }, [resetAllProgress]);
 
   const handleMarkListItem = useCallback(
     (id: string, status: Extract<MasteryStatus, "biliyorum" | "bilmiyorum">) => {
-      store.setStatus(id, status);
+      setStatus(id, status);
     },
-    [store]
+    [setStatus]
   );
 
   const handleMarkNetworkStatus = useCallback(
     (id: string, status: Extract<MasteryStatus, "biliyorum" | "bilmiyorum">) => {
-      store.setStatus(id, status, undefined, { recordUndo: false });
+      setStatus(id, status, undefined, { recordUndo: false });
     },
-    [store]
+    [setStatus]
   );
 
   const handleOpenSettings = useCallback(() => {
@@ -345,7 +352,7 @@ export function EnglishApp() {
     );
   }
 
-  const isAppReady = Boolean(bundle && store.hydrated);
+  const isAppReady = Boolean(bundle && hydrated);
 
   return (
     <MotionConfig reducedMotion="user">
@@ -374,12 +381,12 @@ export function EnglishApp() {
                   >
                   <DeckList
                     bundle={bundle}
-                    progress={store.progress}
+                    progress={progress}
                     homeMode={homeMode}
                     audioQuizDifficulty={audioQuizDifficulty}
                     audioQuizLength={audioQuizLength}
-                    direction={store.settings.direction}
-                    order={store.settings.order}
+                    direction={settings.direction}
+                    order={settings.order}
                     resolvedTheme={resolvedTheme}
                     onChangeHomeMode={setHomeMode}
                     onChangeAudioQuizDifficulty={setAudioQuizDifficulty}
@@ -410,11 +417,11 @@ export function EnglishApp() {
                     key={`${activeDeck}:${sessionVersion}`}
                     bundle={bundle}
                     deckId={activeDeck}
-                    initialCursor={store.deckCursor[activeDeck] ?? 0}
+                    initialCursor={deckCursor[activeDeck] ?? 0}
                     shuffleSeed={shuffleSeed}
-                    progress={store.progress}
-                    settings={store.settings}
-                    undoStack={store.undoStack}
+                    progress={progress}
+                    settings={settings}
+                    undoStack={undoStack}
                     settingsOpen={settingsOpen}
                     onBackToDecks={handleBackToDecks}
                     onOpenSettings={handleOpenSettings}
@@ -423,9 +430,9 @@ export function EnglishApp() {
                     onToggleDirection={handleToggleDirection}
                     onToggleOrder={handleToggleOrder}
                     onReshuffle={handleReshuffle}
-                    onCommitStatus={store.setStatus}
+                    onCommitStatus={setStatus}
                     onMarkNetworkStatus={handleMarkNetworkStatus}
-                    onUndo={store.undo}
+                    onUndo={undo}
                   />
                   </m.div>
                 ) : null}
@@ -448,8 +455,8 @@ export function EnglishApp() {
                     difficulty={audioQuizDifficulty}
                     roundLength={audioQuizLength}
                     seed={audioQuizSeed}
-                    progress={store.progress}
-                    settings={store.settings}
+                    progress={progress}
+                    settings={settings}
                     settingsOpen={settingsOpen}
                     onBackToDecks={handleBackToDecks}
                     onOpenSettings={handleOpenSettings}
@@ -472,8 +479,8 @@ export function EnglishApp() {
                   >
                     <WordList
                       bundle={bundle}
-                      progress={store.progress}
-                      settings={store.settings}
+                      progress={progress}
+                      settings={settings}
                       onBack={handleBackToDecks}
                       onMarkItem={handleMarkListItem}
                     />
@@ -486,8 +493,9 @@ export function EnglishApp() {
                 open={settingsOpen}
                 onClose={handleCloseSettings}
                 bundle={bundle}
+                progress={progress}
                 activeDeck={screen === "study" ? activeDeck : null}
-                settings={store.settings}
+                settings={settings}
                 onUpdateSettings={handleUpdateSettings}
                 onJumpToSection={handleJumpToSection}
                 onRestartDeck={handleRestartDeck}
