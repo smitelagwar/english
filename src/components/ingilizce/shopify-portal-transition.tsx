@@ -5,15 +5,19 @@ import { useReducedMotion } from "motion/react";
 import {
   computePortalBufferDimensions,
   computePortalMaxRadius,
+  DEFAULT_PORTAL_ORIGIN,
   evaluatePortalRevealFrame,
   PORTAL_REDUCED_DURATION_MS,
   PORTAL_TRANSITION_DURATION_MS,
+  type PortalOrigin,
 } from "@/lib/ingilizce/portal-transition";
 
 interface ShopifyPortalTransitionProps {
   active: boolean;
+  /** Normalized press coordinates in viewport CSS space [0..1] x [0..1] */
+  origin?: PortalOrigin;
   onComplete: () => void;
-  /** Optional imperative progress hook so the underlying app container can sync its subtle cinema scale settle */
+  /** Optional imperative progress hook so the underlying app container can sync its subtle settle */
   onFrame?: (appScale: number, appOpacity: number) => void;
 }
 
@@ -27,11 +31,13 @@ const VERTEX_SHADER_SRC = `
 `;
 
 /**
- * Shopify Editions Winter '26 inspired organic fractal dissolve fragment shader:
- * - Aspect-corrected radial distance ensures true circular-organic expansion on phones, tablets & ultrawide desktops
- * - 5-octave domain-warped fBm turbulence creates living smoke/parchment burning contour
- * - Multi-layered incandescent silver-white + warm champagne luminous rim with micro-ember dust fringe
- * - Clean premultiplied alpha transparency reveals the real live app directly underneath
+ * Tactile press-origin organic tear-open WebGL fragment shader:
+ * - Punctures directly at the exact finger/click origin (uOrigin in GL UV space)
+ * - Combines domain-warped fBm turbulence with sharp fibrous paper/obsidian tear ridges
+ *   and radial fracture tension lines so the dark surface literally rips open outward
+ * - Casts a subtle lifted-edge contact shadow just inside the tear and a crisp fibrous
+ *   silver-white torn edge along the ripping frontier
+ * - Clean premultiplied alpha transparency reveals the live app directly underneath
  */
 const FRAGMENT_SHADER_SRC = `
   precision mediump float;
@@ -42,6 +48,7 @@ const FRAGMENT_SHADER_SRC = `
   uniform float uAspect;
   uniform float uTime;
   uniform float uRimIntensity;
+  uniform vec2 uOrigin;
 
   float hash21(vec2 p) {
     p = fract(p * vec2(234.34, 435.345));
@@ -66,14 +73,28 @@ const FRAGMENT_SHADER_SRC = `
     mat2 rot = mat2(0.80, 0.60, -0.60, 0.80);
     for (int i = 0; i < 4; i++) {
       v += amp * noise(p);
-      p = rot * p * 2.03 + vec2(1.7, 9.2);
+      p = rot * p * 2.04 + vec2(1.7, 9.2);
+      amp *= 0.5;
+    }
+    return v;
+  }
+
+  float ridgedFbm(vec2 p) {
+    float v = 0.0;
+    float amp = 0.55;
+    mat2 rot = mat2(0.80, 0.60, -0.60, 0.80);
+    for (int i = 0; i < 3; i++) {
+      float n = noise(p);
+      float ridge = 1.0 - abs(n * 2.0 - 1.0);
+      v += amp * ridge * ridge;
+      p = rot * p * 2.18 + vec2(4.1, 2.7);
       amp *= 0.5;
     }
     return v;
   }
 
   void main() {
-    vec2 p = vUv - vec2(0.5);
+    vec2 p = vUv - uOrigin;
     if (uAspect >= 1.0) {
       p.x *= uAspect;
     } else {
@@ -81,50 +102,64 @@ const FRAGMENT_SHADER_SRC = `
     }
 
     float dist = length(p);
+    float angle = atan(p.y, p.x);
 
-    // Subtle organic domain warp so the dissolving ring billows naturally like luminous mist/parchment
+    // Polar-coupled fibrous tear displacement so cracks radiate organically from the finger puncture
+    vec2 radialDir = p / max(dist, 0.0001);
     vec2 q = vec2(
-      fbm(p * 3.0 + vec2(0.0, uTime * 0.24)),
-      fbm(p * 3.0 + vec2(5.2, 1.3) - vec2(uTime * 0.18, 0.0))
+      fbm(p * 3.4 + vec2(0.0, uTime * 0.22)),
+      fbm(p * 3.4 + vec2(5.2, 1.3) - vec2(uTime * 0.16, 0.0))
     );
-    float billow = fbm(p * 4.4 + 1.25 * q);
-    float fine = fbm(p * 11.5 - q * 1.1 + vec2(uTime * 0.35));
+    float macroTear = fbm(p * 4.2 + 1.15 * q);
+    float sharpRidge = ridgedFbm(p * 7.8 + q * 1.4);
+    float fineFiber = fbm(p * 17.0 - q * 1.2 + radialDir * 0.8);
 
-    // Organic contour displacement ramps smoothly from ignition so center opens like a glowing seal
-    float shapeStrength = smoothstep(0.0, 0.12, uExpansion);
-    float angularBias = 0.022 * sin(atan(p.y, p.x) * 3.0 + 0.7) * shapeStrength;
-    float noiseOffset = ((billow - 0.5) * 0.25 + (fine - 0.5) * 0.075 + angularBias) * shapeStrength;
+    // Organic jagged fracture lobes radiating around the press point
+    float radialSplits =
+      0.045 * sin(angle * 3.0 + 0.65) +
+      0.032 * cos(angle * 5.0 - 1.15) +
+      0.024 * sin(angle * 8.0 + macroTear * 4.5);
 
-    float radius = uExpansion * uMaxRadius;
+    // Tear character ramps rapidly right after fingertip puncture so even the initial rip looks torn
+    float tearRamp = smoothstep(0.0, 0.075, uExpansion);
+    float noiseOffset = (
+      (macroTear - 0.5) * 0.24 +
+      (sharpRidge - 0.45) * 0.14 +
+      (fineFiber - 0.5) * 0.055 +
+      radialSplits
+    ) * tearRamp;
+
+    // Slight initial puncture seed (~0.022) so the first frame immediately breaks open under the finger
+    float radius = 0.018 * smoothstep(0.0, 0.02, uExpansion) + uExpansion * uMaxRadius;
     float d = dist - (radius + noiseOffset);
 
-    // 0 = fully revealed live app inside portal, 1 = deep obsidian veil (#050507) outside
-    float veilAlpha = smoothstep(-0.018, 0.024, d);
+    // Crisp torn-edge cut: 0 = revealed live app inside the rip, 1 = obsidian sheet (#050507) outside
+    float veilAlpha = smoothstep(-0.008, 0.014, d);
 
-    // Shopify Editions gossamer luminescence: razor-fine glowing filament + soft smoky mist plume + isotropic crystalline micro-dust
-    float hairline = exp(-abs(d) * 52.0);
-    float filament = pow(clamp(hairline * (0.58 + 0.85 * billow) * (0.72 + 0.55 * fine), 0.0, 1.0), 1.25);
-    float outerMist = exp(-max(d, -0.025) * 11.5) * smoothstep(-0.08, 0.015, d) * (0.45 + 0.9 * billow);
-    float innerKiss = exp(-max(-d, 0.0) * 26.0) * smoothstep(0.02, -0.005, d) * 0.16;
-    float mistGrain = fbm(p * 19.0 + q * 2.2 + vec2(uTime * 0.45, -uTime * 0.35));
-    float sparkle = pow(clamp(mistGrain * fine * 1.45, 0.0, 1.0), 3.4) * exp(-abs(d - 0.006) * 26.0) * 1.5;
+    // Physical lifted-edge contact shadow just inside the torn rim (gives real 3D paper/sheet depth)
+    float underShadow = exp(-max(-d, 0.0) * 44.0) * smoothstep(0.006, -0.004, d) * 0.46 * uRimIntensity;
 
-    float glowEnergy = clamp((filament * 0.96 + outerMist * 0.42 + innerKiss + sparkle) * uRimIntensity, 0.0, 1.0);
+    // Crisp fibrous torn-edge deckle + fine silver-platinum frayed threads along the ripping boundary
+    float edgeBand = exp(-abs(d) * 76.0);
+    float fiberFringe = pow(clamp(edgeBand * (0.62 + 0.85 * sharpRidge) * (0.7 + 0.55 * fineFiber), 0.0, 1.0), 1.15);
+    float outerTension = exp(-max(d, -0.012) * 18.0) * smoothstep(-0.04, 0.012, d) * (0.4 + 0.85 * macroTear);
+    float microFray = pow(clamp(fineFiber * sharpRidge * 1.55, 0.0, 1.0), 3.0) * exp(-abs(d - 0.004) * 34.0) * 1.35;
 
-    // Subtle ramp in glow when expansion first ignites
-    glowEnergy *= smoothstep(0.0, 0.035, uExpansion);
+    float glowEnergy = clamp((fiberFringe * 0.98 + outerTension * 0.34 + microFray) * uRimIntensity, 0.0, 1.0);
+    glowEnergy *= smoothstep(0.0, 0.015, uExpansion);
 
     vec3 obsidian = vec3(0.0196, 0.0196, 0.0275);
-    vec3 silverMist = vec3(0.80, 0.85, 0.94);
-    vec3 warmChampagne = vec3(0.99, 0.94, 0.86);
-    vec3 coreWhite = vec3(1.0, 0.992, 0.975);
+    vec3 tornFiber = vec3(0.86, 0.88, 0.92);
+    vec3 warmPaperEdge = vec3(0.98, 0.96, 0.92);
+    vec3 peakWhite = vec3(1.0, 0.995, 0.985);
 
-    vec3 rimColor = mix(silverMist, warmChampagne, clamp(billow * 0.82, 0.0, 1.0));
-    rimColor = mix(rimColor, coreWhite, clamp(filament * 0.88 + sparkle * 0.75, 0.0, 1.0));
+    vec3 rimColor = mix(tornFiber, warmPaperEdge, clamp(macroTear * 0.78, 0.0, 1.0));
+    rimColor = mix(rimColor, peakWhite, clamp(fiberFringe * 0.86 + microFray * 0.65, 0.0, 1.0));
 
-    // Premultiplied alpha composite: obsidian base + ethereal silver-champagne frontier
-    float outAlpha = clamp(veilAlpha + glowEnergy * (1.0 - veilAlpha * 0.22), 0.0, 1.0);
-    vec3 outRgb = obsidian * veilAlpha + rimColor * glowEnergy;
+    // Premultiplied alpha composite: obsidian veil + subtle inner lifted-sheet shadow + crisp fibrous tear rim
+    float baseAlpha = clamp(veilAlpha + underShadow * (1.0 - veilAlpha), 0.0, 1.0);
+    float outAlpha = clamp(baseAlpha + glowEnergy * (1.0 - baseAlpha * 0.25), 0.0, 1.0);
+    vec3 outRgb = obsidian * baseAlpha + rimColor * glowEnergy;
 
     gl_FragColor = vec4(outRgb, outAlpha);
   }
@@ -150,6 +185,7 @@ function drawCanvas2DFallback(
   ctx: CanvasRenderingContext2D,
   width: number,
   height: number,
+  origin: PortalOrigin,
   expansion: number,
   rimIntensity: number,
   timeSec: number
@@ -159,23 +195,30 @@ function drawCanvas2DFallback(
   ctx.fillStyle = "#050507";
   ctx.fillRect(0, 0, width, height);
 
-  const cx = width * 0.5;
-  const cy = height * 0.5;
-  const maxR = Math.hypot(cx, cy) * 1.24;
-  const baseR = expansion * maxR;
+  const cx = origin.x * width;
+  const cy = origin.y * height;
+  const maxR =
+    Math.max(
+      Math.hypot(cx, cy),
+      Math.hypot(width - cx, cy),
+      Math.hypot(cx, height - cy),
+      Math.hypot(width - cx, height - cy)
+    ) * 1.24;
+  const baseR = Math.max(width, height) * 0.015 + expansion * maxR;
   if (baseR <= 1) return;
 
-  // Build organic multi-harmonic closed contour
-  const steps = 72;
-  const buildOrganicPath = (radiusOffset: number) => {
+  // Build jagged organic torn-paper contour radiating from the exact press origin
+  const steps = 96;
+  const buildTornPath = (radiusOffset: number) => {
     ctx.beginPath();
     for (let i = 0; i <= steps; i += 1) {
       const a = (i / steps) * Math.PI * 2;
-      const wobble =
-        Math.sin(a * 3 + timeSec * 1.2) * 0.065 +
-        Math.cos(a * 5 - timeSec * 0.9) * 0.042 +
-        Math.sin(a * 8 + timeSec * 1.6) * 0.022;
-      const r = Math.max(0, baseR * (1 + wobble) + radiusOffset);
+      const jagged =
+        Math.sin(a * 3 + 0.65) * 0.075 +
+        Math.cos(a * 5 - 1.15 + timeSec * 0.4) * 0.052 +
+        Math.sin(a * 9 + 2.1) * 0.032 +
+        Math.cos(a * 15 - 0.8) * 0.016;
+      const r = Math.max(0, baseR * (1 + jagged) + radiusOffset);
       const x = cx + Math.cos(a) * r;
       const y = cy + Math.sin(a) * r;
       if (i === 0) ctx.moveTo(x, y);
@@ -184,48 +227,50 @@ function drawCanvas2DFallback(
     ctx.closePath();
   };
 
-  // Carve out transparent portal center
+  // Carve out transparent torn opening
   ctx.save();
   ctx.globalCompositeOperation = "destination-out";
-  buildOrganicPath(0);
+  buildTornPath(0);
   ctx.fill();
   ctx.restore();
 
-  // Luminous silver-white organic edge
+  // Crisp fibrous torn-edge highlight
   if (rimIntensity > 0.01) {
     ctx.save();
     ctx.globalCompositeOperation = "source-over";
-    ctx.shadowColor = `rgba(244, 240, 232, ${0.85 * rimIntensity})`;
-    ctx.shadowBlur = Math.max(18, Math.min(width, height) * 0.055);
-    ctx.strokeStyle = `rgba(255, 252, 246, ${0.9 * rimIntensity})`;
-    ctx.lineWidth = Math.max(4, Math.min(width, height) * 0.012);
-    buildOrganicPath(2);
+    ctx.shadowColor = `rgba(244, 242, 238, ${0.75 * rimIntensity})`;
+    ctx.shadowBlur = Math.max(12, Math.min(width, height) * 0.035);
+    ctx.strokeStyle = `rgba(255, 253, 248, ${0.92 * rimIntensity})`;
+    ctx.lineWidth = Math.max(2.5, Math.min(width, height) * 0.008);
+    buildTornPath(1.5);
     ctx.stroke();
     ctx.restore();
   }
 }
 
 /**
- * Shopify Editions-inspired full-viewport organic fractal dissolve portal transition.
- * Ignites delicate architectural drafting geometry on obsidian #050507, then organically
- * dissolves outward with a radiant silver-white fBm mist edge to reveal the live app.
+ * Tactile full-viewport organic tear-open portal transition.
+ * Punctures the obsidian #050507 sheet at the exact press coordinates of the "Başla" button
+ * and tears outward across the entire screen to reveal the live application underneath.
  */
 export function ShopifyPortalTransition({
   active,
+  origin = DEFAULT_PORTAL_ORIGIN,
   onComplete,
   onFrame,
 }: ShopifyPortalTransitionProps) {
   const prefersReduced = Boolean(useReducedMotion());
   const containerRef = useRef<HTMLDivElement | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
-  const draftingRef = useRef<SVGSVGElement | null>(null);
-  const emblemRef = useRef<HTMLDivElement | null>(null);
+  const pulseRef = useRef<HTMLDivElement | null>(null);
   const [passThrough, setPassThrough] = useState(false);
 
   const onCompleteRef = useRef(onComplete);
   onCompleteRef.current = onComplete;
   const onFrameRef = useRef(onFrame);
   onFrameRef.current = onFrame;
+  const originRef = useRef<PortalOrigin>(origin);
+  originRef.current = origin;
 
   useEffect(() => {
     if (!active) return;
@@ -238,11 +283,11 @@ export function ShopifyPortalTransition({
 
     setPassThrough(false);
 
+    const activeOrigin = originRef.current;
     const durationMs = prefersReduced
       ? PORTAL_REDUCED_DURATION_MS
       : PORTAL_TRANSITION_DURATION_MS;
 
-    // Setup WebGL1 shader (fastest universal mobile/tablet/desktop support) with 2D Canvas fallback
     let gl: WebGLRenderingContext | null = null;
     let program: WebGLProgram | null = null;
     let vertexBuffer: WebGLBuffer | null = null;
@@ -251,6 +296,7 @@ export function ShopifyPortalTransition({
     let uAspectLoc: WebGLUniformLocation | null = null;
     let uTimeLoc: WebGLUniformLocation | null = null;
     let uRimIntensityLoc: WebGLUniformLocation | null = null;
+    let uOriginLoc: WebGLUniformLocation | null = null;
     let ctx2d: CanvasRenderingContext2D | null = null;
 
     if (!prefersReduced) {
@@ -303,6 +349,7 @@ export function ShopifyPortalTransition({
           uAspectLoc = gl.getUniformLocation(program, "uAspect");
           uTimeLoc = gl.getUniformLocation(program, "uTime");
           uRimIntensityLoc = gl.getUniformLocation(program, "uRimIntensity");
+          uOriginLoc = gl.getUniformLocation(program, "uOrigin");
 
           gl.clearColor(0, 0, 0, 0);
         } else {
@@ -323,11 +370,18 @@ export function ShopifyPortalTransition({
         : gl && program
           ? "webgl"
           : "canvas2d";
+      containerRef.current.dataset.originX = String(activeOrigin.x);
+      containerRef.current.dataset.originY = String(activeOrigin.y);
     }
 
     let vpWidth = window.innerWidth;
     let vpHeight = window.innerHeight;
-    let maxRadius = computePortalMaxRadius(vpWidth, vpHeight);
+    let maxRadius = computePortalMaxRadius(
+      vpWidth,
+      vpHeight,
+      0.28,
+      activeOrigin
+    );
 
     const syncCanvasSize = () => {
       vpWidth = Math.max(1, window.innerWidth);
@@ -342,7 +396,12 @@ export function ShopifyPortalTransition({
         canvas.width = dims.width;
         canvas.height = dims.height;
       }
-      maxRadius = computePortalMaxRadius(vpWidth, vpHeight);
+      maxRadius = computePortalMaxRadius(
+        vpWidth,
+        vpHeight,
+        0.28,
+        activeOrigin
+      );
       if (gl) {
         gl.viewport(0, 0, dims.width, dims.height);
       }
@@ -355,6 +414,10 @@ export function ShopifyPortalTransition({
     let finished = false;
     let unlockedInteraction = false;
     const startTime = performance.now();
+
+    // WebGL vUv.y = 0 at bottom, 1 at top (flip CSS top-origin y)
+    const glOriginX = activeOrigin.x;
+    const glOriginY = 1 - activeOrigin.y;
 
     const renderFrame = (now: number) => {
       const elapsed = Math.max(0, now - startTime);
@@ -371,17 +434,10 @@ export function ShopifyPortalTransition({
 
       onFrameRef.current?.(frame.appScale, frame.appOpacity);
 
-      // Update architectural drafting SVG imperatively (zero React re-renders per frame!)
-      if (draftingRef.current) {
-        draftingRef.current.style.opacity = String(frame.draftingOpacity);
-        draftingRef.current.style.transform = `translate3d(0, 0, 0) scale(${frame.draftingScale})`;
-      }
-      if (emblemRef.current) {
-        const emblemOpacity = prefersReduced
-          ? 0
-          : Math.max(0, 1 - frame.progress / 0.34);
-        emblemRef.current.style.opacity = String(emblemOpacity);
-        emblemRef.current.style.transform = `translate3d(0, 0, 0) scale(${0.96 + frame.progress * 0.12})`;
+      // Tactile fingertip puncture shockwave centered strictly at the press point
+      if (pulseRef.current) {
+        pulseRef.current.style.opacity = String(frame.draftingOpacity * 0.65);
+        pulseRef.current.style.transform = `translate3d(-50%, -50%, 0) scale(${frame.draftingScale})`;
       }
 
       if (prefersReduced && ctx2d) {
@@ -395,12 +451,14 @@ export function ShopifyPortalTransition({
         gl.uniform1f(uAspectLoc, vpWidth / Math.max(1, vpHeight));
         gl.uniform1f(uTimeLoc, elapsed * 0.001);
         gl.uniform1f(uRimIntensityLoc, frame.rimIntensity);
+        gl.uniform2f(uOriginLoc, glOriginX, glOriginY);
         gl.drawArrays(gl.TRIANGLES, 0, 6);
       } else if (ctx2d) {
         drawCanvas2DFallback(
           ctx2d,
           canvas.width,
           canvas.height,
+          activeOrigin,
           frame.expansion,
           frame.rimIntensity,
           elapsed * 0.001
@@ -417,7 +475,7 @@ export function ShopifyPortalTransition({
       rafId = window.requestAnimationFrame(renderFrame);
     };
 
-    // Paint frame 0 synchronously so there is ZERO blank frame during handoff from WelcomeStackReveal
+    // Paint frame 0 synchronously so there is ZERO blank frame during handoff
     renderFrame(startTime);
 
     return () => {
@@ -448,67 +506,27 @@ export function ShopifyPortalTransition({
           : "fixed inset-0 z-[60] overflow-hidden select-none"
       }
     >
-      {/* Fullscreen alpha-transparent WebGL organic fractal dissolve veil */}
+      {/* Fullscreen alpha-transparent WebGL press-origin organic tear-open veil */}
       <canvas
         ref={canvasRef}
         className="block h-full w-full"
         style={{ width: "100%", height: "100%" }}
       />
 
-      {/* Delicate Shopify Editions-inspired architectural drafting geometry overlay */}
-      {!prefersReduced ? (
-        <svg
-          ref={draftingRef}
-          viewBox="0 0 1000 1000"
-          preserveAspectRatio="xMidYMid meet"
-          className="pointer-events-none absolute inset-0 h-full w-full"
-          style={{ opacity: 0, willChange: "transform, opacity" }}
-        >
-          <g
-            fill="none"
-            stroke="rgba(255,252,246,0.32)"
-            strokeWidth="0.95"
-            vectorEffect="non-scaling-stroke"
-          >
-            {/* Golden-ratio centered architectural frame */}
-            <rect x="290" y="255" width="420" height="490" strokeOpacity="0.6" />
-            {/* Inner precision circle & outer compass arc */}
-            <circle cx="500" cy="500" r="210" strokeOpacity="0.54" />
-            <circle
-              cx="500"
-              cy="500"
-              r="360"
-              strokeDasharray="3 7"
-              strokeOpacity="0.38"
-            />
-            {/* Delicate editorial crosshairs & diagonals */}
-            <line x1="500" y1="30" x2="500" y2="970" strokeOpacity="0.32" />
-            <line x1="30" y1="500" x2="970" y2="500" strokeOpacity="0.32" />
-            <line x1="190" y1="190" x2="810" y2="810" strokeOpacity="0.18" />
-            <line x1="810" y1="190" x2="190" y2="810" strokeOpacity="0.18" />
-            {/* Corner registration marks */}
-            <path d="M276 255 H304 M290 241 V269" strokeOpacity="0.76" />
-            <path d="M696 255 H724 M710 241 V269" strokeOpacity="0.76" />
-            <path d="M276 745 H304 M290 731 V759" strokeOpacity="0.76" />
-            <path d="M696 745 H724 M710 731 V759" strokeOpacity="0.76" />
-          </g>
-        </svg>
-      ) : null}
-
-      {/* Minimal centered editorial title mark fading gracefully as the portal ignites */}
+      {/* Crisp initial fingertip puncture ripple locked strictly to press origin */}
       {!prefersReduced ? (
         <div
-          ref={emblemRef}
-          className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-1"
-          style={{ opacity: 1, willChange: "transform, opacity" }}
-        >
-          <span className="text-[16px] font-medium tracking-[0.06em] text-white/88">
-            İngilizce
-          </span>
-          <span className="text-[11px] font-normal tracking-[0.08em] text-white/46">
-            Kelime Kartları
-          </span>
-        </div>
+          ref={pulseRef}
+          className="pointer-events-none absolute h-28 w-28 rounded-full border border-white/45"
+          style={{
+            left: `${origin.x * 100}%`,
+            top: `${origin.y * 100}%`,
+            opacity: 0,
+            boxShadow:
+              "0 0 28px rgba(255, 252, 246, 0.28), inset 0 0 18px rgba(255, 252, 246, 0.16)",
+            willChange: "transform, opacity",
+          }}
+        />
       ) : null}
     </div>
   );

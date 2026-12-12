@@ -22,8 +22,10 @@ import {
 } from "@/lib/ingilizce/motion-presets";
 import {
   advanceEntryPhase,
+  DEFAULT_PORTAL_ORIGIN,
   resolveInitialEntryPhase,
   type AppEntryPhase,
+  type PortalOrigin,
 } from "@/lib/ingilizce/portal-transition";
 import {
   resolveMobileBottomNavTab,
@@ -118,6 +120,10 @@ export function EnglishApp() {
   const [entryPhase, setEntryPhase] = useState<AppEntryPhase>(() =>
     resolveInitialEntryPhase(startedWithWelcome)
   );
+  const [portalOrigin, setPortalOrigin] = useState<PortalOrigin>(
+    DEFAULT_PORTAL_ORIGIN
+  );
+  const portalOriginRef = useRef<PortalOrigin>(DEFAULT_PORTAL_ORIGIN);
   const appShellRef = useRef<HTMLDivElement | null>(null);
   const [resolvedTheme, setResolvedTheme] = useState<ResolvedTheme>(() =>
     getDocumentResolvedTheme()
@@ -163,13 +169,16 @@ export function EnglishApp() {
     }
   }, [entryPhase, resolvedTheme]);
 
-  const handleEnterFromWelcome = useCallback(() => {
+  const handleEnterFromWelcome = useCallback((origin: PortalOrigin) => {
+    portalOriginRef.current = origin;
+    setPortalOrigin(origin);
     setEntryPhase((prev) => advanceEntryPhase(prev, "ENTER_REQUESTED"));
   }, []);
 
   const handlePortalComplete = useCallback(() => {
     if (appShellRef.current) {
       appShellRef.current.style.transform = "";
+      appShellRef.current.style.transformOrigin = "";
       appShellRef.current.style.opacity = "";
       appShellRef.current.style.willChange = "";
     }
@@ -180,7 +189,9 @@ export function EnglishApp() {
     (appScale: number, appOpacity: number) => {
       const el = appShellRef.current;
       if (!el) return;
+      const origin = portalOriginRef.current;
       el.style.willChange = "transform, opacity";
+      el.style.transformOrigin = `${(origin.x * 100).toFixed(2)}% ${(origin.y * 100).toFixed(2)}%`;
       el.style.transform = `translate3d(0, 0, 0) scale(${appScale})`;
       el.style.opacity = String(appOpacity);
     },
@@ -477,6 +488,7 @@ export function EnglishApp() {
           <>
             <ShopifyPortalTransition
               active={entryPhase === "transitioning"}
+              origin={portalOrigin}
               onComplete={handlePortalComplete}
               onFrame={handlePortalFrame}
             />

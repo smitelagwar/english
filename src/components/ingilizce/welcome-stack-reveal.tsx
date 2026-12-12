@@ -31,6 +31,11 @@ import {
   type MetallicCardFinish,
   type WelcomeShowcaseCard,
 } from "@/lib/ingilizce/welcome-stack";
+import {
+  resolvePortalOriginFromPoint,
+  resolvePortalOriginFromRect,
+  type PortalOrigin,
+} from "@/lib/ingilizce/portal-transition";
 import { cn } from "@/lib/utils";
 
 interface WelcomeStackRevealProps {
@@ -38,7 +43,7 @@ interface WelcomeStackRevealProps {
   ready: boolean;
   totalWords?: number;
   hapticsEnabled?: boolean;
-  onEnter: () => void;
+  onEnter: (origin: PortalOrigin) => void;
 }
 
 interface FlyingWelcomeCard {
@@ -341,6 +346,7 @@ export function WelcomeStackReveal({
   const cueTimerRef = useRef<number | null>(null);
   const pullCommitTimerRef = useRef<number | null>(null);
   const cardWidthRef = useRef(290);
+  const enterBtnRef = useRef<HTMLButtonElement | null>(null);
   const onEnterRef = useRef(onEnter);
   onEnterRef.current = onEnter;
 
@@ -471,11 +477,25 @@ export function WelcomeStackReveal({
     };
   }, []);
 
-  const handleEnterApp = useCallback(() => {
-    if (!ready) return;
-    triggerHaptic("tap", hapticsEnabled);
-    onEnterRef.current();
-  }, [hapticsEnabled, ready]);
+  const handleEnterApp = useCallback(
+    (point?: { clientX: number; clientY: number }) => {
+      if (!ready) return;
+      triggerHaptic("tap", hapticsEnabled);
+      const vw = typeof window !== "undefined" ? window.innerWidth : 0;
+      const vh = typeof window !== "undefined" ? window.innerHeight : 0;
+      const hasRealPoint =
+        point !== undefined && (point.clientX > 0 || point.clientY > 0);
+      const origin = hasRealPoint
+        ? resolvePortalOriginFromPoint(point.clientX, point.clientY, vw, vh)
+        : resolvePortalOriginFromRect(
+            enterBtnRef.current?.getBoundingClientRect(),
+            vw,
+            vh
+          );
+      onEnterRef.current(origin);
+    },
+    [hapticsEnabled, ready]
+  );
 
   // Keyboard accessibility: Enter / Space / ArrowDown enters; ArrowLeft / ArrowRight previews a live swipe
   useEffect(() => {
@@ -565,7 +585,11 @@ export function WelcomeStackReveal({
         Math.abs(info.offset.y) > Math.abs(info.offset.x) &&
         shouldDismissWelcomeBySwipeUp(info.offset.y, info.velocity.y)
       ) {
-        handleEnterApp();
+        handleEnterApp(
+          info.point
+            ? { clientX: info.point.x, clientY: info.point.y }
+            : undefined
+        );
       }
     },
     [handleEnterApp]
@@ -582,12 +606,8 @@ export function WelcomeStackReveal({
           data-testid="welcome-stack-screen"
           aria-label="İngilizce Kelime Kartları Giriş Ekranı"
           initial={{ opacity: 1 }}
-          exit={
-            prefersReduced
-              ? { opacity: 0 }
-              : { opacity: 0, scale: 0.94 }
-          }
-          transition={{ duration: prefersReduced ? 0.14 : 0.3, ease: EASE_OUT_EXPO }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: prefersReduced ? 0.1 : 0.14, ease: EASE_OUT_EXPO }}
           className="fixed inset-0 z-[62] flex flex-col justify-between overflow-hidden text-white select-none pt-safe pb-safe"
         >
           {/* Solid obsidian backdrop drops immediately on exit so ShopifyPortalTransition at z-[60] holds the exact #050507 seam */}
@@ -900,10 +920,16 @@ export function WelcomeStackReveal({
             {/* Iconic Plasma circular down-arrow entry CTA */}
             <div className="mt-7 flex flex-col items-center gap-2 sm:mt-8">
               <m.button
+                ref={enterBtnRef}
                 type="button"
                 data-testid="welcome-enter-btn"
                 disabled={!ready}
-                onClick={handleEnterApp}
+                onClick={(event) =>
+                  handleEnterApp({
+                    clientX: event.clientX,
+                    clientY: event.clientY,
+                  })
+                }
                 whileHover={prefersReduced || !ready ? undefined : { scale: 1.06 }}
                 whileTap={prefersReduced || !ready ? undefined : { scale: 0.94 }}
                 transition={SPRING_BUTTON}

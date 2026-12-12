@@ -83,6 +83,14 @@
 
 ## Kronolojik İşlem Kaydı
 
+### 2026-12-12 — Parmak Bastırılan Noktadan Yırtılarak Açılan Başlangıç Geçişi
+- **Kullanıcı Talebi:** `Başla` düğmesine basıldığında geçişin ekranın ortasından değil, tam olarak parmağın bastırıldığı noktadan yırtılarak tüm uygulamaya yayılacak şekilde açılması.
+- **Yapılan Değişiklikler:**
+  - `src/lib/ingilizce/portal-transition.ts`: Basılan koordinat (`resolvePortalOriginFromPoint`) ve düğme merkezi (`resolvePortalOriginFromRect`) normalizasyonu, merkez dışı her noktadan en uzak köşeye tam erişen yarıçap hesabı (`computePortalMaxRadius`), sıfır gecikmeli anında yırtılma eğrisi (`PORTAL_TRANSITION_DURATION_MS = 1550`) eklendi.
+  - `src/components/ingilizce/shopify-portal-transition.tsx`: Sabit ekran ortası `(0.5, 0.5)` yerine `uOrigin` (WebGL UV ve Canvas 2D) ile tam dokunulan noktadan açılan, lifli yırtık kenarlı (`ridgedFbm` + radyal çatlak + iç temas gölgesi + platin/kâğıt lifli kenar) fragment shader ve merkezdeki dikkat dağıtan çerçeve/yazının kaldırılması uygulandı.
+  - `src/components/ingilizce/welcome-stack-reveal.tsx` & `src/components/ingilizce/english-app.tsx`: `Başla` tıklamasından gerçek `(clientX, clientY)` (klavyede düğme merkezi) yakalanarak geçişe ve alttaki uygulamanın `transformOrigin` noktasına bağlandı.
+  - `tests/ingilizce/engine.test.ts`: Test #50 basılan nokta normalizasyonu, anında yırtılma ve telefon/masaüstü merkez dışı köşe kapsama kontrolleriyle güncellendi.
+
 ### 2026-12-12 — Ana Ekran Baştan Tasarımı, Mimari Renk Sistemi ve Etkileşim Bütünlüğü Denetimi
 - **Kullanıcı Talebi:** Açılış ekranı ve portal geçişinden sonra açılan ana ekranın sığ, renklerinin uyumsuz ve gereksiz elemanlarla dolu olması nedeniyle baştan sona amacına uygun, sade ve anlaşılır biçimde yeniden tasarlanması; tüm düğmelerin ve efektlerin canlı olarak denenip kaliteye göre ayarlanması.
 - **Yapılan Değişiklikler:**

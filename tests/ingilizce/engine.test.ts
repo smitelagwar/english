@@ -53,12 +53,15 @@ import {
   advanceEntryPhase,
   computePortalBufferDimensions,
   computePortalMaxRadius,
+  DEFAULT_PORTAL_ORIGIN,
   easePortalExpansion,
   evaluatePortalRevealFrame,
   PORTAL_INTERACTIVE_THRESHOLD,
   PORTAL_REDUCED_DURATION_MS,
   PORTAL_TRANSITION_DURATION_MS,
   resolveInitialEntryPhase,
+  resolvePortalOriginFromPoint,
+  resolvePortalOriginFromRect,
 } from "../../src/lib/ingilizce/portal-transition";
 import {
   buildDeckSession,
@@ -6530,19 +6533,27 @@ test("portal-transition: Shopify Editions tarzı organik genişleyen açılış 
     prev = val;
   }
 
-  // 3) Zaman çizelgesi kanalları (mimari çizgiler, parlak kenar, uygulama derinlik ölçeği, erken tıklama kilidi açılması)
+  // 3) Zaman çizelgesi kanalları (anında yırtılma ateşlemesi, parlak kenar, derinlik ölçeği, erken tıklama kilidi açılması)
   const fStart = evaluatePortalRevealFrame(0, PORTAL_TRANSITION_DURATION_MS, false);
   assert.equal(fStart.expansion, 0);
   assert.equal(fStart.interactivePassThrough, false);
-  assert.ok(fStart.appScale > 1.03);
+  assert.ok(fStart.appScale > 1.02);
+
+  // Bastırıldığı anda beklemeden hemen yırtılmaya başlamalı (gecikme yok)
+  const fEarly = evaluatePortalRevealFrame(
+    PORTAL_TRANSITION_DURATION_MS * 0.05,
+    PORTAL_TRANSITION_DURATION_MS,
+    false
+  );
+  assert.ok(fEarly.expansion > 0.03, `İlk %5'te yırtılma anında başlamalı: ${fEarly.expansion}`);
+  assert.ok(fEarly.rimIntensity >= 0.35);
 
   const fMid = evaluatePortalRevealFrame(
     PORTAL_TRANSITION_DURATION_MS * 0.42,
     PORTAL_TRANSITION_DURATION_MS,
     false
   );
-  assert.ok(fMid.expansion > 0.15 && fMid.expansion < 0.45);
-  assert.equal(fMid.draftingOpacity, 1);
+  assert.ok(fMid.expansion > 0.35 && fMid.expansion < 0.72);
   assert.equal(fMid.rimIntensity, 1);
   assert.equal(fMid.interactivePassThrough, false);
 
@@ -6551,7 +6562,7 @@ test("portal-transition: Shopify Editions tarzı organik genişleyen açılış 
     PORTAL_TRANSITION_DURATION_MS,
     false
   );
-  assert.ok(fSweep.expansion > 0.55 && fSweep.expansion < 0.92);
+  assert.ok(fSweep.expansion > 0.68 && fSweep.expansion < 0.96);
   assert.equal(fSweep.rimIntensity, 1);
 
   const fPass = evaluatePortalRevealFrame(
@@ -6583,7 +6594,26 @@ test("portal-transition: Shopify Editions tarzı organik genişleyen açılış 
   assert.equal(fReduced.appScale, 1);
   assert.equal(fReduced.interactivePassThrough, true);
 
-  // 4) Telefon, tablet ve yüksek DPI masaüstü için akıcı tampon boyutu ve köşe kapsama yarıçapı
+  // 4) Basılan nokta ve Başla düğmesi merkezinden köken (origin) normalizasyonu
+  const tapOrigin = resolvePortalOriginFromPoint(195, 742, 390, 844);
+  assert.equal(tapOrigin.x, 0.5);
+  assert.ok(tapOrigin.y > 0.87 && tapOrigin.y < 0.89);
+
+  const clampedOrigin = resolvePortalOriginFromPoint(-40, 1200, 390, 844);
+  assert.deepEqual(clampedOrigin, { x: 0, y: 1 });
+
+  const invalidOrigin = resolvePortalOriginFromPoint(100, 100, 0, 844);
+  assert.deepEqual(invalidOrigin, DEFAULT_PORTAL_ORIGIN);
+
+  const btnOrigin = resolvePortalOriginFromRect(
+    { left: 167, top: 714, width: 56, height: 56 },
+    390,
+    844
+  );
+  assert.equal(btnOrigin.x, 0.5);
+  assert.ok(btnOrigin.y > 0.87 && btnOrigin.y < 0.89);
+
+  // 5) Telefon, tablet ve yüksek DPI masaüstü için akıcı tampon boyutu ve merkez dışı köşe kapsama yarıçapı
   const phoneBuf = computePortalBufferDimensions(390, 844, 3);
   assert.ok(Math.max(phoneBuf.width, phoneBuf.height) <= 960);
   const tabletBuf = computePortalBufferDimensions(768, 1024, 2);
@@ -6591,14 +6621,18 @@ test("portal-transition: Shopify Editions tarzı organik genişleyen açılış 
   const desktopBuf = computePortalBufferDimensions(1440, 900, 2);
   assert.ok(Math.max(desktopBuf.width, desktopBuf.height) <= 960);
 
-  // Maksimum yarıçap her en-boy oranında tüm köşeleri gürültü payıyla birlikte aşmalı
-  const phoneR = computePortalMaxRadius(390, 844);
-  const phoneCorner = Math.hypot(0.5, 0.5 / (390 / 844));
-  assert.ok(phoneR > phoneCorner + 0.3);
+  // Alt Başla düğmesinden yırtıldığında en uzak üst köşeyi gürültü payıyla aşmalı ve merkez yarıçapından büyük olmalı
+  const phoneCenterR = computePortalMaxRadius(390, 844, 0.28, { x: 0.5, y: 0.5 });
+  const phoneBottomR = computePortalMaxRadius(390, 844, 0.28, tapOrigin);
+  const phoneTopCornerFromBottom = Math.hypot(0.5, tapOrigin.y / (390 / 844));
+  assert.ok(phoneBottomR > phoneTopCornerFromBottom + 0.35);
+  assert.ok(phoneBottomR > phoneCenterR + 0.5);
 
-  const desktopR = computePortalMaxRadius(1440, 900);
-  const desktopCorner = Math.hypot(0.5 * (1440 / 900), 0.5);
-  assert.ok(desktopR > desktopCorner + 0.3);
+  const desktopCenterR = computePortalMaxRadius(1440, 900, 0.28, { x: 0.5, y: 0.5 });
+  const desktopCornerR = computePortalMaxRadius(1440, 900, 0.28, { x: 0.92, y: 0.9 });
+  const desktopFarCorner = Math.hypot(0.92 * (1440 / 900), 0.9);
+  assert.ok(desktopCornerR > desktopFarCorner + 0.35);
+  assert.ok(desktopCornerR > desktopCenterR + 0.5);
 });
 
 
