@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import {
   AnimatePresence,
   domMax,
@@ -14,11 +14,22 @@ import {
   isDeckId,
   nextShuffleSeed,
 } from "@/lib/ingilizce/deck";
+import { triggerHaptic } from "@/lib/ingilizce/haptics";
 import { loadLexiconBundle } from "@/lib/ingilizce/lexicon-loader";
 import {
   SCREEN_TRANSITION,
   SCREEN_VARIANTS,
 } from "@/lib/ingilizce/motion-presets";
+import {
+  advanceEntryPhase,
+  resolveInitialEntryPhase,
+  type AppEntryPhase,
+} from "@/lib/ingilizce/portal-transition";
+import {
+  resolveMobileBottomNavTab,
+  shouldShowMobileBottomNav,
+  type MobileBottomTabId,
+} from "@/lib/ingilizce/resume-deck";
 import { configureSpeechPreferences } from "@/lib/ingilizce/speech";
 import { useEnglishStore } from "@/lib/ingilizce/storage";
 import {
@@ -27,6 +38,7 @@ import {
   subscribeSystemTheme,
   type ResolvedTheme,
 } from "@/lib/ingilizce/theme";
+import { shouldShowWelcomeIntro } from "@/lib/ingilizce/welcome-stack";
 import type {
   AudioQuizDifficulty,
   AudioQuizLength,
@@ -42,9 +54,12 @@ import type {
 import { AudioQuizScreen } from "./audio-quiz-screen";
 import { DeckList, type HomeStudyMode } from "./deck-list";
 import { FreshStartLoader } from "./fresh-start-loader";
+import { MobileBottomNav } from "./mobile-bottom-nav";
 import { OfflineBanner } from "./pwa-controls";
 import { SettingsSheet } from "./settings-sheet";
+import { ShopifyPortalTransition } from "./shopify-portal-transition";
 import { StudyScreen } from "./study-screen";
+import { WelcomeStackReveal } from "./welcome-stack-reveal";
 import { WordList } from "./word-list";
 import { WordLookupProvider } from "./word-lookup-popover";
 
@@ -95,6 +110,15 @@ export function EnglishApp() {
     nextShuffleSeed(0)
   );
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [startedWithWelcome] = useState<boolean>(() =>
+    typeof window !== "undefined"
+      ? shouldShowWelcomeIntro(window.location.search)
+      : true
+  );
+  const [entryPhase, setEntryPhase] = useState<AppEntryPhase>(() =>
+    resolveInitialEntryPhase(startedWithWelcome)
+  );
+  const appShellRef = useRef<HTMLDivElement | null>(null);
   const [resolvedTheme, setResolvedTheme] = useState<ResolvedTheme>(() =>
     getDocumentResolvedTheme()
   );
@@ -104,9 +128,11 @@ export function EnglishApp() {
     progress,
     settings,
     deckCursor,
+    lastActiveDeck,
     undoStack,
     setStatus,
     setDeckCursor,
+    setLastActiveDeck,
     undo,
     updateSettings,
     resetAllProgress,
@@ -121,6 +147,45 @@ export function EnglishApp() {
       setResolvedTheme(applyThemeToDocument("system"));
     });
   }, [hydrated, settings.theme]);
+
+  // Obsidyen giriş ekranı ve portal açılışı sırasında mobil durum çubuğu rengini #050507 ile uyumlu tut.
+  useEffect(() => {
+    if (typeof document === "undefined") return;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (!meta) return;
+    if (entryPhase !== "ready") {
+      meta.setAttribute("content", "#050507");
+    } else {
+      meta.setAttribute(
+        "content",
+        resolvedTheme === "dark" ? "#09090b" : "#f7f7f5"
+      );
+    }
+  }, [entryPhase, resolvedTheme]);
+
+  const handleEnterFromWelcome = useCallback(() => {
+    setEntryPhase((prev) => advanceEntryPhase(prev, "ENTER_REQUESTED"));
+  }, []);
+
+  const handlePortalComplete = useCallback(() => {
+    if (appShellRef.current) {
+      appShellRef.current.style.transform = "";
+      appShellRef.current.style.opacity = "";
+      appShellRef.current.style.willChange = "";
+    }
+    setEntryPhase((prev) => advanceEntryPhase(prev, "PORTAL_COMPLETE"));
+  }, []);
+
+  const handlePortalFrame = useCallback(
+    (appScale: number, appOpacity: number) => {
+      const el = appShellRef.current;
+      if (!el) return;
+      el.style.willChange = "transform, opacity";
+      el.style.transform = `translate3d(0, 0, 0) scale(${appScale})`;
+      el.style.opacity = String(appOpacity);
+    },
+    []
+  );
 
   useEffect(() => {
     configureSpeechPreferences({
@@ -177,12 +242,29 @@ export function EnglishApp() {
       if (settings.order === "shuffle") {
         setShuffleSeed((prev) => nextShuffleSeed(prev));
       }
+      setLastActiveDeck(deckId);
       setActiveDeck(deckId);
       setScreen("study");
       setSessionVersion((v) => v + 1);
       updateUrlParams(deckId, null);
     },
-    [homeMode, settings.order]
+    [homeMode, setLastActiveDeck, settings.order]
+  );
+
+  const handleResumeDeck = useCallback(
+    (deckId: DeckId) => {
+      setNavDirection(1);
+      setHomeMode("cards");
+      if (settings.order === "shuffle") {
+        setShuffleSeed((prev) => nextShuffleSeed(prev));
+      }
+      setLastActiveDeck(deckId);
+      setActiveDeck(deckId);
+      setScreen("study");
+      setSessionVersion((v) => v + 1);
+      updateUrlParams(deckId, null);
+    },
+    [setLastActiveDeck, settings.order]
   );
 
   const handleStartAudioQuizQuick = useCallback(() => {
@@ -213,6 +295,38 @@ export function EnglishApp() {
     updateUrlParams(null, null);
   }, []);
 
+  const handleSelectMobileTab = useCallback(
+    (tab: MobileBottomTabId) => {
+      triggerHaptic("tap", settings.haptics);
+      if (tab === "settings") {
+        setSettingsOpen(true);
+        return;
+      }
+      setSettingsOpen(false);
+      if (tab === "list") {
+        if (screen !== "list") {
+          setNavDirection(1);
+          setScreen("list");
+          setActiveDeck(null);
+          setAudioQuizDeck(null);
+          updateUrlParams(null, null);
+        }
+        return;
+      }
+      const nextHomeMode: HomeStudyMode =
+        tab === "audio-quiz" ? "audio-quiz" : "cards";
+      setHomeMode(nextHomeMode);
+      if (screen !== "decks") {
+        setNavDirection(-1);
+        setScreen("decks");
+        setActiveDeck(null);
+        setAudioQuizDeck(null);
+        updateUrlParams(null, null);
+      }
+    },
+    [screen, settings.haptics]
+  );
+
   const handleUpdateSettings = useCallback(
     (patch: Partial<EnglishSettings>) => {
       const skipKnownChanged =
@@ -237,10 +351,11 @@ export function EnglishApp() {
   );
 
   const handleQuickToggleTheme = useCallback(() => {
+    triggerHaptic("tap", settings.haptics);
     const nextTheme = resolvedTheme === "dark" ? "light" : "dark";
     setResolvedTheme(applyThemeToDocument(nextTheme));
     updateSettings({ theme: nextTheme });
-  }, [resolvedTheme, updateSettings]);
+  }, [resolvedTheme, settings.haptics, updateSettings]);
 
   const handleChangeDirection = useCallback(
     (direction: CardDirection) => {
@@ -329,11 +444,12 @@ export function EnglishApp() {
   const handleOpenWeakDeck = useCallback(() => {
     setNavDirection(1);
     setHomeMode("cards");
+    setLastActiveDeck("WEAK");
     setActiveDeck("WEAK");
     setScreen("study");
     setSessionVersion((v) => v + 1);
     updateUrlParams("WEAK", null);
-  }, []);
+  }, [setLastActiveDeck]);
 
   if (loadError) {
     return (
@@ -357,11 +473,29 @@ export function EnglishApp() {
   return (
     <MotionConfig reducedMotion="user">
       <LazyMotion features={domMax} strict>
-        <FreshStartLoader ready={isAppReady} totalWords={bundle?.total} />
+        {startedWithWelcome ? (
+          <>
+            <ShopifyPortalTransition
+              active={entryPhase === "transitioning"}
+              onComplete={handlePortalComplete}
+              onFrame={handlePortalFrame}
+            />
+            <WelcomeStackReveal
+              open={entryPhase === "welcome"}
+              ready={isAppReady}
+              totalWords={bundle?.total}
+              hapticsEnabled={settings.haptics}
+              onEnter={handleEnterFromWelcome}
+            />
+          </>
+        ) : (
+          <FreshStartLoader ready={isAppReady} totalWords={bundle?.total} />
+        )}
 
         {isAppReady && bundle ? (
-          <WordLookupProvider bundle={bundle}>
+          <WordLookupProvider bundle={bundle} hapticsEnabled={settings.haptics}>
             <div
+              ref={appShellRef}
               data-testid="english-app"
               className="app-atmosphere relative flex h-full w-full flex-col overflow-hidden text-foreground"
             >
@@ -382,6 +516,8 @@ export function EnglishApp() {
                   <DeckList
                     bundle={bundle}
                     progress={progress}
+                    deckCursor={deckCursor}
+                    lastActiveDeck={lastActiveDeck}
                     homeMode={homeMode}
                     audioQuizDifficulty={audioQuizDifficulty}
                     audioQuizLength={audioQuizLength}
@@ -396,6 +532,7 @@ export function EnglishApp() {
                     onChangeDirection={handleChangeDirection}
                     onChangeOrder={handleChangeOrder}
                     onSelectDeck={handleOpenDeck}
+                    onResumeDeck={handleResumeDeck}
                     onOpenList={handleOpenList}
                     onOpenSettings={handleOpenSettings}
                   />
@@ -488,6 +625,16 @@ export function EnglishApp() {
                 ) : null}
               </AnimatePresence>
               </div>
+
+              <MobileBottomNav
+                visible={shouldShowMobileBottomNav(screen)}
+                activeTab={resolveMobileBottomNavTab({
+                  screen,
+                  homeMode,
+                  settingsOpen,
+                })}
+                onSelectTab={handleSelectMobileTab}
+              />
 
               <SettingsSheet
                 open={settingsOpen}

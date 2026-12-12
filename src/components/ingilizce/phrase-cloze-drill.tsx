@@ -14,7 +14,11 @@ import { clampSlideIndex } from "@/lib/ingilizce/sentence-slides";
 import type { LexiconItem } from "@/lib/ingilizce/types";
 import { cn } from "@/lib/utils";
 import { SpeakButton } from "./speak-button";
-import { InteractiveSentence, useWordLookup } from "./word-lookup-popover";
+import {
+  InteractiveSentence,
+  useIsRangeSelecting,
+  useWordLookup,
+} from "./word-lookup-popover";
 
 const DRILL_SLIDE_VARIANTS = {
   enter: (direction: number) => ({
@@ -61,6 +65,7 @@ export const PhraseClozeDrill = memo(function PhraseClozeDrill({
   const draggedRef = useRef(false);
   const dragResetTimerRef = useRef<number | null>(null);
   const wordLookup = useWordLookup();
+  const isRangeSelecting = useIsRangeSelecting();
 
   useEffect(() => {
     return () => {
@@ -212,7 +217,7 @@ export const PhraseClozeDrill = memo(function PhraseClozeDrill({
             animate="center"
             exit="exit"
             transition={CAROUSEL_SLIDE_TRANSITION}
-            drag={total > 1 ? "x" : false}
+            drag={total > 1 && !isRangeSelecting ? "x" : false}
             dragConstraints={{ left: 0, right: 0 }}
             dragElastic={0.26}
             dragMomentum={false}
@@ -221,7 +226,9 @@ export const PhraseClozeDrill = memo(function PhraseClozeDrill({
             style={{ willChange: "transform, opacity" }}
             className={cn(
               "space-y-2.5 touch-pan-y",
-              total > 1 && "cursor-grab active:cursor-grabbing"
+              total > 1 &&
+                !isRangeSelecting &&
+                "cursor-grab active:cursor-grabbing"
             )}
           >
             {/* Boşluklu cümle kartı: cümledeki diğer kelimelere de dokunulabilir */}
@@ -233,6 +240,7 @@ export const PhraseClozeDrill = memo(function PhraseClozeDrill({
                 >
                   <InteractiveSentence
                     sentence={drill.before}
+                    turkishSentence={drill.tr}
                     contextItem={item}
                     accent={accent}
                     rate={rate}
@@ -257,6 +265,7 @@ export const PhraseClozeDrill = memo(function PhraseClozeDrill({
                   )}
                   <InteractiveSentence
                     sentence={drill.after}
+                    turkishSentence={drill.tr}
                     contextItem={item}
                     accent={accent}
                     rate={rate}

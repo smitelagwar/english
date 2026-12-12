@@ -149,7 +149,7 @@ export function FreshStartLoader({
                       initial={prefersReduced ? false : { scale: 0.55 }}
                       animate={{ scale: 1 }}
                       transition={SPRING_MICRO_POP}
-                      className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-amber-500/20 text-amber-600 shadow-[0_0_12px_var(--dial-glow)] dark:bg-amber-400/25 dark:text-amber-300"
+                      className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-teal-600/15 text-teal-700 dark:bg-teal-400/20 dark:text-teal-300"
                     >
                       <Check className="h-3.5 w-3.5" strokeWidth={2.6} />
                     </m.span>
@@ -176,7 +176,7 @@ export function FreshStartLoader({
                   ease: EASE_OUT_EXPO,
                 }}
                 style={{ transformOrigin: "0% 50%" }}
-                className="h-full w-full rounded-full bg-gradient-to-r from-amber-500 via-amber-400 to-yellow-300 shadow-[0_0_16px_var(--dial-glow)]"
+                className="h-full w-full rounded-full bg-primary"
               />
             </m.div>
 

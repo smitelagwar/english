@@ -157,6 +157,20 @@ export const SETTINGS_SEARCH_ENTRIES: readonly SettingsSearchEntry[] = [
     ],
   },
   {
+    id: "haptics",
+    label: "Dokunsal titreşim",
+    subtitle: "Kart kaydırma, sekme geçişi ve alıştırmalarda hafif titreşim",
+    category: "general",
+    keywords: [
+      "titresim",
+      "dokunsal",
+      "haptic",
+      "vibrate",
+      "geri bildirim",
+      "mobil",
+    ],
+  },
+  {
     id: "direction",
     label: "Kart yönü",
     subtitle: "EN → TR veya TR → EN çalışma yönü",

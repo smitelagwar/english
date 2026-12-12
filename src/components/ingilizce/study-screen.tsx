@@ -5,6 +5,7 @@ import { AnimatePresence, m } from "motion/react";
 import {
   ArrowLeft,
   Check,
+  ChevronDown,
   CornerUpLeft,
   ListOrdered,
   MoreHorizontal,
@@ -21,6 +22,18 @@ import {
   getDeckMeta,
   getTrackItems,
 } from "@/lib/ingilizce/deck";
+import {
+  shouldKeepScreenAwake,
+  useStudyMediaSession,
+  useWakeLock,
+} from "@/lib/ingilizce/device-media";
+import {
+  persistStudyGestureHintSeen,
+  readStudyGestureHintSeen,
+  shouldShowStudyGestureHint,
+  useEdgeSwipeBack,
+} from "@/lib/ingilizce/edge-swipe";
+import { triggerHaptic } from "@/lib/ingilizce/haptics";
 import {
   buildListeningPlan,
   estimateSpeechDurationMs,
@@ -67,7 +80,12 @@ import {
 } from "@/lib/ingilizce/word-network";
 import { cn } from "@/lib/utils";
 import { CardFace } from "./card-face";
+import { EdgeSwipeIndicator } from "./edge-swipe-indicator";
 import { NetworkBreadcrumbBar } from "./network-breadcrumb-bar";
+import {
+  SectionPickerSheet,
+  type SectionPickerOption,
+} from "./section-picker-sheet";
 import type { ActiveExampleTarget } from "./sentence-carousel";
 import {
   SwipeCard,
@@ -91,14 +109,6 @@ const LISTENING_PHASE_LABEL: Record<Exclude<ListeningPhase, "idle">, string> = {
   reveal: "Anlam",
   example: "Örnek",
 };
-
-interface WakeLockSentinelLike {
-  release: () => Promise<void>;
-}
-
-interface WakeLockLike {
-  request: (type: "screen") => Promise<WakeLockSentinelLike>;
-}
 
 export interface StudyScreenProps {
   bundle: LexiconBundle;
@@ -170,6 +180,7 @@ export const StudyScreen = memo(function StudyScreen({
   );
   const [queueIndex, setQueueIndex] = useState<number>(session.startIndex);
   const [selectedSection, setSelectedSection] = useState<string>("ALL");
+  const [sectionPickerOpen, setSectionPickerOpen] = useState(false);
   const [viewRevealed, setViewRevealed] = useState<boolean>(
     () => settings.revealImmediate
   );
@@ -191,6 +202,17 @@ export const StudyScreen = memo(function StudyScreen({
     null
   );
   const [trailDirection, setTrailDirection] = useState<1 | -1>(1);
+  const [gestureHintSeen, setGestureHintSeen] = useState<boolean>(() =>
+    readStudyGestureHintSeen()
+  );
+
+  const dismissGestureHint = useCallback(() => {
+    setGestureHintSeen((prev) => {
+      if (prev) return prev;
+      persistStudyGestureHintSeen();
+      return true;
+    });
+  }, []);
 
   // Ayarlar'dan "Anlamı doğrudan göster" değiştirilirse aktif görünümü eşitle.
   useEffect(() => {
@@ -202,6 +224,7 @@ export const StudyScreen = memo(function StudyScreen({
     setNetworkTrail(null);
   }, [deckId, queueIndex, selectedSection]);
 
+  const studyRootRef = useRef<HTMLDivElement | null>(null);
   const swipeCardRef = useRef<SwipeCardHandle | null>(null);
   const lastSpokenKeyRef = useRef<string | null>(null);
   const deckActiveExampleRef = useRef<ActiveExampleTarget | undefined>(
@@ -376,6 +399,8 @@ export const StudyScreen = memo(function StudyScreen({
 
   const toggleReveal = useCallback(() => {
     if (!currentCardKey) return;
+    dismissGestureHint();
+    triggerHaptic("tap", settings.haptics);
     closeWordLookup?.();
     if (isListening) {
       setIsListening(false);
@@ -390,7 +415,14 @@ export const StudyScreen = memo(function StudyScreen({
       }
       return nextValue;
     });
-  }, [closeWordLookup, currentCardKey, isListening, settings.direction]);
+  }, [
+    closeWordLookup,
+    currentCardKey,
+    dismissGestureHint,
+    isListening,
+    settings.direction,
+    settings.haptics,
+  ]);
 
   const handleManualSpeak = useCallback(() => {
     if (isListening) {
@@ -408,48 +440,8 @@ export const StudyScreen = memo(function StudyScreen({
     }
   }, [isFinished, isListening, settings.listeningMode, settingsOpen, stopListening]);
 
-  // Dinleme modu aktifken ekranın uykuya geçmesini mümkünse engelle (Wake Lock API).
-  useEffect(() => {
-    if (!listeningActive || typeof navigator === "undefined") return;
-    let active = true;
-    let sentinel: WakeLockSentinelLike | null = null;
-    const wakeLock = (navigator as unknown as { wakeLock?: WakeLockLike })
-      .wakeLock;
-
-    const acquire = () => {
-      if (!wakeLock || typeof wakeLock.request !== "function") return;
-      void wakeLock
-        .request("screen")
-        .then((lock) => {
-          if (!active) {
-            void lock.release().catch(() => {});
-          } else {
-            sentinel = lock;
-          }
-        })
-        .catch(() => {
-          // Pil tasarrufu veya desteklenmeyen tarayıcılarda sessiz geçilir.
-        });
-    };
-
-    acquire();
-
-    const onVisibility = () => {
-      if (document.visibilityState === "visible" && active) {
-        acquire();
-      }
-    };
-    document.addEventListener("visibilitychange", onVisibility);
-
-    return () => {
-      active = false;
-      document.removeEventListener("visibilitychange", onVisibility);
-      if (sentinel) {
-        void sentinel.release().catch(() => {});
-        sentinel = null;
-      }
-    };
-  }, [listeningActive]);
+  // Dinleme modu aktifken ekranın uykuya geçmesini engelle (Wake Lock API).
+  useWakeLock(shouldKeepScreenAwake({ listeningActive }));
 
   // Eller serbest dinleme modu döngüsü (işaretleme yapmadan yalnızca sıradaki karta ilerler).
   useEffect(() => {
@@ -701,9 +693,15 @@ export const StudyScreen = memo(function StudyScreen({
   const handleCommit = useCallback(
     (status: Extract<MasteryStatus, "biliyorum" | "bilmiyorum">) => {
       if (!currentEntry) return;
+      dismissGestureHint();
       closeWordLookup?.();
       stopSpeech();
       lastSpokenKeyRef.current = null;
+      const isLastCard = queueIndex + 1 >= activeQueue.length;
+      triggerHaptic(
+        isLastCard ? "success" : status === "biliyorum" ? "known" : "unknown",
+        settings.haptics
+      );
       const dir: 1 | -1 = status === "biliyorum" ? 1 : -1;
       dismissDirectionsRef.current.push(dir);
       if (dismissDirectionsRef.current.length > 60) {
@@ -738,9 +736,11 @@ export const StudyScreen = memo(function StudyScreen({
       setQueueIndex((prev) => prev + 1);
     },
     [
+      activeQueue.length,
       closeWordLookup,
       currentEntry,
       deckId,
+      dismissGestureHint,
       fireActionPulse,
       isSectionFiltered,
       isShuffle,
@@ -748,6 +748,7 @@ export const StudyScreen = memo(function StudyScreen({
       onCommitStatus,
       queueIndex,
       session.totalInDeck,
+      settings.haptics,
     ]
   );
 
@@ -766,6 +767,7 @@ export const StudyScreen = memo(function StudyScreen({
     if (!canUndo) return;
     const undone = onUndo();
     if (!undone) return;
+    triggerHaptic("undo", settings.haptics);
     closeWordLookup?.();
     stopListening();
     lastSpokenKeyRef.current = null;
@@ -793,6 +795,7 @@ export const StudyScreen = memo(function StudyScreen({
     onUndo,
     queueIndex,
     selectedSection,
+    settings.haptics,
     stopListening,
   ]);
 
@@ -804,21 +807,78 @@ export const StudyScreen = memo(function StudyScreen({
   }, [closeWordLookup, onToggleDirection, stopListening]);
 
   const handleOrderSwitch = useCallback(() => {
+    triggerHaptic("tap", settings.haptics);
     closeWordLookup?.();
     stopListening();
     lastSpokenKeyRef.current = null;
     setRiffleNonce((n) => n + 1);
     onToggleOrder();
-  }, [closeWordLookup, onToggleOrder, stopListening]);
+  }, [closeWordLookup, onToggleOrder, settings.haptics, stopListening]);
 
   const handleReshuffleClick = useCallback(() => {
+    triggerHaptic("tap", settings.haptics);
     closeWordLookup?.();
     stopListening();
     lastSpokenKeyRef.current = null;
     setReshuffleSpin((s) => s + 1);
     setRiffleNonce((n) => n + 1);
     onReshuffle();
-  }, [closeWordLookup, onReshuffle, stopListening]);
+  }, [closeWordLookup, onReshuffle, settings.haptics, stopListening]);
+
+  const handleMediaPlay = useCallback(() => {
+    if (isFinished || !settings.listeningMode || isExploring) return;
+    unlockAudioPlayback();
+    setListeningRevealOverride(null);
+    setIsListening(true);
+  }, [isExploring, isFinished, settings.listeningMode]);
+
+  const handleMediaNext = useCallback(() => {
+    if (isFinished) return;
+    stopSpeech();
+    setListeningRevealOverride(null);
+    lastSpokenKeyRef.current = null;
+    setPositionDir(1);
+    setQueueIndex((prev) => Math.min(activeQueue.length, prev + 1));
+  }, [activeQueue.length, isFinished]);
+
+  const handleMediaPrevious = useCallback(() => {
+    if (queueIndex <= 0) return;
+    stopSpeech();
+    setListeningRevealOverride(null);
+    lastSpokenKeyRef.current = null;
+    setPositionDir(-1);
+    setQueueIndex((prev) => Math.max(0, prev - 1));
+  }, [queueIndex]);
+
+  // Kulaklık, kilit ekranı ve araç medya kontrolleri (Media Session API)
+  useStudyMediaSession({
+    enabled:
+      settings.listeningMode && !isFinished && !isExploring && !settingsOpen,
+    playing: listeningActive,
+    item: currentEntry?.item ?? null,
+    deckLabel: deckMeta.label,
+    direction: settings.direction,
+    onPlay: handleMediaPlay,
+    onPause: stopListening,
+    onNext: handleMediaNext,
+    onPrevious: handleMediaPrevious,
+    onStop: stopListening,
+  });
+
+  // Sol kenardan sağa kaydırarak geri dön (keşif modunda bir adım geri, normalde destelere)
+  const edgeSwipe = useEdgeSwipeBack({
+    containerRef: studyRootRef,
+    enabled: !settingsOpen,
+    onBack: () => {
+      triggerHaptic("tap", settings.haptics);
+      if (isExploring) {
+        handleNetworkStepBack();
+      } else {
+        stopSpeech();
+        onBackToDecks();
+      }
+    },
+  });
 
   const triggerMark = useCallback(
     (status: Extract<MasteryStatus, "biliyorum" | "bilmiyorum">) => {
@@ -1025,16 +1085,27 @@ export const StudyScreen = memo(function StudyScreen({
     [bundle, deckId, isFinished, progress]
   );
 
+  const showGestureHint = shouldShowStudyGestureHint({
+    hasSeen: gestureHintSeen,
+    isFinished,
+    isExploring,
+    listeningActive,
+    revealed,
+  });
+
   return (
     <div
+      ref={studyRootRef}
       data-testid="study-screen"
       className="flex h-full w-full flex-col overflow-hidden"
     >
+      <EdgeSwipeIndicator state={edgeSwipe} />
+
       {/* Üst başlık: normal çalışma veya Kelime ağı keşif modu */}
       {isExploring && exploredItem && networkTrail ? (
         <header
           data-testid="study-network-header"
-          className="mx-auto flex h-14 w-full max-w-[560px] shrink-0 items-center justify-between gap-2 px-3 sm:px-5"
+          className="pt-safe mx-auto flex min-h-15 w-full max-w-[560px] shrink-0 items-center justify-between gap-2 px-3 sm:px-5"
         >
           <m.button
             type="button"
@@ -1067,14 +1138,14 @@ export const StudyScreen = memo(function StudyScreen({
             data-testid="network-return-anchor-btn"
             onClick={handleNetworkReturnToAnchor}
             aria-label={`Kalınan yere dön: ${networkTrail.anchor.w}`}
-            className="inline-flex h-10 min-h-[40px] shrink-0 items-center gap-1.5 rounded-full border border-amber-500/40 bg-amber-500/14 px-3 text-[12px] font-medium whitespace-nowrap text-amber-900 transition-colors hover:bg-amber-500/22 dark:border-amber-400/40 dark:bg-amber-400/16 dark:text-amber-200 dark:hover:bg-amber-400/24 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+            className="inline-flex h-11 min-h-[44px] shrink-0 items-center gap-1.5 rounded-full bg-primary px-3.5 text-[12px] font-medium whitespace-nowrap text-primary-foreground transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
           >
             <CornerUpLeft className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
             <span>Kalınan yere dön</span>
           </m.button>
         </header>
       ) : (
-        <header className="mx-auto flex h-14 w-full max-w-[560px] shrink-0 items-center justify-between gap-2 px-3 sm:px-5">
+        <header className="pt-safe mx-auto flex min-h-15 w-full max-w-[560px] shrink-0 items-center justify-between gap-2 px-3 sm:px-5">
           <m.button
             type="button"
             whileTap={{ scale: 0.91 }}
@@ -1135,9 +1206,9 @@ export const StudyScreen = memo(function StudyScreen({
               }
               title="Sıralı / Karışık (S)"
               className={cn(
-                "inline-flex h-8 min-h-[32px] shrink-0 items-center gap-1 rounded-full px-2.5 text-[12px] font-medium whitespace-nowrap transition-colors touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                "inline-flex h-11 min-h-[44px] shrink-0 items-center gap-1.5 rounded-full px-3 text-[12px] font-medium whitespace-nowrap transition-colors touch-manipulation select-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
                 isShuffle
-                  ? "border border-amber-500/45 bg-amber-500/14 text-amber-800 dark:text-amber-300"
+                  ? "bg-primary text-primary-foreground"
                   : "glass-control text-muted-foreground hover:text-foreground"
               )}
             >
@@ -1158,7 +1229,7 @@ export const StudyScreen = memo(function StudyScreen({
                 onClick={handleReshuffleClick}
                 aria-label="Yeniden karıştır"
                 title="Yeniden karıştır"
-                className="glass-control inline-flex h-8 w-8 min-h-[32px] min-w-[32px] shrink-0 items-center justify-center rounded-full text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
               >
                 <m.span
                   key={reshuffleSpin}
@@ -1198,7 +1269,7 @@ export const StudyScreen = memo(function StudyScreen({
           <m.div
             animate={{ scaleX: progressRatio }}
             transition={{ duration: 0.34, ease: EASE_OUT_EXPO }}
-            className="h-full w-full origin-left rounded-full bg-gradient-to-r from-amber-500 to-amber-400 shadow-[0_0_10px_var(--dial-glow)]"
+            className="h-full w-full origin-left rounded-full bg-teal-600 dark:bg-teal-400"
           />
         </div>
       </div>
@@ -1215,35 +1286,37 @@ export const StudyScreen = memo(function StudyScreen({
         </div>
       ) : isPhraseDeck && sectionOptions.length > 1 ? (
         <div className="mx-auto w-full max-w-[520px] shrink-0 px-4 pt-2 sm:px-6">
-          <select
+          <m.button
+            type="button"
+            whileTap={{ scale: 0.99 }}
+            transition={SPRING_BUTTON}
             aria-label="Konu veya aile filtresi"
-            data-testid="study-section-select"
-            value={selectedSection}
-            onChange={(event) => {
-              wordLookup?.closeLookup();
-              stopListening();
-              lastSpokenKeyRef.current = null;
-              const nextSec = event.target.value;
-              setSelectedSection(nextSec);
-              setQueueIndex(nextSec === "ALL" ? session.startIndex : 0);
+            data-testid="study-section-picker-btn"
+            onClick={() => {
+              triggerHaptic("tap", settings.haptics);
+              setSectionPickerOpen(true);
             }}
-            className="glass-control h-10 w-full rounded-2xl px-3.5 text-xs font-medium text-foreground focus:border-amber-600 focus:outline-none dark:focus:border-amber-400"
+            className="glass-control flex h-11 min-h-[44px] w-full items-center justify-between gap-2 rounded-2xl px-3.5 text-left text-xs font-medium text-foreground transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
           >
-            <option value="ALL" className="bg-background text-foreground">
-              {session.queue.length < totalForDisplay
-                ? `Tüm bölümler (${numberFmt.format(session.queue.length)} kalan)`
-                : `Tüm bölümler (${numberFmt.format(session.queue.length)})`}
-            </option>
-            {sectionOptions.map((opt) => (
-              <option
-                key={opt.section}
-                value={opt.section}
-                className="bg-background text-foreground"
-              >
-                {opt.shortLabel} ({numberFmt.format(opt.count)})
-              </option>
-            ))}
-          </select>
+            <span className="min-w-0 flex-1 truncate">
+              {selectedSection === "ALL"
+                ? session.queue.length < totalForDisplay
+                  ? `Tüm bölümler (${numberFmt.format(session.queue.length)} kalan)`
+                  : `Tüm bölümler (${numberFmt.format(session.queue.length)})`
+                : (() => {
+                    const activeOpt = sectionOptions.find(
+                      (o) => o.section === selectedSection
+                    );
+                    return activeOpt
+                      ? `${activeOpt.shortLabel} (${numberFmt.format(activeOpt.count)})`
+                      : selectedSection;
+                  })()}
+            </span>
+            <ChevronDown
+              className="h-4 w-4 shrink-0 text-muted-foreground"
+              aria-hidden="true"
+            />
+          </m.button>
         </div>
       ) : null}
 
@@ -1439,6 +1512,42 @@ export const StudyScreen = memo(function StudyScreen({
         </div>
       ) : null}
 
+      {/* İlk açılışta tek seferlik sade kaydırma ipucu (ilk dokunuş/kaydırmada kalıcı kapanır) */}
+      <AnimatePresence>
+        {showGestureHint ? (
+          <m.div
+            key="study-gesture-hint"
+            data-testid="study-gesture-hint"
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 4 }}
+            transition={{ duration: 0.22, ease: EASE_OUT_EXPO }}
+            className="shrink-0 px-4 pb-1.5 text-center"
+          >
+            <button
+              type="button"
+              onClick={dismissGestureHint}
+              aria-label="Kaydırma ipucunu gizle"
+              className="inline-flex items-center gap-2 rounded-full border border-border/65 bg-background/70 px-3 py-1 text-[11.5px] font-medium text-muted-foreground transition-colors hover:text-foreground"
+            >
+              <span className="text-rose-600/85 dark:text-rose-300/85">
+                ← Bilmiyorum
+              </span>
+              <span aria-hidden="true" className="opacity-40">
+                ·
+              </span>
+              <span>Dokun çevir</span>
+              <span aria-hidden="true" className="opacity-40">
+                ·
+              </span>
+              <span className="text-emerald-600/85 dark:text-emerald-300/85">
+                Biliyorum →
+              </span>
+            </button>
+          </m.div>
+        ) : null}
+      </AnimatePresence>
+
       {/* Runmo tarzı yüzen şeffaf cam alt kontrol kapsülü */}
       <footer className="relative z-30 shrink-0 px-5 pt-1.5 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
         {isExploring && exploredItem ? (
@@ -1604,6 +1713,43 @@ export const StudyScreen = memo(function StudyScreen({
           </div>
         )}
       </footer>
+
+      {isPhraseDeck && sectionOptions.length > 1 ? (
+        <SectionPickerSheet
+          open={sectionPickerOpen}
+          title="Bölüm filtresi"
+          subtitle={`${deckMeta.shortLabel} — ${deckMeta.label}`}
+          selectedValue={selectedSection}
+          layout="list"
+          hapticsEnabled={settings.haptics}
+          testId="study-section-picker-sheet"
+          options={
+            [
+              {
+                value: "ALL",
+                label:
+                  session.queue.length < totalForDisplay
+                    ? "Tüm bölümler (kalan)"
+                    : "Tüm bölümler",
+                count: session.queue.length,
+              },
+              ...sectionOptions.map((opt) => ({
+                value: opt.section,
+                label: opt.shortLabel,
+                count: opt.count,
+              })),
+            ] satisfies SectionPickerOption[]
+          }
+          onSelect={(nextSec) => {
+            wordLookup?.closeLookup();
+            stopListening();
+            lastSpokenKeyRef.current = null;
+            setSelectedSection(nextSec);
+            setQueueIndex(nextSec === "ALL" ? session.startIndex : 0);
+          }}
+          onClose={() => setSectionPickerOpen(false)}
+        />
+      ) : null}
     </div>
   );
 });

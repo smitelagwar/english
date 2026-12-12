@@ -9,6 +9,7 @@ import {
   type PanInfo,
 } from "motion/react";
 import {
+  ChevronDown,
   ChevronLeft,
   ChevronRight,
   Compass,
@@ -30,6 +31,7 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 import { getDeckMeta, getDeckSections } from "@/lib/ingilizce/deck";
+import { triggerHaptic } from "@/lib/ingilizce/haptics";
 import { isLexiconCachedOffline } from "@/lib/ingilizce/lexicon-loader";
 import {
   isLocalNeuralSupported,
@@ -91,6 +93,10 @@ import type {
 } from "@/lib/ingilizce/types";
 import { cn } from "@/lib/utils";
 import { PWAInstallButton } from "./pwa-controls";
+import {
+  SectionPickerSheet,
+  type SectionPickerOption,
+} from "./section-picker-sheet";
 import { VoiceManager, type VoiceManagerTab } from "./voice-manager";
 
 export interface SettingsSheetProps {
@@ -142,16 +148,17 @@ const ToggleRow = memo(function ToggleRow({
         aria-hidden="true"
         className={cn(
           "relative inline-flex h-7 w-12 shrink-0 items-center rounded-full p-0.5 transition-colors duration-200",
-          checked
-            ? "bg-amber-500 shadow-[0_0_12px_var(--dial-glow)]"
-            : "bg-foreground/15"
+          checked ? "bg-primary" : "bg-foreground/15"
         )}
       >
         <m.span
           initial={false}
           animate={{ x: checked ? 20 : 0 }}
           transition={SPRING_TAB}
-          className="inline-block h-6 w-6 rounded-full bg-white shadow-sm"
+          className={cn(
+            "inline-block h-6 w-6 rounded-full shadow-sm",
+            checked ? "bg-primary-foreground" : "bg-white"
+          )}
         />
       </span>
     </button>
@@ -167,13 +174,11 @@ const CATEGORY_VISUALS: Record<
 > = {
   deck: {
     Icon: Compass,
-    iconBoxClass:
-      "bg-amber-500/14 text-amber-700 dark:bg-amber-400/16 dark:text-amber-300",
+    iconBoxClass: "bg-secondary text-foreground/85",
   },
   general: {
     Icon: SlidersHorizontal,
-    iconBoxClass:
-      "bg-amber-500/12 text-amber-700 dark:bg-amber-400/14 dark:text-amber-300",
+    iconBoxClass: "bg-secondary text-foreground/85",
   },
   study: {
     Icon: Layers,
@@ -237,6 +242,8 @@ function SettingsSheetContent({
     bytes: 0,
   });
   const [lexiconOfflineReady, setLexiconOfflineReady] = useState(false);
+  const [voicePickerOpen, setVoicePickerOpen] = useState(false);
+  const [sectionPickerOpen, setSectionPickerOpen] = useState(false);
   const isOnline = useOnlineStatus();
   const localNeuralSupported = isLocalNeuralSupported();
   const mountedRef = useRef(true);
@@ -580,7 +587,7 @@ function SettingsSheetContent({
                   transition={{ duration: 0.16, ease: EASE_OUT_EXPO }}
                   onPointerDown={(e) => e.stopPropagation()}
                   onClick={navigateBack}
-                  className="-ml-1.5 inline-flex min-h-[44px] shrink-0 items-center gap-0.5 rounded-xl px-2 text-sm font-medium text-amber-700 transition-colors hover:bg-foreground/[0.06] active:scale-[0.97] dark:text-amber-300"
+                  className="-ml-1.5 inline-flex min-h-[44px] shrink-0 items-center gap-0.5 rounded-xl px-2 text-sm font-medium text-foreground transition-colors hover:bg-foreground/[0.06] active:scale-[0.97]"
                 >
                   <ChevronLeft className="h-5 w-5" aria-hidden="true" />
                   <span>{backLabel}</span>
@@ -673,7 +680,7 @@ function SettingsSheetContent({
                       onChange={(e) => setSearchQuery(e.target.value)}
                       placeholder="Ayarlarda ara (tema, türkçe ses, hız...)"
                       aria-label="Ayarlarda ara"
-                      className="min-h-[44px] w-full rounded-2xl border border-border/75 bg-background/65 pr-10 pl-10 text-sm text-foreground placeholder:text-muted-foreground/80 transition-colors focus:border-amber-500/65 focus:bg-background/90 focus:outline-none"
+                      className="min-h-[44px] w-full rounded-2xl border border-border/75 bg-background/65 pr-10 pl-10 text-sm text-foreground placeholder:text-muted-foreground/80 transition-colors focus:border-foreground/40 focus:bg-background/90 focus:outline-none"
                     />
                     {searchQuery.length > 0 ? (
                       <button
@@ -890,7 +897,7 @@ function SettingsSheetContent({
                               <m.span
                                 layoutId="settings-theme-active-bg"
                                 transition={SPRING_TAB}
-                                className="absolute inset-0 rounded-xl border border-amber-500/45 bg-amber-500/14 shadow-xs dark:border-amber-400/40 dark:bg-amber-400/16"
+                                className="absolute inset-0 rounded-xl border border-border bg-card shadow-xs"
                               />
                             ) : null}
                             <Icon
@@ -951,7 +958,7 @@ function SettingsSheetContent({
                               <m.span
                                 layoutId="settings-layout-active-bg"
                                 transition={SPRING_TAB}
-                                className="absolute inset-0 rounded-xl border border-amber-500/45 bg-amber-500/14 shadow-xs dark:border-amber-400/40 dark:bg-amber-400/16"
+                                className="absolute inset-0 rounded-xl border border-border bg-card shadow-xs"
                               />
                             ) : null}
                             <span className="relative z-10">{opt.label}</span>
@@ -1039,6 +1046,27 @@ function SettingsSheetContent({
                       })}
                     </div>
                   </section>
+
+                  {/* Dokunsal titreşim (Haptic feedback) */}
+                  <section className="space-y-2.5">
+                    <h3 className="px-1 text-xs font-medium tracking-wider text-muted-foreground uppercase">
+                      Dokunsal geri bildirim
+                    </h3>
+                    <div className="overflow-hidden rounded-2xl border border-border/75 bg-background/55">
+                      <ToggleRow
+                        label="Dokunsal titreşim"
+                        description="Kart kaydırma, sekme geçişi ve alıştırmalarda hafif titreşim"
+                        checked={settings.haptics}
+                        testId="setting-haptics-toggle"
+                        onChange={(next) => {
+                          onUpdateSettings({ haptics: next });
+                          if (next) {
+                            triggerHaptic("tap", true);
+                          }
+                        }}
+                      />
+                    </div>
+                  </section>
                 </div>
               ) : null}
 
@@ -1089,7 +1117,7 @@ function SettingsSheetContent({
                               <m.span
                                 layoutId="settings-dir-active-bg"
                                 transition={SPRING_TAB}
-                                className="absolute inset-0 rounded-xl border border-amber-500/45 bg-amber-500/14 shadow-xs dark:border-amber-400/40 dark:bg-amber-400/16"
+                                className="absolute inset-0 rounded-xl border border-border bg-card shadow-xs"
                               />
                             ) : null}
                             <span className="relative z-10">{opt.label}</span>
@@ -1138,7 +1166,7 @@ function SettingsSheetContent({
                               <m.span
                                 layoutId="settings-order-active-bg"
                                 transition={SPRING_TAB}
-                                className="absolute inset-0 rounded-xl border border-amber-500/45 bg-amber-500/14 shadow-xs dark:border-amber-400/40 dark:bg-amber-400/16"
+                                className="absolute inset-0 rounded-xl border border-border bg-card shadow-xs"
                               />
                             ) : null}
                             <span className="relative z-10">{opt.label}</span>
@@ -1227,7 +1255,7 @@ function SettingsSheetContent({
                               <m.span
                                 layoutId="settings-tts-engine-active-bg"
                                 transition={SPRING_TAB}
-                                className="absolute inset-0 rounded-xl border border-amber-500/45 bg-amber-500/14 shadow-xs dark:border-amber-400/40 dark:bg-amber-400/16"
+                                className="absolute inset-0 rounded-xl border border-border bg-card shadow-xs"
                               />
                             ) : null}
                             <span className="relative z-10 text-xs font-semibold leading-tight text-foreground">
@@ -1285,26 +1313,33 @@ function SettingsSheetContent({
                               : "Sistem varsayılanı"}
                           </span>
                         </div>
-                        <select
+                        <button
                           id="tts-voice-select"
+                          type="button"
                           data-testid="setting-tts-voice"
-                          value={effectiveBrowserVoice}
-                          onChange={(e) => {
-                            stopSpeech();
-                            setBrowserPreviewState("idle");
-                            onUpdateSettings({ ttsVoice: e.target.value });
+                          onClick={() => {
+                            triggerHaptic("tap", settings.haptics);
+                            setVoicePickerOpen(true);
                           }}
-                          className="glass-control min-h-[44px] w-full rounded-xl px-3 text-sm text-foreground"
+                          className="glass-control flex min-h-[44px] w-full items-center justify-between gap-2 rounded-xl px-3 text-left text-sm text-foreground transition-colors active:scale-[0.99]"
                         >
-                          <option value="auto">
-                            Otomatik (en doğal cihaz sesi)
-                          </option>
-                          {browserVoices.map((v) => (
-                            <option key={`${v.name}-${v.lang}`} value={v.name}>
-                              {v.name} ({v.lang})
-                            </option>
-                          ))}
-                        </select>
+                          <span className="min-w-0 flex-1 truncate">
+                            {effectiveBrowserVoice === "auto"
+                              ? "Otomatik (en doğal cihaz sesi)"
+                              : (() => {
+                                  const match = browserVoices.find(
+                                    (v) => v.name === effectiveBrowserVoice
+                                  );
+                                  return match
+                                    ? `${match.name} (${match.lang})`
+                                    : effectiveBrowserVoice;
+                                })()}
+                          </span>
+                          <ChevronDown
+                            className="h-4 w-4 shrink-0 text-muted-foreground"
+                            aria-hidden="true"
+                          />
+                        </button>
                         <button
                           type="button"
                           data-testid="setting-tts-preview-btn"
@@ -1373,7 +1408,7 @@ function SettingsSheetContent({
                                 <m.span
                                   layoutId="settings-accent-active-bg"
                                   transition={SPRING_TAB}
-                                  className="absolute inset-0 rounded-xl border border-amber-500/45 bg-amber-500/14 shadow-xs dark:border-amber-400/40 dark:bg-amber-400/16"
+                                  className="absolute inset-0 rounded-xl border border-border bg-card shadow-xs"
                                 />
                               ) : null}
                               <span className="relative z-10">{opt.label}</span>
@@ -1415,7 +1450,7 @@ function SettingsSheetContent({
                                 <m.span
                                   layoutId="settings-rate-active-bg"
                                   transition={SPRING_TAB}
-                                  className="absolute inset-0 rounded-xl border border-amber-500/45 bg-amber-500/14 shadow-xs dark:border-amber-400/40 dark:bg-amber-400/16"
+                                  className="absolute inset-0 rounded-xl border border-border bg-card shadow-xs"
                                 />
                               ) : null}
                               <span className="relative z-10">{opt.label}</span>
@@ -1508,7 +1543,7 @@ function SettingsSheetContent({
                                     <m.span
                                       layoutId="settings-pause-active-bg"
                                       transition={SPRING_TAB}
-                                      className="absolute inset-0 rounded-xl border border-amber-500/45 bg-amber-500/14 shadow-xs dark:border-amber-400/40 dark:bg-amber-400/16"
+                                      className="absolute inset-0 rounded-xl border border-border bg-card shadow-xs"
                                     />
                                   ) : null}
                                   <span className="relative z-10">
@@ -1621,33 +1656,51 @@ function SettingsSheetContent({
                   </div>
 
                   {deckSections.length > 0 ? (
-                    <section className="space-y-2 rounded-2xl border border-border/75 bg-background/55 p-3.5">
-                      <label
-                        htmlFor="deck-section-select"
-                        className="block text-sm font-medium text-foreground"
-                      >
+                    <section className="space-y-2.5 rounded-2xl border border-border/75 bg-background/55 p-3.5">
+                      <div className="block text-sm font-medium text-foreground">
                         {isCefrDeck ? "Harfe atla" : "Bölüme atla"}
-                      </label>
-                      <select
-                        id="deck-section-select"
-                        data-testid="setting-section-jump"
-                        defaultValue=""
-                        onChange={(e) => {
-                          if (!e.target.value) return;
-                          onJumpToSection(e.target.value);
-                          onClose();
-                        }}
-                        className="glass-control min-h-[44px] w-full rounded-xl px-3 text-sm text-foreground"
-                      >
-                        <option value="">
-                          {isCefrDeck ? "Harf seçin..." : "Bölüm seçin..."}
-                        </option>
-                        {deckSections.map((sec) => (
-                          <option key={sec} value={sec}>
-                            {sec}
-                          </option>
-                        ))}
-                      </select>
+                      </div>
+                      {isCefrDeck ? (
+                        <div
+                          data-testid="setting-section-jump"
+                          className="grid grid-cols-6 gap-1.5"
+                        >
+                          {deckSections.map((sec) => (
+                            <button
+                              key={sec}
+                              type="button"
+                              data-testid={`section-jump-letter-${sec}`}
+                              onClick={() => {
+                                triggerHaptic("tap", settings.haptics);
+                                onJumpToSection(sec);
+                                onClose();
+                              }}
+                              className="glass-control flex min-h-[42px] items-center justify-center rounded-xl text-sm font-semibold text-foreground transition-colors hover:border-amber-500/50 hover:bg-amber-500/10 active:scale-[0.95] touch-manipulation"
+                            >
+                              {sec}
+                            </button>
+                          ))}
+                        </div>
+                      ) : (
+                        <button
+                          id="deck-section-select"
+                          type="button"
+                          data-testid="setting-section-jump"
+                          onClick={() => {
+                            triggerHaptic("tap", settings.haptics);
+                            setSectionPickerOpen(true);
+                          }}
+                          className="glass-control flex min-h-[44px] w-full items-center justify-between gap-2 rounded-xl px-3 text-left text-sm text-foreground transition-colors active:scale-[0.99]"
+                        >
+                          <span className="truncate text-muted-foreground">
+                            Bölüm seçin...
+                          </span>
+                          <ChevronDown
+                            className="h-4 w-4 shrink-0 text-muted-foreground"
+                            aria-hidden="true"
+                          />
+                        </button>
+                      )}
                       {settings.order === "shuffle" ? (
                         <p className="text-xs text-muted-foreground">
                           Bölüm seçildiğinde sıralı moda geçilir.
@@ -1881,6 +1934,59 @@ function SettingsSheetContent({
           </AnimatePresence>
         </div>
       </m.div>
+
+      <SectionPickerSheet
+        open={voicePickerOpen}
+        title={`Cihaz sesi (${settings.accent})`}
+        subtitle="Tarayıcının yerleşik ses motoru"
+        selectedValue={effectiveBrowserVoice}
+        layout="list"
+        hapticsEnabled={settings.haptics}
+        testId="voice-picker-sheet"
+        options={
+          [
+            {
+              value: "auto",
+              label: "Otomatik (en doğal cihaz sesi)",
+              subtitle: "Cihazdaki en kaliteli sesi seçer",
+            },
+            ...browserVoices.map((v) => ({
+              value: v.name,
+              label: v.name,
+              subtitle: v.lang,
+            })),
+          ] satisfies SectionPickerOption[]
+        }
+        onSelect={(val) => {
+          stopSpeech();
+          setBrowserPreviewState("idle");
+          onUpdateSettings({ ttsVoice: val });
+        }}
+        onClose={() => setVoicePickerOpen(false)}
+      />
+
+      {!isCefrDeck && deckSections.length > 0 ? (
+        <SectionPickerSheet
+          open={sectionPickerOpen}
+          title="Bölüme atla"
+          subtitle={
+            deckMeta ? `${deckMeta.shortLabel} — ${deckMeta.label}` : undefined
+          }
+          selectedValue=""
+          layout="list"
+          hapticsEnabled={settings.haptics}
+          testId="deck-section-picker-sheet"
+          options={deckSections.map((sec) => ({
+            value: sec,
+            label: sec,
+          }))}
+          onSelect={(sec) => {
+            onJumpToSection(sec);
+            onClose();
+          }}
+          onClose={() => setSectionPickerOpen(false)}
+        />
+      ) : null}
     </m.div>
   );
 }

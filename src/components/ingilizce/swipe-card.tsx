@@ -44,7 +44,7 @@ import type { NetworkJumpReason } from "@/lib/ingilizce/word-network";
 import { cn } from "@/lib/utils";
 import { CardFace } from "./card-face";
 import type { ActiveExampleTarget } from "./sentence-carousel";
-import { useWordLookup } from "./word-lookup-popover";
+import { useIsRangeSelecting, useWordLookup } from "./word-lookup-popover";
 
 export interface SwipeCardHandle {
   triggerSwipe: (
@@ -362,6 +362,7 @@ const StackCardSurface = memo(function StackCardSurface({
   const draggedRef = useRef(false);
   const dragResetTimerRef = useRef<number | null>(null);
   const wordLookup = useWordLookup();
+  const isRangeSelecting = useIsRangeSelecting();
   const isActive = depth === 0;
   const isReverse = direction === "tr-en";
 
@@ -449,7 +450,7 @@ const StackCardSurface = memo(function StackCardSurface({
     return () => registerActiveReadout(null);
   }, [dragY, isActive, registerActiveReadout, rotate, x]);
 
-  const outerSwipeEnabled = isActive && !revealed;
+  const outerSwipeEnabled = isActive && !revealed && !isRangeSelecting;
 
   const handleDragStart = () => {
     if (!outerSwipeEnabled) return;
