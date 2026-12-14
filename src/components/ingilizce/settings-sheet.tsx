@@ -39,6 +39,18 @@ import {
 import { getDeckMeta, getDeckSections } from "@/lib/ingilizce/deck";
 import { computeGrammarStats } from "@/lib/ingilizce/grammar-curriculum";
 import {
+  countInteractiveLabsProgress,
+  loadInteractiveLabsProgress,
+  subscribeInteractiveLabsProgress,
+  type InteractiveLabsProgressSnapshot,
+} from "@/lib/ingilizce/grammar-interactive-storage";
+import {
+  computeListeningStats,
+  loadListeningProgress,
+  subscribeListeningComprehensionProgress,
+  type ListeningComprehensionProgress,
+} from "@/lib/ingilizce/listening-comprehension";
+import {
   computeLabOverallStats,
   createEmptyGrammarLabSnapshot,
 } from "@/lib/ingilizce/grammar-lab-srs";
@@ -262,6 +274,12 @@ function SettingsSheetContent({
   const [audioQuizStats, setAudioQuizStats] = useState<AudioQuizStats>(() =>
     loadAudioQuizStats()
   );
+  const [interactiveLabsSnap, setInteractiveLabsSnap] =
+    useState<InteractiveLabsProgressSnapshot>(() =>
+      loadInteractiveLabsProgress()
+    );
+  const [listeningSnap, setListeningSnap] =
+    useState<ListeningComprehensionProgress>(() => loadListeningProgress());
   const [browserPreviewState, setBrowserPreviewState] = useState<
     "idle" | "loading" | "playing"
   >("idle");
@@ -319,6 +337,20 @@ function SettingsSheetContent({
     setAudioQuizStats(loadAudioQuizStats());
     return subscribeAudioQuizStats(() => {
       setAudioQuizStats(loadAudioQuizStats());
+    });
+  }, []);
+
+  useEffect(() => {
+    setInteractiveLabsSnap(loadInteractiveLabsProgress());
+    return subscribeInteractiveLabsProgress(() => {
+      setInteractiveLabsSnap(loadInteractiveLabsProgress());
+    });
+  }, []);
+
+  useEffect(() => {
+    setListeningSnap(loadListeningProgress());
+    return subscribeListeningComprehensionProgress(() => {
+      setListeningSnap(loadListeningProgress());
     });
   }, []);
 
@@ -447,6 +479,10 @@ function SettingsSheetContent({
       ),
     [grammarLabSnapshot]
   );
+  const interactiveLabsCounts = useMemo(
+    () => countInteractiveLabsProgress(interactiveLabsSnap),
+    [interactiveLabsSnap]
+  );
   const hasGrammarProgress = Boolean(
     grammarStats.completedUnits > 0 ||
       grammarStats.readUnits > 0 ||
@@ -455,10 +491,17 @@ function SettingsSheetContent({
       grammarSnapshot?.lastUnitId ||
       grammarLabStats.totalCompleted > 0 ||
       grammarLabStats.activeSrsCount > 0 ||
-      grammarLabStats.totalMistakeEvents > 0
+      grammarLabStats.totalMistakeEvents > 0 ||
+      interactiveLabsCounts.total > 0
+  );
+  const listeningStats = useMemo(
+    () => computeListeningStats(listeningSnap),
+    [listeningSnap]
   );
   const hasAudioQuizProgress =
-    audioQuizStats.totalAnswered > 0 || audioQuizStats.bestStreak > 0;
+    audioQuizStats.totalAnswered > 0 ||
+    audioQuizStats.bestStreak > 0 ||
+    listeningStats.answeredCount > 0;
 
   const totalLexiconCount = bundle?.items.length ?? 9452;
 
@@ -1969,24 +2012,26 @@ function SettingsSheetContent({
                                 grammarStats.mistakeCount === 0 &&
                                 grammarStats.readUnits === 0 &&
                                 (grammarLabStats.totalCompleted > 0 ||
-                                  grammarLabStats.activeSrsCount > 0)
-                                ? `${grammarLabStats.totalCompleted} atölye · ${grammarLabStats.activeSrsCount} SRS kayıt`
+                                  grammarLabStats.activeSrsCount > 0 ||
+                                  interactiveLabsCounts.total > 0)
+                                ? `${grammarLabStats.totalCompleted + interactiveLabsCounts.total} atölye/lab · ${grammarLabStats.activeSrsCount} SRS kayıt`
                                 : grammarStats.completedUnits === 0 &&
                                     grammarStats.solvedExercises === 0 &&
                                     grammarStats.mistakeCount === 0 &&
                                     grammarStats.readUnits > 0
                                   ? `${grammarStats.readUnits} ders okundu`
                                   : `${grammarStats.completedUnits}/${grammarStats.totalUnits} ünite · ${grammarStats.solvedExercises} alıştırma${
-                                      grammarLabStats.totalCompleted > 0 ||
-                                      grammarLabStats.activeSrsCount > 0
-                                        ? ` · ${grammarLabStats.totalCompleted} atölye`
+                                      grammarLabStats.totalCompleted +
+                                        interactiveLabsCounts.total >
+                                        0 || grammarLabStats.activeSrsCount > 0
+                                        ? ` · ${grammarLabStats.totalCompleted + interactiveLabsCounts.total} atölye/lab`
                                         : grammarStats.mistakeCount > 0
                                           ? ` · ${grammarStats.mistakeCount} zayıf`
                                           : ""
                                     }`
                               : "Henüz ilerleme yok",
                             confirmText:
-                              "Yol Haritası üniteleri, Ustalık Atölyesi çalışmaları ve Kişisel Hata Defteri (SRS) sıfırlanır. Kartlar korunur.",
+                              "Yol Haritası üniteleri, Ustalık Atölyesi, İnteraktif Laboratuvarlar ve Kişisel Hata Defteri (SRS) sıfırlanır. Kartlar korunur.",
                             hasData: hasGrammarProgress,
                             Icon: GraduationCap,
                             triggerTestId: "setting-reset-grammar",
@@ -2001,10 +2046,22 @@ function SettingsSheetContent({
                             id: "audio-quiz" as const,
                             title: "Duy ve Seç",
                             subtitle: hasAudioQuizProgress
-                              ? `${audioQuizStats.totalAnswered.toLocaleString("tr-TR")} soru · en iyi seri ${audioQuizStats.bestStreak}`
+                              ? [
+                                  audioQuizStats.totalAnswered > 0
+                                    ? `${audioQuizStats.totalAnswered.toLocaleString("tr-TR")} kelime sorusu`
+                                    : null,
+                                  listeningStats.answeredCount > 0
+                                    ? `${listeningStats.masteredCount}/${listeningStats.totalPassages} Dinle ve Anla`
+                                    : null,
+                                  audioQuizStats.bestStreak > 0
+                                    ? `seri ${audioQuizStats.bestStreak}`
+                                    : null,
+                                ]
+                                  .filter(Boolean)
+                                  .join(" · ")
                               : "Henüz istatistik yok",
                             confirmText:
-                              "Yalnızca Duy ve Seç toplam soru sayısı ve en iyi seri sıfırlanır. Kart ve gramer ilerlemesi korunur.",
+                              "Duy ve Seç kelime istatistikleri ve Dinle ve Anla parça ilerlemesi sıfırlanır. Kart ve gramer ilerlemesi korunur.",
                             hasData: hasAudioQuizProgress,
                             Icon: Headphones,
                             triggerTestId: "setting-reset-audio-quiz",

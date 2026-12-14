@@ -175,8 +175,15 @@ export default defineConfig(() => {
         "@": path.resolve(__dirname, "src"),
       },
     },
+    worker: {
+      format: "es" as const,
+    },
     optimizeDeps: {
-      exclude: ["@mintplex-labs/piper-tts-web", "onnxruntime-web"],
+      exclude: [
+        "@mintplex-labs/piper-tts-web",
+        "onnxruntime-web",
+        "@huggingface/transformers",
+      ],
     },
     server: {
       // HMR is disabled in AI Studio via DISABLE_HMR env var.

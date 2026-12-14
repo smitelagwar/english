@@ -82,6 +82,7 @@ import {
   HighlightedText,
 } from "./grammar-insight-callout";
 import type { GrammarLabSessionMode } from "./grammar-lab-hub";
+import { RepeatSentenceButton } from "./grammar-speak-context";
 import { SpeakButton } from "./speak-button";
 
 export interface GrammarLabSessionProps {
@@ -247,7 +248,7 @@ function MeaningFirstStage({
                 canOpenExamples && "hover:border-teal-600/45 dark:hover:border-teal-400/40"
               )}
             >
-              <div className="absolute top-2 right-2 z-10">
+              <div className="absolute top-2 right-2 z-10 flex items-center gap-0.5">
                 <SpeakButton
                   text={card.sentence}
                   accent={settings.accent}
@@ -255,6 +256,14 @@ function MeaningFirstStage({
                   size="sm"
                   testId={`meaning-speak-${card.key}`}
                   ariaLabel={`Cümle ${card.key} sesini dinle`}
+                />
+                <RepeatSentenceButton
+                  text={card.sentence}
+                  tr={card.meaning}
+                  highlight={card.highlight}
+                  contextLabel={`Anlam Farkı · Cümle ${card.key}`}
+                  testId={`meaning-repeat-${card.key}`}
+                  ariaLabel={`Cümle ${card.key} cümlesini mikrofonla tekrar et`}
                 />
               </div>
 
@@ -269,7 +278,7 @@ function MeaningFirstStage({
                   }}
                   className="group flex h-full w-full cursor-pointer flex-col justify-between gap-3 rounded-2xl p-4 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring sm:p-5"
                 >
-                  <div className="pr-12">
+                  <div className="pr-24">
                     <span className="font-mono text-[11px] font-semibold text-muted-foreground">
                       CÜMLE {card.key}
                     </span>
@@ -631,7 +640,7 @@ function MinimalPairStage({
                       : "border-border/75 bg-background/40 hover:border-foreground/30"
                   )}
                 >
-                  <div className="absolute top-1.5 right-1.5 z-10">
+                  <div className="absolute top-1.5 right-1.5 z-10 flex items-center gap-0.5">
                     <SpeakButton
                       text={side.en}
                       accent={settings.accent}
@@ -639,6 +648,14 @@ function MinimalPairStage({
                       size="sm"
                       testId={`minimal-speak-${i}`}
                       ariaLabel={`${side.choice} örnek cümlesini dinle`}
+                    />
+                    <RepeatSentenceButton
+                      text={side.en}
+                      tr={side.tr}
+                      highlight={side.choice}
+                      contextLabel={`Minimal Çift · ${side.choice}`}
+                      testId={`minimal-repeat-${i}`}
+                      ariaLabel={`${side.choice} örnek cümlesini mikrofonla tekrar et`}
                     />
                   </div>
 
@@ -655,7 +672,7 @@ function MinimalPairStage({
                     className="group flex h-full w-full cursor-pointer flex-col justify-between gap-2.5 rounded-xl p-3.5 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
                   >
                     <div>
-                      <div className="pr-11">
+                      <div className="pr-24">
                         <span className="font-mono text-[11.5px] font-semibold text-foreground/80">
                           {side.choice}
                         </span>
@@ -1643,17 +1660,27 @@ function AudioPatternStage({
                   </p>
                 </div>
 
-                <button
-                  type="button"
-                  data-testid="audio-replay-correct"
-                  onClick={() =>
-                    playClip("FIX", item.correctSentence, "normal")
-                  }
-                  className="glass-control inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-xl px-3 text-[12px] font-medium whitespace-nowrap text-foreground"
-                >
-                  <Ear className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>Doğrusunu dinle</span>
-                </button>
+                <div className="flex shrink-0 items-center gap-1">
+                  <button
+                    type="button"
+                    data-testid="audio-replay-correct"
+                    onClick={() =>
+                      playClip("FIX", item.correctSentence, "normal")
+                    }
+                    className="glass-control inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-xl px-3 text-[12px] font-medium whitespace-nowrap text-foreground"
+                  >
+                    <Ear className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span>Doğrusunu dinle</span>
+                  </button>
+                  <RepeatSentenceButton
+                    text={item.correctSentence}
+                    tr={item.meaningTr}
+                    highlight={item.highlightFix}
+                    contextLabel="Kulak Refleksi"
+                    size="sm"
+                    testId="audio-pattern-repeat-btn"
+                  />
+                </div>
               </div>
 
               {item.wrongSentence ? (
@@ -2013,14 +2040,24 @@ function TopicLabStage({
                       </p>
                     ) : null}
                   </div>
-                  <SpeakButton
-                    text={ex.en}
-                    accent={settings.accent}
-                    rate={settings.rate}
-                    size="sm"
-                    testId={`topic-example-speak-${idx}`}
-                    ariaLabel={`Örneği dinle: ${ex.en}`}
-                  />
+                  <div className="flex shrink-0 items-center gap-0.5">
+                    <SpeakButton
+                      text={ex.en}
+                      accent={settings.accent}
+                      rate={settings.rate}
+                      size="sm"
+                      testId={`topic-example-speak-${idx}`}
+                      ariaLabel={`Örneği dinle: ${ex.en}`}
+                    />
+                    <RepeatSentenceButton
+                      text={ex.en}
+                      tr={ex.tr}
+                      highlight={ex.highlight}
+                      contextLabel={`${lab.title} · ${ex.contextTr}`}
+                      size="sm"
+                      testId={`topic-example-repeat-${idx}`}
+                    />
+                  </div>
                 </div>
               </div>
             ))}
@@ -2137,14 +2174,23 @@ function TopicLabStage({
                       />
                     </p>
                   </div>
-                  <SpeakButton
-                    text={drill.fullSentence}
-                    accent={settings.accent}
-                    rate={settings.rate}
-                    size="sm"
-                    testId="topic-feedback-speak"
-                    ariaLabel="Doğru cümleyi dinle"
-                  />
+                  <div className="flex shrink-0 items-center gap-0.5">
+                    <SpeakButton
+                      text={drill.fullSentence}
+                      accent={settings.accent}
+                      rate={settings.rate}
+                      size="sm"
+                      testId="topic-feedback-speak"
+                      ariaLabel="Doğru cümleyi dinle"
+                    />
+                    <RepeatSentenceButton
+                      text={drill.fullSentence}
+                      highlight={drill.highlight}
+                      contextLabel={lab.title}
+                      size="sm"
+                      testId="topic-feedback-repeat"
+                    />
+                  </div>
                 </div>
 
                 <GrammarInsightCallout

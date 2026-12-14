@@ -45,10 +45,16 @@ import { triggerHaptic } from "@/lib/ingilizce/haptics";
 import {
   EASE_OUT_EXPO,
   SPRING_BUTTON,
+  SPRING_TAB,
 } from "@/lib/ingilizce/motion-presets";
 import type { ResolvedTheme } from "@/lib/ingilizce/theme";
 import type { EnglishSettings } from "@/lib/ingilizce/types";
 import { cn } from "@/lib/utils";
+import {
+  GrammarInteractiveHub,
+  GrammarInteractiveLabView,
+  type InteractiveLabId,
+} from "./grammar-interactive-labs";
 import {
   GrammarLabHub,
   type GrammarLabSessionMode,
@@ -60,7 +66,7 @@ import {
 } from "./grammar-practice-panel";
 import { PWAInstallButton } from "./pwa-controls";
 
-export type GrammarWorkspaceTab = "roadmap" | "studio";
+export type GrammarWorkspaceTab = "roadmap" | "studio" | "labs";
 
 export interface GrammarRoadmapScreenProps {
   snapshot: GrammarStoreSnapshot;
@@ -105,6 +111,8 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
     useState<GrammarWorkspaceTab>(initialWorkspace);
   const [activeLabMode, setActiveLabMode] =
     useState<GrammarLabSessionMode | null>(null);
+  const [activeInteractiveLab, setActiveInteractiveLab] =
+    useState<InteractiveLabId | null>(null);
   const [selectedLevel, setSelectedLevel] = useState<GrammarLevelId | "ALL">(
     "ALL"
   );
@@ -156,6 +164,24 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
     recommended.unit,
     snapshot.units[recommended.unit.id]
   );
+
+  if (activeInteractiveLab) {
+    return (
+      <m.div
+        key={`interactive-lab-${activeInteractiveLab}`}
+        initial={{ opacity: 0, x: 14 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ duration: 0.2, ease: EASE_OUT_EXPO }}
+        className="h-full w-full"
+      >
+        <GrammarInteractiveLabView
+          labId={activeInteractiveLab}
+          settings={settings}
+          onBack={() => setActiveInteractiveLab(null)}
+        />
+      </m.div>
+    );
+  }
 
   if (activeLabMode) {
     return (
@@ -334,12 +360,12 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
       {/* Main Scrollable Content */}
       <div className="app-scroll min-h-0 flex-1 overflow-y-auto overscroll-y-contain px-4 pt-1 pb-[calc(5.25rem+env(safe-area-inset-bottom))] lg:px-8 lg:pt-3 lg:pb-10">
         <div className="mx-auto w-full max-w-[560px] space-y-5 lg:max-w-[1040px]">
-          {/* Workspace Switcher: Yol Haritası | Ustalık Atölyesi */}
+          {/* Workspace Switcher: Yol Haritası | Ustalık Atölyesi | Laboratuvar */}
           <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
             <div
               role="tablist"
               aria-label="Gramer çalışma modu"
-              className="inline-grid w-full grid-cols-2 rounded-2xl border border-border/80 bg-background/60 p-1 sm:w-auto sm:min-w-[330px]"
+              className="isolate inline-grid w-full grid-cols-3 rounded-2xl border border-border/80 bg-background/60 p-1 sm:w-auto sm:min-w-[440px]"
             >
               <button
                 type="button"
@@ -351,13 +377,21 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
                   setWorkspaceTab("roadmap");
                 }}
                 className={cn(
-                  "min-h-[40px] rounded-xl px-4 text-[13.5px] font-medium whitespace-nowrap transition-colors",
+                  "relative min-h-[40px] rounded-xl px-2.5 text-[13px] font-medium whitespace-nowrap transition-colors sm:px-4 sm:text-[13.5px]",
                   workspaceTab === "roadmap"
-                    ? "bg-card font-semibold text-foreground shadow-xs ring-1 ring-border/70"
+                    ? "font-semibold text-foreground"
                     : "text-muted-foreground hover:text-foreground"
                 )}
               >
-                Yol Haritası
+                {workspaceTab === "roadmap" ? (
+                  <m.span
+                    layoutId="grammar-workspace-tab-pill"
+                    transition={SPRING_TAB}
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 z-0 rounded-xl bg-card shadow-xs ring-1 ring-border/70"
+                  />
+                ) : null}
+                <span className="relative z-10">Yol Haritası</span>
               </button>
               <button
                 type="button"
@@ -369,29 +403,73 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
                   setWorkspaceTab("studio");
                 }}
                 className={cn(
-                  "inline-flex min-h-[40px] items-center justify-center gap-2 rounded-xl px-4 text-[13.5px] font-medium whitespace-nowrap transition-colors",
+                  "relative inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-xl px-2.5 text-[13px] font-medium whitespace-nowrap transition-colors sm:px-4 sm:text-[13.5px]",
                   workspaceTab === "studio"
-                    ? "bg-card font-semibold text-foreground shadow-xs ring-1 ring-border/70"
+                    ? "font-semibold text-foreground"
                     : "text-muted-foreground hover:text-foreground"
                 )}
               >
-                <span>Ustalık Atölyesi</span>
-                {labStats.dueSrsCount > 0 ? (
-                  <span className="font-mono text-[11px] font-semibold text-teal-700 tabular-nums dark:text-teal-300">
-                    {labStats.dueSrsCount}
-                  </span>
+                {workspaceTab === "studio" ? (
+                  <m.span
+                    layoutId="grammar-workspace-tab-pill"
+                    transition={SPRING_TAB}
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 z-0 rounded-xl bg-card shadow-xs ring-1 ring-border/70"
+                  />
                 ) : null}
+                <span className="relative z-10 inline-flex items-center gap-1.5">
+                  <span className="sm:hidden">Atölye</span>
+                  <span className="hidden sm:inline">Ustalık Atölyesi</span>
+                  {labStats.dueSrsCount > 0 ? (
+                    <span className="font-mono text-[11px] font-semibold text-teal-700 tabular-nums dark:text-teal-300">
+                      {labStats.dueSrsCount}
+                    </span>
+                  ) : null}
+                </span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={workspaceTab === "labs"}
+                data-testid="grammar-tab-labs"
+                onClick={() => {
+                  triggerHaptic("tap", settings.haptics);
+                  setWorkspaceTab("labs");
+                }}
+                className={cn(
+                  "relative min-h-[40px] rounded-xl px-2.5 text-[13px] font-medium whitespace-nowrap transition-colors sm:px-4 sm:text-[13.5px]",
+                  workspaceTab === "labs"
+                    ? "font-semibold text-foreground"
+                    : "text-muted-foreground hover:text-foreground"
+                )}
+              >
+                {workspaceTab === "labs" ? (
+                  <m.span
+                    layoutId="grammar-workspace-tab-pill"
+                    transition={SPRING_TAB}
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 z-0 rounded-xl bg-card shadow-xs ring-1 ring-border/70"
+                  />
+                ) : null}
+                <span className="relative z-10">Laboratuvar</span>
               </button>
             </div>
 
             <p className="hidden text-[12.5px] text-muted-foreground lg:block">
               {workspaceTab === "roadmap"
                 ? "A1’den C2’ye 30 adım adım gramer ünitesi"
-                : "6 aktif yöntem + 24 odak konu atölyesi · yüzlerce sesli örnek"}
+                : workspaceTab === "studio"
+                  ? "6 aktif yöntem + 24 odak konu atölyesi · yüzlerce sesli örnek"
+                  : "5 etkileşimli laboratuvar: refleks, zaman, mutasyon, röntgen ve Turklish"}
             </p>
           </div>
 
-          {workspaceTab === "studio" ? (
+          {workspaceTab === "labs" ? (
+            <GrammarInteractiveHub
+              hapticsEnabled={settings.haptics}
+              onOpenLab={(id) => setActiveInteractiveLab(id)}
+            />
+          ) : workspaceTab === "studio" ? (
             <GrammarLabHub
               snapshot={labSnapshot}
               selectedLevel={selectedLevel}

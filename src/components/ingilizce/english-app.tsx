@@ -18,6 +18,7 @@ import {
   getExerciseById,
   getGrammarUnitById,
 } from "@/lib/ingilizce/grammar-curriculum";
+import { resetInteractiveLabsProgress } from "@/lib/ingilizce/grammar-interactive-storage";
 import { inferErrorCategoryFromUnitId } from "@/lib/ingilizce/grammar-lab-srs";
 import { useGrammarLabStore } from "@/lib/ingilizce/grammar-lab-storage";
 import { useGrammarStore } from "@/lib/ingilizce/grammar-storage";
@@ -53,6 +54,7 @@ import {
   type AudioQuizDifficulty,
   type AudioQuizLength,
 } from "@/lib/ingilizce/audio-quiz";
+import { resetListeningProgress } from "@/lib/ingilizce/listening-comprehension";
 import type {
   CardDirection,
   DeckId,
@@ -66,6 +68,7 @@ import { DeckList, type HomeStudyMode } from "./deck-list";
 import { FreshStartLoader } from "./fresh-start-loader";
 import { GrammarLessonScreen } from "./grammar-lesson-screen";
 import { GrammarRoadmapScreen } from "./grammar-roadmap-screen";
+import { GrammarSpeakProvider } from "./grammar-speak-context";
 import { MobileBottomNav } from "./mobile-bottom-nav";
 import { OfflineBanner } from "./pwa-controls";
 import { SettingsSheet } from "./settings-sheet";
@@ -571,19 +574,23 @@ export function EnglishApp() {
   const handleResetGrammar = useCallback(() => {
     resetAllGrammar();
     resetAllGrammarLab();
+    resetInteractiveLabsProgress();
     toast.success("Gramer ilerlemesi sıfırlandı.");
   }, [resetAllGrammar, resetAllGrammarLab]);
 
   const handleResetAudioQuiz = useCallback(() => {
     resetAudioQuizStats();
-    toast.success("Duy ve Seç istatistikleri sıfırlandı.");
+    resetListeningProgress();
+    toast.success("Duy ve Seç ve Dinle ve Anla ilerlemesi sıfırlandı.");
   }, []);
 
   const handleResetAll = useCallback(() => {
     resetAllProgress();
     resetAllGrammar();
     resetAllGrammarLab();
+    resetInteractiveLabsProgress();
     resetAudioQuizStats();
+    resetListeningProgress();
     setSessionVersion((v) => v + 1);
     toast.success("Tüm ilerleme sıfırlandı.");
   }, [resetAllGrammar, resetAllGrammarLab, resetAllProgress]);
@@ -664,6 +671,7 @@ export function EnglishApp() {
 
         {isAppReady && bundle ? (
           <WordLookupProvider bundle={bundle} hapticsEnabled={settings.haptics}>
+            <GrammarSpeakProvider settings={settings}>
             <div
               ref={appShellRef}
               data-testid="english-app"
@@ -694,6 +702,9 @@ export function EnglishApp() {
                     direction={settings.direction}
                     order={settings.order}
                     resolvedTheme={resolvedTheme}
+                    settings={settings}
+                    settingsOpen={settingsOpen}
+                    onUpdateSettings={updateSettings}
                     onChangeHomeMode={setHomeMode}
                     onChangeAudioQuizDifficulty={setAudioQuizDifficulty}
                     onChangeAudioQuizLength={setAudioQuizLength}
@@ -890,6 +901,7 @@ export function EnglishApp() {
                 onResetAll={handleResetAll}
               />
             </div>
+            </GrammarSpeakProvider>
           </WordLookupProvider>
         ) : null}
       </LazyMotion>

@@ -12,6 +12,7 @@ import {
   GrammarInsightCallout,
   HighlightedText,
 } from "./grammar-insight-callout";
+import { RepeatSentenceButton } from "./grammar-speak-context";
 import { SpeakButton } from "./speak-button";
 
 export interface GrammarExampleModalTab {
@@ -226,14 +227,24 @@ export function GrammarExamplesModal({
                         </p>
                       ) : null}
                     </div>
-                    <SpeakButton
-                      text={ex.en}
-                      accent={accent}
-                      rate={rate}
-                      size="sm"
-                      testId={`examples-modal-speak-${idx}`}
-                      ariaLabel={`Örnek cümleyi dinle: ${ex.en}`}
-                    />
+                    <div className="flex shrink-0 items-center gap-0.5">
+                      <SpeakButton
+                        text={ex.en}
+                        accent={accent}
+                        rate={rate}
+                        size="sm"
+                        testId={`examples-modal-speak-${idx}`}
+                        ariaLabel={`Örnek cümleyi dinle: ${ex.en}`}
+                      />
+                      <RepeatSentenceButton
+                        text={ex.en}
+                        tr={ex.tr}
+                        highlight={ex.highlight}
+                        contextLabel={ex.contextTr}
+                        size="sm"
+                        testId={`examples-modal-repeat-${idx}`}
+                      />
+                    </div>
                   </div>
                 </div>
               ))}
@@ -242,7 +253,7 @@ export function GrammarExamplesModal({
             {/* Alt bilgi çubuğu */}
             <div className="flex items-center justify-between gap-3 border-t border-border/75 bg-background/50 px-5 py-3 sm:px-6">
               <span className="text-[12px] text-muted-foreground">
-                {activeTab.examples.length} sesli örnek · dinlemek için hoparlöre dokun
+                {activeTab.examples.length} sesli örnek · dinle veya mikrofonla tekrar et
               </span>
               <button
                 type="button"
