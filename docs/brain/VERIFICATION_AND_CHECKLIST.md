@@ -1,0 +1,83 @@
+# Doğrulama Kapıları ve Kontrol Listesi (`VERIFICATION_AND_CHECKLIST.md`)
+
+> **KURAL:** Hiçbir değişiklik, bu dosyadaki ilgili doğrulama kapılarını **son kod düzenlemesinden sonra** geçmeden tamamlanmış sayılmaz. Çalıştırılmamış kontrol "geçti" olarak raporlanamaz.
+
+---
+
+## 1. Kod Yazmadan Önce (Pre-Flight) Kontrolü
+
+- [ ] `/MASTER.md`, `/ISTEMEDIKLERIM.md` ve `/docs/brain/` altındaki 6 çekirdek dosya okundu.
+- [ ] `MASTER.md` Bölüm 2'deki 5 iç netleştirme sorusu yanıtlandı.
+- [ ] Değişiklik `ISTEMEDIKLERIM.md` içindeki hiçbir kırmızı çizgiyi tetiklemiyor.
+- [ ] Değişiklik `MISTAKES_AND_GUARDRAILS.md` içindeki geçmiş bir hatayı (`H-01`–`H-13`) geri getirme riski taşımıyor.
+- [ ] Saf iş mantığı (`src/lib/ingilizce/`) ile UI katmanı (`src/components/ingilizce/`) ayrımı korundu.
+
+---
+
+## 2. Kritik Altyapı ve Güvenlik Kontrolü (Bu Projeye Özel)
+
+- [ ] **`metadata.json`:** `requestFramePermissions` hâlâ boş `[]` (açılışta mikrofon izni istemi yok).
+- [ ] **%100 Çevrimdışı / Kotasız:** Harici ücretli/kotalı TTS, STT veya LLM API çağrısı ve gömülü gizli anahtar yok.
+- [ ] **`server.ts` & `vite.config.ts`:** `/piper-wasm/*` ve `/voice-samples/*` yolları açık MIME başlığı + düz 404 + Workbox `navigateFallbackDenylist` korumasında; `worker: { format: "es" }` bozulmadı.
+- [ ] **Web Worker Sınırı:** 7,9 MB sözlük `JSON.parse`, NFD arama dizini ve `WordNetworkCoreIndex` ana iş parçacığına geri sızmadı (`lexicon.worker.ts` aktif).
+- [ ] **Kullanıcı İlerleme Verisi:** Mevcut `localStorage` / IndexedDB anahtarları ve şemaları geriye dönük uyumlu; ilerleme silinmiyor.
+
+---
+
+## 3. UX, Mobil 60 FPS ve Sıfır Hile Kontrolü
+
+- [ ] **Sıfır Çalışmayan Kontrol:** Her buton, sekme, modal, hoparlör ve filtre gerçek duruma bağlı çalışıyor.
+- [ ] **0 `<select>` & 0 `type="search"`:** Doğal tarayıcı `<select>` veya çift `×` üreten `type="search"` eklenmedi.
+- [ ] **Mobilde 0 `backdrop-blur`:** `390×844` mobil görünümde `backdropFilter !== "none"` olan görünür öğe sayısı `0`.
+- [ ] **Sıfır 60Hz `setState` & Dış `popLayout`:** `touchmove`/`scroll`/`rAF` içinde React `setState` yok; dış ekran `<AnimatePresence>` üzerinde `mode="popLayout"` yok.
+- [ ] **Tutarlı Türkçe & Erişilebilirlik:** Doğal Türkçe metinler, gerçek `<button>`/`<a>`, simge butonlarında `aria-label`, `>= 40–44px` dokunma hedefleri, koyu + açık tema kontrastı ve `390×844` mobilde **0 yatay taşma**.
+
+---
+
+## 4. Otomatik Derleme, Lint ve Test Kapıları (Gerçek Proje Komutları)
+
+Aşağıdaki komutların tamamı **son kod değişikliğinden sonra** sıfır hata ile geçmelidir:
+
+1. **Tam Birim Test Paketi (7 dosya · 91 test · 13 suite):**
+   ```bash
+   npx --yes tsx --test tests/ingilizce/*.test.ts
+   ```
+   *(Hedef: `pass 91` veya yeni eklenen testlerle `%100 pass`, `fail 0`.)*
+2. **TypeScript Tip ve Sözdizimi Denetimi (`lint_applet`):**
+   ```bash
+   npm run lint
+   ```
+   *(Çalıştırdığı komut: `tsc --noEmit` — hedef: 0 hata.)*
+3. **Üretim Derlemesi (`compile_applet`):**
+   ```bash
+   npm run build
+   ```
+   *(Çalıştırdığı komut: `vite build` — Worker ve PWA paketlemesi dâhil 0 hata.)*
+
+*(Not: Final doğrulamada `compile_applet` ve `lint_applet` birlikte çalıştırılır; yeni saf mantık eklendiyse ilgili `tests/ingilizce/*.test.ts` dosyasına birim testi eklenir.)*
+
+---
+
+## 5. Canlı Tarayıcı Kontrolü ve Ortam Sınırları (Dürüst Ayrım)
+
+### Bu Ortamda Otomatik Doğrulanabilenler (`playwright-cli` + Headless Chromium)
+- Dev sunucusu `restart_dev_server` ile yenilendikten sonra (`DISABLE_HMR=true` nedeniyle zorunlu):
+  - Masaüstü (`1440×900`) ve mobil (`390×844`) koyu/açık tema düzen, kontrast ve yatay taşma kontrolü.
+  - Etkileşim akışları (giriş `welcome-enter-btn`, portal geçişi, kart açma/kaydırma, gramer, sözlük arama, dinleme ekranları) ve **0 konsol/sayfa hatası**.
+  - Performans işlerinde CDP `Emulation.setCPUThrottlingRate({ rate: 6 })` ile FPS, `p50`/`p95`/`maxMs`, Long Task, `lexicon.worker` yüklemesi ve `blurredVisibleCount === 0` ölçümü.
+  - İş bitiminde `trap 'playwright-cli close' EXIT` ve `rm -rf .playwright-cli` temizliği.
+
+### Bu Ortamda Doğrudan Doğrulanamayanlar (Kullanıcıya Dürüstçe Ayrılır)
+- **Gerçek Fiziksel Telefon Dokunmatiği, Hoparlör Çıkışı ve WebGPU/OPFS Gerçek Cihaz Hızı:** Konteynerde ses donanımı, fiziksel mikrofon ve mobil GPU yoktur (Chromium yazılım render + 6× CPU simülasyonu kullanır).
+- **Canlı Vercel Yayını (`muhendislik-site.vercel.app/ingilizce`):** Dış sunucuya otomatik dağıtım yapılmaz; kullanıcı güncel kodu kendi sitesine aktarıp yayınladıktan sonra gerçek cihazda doğrular.
+
+---
+
+## 6. Görev Sonu İkinci Beyin Tutarlılık Kontrolü
+
+Her görev bitiminde tüm `.md` dosyaları çapraz kontrol edilir:
+- [ ] `docs/brain/WORK_LOG_AND_RATIONALE.md` içine 4 başlıklı yeni kayıt eklendi.
+- [ ] Yeni talimat varsa `docs/brain/USER_INSTRUCTIONS_ARCHIVE.md` güncellendi.
+- [ ] Yeni veto / tercih / hata / hedef varsa ilgili dosyalara işlendi.
+- [ ] `docs/STATUS.md` içindeki test sayısı, derleme durumu ve sıradaki adım güncel gerçek verilerle eşleşiyor.
+- [ ] `AGENTS.md`, `MASTER.md`, `ISTEMEDIKLERIM.md`, `docs/brain/*`, `docs/STATUS.md`, `docs/DECISIONS.md` ve `DEGISIKLIK_KAYDI.md` arasında çelişkili veya bayat bilgi yok.

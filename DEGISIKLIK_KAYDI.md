@@ -1,7 +1,7 @@
 # Değişiklik Kaydı ve Sistem Hafızası
 
 > **Amaç:** Bu dosya, projede yapılan her ekleme, çıkarma ve düzenlemenin kronolojik kaydıdır.
-> Projede çalışan her yapay zekâ, işe başlamadan önce bu dosyayı okumalı ve yaptığı her değişiklikten sonra en üste tarih-saat ile yeni kayıt eklemelidir.
+> Projede çalışan her yapay zekâ, işe başlamadan önce `/AGENTS.md`, `/MASTER.md`, `/ISTEMEDIKLERIM.md`, `/docs/brain/*` ve bu dosyayı okumalı; yaptığı her değişiklikten sonra en üste tarih-saat ile yeni kayıt eklemelidir.
 
 ---
 
@@ -39,9 +39,9 @@
 - **Çalışma Ekranı Düzeni:**
   - `Sıralı / Karışık` geçişi üst başlık çubuğunda (`B2 · 3 / 2.406` yanında).
   - `EN → TR / TR → EN` yön seçimi `Ayarlar` panelinde.
-- **Ana Sayfa Mod Seçici (`src/components/ingilizce/deck-list.tsx`):**
-  - Ana sayfa üstünde `Kartlar` | `Duy ve Seç` sekmeli çalışma modu seçici (yeni modlar eklemeye hazır yapı).
-  - Seçili moda göre sol/üst panel (`MasteryDial` ↔ `Duy ve Seç` kurulum kartı) ve deste tıklama davranışı otomatik değişir.
+- **Üst & Alt Gezinme ve Mod Yapısı (`src/components/ingilizce/deck-list.tsx`, `src/components/ingilizce/mobile-bottom-nav.tsx`, `src/components/ingilizce/english-app.tsx`):**
+  - Masaüstünde `Kartlar` | `Gramer` | `Duy ve Seç` | `Sözlük` üst gezinmesi; mobilde sabit 5 sekmeli alt gezinme çubuğu (`Kartlar` | `Gramer` | `Duy ve Seç` | `Sözlük` | `Ayarlar`), 3D fırçalanmış metalik açılış kart yelpazesi (`109,1 KB` hafif dokular) ve parmak noktasından yırtılarak açılan organik portal geçişi.
+  - Seçili moda göre sol/üst odak paneli (`MasteryDial` / `Kaldığın yerden devam et` ↔ `Duy ve Seç` / `Dinle ve Anla` kurulumu) ve deste tıklama davranışı otomatik değişir.
 - **Duy ve Seç — Sesli Kelime Tanıma Modu (`src/lib/ingilizce/audio-quiz.ts`, `src/components/ingilizce/audio-quiz-screen.tsx`):**
   - Kelimeyi ekranda göstermeden yalnızca çevrimdışı sesle okur (normal `1×` ↔ yavaş `0.68×` geçişli merkezi hoparlör).
   - Kulağa ve yazıma yakın 4 benzersiz seçenek üretir (*table → cable/stable/label*, *prince → since/province/price*, *water → crater/matter/later*); eşsesli İngilizce kelimeleri (*sea/see*, *write/right*, *hear/here*, *wear/where* vb.) aynı soruda bir araya getirmez.
@@ -51,8 +51,8 @@
   - Kalıcı 3 katmanlı opak fiziksel kart destesi (`.study-deck-card` / `.study-deck-card-back`, `contain: layout paint`, `backface-visibility: hidden`, alttan taşan derinlik katmanları, sıfır şeffaf metin sızması).
   - `ResizeObserver` önbellekli kart genişliği (sürükleme karelerinde sıfır zorunlu layout reflow), `useSpring(dragProgress, SPRING_STACK_BREATHE)` ile yumuşak derinlik ataleti, hareketli `✓ Biliyorum` / `✕ Bilmiyorum` damgalarında iç içe `backdrop-blur` yerine yüksek kontrastlı GPU-dostu yüzeyler.
   - `✓` / `✕` ve klavye oklarında ağırlıklı parabolik yaylı çıkış (`computeCardExitTrajectory`, 380 ms, art arda 5 eşzamanlı hızlı tıklama desteği), `Geri Al (Z)` ters yönlü dönüş yayı (`computeCardUndoEntry`), dinleme modunda sakin kayma, `SPRING_CARD_REVEAL` ile birleşik kart açılma/kapanma fiziği ve `layoutId` kayan cümle slayt göstergesi (sıfır `width` reflow).
-  - `AnimatePresence mode="popLayout"` + dinamik `SCREEN_VARIANTS` ile boş kare olmadan eşzamanlı yönlü ekran geçişleri; uygulama genelinde `<LazyMotion features={domMax} strict>` + hafif `m.*` bileşenleri; sıfır React re-render'lı imperatif `MasteryDial` sayaç güncellemesi; mobil/tablet çekmecelerde çift `backdrop-filter` yerine tek katmanlı GPU bulanıklaştırma ve `matchMedia` geçişi; mobil `WordLookupPopover` çekmecesinde aşağı kaydırarak kapatma (`shouldDismissSheetDrag`), `ToggleRow` saf GPU `x` kaydırma, `PhraseClozeDrill` `layoutId` kayan noktalar ve `VoiceManager` `scaleX` indirme çubuğu.
-  - Mobil/dokunmatik cihazlarda otomatik GPU blur ölçekleme (`--glass-blur-*`: 20–22px → 10–14px), `@media (hover: hover)` ve `overscroll-behavior: none` koruması, zaman dilimli (`<=5 ms`) boşta arama dizini (`lexicon-loader.ts`), 520 ms gecikmeli + tekil IndexedDB bağlantılı kaydetme (`storage.ts`), ayrıştırılmış `WordLookupContext`, `analyzeSentenceChunks` 128 kayıtlık LRU önbelleği ve `useDeferredValue` + `translate3d` sanallaştırılmış `WordList`.
+  - Dış ekran geçişlerinde `absolute inset-0` katmanlama + dinamik `SCREEN_VARIANTS` (dış `<AnimatePresence>` üzerinde `mode="popLayout"` olmadan sıfır FLIP layout thrashing), uygulama genelinde `<LazyMotion features={domMax} strict>` + hafif `m.*` bileşenleri; sıfır React re-render'lı imperatif `MasteryDial` sayaç güncellemesi; mobilde **0 `backdrop-filter`** (masaüstünde `md:backdrop-blur-*`), `matchMedia` geçişi; mobil `WordLookupPopover` çekmecesinde aşağı kaydırarak kapatma (`shouldDismissSheetDrag`), `ToggleRow` saf GPU `x` kaydırma, `PhraseClozeDrill` `layoutId` kayan noktalar ve `VoiceManager` `scaleX` indirme çubuğu.
+  - 7,9 MB sözlük `JSON.parse`, 9.452 kayıtlık NFD arama dizini ve `WordNetworkCoreIndex` tamamen `lexicon.worker.ts` Web Worker üzerinde çalışır; `overscroll-behavior: none` koruması, 520 ms gecikmeli + tekil IndexedDB bağlantılı kaydetme (`storage.ts`), ayrıştırılmış `WordLookupContext`, `analyzeSentenceChunks` 128 kayıtlık LRU önbelleği ve izole `VirtualizedWordRows` (`memo`) + sıfır `setState` satır kaydırmalı `WordList`.
 - **Cümle Okuma Rehberi & Canlı Kelime Takibi (`src/lib/ingilizce/sentence-tracker.ts`, `src/components/ingilizce/use-speech-progress.ts`, `src/components/ingilizce/word-lookup-popover.tsx`, `src/components/ingilizce/sentence-carousel.tsx`, `src/components/ingilizce/card-face.tsx`):**
   - Örnek cümlelerde ve mini diyaloglarda anlam taşıyan önemli kelimeler 4 dengeli editoryal renkle (gök mavisi, zümrüt, mor, gül) ayrıştırılır; kartın hedef kelimesi altın vurgu ve alt çizgiyle korunur, bağlayıcı/işlev kelimeler (*the, of, have, many* vb.) arka planda sakin kalır.
   - Her iki çevrimdışı ses motoruyla (`local-neural` Piper VITS ses saati + `browser` Web Speech `onboundary` / hece ağırlıklı geri dönüş saati) sesli okuma sırasında okunan kelime anlık aydınlanır (normal hızda amber, yavaş `0.68×` hızda gök mavisi), okunmuş kelimeler hafifçe geride kalır, üstte `· k/N` kelime konumu ve altta ince GPU ilerleme çizgisi görünür; mini diyaloglarda aktif konuşmacı satırı (`A:` / `B:`) vurgulanır.
@@ -69,6 +69,14 @@
   - En az 6 kelimelik İngilizce örnek cümleleri ve uygun mini diyalog satırlarını %100 çevrimdışı, 128 kayıtlık LRU önbellekli sözdizimsel motorla 2–6 bütüncül anlam parçasına ayırır (çok kelimeli kalıpları, tamlamaları ve `ten minutes before ...` gibi süre+bağlaç öbeklerini koparmaz) ve Türkçe tamlama/iyelik başlarını (`Göçmen ötleğen kuşları` vb.) doğru parçada tutarak `…` kopukluğu olmadan hizalar.
   - Akademik gramer jargonu ve sayısal sıra formülleri yerine sade Türkçe sorular (`Kim / Ne?`, `Ne oldu?`, `Nerede / Nereye?`, `Ne zaman?`, `Ne için?` vb.) ve iki bölgeli ferah arayüz sunar: üstte doğal akışlı renkli alt çizgili tam İngilizce + Türkçe cümle, altta numaralı parça kartları (`İngilizce → Türkçe anlamı`) ve `1×` / `0.68×` hız seçicili `Hepsini dinle` + tekil parça hoparlörü.
   - Hem Çalışma ekranından hem de `Kelime Listesi` detay penceresinden dar kart kutusu yerine `document.body` portalı üzerinde geniş `SentenceXrayModal` (`max-w-[680px]` masaüstü ortalı pencere, mobilde aşağı kaydırarak kapatılabilen yüksek alt çekmece) olarak açılır.
+- **Gramer Yol Haritası, Ustalık Atölyesi & 5 İnteraktif Laboratuvar (`grammar-roadmap-screen.tsx`, `grammar-guided-lesson.tsx`, `grammar-lab-hub.tsx`, `grammar-interactive-labs.tsx`):**
+  - 30 ünitelik A1–C2 Gramer Yol Haritası (6 adımlı rehberli ders + `Tümü`, canlı sözlük köprüsü), 30 modüllü Ustalık Atölyesi (696+ sesli örnek, Hata Defteri SRS, `GrammarExamplesModal`, `GrammarInsightCallout`) ve 5 İnteraktif Laboratuvar (*Sesli Gramer Refleksi*, *12 Zaman Çizelgesi Simülatörü*, *Canlı Cümle Mutasyon Makinesi*, *Cümle Röntgeni B2–C2*, *Türkçe Beyin Tuzak Avcısı*).
+- **Dinle ve Anla — Çok Cümleli Pedagojik Dinleme (`listening-comprehension-view.tsx`, `listening-comprehension.ts`, `listening-comprehension-data.ts`):**
+  - A2–C1 arasında 20 çok cümleli parça, 3 yakın pedagojik şık, kanıt cümlesi vurgusu, tek tıkla tam metin gösterimi, cümle bazlı tek tek tekrar dinleme ve hızlı ses/motor değiştirici.
+- **Çevrimdışı Whisper ONNX Konuşma Analizi (`whisper-stt.worker.ts`, `offline-stt.ts`, `pronunciation-evaluator.ts`, `grammar-speak-modal.tsx`):**
+  - Whisper Tiny/Base ONNX Web Worker ile %100 çevrimdışı kelime kelime telaffuz hizalama; açılışta sıfır mikrofon izni istemi (`metadata.json` `requestFramePermissions: []`).
+- **Kategorili Ayarlar & 3 Aşamalı Mobil Uygulama Deneyimi (`settings-sheet.tsx`, `section-picker-sheet.tsx`, `word-list.tsx`):**
+  - Türkçe aramalı alt sayfalı Ayarlar, bölüm bazlı ilerleme sıfırlama (Kartlar / Gramer / Duy ve Seç & Dinle ve Anla / Tümü), dokunsal titreşim, Wake Lock, Media Session, kenar kaydırma geri, yatay filtre çipleri, sıfır `setState` satır kaydırma ve uygulama genelinde **0 `<select>`**.
 
 ---
 
@@ -77,11 +85,45 @@
 - **İnternete ve API Anahtarına Bağlı Ses Motorları (Kaldırıldı):** `Google Doğal` (`google-neural`), `Gemini HD` (`gemini-hd`), `Gemini Stüdyo` (`gemini-studio`), sunucu `/api/tts` & `/api/tts/status` uç noktaları ve `src/server/tts-service.ts`. Tekrar ekleme.
 - **Ayarlar'daki "Yedek" Bölümü (Kaldırıldı):** `JSON indir`, `JSON yükle (birleştir)` ve `Bilmediklerimi kopyala` butonları kullanıcı talebiyle arayüzden kaldırıldı.
 - **Çalışma Ekranındaki Ayrı `EN → TR` / `Sıralı` Alt Çubuğu (Kaldırıldı):** Yer kapladığı için kaldırıldı; yön ayarı `Ayarlar`'a, `Sıralı / Karışık` üst başlığa taşındı.
-- **Amatör `<select>` Ses Açılır Listesi (Kaldırıldı):** İndirmeden önizleme ve silme destekli `VoiceManager` ile değiştirildi.
+- **Amatör `<select>` Ses Açılır Listesi (Kaldırıldı):** İndirmeden önizleme ve silme destekli `VoiceManager` ve `SectionPickerSheet` ile değiştirildi (uygulama genelinde 0 `<select>`).
+- **`Dinle ve Anla` → "Dinleme odağı" Düğmesi (Kaldırıldı):** Yerine tek tıkla komple metni gösterme, cümle bazlı tek tek dinleme ve hızlı ses değiştirme kısayolu konuldu.
+- **Açılışta Mikrofon İzni İstemi (Kaldırıldı):** `metadata.json` `requestFramePermissions: []`; mikrofon yalnızca kullanıcı kayıt düğmesine bastığında istenir.
 
 ---
 
 ## Kronolojik İşlem Kaydı
+
+### 2026-12-15 · `T-02` — Geçmiş Sohbet ve İşlem Tarihçesinden İkinci Beyin Hafıza Tamamlaması
+- **Kullanıcı Talebi:** 9–15 Aralık arasındaki tüm geçmiş tercihlerin, yasakların, talimatların ve çözülmüş hataların kontrol edilip eksik kalanların ilgili İkinci Beyin dosyalarına işlenmesi (gereksiz zorlama değişiklik yapmadan).
+- **Yapılan Hedefli Güncellemeler:** `ISTEMEDIKLERIM.md`, `USER_PREFERENCES_AND_MINDSET.md`, `USER_INSTRUCTIONS_ARCHIVE.md` (`P-01`–`P-14` + `T-02`), `MISTAKES_AND_GUARDRAILS.md` (`H-11`–`H-13`), `VERIFICATION_AND_CHECKLIST.md` (`H-01`–`H-13`), `WORK_LOG_AND_RATIONALE.md` ve `docs/STATUS.md` güncellendi. Zaten eksiksiz olan `AGENTS.md`, `MASTER.md`, `GOALS_AND_ROADMAP.md`, `docs/DECISIONS.md` ve uygulama koduna dokunulmadı.
+- **Doğrulama:** 12 dosyalık çapraz tutarlılık kontrolü, `npx --yes tsx --test tests/ingilizce/*.test.ts` (**91/91 geçti**), `compile_applet` ve `lint_applet` sıfır hata ile geçti.
+
+### 2026-12-15 · `T-01` İkinci Beyin 7 Kapılı Denetim ve Tutarlılık Düzeltmeleri
+- **Kullanıcı Talebi:** Kurulan 12 dosyalık İkinci Beyin Markdown sisteminin 7 kapıdan acımasızca denetlenip tespit edilen her eksiğin, bayat ifadenin veya format zayıflığının düzeltilmesi.
+- **Yakalanıp Düzeltilen Gerçek Eksikler:**
+  1. `DEGISIKLIK_KAYDI.md` üstündeki `Mevcut Aktif Özellikler (Özet Harita)` bölümü 2026-12-10 durumunda bayat kalmıştı (yalnızca `Kartlar | Duy ve Seç` yazıyor; Gramer, 5 Laboratuvar, Dinle ve Anla, Whisper ONNX ve 3 Aşamalı Mobil Deneyim eksikti) — güncel tüm sistemle eksiksiz senkronlandı.
+  2. `MASTER.md` Bölüm 5'e görev türüne göre hangi dosyaların güncelleneceğini gösteren somut **Görev Sonu Güncelleme ve Tutarlılık Matrisi** tablosu eklendi.
+  3. `MISTAKES_AND_GUARDRAILS.md` içinde yalnızca bazı maddelerde bulunan `Kök Neden` ve `Regresyon & Doğrulama` başlıkları tüm 10 maddeye (`H-01`–`H-10`) standart biçimde eklendi ve canlı dosya ölçümleriyle (`7,87 MB` sözlük, `109,1 KB` açılış dokuları) hizalandı.
+  4. `AGENTS.md` Bölüm 1'e `metadata.json` platform `majorCapabilities` ayrımı (`src/` içinde 0 bulut/Gemini çağrısı) ve `index.html` FOUC önleyici tema betiği (`ingilizce-theme-v1`) kilidi eklendi; Bölüm 0 doğrudan `MASTER.md` Bölüm 5 matrisine bağlandı.
+- **Doğrulama:** 12 dosyanın tamamı diskten tek tek okundu; canlı kaynak kodu taraması (`0 <select>`, `0 type="search"`, `0` ön eksiz `backdrop-blur`, `0` `@google/genai`/`/api/tts` çağrısı, `0` yabancı şablon/placeholder, `0` bozuk dosya yolu), `npx --yes tsx --test tests/ingilizce/*.test.ts` (**91/91 test geçti**), `compile_applet` ve `lint_applet` sıfır hata ile geçti.
+
+### 2026-12-15 · `T-01` — Kalıcı "İkinci Beyin" Markdown İşletim Sistemi Kurulumu
+- **Kullanıcı Talebi:** Uzun süreli geliştirmede zevk, ürün mantığı, kırmızı çizgiler, talimatlar, gerekçeler ve çözülmüş hataların asla unutulmaması için tam İkinci Beyin Markdown işletim sisteminin kurulması.
+- **Ne Yapıldı:** Mevcut proje yapılandırması ve tüm test paketi incelenerek `/AGENTS.md`, `/MASTER.md`, `/ISTEMEDIKLERIM.md`, `/docs/brain/` altındaki 6 çekirdek dosya (`USER_PREFERENCES_AND_MINDSET.md`, `USER_INSTRUCTIONS_ARCHIVE.md`, `MISTAKES_AND_GUARDRAILS.md`, `GOALS_AND_ROADMAP.md`, `WORK_LOG_AND_RATIONALE.md`, `VERIFICATION_AND_CHECKLIST.md`), `/docs/STATUS.md`, `/docs/DECISIONS.md` ve bu dosya eksiksiz oluşturuldu/güncellendi. Uygulama koduna dokunulmadı.
+- **Doğrulama:** `npx --yes tsx --test tests/ingilizce/*.test.ts` (**91/91 test geçti · 13 suite · 0 hata**), `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) sıfır hata; tüm 12 Markdown dosyası çapraz tutarlılık denetiminden geçirildi.
+
+### 2026-12-15 · Mobil 60 FPS Performans Mimarisi (Web Worker, 0 `backdrop-blur` ve Sıfır Donma)
+- **Kullanıcı Talebi:** `muhendislik-site.vercel.app/ingilizce` mobil sürümündeki kasma ve donmaların animasyonları ve görsel kaliteyi bozmadan kökünden çözülmesi.
+- **Ne Yapıldı:**
+  - `src/lib/ingilizce/lexicon.worker.ts` oluşturularak 7,9 MB sözlük `JSON.parse`, 9.452 kayıtlık NFD arama dizini ve `WordNetworkCoreIndex` (`serializeWordNetworkCoreIndex` / `hydrateWordNetworkCoreIndex`) tamamen arka plan Web Worker'a taşındı; ana iş parçacığındaki 20 saniyelik `scheduleSearchIndexWarmup` döngüsü kaldırıldı.
+  - Dış `<AnimatePresence>` üzerinden `mode="popLayout"` kaldırıldı; tüm mobil `backdrop-blur` sınıfları yalnızca masaüstüne (`md:backdrop-blur-*`) sınırlandı (`blurredVisibleCount === 0`).
+  - `WordList` sanallaştırıcısı `VirtualizedWordRows` (`memo`) alt bileşenine izole edildi; `SwipeableWordRow` `touchmove` doğrudan GPU `transform` mutasyonuna geçirildi; `ShopifyPortalTransition` `Float32Array` önceden hesaplanmış polar tablolara geçirildi; açılış kart dokuları ~110 KB'a indirildi ve 9 CSS filtresi temizlendi.
+- **Doğrulama:** 6× CPU kısıtlamalı mobil (`390×844`) Chromium stres testi (`worker: true`, `mainLexicon: 0`, `blurredVisibleCount: 0`, `0` konsol hatası), birim testleri, `compile_applet` ve `lint_applet` sıfır hata ile geçti.
+
+### 2026-12-14 · 5 İnteraktif Gramer Laboratuvarı, Açılış Mikrofon İzin Düzeltmesi ve `Dinle ve Anla` (20 Parça + Cümle Tekrarı + Tam Metin + Ses Seçici)
+- **Kullanıcı Talebi:** 5 interaktif gramer laboratuvarının (Sesli Gramer Refleksi, 12 Zaman Çizelgesi Simülatörü, Canlı Cümle Mutasyon Makinesi, Cümle Röntgeni B2–C2, Türkçe Beyin Tuzak Avcısı) 3 adımda kurulup tasarlanması; açılışta mikrofon izni isteminin kalıcı kapatılması; ardından 20 parçalık, 3 yakın pedagojik şıklı `Dinle ve Anla` sisteminin kurulup "Dinleme odağı" yerine tek tıkla tam metin, cümle bazlı tek tek tekrar dinleme ve hızlı ses değiştirme eklenmesi.
+- **Ne Yapıldı:** `lab-voice-reflex.tsx`, `lab-tense-timeline.tsx`, `lab-sentence-mutator.tsx`, `lab-sentence-xray.tsx`, `lab-turklish-hunter.tsx`, `grammar-interactive-labs.tsx` ve saf motor/depolama modülleri + `listening-comprehension.ts`, `listening-comprehension-data.ts`, `listening-comprehension-view.tsx` geliştirildi; `metadata.json` `requestFramePermissions: []` olarak kilitlendi.
+- **Doğrulama:** `grammar-interactive-labs.test.ts` ve `listening-comprehension.test.ts` dâhil tüm birim testleri, `compile_applet`, `lint_applet` ve canlı tarayıcı denetimleri sıfır hata ile geçti.
 
 ### 2026-12-13 · Çevrimdışı Yapay Zeka Destekli Konuşma Tekrarı ve Kelime Kelime Telaffuz Analizi (Whisper ONNX)
 - **Kullanıcı Talebi:** Gramer örnek cümlelerini mikrofonla tekrar edebilme, İngilizce konuşmanın %100 çevrimdışı ve en yüksek kalitede algılanması ve cümlede hangi kelimelerin net algılandığı, hangilerinin zayıf/yakın telaffuz edildiği, hangilerinin yanlış veya atlanmış olduğunun detaylı gösterilmesi.
