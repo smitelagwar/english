@@ -1003,7 +1003,7 @@ export const GrammarGuidedLesson = memo(function GrammarGuidedLesson({
       </div>
 
       {/* Sabit Alt Rehber Çubuğu (Başparmak Erişiminde) */}
-      <div className="shrink-0 border-t border-border/70 bg-background/85 px-4 pt-3 pb-[max(0.875rem,env(safe-area-inset-bottom))] backdrop-blur-md sm:px-6">
+      <div className="shrink-0 border-t border-border/70 bg-background/95 px-4 pt-3 pb-[max(0.875rem,env(safe-area-inset-bottom))] md:bg-background/85 md:backdrop-blur-md sm:px-6">
         <div className="mx-auto flex w-full max-w-[680px] items-center justify-between gap-3">
           {!isFirstStep ? (
             <m.button

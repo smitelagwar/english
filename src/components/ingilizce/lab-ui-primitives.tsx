@@ -135,7 +135,7 @@ export function LabSegmentedControl<T extends string>({
       role="group"
       aria-label={ariaLabel}
       className={cn(
-        "relative items-center rounded-xl border border-border/80 bg-background/75 p-1 backdrop-blur-xs",
+        "relative items-center rounded-xl border border-border/80 bg-background/92 p-1 md:bg-background/75 md:backdrop-blur-xs",
         fullWidthOnMobile
           ? "grid w-full sm:inline-flex sm:w-auto"
           : "inline-flex",

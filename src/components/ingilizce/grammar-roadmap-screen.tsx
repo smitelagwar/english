@@ -1,6 +1,6 @@
 "use client";
 
-import { memo, useMemo, useState } from "react";
+import { lazy, memo, Suspense, useDeferredValue, useMemo, useState } from "react";
 import { AnimatePresence, m } from "motion/react";
 import {
   ArrowLeft,
@@ -50,21 +50,45 @@ import {
 import type { ResolvedTheme } from "@/lib/ingilizce/theme";
 import type { EnglishSettings } from "@/lib/ingilizce/types";
 import { cn } from "@/lib/utils";
-import {
-  GrammarInteractiveHub,
-  GrammarInteractiveLabView,
-  type InteractiveLabId,
-} from "./grammar-interactive-labs";
-import {
-  GrammarLabHub,
-  type GrammarLabSessionMode,
-} from "./grammar-lab-hub";
-import { GrammarLabSession } from "./grammar-lab-session";
-import {
-  GrammarPracticePanel,
-  type PracticeQueueItem,
-} from "./grammar-practice-panel";
+import type { InteractiveLabId } from "./grammar-interactive-labs";
+import type { GrammarLabSessionMode } from "./grammar-lab-hub";
+import type { PracticeQueueItem } from "./grammar-practice-panel";
 import { PWAInstallButton } from "./pwa-controls";
+
+const GrammarInteractiveHub = lazy(() =>
+  import("./grammar-interactive-labs").then((mod) => ({
+    default: mod.GrammarInteractiveHub,
+  }))
+);
+const GrammarInteractiveLabView = lazy(() =>
+  import("./grammar-interactive-labs").then((mod) => ({
+    default: mod.GrammarInteractiveLabView,
+  }))
+);
+const GrammarLabHub = lazy(() =>
+  import("./grammar-lab-hub").then((mod) => ({ default: mod.GrammarLabHub }))
+);
+const GrammarLabSession = lazy(() =>
+  import("./grammar-lab-session").then((mod) => ({
+    default: mod.GrammarLabSession,
+  }))
+);
+const GrammarPracticePanel = lazy(() =>
+  import("./grammar-practice-panel").then((mod) => ({
+    default: mod.GrammarPracticePanel,
+  }))
+);
+
+function GrammarSubviewFallback() {
+  return (
+    <div
+      aria-busy="true"
+      className="flex min-h-[240px] w-full items-center justify-center"
+    >
+      <div className="h-6 w-6 animate-spin rounded-full border-2 border-foreground/15 border-t-foreground/65" />
+    </div>
+  );
+}
 
 export type GrammarWorkspaceTab = "roadmap" | "studio" | "labs";
 
@@ -133,9 +157,10 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
     [snapshot]
   );
 
+  const deferredQuery = useDeferredValue(query);
   const filteredUnits = useMemo(
-    () => searchGrammarCurriculum(query, selectedLevel),
-    [query, selectedLevel]
+    () => searchGrammarCurriculum(deferredQuery, selectedLevel),
+    [deferredQuery, selectedLevel]
   );
 
   const groupedUnits = useMemo(() => {
@@ -174,34 +199,38 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
         transition={{ duration: 0.2, ease: EASE_OUT_EXPO }}
         className="h-full w-full"
       >
-        <GrammarInteractiveLabView
-          labId={activeInteractiveLab}
-          settings={settings}
-          onBack={() => setActiveInteractiveLab(null)}
-        />
+        <Suspense fallback={<GrammarSubviewFallback />}>
+          <GrammarInteractiveLabView
+            labId={activeInteractiveLab}
+            settings={settings}
+            onBack={() => setActiveInteractiveLab(null)}
+          />
+        </Suspense>
       </m.div>
     );
   }
 
   if (activeLabMode) {
     return (
-      <GrammarLabSession
-        mode={activeLabMode}
-        levelFilter={selectedLevel}
-        snapshot={labSnapshot}
-        settings={settings}
-        onBack={() => setActiveLabMode(null)}
-        onOpenUnit={(unitId) => {
-          setActiveLabMode(null);
-          onSelectUnit(unitId, "lesson");
-        }}
-        onSwitchMode={(nextMode) => setActiveLabMode(nextMode)}
-        onMarkCompleted={onMarkLabCompleted}
-        onMarkTopicDrillCompleted={onMarkLabTopicDrillCompleted}
-        onRecordMistake={onRecordLabMistake}
-        onRecordSrsReview={onRecordLabSrsReview}
-        onRemoveMistake={onRemoveLabMistake}
-      />
+      <Suspense fallback={<GrammarSubviewFallback />}>
+        <GrammarLabSession
+          mode={activeLabMode}
+          levelFilter={selectedLevel}
+          snapshot={labSnapshot}
+          settings={settings}
+          onBack={() => setActiveLabMode(null)}
+          onOpenUnit={(unitId) => {
+            setActiveLabMode(null);
+            onSelectUnit(unitId, "lesson");
+          }}
+          onSwitchMode={(nextMode) => setActiveLabMode(nextMode)}
+          onMarkCompleted={onMarkLabCompleted}
+          onMarkTopicDrillCompleted={onMarkLabTopicDrillCompleted}
+          onRecordMistake={onRecordLabMistake}
+          onRecordSrsReview={onRecordLabSrsReview}
+          onRemoveMistake={onRemoveLabMistake}
+        />
+      </Suspense>
     );
   }
 
@@ -236,13 +265,15 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
         </header>
 
         <div className="app-scroll min-h-0 flex-1 overflow-y-auto px-4 pt-6 pb-12 lg:px-8">
-          <GrammarPracticePanel
-            items={mistakePracticeItems}
-            settings={settings}
-            modeLabel="Zayıf Sorular Tekrarı"
-            onRecordAttempt={onRecordAttempt}
-            onBackToLesson={() => setMistakeReviewOpen(false)}
-          />
+          <Suspense fallback={<GrammarSubviewFallback />}>
+            <GrammarPracticePanel
+              items={mistakePracticeItems}
+              settings={settings}
+              modeLabel="Zayıf Sorular Tekrarı"
+              onRecordAttempt={onRecordAttempt}
+              onBackToLesson={() => setMistakeReviewOpen(false)}
+            />
+          </Suspense>
         </div>
       </div>
     );
@@ -465,18 +496,22 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
           </div>
 
           {workspaceTab === "labs" ? (
-            <GrammarInteractiveHub
-              hapticsEnabled={settings.haptics}
-              onOpenLab={(id) => setActiveInteractiveLab(id)}
-            />
+            <Suspense fallback={<GrammarSubviewFallback />}>
+              <GrammarInteractiveHub
+                hapticsEnabled={settings.haptics}
+                onOpenLab={(id) => setActiveInteractiveLab(id)}
+              />
+            </Suspense>
           ) : workspaceTab === "studio" ? (
-            <GrammarLabHub
-              snapshot={labSnapshot}
-              selectedLevel={selectedLevel}
-              hapticsEnabled={settings.haptics}
-              onChangeLevel={setSelectedLevel}
-              onStartSession={(mode) => setActiveLabMode(mode)}
-            />
+            <Suspense fallback={<GrammarSubviewFallback />}>
+              <GrammarLabHub
+                snapshot={labSnapshot}
+                selectedLevel={selectedLevel}
+                hapticsEnabled={settings.haptics}
+                onChangeLevel={setSelectedLevel}
+                onStartSession={(mode) => setActiveLabMode(mode)}
+              />
+            </Suspense>
           ) : (
           <div className="grid grid-cols-1 gap-5 lg:grid-cols-[340px_1fr] lg:items-start lg:gap-8">
             {/* Left Sticky Rail: Next Step CTA + Overall Progress + CEFR Level Filter */}
@@ -774,7 +809,7 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
                       <section
                         key={level}
                         aria-label={`${level} ${meta.title}`}
-                        className="space-y-2.5"
+                        className="cv-auto space-y-2.5"
                       >
                         <div className="space-y-0.5 px-1">
                           <div className="flex items-baseline justify-between gap-2">
@@ -805,16 +840,14 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
 
                               return (
                                 <li key={unit.id}>
-                                  <m.button
+                                  <button
                                     type="button"
-                                    whileTap={{ scale: 0.993 }}
-                                    transition={SPRING_BUTTON}
                                     data-testid={`grammar-unit-row-${unit.id}`}
                                     onClick={() => {
                                       triggerHaptic("tap", settings.haptics);
                                       onSelectUnit(unit.id, "lesson");
                                     }}
-                                    className="group flex min-h-[68px] w-full items-center gap-3.5 px-4 py-3.5 text-left transition-colors hover:bg-foreground/[0.03] active:bg-foreground/[0.05] focus-visible:bg-foreground/[0.05] focus-visible:outline-none"
+                                    className="group flex min-h-[68px] w-full items-center gap-3.5 px-4 py-3.5 text-left transition-[transform,background-color] duration-150 hover:bg-foreground/[0.03] active:scale-[0.992] active:bg-foreground/[0.05] focus-visible:bg-foreground/[0.05] focus-visible:outline-none touch-manipulation"
                                   >
                                     {/* Numbered Index Monogram / Mastered Check */}
                                     <span
@@ -885,7 +918,7 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
                                         </span>
                                       </div>
                                     </div>
-                                  </m.button>
+                                  </button>
                                 </li>
                               );
                             })}

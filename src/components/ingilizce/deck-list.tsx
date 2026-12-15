@@ -1,6 +1,6 @@
 "use client";
 
-import { memo, useCallback, useEffect, useMemo, useState } from "react";
+import { lazy, memo, Suspense, useCallback, useEffect, useMemo, useState } from "react";
 import { AnimatePresence, m } from "motion/react";
 import {
   ArrowRight,
@@ -46,9 +46,14 @@ import type {
   ProgressRecord,
 } from "@/lib/ingilizce/types";
 import { cn } from "@/lib/utils";
-import { ListeningComprehensionView } from "./listening-comprehension-view";
 import { MasteryDial } from "./mastery-dial";
 import { PWAInstallButton } from "./pwa-controls";
+
+const ListeningComprehensionView = lazy(() =>
+  import("./listening-comprehension-view").then((mod) => ({
+    default: mod.ListeningComprehensionView,
+  }))
+);
 
 export type HomeStudyMode = "cards" | "audio-quiz";
 export type AudioQuizWorkspaceTab = "words" | "comprehension";
@@ -241,10 +246,10 @@ export const DeckList = memo(function DeckList({
       ? Math.round((audioStats.totalCorrect / audioStats.totalAnswered) * 100)
       : null;
 
-  const renderDeckGroup = (items: typeof decks, groupOffset: number) => (
+  const renderDeckGroup = (items: typeof decks) => (
     <div className="glass-card overflow-hidden rounded-2xl">
       <ul className="divide-y divide-border">
-        {items.map((deck, idx) => {
+        {items.map((deck) => {
           const ratio =
             deck.totalCount > 0 ? deck.knownCount / deck.totalCount : 0;
           const pct = Math.round(ratio * 100);
@@ -255,23 +260,12 @@ export const DeckList = memo(function DeckList({
             resumeSuggestion.deckId === deck.id;
 
           return (
-            <m.li
-              key={deck.id}
-              initial={{ opacity: 0, y: 6 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{
-                duration: 0.2,
-                delay: Math.min((groupOffset + idx) * 0.018, 0.14),
-                ease: EASE_OUT_EXPO,
-              }}
-            >
-              <m.button
+            <li key={deck.id}>
+              <button
                 type="button"
-                whileTap={{ scale: 0.992 }}
-                transition={SPRING_BUTTON}
                 data-testid={`deck-row-${deck.id}`}
                 onClick={() => onSelectDeck(deck.id)}
-                className="group relative flex min-h-[60px] w-full items-center gap-3.5 px-4 py-3 text-left transition-colors duration-150 hover:bg-foreground/[0.03] active:bg-foreground/[0.05] focus-visible:bg-foreground/[0.05] focus-visible:outline-none"
+                className="group relative flex min-h-[60px] w-full items-center gap-3.5 px-4 py-3 text-left transition-[transform,background-color] duration-150 hover:bg-foreground/[0.03] active:scale-[0.992] active:bg-foreground/[0.05] focus-visible:bg-foreground/[0.05] focus-visible:outline-none touch-manipulation"
               >
                 {/* Architectural monochrome deck index monogram */}
                 <span
@@ -315,14 +309,11 @@ export const DeckList = memo(function DeckList({
                     <div className="mt-1.5 flex items-center gap-2.5">
                       <div className="h-[2.5px] flex-1 overflow-hidden rounded-full bg-foreground/[0.07]">
                         {ratio > 0 ? (
-                          <m.div
-                            initial={{ scaleX: 0 }}
-                            animate={{ scaleX: Math.max(0.02, ratio) }}
-                            transition={{
-                              duration: 0.45,
-                              ease: EASE_OUT_EXPO,
+                          <div
+                            style={{
+                              transform: `scaleX(${Math.max(0.02, ratio)})`,
                             }}
-                            className="h-full w-full origin-left rounded-full bg-teal-600 dark:bg-teal-400"
+                            className="h-full w-full origin-left rounded-full bg-teal-600 transition-transform duration-300 dark:bg-teal-400"
                           />
                         ) : null}
                       </div>
@@ -338,8 +329,8 @@ export const DeckList = memo(function DeckList({
                     </p>
                   )}
                 </div>
-              </m.button>
-            </m.li>
+              </button>
+            </li>
           );
         })}
       </ul>
@@ -567,12 +558,23 @@ export const DeckList = memo(function DeckList({
           ) : null}
 
           {isAudioQuizMode && audioSubTab === "comprehension" ? (
-            <ListeningComprehensionView
-              settings={settings}
-              settingsOpen={settingsOpen}
-              onUpdateSettings={onUpdateSettings}
-              onOpenSettings={onOpenSettings}
-            />
+            <Suspense
+              fallback={
+                <div
+                  aria-busy="true"
+                  className="flex min-h-[260px] w-full items-center justify-center"
+                >
+                  <div className="h-6 w-6 animate-spin rounded-full border-2 border-foreground/15 border-t-foreground/65" />
+                </div>
+              }
+            >
+              <ListeningComprehensionView
+                settings={settings}
+                settingsOpen={settingsOpen}
+                onUpdateSettings={onUpdateSettings}
+                onOpenSettings={onOpenSettings}
+              />
+            </Suspense>
           ) : (
           <div className="grid grid-cols-1 gap-5 lg:grid-cols-[360px_1fr] lg:items-start lg:gap-8">
             {/* Left / Top Column: Focus CTA + Compact Progress + Study Options */}
@@ -940,13 +942,13 @@ export const DeckList = memo(function DeckList({
                     A1–C2
                   </span>
                 </div>
-                {renderDeckGroup(cefrDecks, 0)}
+                {renderDeckGroup(cefrDecks)}
               </section>
 
               {/* Kalıp ve kullanım desteleri (PV, GK, ED) */}
               <section
                 aria-label="Kalıp ve kullanım desteleri"
-                className="space-y-2"
+                className="cv-auto space-y-2"
               >
                 <div className="flex items-baseline justify-between px-1">
                   <h2 className="text-[13px] font-medium text-muted-foreground">
@@ -956,19 +958,17 @@ export const DeckList = memo(function DeckList({
                     3 deste
                   </span>
                 </div>
-                {renderDeckGroup(phraseDecks, cefrDecks.length)}
+                {renderDeckGroup(phraseDecks)}
               </section>
 
               {/* Bilmediklerim destesi */}
-              <section aria-label="Tekrar destesi" className="space-y-2">
+              <section aria-label="Tekrar destesi" className="cv-auto space-y-2">
                 <div className="glass-card overflow-hidden rounded-2xl">
-                  <m.button
+                  <button
                     type="button"
-                    whileTap={{ scale: 0.992 }}
-                    transition={SPRING_BUTTON}
                     data-testid="deck-row-WEAK"
                     onClick={() => onSelectDeck("WEAK")}
-                    className="group flex min-h-[60px] w-full items-center gap-3.5 px-4 py-3 text-left transition-colors duration-150 hover:bg-foreground/[0.03] active:bg-foreground/[0.05] focus-visible:bg-foreground/[0.05] focus-visible:outline-none"
+                    className="group flex min-h-[60px] w-full items-center gap-3.5 px-4 py-3 text-left transition-[transform,background-color] duration-150 hover:bg-foreground/[0.03] active:scale-[0.992] active:bg-foreground/[0.05] focus-visible:bg-foreground/[0.05] focus-visible:outline-none touch-manipulation"
                   >
                     <span
                       aria-hidden="true"
@@ -1006,7 +1006,7 @@ export const DeckList = memo(function DeckList({
                         aria-hidden="true"
                       />
                     </span>
-                  </m.button>
+                  </button>
                 </div>
               </section>
             </div>

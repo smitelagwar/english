@@ -85,7 +85,7 @@ export function GrammarExamplesModal({
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.18, ease: EASE_OUT_EXPO }}
-          className="fixed inset-0 z-50 flex items-end justify-center bg-black/50 p-0 backdrop-blur-[4px] sm:items-center sm:p-4"
+          className="fixed inset-0 z-50 flex items-end justify-center bg-black/55 p-0 sm:items-center sm:p-4 md:bg-black/50 md:backdrop-blur-[4px]"
           onClick={() => {
             stopSpeech();
             onClose();

@@ -178,6 +178,27 @@ export default defineConfig(() => {
     worker: {
       format: "es" as const,
     },
+    build: {
+      rollupOptions: {
+        output: {
+          manualChunks(id: string) {
+            if (id.includes("node_modules/motion") || id.includes("node_modules/framer-motion")) {
+              return "vendor-motion";
+            }
+            if (id.includes("node_modules/lucide-react")) {
+              return "vendor-icons";
+            }
+            if (id.includes("src/lib/ingilizce/grammar-data-") || id.includes("src/lib/ingilizce/grammar-lab-")) {
+              return "grammar-data";
+            }
+            if (id.includes("src/lib/ingilizce/phrase-expressions")) {
+              return "phrase-data";
+            }
+            return undefined;
+          },
+        },
+      },
+    },
     optimizeDeps: {
       exclude: [
         "@mintplex-labs/piper-tts-web",

@@ -28,7 +28,7 @@ export default function App() {
         theme={resolvedTheme}
         toastOptions={{
           className:
-            "rounded-2xl backdrop-blur-xl shadow-lg border border-border/70",
+            "rounded-2xl bg-card/95 md:backdrop-blur-xl shadow-lg border border-border/70",
         }}
       />
     </div>

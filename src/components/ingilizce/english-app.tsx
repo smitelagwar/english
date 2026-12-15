@@ -1,6 +1,14 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import {
+  lazy,
+  startTransition,
+  Suspense,
+  useCallback,
+  useEffect,
+  useRef,
+  useState,
+} from "react";
 import {
   AnimatePresence,
   domMax,
@@ -63,20 +71,48 @@ import type {
   LexiconBundle,
   MasteryStatus,
 } from "@/lib/ingilizce/types";
-import { AudioQuizScreen } from "./audio-quiz-screen";
 import { DeckList, type HomeStudyMode } from "./deck-list";
 import { FreshStartLoader } from "./fresh-start-loader";
-import { GrammarLessonScreen } from "./grammar-lesson-screen";
-import { GrammarRoadmapScreen } from "./grammar-roadmap-screen";
 import { GrammarSpeakProvider } from "./grammar-speak-context";
 import { MobileBottomNav } from "./mobile-bottom-nav";
 import { OfflineBanner } from "./pwa-controls";
-import { SettingsSheet } from "./settings-sheet";
 import { ShopifyPortalTransition } from "./shopify-portal-transition";
-import { StudyScreen } from "./study-screen";
 import { WelcomeStackReveal } from "./welcome-stack-reveal";
-import { WordList } from "./word-list";
 import { WordLookupProvider } from "./word-lookup-popover";
+
+const AudioQuizScreen = lazy(() =>
+  import("./audio-quiz-screen").then((mod) => ({ default: mod.AudioQuizScreen }))
+);
+const GrammarLessonScreen = lazy(() =>
+  import("./grammar-lesson-screen").then((mod) => ({
+    default: mod.GrammarLessonScreen,
+  }))
+);
+const GrammarRoadmapScreen = lazy(() =>
+  import("./grammar-roadmap-screen").then((mod) => ({
+    default: mod.GrammarRoadmapScreen,
+  }))
+);
+const SettingsSheet = lazy(() =>
+  import("./settings-sheet").then((mod) => ({ default: mod.SettingsSheet }))
+);
+const StudyScreen = lazy(() =>
+  import("./study-screen").then((mod) => ({ default: mod.StudyScreen }))
+);
+const WordList = lazy(() =>
+  import("./word-list").then((mod) => ({ default: mod.WordList }))
+);
+
+function ScreenChunkFallback() {
+  return (
+    <div
+      aria-busy="true"
+      className="flex h-full w-full items-center justify-center bg-background"
+    >
+      <div className="h-6 w-6 animate-spin rounded-full border-2 border-foreground/15 border-t-foreground/65" />
+    </div>
+  );
+}
 
 type ScreenMode =
   | "decks"
@@ -143,6 +179,7 @@ export function EnglishApp() {
     nextShuffleSeed(0)
   );
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [hasMountedSettings, setHasMountedSettings] = useState(false);
   const [startedWithWelcome] = useState<boolean>(() =>
     typeof window !== "undefined"
       ? shouldShowWelcomeIntro(window.location.search)
@@ -150,6 +187,9 @@ export function EnglishApp() {
   );
   const [entryPhase, setEntryPhase] = useState<AppEntryPhase>(() =>
     resolveInitialEntryPhase(startedWithWelcome)
+  );
+  const [welcomeSettled, setWelcomeSettled] = useState<boolean>(
+    () => !startedWithWelcome
   );
   const [portalOrigin, setPortalOrigin] = useState<PortalOrigin>(
     DEFAULT_PORTAL_ORIGIN
@@ -247,9 +287,77 @@ export function EnglishApp() {
     }
   }, [entryPhase, resolvedTheme]);
 
+  // Wait for Act 1 Welcome fan-in to finish before mounting the background app shell
+  useEffect(() => {
+    if (welcomeSettled || entryPhase !== "welcome") {
+      setWelcomeSettled(true);
+      return;
+    }
+    const timer = window.setTimeout(() => {
+      startTransition(() => setWelcomeSettled(true));
+    }, 980);
+    return () => window.clearTimeout(timer);
+  }, [entryPhase, welcomeSettled]);
+
+  // Quietly pre-warm secondary screen chunks and phrase index when the browser is idle after app entry
+  useEffect(() => {
+    if (entryPhase !== "ready" || !bundle) return;
+    let cancelled = false;
+    const w = window as unknown as {
+      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+    const handles: number[] = [];
+    const timers: number[] = [];
+
+    const runIdle = (fn: () => void, delayMs: number, timeoutMs: number) => {
+      const t = window.setTimeout(() => {
+        if (cancelled) return;
+        if (typeof w.requestIdleCallback === "function") {
+          const id = w.requestIdleCallback(
+            () => {
+              if (!cancelled) fn();
+            },
+            { timeout: timeoutMs }
+          );
+          handles.push(id);
+        } else {
+          fn();
+        }
+      }, delayMs);
+      timers.push(t);
+    };
+
+    runIdle(
+      () => {
+        void import("./study-screen");
+        void import("./grammar-roadmap-screen");
+      },
+      900,
+      2400
+    );
+
+    runIdle(
+      () => {
+        void import("@/lib/ingilizce/phrase-chunks").then((mod) => {
+          if (!cancelled) mod.warmPhraseIndex(bundle);
+        });
+      },
+      1900,
+      3200
+    );
+
+    return () => {
+      cancelled = true;
+      for (const t of timers) window.clearTimeout(t);
+      for (const id of handles) w.cancelIdleCallback?.(id);
+    };
+  }, [bundle, entryPhase]);
+
   const handleEnterFromWelcome = useCallback((origin: PortalOrigin) => {
     portalOriginRef.current = origin;
     setPortalOrigin(origin);
+    setWelcomeSettled(true);
     setEntryPhase((prev) => advanceEntryPhase(prev, "ENTER_REQUESTED"));
   }, []);
 
@@ -441,40 +549,43 @@ export function EnglishApp() {
     (tab: MobileBottomTabId) => {
       triggerHaptic("tap", settings.haptics);
       if (tab === "settings") {
+        setHasMountedSettings(true);
         setSettingsOpen(true);
         return;
       }
       setSettingsOpen(false);
-      if (tab === "grammar") {
-        if (screen !== "grammar") {
-          setNavDirection(screen === "decks" ? 1 : -1);
-          setScreen("grammar");
-          setActiveDeck(null);
-          setAudioQuizDeck(null);
-          updateUrlParams(null, "grammar", null);
+      startTransition(() => {
+        if (tab === "grammar") {
+          if (screen !== "grammar") {
+            setNavDirection(screen === "decks" ? 1 : -1);
+            setScreen("grammar");
+            setActiveDeck(null);
+            setAudioQuizDeck(null);
+            updateUrlParams(null, "grammar", null);
+          }
+          return;
         }
-        return;
-      }
-      if (tab === "list") {
-        if (screen !== "list") {
-          setNavDirection(1);
-          setScreen("list");
+        if (tab === "list") {
+          if (screen !== "list") {
+            setNavDirection(1);
+            setScreen("list");
+            setActiveDeck(null);
+            setAudioQuizDeck(null);
+            updateUrlParams(null, null);
+          }
+          return;
+        }
+        const nextHomeMode: HomeStudyMode =
+          tab === "audio-quiz" ? "audio-quiz" : "cards";
+        setHomeMode(nextHomeMode);
+        if (screen !== "decks") {
+          setNavDirection(-1);
+          setScreen("decks");
           setActiveDeck(null);
           setAudioQuizDeck(null);
           updateUrlParams(null, null);
         }
-        return;
-      }
-      const nextHomeMode: HomeStudyMode =
-        tab === "audio-quiz" ? "audio-quiz" : "cards";
-      setHomeMode(nextHomeMode);
-      if (screen !== "decks") {
-        setNavDirection(-1);
-        setScreen("decks");
-        setActiveDeck(null);
-        setAudioQuizDeck(null);
-        updateUrlParams(null, null);
-      }
+      });
     },
     [screen, settings.haptics]
   );
@@ -610,6 +721,7 @@ export function EnglishApp() {
   );
 
   const handleOpenSettings = useCallback(() => {
+    setHasMountedSettings(true);
     setSettingsOpen(true);
   }, []);
 
@@ -669,17 +781,22 @@ export function EnglishApp() {
           <FreshStartLoader ready={isAppReady} totalWords={bundle?.total} />
         )}
 
-        {isAppReady && bundle ? (
+        {isAppReady && bundle && (entryPhase !== "welcome" || welcomeSettled) ? (
           <WordLookupProvider bundle={bundle} hapticsEnabled={settings.haptics}>
             <GrammarSpeakProvider settings={settings}>
             <div
               ref={appShellRef}
               data-testid="english-app"
+              style={
+                entryPhase === "welcome"
+                  ? { visibility: "hidden", pointerEvents: "none" }
+                  : undefined
+              }
               className="app-atmosphere relative flex h-full w-full flex-col overflow-hidden text-foreground"
             >
               <OfflineBanner />
               <div className="relative min-h-0 flex-1 overflow-hidden">
-              <AnimatePresence mode="popLayout" initial={false} custom={navDirection}>
+              <AnimatePresence initial={false} custom={navDirection}>
                 {screen === "decks" ? (
                   <m.div
                     key="screen-decks"
@@ -689,7 +806,7 @@ export function EnglishApp() {
                     animate="animate"
                     exit="exit"
                     transition={SCREEN_TRANSITION}
-                    className="absolute inset-0 h-full w-full"
+                    className="absolute inset-0 h-full w-full bg-background"
                   >
                   <DeckList
                     bundle={bundle}
@@ -730,29 +847,31 @@ export function EnglishApp() {
                     animate="animate"
                     exit="exit"
                     transition={SCREEN_TRANSITION}
-                    className="absolute inset-0 h-full w-full"
+                    className="absolute inset-0 h-full w-full bg-background"
                   >
-                  <StudyScreen
-                    key={`${activeDeck}:${sessionVersion}`}
-                    bundle={bundle}
-                    deckId={activeDeck}
-                    initialCursor={deckCursor[activeDeck] ?? 0}
-                    shuffleSeed={shuffleSeed}
-                    progress={progress}
-                    settings={settings}
-                    undoStack={undoStack}
-                    settingsOpen={settingsOpen}
-                    onBackToDecks={handleBackToDecks}
-                    onOpenSettings={handleOpenSettings}
-                    onOpenWeakDeck={handleOpenWeakDeck}
-                    onRestartDeck={handleRestartDeck}
-                    onToggleDirection={handleToggleDirection}
-                    onToggleOrder={handleToggleOrder}
-                    onReshuffle={handleReshuffle}
-                    onCommitStatus={setStatus}
-                    onMarkNetworkStatus={handleMarkNetworkStatus}
-                    onUndo={undo}
-                  />
+                  <Suspense fallback={<ScreenChunkFallback />}>
+                    <StudyScreen
+                      key={`${activeDeck}:${sessionVersion}`}
+                      bundle={bundle}
+                      deckId={activeDeck}
+                      initialCursor={deckCursor[activeDeck] ?? 0}
+                      shuffleSeed={shuffleSeed}
+                      progress={progress}
+                      settings={settings}
+                      undoStack={undoStack}
+                      settingsOpen={settingsOpen}
+                      onBackToDecks={handleBackToDecks}
+                      onOpenSettings={handleOpenSettings}
+                      onOpenWeakDeck={handleOpenWeakDeck}
+                      onRestartDeck={handleRestartDeck}
+                      onToggleDirection={handleToggleDirection}
+                      onToggleOrder={handleToggleOrder}
+                      onReshuffle={handleReshuffle}
+                      onCommitStatus={setStatus}
+                      onMarkNetworkStatus={handleMarkNetworkStatus}
+                      onUndo={undo}
+                    />
+                  </Suspense>
                   </m.div>
                 ) : null}
 
@@ -765,23 +884,25 @@ export function EnglishApp() {
                     animate="animate"
                     exit="exit"
                     transition={SCREEN_TRANSITION}
-                    className="absolute inset-0 h-full w-full"
+                    className="absolute inset-0 h-full w-full bg-background"
                   >
-                  <AudioQuizScreen
-                    key={`${audioQuizDeck}:${audioQuizSeed}`}
-                    bundle={bundle}
-                    deckId={audioQuizDeck}
-                    difficulty={audioQuizDifficulty}
-                    roundLength={audioQuizLength}
-                    seed={audioQuizSeed}
-                    progress={progress}
-                    settings={settings}
-                    settingsOpen={settingsOpen}
-                    onBackToDecks={handleBackToDecks}
-                    onOpenSettings={handleOpenSettings}
-                    onRestartRound={handleRestartAudioQuiz}
-                    onMarkStatus={handleMarkListItem}
-                  />
+                  <Suspense fallback={<ScreenChunkFallback />}>
+                    <AudioQuizScreen
+                      key={`${audioQuizDeck}:${audioQuizSeed}`}
+                      bundle={bundle}
+                      deckId={audioQuizDeck}
+                      difficulty={audioQuizDifficulty}
+                      roundLength={audioQuizLength}
+                      seed={audioQuizSeed}
+                      progress={progress}
+                      settings={settings}
+                      settingsOpen={settingsOpen}
+                      onBackToDecks={handleBackToDecks}
+                      onOpenSettings={handleOpenSettings}
+                      onRestartRound={handleRestartAudioQuiz}
+                      onMarkStatus={handleMarkListItem}
+                    />
+                  </Suspense>
                   </m.div>
                 ) : null}
 
@@ -794,15 +915,17 @@ export function EnglishApp() {
                     animate="animate"
                     exit="exit"
                     transition={SCREEN_TRANSITION}
-                    className="absolute inset-0 h-full w-full"
+                    className="absolute inset-0 h-full w-full bg-background"
                   >
-                    <WordList
-                      bundle={bundle}
-                      progress={progress}
-                      settings={settings}
-                      onBack={handleBackToDecks}
-                      onMarkItem={handleMarkListItem}
-                    />
+                    <Suspense fallback={<ScreenChunkFallback />}>
+                      <WordList
+                        bundle={bundle}
+                        progress={progress}
+                        settings={settings}
+                        onBack={handleBackToDecks}
+                        onMarkItem={handleMarkListItem}
+                      />
+                    </Suspense>
                   </m.div>
                 ) : null}
 
@@ -815,28 +938,30 @@ export function EnglishApp() {
                     animate="animate"
                     exit="exit"
                     transition={SCREEN_TRANSITION}
-                    className="absolute inset-0 h-full w-full"
+                    className="absolute inset-0 h-full w-full bg-background"
                   >
-                    <GrammarRoadmapScreen
-                      snapshot={grammarSnapshot}
-                      labSnapshot={grammarLabSnapshot}
-                      settings={settings}
-                      resolvedTheme={resolvedTheme}
-                      onSelectUnit={handleOpenGrammarUnit}
-                      onRecordAttempt={recordGrammarAttempt}
-                      onMarkLabCompleted={markGrammarLabCompleted}
-                      onMarkLabTopicDrillCompleted={
-                        markGrammarLabTopicDrillCompleted
-                      }
-                      onRecordLabMistake={recordGrammarLabMistake}
-                      onRecordLabSrsReview={recordGrammarLabSrsReview}
-                      onRemoveLabMistake={removeGrammarLabMistake}
-                      onNavigateCards={handleNavigateCardsFromGrammar}
-                      onNavigateAudioQuiz={handleNavigateAudioQuizFromGrammar}
-                      onNavigateList={handleOpenList}
-                      onToggleTheme={handleQuickToggleTheme}
-                      onOpenSettings={handleOpenSettings}
-                    />
+                    <Suspense fallback={<ScreenChunkFallback />}>
+                      <GrammarRoadmapScreen
+                        snapshot={grammarSnapshot}
+                        labSnapshot={grammarLabSnapshot}
+                        settings={settings}
+                        resolvedTheme={resolvedTheme}
+                        onSelectUnit={handleOpenGrammarUnit}
+                        onRecordAttempt={recordGrammarAttempt}
+                        onMarkLabCompleted={markGrammarLabCompleted}
+                        onMarkLabTopicDrillCompleted={
+                          markGrammarLabTopicDrillCompleted
+                        }
+                        onRecordLabMistake={recordGrammarLabMistake}
+                        onRecordLabSrsReview={recordGrammarLabSrsReview}
+                        onRemoveLabMistake={removeGrammarLabMistake}
+                        onNavigateCards={handleNavigateCardsFromGrammar}
+                        onNavigateAudioQuiz={handleNavigateAudioQuizFromGrammar}
+                        onNavigateList={handleOpenList}
+                        onToggleTheme={handleQuickToggleTheme}
+                        onOpenSettings={handleOpenSettings}
+                      />
+                    </Suspense>
                   </m.div>
                 ) : null}
 
@@ -850,23 +975,25 @@ export function EnglishApp() {
                     animate="animate"
                     exit="exit"
                     transition={SCREEN_TRANSITION}
-                    className="absolute inset-0 h-full w-full"
+                    className="absolute inset-0 h-full w-full bg-background"
                   >
-                    <GrammarLessonScreen
-                      unit={getGrammarUnitById(activeGrammarUnitId)!}
-                      progress={
-                        grammarSnapshot.units[activeGrammarUnitId!]
-                      }
-                      bundle={bundle}
-                      settings={settings}
-                      initialTab={grammarLessonTab}
-                      onBackToRoadmap={handleBackToGrammarRoadmap}
-                      onSelectUnit={(unitId) =>
-                        handleOpenGrammarUnit(unitId, "lesson")
-                      }
-                      onMarkLessonRead={markGrammarLessonRead}
-                      onRecordAttempt={recordGrammarAttempt}
-                    />
+                    <Suspense fallback={<ScreenChunkFallback />}>
+                      <GrammarLessonScreen
+                        unit={getGrammarUnitById(activeGrammarUnitId)!}
+                        progress={
+                          grammarSnapshot.units[activeGrammarUnitId!]
+                        }
+                        bundle={bundle}
+                        settings={settings}
+                        initialTab={grammarLessonTab}
+                        onBackToRoadmap={handleBackToGrammarRoadmap}
+                        onSelectUnit={(unitId) =>
+                          handleOpenGrammarUnit(unitId, "lesson")
+                        }
+                        onMarkLessonRead={markGrammarLessonRead}
+                        onRecordAttempt={recordGrammarAttempt}
+                      />
+                    </Suspense>
                   </m.div>
                 ) : null}
               </AnimatePresence>
@@ -882,24 +1009,28 @@ export function EnglishApp() {
                 onSelectTab={handleSelectMobileTab}
               />
 
-              <SettingsSheet
-                open={settingsOpen}
-                onClose={handleCloseSettings}
-                bundle={bundle}
-                progress={progress}
-                deckCursor={deckCursor}
-                grammarSnapshot={grammarSnapshot}
-                grammarLabSnapshot={grammarLabSnapshot}
-                activeDeck={screen === "study" ? activeDeck : null}
-                settings={settings}
-                onUpdateSettings={handleUpdateSettings}
-                onJumpToSection={handleJumpToSection}
-                onRestartDeck={handleRestartDeck}
-                onResetCards={handleResetCards}
-                onResetGrammar={handleResetGrammar}
-                onResetAudioQuiz={handleResetAudioQuiz}
-                onResetAll={handleResetAll}
-              />
+              {hasMountedSettings ? (
+                <Suspense fallback={null}>
+                  <SettingsSheet
+                    open={settingsOpen}
+                    onClose={handleCloseSettings}
+                    bundle={bundle}
+                    progress={progress}
+                    deckCursor={deckCursor}
+                    grammarSnapshot={grammarSnapshot}
+                    grammarLabSnapshot={grammarLabSnapshot}
+                    activeDeck={screen === "study" ? activeDeck : null}
+                    settings={settings}
+                    onUpdateSettings={handleUpdateSettings}
+                    onJumpToSection={handleJumpToSection}
+                    onRestartDeck={handleRestartDeck}
+                    onResetCards={handleResetCards}
+                    onResetGrammar={handleResetGrammar}
+                    onResetAudioQuiz={handleResetAudioQuiz}
+                    onResetAll={handleResetAll}
+                  />
+                </Suspense>
+              ) : null}
             </div>
             </GrammarSpeakProvider>
           </WordLookupProvider>
