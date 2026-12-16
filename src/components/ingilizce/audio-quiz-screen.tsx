@@ -52,6 +52,7 @@ import {
   type SpeakSpeedMode,
 } from "@/lib/ingilizce/speech";
 import type {
+  CustomWeakWord,
   DeckId,
   EnglishSettings,
   LexiconBundle,
@@ -72,6 +73,7 @@ export interface AudioQuizScreenProps {
   roundLength: AudioQuizLength;
   seed: number;
   progress: Record<string, ProgressRecord>;
+  customWeakWords?: Record<string, CustomWeakWord>;
   settings: EnglishSettings;
   settingsOpen: boolean;
   onBackToDecks: () => void;
@@ -92,6 +94,7 @@ export const AudioQuizScreen = memo(function AudioQuizScreen({
   roundLength,
   seed,
   progress,
+  customWeakWords,
   settings,
   settingsOpen,
   onBackToDecks,
@@ -101,7 +104,15 @@ export const AudioQuizScreen = memo(function AudioQuizScreen({
 }: AudioQuizScreenProps) {
   const prefersReduced = Boolean(useReducedMotion());
   const queue = useMemo(
-    () => buildAudioQuizQueue(bundle, progress, deckId, roundLength, seed),
+    () =>
+      buildAudioQuizQueue(
+        bundle,
+        progress,
+        deckId,
+        roundLength,
+        seed,
+        customWeakWords
+      ),
     // Oturum boyunca kuyruk kaymasın diye progress değişiminde sıfırlanmaz.
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [bundle, deckId, roundLength, seed]

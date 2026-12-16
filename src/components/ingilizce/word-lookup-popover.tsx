@@ -18,7 +18,16 @@ import {
   useDragControls,
   type PanInfo,
 } from "motion/react";
-import { ArrowLeft, ArrowUpRight, ChevronRight, X } from "lucide-react";
+import {
+  ArrowLeft,
+  ArrowUpRight,
+  BookmarkPlus,
+  Check,
+  ChevronRight,
+  X,
+} from "lucide-react";
+import { triggerHaptic } from "@/lib/ingilizce/haptics";
+import { evaluateLookupWeakEligibility } from "@/lib/ingilizce/lookup-weak-words";
 import {
   shouldCloseOnViewportResize,
   shouldDismissSheetDrag,
@@ -63,8 +72,10 @@ import {
   type NetworkJumpReason,
 } from "@/lib/ingilizce/word-network";
 import type {
+  CustomWeakWord,
   LexiconBundle,
   LexiconItem,
+  ProgressRecord,
   SentenceReadingMode,
 } from "@/lib/ingilizce/types";
 import { cn } from "@/lib/utils";
@@ -96,6 +107,7 @@ interface ActiveWordLookup {
   selectionTone: TurkishAlignmentTone;
   result: WordLookupResult;
   sentence: string;
+  turkishSentence?: string;
   wordIndex?: number;
   isHighlighted?: boolean;
   contextItem?: LexiconItem;
@@ -138,6 +150,7 @@ interface WordLookupActionsValue {
     selectionTone: TurkishAlignmentTone;
     word: string;
     sentence: string;
+    turkishSentence?: string;
     wordIndex: number;
     isHighlighted: boolean;
     anchorEl: HTMLElement;
@@ -151,6 +164,7 @@ interface WordLookupActionsValue {
     selectionTone: TurkishAlignmentTone;
     chunk: SentenceChunkSpan;
     sentence: string;
+    turkishSentence?: string;
     isHighlighted?: boolean;
     contextItem?: LexiconItem;
     anchorEl: HTMLElement;
@@ -162,6 +176,7 @@ interface WordLookupActionsValue {
     scopeKey: string;
     readingMode: SentenceReadingMode;
     sentence: string;
+    turkishSentence?: string;
     contextItem?: LexiconItem;
     anchorEl: HTMLElement;
     accent: "en-US" | "en-GB";
@@ -238,14 +253,26 @@ function useWordLookupSelection(): WordLookupSelectionValue | null {
   return useContext(WordLookupSelectionContext);
 }
 
+export type AddWeakWordHandler = (
+  entry:
+    | { kind: "lexicon"; id: string }
+    | { kind: "custom"; customWord: CustomWeakWord }
+) => void;
+
 export interface WordLookupProviderProps {
   bundle: LexiconBundle | null;
+  progress?: Record<string, ProgressRecord>;
+  onAddWeakWord?: AddWeakWordHandler;
+  onRemoveWeakWord?: (id: string) => void;
   hapticsEnabled?: boolean;
   children: ReactNode;
 }
 
 export function WordLookupProvider({
   bundle,
+  progress,
+  onAddWeakWord,
+  onRemoveWeakWord,
   hapticsEnabled = true,
   children,
 }: WordLookupProviderProps) {
@@ -322,6 +349,7 @@ export function WordLookupProvider({
       selectionTone,
       word,
       sentence,
+      turkishSentence,
       wordIndex,
       isHighlighted,
       anchorEl,
@@ -334,6 +362,7 @@ export function WordLookupProvider({
       selectionTone: TurkishAlignmentTone;
       word: string;
       sentence: string;
+      turkishSentence?: string;
       wordIndex: number;
       isHighlighted: boolean;
       anchorEl: HTMLElement;
@@ -363,6 +392,7 @@ export function WordLookupProvider({
         selectionTone,
         result,
         sentence,
+        turkishSentence,
         wordIndex,
         isHighlighted,
         contextItem,
@@ -389,6 +419,7 @@ export function WordLookupProvider({
       selectionTone,
       chunk,
       sentence,
+      turkishSentence,
       isHighlighted,
       contextItem,
       anchorEl,
@@ -400,6 +431,7 @@ export function WordLookupProvider({
       selectionTone: TurkishAlignmentTone;
       chunk: SentenceChunkSpan;
       sentence: string;
+      turkishSentence?: string;
       isHighlighted?: boolean;
       contextItem?: LexiconItem;
       anchorEl: HTMLElement;
@@ -423,6 +455,7 @@ export function WordLookupProvider({
         selectionTone,
         result,
         sentence,
+        turkishSentence,
         wordIndex: chunk.wordIndices[0],
         isHighlighted,
         contextItem,
@@ -449,6 +482,7 @@ export function WordLookupProvider({
       scopeKey,
       readingMode,
       sentence,
+      turkishSentence,
       contextItem,
       anchorEl,
       accent,
@@ -458,6 +492,7 @@ export function WordLookupProvider({
       scopeKey: string;
       readingMode: SentenceReadingMode;
       sentence: string;
+      turkishSentence?: string;
       contextItem?: LexiconItem;
       anchorEl: HTMLElement;
       accent: "en-US" | "en-GB";
@@ -496,6 +531,7 @@ export function WordLookupProvider({
         selectionTone,
         result: target.lookupResult,
         sentence,
+        turkishSentence,
         wordIndex: target.enWordIndices[0],
         isHighlighted: target.isHighlighted,
         contextItem,
@@ -923,6 +959,48 @@ export function WordLookupProvider({
     );
   }, [active, bundle, navigatorVersion]);
 
+  const weakEligibility = useMemo(() => {
+    if (!active || !onAddWeakWord) return null;
+    return evaluateLookupWeakEligibility({
+      result: active.result,
+      bundle,
+      contextItem: active.contextItem,
+      sentence: active.sentence,
+      turkishSentence: active.turkishSentence,
+      wordIndex: active.wordIndex,
+      isRangeSelection: active.isRangeSelection,
+    });
+  }, [active, bundle, onAddWeakWord]);
+
+  const isWeakMarked = Boolean(
+    weakEligibility?.eligible &&
+      progress?.[weakEligibility.targetId]?.status === "bilmiyorum"
+  );
+
+  const handleToggleWeakWord = useCallback(() => {
+    if (!weakEligibility?.eligible) return;
+    if (isWeakMarked) {
+      triggerHaptic("tap", hapticsEnabled);
+      onRemoveWeakWord?.(weakEligibility.targetId);
+      return;
+    }
+    triggerHaptic("unknown", hapticsEnabled);
+    if (weakEligibility.kind === "lexicon") {
+      onAddWeakWord?.({ kind: "lexicon", id: weakEligibility.targetId });
+    } else {
+      onAddWeakWord?.({
+        kind: "custom",
+        customWord: weakEligibility.customWord,
+      });
+    }
+  }, [
+    hapticsEnabled,
+    isWeakMarked,
+    onAddWeakWord,
+    onRemoveWeakWord,
+    weakEligibility,
+  ]);
+
   const handleOpenResolvedCard = useCallback(() => {
     if (!resolvedLexiconCard) return;
     const nav =
@@ -1316,30 +1394,74 @@ export function WordLookupProvider({
                   </AnimatePresence>
                 </div>
 
-                {/* Sözlük içi kart köprüsü: bulunan kelimenin gerçek kartına tek dokunuşla zıpla */}
-                {resolvedLexiconCard ? (
-                  <div className="mt-2.5 shrink-0 border-t border-border/60 pt-2">
-                    <button
-                      type="button"
-                      data-testid="word-lookup-open-card"
-                      data-target-word={resolvedLexiconCard.w}
-                      onClick={handleOpenResolvedCard}
-                      className="group flex min-h-[40px] w-full items-center justify-between gap-2 rounded-xl border border-amber-500/30 bg-amber-500/[0.08] px-3 py-1.5 text-left text-[12.5px] font-medium text-amber-900 transition-colors hover:border-amber-500/50 hover:bg-amber-500/[0.14] active:scale-[0.99] dark:border-amber-400/30 dark:bg-amber-400/[0.1] dark:text-amber-200 dark:hover:bg-amber-400/[0.18] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-                    >
-                      <span className="flex min-w-0 items-baseline gap-1.5">
-                        <span className="truncate font-semibold">
-                          {resolvedLexiconCard.w}
+                {/* Alt eylemler: Bilmediklerime ekle + sözlük içi kart köprüsü */}
+                {weakEligibility?.eligible || resolvedLexiconCard ? (
+                  <div className="mt-2.5 flex shrink-0 flex-col gap-1.5 border-t border-border/60 pt-2">
+                    {weakEligibility?.eligible ? (
+                      <button
+                        type="button"
+                        data-testid="word-lookup-toggle-weak"
+                        data-weak-active={isWeakMarked ? "true" : "false"}
+                        data-weak-kind={weakEligibility.kind}
+                        data-weak-word={weakEligibility.headword}
+                        aria-pressed={isWeakMarked}
+                        onClick={handleToggleWeakWord}
+                        className={cn(
+                          "group flex min-h-[40px] w-full items-center justify-between gap-2 rounded-xl border px-3 py-1.5 text-left text-[12.5px] font-medium transition-colors active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                          isWeakMarked
+                            ? "border-rose-500/45 bg-rose-500/[0.14] text-rose-800 hover:bg-rose-500/[0.2] dark:border-rose-400/45 dark:bg-rose-400/[0.16] dark:text-rose-200 dark:hover:bg-rose-400/[0.22]"
+                            : "border-rose-500/28 bg-rose-500/[0.06] text-rose-700 hover:border-rose-500/48 hover:bg-rose-500/[0.12] dark:border-rose-400/28 dark:bg-rose-400/[0.08] dark:text-rose-300 dark:hover:bg-rose-400/[0.15]"
+                        )}
+                      >
+                        <span className="flex min-w-0 items-center gap-1.5">
+                          {isWeakMarked ? (
+                            <Check
+                              className="h-3.5 w-3.5 shrink-0"
+                              aria-hidden="true"
+                            />
+                          ) : (
+                            <BookmarkPlus
+                              className="h-3.5 w-3.5 shrink-0"
+                              aria-hidden="true"
+                            />
+                          )}
+                          <span className="truncate">
+                            {isWeakMarked
+                              ? "Bilmediklerimde"
+                              : "Bilmediklerime ekle"}
+                          </span>
                         </span>
-                        <span className="shrink-0 opacity-80">kartına git</span>
-                      </span>
-                      <span className="flex shrink-0 items-center gap-1 font-mono text-[10.5px] opacity-80">
-                        <span>{resolvedLexiconCard.t}</span>
-                        <ArrowUpRight
-                          className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                          aria-hidden="true"
-                        />
-                      </span>
-                    </button>
+                        {isWeakMarked ? (
+                          <span className="shrink-0 font-mono text-[10.5px] opacity-75">
+                            Kaldır
+                          </span>
+                        ) : null}
+                      </button>
+                    ) : null}
+
+                    {resolvedLexiconCard ? (
+                      <button
+                        type="button"
+                        data-testid="word-lookup-open-card"
+                        data-target-word={resolvedLexiconCard.w}
+                        onClick={handleOpenResolvedCard}
+                        className="group flex min-h-[40px] w-full items-center justify-between gap-2 rounded-xl border border-amber-500/30 bg-amber-500/[0.08] px-3 py-1.5 text-left text-[12.5px] font-medium text-amber-900 transition-colors hover:border-amber-500/50 hover:bg-amber-500/[0.14] active:scale-[0.99] dark:border-amber-400/30 dark:bg-amber-400/[0.1] dark:text-amber-200 dark:hover:bg-amber-400/[0.18] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                      >
+                        <span className="flex min-w-0 items-baseline gap-1.5">
+                          <span className="truncate font-semibold">
+                            {resolvedLexiconCard.w}
+                          </span>
+                          <span className="shrink-0 opacity-80">kartına git</span>
+                        </span>
+                        <span className="flex shrink-0 items-center gap-1 font-mono text-[10.5px] opacity-80">
+                          <span>{resolvedLexiconCard.t}</span>
+                          <ArrowUpRight
+                            className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                            aria-hidden="true"
+                          />
+                        </span>
+                      </button>
+                    ) : null}
                   </div>
                 ) : null}
               </m.div>
@@ -1748,6 +1870,7 @@ export const InteractiveSentence = memo(function InteractiveSentence({
                           selectionTone,
                           chunk,
                           sentence,
+                          turkishSentence,
                           isHighlighted: token.isHighlighted,
                           contextItem,
                           anchorEl: event.currentTarget,
@@ -1761,6 +1884,7 @@ export const InteractiveSentence = memo(function InteractiveSentence({
                           selectionTone,
                           word: token.text,
                           sentence,
+                          turkishSentence,
                           wordIndex: token.wordIndex,
                           isHighlighted: token.isHighlighted,
                           anchorEl: event.currentTarget,
@@ -1772,7 +1896,7 @@ export const InteractiveSentence = memo(function InteractiveSentence({
                     }}
                     className={cn(
                       "inline cursor-pointer select-none [-webkit-touch-callout:none] rounded-[4px] bg-transparent align-baseline text-inherit [font:inherit] no-underline focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
-                      isRangeLocked ? "touch-none" : "touch-manipulation"
+                      isRangeLocked ? "touch-none" : "touch-pan-y"
                     )}
                   >
                     {token.text}
@@ -1902,6 +2026,7 @@ export const InteractiveSentence = memo(function InteractiveSentence({
                         selectionTone: chunkSelectionTone,
                         chunk,
                         sentence,
+                        turkishSentence,
                         isHighlighted: isTargetChunk,
                         contextItem,
                         anchorEl:
@@ -1913,7 +2038,7 @@ export const InteractiveSentence = memo(function InteractiveSentence({
                     }}
                     className={cn(
                       "inline cursor-pointer select-none [-webkit-touch-callout:none] rounded-[5px] bg-transparent px-[1.5px] -mx-[1.5px] align-baseline text-inherit [font:inherit] [text-decoration:inherit] transition-[background-color,color,opacity,box-shadow] duration-150 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
-                      isRangeLocked ? "touch-none" : "touch-manipulation",
+                      isRangeLocked ? "touch-none" : "touch-pan-y",
                       !isSelected &&
                         !isWordInRange &&
                         readingState === "active" &&
@@ -2060,6 +2185,7 @@ export const InteractiveSentence = memo(function InteractiveSentence({
                   selectionTone,
                   chunk,
                   sentence,
+                  turkishSentence,
                   isHighlighted: token.isHighlighted,
                   contextItem,
                   anchorEl: event.currentTarget,
@@ -2073,6 +2199,7 @@ export const InteractiveSentence = memo(function InteractiveSentence({
                   selectionTone,
                   word: token.text,
                   sentence,
+                  turkishSentence,
                   wordIndex: token.wordIndex,
                   isHighlighted: token.isHighlighted,
                   anchorEl: event.currentTarget,
@@ -2084,7 +2211,7 @@ export const InteractiveSentence = memo(function InteractiveSentence({
             }}
             className={cn(
               "inline cursor-pointer select-none [-webkit-touch-callout:none] rounded-[6px] px-[2px] -mx-[2px] align-baseline transition-[background-color,color,opacity,box-shadow] duration-150",
-              isRangeLocked ? "touch-none" : "touch-manipulation",
+              isRangeLocked ? "touch-none" : "touch-pan-y",
               "focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
               !isWordInRange && toneClass,
               !isWordInRange &&
@@ -2315,6 +2442,7 @@ export const AlignedTurkishSentence = memo(function AlignedTurkishSentence({
           scopeKey,
           readingMode,
           sentence: englishSentence,
+          turkishSentence: text,
           contextItem,
           anchorEl,
           accent,
@@ -2453,7 +2581,7 @@ export const AlignedTurkishSentence = memo(function AlignedTurkishSentence({
         }}
         className={cn(
           "inline cursor-pointer select-none [-webkit-touch-callout:none] align-baseline transition-[background-color,color,box-shadow] duration-150 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
-          isRangeLocked ? "touch-none" : "touch-manipulation",
+          isRangeLocked ? "touch-none" : "touch-pan-y",
           inHighlightedGroup
             ? "rounded-[4px] bg-transparent text-inherit [font:inherit]"
             : cn(

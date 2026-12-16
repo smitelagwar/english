@@ -4,6 +4,225 @@
 
 ---
 
+## 2026-12-16 · `T-12` — Dürüst Çapraz Denetim, A1–C2 Seviye Doğrulaması, 120 Temel US Eklemesi ve 3 Bağımsız Kör Yeniden Denetim Turu
+
+- **Ne istendi?**
+  - `T-11` dâhil hem son yapılan işlerin hem de önceki tüm modüllerin dürüstçe yeniden denetlenmesi; Amerika'da günlük hayat için eksik kelimelerin eklenmesi, gereksiz/mükerrer kayıtların silinmesi, A1'den C2'ye tüm kelimelerin doğru seviyede olup olmadığının kontrol edilmesi ve tüm düzeltmelerin ardından 3 bağımsız denetim turuyla kaçırılan her ayrıntının sıfırlanması.
+- **Neden istendi?**
+  - Büyük korpus dönüşümlerinde gizli totolojiler, eski modüllerde unutulan BK ifadeleri, yeniden adlandırılmış başlıklarda kalan eski A–Z bölüm harfleri, Türkçe notlardaki İngiliz RP fonetiği, belirgin CEFR seviye kaymaları ve Amerika'da her gün kullanılan eksik kelimeler kalabiliyordu.
+- **Ne yapıldı?**
+  - **Sözlük Derin Kusur Temizliği (`public/data/ingilizce-lexicon.v1.json`):**
+    - `B2-2245 (underground)` (var olmayan `Chicago Underground` → Manhattan metro tünelleri), `B2-2375 (whiskey)` (totoloji temizliği), `C1-0881 (verandah → veranda)`, `C1-0673 (repellant → repellent)`, `B1-1097 (leapt → leaped)`, `B2-0205 (bloody)` (BK argo → US gerçek anlam), `A2-0390 (return → round-trip)`, `B1-1260`/`C1-0126` (`gearbox/handbrake → transmission/parking brake`), `B1-0720`/`B1-1456`/`B1-1513` (`optician → optometrist`), `B2-0992 (four-nil → four-nothing)`, `B2-2203 (trolley)`, 13 fiziksel `queue → line/lined up` cümlesi, 3 apartman `caretaker → building manager` cümlesi, `A1-0214 (coach)`, `A2-0272 (cricket)`, `A2-0587 (jelly)`, `A2-1126 (timetable)`, `B2-1567 (pint)`, `B2-1570 (pitch)`, `B2-2177 (tramp)`, `C1-0466 (lavatory)`, `C2-0317 (fete)`, `A2-0743 (orphan)`, 4 para birimi EN/TR uyumsuzluğu (`B2-1529`, `PV-069`, `B2-0189`, `B2-0743`) ve 3 `şehirler arası otobüs → uzun yol otobüsü` düzeltildi; `B2-0318 (chip)` ve `C2-0668 (redundancy)` 6'şar özgün US çok-anlamlı cümleye çıkarıldı.
+  - **7 Çöp / Mükerrer Kart Temizliği:** `B1-1258 (ness)`, `B2-1216 (ling)`, `C1-0844 (turn to)`, `ED-054 (take place)`, `ED-154 (miss the point)`, `ED-299 (deal with)`, `ED-325 (can't help + -ing)` çıkarıldı.
+  - **165 Belirgin CEFR A1–C2 Seviye Düzeltmesi (Kullanıcı İlerlemesi Korunarak):** `item.id` değerlerine dokunulmadan yalnızca `item.t` güncellendi (ör. `B2-0854 friendly` → A1, `B1-0754 finger` / `B1-0777 foot` / `B1-0160 backpack` / `B1-1307 ocean` → A1; `B2-1174 laptop` / `B2-0149 backyard` / `B2-1482 pajamas` / `B2-1705 rainbow` / `B2-1290 microwave` / `C1-0051 aquarium` → A2; `B2-1579 plumber` / `C1-0093 carpenter` / `C1-0910 wrench` → B1; `A1-0907 smith` / `A2-0201 chirp` / `A2-0441 flea` / `A2-1206 weep` → B2; `A2-0786 pilgrim` / `B1-0818 gall` → C1).
+  - **120 Temel Günlük Amerikan İngilizcesi Kelimesi Eklendi (`9.415 → 9.528` kart, `32.959` cümle):**
+    - `A1` (+15: `fall` [isim], `restroom`, `sneakers`, `closet`, `faucet`, `eraser`, `french fries`, `potato chips`, `ketchup`, `donut`, `hoodie`, `charger`, `cashier`, `groceries`, `shopping cart`), `A2` (+45: `crosswalk`, `freeway`, `flashlight`, `zip code`, `middle school`, `janitor`, `appetizer`, `leftovers`, `refill`, `oatmeal`, `peanut butter`, `bagel`, `muffin`, `waffle`, `smoothie`, `flip-flops`, `sweatpants`, `sunscreen`, `lotion`, `deodorant`, `mattress`, `broom`, `mop`, `dryer`, `toaster`, `blender`, `vacuum cleaner`, `detergent`, `hanger`, `patio`, `stoplight`, `road trip`, `motel`, `campfire`, `brunch`, `podcast`, `barista`, `coupon`, `squirrel`, `gasoline`, `air conditioner`, `earbuds`, `boarding pass`, `green onion`, `carry-on`), `B1` (+48: `interstate`, `overpass`, `curb`, `alley`, `turn signal`, `license plate`, `pickup truck`, `sedan`, `round-trip`, `one-way`, `attorney`, `realtor`, `checking account`, `savings account`, `emergency room`, `paycheck`, `intern`, `freelancer`, `layoff`, `thermostat`, `laundromat`, `dumpster`, `stroller`, `crib`, `pacifier`, `bathrobe`, `tuxedo`, `bangs`, `cilantro`, `beet`, `pretzel`, `hurricane`, `blizzard`, `wildfire`, `heat wave`, `sunburn`, `national park`, `campground`, `kayak`, `raccoon`, `nickel`, `buck`, `gratuity`, `bleach`, `comforter`, `nightstand`, `layover`, `jet lag`), `B2` (+12: `copay`, `deductible`, `severance`, `arugula`, `fahrenheit`, `quart`, `playoffs`, `touchdown`, `home run`, `tailgate`, `potluck`, `credit score`).
+    - Güncel dağılım: `A1: 1.177, A2: 1.352, B1: 2.158, B2: 2.362, C1: 903, C2: 871, PV: 240, GK: 115, ED: 350` (`toplam 9.528`).
+  - **`T-11` Dışı Eski Modüllerde Bulunan Kusurlar:** `grammar-data-b2.ts` (`at the optician's → at the optical shop`), `grammar-lab-data-active.ts` (`avoid queues → avoid long lines`), `grammar-tense-timeline.ts` (`Dublin → Seattle`), `supplemental-glossary.ts` (`pickup` bileşen kaydı eklendi).
+  - **3 Bağımsız Kör Yeniden Denetim Turunda Yakalanıp Sıfırlanan Ek Kusurlar:**
+    - **Kör Tur 1 (Yapısal & A–Z Dizini):** `T-11`'de yeniden adlandırılan 15 US kartının A–Z bölüm harfinin (`item.s`) hâlâ eski BK baş harfinde kaldığı yakalandı (`A1-0195 movie theater: C→M`, `A1-0636 cell phone: M→C`, `A2-0168 parking lot: C→P`, `A2-0450 soccer player: F→S`, `A2-0522 principal: H→P`, `A2-0779 gas station: P→G`, `B1-0292 ATM: C→A`, `B1-0318 talk show: C→T`, `B1-0325 dresser: C→D`, `B1-0435 zucchini: C→Z`, `B1-0603 trash can: D→T`, `B1-1437 mail carrier: P→M`, `B1-1466 elementary school: P→E`, `B2-0137 eggplant: A→E`, `B2-2349 vest: W→V`) ve tamamı düzeltildi; `A2-1143` tekrar eden kelime (`right right → right just`) temizlendi.
+    - **Kör Tur 2 (Derin US Kalıpları & Fonetik IPA):** `B2-0495 (wing mirror → side mirror)`, `B1-1118`/`C1-0356`/`C2-0654` (`off/onto the pitch → off/onto the field`), `ED-330` (`small secondhand caravan → small used camper`), `C2-0673` (`BBC/Guardian` notu) ve 47 karttaki **51 İngiliz RP IPA transkripsiyonu** (`/əʊ/`, `/ɒ/`, `/ɪə/`, `/ʊə/` → Genel Amerikan `/oʊ/`, `/ɑː/`, `/ɪr/`, `/ʊr/`) düzeltildi; tüm `src/` dosyaları tarandı (`0` kullanıcıya dönük BK içeriği).
+    - **Kör Tur 3 (Çapraz Referans, Mimari & Konfigürasyon):** Tüm `src/` ve `tests/` genelinde `0` kırık kart ID referansı, `0` bayat `9.452`/`9.415` sayısı, `0` mobil `backdrop-blur`, `0` `<select>`, `0` `type="search"`, `LEXICON_DATA_REV = "2026-12-16-us-english-v2"`, `metadata.json` (`requestFramePermissions: []`) ve `server.ts`/`vite.config.ts` kilitleri doğrulandı; yeni A–Z harf + ince BK + Genel Amerikan IPA koruma kuralları `tests/ingilizce/us-english-corpus.test.ts` içine kalıcı olarak eklendi.
+- **Nasıl doğrulandı?**
+  - `npx --yes tsx --test tests/ingilizce/*.test.ts`: **123/123 test geçti (14 suite · 12 dosya · 0 hata)** — Stage 4 Global QA (`32.959` cümle), `speech-pronunciation` (`9.528` kart) ve güçlendirilmiş `us-english-corpus.test.ts` dâhil.
+  - Canlı headless Chromium doğrulaması (`1440×900` masaüstü + `390×844` mobil): Karşılama ekranında `"9.528 kelime · A1–C2 · Çevrimdışı"`, `Anasayfa`'da birebir güncel seviye sayıları (`A1 1.177`, `A2 1.352`, `B1 2.158`, `B2 2.362`, `C1 903`, `C2 871`, `PV 240`, `GK 115`, `ED 350`), `Sözlük`'te `movie theater`, `cell phone`, `restroom`, `copay`, `friendly (A1)` doğrulandı; mobilde `overflow: false` (`390/390`), `blurCount: 0`, `ZERO_FAILED_REQUESTS`, `0` konsol hatası ve `0` uyarı.
+  - Final `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-16 · `T-11` — Tam Amerikan İngilizcesi (US English) Sözlük, Cümle ve İçerik Standardizasyonu (7 Turlu Derin Denetim)
+
+- **Ne istendi?**
+  - Uygulamadaki tüm kelimelerin, örnek cümlelerin, gramer/dinleme/kalıp içeriklerinin eksiksiz biçimde **Amerika'da kullanılan Amerikan İngilizcesine (US English)** göre düzenlenmesi, yalnızca İngiltere'de kullanılan gereksiz kelime ve cümlelerin ayıklanması, bundan sonra eklenecek tüm kelime ve cümlelerin bu standarda göre hazırlanması ve en az 5 kapsamlı denetim turuyla tüm hataların ve gözden kaçan ayrıntıların sıfırlanması.
+- **Neden istendi?**
+  - Sözlükte (`9.452` kayıt) ve `32.600+` örnek cümlede BK'ye özgü başlıklar (`lorry`, `petrol`, `flat`, `bookshop`, `motorway`, `fortnight`, `rubbish`, `trousers`, `cinema`, `mobile phone`, `dustbin`, `courgette`, `aubergine`, `whilst`, `amongst` vb.), `UK/US` eğik çizgili çift başlıklar, İngiliz yazımları (`colour`, `centre`, `realise`, `travelled`, `theatre`, `programme`, `grey`, `cheque`, `tyre`, `towards`, `learnt`), BK kalıpları (`at the weekend`, `in hospital`, `at university`, `have a shower`, `have got`, `on holiday`), Londra/£/€ bağlamları ve Türkçe notlarda BK–ABD kıyaslama kalabalığı bulunuyordu. Kullanıcının hedefi tutarlı, sade ve gerçek Amerikan İngilizcesiyle çalışmak.
+- **Ne yapıldı?**
+  - **Sözlük (`public/data/ingilizce-lexicon.v1.json`) — 7 Bağımsız Denetim & İyileştirme Turu:**
+    - **Tur 1–2 (Ana Dönüşüm & Temizlik):** 37 saf BK/mükerrer BK kartı çıkarıldı (`9.452 → 9.415`; `A1: 1.162, A2: 1.229, B1: 2.121, B2: 2.411, C1: 912, C2: 871, PV: 240, GK: 115, ED: 354`), karşılığı olmayan BK kartları kullanıcı ilerlemesini korumak için **mevcut `id`'leri sabit tutularak** günlük US karşılıklarına dönüştürüldü (`A1-0195 movie theater`, `A1-0224 color`, `A1-0636 cell phone`, `A2-0168 parking lot`, `A2-0450 soccer player`, `A2-0779 gas station`, `B1-0292 ATM`, `B1-0603 trash can`, `B1-1437 mail carrier`, `B1-1466 elementary school`, `B1-1506 public transportation`, `B2-0137 eggplant`, `B2-0742 exclamation point`, `B2-0809 fire department`, `ED-043 take a course`, `ED-076 get some rest` vb.); `GK`/`ED` dışındaki tüm `UK/US` eğik çizgili başlıklar sade US başlığa indirildi (`0` slash başlık); `bundle.counts` ve `bundle.total` (`9415`) senkronize edildi.
+    - **Tur 3 (Derin Anlam & Kalıp Denetimi):** Kalan `channelled → channeled`, `maths → math`, `to hospital → to the hospital`, `to university → to college`, `haven't got → haven't gotten`, `ring road → beltway`, `estate car → station wagon`, `trainers → running shoes`, `queue → line`, 34 futbol-anlamlı `football → soccer`, 18 tatil-anlamlı `holiday → vacation`, `purse` (US el çantası), `lift`, `revise/revision`, `accommodation`, `pound` (`sterlin` temizliği), `PV-041` (`dollars`) ve 75 BK karşılaştırma notu düzeltildi.
+    - **Tur 4–5 (Kör Kalite Denetimi & Aşırı Değişim Geri Alma):** `B1-0444 crossing`, `B2-1549` (`an historian's → a historian's`) düzeltildi; resmî/millî bayram anlamındaki 10 `holiday` kaydında (`A1-0488`, `A1-1063`, `A2-0678`, `B1-0741`, `B1-1582`, `B1-1668`, `B2-0466`, `GK-009`, `GK-061`, `ED-185`) aşırı `vacation` dönüşümü geri alınarak EN/TR anlam uyumu %100 sağlandı.
+    - **Tur 6 (Etiket `e.l`, Not `e.n` ve Kısaltma Cilası):** `A1-0002 (A.M.)`, `A1-0725 (P.M.)`, `B1-1097 (leaped)`, eksik 27 `sense` etiketi, 80 `e.l` BK rozeti ve 39 Türkçe not içi İngiliz yazımı temizlendi.
+    - **Tur 7 (Tam Vurgu, Soru, Zengin Kart & Son `BK` Not Temizliği):** 35 vurgusuz cümle (`A1-0280`, `A1-0438`, `A1-0462`, `A1-0701`, `A2-0122`, `A2-0170`, `A2-0347`, `A2-0535`, `B1-0319`, `B1-0561`, `B1-0614`, `B1-1205`, `B1-1314`, `B1-1399`, `B1-1886`, `B1-1966`, `B2-0047`, `B2-0099`, `B2-0490`, `B2-0716`, `B2-0955`, `B2-0964`, `B2-1242`, `B2-1373`, `B2-1711`, `B2-1856`, `B2-1876`, `PV-015`), 7 `k:"q"` soru cümlesi, `C2-0620` non-`q` soru işareti, son 17 `BK` Türkçe notu düzeltildi; `B2-0318 (chip)` ve `C2-0668 (redundancy)` 3'er zengin Amerikan İngilizcesi anlam cümlesiyle 6'şar cümleye çıkarıldı (`32.634` toplam cümle).
+  - **Sözlük Dışı Tüm İçerik Modülleri & Üstveri:**
+    - `grammar-data-a2..c2.ts`, `grammar-lab-data-active.ts` (`pr-c2-04` US `to prison`), `grammar-lab-data-core.ts`, `grammar-lab-examples-*.ts`, `grammar-lab-topics-1..2.ts`, `grammar-tense-timeline.ts`, `grammar-corpus.ts`, `listening-comprehension-data.ts` (`lc-11`, `breathGroups` korunarak), `welcome-stack.ts` (`Fall light`), `phrase-expressions-stage2..3.ts` ve `supplemental-glossary.ts` (`cilantro`, `beet`, `disc`, `modal` eklendi) %100 Amerikan İngilizcesine uyarlandı.
+    - `LEXICON_DATA_REV = "2026-12-16-us-english-v1"` artırıldı; UI/meta/manifest sayıları (`welcome-stack-reveal.tsx`, `settings-sheet.tsx`, `index.html`, `metadata.json` açıklaması, `vite.config.ts`) `9.415` olarak güncellendi.
+  - **Kalıcı Korpus Koruma Testi & İkinci Beyin Kilidi:**
+    - `tests/ingilizce/us-english-corpus.test.ts` (5 kapsamlı test) eklendi; `ISTEMEDIKLERIM.md`, `USER_PREFERENCES_AND_MINDSET.md`, `MISTAKES_AND_GUARDRAILS.md` (`H-16`), `DECISIONS.md` (`ADR-16`) ve `SITE_AKTARIM_REHBERI.md` kalıcı US standardıyla güncellendi.
+- **Nasıl doğrulandı?**
+  - `npx --yes tsx --test tests/ingilizce/*.test.ts`: **123/123 test geçti (14 suite · 12 dosya · 0 hata)** — yeni `us-english-corpus.test.ts` (5/5) ve `engine.test.ts` tüm A1–C2/PV/GK/ED vurgu, soru, Piper nokta ve Stage 4 Global QA (32.634 cümle) testleri dâhil.
+  - Canlı headless Chromium doğrulaması (`1440×900` masaüstü + `390×844` mobil): Karşılama ekranında `"Fall light feels beautifully ephemeral."` ve `"9.415 kelime"`, `Anasayfa`'da `9.415` toplam ve birebir tüm güncel seviye sayıları (`A1 1.162`, `A2 1.229`, `B1 2.121`, `B2 2.411`, `C1 912`, `C2 871`, `PV 240`, `GK 115`, `ED 354`), `Sözlük`'te `playwright` kartında `Chicago` (`hasChicago: true, hasLondon: false`), `0` yatay taşma, `0` konsol hatası ve `0` uyarı.
+  - Final `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-16 · `T-10` — `smitelagwar/muhendislik-site` Doğrudan Repo Analizi, React Compiler Uyumluluğu, Mobil Anlık Dokunma & Portal Hazırlığı
+
+- **Ne istendi?**
+  - Kullanıcının paylaştığı gerçek mühendislik sitesi reposunun (`https://github.com/smitelagwar/muhendislik-site`) incelenmesi, aktarımda gereken işin çoğunun doğrudan bu kaynak repoda halledilmesi ve `SITE_AKTARIM_REHBERI.md` dosyasının gerçek portal yapısına birebir uyarlanması.
+- **Neden istendi?**
+  - `smitelagwar/muhendislik-site` deposunun 15 Aralık `ADR-061` tabanında kaldığı, strict React Compiler ESLint kuralları (`react-hooks/refs`, `react-hooks/set-state-in-effect`), `initialSearch` SSR prop'u, özel Piper Worker hattı (`piper-worker-client.ts` / `piper.worker.ts`) ve `.ingilizce-scope` izolasyonu kullandığı tespit edildi. Bunları doğrudan kaynak kodda uyumlu hâle getirmek hem aktarım maliyetini ve hata riskini sıfıra indirir hem de gerçek telefonlarda hızı daha da artırır.
+- **Ne yapıldı?**
+  - **Doğrudan Portal Uyumluluğu & React Compiler ESLint Temizliği:**
+    - `navigation-stage.tsx`, `english-app.tsx` ve `settings-sheet.tsx` içindeki tüm render-phase `ref.current = ...` yazımları `useLayoutEffect` içine taşındı (`react-hooks/refs` 0 ihlal).
+    - `english-app.tsx` (`welcomeSettled`), `settings-sheet.tsx` (`open`, `resetNonce`, `activatedNonce`, `confirmResetTarget`) ve `grammar-roadmap-screen.tsx` (`prevWorkspaceSync`) içindeki tüm `useEffect` senkron `setState` çağrıları temizlendi (`react-hooks/set-state-in-effect` 0 ihlal + sıfır flash).
+    - `english-app.tsx` doğrudan opsiyonel `initialSearch?: string` (`EnglishAppProps`) prop'u kabul eder hâle getirildi (`src/app/ingilizce/page.tsx` ile birebir uyumlu); `welcome-stack-reveal.tsx` hem Vite `string` hem Next.js `StaticImageData` destekleyen `resolveStaticAssetSrc` yardımcısı aldı.
+  - **Ek Mobil Hız & Görsel Cila:**
+    - `english-app.tsx` içindeki kademeli idle chunk ön ısıtması `welcomeSettled && bundle` anında (980 ms karşılama yelpazesi biter bitmez) başlayacak şekilde öne çekildi → mobil 4G'de ilk sekme tıklamasında JS chunk'ları zaten bellekte hazır.
+    - `src/index.css`: tüm etkileşimli düğme/sekmelere `touch-action: manipulation` eklendi (mobilde 0 ms dokunma yanıtı); canlı ekran görüntüsü öz-eleştirisinde `Ayarlar` alt çekmecesinin arkasından %4 metin sızdığı görülünce mobil `@media` bloğunda `--glass-bg` ve `--glass-bg-strong` %100 opak (`#ffffff` / `#131317`) yapıldı (sıfır metin sızıntısı + sıfır GPU alpha-blend maliyeti).
+  - **Gerçek `muhendislik-site` Reposuna Özel Handoff Rehberi (`/docs/SITE_AKTARIM_REHBERI.md`):**
+    - Eksik 10 yeni dosyanın tam listesi, **`piper-worker-client.ts` + `piper.worker.ts` içine `delivery` ve `breathGroups` ekleme uyarısı** (yapılmazsa portalda `Tane tane` Thought Groups sessizce çalışmaz!), `.ingilizce-scope` CSS deltası, `public/ingilizce-sw.js` varlık önbelleği ve portalın 6 gerçek doğrulama komutu (`tsc -p tsconfig.next.json`, `eslint`, `check-ingilizce-parite.mjs`, `next build`, Playwright) eksiksiz işlendi.
+- **Nasıl doğrulandı?**
+  - `npx --yes tsx --test tests/ingilizce/*.test.ts`: **118/118 test geçti (14 suite · 11 dosya · 0 hata)**.
+  - Canlı Chromium `390×844` mobil doğrulaması: karşılama ekranı görselleri sağlam, `Anasayfa → Ustalık Atölyesi` doğrudan geçiş sıfır flash, `Ayarlar` aç-kapa temiz, 45 ms hızlı 4 sekme stres testinde `activeCount: 1, visibleCount: 1, op: 1`, `blurredVisible: 0`, `overflowX: false`, `0` hata; ekran görüntüsü öz-eleştirisiyle yakalanan mobil çekmece şeffaflığı %100 opak olarak giderildi.
+  - Final `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-16 · `T-09` — Mühendislik Sitesi (`muhendislik-site.vercel.app/ingilizce`) Aktarım ve Hız Rehberi
+
+- **Ne istendi?**
+  - Bu GitHub reposundaki `İngilizce` değişikliklerini mühendislik sitesine (`muhendislik-site.vercel.app/ingilizce`) aktaracak yapay zekâ ajanının nelere dikkat etmesi gerektiğini, canlı sitede tespit edilen hataları, hız/performans kurallarını ve Next.js/Vercel entegrasyon tuzaklarını anlatan kalıcı bir rehber hazırlanması ve `MASTER.md`'yi okuyan ajanın bunu doğrudan görmesi.
+- **Neden istendi?**
+  - Vite tabanlı bu çalışma reposundaki kodlar Next.js/Vercel tabanlı çok sayfalı mühendislik sitesine aktarılırken Vite→Next.js farkları (statik `.jpg` import'u, global `overflow: hidden` sızıntısı, Web Worker derlemesi, `/piper-wasm/*` MIME başlıkları, ana site layout'undan gelen `backdrop-blur` veya SSR çakışmaları) hızı ve stabiliteyi bozabiliyordu.
+- **Ne yapıldı?**
+  - `/docs/SITE_AKTARIM_REHBERI.md` oluşturuldu: birebir aktarılacak/aktarılmayacak dosya haritası, gerekli NPM paketleri, canlı sitede profilleyerek bulduğumuz tüm kök hatalar (`T-08` Keep-Alive, `pop-exit` remount, `H-15` WAAPI `anim.cancel()`, `H-01` Worker, `H-02` 0 `backdrop-blur`), Next.js/Vercel entegrasyon tuzakları (`welcome-stack-reveal.tsx` `StaticImageData`, izole tam ekran kabuk, `ssr: false`, MIME/cache başlıkları, middleware dışlamaları, `localStorage`/IndexedDB koruması) ve aktarım sonrası zorunlu doğrulama listesi tek yerde toplandı.
+  - `/MASTER.md` Bölüm 1 (Dosya Haritası) ve Bölüm 2 (`READ BEFORE ACTING`) güncellenerek `MASTER.md`'yi okuyan her ajanın aktarım sırasında `/docs/SITE_AKTARIM_REHBERI.md` dosyasına yönlendirilmesi bağlayıcı hâle getirildi.
+  - `docs/STATUS.md` ve `DEGISIKLIK_KAYDI.md` tutarlı biçimde güncellendi.
+- **Nasıl doğrulandı?**
+  - Rehberdeki tüm dosya sayıları (`src/components/ingilizce/` 47, `src/lib/ingilizce/` 77, `public/piper-wasm/` 5, `public/voice-samples/` 9, `tests/ingilizce/` 11 · 118 test), `"use client"` kapsamı, Worker yolları, statik görsel import'ları ve CSS sınıfları kaynak koddan birebir doğrulanarak yazıldı; `compile_applet` + `lint_applet` ile sıfır regresyon doğrulandı.
+
+---
+
+## 2026-12-16 · `T-08` — Canlı Site Profili, Yön-Duyarlı Keep-Alive GPU Geçiş Mimarisi ve Mobil Geçiş Hızlandırma
+
+- **Ne istendi?**
+  - Canlı üretim sitesinin (`https://muhendislik-site.vercel.app/ingilizce`) gerçek tarayıcıda incelenerek mobil sekme/ekran geçişlerindeki yavaşlığın kök nedenlerinin bulunması.
+  - `Anasayfa ↔ Gramer ↔ Duy ve Seç ↔ Sözlük`, kart/ders alt ekranlarına giriş-çıkış ve `Ayarlar` dahil tüm geçişlerin animasyonları silmeden basılan sekmenin yönüne sadık, birbiriyle tutarlı, anlık ve pürüzsüz hâle getirilmesi.
+- **Neden istendi?**
+  - Canlı site profilinde (`390×844`, 6× mobil CPU) her sekme değişiminde tüm ekranların baştan unmount/remount edilmesi, Framer Motion `layoutId` FLIP ölçümleri, kararsız callback referansları ve `isActive`/`settingsOpen` prop değişimlerinin tüm sekmeleri + `Ayarlar` içeriğini yeniden çizmesi yüzünden sekme geçişleri 150–335 ms uzun görevlere, alt ekrandan geri dönüş ise 755 ms takılmaya yol açıyordu.
+- **Ne yapıldı?**
+  - **Saf Gezinme Hareket Motoru (`src/lib/ingilizce/navigation-motion.ts` + `tests/ingilizce/navigation-motion.test.ts`):** Kanonik 4 sekme sırası (`["home", "grammar", "audio", "list"]`), yön-duyarlı geçiş yönü (`resolveTabTransitionDirection`), katman modu (`resolveTabLayerMode`), saf GPU WAAPI `translate3d + opacity` eğrileri (`computeTabGlideSpec`, `computeOverlayGlideSpec`) ve `markTabMounted` / `getMobileBottomTabIndex` saf işlevleri yazıldı.
+  - **4 Sekmeli Keep-Alive Sahne + Tek Örnekli Push/Pop Alt Ekranlar (`src/components/ingilizce/navigation-stage.tsx`, `src/components/ingilizce/english-app.tsx`):**
+    - `KeepAliveTabLayer` ve `DrilldownOverlayLayer`, Web Animations API (`el.animate`) ile yalnızca `transform: translate3d` + `opacity` animasyonu, sabit `contain: "strict"`, pasif katmanlarda `visibility: hidden` + `inert` ve biten `fill: "forwards"` çıkış animasyonlarının dönen sekmeyi `opacity: 0`'da kilitlememesi için koşulsuz `anim.cancel()` + `el.getAnimations()` temizliğiyle kuruldu.
+    - `EnglishApp` içinde `navStateRef` ile tüm gezinme/ayar callback'leri %100 sabit kimliğe alındı; 4 sekmenin JSX elementleri ayrı `useMemo` ile sabitlendi; yalnızca aktif/çıkan katmana `direction`/`transitionId` iletildi; alt ekranlar (`StudyScreen`, `AudioQuizScreen`, `GrammarLessonScreen`) tek canlı `ActiveOverlayState` (`key=overlay-${instanceId}`) ve `phase`/`transitionId`'den bağımsız `useMemo` ile `pop-exit` sırasında sıfır remount ve sıfır re-render ile geri alınır hâle getirildi; açılış sonrası kademeli idle chunk ön-ısıtma ve paylaşımlı `sharedDeckData`/`sharedResumeSuggestion` eklendi.
+  - **Hafif GPU `SettingsSheet` & Sıfır `layoutId` FLIP (`settings-sheet.tsx`, `mobile-bottom-nav.tsx`, `home-hub-view.tsx`, `deck-list.tsx`, `grammar-roadmap-screen.tsx`, `word-list.tsx`, `lexicon-loader.ts`, `resume-deck.ts`):**
+    - `SettingsSheet` `memo` ile sarmalandı; dış saf CSS GPU kabuğu (`renderedOpen`, rAF girişi, `inert`, sıfır `setState` sürükle-kapat) iç `memo` `SettingsSheetContent`'ten ayrıldı; depolama/OPFS/Cache istatistikleri geçiş bittikten 230 ms sonra yenilenir, `speechSynthesis.getVoices()` yalnızca `"audio"` alt sayfasında okunur, `<SectionPickerSheet>` portalları `document.body`'ye taşındı.
+    - Mobil alt çubuk ve üst sekmelerdeki Framer Motion `layoutId` FLIP ölçümleri saf GPU CSS `translate3d` göstergesine çevrildi; `HomeHubView` B1–C2 kartları kademeli hidrasyon + `cv-auto` kazandı; `filterLexicon` O(1) hızlı yolu ve `resume-deck.ts` `WeakMap` önbelleği eklendi; `WordList` masaüstü üst çubuğu 4 sekmeli tutarlı düzene alındı.
+- **Nasıl doğrulandı?**
+  - Birim testleri (`npx --yes tsx --test tests/ingilizce/*.test.ts`): **118/118 test geçti (14 suite · 11 dosya · 0 hata)** — yeni `navigation-motion.test.ts` (6 test) dâhil.
+  - Canlı tarayıcı görsel + stres + 6× mobil CPU benchmark doğrulaması (`playwright-cli`, Chromium):
+    - **Görsel Öz-Eleştiri Yakalaması & Düzeltmesi:** İlk mobil ekran görüntüsü turunda (`t08-mobile-home-2.png`) `onfinish` içinde `animRef.current = null` yapılması nedeniyle bitmiş `fill: "forwards"` çıkış animasyonunun dönen sekmeyi `opacity: 0` bıraktığı yakalandı; koşulsuz `anim.cancel()` + `el.getAnimations()` temizliği eklenip tüm 4 mobil ekran görüntüsü (`Anasayfa`, `Gramer`, `Ayarlar`, `Dinle ve Anla`) + masaüstü `WordList` yeniden doğrulandı (%100 net, `op: 1`, `blurredVisible: 0`, `overflowX: false`, `0` hata).
+    - **Hızlı 4 Sekme Kesme Stres Testi (`40 ms` aralıkla `Gram → Audio → List → Audio`):** Temiz biçimde tek aktif/görünür katmanda (`activeCount: 1, visibleCount: 1, op: 1`) oturdu, hayalet katman veya hata oluşmadı.
+    - **Ölçülen JS Tıklama → Commit Gecikmesi (`390×844` Keep-Alive 2. ziyaret):** Normal CPU'da `0.2–0.9 ms` (`raf1: 5.4–8.9 ms`); 6× mobil CPU'da `Home→Gram 3.8 ms`, `Gram→Audio 5.0 ms`, `Audio→List 4.3 ms`, `List→Home 0.6 ms`, `Home→Ayarlar 0.3 ms`.
+    - **Üretim Derlemesi (`dist/`) vs Canlı Site (`muhendislik-site.vercel.app/ingilizce`, `390×844`, 6× CPU):** `Home→Gram` `335 ms → 78 ms` (`-77%` Long Task), `Home→Ayarlar` `283 ms → 111 ms` (`-61%`), `Pop Study→Home` `755 ms → 125 ms` (`-82%`, sıfır remount; kalan ~75–125 ms headless yazılım Skia boyaması, JS maliyeti `0.3–5.0 ms`).
+  - Final `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-15 · `T-07` — `Dinle ve Anla` Sadeleştirme, Tek Tuşlu `Tane tane` Hız Döngüsü ve `⋯` Seçenekler Menüsü
+
+- **Ne istendi?**
+  - `Nefesli` tuşunun adının **`Tane tane`** yapılması ve 3 hız modunun yan yana durmak yerine tek bir tuşla döngü hâline getirilmesi (`Normal 1.0×` → `Yavaş 0.78×` → `Tane tane` → `Normal 1.0×`).
+  - Özellikle mobilde üst üste binen marka/tema başlığı, `Kelime Tanıma | Dinle ve Anla` sekmesi, `Tümü / A2 / B1 / B2 / C1` filtre çubuğu, `0/20 kavrandı` satırı ve ses açılır düğmesi yüzünden soru ve A/B/C şıklarının ekran dışına itilmesinin kökünden çözülmesi; ikincil ayrıntıların `⋯` (üç nokta) seçenekler menüsüne alınıp `←` Geri düğmesi eklenmesi.
+  - Bundan sonraki tüm ekranlarda **uygulamayı ilk kez açan sıradan kullanıcının gözüyle sade, kafa karıştırmayan ilk ekran** kuralının kalıcı hafızaya işlenmesi.
+- **Neden istendi?**
+  - Kullanıcının gönderdiği mobil ekran görüntüsünde (~390×700 px) üst üste yığılan ~620 px'lik ikincil kontroller yüzünden asıl kavrama sorusu ve 3 seçenek hiç görünmüyordu. İlk kez giren bir kullanıcı dinleme yaparken soruyu ve şıkları anında görebilmeli, kafa karıştıran ayrıntılar gerektiğinde `⋯` menüsünden açılabilmeliydi.
+- **Ne yapıldı?**
+  - **Tek Tuşlu Hız Döngüsü (`src/lib/ingilizce/listening-comprehension.ts`):** `articulated` modunun etiketi `"Tane tane"` olarak güncellendi ve `getNextListeningPlaybackSpeed` saf döngü yardımcısı (`normal → slow → articulated → normal`) eklendi.
+  - **Odaklı Üst Şerit & Dış Kalabalığın Kaldırılması (`src/components/ingilizce/deck-list.tsx`):** `Dinle ve Anla` açıkken mobilde tekrarlayan dış `İngilizce` + tema başlığı ve her ekranda tekrarlayan `Kelime Tanıma | Dinle ve Anla` üst çubuğu gizlendi; `onBackToHome`, `onSwitchToWordQuiz`, `resolvedTheme` ve `onToggleTheme` prop'ları `ListeningComprehensionView`'a iletildi.
+  - **Kompakt Oynatıcı + `⋯` Seçenekler Çekmecesi (`src/components/ingilizce/listening-comprehension-view.tsx`):**
+    - Üstte tek satırlık `←` Geri · `Dinle ve Anla` · `⋯` (`MoreHorizontal`) çubuğu; aktif CEFR filtresi varsa yalnız sade `· A2` metni ve küçük teal nokta.
+    - Kompakt yatay oynatıcı kartı: solda `58px` (masaüstü `66px`) ana hoparlör, sağda tek satır durum metni + tek satırda **`[ Normal 1.0× ••• ]`** (tek tuş döngü: `Normal 1.0×` → `Yavaş 0.78×` → `Tane tane`) ve **`[ Metni gör ]`**, altta 3'lü `1./2./3. Cümle` şeridi.
+    - `document.body` portalında **0 `backdrop-blur`** (`bg-black/55` + opak `bg-card`) kullanan `⋯` Seçenekler çekmecesi/penceresi: Seviye filtresi (`Tümü / A2 / B1 / B2 / C1`) + `X/Y kavrandı` özeti, Konuşan ses & aksan seçici (`Nöral AI` / `Cihaz Sesi`, US/UK, konuşmacılar, `Dene`, `Tüm ses paketlerini yönet`), `Kelime Tanıma moduna geç` ve `Açık / Koyu tema`.
+    - Canlı ekran görüntüsü öz-eleştirisi sonrası masaüstünde `20` düğmesinin 2. satıra tek başına düşmemesi için parça gezgini aralıkları tek satıra sığacak biçimde (`sm:gap-1 sm:min-w-[30px]`) hizalandı.
+  - **Kalıcı Tasarım Kuralı İşleme:** `ISTEMEDIKLERIM.md`, `USER_PREFERENCES_AND_MINDSET.md`, `USER_INSTRUCTIONS_ARCHIVE.md` (`T-07`), `DECISIONS.md` (`ADR-14`), `GOALS_AND_ROADMAP.md`, `VERIFICATION_AND_CHECKLIST.md`, `STATUS.md` ve `DEGISIKLIK_KAYDI.md` güncellendi.
+- **Nasıl doğrulandı?**
+  - `tests/ingilizce/listening-comprehension.test.ts` içinde `"Tane tane"` etiketi ve `getNextListeningPlaybackSpeed` tam 3 adımlı döngü testi eklendi → `npx --yes tsx --test tests/ingilizce/*.test.ts` **112/112 test geçti (14 suite · 10 dosya · 0 hata)**.
+  - Canlı Chromium doğrulaması: Kompakt mobil `390×700` (Koyu), standart mobil `390×844` (Açık, `A2` + `Tane tane`), `⋯` Seçenekler alt çekmecesi ve masaüstü `1440×900` (Koyu) üzerinde doğrulandı: en kısa mobil ekranda (`390×700`) bile ses oynatıcı, soru başlığı ve **tüm 3 şık (A, B, C)** kaydırmasız ilk ekranda tam göründü; tek hız tuşu döngüsü (`Normal 1.0× → Yavaş 0.78× → Tane tane → Normal 1.0×`), `Tane tane` Thought Groups konuşma çıktısı + `/` ayraçları, `⋯` menüsünden `A2` filtresi (`1 / 4`), tema geçişi, `Kelime Tanıma`'ya geçiş ve `←` ile `Anasayfa`'ya dönüş doğrulandı; `blurredVisibleCount: 0`, `sheetBlurred: 0`, `overflowX: false`, `desktopOverflow: false`, `0` konsol/sayfa hatası.
+  - Final `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-15 · `T-06` — `Dinle ve Anla` `Nefesli` Modu: Ana Dili İngilizce Anlam ve Nefes Öbekleri (`Thought Groups`)
+
+- **Ne istendi?**
+  - `Dinle ve Anla`'daki `Nefesli` okuma modunun kelime kelime duraksama yerine, ana dili İngilizce olan bir konuşmacının karşıdakine tane tane ve anlaşılır anlatırken kullandığı dilbilimsel yönteme (**Thought Groups / Rhythm Groups — Anlam ve Nefes Öbekleri**) yükseltilmesi; mevcut 20 parçadaki 60 cümlenin tamamının tek tek bu öbeklere ayrılıp her iki çevrimdışı TTS motoruna öğretilmesi ve ileride eklenecek tüm yeni parçalar (`lc-21+`) için bunun kalıcı standart yapılması.
+- **Neden istendi?**
+  - Ana dili İngilizce konuşmacılar tane tane konuşurken kelimeleri tek tek ayırmaz; tamlamaları, phrasal verb'leri, edat öbeklerini ve yan cümlecikleri doğal anlam öbekleri içinde akıcı tutar, yalnızca öbek sınırlarında hafif ve düşmeyen devam nefesi verir. Bu ritmi öğretmek hem kulağın gerçek İngilizce gruplamayı yakalamasını sağlar hem de okumanın çok daha doğal duyulmasını sağlar.
+- **Ne yapıldı?**
+  - **60 Cümlenin Tamamına Elle Anlam ve Nefes Öbekleri (`src/lib/ingilizce/listening-comprehension-data.ts`):** `ListeningSentence` arayüzüne zorunlu `breathGroups: readonly string[]` alanı (ve `lc-21+` kalıcı kural belgesi) eklendi; `lc-01`–`lc-20` arasındaki 20 parçanın tüm 60 cümlesi tek tek doğal **Thought Groups** (söylem belirteçleri, yan cümlecik menteşeleri, edat/zarf öbekleri, bozulmayan eşdizimler, sıfır asılı tekil parça) olarak elle yazıldı.
+  - **Çift Motorlu Tek-Geçişli Thought-Group Sentezi (`src/lib/ingilizce/speech-pronunciation.ts`, `src/lib/ingilizce/local-neural-tts.ts`, `src/lib/ingilizce/speech.ts`):**
+    - `formatThoughtGroupsForSpeech(breathGroups)` mevcut noktalama işaretlerini (`, ; : — – . ! ?`) asla çiftlemeden tüm cümleyi tek bütün hâlinde doğal devam nefes sınırlarıyla birleştirir.
+    - `applyThoughtGroupPhonemeBreaths` Piper VITS'te öbek içi kelimelerin doğal akışına dokunmaz, yalnızca öbek sınırındaki duraklara kalibre edilmiş temiz mikro-nefes ekler; `local-neural-tts.ts` cümleyi tek bütün geçişte sentezleyerek her öbek sonunda düşen yapay nokta tonlamasını engeller.
+    - `prepareBrowserSpeech` açık `breathGroups` verildiğinde doğrudan `formatThoughtGroupsForSpeech` kullanır; `buildClientCacheKey` eski `::darticulated` önbelleğini temizleyen `::darticulated-v2::tg<imza>` sürümlemesine geçirildi.
+  - **Arayüz & Görsel Öbek Ayraçları (`src/lib/ingilizce/listening-comprehension.ts`, `src/components/ingilizce/listening-comprehension-view.tsx`):** `articulated` modu `rate: 0.85`, `betweenSentencePauseMs: 460` olarak kalibre edildi; `breathGroups` hem tüm parça hem tekil cümle oynatma ve `prefetchSpeech` akışlarına iletildi; `Metni gör` çekmecesinde `Nefesli` aktifken öbek sınırları zarif teal `/` işaretleriyle gösterildi (Normal/Yavaş'ta temiz düz metne döner).
+  - **Kalıcı Kural İşleme:** İleride eklenecek her yeni `Dinle ve Anla` parçasının (`lc-21+`) `breathGroups` ile hazırlanması kuralı TypeScript tipi, birim testi ve tüm İkinci Beyin belgelerine (`USER_PREFERENCES_AND_MINDSET.md`, `USER_INSTRUCTIONS_ARCHIVE.md` `T-06`, `DECISIONS.md` `ADR-13`, `GOALS_AND_ROADMAP.md`) kalıcı olarak işlendi.
+- **Nasıl doğrulandı?**
+  - `tests/ingilizce/listening-comprehension.test.ts` genişletildi: 60/60 cümlenin `breathGroups.join(" ") === en` harfiyen örtüşmesi, 2–7 doğal öbek aralığı, asılı artikel/iyelik olmaması, `formatThoughtGroupsForSpeech`, `applyThoughtGroupPhonemeBreaths`, `prepareBrowserSpeech` ve `::darticulated-v2::tg...` önbellek anahtarı doğrulandı → `npx --yes tsx --test tests/ingilizce/*.test.ts` **112/112 test geçti (14 suite · 10 dosya · 0 hata)**.
+  - Canlı Chromium doğrulaması (Masaüstü `1440×900` koyu + Mobil `390×844` koyu & açık): `Nefesli` + `Metni gör` içinde teal `/` öbek ayraçları temiz ve taşmasız görüntülendi; `1. Cümle` ve `2. Cümle` seslendirmelerinde yakalanan gerçek utterance metinlerinin elle yazılmış Thought Groups çıktısıyla (`rate: 0.85`) birebir eşleştiği, `Normal 1.0×` geçişinde `/` ayraçlarının temizlendiği, mobilde `overflowX: false`, `blurredVisibleCount: 0` ve `0` konsol/sayfa hatası olduğu doğrulandı.
+  - Final `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-15 · `T-05` — `Dinle ve Anla` 3. Okuma Modu (`Nefesli` — Doğal Mikro-Nefesli Anlaşılır Okuma)
+
+- **Ne istendi?**
+  - `Dinle ve Anla` ekranında mevcut `Normal 1.0×` ve `Yavaş 0.78×` seçeneklerinin yanına 3. bir okuma modu eklenmesi: yavaş modda bile bitişik/hızlı duyulabilen kelimelerin (*"we were working out"* gibi) arasına hafif doğal nefesler koyarak her kelimenin seçilebilir okunması; ancak bunu yaparken robotik/kesik tane tane okumaya veya aşırı yavaş/kolaylaştırıcı tempoya düşmemesi; hem tüm parçayı dinlerken hem tek tek cümle düğmelerinde çalışması.
+- **Neden istendi?**
+  - Sürekli yavaşlatma (`0.78×`) ses süresini eşit uzatsa da bağlı konuşma geçişlerinde zayıf işlev kelimeleri (*we, were, to, along, the*) yine birbirine yapışabiliyordu. Kullanıcının doğal cümle melodisini kaybetmeden her kelimeyi net yakalayabileceği orta-tempolu, hafif nefesli bir öğretmen okuması gerekiyordu.
+- **Ne yapıldı?**
+  - **Çift Motorlu Çevrimdışı Akustik Motor (`src/lib/ingilizce/speech-pronunciation.ts`, `src/lib/ingilizce/local-neural-tts.ts`, `src/lib/ingilizce/speech.ts`):**
+    - `SpeechDeliveryStyle = "natural" | "articulated"` türü `SpeakOptions`, `synthesizeWithLocalNeural`, `prefetchSpeech` ve ses önbellek anahtarına (`buildClientCacheKey` → `::darticulated`) eklendi; mevcut `natural` önbellek kayıtlarıyla sıfır çakışma sağlandı.
+    - **Piper VITS (`local-neural`):** Cümle tek bütün hâlinde fonemleştirilerek doğal entonasyon korundu (kelime aralarına yapay düşen nokta `.` veya liste virgülü `,` kesinlikle konulmadı). `applyArticulatedPhonemeBreaths` ile mevcut noktalama sınırlarını çiftlemeden kelime boşluklarına kalibre edilmiş mikro-nefes (`" ", " ", " "`, ~95–130 ms) ve vurgusuz kalan işlev kelimelerine hafif ikincil vurgu (`ˌ`) eklendi; `planVitsScales` ile `rate = 0.86` için `lengthScale` normal (`1.00`) ile yavaş (`1.28`) arasında doğal canlı tempoda (`~1.16`), daha kararlı süre/ünsüz netliğiyle (`noiseW × 0.82`, `noiseScale × 0.94`) ayarlandı.
+    - **Cihaz Sesi (`browser` Web Speech API):** Çoklu boşlukları yok sayan tarayıcı motorları için `formatArticulatedBrowserSentence` eklendi; sözdizimine saygılı 2–3 kelimelik doğal nefes öbekleri üretir, artikel/edat/iyelik sözcüklerini öbek sonunda asılı bırakmaz ve `of heavy wind` gibi 3 kelimelik edat öbeklerini bölmez.
+  - **`Dinle ve Anla` Arayüzü (`src/lib/ingilizce/listening-comprehension.ts`, `src/components/ingilizce/listening-comprehension-view.tsx`):**
+    - `LISTENING_PLAYBACK_MODES` (`Normal 1.0×` | `Yavaş 0.78×` | `Nefesli`) tek kaynaklı yapılandırmaya alındı; tüm parçayı sıralı okuma, 1./2./3. cümle düğmeleri, `Metni gör` çekmecesi, cevap sonrası tekrar düğmeleri, canlı hız değiştirme ve arka plan `prefetchSpeech` ön-yüklemesi aktif `rate` + `delivery` + cümle arası bekleme süresiyle (`320 / 380 / 440 ms`) eşitlendi.
+- **Nasıl doğrulandı?**
+  - `tests/ingilizce/listening-comprehension.test.ts` içine 5 yeni kapsamlı birim testi eklendi (20 parçadaki tüm 60 cümlenin kelime bütünlüğü ve sözdizimsel öbek doğrulaması, Piper fonem nefes/ikincil vurgu, VITS ölçek aralığı ve önbellek anahtarı ayrımı): `npx --yes tsx --test tests/ingilizce/*.test.ts` → **109/109 test geçti (14 suite · 10 dosya · 0 hata)**.
+  - Canlı Chromium doğrulaması (Masaüstü `1440×900` koyu + Mobil `390×844` koyu & açık): `[ Normal 1.0× | Yavaş 0.78× | Nefesli ]` her iki ekranda tek satırda taşmasız ve hizalı (`allSameRow: true`, `overflowX: false`, mobilde `blurredVisibleCount: 0`, `0` konsol/uyarı hatası); öz-eleştiri turunda canlı çıktıda yakalanan `"of heavy, wind"` edat öbeği bölünmesi `ARTICULATED_PREP_STARTERS` ile kökünden düzeltilip birim testine bağlandı.
+  - Final `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-15 · `T-04` — Cümle Aralık Sürükleme Hakemliği, `Bilmediklerime ekle` + Sözlük Dışı Akıllı Özel Kartlar ve Sıfır Kısayol Kuralı
+
+- **Ne istendi?**
+  - (1) Örnek cümlede bir kelimeye (ör. `"Turkish"`) basılı tutup sola/sağa sürükleyerek aralık seçerken üstteki slaytın kaymasının kökünden çözülmesi;
+  - (2) Kelime anlam penceresine (`WordLookupPopover`) `Bilmediklerime ekle` düğmesi eklenmesi, A1–C2 sözlüğünde bulunmayan gerçek öğrenilebilir içerik kelimelerinin (`acclaim`, `tragicomedy` vb.) sadeliği bozmadan desteklenmesi, buna karşın özel isim/şehir/milliyet ve temel işlev kelimelerinin (`London`, `Turkish`, `the`, `for`, `her` vb.) dışarıda tutulması;
+  - (3) Token sınırı bahanesiyle kısayol yapılmaması ve her işin teslimden önce mutlaka tekrar kontrol edilmesi kuralının kalıcı hafızaya (`MASTER.md` + İkinci Beyin) işlenmesi.
+- **Neden istendi?**
+  - Cümle içi sürükle-seç yaparken slaytın yatay kayması doğrudan okuma/çeviri deneyimini bozuyordu. Örnek cümlelerde karşılaşılan bilinmeyen kelimelerin (hem 9.452 ana sözlüktekilerin hem de sözlük dışında kalan `acclaim`/`tragicomedy` gibi değerli kelimelerin) tek tıkla `Bilmediklerim` hazinesine alınabilmesi gerekiyordu; ancak `London` gibi şehir/özel isimlerin veya `the` gibi işlev kelimelerinin desteyi kirletmemesi şarttı.
+- **Ne yapıldı?**
+  - **Jest Hakemliği (`src/lib/ingilizce/sentence-drag-arbitration.ts`, `sentence-carousel.tsx`, `use-sentence-range-drag.ts`, `study-screen.tsx`, `word-lookup-popover.tsx`):** `SentenceCarousel` üzerindeki `<m.div>` yerel DOM `pointerdown` çakışmasını kökünden çözmek için `dragListener={false}` + `useDragControls()` mimarisine geçirildi; sürükleme yalnızca `shouldStartSlideDragFromTarget` boş slayt alanını onayladığında başlatılır. Dokunmatikte `classifyTouchDragIntent` yatay aralık seçimini dikey kaydırmadan ayırır; kelime tokenları `touch-pan-y` (kilitliyken `touch-none`) kullanır; `StudyScreen` kenar geri kaydırma jesti aralık seçimi sırasında devre dışı bırakılır.
+  - **Sözlük Kapsama & Akıllı `Bilmediklerime ekle` (`src/lib/ingilizce/lookup-weak-words.ts`, `supplemental-glossary.ts`, `word-network.ts`, `types.ts`, `deck.ts`, `audio-quiz.ts`, `resume-deck.ts`, `storage.ts`, `sync.ts`, `word-lookup-popover.tsx`, `english-app.tsx`, `deck-list.tsx`, `study-screen.tsx`):**
+    - 32.768 cümlelik korpus denetimiyle `SUPPLEMENTAL_GLOSSARY`'ye 141 yüksek frekanslı gerçek sözcük (`acclaim`, `tragicomedy`, `constitutional`, `infrastructure`, `relentless`, `observatory` vb.) eklendi; `resolveLexiconCardForLookup` eğik çizgili yazım varyantlarını (`neighbor/neighbour`, `color/colour`, `practice/practise` vb.) çözebilecek şekilde güçlendirildi.
+    - `evaluateLookupWeakEligibility` saf sınıflandırıcısı kuruldu: 9.452 sözlükteki kartları doğrudan `progress[id] = "bilmiyorum"` olarak işaretler; sözlük dışı gerçek içerik kelimelerini `CustomWeakWord` (`id: "custom:<lemma>"`) olarak mevcut çift dilli örnek cümlesiyle birlikte yalnızca `Bilmediklerim` (`WEAK`) destesine ve `Duy ve Seç → Bilmediklerim` kuyruğuna ekler (ana A1–C2/PV/GK/ED sayıları asla bozulmaz); özel isim/şehir/milliyet/gün/ay, temel işlev kelimeleri/kısaltmalar/sayılar, aralık seçimleri, sentetik bileşikler ve aktif kartın kendi kelimesini eler.
+  - **Kalıcı Hafıza Güncellemesi:** `MASTER.md` Kural 7, `USER_PREFERENCES_AND_MINDSET.md`, `USER_INSTRUCTIONS_ARCHIVE.md` (`T-04`), `MISTAKES_AND_GUARDRAILS.md` (`H-14`), `DECISIONS.md` (`ADR-11`), `VERIFICATION_AND_CHECKLIST.md`, `GOALS_AND_ROADMAP.md`, `STATUS.md` ve `DEGISIKLIK_KAYDI.md` eksiksiz güncellendi.
+- **Nasıl doğrulandı?**
+  - Yeni birim testleri (`tests/ingilizce/sentence-drag-arbitration.test.ts`, `tests/ingilizce/lookup-weak-words.test.ts`) dâhil tüm 10 dosya: `npx --yes tsx --test tests/ingilizce/*.test.ts` → **117/117 test geçti** (`0` hata).
+  - `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) sıfır hata.
+  - Canlı Chromium doğrulaması (Masaüstü `1440×900` koyu + Mobil `390×844` açık · `playwright` `B2-1574` kartı): `"Turkish" → "The"` sola sürükleme ve `"Turkish" → "won"` sağa sürüklemede slayt kayması **0 px**; `sharp` (lexicon) ve `tragicomedy` (custom) tek tıkla `Bilmediklerime ekle` / `Kaldır` + sayfa yenileme sonrası `WEAK` destesinde çift dilli örnek cümlesiyle kalıcı açılış doğrulandı; `London`, `Turkish`, `The`, `for`, `her`, `playwright` için ekle düğmesinin çıkmadığı doğrulandı; mobilde `blurredVisibleCount: 0`, `overflow: false`, `popFitsViewport: true` ve `0` konsol hatası doğrulandı.
+
+---
+
+## 2026-12-15 · `T-03` — Mimari `Anasayfa` Merkezi (`HomeHubView`) ve Tek Dokunuşla Doğrudan Yönlendirme
+
+- **Ne istendi?**
+  - Uygulamaya ilk girildiğinde kullanıcıyı karşılayan; tüm çalışma özelliklerine ve tüm kart destelerine tek dokunuşla hızlı erişim sağlayan, gereksiz/acemice açıklamalardan arınmış, her şeyin net seçilebildiği yüksek kaliteli bir `Anasayfa` tasarlanması ve uygulanması.
+- **Neden istendi?**
+  - Önceki ana ekranda yalnızca kart desteleri listeleniyor; Gramer'in alt çalışma alanlarına (`Ustalık Atölyesi`, `İnteraktif Lab`) ve `Dinle ve Anla` moduna ulaşmak için birden fazla sekme geçişi gerekiyordu. Uygulamanın ana giriş kapısının tüm ekosistemi sade, taranabilir ve acemilikten uzak biçimde birleştirmesi hedeflendi.
+- **Ne yapıldı?**
+  - Saf veri katmanı `src/lib/ingilizce/home-hub.ts` ve birim testleri `tests/ingilizce/home-hub.test.ts` oluşturuldu (`buildHomeFeatureSummaries`, `getCompactDeckTitle`); tüm 6 modül için gerçek canlı ilerleme ve bekleyen SRS tekrar verileri tek satırlık dürüst özete dönüştürüldü.
+  - `src/components/ingilizce/home-hub-view.tsx` 3 net bölgeyle kuruldu: (1) Hızlı devam kartı + eşit yükseklikli `MasteryDial` (masaüstünde satır içi `EN → TR / Sıralı` kontrolleri; `knownCount === 0` iken sahte ilerleme çizgisi yok), (2) 6 çalışma alanı (`Gramer Yolu`, `Ustalık Atölyesi`, `İnteraktif Lab`, `Dinle ve Anla`, `Duy ve Seç`, `Sözlük`), (3) Birleşik kart anatomili tüm 10 deste (`A1`–`C2` matrisi + `PV`, `GK`, `ED`, `Bilmediklerim`).
+  - `english-app.tsx`, `deck-list.tsx`, `grammar-roadmap-screen.tsx` (`workspaceSyncKey` ile tekrarlı alt sekme eşitleme) ve `mobile-bottom-nav.tsx` güncellenerek ilk sekme `Anasayfa` (`LayoutGrid`) yapıldı; her çalışma alanı kutusundan tek dokunuşla doğrudan ilgili alt sekmeye geçiş bağlandı.
+  - Canlı ekran görüntüsü öz-eleştirisi sonrası 2. tur cilada: `B2` kısa başlığı `Orta-İleri` ile eşitlendi, `knownCount === 0` durumundaki %2 dolgu kaldırıldı, `MasteryDial` üst başlık + çubuk eşlemesi dengelendi ve 10 deste kartının tamamı aynı üst-sağ sayaç anatomisine kavuşturuldu.
+- **Nasıl doğrulandı?**
+  - Birim testleri: `npx --yes tsx --test tests/ingilizce/*.test.ts` → **94/94 geçti** (`8` dosya, `0` hata).
+  - Derleme & tip denetimi: `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) sıfır hata.
+  - Canlı tarayıcı doğrulaması (Playwright · Masaüstü `1440×900` + Mobil `390×844` · Koyu & Açık tema): 6 modül + 10 deste doğrulandı, 5 adet tek dokunuşlu rota (`Ustalık Atölyesi`, `İnteraktif Lab`, `Dinle ve Anla`, `Sözlük`, `B2`) uçtan uca test edildi; `htmlOverflow: false`, `scrollerOverflow: false`, mobilde `blurredVisibleCount: 0`, `smallButtons: []` (tüm hedefler ≥44px), `0` `<select>`, `0` `type="search"` ve `0` konsol/sayfa hatası doğrulandı.
+
+---
+
 ## 2026-12-15 · `T-02` — Geçmiş Sohbet ve İşlem Tarihçesinden İkinci Beyin Hafıza Tamamlaması
 
 - **Ne istendi?**

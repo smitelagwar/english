@@ -61,6 +61,7 @@ import {
 } from "@/lib/ingilizce/speech";
 import type { CursorAdvanceOptions } from "@/lib/ingilizce/storage";
 import type {
+  CustomWeakWord,
   DeckId,
   EnglishSettings,
   LexiconBundle,
@@ -94,6 +95,7 @@ import {
   type UndoArrivalHint,
 } from "./swipe-card";
 import {
+  useIsRangeSelecting,
   useRegisterWordLookupCardNavigator,
   useWordLookup,
 } from "./word-lookup-popover";
@@ -116,6 +118,7 @@ export interface StudyScreenProps {
   initialCursor: number;
   shuffleSeed: number;
   progress: Record<string, ProgressRecord>;
+  customWeakWords?: Record<string, CustomWeakWord>;
   settings: EnglishSettings;
   undoStack: UndoEntry[];
   settingsOpen: boolean;
@@ -144,6 +147,7 @@ export const StudyScreen = memo(function StudyScreen({
   initialCursor,
   shuffleSeed,
   progress,
+  customWeakWords,
   settings,
   undoStack,
   settingsOpen,
@@ -159,6 +163,7 @@ export const StudyScreen = memo(function StudyScreen({
   onUndo,
 }: StudyScreenProps) {
   const wordLookup = useWordLookup();
+  const isRangeSelecting = useIsRangeSelecting();
   const closeWordLookup = wordLookup?.closeLookup;
   useEffect(() => {
     return () => {
@@ -175,7 +180,8 @@ export const StudyScreen = memo(function StudyScreen({
       initialCursor,
       settings.skipKnown,
       settings.order,
-      shuffleSeed
+      shuffleSeed,
+      customWeakWords
     )
   );
   const [queueIndex, setQueueIndex] = useState<number>(session.startIndex);
@@ -868,7 +874,7 @@ export const StudyScreen = memo(function StudyScreen({
   // Sol kenardan sağa kaydırarak geri dön (keşif modunda bir adım geri, normalde destelere)
   const edgeSwipe = useEdgeSwipeBack({
     containerRef: studyRootRef,
-    enabled: !settingsOpen,
+    enabled: !settingsOpen && !isRangeSelecting,
     onBack: () => {
       triggerHaptic("tap", settings.haptics);
       if (isExploring) {
@@ -1080,9 +1086,9 @@ export const StudyScreen = memo(function StudyScreen({
   const summaryCounts = useMemo(
     () =>
       isFinished
-        ? computeSingleDeckCounts(bundle, progress, deckId)
+        ? computeSingleDeckCounts(bundle, progress, deckId, customWeakWords)
         : null,
-    [bundle, deckId, isFinished, progress]
+    [bundle, customWeakWords, deckId, isFinished, progress]
   );
 
   const showGestureHint = shouldShowStudyGestureHint({

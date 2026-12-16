@@ -602,8 +602,8 @@ export const TENSE_SCENARIOS: TenseScenario[] = [
         timeContextTr: "Mülakat başlangıcından önce tamamlanan hazırlık.",
       },
       "past-perfect-continuous": {
-        en: "He had been practicing English for two years before he moved to London.",
-        tr: "Londra'ya taşınmadan önce iki yıldır İngilizce çalışıyordu.",
+        en: "He had been practicing English for two years before he moved to Seattle.",
+        tr: "Seattle'a taşınmadan önce iki yıldır İngilizce çalışıyordu.",
         highlight: "had been practicing",
         timeContextTr: "Taşınma anına kadar aralıksız süren 2 yıllık birikim.",
       },
@@ -796,8 +796,8 @@ export const TENSE_SCENARIOS: TenseScenario[] = [
         timeContextTr: "Geleceğe yönelik hava tahmini.",
       },
       "future-continuous": {
-        en: "It will probably be raining when we land in Dublin.",
-        tr: "Dublin'e indiğimizde muhtemelen yağmur yağıyor olacak.",
+        en: "It will probably be raining when we land in Seattle.",
+        tr: "Seattle'a indiğimizde muhtemelen yağmur yağıyor olacak.",
         highlight: "will probably be raining",
         timeContextTr: "İniş anında devam etmesi beklenen durum.",
       },

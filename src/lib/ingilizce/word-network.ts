@@ -2654,7 +2654,7 @@ export function getWordNetworkPreviewCount(
 }
 
 /**
- * Cümle içi sözlük popover'ında bulunan bir kelimenin 9.452 kartlık sözlükteki
+ * Cümle içi sözlük popover'ında bulunan bir kelimenin 9.528 kartlık sözlükteki
  * gerçek kartına eşleştiricisi (mevcut kartın kendisi hariç).
  * Yalnızca hafif çekirdek dizini kullanır (~12 ms ilk seferde, sonra < 0.1 ms).
  */
@@ -2672,12 +2672,27 @@ export function resolveLexiconCardForLookup(
     result.surface,
   ].filter((k): k is string => Boolean(k && k.trim()));
 
+  const lookupKeys: string[] = [];
+  for (const raw of rawKeys) {
+    const normalized = raw.toLowerCase().replace(/’/g, "'").trim();
+    if (normalized && !lookupKeys.includes(normalized)) {
+      lookupKeys.push(normalized);
+    }
+    if (normalized.includes("/")) {
+      for (const part of normalized.split("/")) {
+        const clean = part.trim();
+        if (clean && !lookupKeys.includes(clean)) {
+          lookupKeys.push(clean);
+        }
+      }
+    }
+  }
+
   const candidates: LexiconItem[] = [];
   const seenIds = new Set<string>();
 
-  for (const raw of rawKeys) {
-    const normalized = raw.toLowerCase().replace(/’/g, "'").trim();
-    const hits = index.byHeadword.get(normalized);
+  for (const key of lookupKeys) {
+    const hits = index.byHeadword.get(key);
     if (!hits) continue;
     for (const h of hits) {
       if (excludeItemId && h.id === excludeItemId) continue;

@@ -129,7 +129,7 @@ export function buildSearchIndex(bundle: LexiconBundle): string[] {
   return state.entries;
 }
 
-export const LEXICON_DATA_REV = "2026-12-08-phrases-v1";
+export const LEXICON_DATA_REV = "2026-12-16-us-english-v2";
 const LEXICON_BUNDLE_PATH = "/data/ingilizce-lexicon.v1.json";
 const LEXICON_BUNDLE_URL = `${LEXICON_BUNDLE_PATH}?rev=${LEXICON_DATA_REV}`;
 const LEXICON_CACHE_NAME = "ingilizce-lexicon-v1";
@@ -330,7 +330,7 @@ async function loadLexiconOnMainThread(): Promise<LexiconBundle> {
 
 /**
  * /data/ingilizce-lexicon.v1.json sözlüğünü Web Worker üzerinde ana iş parçacığını
- * hiç kilitlemeden yükler, ayrıştırır ve 9.452 kayıtlık arama dizinini arka planda hazırlar.
+ * hiç kilitlemeden yükler, ayrıştırır ve 9.528 kayıtlık arama dizinini arka planda hazırlar.
  */
 export function loadLexiconBundle(): Promise<LexiconBundle> {
   if (bundlePromise) {
@@ -367,7 +367,7 @@ export function resetLexiconBundleCache(): void {
 }
 
 /**
- * 9.452 kaydı tek geçişte deste, durum ve arama sorgusuna göre süzer.
+ * 9.528 kaydı tek geçişte deste, durum ve arama sorgusuna göre süzer.
  */
 export function filterLexicon(
   bundle: LexiconBundle,
@@ -376,6 +376,9 @@ export function filterLexicon(
 ): LexiconItem[] {
   const items = bundle.items;
   const normalizedQuery = normalizeSearchText(filter.query);
+  if (filter.deck === "ALL" && filter.status === "ALL" && !normalizedQuery) {
+    return items;
+  }
   const queryTokens = normalizedQuery ? normalizedQuery.split(" ") : [];
   const searchIndex =
     queryTokens.length > 0 ? buildSearchIndex(bundle) : undefined;

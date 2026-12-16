@@ -43,7 +43,7 @@ export const WELCOME_SHOWCASE_CARDS: readonly WelcomeShowcaseCard[] = [
     tr: "kısa ömürlü, geçici",
     level: "C1",
     pos: "sıfat",
-    example: "Autumn light feels beautifully ephemeral.",
+    example: "Fall light feels beautifully ephemeral.",
     finish: "platinum",
   },
   {

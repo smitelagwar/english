@@ -24,7 +24,7 @@ export default defineConfig(() => {
           name: "İngilizce Kelime Kartları",
           short_name: "İngilizce",
           description:
-            "9.452 kayıtlık CEFR A1–C2 kelime hazinesi, phrasal verbs, gündelik kalıplar, eşdizimler ve çevrimdışı sesli çalışma uygulaması.",
+            "9.528 kayıtlık CEFR A1–C2 Amerikan İngilizcesi kelime hazinesi, phrasal verbs, gündelik kalıplar, eşdizimler ve çevrimdışı sesli çalışma uygulaması.",
           theme_color: "#0a0a09",
           background_color: "#0a0a09",
           display: "standalone",

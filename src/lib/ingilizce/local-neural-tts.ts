@@ -1,10 +1,14 @@
 import {
+  applyArticulatedPhonemeBreaths,
+  applyThoughtGroupPhonemeBreaths,
   classifyUtterance,
   encodePhonemesToIds,
+  formatThoughtGroupsForSpeech,
   masterPcmToWav,
   planVitsScales,
   prepareTextForPhonemizer,
   refinePhonemesForTeaching,
+  type SpeechDeliveryStyle,
 } from "./speech-pronunciation";
 import {
   ALL_DOWNLOADABLE_LOCAL_NEURAL_VOICES,
@@ -597,7 +601,9 @@ async function inferChunkPcm(
   chunkText: string,
   lang: TtsSpeechLang,
   requestedRate: number,
-  partOfSpeech?: string
+  partOfSpeech?: string,
+  delivery: SpeechDeliveryStyle = "natural",
+  hasExplicitThoughtGroups = false
 ): Promise<{ pcm: Float32Array; lengthScale: number }> {
   const initialKind = classifyUtterance(chunkText);
   const phonemizerInput = prepareTextForPhonemizer(
@@ -617,14 +623,31 @@ async function inferChunkPcm(
     partOfSpeech
   );
 
+  const finalPhonemes =
+    delivery === "articulated" &&
+    (utteranceKind === "sentence" || utteranceKind === "short-phrase") &&
+    session.modelConfig.phoneme_id_map
+      ? hasExplicitThoughtGroups
+        ? applyThoughtGroupPhonemeBreaths(
+            refinedPhonemes,
+            session.modelConfig.phoneme_id_map,
+            lang
+          )
+        : applyArticulatedPhonemeBreaths(
+            refinedPhonemes,
+            session.modelConfig.phoneme_id_map,
+            lang
+          )
+      : refinedPhonemes;
+
   let phonemeIds: number[] = [];
   if (
-    refinedPhonemes.length > 0 &&
+    finalPhonemes.length > 0 &&
     session.modelConfig.phoneme_id_map &&
     Object.keys(session.modelConfig.phoneme_id_map).length > 0
   ) {
     phonemeIds = encodePhonemesToIds(
-      refinedPhonemes,
+      finalPhonemes,
       session.modelConfig.phoneme_id_map
     );
   }
@@ -640,9 +663,11 @@ async function inferChunkPcm(
     baseLengthScale: session.modelConfig.inference?.length_scale ?? 1,
     baseNoiseW: session.modelConfig.inference?.noise_w ?? 0.8,
     utteranceKind,
-    phonemeCount: refinedPhonemes.length || Math.max(1, Math.floor(phonemeIds.length / 2)),
+    phonemeCount:
+      refinedPhonemes.length || Math.max(1, Math.floor(phonemeIds.length / 2)),
     requestedRate,
     lang,
+    delivery,
   });
 
   const ort = session.ort;
@@ -845,9 +870,19 @@ export async function synthesizeWithLocalNeural(
   onProgress?: (progress: LocalNeuralDownloadProgress) => void,
   allowAutoDownload = true,
   requestedRate = 1,
-  partOfSpeech?: string
+  partOfSpeech?: string,
+  delivery: SpeechDeliveryStyle = "natural",
+  breathGroups?: readonly string[]
 ): Promise<LocalNeuralSynthesisResult> {
-  const clean = sanitizeTextForLocalNeural(text);
+  const hasExplicitThoughtGroups =
+    delivery === "articulated" &&
+    lang !== "tr-TR" &&
+    Array.isArray(breathGroups) &&
+    breathGroups.length > 1;
+  const effectiveSourceText = hasExplicitThoughtGroups
+    ? formatThoughtGroupsForSpeech(breathGroups)
+    : text;
+  const clean = sanitizeTextForLocalNeural(effectiveSourceText);
   if (!clean) {
     throw new Error("Seslendirilecek metin boş.");
   }
@@ -871,7 +906,7 @@ export async function synthesizeWithLocalNeural(
       allowAutoDownload
     );
     const sampleRate = session.modelConfig.audio?.sample_rate || 22050;
-    const chunks = splitIntoChunks(clean);
+    const chunks = hasExplicitThoughtGroups ? [clean] : splitIntoChunks(clean);
     if (chunks.length === 0) {
       throw new Error("Seslendirilecek metin boş.");
     }
@@ -884,7 +919,9 @@ export async function synthesizeWithLocalNeural(
         chunk,
         lang,
         requestedRate,
-        partOfSpeech
+        partOfSpeech,
+        delivery,
+        hasExplicitThoughtGroups
       );
       pcms.push(pcm);
       lastLengthScale = lengthScale;
@@ -894,7 +931,8 @@ export async function synthesizeWithLocalNeural(
     if (pcms.length === 1) {
       merged = pcms[0];
     } else {
-      const pauseSamples = Math.round(0.14 * sampleRate);
+      const pauseSec = delivery === "articulated" ? 0.18 : 0.14;
+      const pauseSamples = Math.round(pauseSec * sampleRate);
       const totalLen =
         pcms.reduce((acc, p) => acc + p.length, 0) +
         pauseSamples * (pcms.length - 1);

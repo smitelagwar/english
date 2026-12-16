@@ -1,7 +1,16 @@
 "use client";
 
-import { lazy, memo, Suspense, useDeferredValue, useMemo, useState } from "react";
-import { AnimatePresence, m } from "motion/react";
+import {
+  lazy,
+  memo,
+  startTransition,
+  Suspense,
+  useDeferredValue,
+  useEffect,
+  useMemo,
+  useState,
+} from "react";
+import { m } from "motion/react";
 import {
   ArrowLeft,
   BookOpen,
@@ -9,7 +18,7 @@ import {
   ChevronRight,
   GraduationCap,
   Headphones,
-  Layers,
+  LayoutGrid,
   Moon,
   Play,
   RotateCcw,
@@ -42,11 +51,7 @@ import type {
   GrammarLabSnapshot,
 } from "@/lib/ingilizce/grammar-lab-types";
 import { triggerHaptic } from "@/lib/ingilizce/haptics";
-import {
-  EASE_OUT_EXPO,
-  SPRING_BUTTON,
-  SPRING_TAB,
-} from "@/lib/ingilizce/motion-presets";
+import { EASE_OUT_EXPO } from "@/lib/ingilizce/motion-presets";
 import type { ResolvedTheme } from "@/lib/ingilizce/theme";
 import type { EnglishSettings } from "@/lib/ingilizce/types";
 import { cn } from "@/lib/utils";
@@ -98,6 +103,7 @@ export interface GrammarRoadmapScreenProps {
   settings: EnglishSettings;
   resolvedTheme: ResolvedTheme;
   initialWorkspace?: GrammarWorkspaceTab;
+  workspaceSyncKey?: number;
   onSelectUnit: (unitId: string, initialTab?: "lesson" | "practice") => void;
   onRecordAttempt: (unitId: string, exerciseId: string, correct: boolean) => void;
   onMarkLabCompleted: (methodId: GrammarLabMethodId, itemId: string) => void;
@@ -118,6 +124,7 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
   settings,
   resolvedTheme,
   initialWorkspace = "roadmap",
+  workspaceSyncKey = 0,
   onSelectUnit,
   onRecordAttempt,
   onMarkLabCompleted,
@@ -143,6 +150,32 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
   const [query, setQuery] = useState("");
   const [mistakeReviewOpen, setMistakeReviewOpen] = useState(false);
 
+  const [fullRoadmapReady, setFullRoadmapReady] = useState(false);
+
+  // Progressively hydrate below-the-fold CEFR levels (B1–C2) after initial slide settles
+  useEffect(() => {
+    if (fullRoadmapReady) return;
+    const timer = window.setTimeout(() => {
+      startTransition(() => setFullRoadmapReady(true));
+    }, 220);
+    return () => window.clearTimeout(timer);
+  }, [fullRoadmapReady]);
+
+  const [prevWorkspaceSync, setPrevWorkspaceSync] = useState({
+    initialWorkspace,
+    workspaceSyncKey,
+  });
+  if (
+    prevWorkspaceSync.initialWorkspace !== initialWorkspace ||
+    prevWorkspaceSync.workspaceSyncKey !== workspaceSyncKey
+  ) {
+    setPrevWorkspaceSync({ initialWorkspace, workspaceSyncKey });
+    setWorkspaceTab(initialWorkspace);
+    setActiveLabMode(null);
+    setActiveInteractiveLab(null);
+    setMistakeReviewOpen(false);
+  }
+
   const stats = useMemo(() => computeGrammarStats(snapshot), [snapshot]);
   const labStats = useMemo(
     () => computeLabOverallStats(labSnapshot),
@@ -153,8 +186,8 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
     [snapshot]
   );
   const mistakeQueue = useMemo(
-    () => buildMistakeReviewQueue(snapshot),
-    [snapshot]
+    () => (mistakeReviewOpen ? buildMistakeReviewQueue(snapshot) : []),
+    [mistakeReviewOpen, snapshot]
   );
 
   const deferredQuery = useDeferredValue(query);
@@ -174,16 +207,32 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
     return groups;
   }, [filteredUnits]);
 
+  const visibleGroupedUnits = useMemo(() => {
+    if (
+      fullRoadmapReady ||
+      selectedLevel !== "ALL" ||
+      deferredQuery.trim().length > 0
+    ) {
+      return groupedUnits;
+    }
+    return groupedUnits.slice(0, 2);
+  }, [deferredQuery, fullRoadmapReady, groupedUnits, selectedLevel]);
+
   const mistakePracticeItems = useMemo<PracticeQueueItem[]>(
     () =>
-      mistakeQueue.map((item) => ({
-        unitId: item.unitId,
-        unitTitle: item.unitTitle,
-        unitLevel: item.unitLevel,
-        exercise: item.exercise,
-      })),
-    [mistakeQueue]
+      mistakeReviewOpen
+        ? mistakeQueue.map((item) => ({
+            unitId: item.unitId,
+            unitTitle: item.unitTitle,
+            unitLevel: item.unitLevel,
+            exercise: item.exercise,
+          }))
+        : [],
+    [mistakeQueue, mistakeReviewOpen]
   );
+
+  const workspaceTabIndex =
+    workspaceTab === "roadmap" ? 0 : workspaceTab === "studio" ? 1 : 2;
 
   const recommendedSolved = getUnitSolvedCount(
     recommended.unit,
@@ -301,8 +350,8 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
             onClick={onNavigateCards}
             className="inline-flex min-h-[40px] items-center gap-2 rounded-xl px-3.5 text-[13.5px] font-medium whitespace-nowrap text-muted-foreground transition-colors hover:bg-foreground/[0.04] hover:text-foreground"
           >
-            <Layers className="h-4 w-4 shrink-0" aria-hidden="true" />
-            <span>Kartlar</span>
+            <LayoutGrid className="h-4 w-4 shrink-0" aria-hidden="true" />
+            <span>Anasayfa</span>
           </button>
 
           <button
@@ -336,55 +385,31 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
 
         <div className="flex shrink-0 items-center gap-1.5">
           <PWAInstallButton variant="compact" />
-          <m.button
+          <button
             type="button"
-            whileTap={{ scale: 0.92 }}
-            transition={SPRING_BUTTON}
             onClick={onToggleTheme}
             aria-label={
               resolvedTheme === "dark"
                 ? "Açık temaya geç"
                 : "Koyu temaya geç"
             }
-            className="glass-control inline-flex h-10 w-10 min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-foreground/80 hover:text-foreground"
+            className="glass-control inline-flex h-10 w-10 min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-foreground/80 transition-[transform,color,background-color] duration-150 ease-out hover:text-foreground active:scale-[0.92]"
           >
-            <AnimatePresence mode="popLayout" initial={false}>
-              {resolvedTheme === "dark" ? (
-                <m.span
-                  key="sun"
-                  initial={{ opacity: 0, rotate: -35, scale: 0.78 }}
-                  animate={{ opacity: 1, rotate: 0, scale: 1 }}
-                  exit={{ opacity: 0, rotate: 35, scale: 0.78 }}
-                  transition={{ duration: 0.16, ease: EASE_OUT_EXPO }}
-                  className="inline-flex"
-                >
-                  <Sun className="h-[18px] w-[18px]" aria-hidden="true" />
-                </m.span>
-              ) : (
-                <m.span
-                  key="moon"
-                  initial={{ opacity: 0, rotate: 35, scale: 0.78 }}
-                  animate={{ opacity: 1, rotate: 0, scale: 1 }}
-                  exit={{ opacity: 0, rotate: -35, scale: 0.78 }}
-                  transition={{ duration: 0.16, ease: EASE_OUT_EXPO }}
-                  className="inline-flex"
-                >
-                  <Moon className="h-[18px] w-[18px]" aria-hidden="true" />
-                </m.span>
-              )}
-            </AnimatePresence>
-          </m.button>
+            {resolvedTheme === "dark" ? (
+              <Sun className="h-[18px] w-[18px]" aria-hidden="true" />
+            ) : (
+              <Moon className="h-[18px] w-[18px]" aria-hidden="true" />
+            )}
+          </button>
 
-          <m.button
+          <button
             type="button"
-            whileTap={{ scale: 0.92 }}
-            transition={SPRING_BUTTON}
             onClick={onOpenSettings}
             aria-label="Ayarlar"
-            className="glass-control hidden h-10 w-10 min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-foreground/80 hover:text-foreground lg:inline-flex"
+            className="glass-control hidden h-10 w-10 min-h-[44px] min-w-[44px] items-center justify-center rounded-full text-foreground/80 transition-[transform,color,background-color] duration-150 ease-out hover:text-foreground active:scale-[0.92] lg:inline-flex"
           >
             <SlidersHorizontal className="h-[17px] w-[17px]" aria-hidden="true" />
-          </m.button>
+          </button>
         </div>
       </header>
 
@@ -396,8 +421,19 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
             <div
               role="tablist"
               aria-label="Gramer çalışma modu"
-              className="isolate inline-grid w-full grid-cols-3 rounded-2xl border border-border/80 bg-background/60 p-1 sm:w-auto sm:min-w-[440px]"
+              className="relative isolate inline-grid w-full grid-cols-3 rounded-2xl border border-border/80 bg-background/60 p-1 sm:w-auto sm:min-w-[440px]"
             >
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-y-1 right-1 left-1 z-0"
+              >
+                <span
+                  style={{
+                    transform: `translate3d(${workspaceTabIndex * 100}%, 0, 0)`,
+                  }}
+                  className="block h-full w-1/3 rounded-xl bg-card shadow-xs ring-1 ring-border/70 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)]"
+                />
+              </span>
               <button
                 type="button"
                 role="tab"
@@ -408,21 +444,13 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
                   setWorkspaceTab("roadmap");
                 }}
                 className={cn(
-                  "relative min-h-[40px] rounded-xl px-2.5 text-[13px] font-medium whitespace-nowrap transition-colors sm:px-4 sm:text-[13.5px]",
+                  "relative z-10 min-h-[40px] rounded-xl px-2.5 text-[13px] font-medium whitespace-nowrap transition-colors sm:px-4 sm:text-[13.5px]",
                   workspaceTab === "roadmap"
                     ? "font-semibold text-foreground"
                     : "text-muted-foreground hover:text-foreground"
                 )}
               >
-                {workspaceTab === "roadmap" ? (
-                  <m.span
-                    layoutId="grammar-workspace-tab-pill"
-                    transition={SPRING_TAB}
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 z-0 rounded-xl bg-card shadow-xs ring-1 ring-border/70"
-                  />
-                ) : null}
-                <span className="relative z-10">Yol Haritası</span>
+                Yol Haritası
               </button>
               <button
                 type="button"
@@ -434,21 +462,13 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
                   setWorkspaceTab("studio");
                 }}
                 className={cn(
-                  "relative inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-xl px-2.5 text-[13px] font-medium whitespace-nowrap transition-colors sm:px-4 sm:text-[13.5px]",
+                  "relative z-10 inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-xl px-2.5 text-[13px] font-medium whitespace-nowrap transition-colors sm:px-4 sm:text-[13.5px]",
                   workspaceTab === "studio"
                     ? "font-semibold text-foreground"
                     : "text-muted-foreground hover:text-foreground"
                 )}
               >
-                {workspaceTab === "studio" ? (
-                  <m.span
-                    layoutId="grammar-workspace-tab-pill"
-                    transition={SPRING_TAB}
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 z-0 rounded-xl bg-card shadow-xs ring-1 ring-border/70"
-                  />
-                ) : null}
-                <span className="relative z-10 inline-flex items-center gap-1.5">
+                <span className="inline-flex items-center gap-1.5">
                   <span className="sm:hidden">Atölye</span>
                   <span className="hidden sm:inline">Ustalık Atölyesi</span>
                   {labStats.dueSrsCount > 0 ? (
@@ -468,21 +488,13 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
                   setWorkspaceTab("labs");
                 }}
                 className={cn(
-                  "relative min-h-[40px] rounded-xl px-2.5 text-[13px] font-medium whitespace-nowrap transition-colors sm:px-4 sm:text-[13.5px]",
+                  "relative z-10 min-h-[40px] rounded-xl px-2.5 text-[13px] font-medium whitespace-nowrap transition-colors sm:px-4 sm:text-[13.5px]",
                   workspaceTab === "labs"
                     ? "font-semibold text-foreground"
                     : "text-muted-foreground hover:text-foreground"
                 )}
               >
-                {workspaceTab === "labs" ? (
-                  <m.span
-                    layoutId="grammar-workspace-tab-pill"
-                    transition={SPRING_TAB}
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 z-0 rounded-xl bg-card shadow-xs ring-1 ring-border/70"
-                  />
-                ) : null}
-                <span className="relative z-10">Laboratuvar</span>
+                Laboratuvar
               </button>
             </div>
 
@@ -517,16 +529,14 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
             {/* Left Sticky Rail: Next Step CTA + Overall Progress + CEFR Level Filter */}
             <div className="space-y-3 lg:sticky lg:top-2">
               {/* Primary Focus Action Card */}
-              <m.button
+              <button
                 type="button"
-                whileTap={{ scale: 0.988 }}
-                transition={SPRING_BUTTON}
                 data-testid="grammar-recommended-card"
                 onClick={() => {
                   triggerHaptic("tap", settings.haptics);
                   onSelectUnit(recommended.unit.id, "lesson");
                 }}
-                className="glass-card group flex w-full flex-col gap-3 rounded-2xl p-4 text-left transition-colors hover:border-foreground/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                className="glass-card group flex w-full flex-col gap-3 rounded-2xl p-4 text-left transition-[transform,border-color] duration-150 ease-out hover:border-foreground/20 active:scale-[0.988] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring touch-manipulation"
               >
                 <div className="flex items-start justify-between gap-3">
                   <div className="min-w-0">
@@ -578,7 +588,7 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
                     <span>{recommended.isResume ? "Devam et" : "Başla"}</span>
                   </span>
                 </div>
-              </m.button>
+              </button>
 
               {/* Compact Stats & Mistake Review Strip */}
               <div className="glass-card space-y-3 rounded-2xl p-4">
@@ -801,7 +811,7 @@ export const GrammarRoadmapScreen = memo(function GrammarRoadmapScreen({
                 </div>
               ) : (
                 <div className="space-y-6">
-                  {groupedUnits.map(({ level, units }) => {
+                  {visibleGroupedUnits.map(({ level, units }) => {
                     const meta = GRAMMAR_LEVELS[level];
                     const lStats = stats.byLevel[level];
 

@@ -12,7 +12,12 @@ import {
   findWordIndexByCharOffset,
   type SentenceWordTimeline,
 } from "./sentence-tracker";
-import { prepareBrowserSpeech } from "./speech-pronunciation";
+import {
+  prepareBrowserSpeech,
+  type SpeechDeliveryStyle,
+} from "./speech-pronunciation";
+
+export type { SpeechDeliveryStyle };
 import {
   DEFAULT_LOCAL_NEURAL_TR_VOICE,
   DEFAULT_TTS_ENGINE,
@@ -62,6 +67,12 @@ export interface SpeechProgressSnapshot {
 export interface SpeakOptions {
   accent: TtsSpeechLang;
   rate: number;
+  delivery?: SpeechDeliveryStyle;
+  /**
+   * "Nefesli" (`articulated`) okuma için cümlenin ana dili konuşmacısı
+   * doğal anlam öbeklerine (`Thought Groups`) ayrılmış biçimi.
+   */
+  breathGroups?: readonly string[];
   engine?: TtsEngineId;
   voice?: string;
   partOfSpeech?: string;
@@ -789,15 +800,27 @@ function normalizeRateBucket(rate: number): number {
   return Math.round(safe * 100);
 }
 
-function buildClientCacheKey(
+export function buildClientCacheKey(
   voice: string,
   accent: TtsSpeechLang,
   rate: number,
   text: string,
-  partOfSpeech?: string
+  partOfSpeech?: string,
+  delivery: SpeechDeliveryStyle = "natural",
+  breathGroups?: readonly string[]
 ): string {
   const posTag = partOfSpeech ? partOfSpeech.trim().toLowerCase() : "";
-  return `local-neural-v4::${voice}::${accent}::r${normalizeRateBucket(rate)}::p${posTag}::${text}`;
+  let deliveryTag = "";
+  if (delivery === "articulated") {
+    const groupSig =
+      breathGroups && breathGroups.length > 1
+        ? `::tg${breathGroups
+            .map((g) => g.trim().split(/\s+/).filter(Boolean).length)
+            .join("-")}`
+        : "";
+    deliveryTag = `::darticulated-v2${groupSig}`;
+  }
+  return `local-neural-v4::${voice}::${accent}::r${normalizeRateBucket(rate)}::p${posTag}${deliveryTag}::${text}`;
 }
 
 function rememberMemoryBlob(key: string, blob: Blob): void {
@@ -973,11 +996,14 @@ async function produceLocalNeuralBlob(
     text: string;
     rate?: number;
     partOfSpeech?: string;
+    delivery?: SpeechDeliveryStyle;
+    breathGroups?: readonly string[];
     allowAutoDownload?: boolean;
   },
   onProgress?: (progress: LocalNeuralDownloadProgress) => void
 ): Promise<{ blob: Blob; cacheKey: string; fromCache: boolean }> {
   const requestedRate = params.rate ?? 1;
+  const delivery: SpeechDeliveryStyle = params.delivery ?? "natural";
   const storedForLang =
     params.accent === "tr-TR"
       ? await listStoredLocalNeuralTurkishVoices()
@@ -1002,7 +1028,9 @@ async function produceLocalNeuralBlob(
     params.accent,
     requestedRate,
     params.text,
-    params.partOfSpeech
+    params.partOfSpeech,
+    delivery,
+    params.breathGroups
   );
 
   const memHit = memoryAudioCache.get(cacheKey);
@@ -1024,7 +1052,9 @@ async function produceLocalNeuralBlob(
     onProgress,
     params.allowAutoDownload ?? false,
     requestedRate,
-    params.partOfSpeech
+    params.partOfSpeech,
+    delivery,
+    params.breathGroups
   );
 
   const validated = await normalizeValidatedAudioBlob(rawBlob);
@@ -1364,7 +1394,13 @@ function speakWithBrowser(
 
   try {
     const synth = window.speechSynthesis;
-    const plan = prepareBrowserSpeech(cleanText, opts.accent, opts.rate);
+    const plan = prepareBrowserSpeech(
+      cleanText,
+      opts.accent,
+      opts.rate,
+      opts.delivery ?? "natural",
+      opts.breathGroups
+    );
     const utterance = new SpeechSynthesisUtterance(plan.text);
     const voices = readVoicesSafe();
     const bestVoice = selectBestVoice(voices, opts.accent, voiceName);
@@ -1558,7 +1594,9 @@ export function prefetchSpeech(
   text: string,
   accent: TtsSpeechLang,
   partOfSpeech?: string,
-  rate = 1
+  rate = 1,
+  delivery: SpeechDeliveryStyle = "natural",
+  breathGroups?: readonly string[]
 ): void {
   const cleanText = text.replace(/\s+/g, " ").trim();
   if (!cleanText || typeof window === "undefined") return;
@@ -1586,7 +1624,9 @@ export function prefetchSpeech(
       accent,
       safeRate,
       cleanText,
-      partOfSpeech
+      partOfSpeech,
+      delivery,
+      breathGroups
     );
     if (memoryAudioCache.has(key) || prefetchInFlight.has(key)) return;
     prefetchInFlight.add(key);
@@ -1597,6 +1637,8 @@ export function prefetchSpeech(
         text: cleanText,
         rate: safeRate,
         partOfSpeech,
+        delivery,
+        breathGroups,
         allowAutoDownload: false,
       });
     } catch {
@@ -1685,6 +1727,8 @@ function speakTextInternal(
           text: cleanText,
           rate: opts.rate,
           partOfSpeech: opts.partOfSpeech,
+          delivery: opts.delivery,
+          breathGroups: opts.breathGroups,
           allowAutoDownload: false,
         },
         opts.onDownloadProgress
@@ -1715,6 +1759,8 @@ function speakTextInternal(
               text: cleanText,
               rate: opts.rate,
               partOfSpeech: opts.partOfSpeech,
+              delivery: opts.delivery,
+              breathGroups: opts.breathGroups,
               allowAutoDownload: false,
             },
             opts.onDownloadProgress

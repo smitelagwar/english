@@ -19,6 +19,7 @@
 | `/docs/brain/VERIFICATION_AND_CHECKLIST.md` | Pre-Flight, altyapı, UX/sıfır hile, gerçek test/derleme kapıları, ortam sınırları, tutarlılık | Yeni test/build komutu, tarayıcı kapısı veya altyapı kontrolü eklendiğinde |
 | `/docs/STATUS.md` | Güncel durum, çalışan bileşenler, son gerçek derleme/test çıktısı, sıradaki `"Devam"` işi | **Her anlamlı görev sonunda** |
 | `/docs/DECISIONS.md` | Kalıcı mimari karar kayıtları (`ADR`: Karar, Gerekçe, Alternatifler) | Yeni bir mimari veya kütüphane/tasarım sistemi kararı alındığında |
+| `/docs/SITE_AKTARIM_REHBERI.md` | Mühendislik sitesine (`muhendislik-site.vercel.app/ingilizce`, Next.js/Vercel) aktarım haritası, canlı sitede bulunan hatalar, hız kuralları ve entegrasyon tuzakları | Canlı siteye aktarım kuralları, paket/varlık yapısı veya performans kilitleri değiştiğinde |
 | `/DEGISIKLIK_KAYDI.md` | Kronolojik değişiklik ve sistem hafızası kaydı (en yeni en üstte) | Her önemli özellik, düzeltme veya sistem değişikliğinde |
 
 ---
@@ -29,7 +30,7 @@ Kullanıcıdan gelen **her komutta** kod yazmaya veya düzenlemeye geçmeden ön
 
 1. `/MASTER.md` ve `/ISTEMEDIKLERIM.md` dosyalarını oku.
 2. `/docs/brain/` altındaki 6 çekirdek dosyayı oku (`USER_PREFERENCES_AND_MINDSET.md`, `USER_INSTRUCTIONS_ARCHIVE.md`, `MISTAKES_AND_GUARDRAILS.md`, `GOALS_AND_ROADMAP.md`, `WORK_LOG_AND_RATIONALE.md`, `VERIFICATION_AND_CHECKLIST.md`).
-3. Görevle ilgili ise `/docs/STATUS.md`, `/docs/DECISIONS.md`, `/DEGISIKLIK_KAYDI.md` ve dokunulacak kaynak dosyaları incele.
+3. Görevle ilgili ise `/docs/STATUS.md`, `/docs/DECISIONS.md`, `/DEGISIKLIK_KAYDI.md` ve dokunulacak kaynak dosyaları incele. **Eğer görev bu repodaki değişiklikleri mühendislik sitesine (`muhendislik-site.vercel.app/ingilizce`, Next.js/Vercel) aktarmakla ilgiliyse `/docs/SITE_AKTARIM_REHBERI.md` dosyasını mutlaka baştan sona oku.**
 4. **Kod yazmadan önce şu 5 soruyu kendi içinde kesinleştir:**
    1. **Kullanıcı bunu gerçekte NEDEN istiyor ve kalite çıtası ne?**
    2. **Yapacağım şey `ISTEMEDIKLERIM.md` içindeki herhangi bir kırmızı çizgiyi tetikliyor mu?**
@@ -52,12 +53,13 @@ Belgeler veya eski/yeni kararlar arasında çelişki çıkarsa şu sıraya göre
 
 ## 4. Projenin Değişmez Altın Kuralları
 
-1. **Çalışan Sistemi Bozma:** Mevcut 9.452 kelimelik sözlük, kart destesi, 30 ünitelik gramer + atölye + 5 laboratuvar, Duy ve Seç, Dinle ve Anla, çevrimdışı Piper/Whisper motorları ve kullanıcı ilerleme verileri yeni iş eklerken korunur.
+1. **Çalışan Sistemi Bozma:** Mevcut 9.528 kelimelik sözlük, kart destesi, 30 ünitelik gramer + atölye + 5 laboratuvar, Duy ve Seç, Dinle ve Anla, çevrimdışı Piper/Whisper motorları ve kullanıcı ilerleme verileri yeni iş eklerken korunur.
 2. **Yavaş ve Derin Düşün, Kök Nedeni Çöz:** Yüzeysel semptom yaması yerine mimari kök nedeni bul; büyük işleri temiz, test edilebilir adımlara böl.
 3. **Sıfır Hile, Sıfır Sahte Veri, Sıfır Dekoratif Çalışmayan Buton:** Her kontrol gerçek duruma bağlı çalışır; uydurma veri, sahte telaffuz puanı veya boş yer tutucu kabul edilmez.
 4. **Animasyon ve Kaliteden Ödün Vermeden Mobil 60 FPS:** Mobilde kasmayı çözmek için animasyonlar silinmez; ağır işler Web Worker'a taşınır, mobilde `backdrop-blur` sıfırlanır, GPU-only hareket dili korunur.
 5. **%100 Çevrimdışı ve Kotasız Eğitim:** Temel öğrenme, sözlük, seslendirme ve konuşma analizi internet veya ücretli API gerektirmeden çalışır.
 6. **Ortam Sınırlarında Mutlak Dürüstlük:** Çalıştırmadığın testi geçmiş, ölçmediğin performansı hızlanmış, görmediğin ekranı düzgün gibi sunma; fiziksel cihaz veya ortam kısıtı nedeniyle test edilemeyen noktaları açıkça ayır.
+7. **Token Sınırı Bahane Edilemez — Sıfır Kısayol, Zorunlu Öz-Denetim:** Token veya zaman tasarrufu uğruna yüzeysellik, yarım yama, eksik veri taraması veya atlanmış kenar durum kesinlikle yasaktır. Her görevde en temiz ve en derin kök çözüm uygulanır; yanıt vermeden önce yapılan tüm iş baştan sona tekrar kontrol edilir (birim testi, derleme, canlı tarayıcı + görsel inceleme ve çapraz tutarlılık).
 
 ---
 
@@ -82,4 +84,4 @@ Her görev tamamlanmadan önce aşağıdaki liste eksiksiz uygulanır:
 - [ ] **Talimat Arşivi:** Kullanıcının yeni bir kalıcı talimatı veya kural değişikliği varsa `docs/brain/USER_INSTRUCTIONS_ARCHIVE.md` içine sıradaki `T-XX` koduyla eklendi (eski bir kural değiştiyse silinmeden *Güncellendi* olarak işaretlendi).
 - [ ] **Veto / Tercih / Hata / Hedef Senkronu:** Yeni veto `/ISTEMEDIKLERIM.md`, yeni tercih `USER_PREFERENCES_AND_MINDSET.md`, yeni kök hata `MISTAKES_AND_GUARDRAILS.md`, hedef değişimi `GOALS_AND_ROADMAP.md` içine işlendi.
 - [ ] **Teknik Hafıza Güncellemesi:** `docs/STATUS.md` (son gerçek test/derleme sayılarıyla), gerekirse `docs/DECISIONS.md` ve `DEGISIKLIK_KAYDI.md` güncellendi.
-- [ ] **Çapraz Tutarlılık Kontrolü:** 12 `.md` dosyasının hiçbirinde çelişkili kural, eski/bayat test sayısı, kaldırılmış özellik referansı veya bozuk dosya yolu bırakılmadı.
+- [ ] **Çapraz Tutarlılık Kontrolü:** İkinci Beyin ve teknik hafıza `.md` dosyalarının hiçbirinde çelişkili kural, eski/bayat test sayısı, kaldırılmış özellik referansı veya bozuk dosya yolu bırakılmadı.

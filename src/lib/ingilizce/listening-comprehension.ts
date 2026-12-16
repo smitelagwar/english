@@ -4,11 +4,67 @@ import {
   type ListeningLevel,
   type ListeningPassage,
 } from "./listening-comprehension-data";
+import type { SpeechDeliveryStyle } from "./speech-pronunciation";
 
 export const LISTENING_COMPREHENSION_STORAGE_KEY =
   "ingilizce:listening-comprehension:v1";
 
 export type ListeningLevelFilter = "ALL" | ListeningLevel;
+
+export type ListeningPlaybackSpeed = "normal" | "slow" | "articulated";
+
+export interface ListeningPlaybackModeConfig {
+  id: ListeningPlaybackSpeed;
+  label: string;
+  ariaLabel: string;
+  rate: number;
+  delivery: SpeechDeliveryStyle;
+  betweenSentencePauseMs: number;
+}
+
+export const LISTENING_PLAYBACK_MODES: readonly ListeningPlaybackModeConfig[] = [
+  {
+    id: "normal",
+    label: "Normal 1.0×",
+    ariaLabel: "Normal hızda doğal akışlı okuma (1.0×)",
+    rate: 1,
+    delivery: "natural",
+    betweenSentencePauseMs: 320,
+  },
+  {
+    id: "slow",
+    label: "Yavaş 0.78×",
+    ariaLabel: "Yavaşlatılmış sürekli okuma (0.78×)",
+    rate: 0.78,
+    delivery: "natural",
+    betweenSentencePauseMs: 380,
+  },
+  {
+    id: "articulated",
+    label: "Tane tane",
+    ariaLabel: "Doğal anlam öbeklerine ayrılmış, tane tane okuma",
+    rate: 0.85,
+    delivery: "articulated",
+    betweenSentencePauseMs: 460,
+  },
+] as const;
+
+export function getListeningPlaybackMode(
+  speed: ListeningPlaybackSpeed
+): ListeningPlaybackModeConfig {
+  return (
+    LISTENING_PLAYBACK_MODES.find((m) => m.id === speed) ??
+    LISTENING_PLAYBACK_MODES[0]
+  );
+}
+
+export function getNextListeningPlaybackSpeed(
+  current: ListeningPlaybackSpeed
+): ListeningPlaybackSpeed {
+  const idx = LISTENING_PLAYBACK_MODES.findIndex((m) => m.id === current);
+  const nextIdx = idx < 0 ? 0 : (idx + 1) % LISTENING_PLAYBACK_MODES.length;
+  return LISTENING_PLAYBACK_MODES[nextIdx].id;
+}
 
 export interface ListeningPassageAttempt {
   /** İlk denemede doğru bilindi mi */

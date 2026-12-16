@@ -9,7 +9,7 @@
 - [ ] `/MASTER.md`, `/ISTEMEDIKLERIM.md` ve `/docs/brain/` altındaki 6 çekirdek dosya okundu.
 - [ ] `MASTER.md` Bölüm 2'deki 5 iç netleştirme sorusu yanıtlandı.
 - [ ] Değişiklik `ISTEMEDIKLERIM.md` içindeki hiçbir kırmızı çizgiyi tetiklemiyor.
-- [ ] Değişiklik `MISTAKES_AND_GUARDRAILS.md` içindeki geçmiş bir hatayı (`H-01`–`H-13`) geri getirme riski taşımıyor.
+- [ ] Değişiklik `MISTAKES_AND_GUARDRAILS.md` içindeki geçmiş bir hatayı (`H-01`–`H-17`) geri getirme riski taşımıyor.
 - [ ] Saf iş mantığı (`src/lib/ingilizce/`) ile UI katmanı (`src/components/ingilizce/`) ayrımı korundu.
 
 ---
@@ -21,6 +21,7 @@
 - [ ] **`server.ts` & `vite.config.ts`:** `/piper-wasm/*` ve `/voice-samples/*` yolları açık MIME başlığı + düz 404 + Workbox `navigateFallbackDenylist` korumasında; `worker: { format: "es" }` bozulmadı.
 - [ ] **Web Worker Sınırı:** 7,9 MB sözlük `JSON.parse`, NFD arama dizini ve `WordNetworkCoreIndex` ana iş parçacığına geri sızmadı (`lexicon.worker.ts` aktif).
 - [ ] **Kullanıcı İlerleme Verisi:** Mevcut `localStorage` / IndexedDB anahtarları ve şemaları geriye dönük uyumlu; ilerleme silinmiyor.
+- [ ] **Amerikan İngilizcesi (US English) Korpus, A–Z & Fonetik Kapısı (`T-11`–`T-12`):** Yeni/güncellenen tüm sözlük (`9.528` kart / `32.959` cümle), cümle, gramer, atölye, laboratuvar ve `Dinle ve Anla` içerikleri %100 Amerikan İngilizcesi standardındadır; A1–C2 `item.s` harfleri başlıkla eşleşir, Türkçe notlarda Genel Amerikan IPA kullanılır ve `tests/ingilizce/us-english-corpus.test.ts` sıfır ihlal ile geçer.
 
 ---
 
@@ -29,7 +30,8 @@
 - [ ] **Sıfır Çalışmayan Kontrol:** Her buton, sekme, modal, hoparlör ve filtre gerçek duruma bağlı çalışıyor.
 - [ ] **0 `<select>` & 0 `type="search"`:** Doğal tarayıcı `<select>` veya çift `×` üreten `type="search"` eklenmedi.
 - [ ] **Mobilde 0 `backdrop-blur`:** `390×844` mobil görünümde `backdropFilter !== "none"` olan görünür öğe sayısı `0`.
-- [ ] **Sıfır 60Hz `setState` & Dış `popLayout`:** `touchmove`/`scroll`/`rAF` içinde React `setState` yok; dış ekran `<AnimatePresence>` üzerinde `mode="popLayout"` yok.
+- [ ] **Sıfır 60Hz `setState`, Keep-Alive GPU Geçiş & Sıfır `popLayout`/`layoutId` FLIP:** `touchmove`/`scroll`/`rAF` içinde React `setState` yok; 4 ana sekme `KeepAliveTabLayer` ile canlı tutulur, alt ekranlar `pop-exit` sırasında remount edilmez, WAAPI çıkış animasyonları `anim.cancel()` + `el.getAnimations()` ile temizlenir, dış ekranlarda `mode="popLayout"` ve gezinme çubuklarında `layoutId` FLIP kullanılmaz.
+- [ ] **İlk Bakışta Sade İlk Ekran & `⋯` Menüsü (`T-07`):** Uygulamayı ilk kez açan kullanıcının gözüyle mobilde (`390×700`–`390×844`) asıl görev ve etkileşimli seçenekler kaydırmasız ilk ekranda doğrudan görünüyor; filtre, istatistik, mod geçişi ve ikincil ayarlar üstte yer yiyip kafa karıştırmak yerine `⋯` seçenekler menüsünde tutuluyor.
 - [ ] **Tutarlı Türkçe & Erişilebilirlik:** Doğal Türkçe metinler, gerçek `<button>`/`<a>`, simge butonlarında `aria-label`, `>= 40–44px` dokunma hedefleri, koyu + açık tema kontrastı ve `390×844` mobilde **0 yatay taşma**.
 
 ---
@@ -38,11 +40,11 @@
 
 Aşağıdaki komutların tamamı **son kod değişikliğinden sonra** sıfır hata ile geçmelidir:
 
-1. **Tam Birim Test Paketi (7 dosya · 91 test · 13 suite):**
+1. **Tam Birim Test Paketi (12 dosya · 123 test):**
    ```bash
    npx --yes tsx --test tests/ingilizce/*.test.ts
    ```
-   *(Hedef: `pass 91` veya yeni eklenen testlerle `%100 pass`, `fail 0`.)*
+   *(Hedef: `%100 pass`, `fail 0` — `us-english-corpus.test.ts` US korpus kapısı dâhil.)*
 2. **TypeScript Tip ve Sözdizimi Denetimi (`lint_applet`):**
    ```bash
    npm run lint

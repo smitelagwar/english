@@ -54,6 +54,10 @@ interface FlyingWelcomeCard {
   startRotateZ: number;
 }
 
+function resolveStaticAssetSrc(asset: string | { src: string }): string {
+  return typeof asset === "string" ? asset : asset.src;
+}
+
 const FINISH_ASSETS: Record<
   MetallicCardFinish,
   {
@@ -65,7 +69,7 @@ const FINISH_ASSETS: Record<
   }
 > = {
   platinum: {
-    src: cardMetalPlatinum,
+    src: resolveStaticAssetSrc(cardMetalPlatinum),
     imgClass: "object-[60%_42%] scale-[2.25]",
     fallbackBg:
       "linear-gradient(132deg, #d7d2c8 0%, #86827c 36%, #2c2b2c 72%, #0e0e10 100%)",
@@ -75,7 +79,7 @@ const FINISH_ASSETS: Record<
       "inset 0 1px 0.5px rgba(255,255,255,0.42), 0 12px 24px -10px rgba(0,0,0,0.72)",
   },
   champagne: {
-    src: cardMetalChampagne,
+    src: resolveStaticAssetSrc(cardMetalChampagne),
     imgClass: "object-[52%_50%] scale-[1.85]",
     fallbackBg:
       "linear-gradient(132deg, #d5bca1 0%, #7d6854 38%, #26201c 74%, #0d0c0b 100%)",
@@ -85,7 +89,7 @@ const FINISH_ASSETS: Record<
       "inset 0 1px 0.5px rgba(255,238,215,0.38), 0 12px 24px -10px rgba(0,0,0,0.72)",
   },
   obsidian: {
-    src: cardMetalObsidian,
+    src: resolveStaticAssetSrc(cardMetalObsidian),
     imgClass: "object-[65%_52%] scale-[2.2]",
     fallbackBg:
       "linear-gradient(132deg, #8e949d 0%, #3d4047 36%, #18191d 74%, #09090b 100%)",
@@ -948,7 +952,7 @@ export function WelcomeStackReveal({
             <p className="mt-2 font-mono text-[11.5px] tracking-[0.02em] text-white/36 tabular-nums">
               {totalWords
                 ? `${totalWords.toLocaleString("tr-TR")} kelime · A1–C2 · Çevrimdışı`
-                : "9.452 kelime · A1–C2 · Çevrimdışı"}
+                : "9.528 kelime · A1–C2 · Çevrimdışı"}
             </p>
 
             {/* Iconic Plasma circular down-arrow entry CTA */}
