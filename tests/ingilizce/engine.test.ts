@@ -39,14 +39,18 @@ import {
 import {
   advanceWelcomeDeckIndex,
   computeNextAutoSwipeDirection,
+  computeWelcomeCardDimensions,
   computeWelcomeFanSlot,
+  computeWelcomeHeroEntrance,
   computeWelcomeRevealOrigin,
+  computeWelcomeSpiralPlates,
   computeWelcomeSwipeThrow,
   getVisibleWelcomeCards,
   shouldCommitWelcomeSwipe,
   shouldDismissWelcomeBySwipeUp,
   shouldShowWelcomeIntro,
   WELCOME_SHOWCASE_CARDS,
+  WELCOME_SPIRAL_PLATE_COUNT,
   WELCOME_VISIBLE_STACK_COUNT,
 } from "../../src/lib/ingilizce/welcome-stack";
 import {
@@ -6461,9 +6465,52 @@ test("range-selection-geometry: 2B çok satırlı sürükleme, aşağı/yukarı 
   assert.equal(shouldCancelLongPress(100, 100, 115, 100, 14), true); // 15 px -> kaydırma niyeti
 });
 
-test("welcome-stack: 3D metalik kart yelpazesi, sağa/sola kaydırma yörüngesi ve açılış kuralları", () => {
+test("welcome-stack: 3D dikey metalik kart yelpazesi, sağa/sola kaydırma yörüngesi ve açılış kuralları", () => {
   assert.equal(WELCOME_SHOWCASE_CARDS.length, 5);
   assert.equal(WELCOME_VISIBLE_STACK_COUNT, 5);
+  for (const card of WELCOME_SHOWCASE_CARDS) {
+    assert.ok(
+      card.ipa.startsWith("/") && card.ipa.endsWith("/"),
+      `US IPA fonetik transkripsiyon eksik: ${card.word}`
+    );
+  }
+
+  // 0) Dikey (portre) kart oranları tüm ekran sınıflarında height > width ve dengeli olmalı
+  const desktopDim = computeWelcomeCardDimensions(false, 900);
+  const desktopShortDim = computeWelcomeCardDimensions(false, 720);
+  const mobileDim = computeWelcomeCardDimensions(true, 844);
+  const mobileShortDim = computeWelcomeCardDimensions(true, 700);
+  for (const dim of [desktopDim, desktopShortDim, mobileDim, mobileShortDim]) {
+    assert.ok(dim.height > dim.width * 1.35, "Kartlar dikey (portre) formatta olmalı");
+    assert.ok(dim.stageHeight > dim.height, "Sahne yüksekliği kartı kırpmadan sığdırmalı");
+  }
+  assert.ok(desktopDim.height > mobileDim.height);
+  assert.ok(mobileDim.height > mobileShortDim.height);
+  assert.equal(mobileShortDim.isShortViewport, true);
+  assert.equal(mobileDim.isShortViewport, false);
+
+  // 0.5) Revolut tarzı makro giriş pozu ve 13 katmanlı obsidiyen mimari spiral geometrisi
+  assert.equal(WELCOME_SHOWCASE_CARDS[0].finish, "revolut");
+  const desktopEntrance = computeWelcomeHeroEntrance(false);
+  const mobileEntrance = computeWelcomeHeroEntrance(true);
+  for (const ent of [desktopEntrance, mobileEntrance]) {
+    assert.ok(ent.macro.scale > 2.0, "Makro açılış pozu yakın plan büyütülmüş olmalı");
+    assert.ok(ent.macro.y < -120, "Makro açılış üst kenardan aşağı süzülmeli");
+    assert.equal(ent.settled.scale, 1);
+    assert.ok(ent.cradleNext.scale < 1 && ent.cradleNext.scale > 0.88);
+    assert.ok(ent.cradleNext.opacity > 0.5 && ent.cradleNext.opacity < 1);
+  }
+  const spiralPlates = computeWelcomeSpiralPlates(WELCOME_SPIRAL_PLATE_COUNT);
+  assert.equal(spiralPlates.length, 13);
+  for (let i = 0; i < spiralPlates.length; i += 1) {
+    const p = spiralPlates[i];
+    assert.ok(p.opacity >= 0.2 && p.opacity <= 1, "Spiral opaklığı geçerli aralıkta olmalı");
+    assert.ok(p.rimOpacity > 0 && p.rimOpacity <= 0.3, "Spiral kenar parlaması dengeli olmalı");
+    if (i > 0) {
+      assert.ok(p.scale > spiralPlates[i - 1].scale, "Spiral plakaları dışa doğru monotonik büyümeli");
+      assert.ok(p.rotateDeg > spiralPlates[i - 1].rotateDeg, "Spiral plakaları saat yönünde kademeli dönmeli");
+    }
+  }
 
   // 1) 3D yelpaze geometrisi: arkadaki kartlar sola-aşağı, küçülerek ve derinleşerek sıralanmalı
   const mobileSlots = Array.from({ length: 5 }, (_, i) =>

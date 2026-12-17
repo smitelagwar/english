@@ -29,15 +29,20 @@ import { toast } from "sonner";
 import { triggerHaptic } from "@/lib/ingilizce/haptics";
 import {
   LISTENING_LEVEL_ORDER,
+  LISTENING_PASSAGES,
   LISTENING_SKILL_LABELS,
   type ListeningPassage,
 } from "@/lib/ingilizce/listening-comprehension-data";
 import {
   LISTENING_PLAYBACK_MODES,
+  buildVisiblePassageDotIndices,
+  computeLevelMasterySummaries,
   computeListeningStats,
   countPassagesByLevel,
   evaluateListeningChoice,
   filterListeningPassages,
+  findRecommendedListeningLevel,
+  findResumePassageIndex,
   getListeningPlaybackMode,
   getNextListeningPlaybackSpeed,
   loadListeningProgress,
@@ -122,7 +127,8 @@ export const ListeningComprehensionView = memo(
   }: ListeningComprehensionViewProps) {
     const prefersReduced = Boolean(useReducedMotion());
 
-    const [levelFilter, setLevelFilter] = useState<ListeningLevelFilter>("ALL");
+    const [viewMode, setViewMode] = useState<"levels" | "practice">("levels");
+    const [levelFilter, setLevelFilter] = useState<ListeningLevelFilter>("A1");
     const [progress, setProgress] = useState(() => loadListeningProgress());
     const [currentIdx, setCurrentIdx] = useState(0);
     const [selectedChoice, setSelectedChoice] = useState<0 | 1 | 2 | null>(null);
@@ -207,6 +213,14 @@ export const ListeningComprehensionView = memo(
     }, [optionsOpen]);
 
     const levelCounts = useMemo(() => countPassagesByLevel(), []);
+    const levelSummaries = useMemo(
+      () => computeLevelMasterySummaries(progress),
+      [progress]
+    );
+    const recommendedLevel = useMemo(
+      () => findRecommendedListeningLevel(progress),
+      [progress]
+    );
     const filteredPassages = useMemo(
       () => filterListeningPassages(levelFilter),
       [levelFilter]
@@ -217,6 +231,16 @@ export const ListeningComprehensionView = memo(
         ? Math.min(currentIdx, filteredPassages.length - 1)
         : 0;
     const passage: ListeningPassage | null = filteredPassages[safeIdx] ?? null;
+
+    const visibleDotIndices = useMemo(
+      () =>
+        buildVisiblePassageDotIndices(
+          filteredPassages.length,
+          safeIdx,
+          filteredPassages.length <= 20 ? 20 : 12
+        ),
+      [filteredPassages.length, safeIdx]
+    );
 
     const filteredStats = useMemo(
       () => computeListeningStats(progress, filteredPassages),
@@ -600,19 +624,41 @@ export const ListeningComprehensionView = memo(
       [filteredPassages.length, stopPassageAudio]
     );
 
-    const handleChangeLevel = useCallback(
-      (nextLevel: ListeningLevelFilter) => {
-        if (nextLevel === levelFilter) return;
+    const handleOpenLevel = useCallback(
+      (nextLevel: ListeningLevelFilter, closeSheet = false) => {
         triggerHaptic("tap", settings.haptics);
         stopPassageAudio();
+        const nextList = filterListeningPassages(nextLevel);
+        const resumeIdx = findResumePassageIndex(nextList, progress);
         setLevelFilter(nextLevel);
+        setViewMode("practice");
         setShowSummary(false);
         setSelectedChoice(null);
         setShowLiveText(false);
         setListenCount(0);
-        setCurrentIdx(0);
+        setCurrentIdx(resumeIdx);
+        if (closeSheet) {
+          setOptionsOpen(false);
+        }
       },
-      [levelFilter, settings.haptics, stopPassageAudio]
+      [progress, settings.haptics, stopPassageAudio]
+    );
+
+    const handleReturnToLevels = useCallback(() => {
+      triggerHaptic("tap", settings.haptics);
+      stopPassageAudio();
+      setShowSummary(false);
+      setSelectedChoice(null);
+      setShowLiveText(false);
+      setListenCount(0);
+      setViewMode("levels");
+    }, [settings.haptics, stopPassageAudio]);
+
+    const handleChangeLevel = useCallback(
+      (nextLevel: ListeningLevelFilter) => {
+        handleOpenLevel(nextLevel, true);
+      },
+      [handleOpenLevel]
     );
 
     const handleSelectOption = useCallback(
@@ -668,7 +714,15 @@ export const ListeningComprehensionView = memo(
 
     // Masaüstü klavye kısayolları: Space/R tümünü dinle, 1-3 şık seç, Enter/Sağ Ok sonraki
     useEffect(() => {
-      if (settingsOpen || optionsOpen || showSummary || !passage) return;
+      if (
+        viewMode !== "practice" ||
+        settingsOpen ||
+        optionsOpen ||
+        showSummary ||
+        !passage
+      ) {
+        return;
+      }
       const onKeyDown = (e: KeyboardEvent) => {
         const target = e.target as HTMLElement | null;
         if (
@@ -725,6 +779,7 @@ export const ListeningComprehensionView = memo(
       selectedChoice,
       settingsOpen,
       showSummary,
+      viewMode,
     ]);
 
     const isAnswered = selectedChoice !== null;
@@ -791,7 +846,9 @@ export const ListeningComprehensionView = memo(
                       data-testid="lc-global-stats"
                       className="mt-0.5 font-mono text-[11.5px] text-muted-foreground tabular-nums"
                     >
-                      {filteredStats.masteredCount}/{filteredStats.totalPassages}{" "}
+                      {viewMode === "levels"
+                        ? `${globalStats.masteredCount}/${globalStats.totalPassages}`
+                        : `${filteredStats.masteredCount}/${filteredStats.totalPassages}`}{" "}
                       kavrandı
                       {globalStats.accuracyPct !== null
                         ? ` · İlk deneme %${globalStats.accuracyPct}`
@@ -815,57 +872,86 @@ export const ListeningComprehensionView = memo(
                   <section className="space-y-2.5">
                     <div className="flex items-center justify-between">
                       <span className="text-[12px] font-semibold text-muted-foreground">
-                        Seviye filtresi
+                        Seviye seç
                       </span>
                       <span className="font-mono text-[11px] text-muted-foreground tabular-nums">
-                        {levelFilter === "ALL" ? "Tümü" : levelFilter} ·{" "}
-                        {filteredPassages.length} parça
+                        {viewMode === "levels"
+                          ? `A1–C2 · ${LISTENING_PASSAGES.length} parça`
+                          : `${levelFilter === "ALL" ? "Tümü" : levelFilter} · ${filteredPassages.length} parça`}
                       </span>
                     </div>
 
                     <div
                       role="group"
                       aria-label="CEFR seviye filtresi"
-                      className="glass-track isolate grid grid-cols-5 gap-1 rounded-xl p-1"
+                      className="space-y-1.5"
                     >
-                      {(["ALL", ...LISTENING_LEVEL_ORDER] as const).map((lvl) => {
-                        const active = levelFilter === lvl;
-                        const count = levelCounts[lvl];
-                        return (
-                          <button
-                            key={lvl}
-                            type="button"
-                            data-testid={`lc-filter-${lvl}`}
-                            aria-pressed={active}
-                            onClick={() => handleChangeLevel(lvl)}
-                            className={cn(
-                              "relative inline-flex min-h-[40px] flex-col items-center justify-center rounded-lg px-1.5 text-[12px] font-medium whitespace-nowrap transition-colors touch-manipulation focus-visible:outline-2 focus-visible:outline-ring",
-                              active
-                                ? "font-semibold text-foreground"
-                                : "text-muted-foreground hover:text-foreground"
-                            )}
-                          >
-                            {active ? (
-                              <span
-                                aria-hidden="true"
-                                className="pointer-events-none absolute inset-0 z-0 rounded-lg bg-background shadow-xs ring-1 ring-border"
-                              />
-                            ) : null}
-                            <span className="relative z-10 leading-tight">
-                              {lvl === "ALL" ? "Tümü" : lvl}
-                            </span>
-                            <span className="relative z-10 font-mono text-[10px] opacity-70 tabular-nums">
-                              {count}
-                            </span>
-                          </button>
-                        );
-                      })}
+                      <button
+                        type="button"
+                        data-testid="lc-filter-ALL"
+                        aria-pressed={viewMode === "practice" && levelFilter === "ALL"}
+                        onClick={() => handleChangeLevel("ALL")}
+                        className={cn(
+                          "flex min-h-[40px] w-full items-center justify-between rounded-xl border px-3 text-[12.5px] font-medium transition-colors touch-manipulation focus-visible:outline-2 focus-visible:outline-ring",
+                          viewMode === "practice" && levelFilter === "ALL"
+                            ? "border-teal-600/55 bg-teal-600/[0.10] font-semibold text-foreground dark:border-teal-400/55"
+                            : "border-border/75 bg-background/60 text-muted-foreground hover:border-foreground/25 hover:text-foreground"
+                        )}
+                      >
+                        <span>Tüm seviyeler (A1–C2)</span>
+                        <span className="font-mono text-[11px] tabular-nums opacity-80">
+                          {levelCounts.ALL} parça
+                        </span>
+                      </button>
+
+                      <div className="glass-track isolate grid grid-cols-3 gap-1 rounded-xl p-1 sm:grid-cols-6">
+                        {LISTENING_LEVEL_ORDER.map((lvl) => {
+                          const active =
+                            viewMode === "practice" && levelFilter === lvl;
+                          const count = levelCounts[lvl];
+                          return (
+                            <button
+                              key={lvl}
+                              type="button"
+                              data-testid={`lc-filter-${lvl}`}
+                              aria-pressed={active}
+                              onClick={() => handleChangeLevel(lvl)}
+                              className={cn(
+                                "relative inline-flex min-h-[40px] flex-col items-center justify-center rounded-lg px-1.5 text-[12px] font-medium whitespace-nowrap transition-colors touch-manipulation focus-visible:outline-2 focus-visible:outline-ring",
+                                active
+                                  ? "font-semibold text-foreground"
+                                  : "text-muted-foreground hover:text-foreground"
+                              )}
+                            >
+                              {active ? (
+                                <span
+                                  aria-hidden="true"
+                                  className="pointer-events-none absolute inset-0 z-0 rounded-lg bg-background shadow-xs ring-1 ring-border"
+                                />
+                              ) : null}
+                              <span className="relative z-10 leading-tight">
+                                {lvl}
+                              </span>
+                              <span className="relative z-10 font-mono text-[10px] opacity-70 tabular-nums">
+                                {count}
+                              </span>
+                            </button>
+                          );
+                        })}
+                      </div>
                     </div>
 
                     <div className="h-[3px] w-full overflow-hidden rounded-full bg-foreground/[0.08]">
                       <div
                         style={{
-                          transform: `scaleX(${progressRatio})`,
+                          transform: `scaleX(${
+                            viewMode === "levels"
+                              ? LISTENING_PASSAGES.length > 0
+                                ? globalStats.masteredCount /
+                                  LISTENING_PASSAGES.length
+                                : 0
+                              : progressRatio
+                          })`,
                         }}
                         className="h-full w-full origin-left rounded-full bg-teal-600 transition-transform duration-300 dark:bg-teal-400"
                       />
@@ -1205,7 +1291,19 @@ export const ListeningComprehensionView = memo(
         {/* Sade Odaklı Üst Şerit: ← Geri · Başlık · ⋯ Seçenekler */}
         <div className="flex min-h-[44px] items-center justify-between gap-2">
           <div className="flex min-w-0 items-center gap-1.5">
-            {onBackToHome ? (
+            {viewMode === "practice" ? (
+              <m.button
+                type="button"
+                whileTap={{ scale: 0.92 }}
+                transition={SPRING_BUTTON}
+                data-testid="lc-back-to-levels-btn"
+                onClick={handleReturnToLevels}
+                aria-label="Seviyelere dön"
+                className="inline-flex h-10 w-10 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full text-foreground/80 transition-colors hover:bg-foreground/[0.06] hover:text-foreground focus-visible:outline-2 focus-visible:outline-ring"
+              >
+                <ArrowLeft className="h-5 w-5" aria-hidden="true" />
+              </m.button>
+            ) : onBackToHome ? (
               <m.button
                 type="button"
                 whileTap={{ scale: 0.92 }}
@@ -1227,11 +1325,15 @@ export const ListeningComprehensionView = memo(
               <h2 className="truncate text-[16px] font-semibold tracking-[-0.015em] text-foreground sm:text-[17px]">
                 Dinle ve Anla
               </h2>
-              {levelFilter !== "ALL" ? (
+              {viewMode === "practice" ? (
                 <span className="shrink-0 font-mono text-[12px] font-semibold text-teal-700 dark:text-teal-300">
-                  · {levelFilter}
+                  · {levelFilter === "ALL" ? "Tümü" : levelFilter}
                 </span>
-              ) : null}
+              ) : (
+                <span className="shrink-0 font-mono text-[12px] text-muted-foreground tabular-nums">
+                  · A1–C2
+                </span>
+              )}
             </div>
           </div>
 
@@ -1250,7 +1352,7 @@ export const ListeningComprehensionView = memo(
             className="glass-control relative inline-flex h-10 w-10 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full text-foreground/80 hover:text-foreground focus-visible:outline-2 focus-visible:outline-ring"
           >
             <MoreHorizontal className="h-5 w-5" aria-hidden="true" />
-            {levelFilter !== "ALL" ? (
+            {viewMode === "practice" && levelFilter !== "ALL" ? (
               <span
                 aria-hidden="true"
                 className="absolute top-2 right-2 h-2 w-2 rounded-full bg-teal-500"
@@ -1260,7 +1362,143 @@ export const ListeningComprehensionView = memo(
         </div>
 
         <AnimatePresence mode="wait" initial={false}>
-          {showSummary ? (
+          {viewMode === "levels" ? (
+            <m.section
+              key="lc-level-hub"
+              data-testid="lc-level-hub"
+              aria-label="Dinle ve Anla seviye kategorileri"
+              initial={{ opacity: 0, y: 6 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -4 }}
+              transition={{ duration: 0.16, ease: EASE_OUT_EXPO }}
+              className="space-y-3 sm:space-y-4"
+            >
+              {/* Sessiz Özet Satırı */}
+              <div className="flex items-baseline justify-between gap-2 px-1">
+                <p className="text-[13px] font-medium text-muted-foreground">
+                  Seviyene göre seç ve dinlemeye başla
+                </p>
+                <span
+                  data-testid="lc-hub-total-meta"
+                  className="shrink-0 font-mono text-[11.5px] text-muted-foreground tabular-nums"
+                >
+                  {globalStats.masteredCount > 0
+                    ? `${globalStats.masteredCount}/${LISTENING_PASSAGES.length} kavrandı`
+                    : `${LISTENING_PASSAGES.length} parça`}
+                </span>
+              </div>
+
+              {/* A1–C2 Mimari Seviye Izgarası */}
+              <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3">
+                {levelSummaries.map((item) => {
+                  const ratio = item.total > 0 ? item.mastered / item.total : 0;
+                  const isRecommended =
+                    recommendedLevel.level === item.level &&
+                    (recommendedLevel.isResume || item.level === "A1");
+                  const isCompleted =
+                    item.total > 0 && item.mastered >= item.total;
+
+                  return (
+                    <m.button
+                      key={item.level}
+                      type="button"
+                      whileTap={{ scale: 0.98 }}
+                      transition={SPRING_BUTTON}
+                      data-testid={`lc-level-card-${item.level}`}
+                      onClick={() => handleOpenLevel(item.level)}
+                      className="glass-card group flex min-h-[118px] flex-col justify-between rounded-2xl p-3.5 text-left transition-[border-color,background-color] duration-150 hover:border-foreground/22 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring touch-manipulation sm:min-h-[126px] sm:p-4"
+                    >
+                      <div className="flex items-center justify-between gap-2">
+                        <span
+                          aria-hidden="true"
+                          className={cn(
+                            "flex h-8 min-w-[36px] items-center justify-center rounded-xl px-2 font-mono text-[12px] font-semibold tracking-tight transition-colors duration-150",
+                            isCompleted
+                              ? "bg-teal-600 text-white dark:bg-teal-400 dark:text-slate-950"
+                              : isRecommended
+                                ? "bg-primary text-primary-foreground"
+                                : "bg-secondary text-foreground/90 group-hover:bg-foreground/10 group-hover:text-foreground"
+                          )}
+                        >
+                          {item.level}
+                        </span>
+
+                        <span className="flex shrink-0 items-center gap-1 font-mono text-[11.5px] text-muted-foreground tabular-nums">
+                          <span
+                            className={
+                              item.mastered > 0
+                                ? "font-semibold text-teal-700 dark:text-teal-300"
+                                : undefined
+                            }
+                          >
+                            {item.mastered}
+                          </span>
+                          <span className="opacity-45">/</span>
+                          <span>{item.total}</span>
+                          <ChevronRight
+                            className="ml-0.5 h-3.5 w-3.5 text-muted-foreground/45 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:text-foreground"
+                            aria-hidden="true"
+                          />
+                        </span>
+                      </div>
+
+                      <div className="mt-3 space-y-1">
+                        <div className="truncate text-[14.5px] font-semibold tracking-[-0.015em] text-foreground sm:text-[15px]">
+                          {item.titleTr}
+                        </div>
+                        <p className="line-clamp-2 text-[11.5px] leading-snug text-muted-foreground sm:text-[12px]">
+                          {item.subtitleTr}
+                        </p>
+                      </div>
+
+                      <div
+                        aria-hidden="true"
+                        className="mt-3 h-[3px] w-full overflow-hidden rounded-full bg-foreground/[0.08]"
+                      >
+                        <div
+                          style={{
+                            transform: `scaleX(${ratio})`,
+                          }}
+                          className="h-full w-full origin-left rounded-full bg-teal-600 transition-transform duration-300 dark:bg-teal-400"
+                        />
+                      </div>
+                    </m.button>
+                  );
+                })}
+              </div>
+
+              {/* Sessiz Alt Geçiş: Tüm 120 Parça */}
+              <m.button
+                type="button"
+                whileTap={{ scale: 0.99 }}
+                transition={SPRING_BUTTON}
+                data-testid="lc-open-all-btn"
+                onClick={() => handleOpenLevel("ALL")}
+                className="glass-card group flex min-h-[52px] w-full items-center justify-between gap-3 rounded-2xl px-4 py-3 text-left transition-colors hover:border-foreground/22 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring touch-manipulation"
+              >
+                <div className="flex min-w-0 items-center gap-3">
+                  <span
+                    aria-hidden="true"
+                    className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-secondary text-foreground/85 transition-colors group-hover:bg-foreground/10"
+                  >
+                    <Headphones className="h-4 w-4" strokeWidth={1.9} />
+                  </span>
+                  <div className="min-w-0">
+                    <div className="truncate text-[13.5px] font-semibold text-foreground">
+                      Tüm seviyeler · Sıralı akış
+                    </div>
+                    <div className="truncate text-[11.5px] text-muted-foreground">
+                      A1&apos;den C2&apos;ye {LISTENING_PASSAGES.length} gerçek hayat parçası
+                    </div>
+                  </div>
+                </div>
+                <ChevronRight
+                  className="h-4 w-4 shrink-0 text-muted-foreground/55 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:text-foreground"
+                  aria-hidden="true"
+                />
+              </m.button>
+            </m.section>
+          ) : showSummary ? (
             <m.section
               key="lc-summary"
               data-testid="lc-summary-card"
@@ -1274,7 +1512,9 @@ export const ListeningComprehensionView = memo(
                 <Check className="h-6 w-6" aria-hidden="true" />
               </div>
               <p className="font-mono text-xs text-muted-foreground">
-                {levelFilter === "ALL" ? "20 Parça" : `${levelFilter} Seviyesi`}{" "}
+                {levelFilter === "ALL"
+                  ? `${LISTENING_PASSAGES.length} Parça`
+                  : `${levelFilter} Seviyesi`}{" "}
                 · Dinle ve Anla
               </p>
               <h2 className="mt-1.5 text-2xl font-semibold tracking-tight text-foreground">
@@ -1303,15 +1543,14 @@ export const ListeningComprehensionView = memo(
                   <RotateCcw className="h-4 w-4" aria-hidden="true" />
                   <span>Baştan dinle</span>
                 </m.button>
-                {levelFilter !== "ALL" ? (
-                  <button
-                    type="button"
-                    onClick={() => handleChangeLevel("ALL")}
-                    className="glass-control inline-flex min-h-[46px] items-center justify-center rounded-xl px-5 text-sm font-medium text-foreground"
-                  >
-                    Tüm 20 parçayı gör
-                  </button>
-                ) : null}
+                <button
+                  type="button"
+                  data-testid="lc-summary-levels-btn"
+                  onClick={handleReturnToLevels}
+                  className="glass-control inline-flex min-h-[46px] items-center justify-center rounded-xl px-5 text-sm font-medium text-foreground"
+                >
+                  Seviyelere dön
+                </button>
               </div>
             </m.section>
           ) : (
@@ -2010,12 +2249,34 @@ export const ListeningComprehensionView = memo(
                 ) : null}
               </AnimatePresence>
 
-              {/* 4. Kompakt Parça Gezgini (1–20 hızlı atlama — ekranın altında sessiz durur) */}
+              {/* 4. Kompakt Parça Gezgini (Seviyede 1–20, Tümü modunda akıllı pencere) */}
               <nav
                 aria-label="Parça gezgini"
                 className="flex flex-wrap items-center justify-center gap-1.5 pt-1 sm:gap-1"
               >
-                {filteredPassages.map((p, idx) => {
+                {visibleDotIndices[0] > 0 ? (
+                  <>
+                    <button
+                      type="button"
+                      data-testid="lc-dot-0"
+                      onClick={() => navigateToIndex(0)}
+                      aria-label={`1. parça: ${filteredPassages[0].topicTr}`}
+                      className="inline-flex h-8 min-w-[31px] items-center justify-center rounded-lg border border-border/70 bg-card/60 font-mono text-[11.5px] font-medium text-muted-foreground tabular-nums transition-colors hover:text-foreground touch-manipulation focus-visible:outline-2 focus-visible:outline-ring sm:min-w-[30px]"
+                    >
+                      1
+                    </button>
+                    <span
+                      aria-hidden="true"
+                      className="px-0.5 font-mono text-[11px] text-muted-foreground/60"
+                    >
+                      …
+                    </span>
+                  </>
+                ) : null}
+
+                {visibleDotIndices.map((idx) => {
+                  const p = filteredPassages[idx];
+                  if (!p) return null;
                   const rec = progress.records[p.id];
                   const isCurrent = idx === safeIdx;
                   const mastered = Boolean(rec?.mastered);
@@ -2032,7 +2293,7 @@ export const ListeningComprehensionView = memo(
                       }`}
                       aria-current={isCurrent ? "step" : undefined}
                       className={cn(
-                        "inline-flex h-8 min-w-[31px] items-center justify-center rounded-lg font-mono text-[11.5px] font-medium tabular-nums transition-colors touch-manipulation focus-visible:outline-2 focus-visible:outline-ring sm:min-w-[30px]",
+                        "inline-flex h-8 min-w-[31px] items-center justify-center rounded-lg px-1.5 font-mono text-[11.5px] font-medium tabular-nums transition-colors touch-manipulation focus-visible:outline-2 focus-visible:outline-ring sm:min-w-[30px]",
                         isCurrent
                           ? "bg-primary font-semibold text-primary-foreground"
                           : mastered
@@ -2046,6 +2307,32 @@ export const ListeningComprehensionView = memo(
                     </button>
                   );
                 })}
+
+                {visibleDotIndices.length > 0 &&
+                visibleDotIndices[visibleDotIndices.length - 1] <
+                  filteredPassages.length - 1 ? (
+                  <>
+                    <span
+                      aria-hidden="true"
+                      className="px-0.5 font-mono text-[11px] text-muted-foreground/60"
+                    >
+                      …
+                    </span>
+                    <button
+                      type="button"
+                      data-testid={`lc-dot-${filteredPassages.length - 1}`}
+                      onClick={() =>
+                        navigateToIndex(filteredPassages.length - 1)
+                      }
+                      aria-label={`${filteredPassages.length}. parça: ${
+                        filteredPassages[filteredPassages.length - 1].topicTr
+                      }`}
+                      className="inline-flex h-8 min-w-[31px] items-center justify-center rounded-lg border border-border/70 bg-card/60 px-1.5 font-mono text-[11.5px] font-medium text-muted-foreground tabular-nums transition-colors hover:text-foreground touch-manipulation focus-visible:outline-2 focus-visible:outline-ring sm:min-w-[30px]"
+                    >
+                      {filteredPassages.length}
+                    </button>
+                  </>
+                ) : null}
               </nav>
             </m.div>
           )}

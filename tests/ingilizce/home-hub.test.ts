@@ -52,7 +52,7 @@ test("buildHomeFeatureSummaries returns 6 clean, honest summaries for a fresh us
   assert.equal(items[0].meta, "A1–C2 · 30 ünite");
   assert.equal(items[1].meta, "30 modül · SRS");
   assert.equal(items[2].meta, "5 laboratuvar");
-  assert.equal(items[3].meta, "20 parça · A2–C1");
+  assert.equal(items[3].meta, "120 parça · A1–C2");
   assert.equal(items[4].meta, "4 şık · Sesli test");
   assert.equal(items[5].meta, "9.528 kayıt");
 });
@@ -125,7 +125,7 @@ test("buildHomeFeatureSummaries reflects live progress and due SRS mistakes accu
   assert.equal(byId["grammar-labs"].meta, "2 tamamlandı · 5 lab");
 
   assert.equal(byId["listening-comprehension"].tone, "teal");
-  assert.equal(byId["listening-comprehension"].meta, "1/20 kavrandı");
+  assert.equal(byId["listening-comprehension"].meta, "1/120 kavrandı");
 
   assert.equal(byId["audio-quiz"].tone, "teal");
   assert.equal(byId["audio-quiz"].meta, "%75 doğruluk · Seri 5");

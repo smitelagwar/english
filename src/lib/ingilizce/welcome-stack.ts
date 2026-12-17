@@ -1,13 +1,27 @@
-export type MetallicCardFinish = "platinum" | "champagne" | "obsidian";
+export type MetallicCardFinish =
+  | "revolut"
+  | "emerald"
+  | "platinum"
+  | "champagne"
+  | "sapphire"
+  | "obsidian";
 
 export interface WelcomeShowcaseCard {
   id: string;
   word: string;
+  ipa: string;
   tr: string;
   level: string;
   pos: string;
   example: string;
   finish: MetallicCardFinish;
+}
+
+export interface WelcomeCardDimensions {
+  width: number;
+  height: number;
+  stageHeight: number;
+  isShortViewport: boolean;
 }
 
 export interface WelcomeFanSlotPose {
@@ -22,6 +36,28 @@ export interface WelcomeFanSlotPose {
   zIndex: number;
 }
 
+export interface WelcomeHeroPose {
+  x: number;
+  y: number;
+  scale: number;
+  rotateZ: number;
+  rotateY: number;
+  rotateX: number;
+  opacity: number;
+}
+
+export interface WelcomeSpiralPlate {
+  index: number;
+  scale: number;
+  rotateDeg: number;
+  offsetX: number;
+  offsetY: number;
+  opacity: number;
+  rimOpacity: number;
+  fillTop: string;
+  fillBottom: string;
+}
+
 export interface WelcomeSwipeThrow {
   targetX: number;
   peakY: number;
@@ -33,63 +69,204 @@ export interface WelcomeSwipeThrow {
 }
 
 /**
- * Curated vocabulary showcase cards displayed on the brushed-metal entry stack.
- * Every entry reflects authentic high-value vocabulary in the app's lexicon.
+ * Curated vocabulary showcase cards displayed on the vertical anodized metal entry stage.
+ * Card 1 leads with the signature Revolut-inspired cobalt-to-magenta anodized satin finish,
+ * followed by curated luxury metallic finishes as the user swipes through the deck.
  */
 export const WELCOME_SHOWCASE_CARDS: readonly WelcomeShowcaseCard[] = [
   {
     id: "ephemeral",
     word: "ephemeral",
+    ipa: "/ɪˈfem.ər.əl/",
     tr: "kısa ömürlü, geçici",
     level: "C1",
     pos: "sıfat",
     example: "Fall light feels beautifully ephemeral.",
-    finish: "platinum",
+    finish: "revolut",
   },
   {
     id: "resilient",
     word: "resilient",
+    ipa: "/rɪˈzɪl.jənt/",
     tr: "dirençli, çabuk toparlanan",
     level: "B2",
     pos: "sıfat",
     example: "Daily practice builds resilient fluency.",
-    finish: "champagne",
+    finish: "emerald",
   },
   {
     id: "eloquent",
     word: "eloquent",
+    ipa: "/ˈel.ə.kwənt/",
     tr: "akıcı ve etkileyici",
     level: "C1",
     pos: "sıfat",
     example: "She gave an eloquent, calm answer.",
-    finish: "obsidian",
+    finish: "platinum",
   },
   {
     id: "serendipity",
     word: "serendipity",
+    ipa: "/ˌser.ənˈdɪp.ə.ti/",
     tr: "güzel tesadüf",
     level: "C2",
     pos: "isim",
     example: "Finding the right word feels like serendipity.",
-    finish: "platinum",
+    finish: "champagne",
   },
   {
     id: "luminous",
     word: "luminous",
+    ipa: "/ˈluː.mə.nəs/",
     tr: "ışıl ışıl, berrak",
     level: "C1",
     pos: "sıfat",
     example: "A luminous sky stretched above the coast.",
-    finish: "champagne",
+    finish: "sapphire",
   },
 ] as const;
 
 export const WELCOME_VISIBLE_STACK_COUNT = 5;
+export const WELCOME_SPIRAL_PLATE_COUNT = 13;
 
 /**
- * Computes the Plasma-inspired 3D angled fan coordinates for each slot (0 = front hero).
- * Cards fan cascading downward-left behind the front brushed-metal hero card,
- * keeping each top-left metallic corner crisp while receding smoothly into shadow.
+ * Computes responsive vertical (portrait) card dimensions and stage height so the
+ * sculpted vertical centerpiece card + architectural obsidian spiral + bold 2-line
+ * headline + high-contrast pill CTA fit comfortably across desktop, standard mobile,
+ * and compact mobile viewports without clipping.
+ */
+export function computeWelcomeCardDimensions(
+  isCompact: boolean,
+  viewportHeight = 844
+): WelcomeCardDimensions {
+  const safeHeight =
+    Number.isFinite(viewportHeight) && viewportHeight > 0 ? viewportHeight : 844;
+
+  if (isCompact) {
+    if (safeHeight < 740) {
+      return {
+        width: 192,
+        height: 278,
+        stageHeight: 330,
+        isShortViewport: true,
+      };
+    }
+    return {
+      width: 222,
+      height: 322,
+      stageHeight: 396,
+      isShortViewport: false,
+    };
+  }
+
+  if (safeHeight < 780) {
+    return {
+      width: 224,
+      height: 324,
+      stageHeight: 386,
+      isShortViewport: true,
+    };
+  }
+
+  return {
+    width: 256,
+    height: 370,
+    stageHeight: 454,
+    isShortViewport: false,
+  };
+}
+
+/**
+ * Computes the dramatic Act 1 macro zoomed-in entrance pose and settled 3D vertical
+ * centerpiece pose inspired by the Revolut Card Ready reveal:
+ * - Macro pose: large rotated card corner sweeping downward from upper edge
+ * - Settled pose: poised vertical perspective angled gracefully against the obsidian spiral
+ */
+export function computeWelcomeHeroEntrance(isCompact: boolean): {
+  macro: WelcomeHeroPose;
+  settled: WelcomeHeroPose;
+  cradleNext: WelcomeHeroPose;
+} {
+  return {
+    macro: {
+      x: isCompact ? -12 : -20,
+      y: isCompact ? -156 : -196,
+      scale: isCompact ? 2.22 : 2.32,
+      rotateZ: 34,
+      rotateY: -18,
+      rotateX: 16,
+      opacity: 1,
+    },
+    settled: {
+      x: 0,
+      y: isCompact ? -4 : 2,
+      scale: 1,
+      rotateZ: -9.5,
+      rotateY: -9.5,
+      rotateX: 7.5,
+      opacity: 1,
+    },
+    cradleNext: {
+      x: isCompact ? -6 : -8,
+      y: isCompact ? 4 : 10,
+      scale: 0.935,
+      rotateZ: -15.5,
+      rotateY: -12,
+      rotateX: 7,
+      opacity: 0.72,
+    },
+  };
+}
+
+/**
+ * Computes concentric sculpted matte-obsidian architectural spiral plates arranged
+ * behind the vertical hero card. Outer plates expand logarithmically while stepping
+ * cleanly in rotation so each plate's directional silver-graphite rim catches key light.
+ */
+export function computeWelcomeSpiralPlates(
+  plateCount: number = WELCOME_SPIRAL_PLATE_COUNT
+): WelcomeSpiralPlate[] {
+  const safeCount = Math.max(5, Math.min(20, Math.round(plateCount)));
+  const plates: WelcomeSpiralPlate[] = [];
+
+  for (let i = 0; i < safeCount; i += 1) {
+    const progress = i / Math.max(1, safeCount - 1);
+    // Exponential scale expansion creates genuine deep architectural perspective
+    const scale = Number((1.08 * Math.pow(1.132, i)).toFixed(4));
+    // Smooth clockwise rotational cascade radiating outward from behind the hero card
+    const rotateDeg = Number((-9.5 + (i + 1) * 11.4).toFixed(2));
+    // Gentle spiral pivot drift adds organic architectural motion
+    const rad = ((i + 1) * 14 * Math.PI) / 180;
+    const drift = i * 2.2;
+    const offsetX = Number((Math.cos(rad) * drift * 0.45).toFixed(2));
+    const offsetY = Number((Math.sin(rad) * drift * 0.35 + i * 1.4).toFixed(2));
+
+    // Inner plates are crisp obsidian graphite; outer plates recede smoothly into darkness
+    const opacity = Number(Math.max(0.24, 1 - progress * 0.64).toFixed(3));
+    const rimOpacity = Number(Math.max(0.055, 0.24 - progress * 0.165).toFixed(3));
+
+    const topShade = Math.round(33 - progress * 15);
+    const botShade = Math.round(10 - progress * 5);
+
+    plates.push({
+      index: i,
+      scale,
+      rotateDeg,
+      offsetX,
+      offsetY,
+      opacity,
+      rimOpacity,
+      fillTop: `rgb(${topShade}, ${topShade + 1}, ${topShade + 4})`,
+      fillBottom: `rgb(${botShade}, ${botShade}, ${botShade + 2})`,
+    });
+  }
+
+  return plates;
+}
+
+/**
+ * Computes the sculpted 3D portrait fan coordinates for each slot (0 = front hero).
+ * Preserved as a pure geometric helper for fanned deck inspection and unit test contracts.
  */
 export function computeWelcomeFanSlot(
   slotIndex: number,
@@ -100,30 +277,28 @@ export function computeWelcomeFanSlot(
     Math.min(WELCOME_VISIBLE_STACK_COUNT - 1, Math.round(slotIndex))
   );
 
-  // Compact mobile (375-430px) vs expansive desktop stage
-  const baseX = isCompact ? 38 : 54;
-  const baseY = isCompact ? -10 : -8;
-  const stepX = isCompact ? 32 : 44;
-  const stepY = isCompact ? 14 : 16;
+  const baseX = isCompact ? 40 : 66;
+  const baseY = isCompact ? -6 : 2;
+  const stepX = isCompact ? 29 : 46;
+  const stepY = isCompact ? 9 : 11;
 
-  // Non-linear slight compression for deeper cards creates authentic optical perspective
-  const depthCurve = clamped === 0 ? 0 : clamped - 0.045 * clamped * (clamped - 1);
+  const depthCurve = clamped === 0 ? 0 : clamped - 0.04 * clamped * (clamped - 1);
 
   return {
     x: Math.round(baseX - depthCurve * stepX),
     y: Math.round(baseY + depthCurve * stepY),
-    rotateZ: Number((19 - clamped * 4.4).toFixed(2)),
-    rotateY: Number((-16 - clamped * 2.2).toFixed(2)),
-    rotateX: Number((8 - clamped * 0.8).toFixed(2)),
-    scale: Number((1 - clamped * 0.056).toFixed(4)),
-    opacity: Number(Math.max(0.28, 1 - clamped * 0.16).toFixed(3)),
-    brightness: Number(Math.max(0.42, 1 - clamped * 0.145).toFixed(3)),
+    rotateZ: Number((9.5 - clamped * 6.0).toFixed(2)),
+    rotateY: Number((-11.5 - clamped * 2.1).toFixed(2)),
+    rotateX: Number((5.2 - clamped * 0.65).toFixed(2)),
+    scale: Number((1 - clamped * 0.052).toFixed(4)),
+    opacity: Number(Math.max(0.38, 1 - clamped * 0.145).toFixed(3)),
+    brightness: Number(Math.max(0.46, 1 - clamped * 0.132).toFixed(3)),
     zIndex: WELCOME_VISIBLE_STACK_COUNT - clamped,
   };
 }
 
 /**
- * Computes the compressed initial pose before the Act 1 dramatic fan reveal.
+ * Computes the compressed initial pose before a deck reveal.
  */
 export function computeWelcomeRevealOrigin(
   slotIndex: number,
@@ -131,45 +306,45 @@ export function computeWelcomeRevealOrigin(
 ): Pick<WelcomeFanSlotPose, "x" | "y" | "rotateZ" | "rotateY" | "scale" | "opacity"> {
   const clamped = Math.max(0, Math.min(WELCOME_VISIBLE_STACK_COUNT - 1, slotIndex));
   return {
-    x: isCompact ? -12 - clamped * 4 : -18 - clamped * 6,
-    y: (isCompact ? 56 : 74) + clamped * 6,
-    rotateZ: 6 - clamped * 1.2,
-    rotateY: -24,
-    scale: Number((0.86 - clamped * 0.035).toFixed(3)),
+    x: isCompact ? -10 - clamped * 4 : -16 - clamped * 6,
+    y: (isCompact ? 52 : 68) + clamped * 6,
+    rotateZ: 3 - clamped * 1.4,
+    rotateY: -22,
+    scale: Number((0.86 - clamped * 0.032).toFixed(3)),
     opacity: 0,
   };
 }
 
 /**
- * Computes the directional exit arc when the top card is swiped left (-1: Tekrarla)
- * or right (+1: Biliyorum), either via live auto-choreography or user drag.
+ * Computes the directional exit arc when the top vertical card is swiped left
+ * (-1: Tekrarla) or right (+1: Biliyorum), either via auto-choreography or user drag.
  */
 export function computeWelcomeSwipeThrow(
   direction: 1 | -1,
   cardWidth: number,
   reducedMotion = false
 ): WelcomeSwipeThrow {
-  const safeWidth = Math.max(220, Math.min(440, cardWidth || 280));
+  const safeWidth = Math.max(180, Math.min(440, cardWidth || 236));
   if (reducedMotion) {
     return {
-      targetX: direction * 28,
+      targetX: direction * 26,
       peakY: 0,
       endY: 0,
-      targetRotateZ: 19,
-      targetRotateY: -16,
+      targetRotateZ: -9.5,
+      targetRotateY: -9.5,
       targetScale: 0.96,
       duration: 0.16,
     };
   }
 
   return {
-    targetX: direction * Math.round(Math.max(320, safeWidth * 1.48)),
-    peakY: -22,
-    endY: direction === 1 ? 38 : 26,
-    targetRotateZ: direction === 1 ? 35 : -19,
-    targetRotateY: direction === 1 ? 10 : -28,
-    targetScale: 0.93,
-    duration: 0.68,
+    targetX: direction * Math.round(Math.max(320, safeWidth * 1.62)),
+    peakY: -24,
+    endY: direction === 1 ? 30 : 26,
+    targetRotateZ: direction === 1 ? 24 : -28,
+    targetRotateY: direction === 1 ? 14 : -24,
+    targetScale: 0.91,
+    duration: 0.64,
   };
 }
 
@@ -235,7 +410,7 @@ export function getVisibleWelcomeCards(
 }
 
 /**
- * Decides whether the Plasma-style interactive welcome stack should open on app boot.
+ * Decides whether the interactive welcome intro should open on app boot.
  * Deep links (`?deck=...`, `?mode=...`) and `?autostart=1` bypass directly into the app.
  */
 export function shouldShowWelcomeIntro(search: string): boolean {

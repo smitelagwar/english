@@ -575,10 +575,50 @@ button,
   will-change: transform, opacity;
 }
 
+@keyframes welcome-spiral-drift {
+  0% {
+    transform: rotate(0deg) translateZ(0);
+  }
+  50% {
+    transform: rotate(6.5deg) translateZ(0);
+  }
+  100% {
+    transform: rotate(0deg) translateZ(0);
+  }
+}
+
+.welcome-spiral-drift {
+  animation: welcome-spiral-drift 20s ease-in-out infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+@keyframes welcome-hero-breathe {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -5px, 0);
+  }
+}
+
+.welcome-hero-breathe {
+  animation: welcome-hero-breathe 5.2s ease-in-out infinite;
+  will-change: transform;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .welcome-metallic-sheen {
     animation: none;
     opacity: 0;
+  }
+
+  .welcome-spiral-drift,
+  .welcome-hero-breathe {
+    animation: none;
+    transform: none;
   }
 }
 

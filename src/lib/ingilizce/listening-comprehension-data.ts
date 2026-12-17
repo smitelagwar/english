@@ -1,78 +1,25 @@
-export type ListeningLevel = "A2" | "B1" | "B2" | "C1";
+import { LISTENING_PASSAGES_A1_A2 } from "./listening-comprehension-a1-a2";
+import { LISTENING_PASSAGES_B1_B2 } from "./listening-comprehension-b1-b2";
+import { LISTENING_PASSAGES_C1_C2 } from "./listening-comprehension-c1-c2";
+import type { ListeningPassage } from "./listening-comprehension-types";
 
-export type ListeningSkillId =
-  | "self-correction"
-  | "real-cause"
-  | "contrast"
-  | "negation-scope"
-  | "condition-time"
-  | "speaker-attitude"
-  | "precision-detail";
-
-export interface ListeningSentence {
-  /** Doğal akışlı İngilizce cümle (TTS ile cümle cümle seslendirilir) */
-  en: string;
-  /**
-   * Ana dili İngilizce olan bir konuşmacının tane tane ve doğal okurken kullandığı
-   * anlam ve nefes öbekleri (Thought Groups / Rhythm Groups).
-   * KURAL: İleride eklenecek her yeni parçada (lc-21+) her cümle için özenle elle yazılmalıdır.
-   * Öbeklerin boşlukla birleştirilmiş hâli `en` metniyle birebir örtüşmelidir.
-   */
-  breathGroups: readonly string[];
-  /** Cümlenin doğal Türkçe karşılığı (cevap sonrası transkriptte gösterilir) */
-  tr: string;
-}
-
-export interface ListeningOption {
-  /** Kullanıcıya gösterilen yakın anlamlı Türkçe seçenek */
-  textTr: string;
-  /** Öğretmen notu: Bu seçeneğin neden doğru ya da neden çeldirici olduğu */
-  whyTr: string;
-}
-
-export interface ListeningPassage {
-  id: string;
-  level: ListeningLevel;
-  topicTr: string;
-  skill: ListeningSkillId;
-  /** Dinlemeden önce isteğe bağlı açılabilecek odak ipucu (cevabı ele vermez) */
-  listeningLensTr: string;
-  /** 2–4 bağlantılı, doğal İngilizce cümle */
-  sentences: readonly ListeningSentence[];
-  /** Dinleme sonrası sorulan kavrama sorusu */
-  questionTr: string;
-  /** Tam olarak 3 adet birbirine yakın, özenle kurulmuş seçenek */
-  options: readonly [ListeningOption, ListeningOption, ListeningOption];
-  /** Doğru seçeneğin indeksi (0, 1 veya 2) */
-  correctIndex: 0 | 1 | 2;
-  /** Cevabı belirleyen kritik İngilizce parça (transkriptte vurgulanır) */
-  keyEvidenceEn: string;
-  /** Kısa, net öğretmen özeti */
-  teacherNoteTr: string;
-}
-
-export const LISTENING_LEVEL_ORDER: readonly ListeningLevel[] = [
-  "A2",
-  "B1",
-  "B2",
-  "C1",
-] as const;
-
-export const LISTENING_SKILL_LABELS: Record<ListeningSkillId, string> = {
-  "self-correction": "Fikir Değiştirme",
-  "real-cause": "Asıl Neden",
-  contrast: "Zıtlık ve Denge",
-  "negation-scope": "İstisna ve Sınır",
-  "condition-time": "Koşul ve Zaman",
-  "speaker-attitude": "Tutum ve İma",
-  "precision-detail": "Ayrıntı Kesinliği",
-};
+export {
+  LISTENING_LEVEL_META,
+  LISTENING_LEVEL_ORDER,
+  LISTENING_SKILL_LABELS,
+  type ListeningLevel,
+  type ListeningLevelMeta,
+  type ListeningOption,
+  type ListeningPassage,
+  type ListeningSentence,
+  type ListeningSkillId,
+} from "./listening-comprehension-types";
 
 /**
- * 20 adet öğretmen titizliğiyle hazırlanmış çok cümleli dinleme kavrama senaryosu.
- * Yeni parçalar ileride doğrudan bu diziye eklenerek sistem zahmetsizce genişletilebilir.
+ * İlk 20 çekirdek dinleme kavrama senaryosu (lc-01 – lc-20).
+ * Mevcut kullanıcı ilerleme kayıtlarının kimlik uyumluluğu birebir korunur.
  */
-export const LISTENING_PASSAGES: readonly ListeningPassage[] = [
+const CORE_LISTENING_PASSAGES: readonly ListeningPassage[] = [
   // ─────────────────────────── A2 (4 Parça) ───────────────────────────
   {
     id: "lc-01",
@@ -1341,4 +1288,21 @@ export const LISTENING_PASSAGES: readonly ListeningPassage[] = [
     teacherNoteTr:
       "C1 eleştiri metinlerinde “Although [küçük çekince], that [özellik] makes ... far more [olumlu sonuç]” kalıbı olumlu ama nüanslı bir değerlendirme taşır.",
   },
+];
+
+/**
+ * A1'den C2'ye her seviyede tam 20 adet olmak üzere toplam 120 adet
+ * Amerikan İngilizcesi çok cümleli dinleme kavrama parçası (360 cümle).
+ */
+export const LISTENING_PASSAGES: readonly ListeningPassage[] = [
+  ...LISTENING_PASSAGES_A1_A2.filter((p) => p.level === "A1"),
+  ...CORE_LISTENING_PASSAGES.filter((p) => p.level === "A2"),
+  ...LISTENING_PASSAGES_A1_A2.filter((p) => p.level === "A2"),
+  ...CORE_LISTENING_PASSAGES.filter((p) => p.level === "B1"),
+  ...LISTENING_PASSAGES_B1_B2.filter((p) => p.level === "B1"),
+  ...CORE_LISTENING_PASSAGES.filter((p) => p.level === "B2"),
+  ...LISTENING_PASSAGES_B1_B2.filter((p) => p.level === "B2"),
+  ...CORE_LISTENING_PASSAGES.filter((p) => p.level === "C1"),
+  ...LISTENING_PASSAGES_C1_C2.filter((p) => p.level === "C1"),
+  ...LISTENING_PASSAGES_C1_C2.filter((p) => p.level === "C2"),
 ];

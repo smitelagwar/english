@@ -818,7 +818,7 @@ export function buildClientCacheKey(
             .map((g) => g.trim().split(/\s+/).filter(Boolean).length)
             .join("-")}`
         : "";
-    deliveryTag = `::darticulated-v2${groupSig}`;
+    deliveryTag = `::darticulated-v3${groupSig}`;
   }
   return `local-neural-v4::${voice}::${accent}::r${normalizeRateBucket(rate)}::p${posTag}${deliveryTag}::${text}`;
 }

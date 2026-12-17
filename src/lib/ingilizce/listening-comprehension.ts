@@ -1,7 +1,9 @@
 import {
+  LISTENING_LEVEL_META,
   LISTENING_LEVEL_ORDER,
   LISTENING_PASSAGES,
   type ListeningLevel,
+  type ListeningLevelMeta,
   type ListeningPassage,
 } from "./listening-comprehension-data";
 import type { SpeechDeliveryStyle } from "./speech-pronunciation";
@@ -247,15 +249,132 @@ export function countPassagesByLevel(
 ): Record<ListeningLevelFilter, number> {
   const counts: Record<ListeningLevelFilter, number> = {
     ALL: passages.length,
+    A1: 0,
     A2: 0,
     B1: 0,
     B2: 0,
     C1: 0,
+    C2: 0,
   };
   for (const p of passages) {
     counts[p.level] += 1;
   }
   return counts;
+}
+
+export interface ListeningLevelSummary extends ListeningLevelMeta {
+  total: number;
+  mastered: number;
+  attempted: number;
+  firstUnmasteredIndex: number;
+}
+
+/**
+ * A1–C2 seviye seçim ekranı için her seviyenin toplam parça sayısını,
+ * kavranan parça sayısını ve ilk çözülmemiş parça indeksini saf olarak hesaplar.
+ */
+export function computeLevelMasterySummaries(
+  progress: ListeningComprehensionProgress,
+  passages: readonly ListeningPassage[] = LISTENING_PASSAGES
+): ListeningLevelSummary[] {
+  return LISTENING_LEVEL_ORDER.map((level) => {
+    const meta = LISTENING_LEVEL_META[level];
+    const items = passages.filter((p) => p.level === level);
+    let mastered = 0;
+    let attempted = 0;
+    let firstUnmasteredIndex = -1;
+
+    items.forEach((p, idx) => {
+      const rec = progress.records[p.id];
+      if (rec) {
+        attempted += 1;
+        if (rec.mastered) {
+          mastered += 1;
+        } else if (firstUnmasteredIndex === -1) {
+          firstUnmasteredIndex = idx;
+        }
+      } else if (firstUnmasteredIndex === -1) {
+        firstUnmasteredIndex = idx;
+      }
+    });
+
+    return {
+      ...meta,
+      total: items.length,
+      mastered,
+      attempted,
+      firstUnmasteredIndex: firstUnmasteredIndex === -1 ? 0 : firstUnmasteredIndex,
+    };
+  });
+}
+
+/**
+ * Seçilen seviyedeki parçalar içinde kullanıcının henüz kavramadığı ilk parçayı bulur.
+ * Tümü kavrandıysa baştan (0) başlatır.
+ */
+export function findResumePassageIndex(
+  passages: readonly ListeningPassage[],
+  progress: ListeningComprehensionProgress
+): number {
+  const idx = passages.findIndex((p) => !progress.records[p.id]?.mastered);
+  return idx >= 0 ? idx : 0;
+}
+
+/**
+ * Kullanıcının en son çalıştığı (ve henüz bitirmediği) seviyeyi bulur;
+ * hiç başlanmamışsa A1 önerir.
+ */
+export function findRecommendedListeningLevel(
+  progress: ListeningComprehensionProgress,
+  passages: readonly ListeningPassage[] = LISTENING_PASSAGES
+): { level: ListeningLevel; isResume: boolean } {
+  const summaries = computeLevelMasterySummaries(progress, passages);
+  let latestLevel: ListeningLevel | null = null;
+  let latestTime = -1;
+
+  for (const p of passages) {
+    const rec = progress.records[p.id];
+    if (!rec) continue;
+    if (rec.updatedAt > latestTime) {
+      latestTime = rec.updatedAt;
+      latestLevel = p.level;
+    }
+  }
+
+  if (latestLevel) {
+    const latestSummary = summaries.find((s) => s.level === latestLevel);
+    if (latestSummary && latestSummary.mastered < latestSummary.total) {
+      return { level: latestLevel, isResume: true };
+    }
+    const nextIncomplete = summaries.find((s) => s.mastered < s.total);
+    if (nextIncomplete) {
+      return { level: nextIncomplete.level, isResume: true };
+    }
+    return { level: latestLevel, isResume: true };
+  }
+
+  return { level: LISTENING_LEVEL_ORDER[0], isResume: false };
+}
+
+/**
+ * Alt hızlı geçiş çubuğunda çok sayıda parça varken (ör. "Tümü" = 120)
+ * yalnızca aktif parça çevresinde kompakt bir pencere döndürür.
+ */
+export function buildVisiblePassageDotIndices(
+  total: number,
+  activeIndex: number,
+  maxVisible = 20
+): number[] {
+  if (total <= 0) return [];
+  if (total <= maxVisible) {
+    return Array.from({ length: total }, (_, i) => i);
+  }
+  const safeActive = Math.max(0, Math.min(total - 1, activeIndex));
+  const half = Math.floor(maxVisible / 2);
+  let start = Math.max(0, safeActive - half);
+  const end = Math.min(total, start + maxVisible);
+  start = Math.max(0, end - maxVisible);
+  return Array.from({ length: end - start }, (_, i) => start + i);
 }
 
 export function computeListeningStats(
@@ -343,9 +462,10 @@ export function splitSentenceWithEvidence(
   return [{ text: sentenceEn, highlighted: false }];
 }
 
-export { LISTENING_LEVEL_ORDER, LISTENING_PASSAGES };
+export { LISTENING_LEVEL_META, LISTENING_LEVEL_ORDER, LISTENING_PASSAGES };
 export type {
   ListeningLevel,
+  ListeningLevelMeta,
   ListeningOption,
   ListeningPassage,
   ListeningSentence,

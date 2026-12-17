@@ -507,7 +507,7 @@ const PHONEME_PAUSE_PUNCT = new Set([
   "…",
 ]);
 
-const PHONEME_THOUGHT_GROUP_PUNCT = new Set([",", ";", ":"]);
+const PHONEME_THOUGHT_GROUP_PUNCT = new Set([",", ";", ":", "—", "–"]);
 const GROUP_END_PUNCT_RE = /[,;:—–.!?…]$/;
 
 /**
@@ -528,7 +528,7 @@ export function formatThoughtGroupsForSpeech(
   let out = cleaned[0];
   for (let i = 1; i < cleaned.length; i += 1) {
     const next = cleaned[i];
-    if (GROUP_END_PUNCT_RE.test(out)) {
+    if (GROUP_END_PUNCT_RE.test(out) || /^[—–,.;:!?…]/.test(next)) {
       out = `${out} ${next}`;
     } else {
       out = `${out}, ${next}`;
@@ -544,10 +544,13 @@ export function formatThoughtGroupsForSpeech(
 
 /**
  * Önceden anlam öbeklerine (`Thought Groups`) ayrılıp tek bütün hâlinde
- * fonemleştirilmiş İngilizce cümlede, öbek içi kelimeleri doğal akışında
- * bırakırken yalnızca öbek sınırlarındaki nefes duraklarına (`, ; :`)
- * kalibre edilmiş temiz mikro-nefes boşluğu ekler. Böylece öbek içi tamlamalar
- * bozulmaz, öbek araları ise doğal ve kolay takip edilebilir olur.
+ * fonemleştirilmiş İngilizce cümlede:
+ * 1) Öbek içi akışı doğal bırakır; artikel ("a", "the") gibi 1–2 fonemli
+ *    kısa kelimeleri robotlaştırmaz, ancak tamamen vurgusuz kalıp yutulma
+ *    riski taşıyan 3+ fonemli bağlaç/edat/yardımcı fiillere yumuşak ikincil
+ *    vurgu (`ˌ`) ekleyerek her kelimenin net duyulmasını sağlar.
+ * 2) Öbek sınırlarındaki nefes duraklarına (`, ; : — –`) kalibre edilmiş
+ *    temiz mikro-nefes boşluğu ekler; mevcut boşlukları asla üçlemez.
  */
 export function applyThoughtGroupPhonemeBreaths(
   phonemes: readonly string[],
@@ -558,16 +561,61 @@ export function applyThoughtGroupPhonemeBreaths(
     return [...phonemes];
   }
 
+  const supportsSecondaryStress = Boolean(phonemeIdMap["ˌ"]);
+
+  // Kelime boşluğu (" ") sınırlarından segmentlere ayırarak 3+ fonemli tamamen
+  // vurgusuz sözcüklere yumuşak ikincil vurgu (ˌ) ver; 1-2 fonemli artikelleri
+  // ("a", "the") doğal bağlı akışında bırak.
+  const lifted: string[] = [];
+  let segStart = 0;
+  for (let i = 0; i <= phonemes.length; i += 1) {
+    const isEnd = i === phonemes.length;
+    const isSpace = !isEnd && phonemes[i] === " ";
+    if (!isEnd && !isSpace) continue;
+
+    const seg = phonemes.slice(segStart, i);
+    if (seg.length > 0) {
+      const corePhonemeCount = seg.filter(
+        (p) => !PHONEME_PAUSE_PUNCT.has(p) && p !== "ː"
+      ).length;
+      if (
+        supportsSecondaryStress &&
+        corePhonemeCount >= 3 &&
+        !seg.includes("ˈ") &&
+        !seg.includes("ˌ")
+      ) {
+        const firstVowelIdx = seg.findIndex((p) => VOWEL_PHONEMES.has(p));
+        if (firstVowelIdx !== -1) {
+          const copy = [...seg];
+          copy.splice(firstVowelIdx, 0, "ˌ");
+          lifted.push(...copy);
+        } else {
+          lifted.push(...seg);
+        }
+      } else {
+        lifted.push(...seg);
+      }
+    }
+
+    if (isSpace) {
+      lifted.push(" ");
+    }
+    segStart = i + 1;
+  }
+
   const out: string[] = [];
-  for (let i = 0; i < phonemes.length; i += 1) {
-    const sym = phonemes[i];
+  for (let i = 0; i < lifted.length; i += 1) {
+    const sym = lifted[i];
     out.push(sym);
 
-    if (PHONEME_THOUGHT_GROUP_PUNCT.has(sym)) {
-      // Öbek sınırı işaretinden sonra tek boşluk varsa ikinci nefes boşluğu ekle (~220–265ms toplam doğal nefes)
-      if (phonemes[i + 1] === " ") {
+    if (PHONEME_THOUGHT_GROUP_PUNCT.has(sym) && i < lifted.length - 1) {
+      if (lifted[i + 1] === " " && lifted[i + 2] === " ") {
+        // Zaten çift nefes boşluğu varsa ekleme yapma.
+        continue;
+      }
+      if (lifted[i + 1] === " ") {
         out.push(" ");
-      } else if (i < phonemes.length - 1) {
+      } else {
         out.push(" ", " ");
       }
     }
@@ -978,14 +1026,19 @@ export function prepareBrowserSpeech(
   const normalized = prepareLexiconTextForSpeech(clean, lang);
   const utteranceKind = classifyUtterance(normalized);
 
-  if (utteranceKind === "sentence") {
+  const hasExplicitGroups = Boolean(breathGroups && breathGroups.length > 1);
+  if (
+    utteranceKind === "sentence" ||
+    (utteranceKind === "short-phrase" &&
+      delivery === "articulated" &&
+      hasExplicitGroups)
+  ) {
     if (delivery === "articulated") {
       const balancedRate =
         Math.round(Math.max(0.8, Math.min(0.92, clampedRate)) * 100) / 100;
-      const phrasedText =
-        breathGroups && breathGroups.length > 1
-          ? formatThoughtGroupsForSpeech(breathGroups)
-          : formatArticulatedBrowserSentence(normalized);
+      const phrasedText = hasExplicitGroups
+        ? formatThoughtGroupsForSpeech(breathGroups!)
+        : formatArticulatedBrowserSentence(normalized);
       return {
         text: phrasedText,
         rate: balancedRate,

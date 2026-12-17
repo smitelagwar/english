@@ -4,6 +4,78 @@
 
 ---
 
+## 2026-12-17 · `T-15` — Revolut Card Ready İlhamlı Dikey (Portre) Makro Açılış, 13 Katmanlı Obsidyen Mimari Spiral ve Saf Beyaz Hap CTA
+
+- **Ne istendi?**
+  - `https://60fps.design/shots/revolut-card-ready-animation` referansındaki sinematik etki ve sadelikte, dikey (portre) formatta ve üst düzey bir giriş ekranı (`WelcomeStackReveal`) tasarlanması.
+- **Neden istendi?**
+  - Kullanıcı giriş ekranının yalnızca statik bir kart destesi değil; açılışta dikkat çeken, dikey formda mimari derinlik ve lüks donanım hissi veren, tek bakışta ürünü anlatan akıcı bir vitrin olmasını istedi.
+- **Ne yapıldı?**
+  - **Referans Kare Analizi & Saf Geometri Motoru (`src/lib/ingilizce/welcome-stack.ts`, `src/index.css`):**
+    - `60fps.design/shots/revolut-card-ready-animation` referansı canlı tarayıcıda 4 anahtar karede incelendi (makro yakın plan köşe düşüşü → 3D geri çekilme & koyu katmanlı spiral açılışı → merkezde duran kart + 2 satırlı beyaz başlık + saf beyaz hap düğme).
+    - `computeWelcomeHeroEntrance(isCompact)` eklendi (`macro`: `scale 2.22–2.32, y -156/-196, rotateZ +34°` → `settled`: `scale 1, rotateZ -9.5°, rotateX 7.5°, rotateY -9.5°`).
+    - `computeWelcomeSpiralPlates(13)` eklendi: merkezdeki dikey kartın arkasından logaritmik büyüyen (`1.08 × 1.132^i`) ve saat yönünde (`+11.4°/adım`) kademelenen 13 mat obsidyen mimari plaka geometrisi üretir.
+    - `MetallicCardFinish` 6 seçkin saten-anotize kaplamaya genişletildi: ilk vitrin kartı `ephemeral` için Revolut ilhamlı kobalt→iris mor→saten pembe-kırmızı `"revolut"` kaplaması; kaydırdıkça `"emerald"` (`resilient`), `"platinum"` (`eloquent`), `"champagne"` (`serendipity`) ve `"sapphire"` (`luminous`) kaplamaları gelir.
+    - `src/index.css` içine saf GPU dönüşlü `.welcome-spiral-drift` (`rotate` + `translateZ(0)`, sürekli `scale` yeniden rasterleştirmesi olmadan) ve `.welcome-hero-breathe` eklendi (`prefers-reduced-motion` korumalı).
+  - **Sinematik Dikey Sahne & 3 Turlu Canlı Öz-Eleştiri Cilası (`src/components/ingilizce/welcome-stack-reveal.tsx`):**
+    - `ObsidianSpiralVortex` (`memo`): 13 mat obsidyen plakayı `0` SVG `feGaussianBlur` filtresi, `0` CSS `filter` ve `0` mobil `backdrop-blur` ile tek hafif vektör `<svg>` içinde çizer; 1. perde açılışında kartın makro düşüşüyle eşzamanlı (`scale 0.66 → 1, rotate -38° → 0°`) açılır.
+    - Masaüstünde DOM ref tabanlı sıfır `setState` 3D fare eğim paralaksı, 1:1 yatay parmak/fare kaydırma, sakin otomatik önizleme kaydırması, klavye kısayolları (`Enter`/`Space`/`ArrowDown`, `ArrowLeft`/`ArrowRight`), 2 satırlı net beyaz başlık (`Kartları kaydır,` / `kalıcı öğren`) ve Revolut'un imzası saf beyaz tam genişlik hap `Başla` düğmesi (`data-testid="welcome-enter-btn"`, dokunulan tam `(clientX, clientY)` noktasından `ShopifyPortalTransition` başlatır) kuruldu.
+    - **Canlı Tarayıcı Öz-Eleştiri Düzeltmeleri (4 Tur):**
+      1. Arka yuvadaki dik kutu çakışması ve kenardan taşan 2. kart kalabalığı kaldırıldı; sıradaki kart yalnızca sürükleme/kaydırma anında spiralin gözünden yükselir.
+      2. `ObsidianSpiralVortex` plaka başına 5 `<rect>` (65 öğe) yerine 2 `<rect>`'e (26 öğe, **%60 daha az GPU overdraw**), katman boyutu `min(152vmax, 1140px)` sınırına indirildi ve tam ekran gradient `transition-[background]` yeniden boyaması kaldırıldı.
+      3. Kompakt mobilde (`390×700`, `192×278` kart) `C1 · sıfat` ile `✓ Biliyorum` damgasının temas etmesini önleyen tipografi sıkılaştırması ve portre telefonda spiral kenar parlamasını belirginleştiren genişletilmiş vinyet eklendi.
+- **Nasıl doğrulandı?**
+  - `npx --yes tsx --test tests/ingilizce/*.test.ts`: **124/124 test geçti (14 suite · 12 dosya · 0 hata)** — `computeWelcomeHeroEntrance`, `computeWelcomeSpiralPlates(13)` monotonik ölçek/açı/opaklık ve `"revolut"` kaplama testleri dâhil.
+  - Canlı headless Chromium 4 turlu görsel ve işlevsel doğrulama (`1440×900` masaüstü + `390×844` standart mobil + `390×700` kompakt mobil): tüm ekranlarda `overflowX: false` (`390 === 390`), `blurCount: 0`, `svgRects: 26`, `Başla` düğmesi görünüm içinde (`816/844` ve `680/700`), `Başla` tıklamasıyla `ShopifyPortalTransition` → `Anasayfa` geçişi (`welcomeGone: true, hasA1: true`), `0` konsol hatası ve `0` uyarı.
+  - Final `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-17 · `T-14` — Giriş Ekranı Dikey (Portre) Albenili 3D Metalik Kart Yelpazesi
+
+- **Ne istendi?**
+  - Giriş ekranındaki (`WelcomeStackReveal`) 5 yatay fırçalanmış metalik kartın dikey (portre) formata çevrilmesi ve daha albenili, seçkin bir görsel işçilikle yeniden tasarlanması.
+- **Neden istendi?**
+  - Yatay kartlar (`284×186` / `376×240`) özellikle dikey mobil ekranlarda kısa kalıyor, örnek cümleleri tek satırda kesiyor ve lüks koleksiyon/metal kart hissini yeterince vurgulamıyordu.
+- **Ne yapıldı?**
+  - **Dikey Portre Oranları & 3D Yelpaze Geometrisi (`src/lib/ingilizce/welcome-stack.ts`):**
+    - `computeWelcomeCardDimensions(isCompact, viewportHeight)` saf yardımcısı eklendi: masaüstünde `252×364` (kısa masaüstünde `222×320`), standart mobilde `212×306`, kompakt mobilde (`< 740px` yükseklik) `184×266` dikey kart oranları ve kırpılmasız sahne yüksekliği hesaplanır.
+    - `computeWelcomeFanSlot` ve `computeWelcomeSwipeThrow` dikey kartlara göre yeniden kalibre edildi: ön kart zarif `+9.5°` eğimle durur, arka kartlar `-14.5°`'ye kadar gerçek bir el-yelpazesi yayında açılır; her arka kartın platin/şampanya/obsidyen sol metalik kenarı seçilir.
+    - 5 vitrin kartına özgün Amerikan İngilizcesi IPA fonetik transkripsiyonları (`ipa`) eklendi (`/ɪˈfem.ər.əl/`, `/rɪˈzɪl.jənt/`, `/ˈel.ə.kwənt/`, `/ˌser.ənˈdɪp.ə.ti/`, `/ˈluː.mə.nəs/`).
+  - **Albenili Dikey Metalik Kart İşçiliği & Eksiz Stüdyo Sahnesi (`src/components/ingilizce/welcome-stack-reveal.tsx`):**
+    - Mevcut 3 hafif fırçalanmış metal dokusu (`109,1 KB`, `0` CSS `filter`, `0` mobil `backdrop-blur`) korunarak her metal bitiş (`platinum`, `champagne`, `obsidian`) için özel dikey stüdyo ışığı, CNC üst/sol parlama kenarı (`topSpecLine`, `leftSpecLine`), ince lazer iç çerçeve (`inset-[9px]`/`inset-[11px]`), köşede sessiz `01`–`05` seri numarası, orta-üst açık fırçalanmış metal ışık alanı ve altta tam 2 satırlık kesintisiz örnek cümle düzeni kuruldu.
+    - `onEnterRef.current = onEnter` render içi ref yazımı `useLayoutEffect`'e taşındı (strict React Compiler uyumu).
+    - 1. tur canlı tarayıcı öz-eleştirisi sonrası 4 görsel kusur giderildi: üst başlık şeridi + IPA okunurluğu için kontrollü üst karartma ve `57%` alt anote geçişi, orta-üst fırçalanmış metal parlaması (`44% 34%`), yönlü yan ışıkların üst sahneye alınarak alt vinyetteki yatay çizginin tamamen yok edilmesi ve masaüstü dikey hizalamanın sıkılaştırılması.
+- **Nasıl doğrulandı?**
+  - `npx --yes tsx --test tests/ingilizce/*.test.ts`: **124/124 test geçti (14 suite · 12 dosya · 0 hata)** — yeni `computeWelcomeCardDimensions` portre oran ve IPA testleri dâhil.
+  - Canlı headless Chromium 2 turlu görsel doğrulama (`1440×900` masaüstü + `390×844` standart mobil + `390×700` kompakt mobil): tüm ekranlarda `scrollWidth === innerWidth`, `blurCount: 0`, `Başla` düğmesi ve etiketi kırpılmadan görünüm içinde, `ArrowRight` canlı kaydırma ve `welcome-enter-btn` → `Anasayfa` portal geçişi sorunsuz, `0` konsol hatası ve `0` uyarı.
+  - Final `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-17 · `T-13` — `Dinle ve Anla` A1–C2 Kategori Merkezi, +100 Gerçek Hayat US English Parçası (120 Parça / 360 Cümle) ve `Tane tane` v3 Telaffuz Yükseltmesi
+
+- **Ne istendi?**
+  - `Dinle ve Anla` bölümünün 100 yeni gerçek hayat örneğiyle genişletilmesi, A1'den C2'ye seviye kategorilerine ayrılıp girişte sade ve şık bir kategori arayüzünde sunulması, her örneğin Amerikan İngilizcesine göre titizlikle seçilmesi ve `Tane tane` telaffuz modunda üst düzey işçilik sağlanması.
+- **Neden istendi?**
+  - Önceki 20 parça yalnızca A2–C1 aralığını kapsıyordu; yeni başlayanlar (A1) ve ileri/ustalık düzeyindeki (C2) kullanıcılar kendi kapasitelerine uygun doğrudan bir giriş ekranına ve zengin günlük hayat dinleme repertuvarına ihtiyaç duyuyordu.
+- **Ne yapıldı?**
+  - **100 Yeni Gerçek Hayat US English Parçası (Toplam 120 Parça / 360 Cümle · Her Seviyede Tam 20):**
+    - Mevcut `lc-01`–`lc-20` kayıtları ve `ingilizce:listening-comprehension:v1` depolama şeması geriye dönük korunarak 4 modüler dosya eklendi: `listening-comprehension-types.ts`, `listening-comprehension-a1-a2.ts` (A1: `lc-21`–`lc-40`, A2: `lc-41`–`lc-56`), `listening-comprehension-b1-b2.ts` (B1: `lc-57`–`lc-70`, B2: `lc-71`–`lc-84`) ve `listening-comprehension-c1-c2.ts` (C1: `lc-85`–`lc-100`, C2: `lc-101`–`lc-120`); `listening-comprehension-data.ts` tüm 120 parçayı `A1 → C2` sırasında birleştirir.
+    - Her parça 3 bağlantılı Amerikan İngilizcesi cümlesi, elle tasarlanmış Thought Groups (`breathGroups`), birebir `keyEvidenceEn`, uzunluk ipucu vermeyen dengeli 3 şık (`[40, 40, 40]` genel dağılım, her seviyede `6–7`) ve öğretmen açıklamaları içerir; 13 C1/C2 cümlesindeki bitişik uzun tireler eSpeak/Piper fonemleştirme netliği için boşluklu (` — `) hâle getirildi ve `lc-109`/`lc-112` şık uzunluk dengesi sıkılaştırıldı.
+  - **Mimari A1–C2 Kategori Merkezi & Akıllı Devam (`listening-comprehension-view.tsx`, `listening-comprehension.ts`, `home-hub.ts`):**
+    - `Dinle ve Anla` varsayılan olarak `"levels"` (A1–C2 Kategori Merkezi) görünümünde açılır: 6 temiz kart (`Temel`, `Günlük`, `Orta`, `Orta-İleri`, `İleri`, `Ustalık`), her kartta `mastered / 20` ve 3px turkuaz ilerleme çubuğu + altta `"Tüm seviyeler · Sıralı akış"` düğmesi; `HomeHubView` `"120 parça · A1–C2"` meta bilgisini gösterir.
+    - Saf yardımcılar (`computeLevelMasterySummaries`, `findResumePassageIndex`, `findRecommendedListeningLevel`, `buildVisiblePassageDotIndices`) sayesinde seçilen seviye ilk kavranmamış parçadan açılır, alıştırmadaki `←` düğmesi A1–C2 merkezine döner, `"Tümü"` (120 parça) görünümünde kompakt 12'li kayan nokta penceresi çalışır ve `⋯` çekmecesinde 7 seviyeli (`Tümü` + `A1`–`C2`) hızlı geçiş bulunur.
+  - **`Tane tane` v3 Telaffuz Yükseltmesi (`speech-pronunciation.ts`, `speech.ts`):**
+    - Piper VITS `applyThoughtGroupPhonemeBreaths`: 1–2 fonemli artikellerin (`a`, `the`) doğal akışını bozmadan 3+ fonemli tamamen vurgusuz işlev kelimelerine hafif ikincil vurgu (`ˌ`) ekler; `—`/`–` tire sınırlarını çift boşluksuz nefeslendirir.
+    - Cihaz Sesi `prepareBrowserSpeech`: açık `breathGroups` dizisini kısa A1 (`short-phrase`) cümlelerinde de uygular; önbellek anahtarı `::darticulated-v3::` olarak güncellendi.
+- **Nasıl doğrulandı?**
+  - `npx --yes tsx --test tests/ingilizce/*.test.ts`: **124/124 test geçti (14 suite · 12 dosya · 0 hata)** — 120 parça / 360 cümle Thought Groups, TTS kısaltma/sembol filtresi, `us-english-corpus.test.ts` (%100 US English), Tane tane v3 ve Kategori Merkezi saf yardımcı testleri dâhil.
+  - Canlı headless Chromium denetimi (`1440×900` masaüstü + `390×844` mobil, koyu & açık tema): 1. tur ekran görüntüsü öz-eleştirisinde mobilde `C2 · Ustalık` alt başlığı ve `"Tüm seviyeler · Sıralı akış"` alt metnindeki üç nokta kırpılması yakalanıp kısaltıldı; 2. tur doğrulamasında sıfır kırpılma (`allSubClipped: false`), `1 / 20` canlı ilerleme çubuğu, `"Tüm seviyeler"` akıllı devam (`2 / 120` + 12'li nokta penceresi), `overflow: false`, `blurred: 0`, `ZERO_FAILED_REQUESTS` ve `0` konsol hatası doğrulandı.
+  - Final `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
 ## 2026-12-16 · `T-12` — Dürüst Çapraz Denetim, A1–C2 Seviye Doğrulaması, 120 Temel US Eklemesi ve 3 Bağımsız Kör Yeniden Denetim Turu
 
 - **Ne istendi?**

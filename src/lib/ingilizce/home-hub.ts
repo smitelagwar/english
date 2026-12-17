@@ -96,7 +96,7 @@ export function buildHomeFeatureSummaries(
   const listeningHasProgress = listeningStats.masteredCount > 0;
   const listeningMeta = listeningHasProgress
     ? `${listeningStats.masteredCount}/${LISTENING_PASSAGES.length} kavrandı`
-    : `${LISTENING_PASSAGES.length} parça · A2–C1`;
+    : `${LISTENING_PASSAGES.length} parça · A1–C2`;
 
   const audioQuizHasProgress = audioAccuracy !== null;
   const audioQuizMeta =

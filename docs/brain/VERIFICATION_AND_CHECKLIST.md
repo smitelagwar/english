@@ -40,7 +40,7 @@
 
 Aşağıdaki komutların tamamı **son kod değişikliğinden sonra** sıfır hata ile geçmelidir:
 
-1. **Tam Birim Test Paketi (12 dosya · 123 test):**
+1. **Tam Birim Test Paketi (12 dosya · 124 test):**
    ```bash
    npx --yes tsx --test tests/ingilizce/*.test.ts
    ```
