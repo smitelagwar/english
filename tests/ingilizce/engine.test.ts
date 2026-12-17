@@ -40,15 +40,20 @@ import {
   advanceWelcomeDeckIndex,
   computeNextAutoSwipeDirection,
   computeWelcomeCardDimensions,
+  computeWelcomeDragPhysics,
   computeWelcomeFanSlot,
   computeWelcomeHeroEntrance,
+  computeWelcomePromotionStart,
   computeWelcomeRevealOrigin,
+  computeWelcomeSpiralCanvasSize,
   computeWelcomeSpiralPlates,
   computeWelcomeSwipeThrow,
   getVisibleWelcomeCards,
   shouldCommitWelcomeSwipe,
   shouldDismissWelcomeBySwipeUp,
   shouldShowWelcomeIntro,
+  splitWelcomeSpiralLayers,
+  splitWelcomeSpiralThreeRings,
   WELCOME_SHOWCASE_CARDS,
   WELCOME_SPIRAL_PLATE_COUNT,
   WELCOME_VISIBLE_STACK_COUNT,
@@ -6511,6 +6516,75 @@ test("welcome-stack: 3D dikey metalik kart yelpazesi, sağa/sola kaydırma yör�
       assert.ok(p.rotateDeg > spiralPlates[i - 1].rotateDeg, "Spiral plakaları saat yönünde kademeli dönmeli");
     }
   }
+
+  // 0.75) 3 halkalı önceden pişirilmiş canvas boyut sınırı, katman bölümü, 1:1 sürükleme fiziği ve merkezden yükselme sürekliliği
+  const mobileCanvas = computeWelcomeSpiralCanvasSize(390, 844, 3);
+  const desktopCanvas = computeWelcomeSpiralCanvasSize(1440, 900, 2);
+  assert.ok(mobileCanvas.pixelSize <= 420, "Mobil dış spiral canvas çözünürlüğü <=420px olmalı");
+  assert.ok(mobileCanvas.midPixelSize <= 340, "Mobil orta spiral canvas çözünürlüğü <=340px olmalı");
+  assert.ok(mobileCanvas.innerPixelSize <= 260, "Mobil iç spiral canvas çözünürlüğü <=260px olmalı");
+  assert.ok(desktopCanvas.pixelSize <= 680, "Masaüstü dış spiral canvas çözünürlüğü <=680px olmalı");
+  assert.ok(desktopCanvas.midDisplaySize < desktopCanvas.displaySize && desktopCanvas.innerDisplaySize < desktopCanvas.midDisplaySize);
+  assert.ok(desktopCanvas.displaySize >= mobileCanvas.displaySize);
+
+  const { outerPlates, innerPlates } = splitWelcomeSpiralLayers(spiralPlates, 5);
+  assert.equal(outerPlates.length, 8);
+  assert.equal(innerPlates.length, 5);
+  assert.ok(outerPlates[0].index > outerPlates[outerPlates.length - 1].index, "Dış katman ressam sırasıyla arkadan öne çizilmeli");
+  assert.ok(innerPlates[0].index > innerPlates[innerPlates.length - 1].index, "İç katman ressam sırasıyla arkadan öne çizilmeli");
+
+  const threeRings = splitWelcomeSpiralThreeRings(spiralPlates);
+  assert.equal(threeRings.outerPlates.length, 5);
+  assert.equal(threeRings.midPlates.length, 4);
+  assert.equal(threeRings.innerPlates.length, 4);
+  assert.equal(
+    threeRings.outerPlates.length + threeRings.midPlates.length + threeRings.innerPlates.length,
+    spiralPlates.length
+  );
+  for (const ring of [threeRings.outerPlates, threeRings.midPlates, threeRings.innerPlates]) {
+    assert.ok(ring[0].index > ring[ring.length - 1].index, "Her halka ressam sırasıyla arkadan öne çizilmeli");
+  }
+  const allRingIndices = new Set([
+    ...threeRings.outerPlates.map((p) => p.index),
+    ...threeRings.midPlates.map((p) => p.index),
+    ...threeRings.innerPlates.map((p) => p.index),
+  ]);
+  assert.equal(allRingIndices.size, spiralPlates.length, "3 halka 13 plakanın tamamını çakışmasız kapsamalı");
+
+  const dragRest = computeWelcomeDragPhysics(0, desktopEntrance.settled);
+  assert.equal(dragRest.knownIntensity, 0);
+  assert.equal(dragRest.repeatIntensity, 0);
+  assert.equal(dragRest.nextOpacity, 1);
+  assert.equal(dragRest.nextDimOpacity, 0.36);
+  assert.equal(dragRest.spiralCouplingDeg, 0);
+  assert.equal(dragRest.midSpiralCouplingDeg, 0);
+
+  const dragRight = computeWelcomeDragPhysics(110, desktopEntrance.settled);
+  assert.ok(dragRight.knownIntensity > 0.9 && dragRight.repeatIntensity === 0);
+  assert.ok(dragRight.rotateZ > desktopEntrance.settled.rotateZ);
+  assert.equal(dragRight.nextOpacity, 1);
+  assert.ok(dragRight.nextScale > dragRest.nextScale);
+  assert.ok(dragRight.nextDimOpacity < dragRest.nextDimOpacity, "Sürükleme sırasında arka kart kademeli aydınlanmalı");
+  assert.ok(dragRight.spiralCouplingDeg > 0);
+  assert.ok(dragRight.midSpiralCouplingDeg < 0, "Orta halka iç halkaya zıt tork üretmeli");
+
+  const dragLeft = computeWelcomeDragPhysics(-110, desktopEntrance.settled);
+  assert.ok(dragLeft.repeatIntensity > 0.9 && dragLeft.knownIntensity === 0);
+  assert.ok(dragLeft.rotateZ < desktopEntrance.settled.rotateZ);
+  assert.ok(dragLeft.spiralCouplingDeg < 0);
+  assert.ok(dragLeft.midSpiralCouplingDeg > 0);
+
+  // Merkezden yükselme sürekliliği: sağa veya sola atış fark etmeksizin yeni kart DAİMA x === 0 merkezden ve birebir ölçek/parlaklıktan başlamalı
+  const promoRight = computeWelcomePromotionStart(110, desktopEntrance.settled.y);
+  const promoLeft = computeWelcomePromotionStart(-110, desktopEntrance.settled.y);
+  const promoZero = computeWelcomePromotionStart(0, desktopEntrance.settled.y);
+  assert.equal(promoRight.x, 0);
+  assert.equal(promoLeft.x, 0);
+  assert.equal(promoZero.x, 0);
+  assert.equal(promoRight.scale, dragRight.nextScale);
+  assert.equal(promoRight.dimOpacity, dragRight.nextDimOpacity);
+  assert.equal(promoRight.y, Number((desktopEntrance.settled.y + dragRight.nextYOffset).toFixed(2)));
+  assert.deepEqual(promoRight, promoLeft, "Sağ/sol simetrik sürüklemede promosyon başlangıcı tam simetrik olmalı");
 
   // 1) 3D yelpaze geometrisi: arkadaki kartlar sola-aşağı, küçülerek ve derinleşerek sıralanmalı
   const mobileSlots = Array.from({ length: 5 }, (_, i) =>

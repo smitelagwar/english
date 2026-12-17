@@ -264,6 +264,185 @@ export function computeWelcomeSpiralPlates(
   return plates;
 }
 
+export interface WelcomeSpiralCanvasSpec {
+  /** Backing pixel size for outer vortex canvas */
+  pixelSize: number;
+  /** CSS display size in px for outer vortex canvas */
+  displaySize: number;
+  /** Backing pixel size for mid counter-swaying architectural ring canvas */
+  midPixelSize: number;
+  /** CSS display size in px for mid counter-swaying architectural ring canvas */
+  midDisplaySize: number;
+  /** Backing pixel size for tighter inner sculptural cradle canvas */
+  innerPixelSize: number;
+  /** CSS display size in px for inner sculptural cradle canvas */
+  innerDisplaySize: number;
+  /** Effective backing scale ratio (pixelSize / displaySize) */
+  dpr: number;
+}
+
+/**
+ * Computes optimal zero-waste backing resolution for the 3-ring pre-baked obsidian spiral.
+ * Ratios (1.0 / 0.76 / 0.54) match the world extents (1040 / 790 / 560) so all 3 independently
+ * animated rings share the exact same world-to-pixel scale with zero visual seam and minimal fill-rate.
+ */
+export function computeWelcomeSpiralCanvasSize(
+  viewportWidth: number,
+  viewportHeight: number,
+  devicePixelRatio = 1
+): WelcomeSpiralCanvasSpec {
+  const safeW = Number.isFinite(viewportWidth) && viewportWidth > 0 ? viewportWidth : 390;
+  const safeH = Number.isFinite(viewportHeight) && viewportHeight > 0 ? viewportHeight : 844;
+  const isCompact = safeW < 768;
+
+  const displaySize = isCompact
+    ? Math.round(Math.min(540, Math.max(440, safeW * 1.32)))
+    : Math.round(Math.min(920, Math.max(660, Math.min(safeW, safeH) * 1.02)));
+
+  const maxPixelSize = isCompact ? 420 : 680;
+  const clampedDpr = Math.max(1, Math.min(1.4, devicePixelRatio || 1));
+  const pixelSize = Math.min(maxPixelSize, Math.round(displaySize * clampedDpr));
+
+  const midDisplaySize = Math.round(displaySize * 0.76);
+  const midPixelSize = Math.min(
+    isCompact ? 340 : 540,
+    Math.round(midDisplaySize * clampedDpr)
+  );
+
+  const innerDisplaySize = Math.round(displaySize * 0.54);
+  const innerPixelSize = Math.min(
+    isCompact ? 260 : 410,
+    Math.round(innerDisplaySize * clampedDpr)
+  );
+
+  return {
+    pixelSize,
+    displaySize,
+    midPixelSize,
+    midDisplaySize,
+    innerPixelSize,
+    innerDisplaySize,
+    dpr: Number((pixelSize / displaySize).toFixed(3)),
+  };
+}
+
+/**
+ * Splits concentric spiral plates into two parallax layers (back-to-front draw order):
+ * - outerPlates (indices splitIndex..n-1): wide architectural vortex blooming clockwise
+ * - innerPlates (indices 0..splitIndex-1): sculptural inner cradle counter-rotating with card
+ */
+export function splitWelcomeSpiralLayers(
+  plates: readonly WelcomeSpiralPlate[],
+  innerCount = 5
+): {
+  outerPlates: WelcomeSpiralPlate[];
+  innerPlates: WelcomeSpiralPlate[];
+} {
+  const safeSplit = Math.max(1, Math.min(plates.length - 1, Math.round(innerCount)));
+  // Reverse each slice so painters algorithm draws outermost plate first, innermost on top
+  const outerPlates = [...plates.slice(safeSplit)].reverse();
+  const innerPlates = [...plates.slice(0, safeSplit)].reverse();
+  return { outerPlates, innerPlates };
+}
+
+/**
+ * Splits concentric spiral plates into 3 independent kinetic GPU rings (back-to-front painter's order):
+ * - outerPlates (indices 8..n-1): deep horizon ring swaying gently clockwise
+ * - midPlates (indices 4..7): middle architectural ring counter-swaying for organic depth ripple
+ * - innerPlates (indices 0..3): inner sculptural cradle swaying + coupling 1:1 with card drag
+ */
+export function splitWelcomeSpiralThreeRings(
+  plates: readonly WelcomeSpiralPlate[]
+): {
+  outerPlates: WelcomeSpiralPlate[];
+  midPlates: WelcomeSpiralPlate[];
+  innerPlates: WelcomeSpiralPlate[];
+} {
+  const n = plates.length;
+  const innerEnd = Math.min(n - 2, 4);
+  const midEnd = Math.min(n - 1, 8);
+  return {
+    outerPlates: [...plates.slice(midEnd)].reverse(),
+    midPlates: [...plates.slice(innerEnd, midEnd)].reverse(),
+    innerPlates: [...plates.slice(0, innerEnd)].reverse(),
+  };
+}
+
+export interface WelcomeDragPhysics {
+  rotateZ: number;
+  rotateY: number;
+  liftY: number;
+  sheenOffsetPercent: number;
+  knownIntensity: number;
+  repeatIntensity: number;
+  nextScale: number;
+  nextOpacity: number;
+  nextYOffset: number;
+  nextDimOpacity: number;
+  spiralCouplingDeg: number;
+  midSpiralCouplingDeg: number;
+}
+
+/**
+ * Pure 1:1 tactile drag physics mapping horizontal offset `dragX` into synchronized
+ * 3D card tilt, specular light shift, continuous directional stamp opacity, dead-center
+ * next-card rise (ALWAYS x = 0), and counter-torqued spiral mechanical coupling.
+ */
+export function computeWelcomeDragPhysics(
+  dragX: number,
+  settled: Pick<WelcomeHeroPose, "rotateZ" | "rotateY">
+): WelcomeDragPhysics {
+  const clamped = Math.max(-240, Math.min(240, Number.isFinite(dragX) ? dragX : 0));
+  const norm = clamped / 220;
+  const absNorm = Math.min(1, Math.abs(clamped) / 145);
+
+  const knownIntensity =
+    clamped > 14 ? Math.min(1, (clamped - 14) / 72) : 0;
+  const repeatIntensity =
+    clamped < -14 ? Math.min(1, (-clamped - 14) / 72) : 0;
+
+  return {
+    rotateZ: Number((settled.rotateZ + norm * 16.5).toFixed(2)),
+    rotateY: Number((settled.rotateY + norm * 15).toFixed(2)),
+    liftY: Number((-Math.min(12, absNorm * 12)).toFixed(2)),
+    sheenOffsetPercent: Number((norm * 68).toFixed(2)),
+    knownIntensity: Number(knownIntensity.toFixed(3)),
+    repeatIntensity: Number(repeatIntensity.toFixed(3)),
+    nextScale: Number((0.935 + absNorm * 0.055).toFixed(4)),
+    nextOpacity: 1,
+    nextYOffset: Number(((1 - absNorm) * 10).toFixed(2)),
+    nextDimOpacity: Number((0.36 - absNorm * 0.3).toFixed(3)),
+    spiralCouplingDeg: Number((norm * 6.8).toFixed(2)),
+    midSpiralCouplingDeg: Number((-norm * 3.4).toFixed(2)),
+  };
+}
+
+export interface WelcomePromotionStart {
+  x: number;
+  y: number;
+  scale: number;
+  dimOpacity: number;
+}
+
+/**
+ * Computes the exact dead-center starting pose when the cradled next card promotes into
+ * the front slot at commit time, eliminating any backward scale jump, brightness flash,
+ * or horizontal side-entry artifact.
+ */
+export function computeWelcomePromotionStart(
+  dragXAtCommit: number,
+  settledY: number
+): WelcomePromotionStart {
+  const clamped = Math.max(-240, Math.min(240, Number.isFinite(dragXAtCommit) ? dragXAtCommit : 0));
+  const absNorm = Math.min(1, Math.abs(clamped) / 145);
+  return {
+    x: 0,
+    y: Number((settledY + (1 - absNorm) * 10).toFixed(2)),
+    scale: Number((0.935 + absNorm * 0.055).toFixed(4)),
+    dimOpacity: Number((0.36 - absNorm * 0.3).toFixed(3)),
+  };
+}
+
 /**
  * Computes the sculpted 3D portrait fan coordinates for each slot (0 = front hero).
  * Preserved as a pure geometric helper for fanned deck inspection and unit test contracts.

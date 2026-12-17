@@ -4,6 +4,110 @@
 
 ---
 
+## 2026-12-17 · `T-19` — Canlı Cümle Mutasyon Makinesi (`03`): 6 Eksen × 1.320 Kombinasyon, Cümle Mimarisi, Delta Açıklama, Aktif Yazmalı Tahmin & 2 Sütunlu Mimari Kontrol Paneli
+
+- **Ne istendi?**
+  - Canlı Cümle Mutasyon Makinesi (`03`) ekranının hem dilbilgisi/pedagoji derinliği hem de görsel mimari ve etkileşim kalitesi açısından baştan sona mükemmelleştirilmesi.
+- **Neden istendi?**
+  - Kullanıcının paylaştığı mevcut ekran görüntüsünde 10 cümle 2 satırlık geniş çip duvarı oluşturuyor, kontrol anahtarları çok dikey uzandığı için masaüstünde cümleyi görürken 4. ve 5. eksenlere ulaşmak kaydırma gerektiriyordu; ayrıca yalnızca 4 zaman destekleniyor (`Present/Past Continuous` ve `Modal` yok), "Az Önce Ne Değişti?" kutusu zaman değiştirildiğinde bile hâlâ etken çatıdan bahsediyor ve "Kendin Tahmin Et" modu yalnızca metni gizleyip aktif yazma/kontrol sunmuyordu.
+- **Ne yapıldı?**
+  - **1. 6 Eksenli Motor & 1.320 Kombinasyon (`src/lib/ingilizce/grammar-sentence-mutator.ts`):**
+    - `MutatorTense` 4'ten **6 zamana** çıkarıldı (`present`, `present-continuous`, `past`, `past-continuous`, `present-perfect`, `future` — `is being built`, `were not being delivered` dâhil); tüm 10 `MUTATOR_CORE_SENTENCES` kaydına `ing` ve doğal Türkçe ünlü uyumlu çekim kökleri (`trInfActive`, `trInfPassive`, `trStemPresentCont`, `trPassivePresentCont`) eklendi.
+    - Geriye dönük uyumlu **6. eksen `MutatorModal` (`none` | `can` | `should` | `must`)** eklendi (`cannot`/`can't`, `shouldn't`, `mustn't`, `must be developed` edilgen kip ve öncelik kilitleri: `Koşul` zaman+modalı, `Modal` zamanı kilitler).
+    - Her dönüşüme birebir `res.en` oluşturan **Cümle Mimarisi (`slots: MutatorBlueprintSlot[]`)**, yalnızca son dokunuşta değişen ekseni açıklayan **`explainMutationDelta(core, prevState, nextState)`**, aktif cümle ve duruma özel **`commonMistake` ("Nasıl Olmalı?")**, 4 tek dokunuşlu **`MUTATOR_CURATED_RECIPES`** (`Şu An Edilgen`, `Edilgen Geçmiş Soru`, `3rd Cond. Pişmanlık`, `Resmi Zorunluluk`) ve aktif yazmalı denetleyici **`evaluateMutatorPrediction(userInput, targetEn)`** (birebir / kısaltma-üslup farkı / LCS kelime geri bildirimi, sıfır sahte puan) eklendi.
+  - **2. Mimari Kontrol Paneli & Sıfır-Spoiler Tahmin Sahnesi (`src/components/ingilizce/lab-sentence-mutator.tsx`, `src/components/ingilizce/grammar-interactive-labs.tsx`):**
+    - 10 cümle tek satırlık yatay şeride alındı (masaüstünde `<` / `>` kaydırma okları + kenar geçiş maskesi); altına 4 tek dokunuşlu `Hızlı tarif:` şeridi eklendi.
+    - CSS Grid duyarlı sıralama kuruldu: Masaüstünde (`1440×900`) solda `Canlı Sahne` + `Cümle Mimarisi` + `Az Önce Ne Değişti?` + `Nasıl Olmalı?`, sağda `lg:sticky` kompakt 6 eksenli kontrol paneli (tüm 6 eksen tek ekranda kaydırmasız görünür); mobilde (`390×844`) `Canlı Sahne` → hemen altında `6 Eksenli Kontrol Paneli` → açıklama kartları akar.
+    - `Önce → Şimdi` karşılaştırma şeridi, LCS değişen kelime vurgusu, 12 adımlı `Geri Al (N)` geçmişi ve aktif yazmalı **"Kendin Tahmin Et"** (yazarak kontrol, ipucu, cevabı aç) eklendi; Laboratuvar `03` kart özeti `10 çekirdek cümle · 6 eksen · 1.320 kombinasyon` olarak güncellendi.
+  - **3. 2 Turlu Canlı Tarayıcı Öz-Eleştirisi ve Düzeltmeler:**
+    - 1. turda yakalanan 5 kusur düzeltildi: (a) "Kendin Tahmin Et" modunda `Az Önce Ne Değişti?` kutusunun `would have + V3` ipucunu sızdırması (spoiler) `!hiddenForPrediction` içine alınarak sıfırlandı; (b) mobilde kontrol paneli açıklama kartlarının üstüne, canlı sahnenin hemen altına taşındı; (c) 10 cümle şeridine masaüstü `<` / `>` kaydırma düğmeleri eklendi; (d) mimari blok boşlukları sıkılaştırıldı; (e) mobil tarif şeridine kenar geçiş maskesi eklendi.
+- **Nasıl doğrulandı?**
+  - **Birim Testleri (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **126/126 geçti (14 suite · 12 dosya · 0 hata)** — tüm **1.320 kombinasyonun** eksiksiz İngilizce/Türkçe ünlü uyumu, `slots` birebir metin yeniden kurulumu (`reconstructed === res.en`), `wrongEn !== rightEn`, kilit bayrakları, `explainMutationDelta`, `MUTATOR_CURATED_RECIPES`, `evaluateMutatorPrediction` ve `us-english-corpus.test.ts` (%100 US English) dâhil.
+  - **2 Turlu Canlı Headless Chromium Doğrulaması (`http://localhost:3000`):** Masaüstü `1440×900` (Koyu + Açık `Mimari Porselen` tema, 6 eksen kat üstünde görünür, `Hızlı tarif` → `Önce → Şimdi` + `Geri Al`, aktif tahmin yazma & sıfır spoiler) ve Mobil `390×844` (canlı sahne altında kontrol paneli, `overflow: 0`, `blurredVisible: 0`, `consoleErrors: 0`).
+  - Final `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-17 · `T-18` — İnteraktif Zaman Çizelgesi (`02`): 12 Duraklı Hassas Kronolojik Scrubber, B2–C2 Karmaşık Cümleler, Gerçek Olumlu/Olumsuz/Soru Dönüşümü ve "Nasıl Kurulur / Nasıl Olmalı?" Rehberi
+
+- **Ne istendi?**
+  - İnteraktif Zaman Çizelgesi'ndeki geçmiş–şimdi–gelecek kaydırma çubuğu ve görsel göstergesinin çok daha kaliteli ve açıklayıcı hâle getirilmesi, kaydırdıkça cümlelerin canlı dönüşmesi, daha karmaşık cümlelerin eklenmesi ve cümlelerin nasıl kurulması / nasıl olması gerektiğinin net biçimde gösterilmesi.
+- **Neden istendi?**
+  - Kullanıcının paylaştığı mevcut ekran görüntüsünde standart tarayıcı `<input type="range">` çubuğu yalnızca 3 kaba bölge (`Past/Present/Future`) arasında atlıyor, sürüklerken `Şimdi` yazısında tarayıcı metin seçimi kalıyor, `Olumlu/Olumsuz/Soru` sekmeleri yalnızca alt formül satırını değiştirip ana İngilizce/Türkçe cümleyi sabit bırakıyor ve yalnızca tek basit cümle seviyesi sunuyordu.
+- **Ne yapıldı?**
+  - **1. 12 Duraklı Kronolojik Motor & "Nasıl Kurulur / Nasıl Olmalı?" Verisi (`src/lib/ingilizce/grammar-tense-timeline.ts`, `src/lib/ingilizce/grammar-tense-timeline-advanced.ts`):**
+    - 12 İngilizce zaman uzak geçmişten uzak geleceğe tek sürekli eksene dizildi (`CHRONOLOGICAL_TENSE_ORDER`, `CHRONOLOGICAL_STOP_META`, `coordinateToChronologicalTenseId`, `tenseIdToChronologicalCoordinate`, eski `coordinateToTimeZone` uyumluluğu korunarak).
+    - 12 zaman × 3 kutup (`positive`/`negative`/`question`) için adım adım mimari yapı taşları (`TENSE_GUIDANCE`) ve her zamanın en sık yapılan hatasını gösteren `correctVsWrong` (`wrongEn` → `rightEn` + `whyTr`) eklendi.
+    - 6 senaryo × 12 zaman için **72 yeni çok cümlecikli %100 US English ileri (B2–C2) cümle** (`ADVANCED_TENSE_EXAMPLES`: `anchorClauseEn`, `anchorLabelTr`, `slots`, `negative`, `question`) ve 72 temel cümlenin gerçek `negative`/`question` dönüşümleri (`CORE_SCENARIO_POLARITIES`) + saf çözümleyici `resolveTimelineSentenceView` (toplam **432 benzersiz çözümlenmiş cümle varyantı**) yazıldı.
+  - **2. Hassas Mimari SVG Sahnesi & Dokunsal 12 Duraklı Scrubber (`src/components/ingilizce/timeline-stage-visual.tsx`):**
+    - `TimelineDiagramSvg`: 3 renk-kodlu zaman bölgesi (Geçmiş `sky`, Şimdi `teal`, Gelecek `amber`), `ŞİMDİ · NOW` elmas işaretli dikey ekseni, `1 → 2` sıralı oklar, akış okları, ileri cümlelerde gerçek senaryo zaman çıpasını gösteren dinamik kapı etiketi (`anchorLabelOverride`), başlık metnini asla kesmeyen alt kılavuz iğnesi ve doğrudan SVG üzerinde pointer sürükleme desteği.
+    - `ChronologicalScrubberBar`: Pointer-capture destekli özel erişilebilir kaydırıcı (`role="slider"`, `touch-none select-none` ile sıfır metin seçimi), kenarlarda güvenle sınırlanan yüzen `CEFR · Zaman` göstergesi, 12 tıklanabilir numaralı durak (`1–12`), bölge hızlı atlama ve `‹ Önceki` / `▶ Akış` (otomatik tur) / `Sonraki ›` kontrolleri.
+  - **3. Canlı Cümle Dönüştürücü & Öğretici Kurulum Rehberi (`src/components/ingilizce/lab-tense-timeline.tsx`, `src/components/ingilizce/grammar-interactive-labs.tsx`):**
+    - `Temel (A1–B1)` ↔ `İleri · Karmaşık (B2–C2)` seviye anahtarı (Karşılaştırma Modunda da aktif!), çift vurgulu canlı cümle (`DualHighlightedSentence`: ana zaman fiili + yan cümlecik zaman çıpası alt çizgisi), gerçek canlı `Olumlu / Olumsuz / Soru` dönüşümü (sesli okuma ve tekrar düğmesi de anlık dönüşen cümleyi okur!), numaralı rol bloklarıyla **"Nasıl Kurulur?"** mimarisi, **"Nasıl Olmalı? · Doğru vs. Yanlış"** bloğu ve `01–12` kronolojik indeksli 3×4 matris.
+    - Canlı tarayıcı öz-eleştirisiyle 3 kusur giderildi: (a) hızlı sürüklemede cümle güncellemesini kuyruğa sokan `<AnimatePresence mode="wait">` kaldırılıp sıfır gecikmeli GPU yerleşimine geçildi; (b) mobil 390px okunabilirliği için SVG `viewBox` oranı sıkılaştırıldı (`560×162`), playhead çizgisi başlık altına alındı ve yüzen gösterge `23%..77%` bandına çekildi; (c) bloklar arası sarkan `+` ayraçları yerine numaralı rol başlıkları (`1 · ÖZNE`, `2 · YARDIMCI`...) kullanıldı.
+- **Nasıl doğrulandı?**
+  - **Birim Testleri (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **126/126 geçti (14 suite · 12 dosya · 0 hata)** — 12 durak koordinat gidiş-dönüşleri, 432 çözümlenmiş temel/ileri × olumlu/olumsuz/soru varyantı, `anchorClauseEn`/vurgulama bütünlüğü ve `us-english-corpus.test.ts` (%100 Amerikan İngilizcesi denetimi) dâhil.
+  - **3 Turlu Canlı Headless Chromium Doğrulaması (`http://localhost:3000`):** Masaüstü `1440×900` (Koyu + Açık `Mimari Porselen` tema), Karşılaştırma Modu, pointer ile `12% → 90%` canlı sürükleme (`Future Perfect`, `selectedAfterDrag: ""`), `Olumlu → Olumsuz → Soru` anlık dönüşümü ve Mobil `390×844` (Durak `11` ve Durak `12` üst + mimari görünüm: `overflow: 0`, `blurredVisible: 0`, `consoleErrors: 0`).
+  - Final `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-17 · `T-17` — Giriş Ekranı 3 Halkalı Canlı Obsidyen Spiral, Merkezden Pürüzsüz Kart Yükselmesi ve Kare Kare Hareket Cilası
+
+- **Ne istendi?**
+  - Giriş ekranındaki arka gri obsidyen kartların hafifçe canlı oynaması, sağa veya sola atılan kartın ardından arkadan gelen kartın takılmadan düzgün yükselmesi, yeni kartın soldan gelme sorununun kökünden çözülmesi ve tüm giriş sahnesinin kare kare incelenerek yüksek stabillik ve hızda mükemmelleştirilmesi.
+- **Neden istendi?**
+  - Kullanıcı kartı sağa/sola attığında yeni kartın soldan kayarak geldiğini ve arka gri plakaların neredeyse hareketsiz kaldığını gözlemledi; kök neden analizinde Motion'ın `drag="x" dragConstraints={{ left: 0, right: 0 }}` geri-yay sızıntısının paylaşılan `dragX` üzerinden yeni kartı yatay savurduğu, `dragX.set(0)` anında spiral torkunun geri sıçradığı ve 2 halkalı çok koyu obsidyen plakaların salınımının ekranda zayıf okunduğu saptandı.
+- **Ne yapıldı?**
+  - **1. 3 Halkalı Canlı Ters-Faz Obsidyen Spiral & Açısal İvme Aktarımı (`src/index.css`, `src/lib/ingilizce/welcome-stack.ts`, `src/components/ingilizce/welcome-stack-reveal.tsx`):**
+    - `ObsidianSpiralStage` sıfır-dikişli 3 orantılı ön-boyalı `<canvas>` halkasına (`outer` `8..12` / `mid` `4..7` / `inner` `0..3`, `splitWelcomeSpiralThreeRings`, sıfır `<svg>`, sıfır `ctx.shadowBlur`, `< 3 ms` tek seferlik çizim) yükseltildi.
+    - Obsidyen plaka yüzeyi ve CNC pah kenarı (`topLuma: 43 - progress * 24`, `rimAlpha <= 0.68`) belirginleştirildi; 3 katmanlı ters-faz saf GPU salınımı (`.welcome-spiral-outer-drift` `9.4s`, `.welcome-spiral-mid-drift` `7.2s`, `.welcome-spiral-inner-drift` `5.6s`, `prefers-reduced-motion` korumalı) ve kademeli 1. perde iris açılışı eklendi.
+    - Sürükleme sırasında dış/iç halka + orta halka ters torkla (`spiralCouplingDeg` ±6.8°, `midSpiralCouplingDeg` ∓3.4°) tepki verir; kart fırlatıldığında mevcut açı `spiralImpulse` MotionValue'suna aktarılıp ivmeli sönümlenerek arka plan sıçramasını tamamen giderir.
+  - **2. Yeni Kartın Soldan Gelme Hatasının Kök Çözümü & Merkezden Sürekli Yükselme (`welcome-stack-reveal.tsx`, `welcome-stack.ts`):**
+    - Motion `drag="x" dragConstraints` kaldırılarak yerine doğrudan `dragX` süren yerel Pointer Events motoru (`onPointerDown`/`Move`/`Up`/`Cancel` + mobil Safari için `window` `pointerup`/`pointercancel` güvenlik ağı, `pointermove` içinde `0` React `setState`, eşik altında manyetik geri yay, commit anında anında `dragX.stop(); dragX.set(0)`) kuruldu.
+    - Sıradaki arka kart her an `x: 0, opacity: 1` konumunda bekleyip sürükleme boyunca `nextScale` (`0.935 → 0.99`), `nextY` (`10 → 0 px`) ve GPU parlaklık perdesi `nextDimOpacity` (`0.36 → 0.06`) ile açılır; commit anında `deckState = { headIndex, promo }` atomik güncellenir ve yeni ön kart `computeWelcomePromotionStart` başlangıcından (`x: 0`) kritik sönümlü `STACK_PROMOTE_SPRING` (`stiffness: 248, damping: 29, mass: 0.9`) ile tam merkezden sıfır sapmayla yükselir.
+  - **3. Kare Kare Hareket Cilası (2 Turlu Canlı Tarayıcı İyileştirmesi):**
+    - Fırlatılan kartlar kalan mesafeye orantılı süre ve `[1, 1, 0]` (`times: [0, 0.54, 1]`) sönümlemesiyle doğal ivmeyle çıkar (`.slice(-4)` eşzamanlı koruma).
+    - `.welcome-hero-breathe` sınıfı sürükleme sırasında artık sökülmediğinden dikey kare-0 zıplaması yok; ortam arka ışığı `<AnimatePresence>` ile yumuşak crossfade yapar; otomatik kaydırma `useEffect`'i `isDraggingRef` kullanarak zamanlayıcıyı gereksiz sıfırlamaz; 3 metalik JPEG dokusu açılışta önceden decode edilir.
+- **Nasıl doğrulandı?**
+  - **Birim Testleri (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **124/124 geçti (14 suite · 12 dosya · 0 hata)** — `splitWelcomeSpiralThreeRings`, 3 halkalı `computeWelcomeSpiralCanvasSize`, `nextDimOpacity`/`midSpiralCouplingDeg` ve `computeWelcomePromotionStart` (`x === 0` sürekliliği) testleri dâhil.
+  - **2 Turlu Kare Kare Canlı Headless Chromium Doğrulaması (`http://localhost:3000`):**
+    - **Masaüstü (`1440×900`):** 3 halka (`outer`, `mid`, `inner`) `950 ms` aralıkta canlı ters-faz açıları üretti (`+4.67° → +6.98°`, `-6.40° → -7.72°`, `+5.99° → +4.70°`); yarım `+38 px` sürükleme aynı karta pürüzsüz geri döndü; hem **sağa** (`midInnerCx: 865.7 px`) hem **sola** (`midInnerCx: 574.1 px`) kart fırlatıldıktan sonra yükselen yeni kartın her karesinde merkez sapması **`0.00 px`** (`outerCx: 720.0`, sabit `innerCx: 722.2`); `canvases: 3`, `svgRects: 0`, `overflowX: false`, `errors: []`.
+    - **Mobil (`390×844` + 6× CPU + `.webm` video + Kompakt `390×700`):** Hem sağa (`22/22` kare `maxCenterDevPx: 0`) hem sola (`16/16` kare `maxCenterDevPx: 0`) sürüklemede `0.00 px` yatay sapma; 6× CPU kısıtında `48 FPS`; `canvases: 3`, `svgRects: 0`, `blurs: 0`, `overflowX: false`, `errors: []`; `Başla` portal geçişi → `Anasayfa` (`welcomeGone: true, hasA1: true`); `390×700` ekran görüntüsünde `Başla` düğmesi görünüm içinde (`680/700`).
+  - Final `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-17 · `T-16` — Giriş Ekranı Kökten Hızlandırma, 2 Katmanlı Ön-Boyalı CNC Obsidyen Spiral, 1:1 GPU Fiziği ve Sıfır-Takılmalı Portal
+
+- **Ne istendi?**
+  - Masaüstünde dahi hissedilen giriş ekranı kasmasının hem masaüstü hem mobil için kökünden çözülmesi, açılışın belirgin biçimde hızlandırılması ve animasyonların kalitesinin animasyonları eksiltmeden çok daha yüksek seviyeye çıkarılması.
+- **Neden istendi?**
+  - Kullanıcı masaüstünde dahi giriş ekranında belirgin kasma yaşadığını ve mobilde çok daha ağırlaşacağını bildirdi; adli tarayıcı profili (`BEFORE`) masaüstünde `32.4 FPS` (`maxDt: 1.566 ms`, `readyMs: 4.809 ms`, `9` uzun görev / `760 ms`), 6× CPU mobilde ise `17.9 FPS` (`readyMs: 15.994 ms`, `38` uzun görev / `5.442 ms`) ölçerek 6 ayrı kök darboğazı ortaya çıkardı.
+- **Ne yapıldı?**
+  - **1. Başlangıç Paket Bölünmesi & Ertelenmiş Worker Teslimi (`english-app.tsx`, `english-workspace.tsx`, `lexicon.worker.ts`, `lexicon-loader.ts`, `index.html`, `main.tsx`):**
+    - `english-app.tsx` yalnızca `WelcomeStackReveal` + `ShopifyPortalTransition` içeren hafif açılış kabuğuna indirildi; ~2,5 MB'lık tüm ana uygulama (`DeckList`, `HomeHubView`, gramer, dinleme, ses, sözlük, keep-alive sekmeler) tembel yüklenen `english-workspace.tsx` modülüne ayrıldı ve `entryPhase === "welcome"` boyunca mount edilmez (yalnızca `Başla` hover/touch/tıklama veya `?autostart=1` anında yüklenir).
+    - `lexicon.worker.ts` ve `lexicon-loader.ts` içine `deferDeliveryUntilEnter` eklendi: 7,9 MB sözlük t=0'da arka planda hemen indirilip önbelleğe alınır ve Worker RAM'inde ayrıştırılır; ancak 9.528 nesnelik `postMessage` yapısal klonlaması `signalLexiconAppEntered()` anına kadar tutulur (2. perdedeki `53–382 ms` donmalar tamamen yok oldu).
+    - `index.html` ana IBM Plex Sans `.woff2` yazı tiplerini `<link rel="preload">` ile önceliklendirir; `main.tsx` PWA `registerSW` kaydını `requestIdleCallback` ile 1. perde sonrasına erteler.
+  - **2. 2 Katmanlı Ön-Boyalı CNC Obsidyen `<canvas>` Spiral + Makas Açılışı (`welcome-stack.ts`, `welcome-stack-reveal.tsx`, `index.css`):**
+    - 26 canlı dönen yarı saydam `<rect>` içeren `<svg>` (ve tel kafes çakışmaları) kaldırılarak `ObsidianSpiralStage` kuruldu: dış halka (`5..12`) ve sıkı iç yuva (`0..4`) bir kez `< 2 ms`'de (sıfır `ctx.shadowBlur`, 3 geçişli temas gölgesi + katı opak mat-titanyum dolgu + CNC üst-sol gümüş-grafit pah parlaması + gömülü dairesel vinyet) iki hafif `<canvas>` diskine boyanır (`computeWelcomeSpiralCanvasSize`, `splitWelcomeSpiralLayers`).
+    - 1. perdede iki halka zıt yönlerde makas-açılışı (`-26° → 0°` / `+22° → 0°`) yaparak sinematik derinlik üretir; ardından yalnızca GPU compositor üzerinde dönen `.welcome-spiral-outer-drift` ve `.welcome-spiral-inner-drift` devreye girer.
+  - **3. Sıfır-Re-Render 1:1 GPU Sürükleme Fiziği & Kart İşçiliği (`welcome-stack-reveal.tsx`, `welcome-stack.ts`):**
+    - 3D dönen kartlardan tüm `mix-blend-overlay` kaldırıldı, tam ekran katman sayısı 7'den 2'ye indirildi, canlı kart gölge yarıçapı sıkılaştırıldı (`70px → 42px`), `.welcome-hero-breathe` ile masaüstü `heroTiltRef` 3D fare paralaksı ayrı katmanlara ayrıldı.
+    - Tek `useMotionValue(0)` (`dragX`) + `useTransform` zinciri (`computeWelcomeDragPhysics`) bilek eğimini (`rotateZ`/`rotateY`), dikey yükselmeyi, akan metal parlamasını, sürekli zümrüt (`✓ Biliyorum`) / gül (`✕ Tekrarla`) damgasını, arkadaki sıradaki kartın 1:1 yükselişini ve iç spiral halkasının mekanik eşleşmesini sıfır React re-render ile sürer.
+    - Çakışan `setTimeout(2500)` + `setInterval(4000)` çift zamanlayıcı hatası temiz zincirli `setTimeout` (`2600 ms` sakin başlangıç → `3600 ms` ritim) ile düzeltildi; parlak şampanya/platin üst çubuk metin gölgesi güçlendirildi.
+  - **4. Sıfır-Takılmalı Organik Portal Geçişi (`portal-transition.ts`, `shopify-portal-transition.tsx`):**
+    - `Başla` tıklamasındaki senkron WebGL GLSL gölgelendirici derleme duraklaması kaldırılarak 72 noktalı 3 geçişli lifli organik Canvas2D yırtılma motoru (`< 1 ms` ilk kare, `920 ms` süre, `180 ms` azaltılmış hareket, `useLayoutEffect` ref senkronu) kuruldu.
+- **Nasıl doğrulandı?**
+  - **Birim Testleri (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **124/124 geçti (14 suite · 12 dosya · 0 hata)** — yeni `computeWelcomeSpiralCanvasSize`, `splitWelcomeSpiralLayers` ve `computeWelcomeDragPhysics` testleri dâhil.
+  - **Önce vs Sonra Canlı Headless Chromium Profili (`http://localhost:3000`):**
+    - **Masaüstü (`1440×900`, 1× CPU):** Açılış süresi `4.809 ms → 787–1.792 ms`, `Başla → Anasayfa` geçişi `927 ms → 115–377 ms`, toplam uzun görev `9 (760 ms) → 2 (223 ms)` (**2. perdede 0 uzun görev!**), `act2` ort. `50.2 FPS` (`p50: 16.7 ms`), `svgRects: 26 → 0`, `canvases: 2`, `blurs: 0`, `overflowX: false`, `consoleErrors: []`.
+    - **Mobil (`390×844`, 6× CPU):** Açılış süresi `15.994 ms → 3.407–5.558 ms` (**~3–4.7× daha hızlı**), uzun görevler `38 (5.442 ms) → 12 (2.713 ms)`, 1× CPU mobil açılış `652–681 ms` (`2` uzun görev, 2. perdede `0` uzun görev, `blurs: 0`, `overflowX: false`).
+  - **Görsel & Hareket Video Denetimi (2 Tur):** `1440×900` (durağan + canlı sürükleme + `Başla` portal yırtılması → `Anasayfa`), `390×844`, `390×700`, `?autostart=1` ve `prefers-reduced-motion: reduce` ekran görüntüleri ve `.webm` hareket kayıtlarıyla incelendi; tel kafes çizgilerinin tamamen kaybolduğu, katı mat obsidyen spiralin ve dairesel portal açılışının pürüzsüz çalıştığı doğrulandı.
+  - Final `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
 ## 2026-12-17 · `T-15` — Revolut Card Ready İlhamlı Dikey (Portre) Makro Açılış, 13 Katmanlı Obsidyen Mimari Spiral ve Saf Beyaz Hap CTA
 
 - **Ne istendi?**

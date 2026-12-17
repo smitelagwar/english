@@ -554,41 +554,82 @@ button,
 
 @keyframes welcome-metallic-sheen {
   0% {
-    transform: translate3d(-135%, 0, 0) skewX(-22deg);
+    transform: translate3d(-145%, 0, 0) skewX(-22deg);
     opacity: 0;
   }
-  18% {
-    opacity: 0.95;
+  16% {
+    opacity: 0.92;
   }
-  58% {
-    transform: translate3d(165%, 0, 0) skewX(-22deg);
+  52% {
+    transform: translate3d(175%, 0, 0) skewX(-22deg);
     opacity: 0;
   }
   100% {
-    transform: translate3d(165%, 0, 0) skewX(-22deg);
+    transform: translate3d(175%, 0, 0) skewX(-22deg);
     opacity: 0;
   }
 }
 
 .welcome-metallic-sheen {
-  animation: welcome-metallic-sheen 3.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  animation: welcome-metallic-sheen 4.4s cubic-bezier(0.22, 1, 0.36, 1) 0.42s infinite;
   will-change: transform, opacity;
 }
 
-@keyframes welcome-spiral-drift {
-  0% {
-    transform: rotate(0deg) translateZ(0);
-  }
-  50% {
-    transform: rotate(6.5deg) translateZ(0);
-  }
+@keyframes welcome-spiral-outer-drift {
+  0%,
   100% {
-    transform: rotate(0deg) translateZ(0);
+    transform: rotate(0deg) scale(1) translateZ(0);
+  }
+  35% {
+    transform: rotate(7.2deg) scale(1.028) translateZ(0);
+  }
+  72% {
+    transform: rotate(-5.2deg) scale(0.986) translateZ(0);
   }
 }
 
-.welcome-spiral-drift {
-  animation: welcome-spiral-drift 20s ease-in-out infinite;
+.welcome-spiral-outer-drift {
+  animation: welcome-spiral-outer-drift 9.4s ease-in-out infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+@keyframes welcome-spiral-mid-drift {
+  0%,
+  100% {
+    transform: rotate(0deg) scale(1) translateZ(0);
+  }
+  38% {
+    transform: rotate(-7.8deg) scale(1.024) translateZ(0);
+  }
+  76% {
+    transform: rotate(6.2deg) scale(0.984) translateZ(0);
+  }
+}
+
+.welcome-spiral-mid-drift {
+  animation: welcome-spiral-mid-drift 7.2s ease-in-out infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+@keyframes welcome-spiral-inner-drift {
+  0%,
+  100% {
+    transform: rotate(0deg) scale(1) translateZ(0);
+  }
+  42% {
+    transform: rotate(6.4deg) scale(1.02) translateZ(0);
+  }
+  78% {
+    transform: rotate(-5.4deg) scale(0.988) translateZ(0);
+  }
+}
+
+.welcome-spiral-inner-drift {
+  animation: welcome-spiral-inner-drift 5.6s ease-in-out infinite;
   will-change: transform;
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
@@ -600,12 +641,12 @@ button,
     transform: translate3d(0, 0, 0);
   }
   50% {
-    transform: translate3d(0, -5px, 0);
+    transform: translate3d(0, -4.5px, 0);
   }
 }
 
 .welcome-hero-breathe {
-  animation: welcome-hero-breathe 5.2s ease-in-out infinite;
+  animation: welcome-hero-breathe 4.6s ease-in-out infinite;
   will-change: transform;
 }
 
@@ -615,7 +656,9 @@ button,
     opacity: 0;
   }
 
-  .welcome-spiral-drift,
+  .welcome-spiral-outer-drift,
+  .welcome-spiral-mid-drift,
+  .welcome-spiral-inner-drift,
   .welcome-hero-breathe {
     animation: none;
     transform: none;

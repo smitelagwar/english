@@ -71,8 +71,8 @@ const INTERACTIVE_LAB_CARDS: InteractiveLabMeta[] = [
     eyebrowTr: "Görsel Zaman",
     titleTr: "12 Zaman Çizelgesi Simülatörü",
     subtitleTr:
-      "Geçmiş, Şimdi ve Gelecek eksenini sürükle; 12 İngilizce zamanı geometrisi, Türkçe köprüsü ve ikili karşılaştırmayla kavra.",
-    statsText: `12 zaman × ${TENSE_SCENARIOS.length} senaryo · 72 örnek`,
+      "12 duraklı kronolojik ekseni sürükle; temel ve karmaşık cümlelerin nasıl kurulduğunu, olumlu/olumsuz/soru dönüşümlerini ve doğru-yanlış farklarını canlı gör.",
+    statsText: `12 zaman × ${TENSE_SCENARIOS.length} senaryo · 144 örnek`,
     icon: Clock,
     gridSpanClass: "lg:col-span-2",
   },
@@ -82,8 +82,8 @@ const INTERACTIVE_LAB_CARDS: InteractiveLabMeta[] = [
     eyebrowTr: "Canlı Dönüşüm",
     titleTr: "Canlı Cümle Mutasyon Makinesi",
     subtitleTr:
-      "Tek cümlede Zaman, Edilgen Çatı, Olumsuz/Soru, Koşul ve Üslup anahtarlarını çevir; değişen kelimeleri anında izle.",
-    statsText: `${MUTATOR_CORE_SENTENCES.length} çekirdek cümle · 8 anahtar`,
+      "Tek cümlede 6 Zaman, Edilgen Çatı, Olumsuz/Soru, Modal, Koşul ve Üslup anahtarlarını çevir; cümle mimarisini ve Önce→Şimdi farkını canlı izle.",
+    statsText: `${MUTATOR_CORE_SENTENCES.length} çekirdek cümle · 6 eksen · 1.320 kombinasyon`,
     icon: Sliders,
     gridSpanClass: "lg:col-span-2",
   },

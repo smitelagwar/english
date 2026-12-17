@@ -1,18 +1,19 @@
 # Mühendislik Sitesine (`smitelagwar/muhendislik-site` → `/ingilizce`) Aktarım ve Hız Rehberi
 
 > **HEDEF KİTLE:** Bu rehber, bu GitHub reposundaki (`smitelagwar/english`) en güncel `İngilizce` modülünü doğrudan **`https://github.com/smitelagwar/muhendislik-site`** (`https://muhendislik-site.vercel.app/ingilizce`, Next.js App Router + Vercel) deposuna aktaran yapay zekâ ajanları için birebir repo incelemesine dayanan teknik el kitabıdır.
-> **KURAL:** Aktarıma başlamadan önce `/MASTER.md`, `/ISTEMEDIKLERIM.md`, `/docs/brain/MISTAKES_AND_GUARDRAILS.md` ve bu dosyanın tamamı okunur. Portal deposundaki mevcut `docs/ingilizce-performans/ADR-061-SENKRONIZASYON-2026-12-15.md` kaydındaki portal adaptörleri korunarak yeni delta (`T-03` – `T-15`) temizce birleştirilir.
+> **KURAL:** Aktarıma başlamadan önce `/MASTER.md`, `/ISTEMEDIKLERIM.md`, `/docs/brain/MISTAKES_AND_GUARDRAILS.md` ve bu dosyanın tamamı okunur. Portal deposundaki mevcut `docs/ingilizce-performans/ADR-061-SENKRONIZASYON-2026-12-15.md` kaydındaki portal adaptörleri korunarak yeni delta (`T-03` – `T-18`) temizce birleştirilir.
 
 ---
 
 ## 1. Gerçek Repo Karşılaştırması: `muhendislik-site`'de Eksik Olan Yeni Modüller ve Delta
 
-`smitelagwar/muhendislik-site` (`main`) incelendiğinde portalın şu an **15 Aralık 2026** (`ADR-061` / `e621dae`) tabanında kaldığı ve aşağıdaki `T-03` – `T-15` geliştirmelerinin henüz portala geçmediği doğrulanmıştır:
+`smitelagwar/muhendislik-site` (`main`) incelendiğinde portalın şu an **15 Aralık 2026** (`ADR-061` / `e621dae`) tabanında kaldığı ve aşağıdaki `T-03` – `T-18` geliştirmelerinin henüz portala geçmediği doğrulanmıştır:
 
 ### 1.1. Portala Yeni Eklenecek Dosyalar (Henüz `muhendislik-site`'de Yok!)
 
 | Yeni Kaynak Dosya | Görevi |
 | --- | --- |
+| `src/components/ingilizce/english-workspace.tsx` | Tembel (`React.lazy`) yüklenen ana çalışma alanı — `english-app.tsx` giriş kabuğundan ayrılır, `entryPhase === "welcome"` boyunca mount edilmez (~2,5 MB JS başlangıç yolundan çıkar, `T-16`) |
 | `src/lib/ingilizce/navigation-motion.ts` | Kanonik 4 sekme sırası, yön-duyarlı geçiş yönü ve saf GPU WAAPI (`translate3d + opacity`) eğrileri (`T-08`) |
 | `src/components/ingilizce/navigation-stage.tsx` | 4 canlı `KeepAliveTabLayer` + tek canlı örnekli remount'suz `DrilldownOverlayLayer` (`T-08`) |
 | `src/lib/ingilizce/home-hub.ts` | 3 bölgeli Mimari `Anasayfa` saf veri modeli (`T-03`) |
@@ -23,18 +24,21 @@
 | `src/lib/ingilizce/listening-comprehension-a1-a2.ts` | `Dinle ve Anla` 36 yeni gerçek hayat US English parçası (`A1` 20 parça `lc-21`–`lc-40` + `A2` 16 parça `lc-41`–`lc-56`, `T-13`) |
 | `src/lib/ingilizce/listening-comprehension-b1-b2.ts` | `Dinle ve Anla` 28 yeni gerçek hayat US English parçası (`B1` 14 parça `lc-57`–`lc-70` + `B2` 14 parça `lc-71`–`lc-84`, `T-13`) |
 | `src/lib/ingilizce/listening-comprehension-c1-c2.ts` | `Dinle ve Anla` 36 yeni gerçek hayat US English parçası (`C1` 16 parça `lc-85`–`lc-100` + `C2` 20 parça `lc-101`–`lc-120`, `T-13`) |
+| `src/lib/ingilizce/grammar-tense-timeline-advanced.ts` | İnteraktif Zaman Çizelgesi 72 yeni çok cümlecikli B2–C2 US English örneği, 72 temel kutup dönüşümü ve `resolveTimelineSentenceView` motoru (`T-18`) |
+| `src/components/ingilizce/timeline-stage-visual.tsx` | 12 duraklı hassas kronolojik SVG sahnesi (`TimelineDiagramSvg`) + pointer-capture destekli yüzen göstergeli scrubber (`ChronologicalScrubberBar`, `T-18`) |
 | `tests/ingilizce/home-hub.test.ts` | `Anasayfa` saf mantık birim testleri |
 | `tests/ingilizce/lookup-weak-words.test.ts` | `Bilmediklerime ekle` & özel isim/işlev kelimesi eleme testleri |
 | `tests/ingilizce/navigation-motion.test.ts` | Yön-duyarlı geçiş, katman modu ve WAAPI eğri testleri (6 test) |
 | `tests/ingilizce/sentence-drag-arbitration.test.ts` | Cümle içi sürükleme hakemliği testleri |
 | `tests/ingilizce/us-english-corpus.test.ts` | %100 Amerikan İngilizcesi (`9.528` kart, A–Z `item.s` eşitliği, Genel Amerikan IPA + tüm içerik modülleri) korpus koruma testleri (`T-11`–`T-12`) |
 
-### 1.2. Güncellenecek Ana Bileşenler, Veri ve Modüller (`T-03` – `T-15`)
+### 1.2. Güncellenecek Ana Bileşenler, Veri ve Modüller (`T-03` – `T-18`)
 - **%100 Amerikan İngilizcesi Sözlük & İçerik (`T-11`–`T-12` — MUTLAKA BİREBİR KOPYALA!):**
   - `public/data/ingilizce-lexicon.v1.json` (**9.528 kart / 32.959 cümle**, `LEXICON_DATA_REV = "2026-12-16-us-english-v2"` — 120 yeni günlük US kartı, 165 CEFR A1–C2 düzeltmesi, 15 düzeltilmiş A–Z `item.s` harfi ve 51 Genel Amerikan IPA notu; mevcut kullanıcı ilerleme ID'leri korunmuştur!).
   - `src/lib/ingilizce/lexicon-loader.ts`, `welcome-stack.ts`, `supplemental-glossary.ts`, `phrase-expressions-stage2.ts`, `phrase-expressions-stage3.ts`, `grammar-data-a2.ts`..`grammar-data-c2.ts`, `grammar-lab-data-active.ts`, `grammar-lab-data-core.ts`, `grammar-lab-examples-meaning.ts`, `grammar-lab-examples-pairs.ts`, `grammar-lab-examples-pairs-adv.ts`, `grammar-lab-topics-1.ts`, `grammar-lab-topics-2.ts`, `grammar-tense-timeline.ts`, `grammar-corpus.ts`, `listening-comprehension-data.ts`.
   - **ÖNEMLİ (`public/ingilizce-sw.js`):** Yeni `ingilizce-lexicon.v1.json` (9.528 US kart) eski kullanıcıların cihazlarına anında düşsün diye portalın `public/ingilizce-sw.js` içindeki veri önbellek sürümünü de (`DATA_CACHE` / SW sürümü) mutlaka artır!
-- **Gezinme, Revolut İlhamlı Dikey Giriş Ekranı & Mobil Hız (`T-08`, `T-10`, `T-14`–`T-15`):** `english-app.tsx`, `mobile-bottom-nav.tsx`, `settings-sheet.tsx`, `deck-list.tsx`, `grammar-roadmap-screen.tsx`, `word-list.tsx`, `lexicon-loader.ts`, `resume-deck.ts`, `welcome-stack.ts`, `welcome-stack-reveal.tsx` (makro 3D açılış + 13 katmanlı mat obsidyen spiral + saf beyaz hap `Başla` CTA; ayrıca `src/index.css` sonundaki `.welcome-spiral-drift` ve `.welcome-hero-breathe` kurallarını portalın `ingilizce.css` dosyasına ekle!).
+- **Gezinme, Tüy Hafifliğinde Giriş Ekranı, 3 Halkalı Canlı Obsidyen Spiral & Mobil Hız (`T-08`, `T-10`, `T-14`–`T-17`):** `english-app.tsx` + yeni `english-workspace.tsx` tembel ayrımı (portal adaptörlerini `english-workspace.tsx` / `english-app.tsx` içinde koru!), `lexicon.worker.ts` + `lexicon-loader.ts` (`deferDeliveryUntilEnter` + `signalLexiconAppEntered`), `shopify-portal-transition.tsx` + `portal-transition.ts` (`920 ms` 3 geçişli Canvas2D organik yırtılma), `mobile-bottom-nav.tsx`, `settings-sheet.tsx`, `deck-list.tsx`, `grammar-roadmap-screen.tsx`, `word-list.tsx`, `resume-deck.ts`, `welcome-stack.ts`, `welcome-stack-reveal.tsx` (3 halkalı ön-boyalı CNC obsidyen `<canvas>` spiral + ters-faz canlı salınım + `spiralImpulse` açısal ivme aktarımı + yerel Pointer Events sürükleme + `computeWelcomePromotionStart` ile `0.00 px` merkezden yükselme; ayrıca `src/index.css` sonundaki `.welcome-spiral-outer-drift`, `.welcome-spiral-mid-drift`, `.welcome-spiral-inner-drift`, `.welcome-metallic-sheen` ve `.welcome-hero-breathe` kurallarını portalın `ingilizce.css` dosyasına eksiksiz ekle!).
+- **İnteraktif Zaman Çizelgesi (`02`, `T-18`):** `grammar-tense-timeline.ts`, yeni `grammar-tense-timeline-advanced.ts`, yeni `timeline-stage-visual.tsx`, `lab-tense-timeline.tsx`, `grammar-interactive-labs.tsx` ve güncellenmiş `tests/ingilizce/grammar-interactive-labs.test.ts`.
 - **Cümle Sürükleme & `Bilmediklerime ekle` (`T-04`):** `sentence-carousel.tsx`, `use-sentence-range-drag.ts`, `word-lookup-popover.tsx`, `study-screen.tsx`, `storage.ts`, `deck.ts`, `audio-quiz.ts`, `types.ts`.
 - **`Dinle ve Anla` — 120 Parça A1–C2 Kategori Merkezi & `Tane tane` Thought Groups v3 (`T-05` – `T-07`, `T-13`):** `listening-comprehension-data.ts` (+ 4 yeni `listening-comprehension-*.ts` modülü, 360/360 cümlede `breathGroups`), `listening-comprehension.ts`, `listening-comprehension-view.tsx`, `home-hub.ts`, `speech-pronunciation.ts`, `local-neural-tts.ts`, `speech.ts` (`::darticulated-v3::`).
 
