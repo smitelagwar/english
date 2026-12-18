@@ -1,7 +1,7 @@
 # Hedefler ve Yol Haritası (`GOALS_AND_ROADMAP.md`)
 
-> **Güncelleme Tarihi:** 2026-12-17  
-> **Genel Durum:** Çekirdek ürün, 9.528 kayıtlık %100 US English sözlük, 5 interaktif gramer laboratuvarı (12 duraklı hassas İnteraktif Zaman Çizelgesi `T-18` ve 6 eksenli 1.320 kombinasyonlu Canlı Cümle Mutasyon Makinesi `T-19` dâhil), Dinle ve Anla (120 parça / A1–C2 Kategori Merkezi), tüy hafifliğinde açılış kabuğu + 3 halkalı canlı CNC obsidyen spiral + yerel pointer sürüklemeli sıfır-sapmalı Revolut giriş deneyimi (`T-16`–`T-17`), Keep-Alive GPU geçiş mimarisi, mobil 60 FPS optimizasyonu ve İkinci Beyin işletim sistemi tamamlandı; uygulama üretim yayınına (`muhendislik-site.vercel.app/ingilizce`) hazır durumda.
+> **Güncelleme Tarihi:** 2026-12-18  
+> **Genel Durum:** Çekirdek ürün, 9.528 kayıtlık %100 US English sözlük, baştan sona mimari olarak yenilenen büyük ve sade `Gramer` ekosistemi (`T-20`: 3 büyük direk kartı, 6 CEFR seviye kartı, 2 görünümlü Atölye, 5 Bento Araç ve tıklanan tüm alt ekranlarda tek modern tasarım dili), 5 interaktif gramer laboratuvarı (`T-18`–`T-19`), Dinle ve Anla (120 parça / A1–C2 Kategori Merkezi), tüy hafifliğinde açılış kabuğu + 3 halkalı canlı CNC obsidyen spiral + yerel pointer sürüklemeli sıfır-sapmalı Revolut giriş deneyimi (`T-16`–`T-17`), Keep-Alive GPU geçiş mimarisi, mobil 60 FPS optimizasyonu ve İkinci Beyin işletim sistemi tamamlandı; uygulama üretim yayınına (`muhendislik-site.vercel.app/ingilizce`) hazır durumda.
 
 ---
 
@@ -24,15 +24,15 @@
 - [x] **`Dinle ve Anla` A1–C2 Kategori Merkezi, +100 Gerçek Hayat Parçası (120 Parça / 360 Cümle) ve `Tane tane` v3 (`T-13`):** 100 yeni US English parçası (`lc-21`–`lc-120`, A1–C2 her seviyede 20 parça), 360/360 Thought Groups (`breathGroups`), sade 6 kartlı A1–C2 Kategori Merkezi + akıllı devam ve yükseltilmiş `::darticulated-v3::` telaffuz motoru.
 - [x] **Giriş Ekranı Dikey (Portre) Albenili 3D Metalik Kart Yelpazesi (`T-14`):** 5 açılış kartı responsive dikey oranlara (`computeWelcomeCardDimensions`), CNC üst/sol parlama kenarlı + lazer iç çerçeveli + US IPA + tam 2 satırlık örnek cümleli dikey lüks tasarıma yükseltildi.
 - [x] **Revolut Card Ready İlhamlı Dikey Giriş Deneyimi, Kökten Hızlandırma & Kare Kare Hareket Cilası (`T-15`–`T-17`):** `english-app.tsx` / `english-workspace.tsx` başlangıç ayrımı (~2,5 MB JS giriş yolundan çıkarıldı), ertelenmiş Worker sözlük teslimi (`deferDeliveryUntilEnter`), 3 halkalı canlı ters-faz ön-boyalı CNC obsidyen `<canvas>` spiral (sıfır `<svg>`, sıfır `ctx.shadowBlur`, açısal ivme aktaran `spiralImpulse`), yerel Pointer Events sürükleme motoru + `computeWelcomePromotionStart` ile yeni kartta `0.00 px` yatay sapmalı merkezden yükselme, `0` `mix-blend-overlay` ve sıfır-takılmalı 3 geçişli Canvas2D organik portal yırtılması (`920 ms`) tamamlandı.
-
 - [x] **İnteraktif Zaman Çizelgesi (`02`) Hassas 12 Duraklı Scrubber, B2–C2 Karmaşık Cümleler & Kurulum Rehberi (`T-18`):** Standart range çubuğu yerine 12 duraklı kronolojik scrubber (`TimelineDiagramSvg` + `ChronologicalScrubberBar`), 72 yeni çok cümlecikli B2–C2 US örneği (toplam 144 ana örnek / 432 canlı olumlu-olumsuz-soru varyantı), çift vurgulu canlı cümle dönüşümü, numaralı `"Nasıl Kurulur?"` cümle blokları ve `"Nasıl Olmalı?"` doğru-yanlış karşılaştırması tamamlandı.
 - [x] **Canlı Cümle Mutasyon Makinesi (`03`) 6 Eksen × 1.320 Kombinasyon, Cümle Mimarisi & Aktif Tahmin (`T-19`):** 6 zaman (`Present/Past Continuous` dâhil) + 6. `Modal` ekseni (`can/should/must`), birebir `res.en` kuran Cümle Mimarisi (`slots`), gerçek delta açıklaması (`explainMutationDelta`), duruma özel `"Nasıl Olmalı?"`, 4 tek dokunuşlu `Hızlı tarif`, `Önce → Şimdi` + 12 adımlı `Geri Al`, sıfır-spoiler aktif yazmalı `"Kendin Tahmin Et"` (`evaluateMutatorPrediction`) ve masaüstünde kat üstünde 2 sütunlu / mobilde sahne-altı kontrol paneli mimarisi tamamlandı.
+- [x] **Gramer Mimari Yenilemesi & Tıklanan Tüm Alt Ekranlarda Birleşik Modern Tasarım Dili (`T-20`):** 3 büyük mimari direk kartı (`01 Dersler`, `02 Pratik Atölyesi`, `03 İnteraktif Araçlar`), 1 ferah odak devam kartı, 6 büyük CEFR seviye kartı (`A1`–`C2` → 5 ünitelik odaklı ızgara), 2 görünümlü Atölye (`Aktif Yöntemler 6` ↔ kategorili `Konu Atölyeleri 24`), `max-w-[1120px]` hizalı 5 Bento Araç kartı ve tıklanan tüm alt ekranlarda (`GrammarLessonScreen`, `GrammarGuidedLesson`, `GrammarPracticePanel`, `GrammarLabSession`, `LabHeader`) tek başlıklı konumsal ekmek kırıntısı (`Dersler ›` / `Atölye ›` / `Araçlar ›`) ve düzleştirilmiş `rounded-3xl` mimari kartlar tamamlandı.
 
 ---
 
 ## 2. Aktif Çalışma Durumu
 
-- **Aktif Görev:** `T-19` (Canlı Cümle Mutasyon Makinesi 6 eksen, 1.320 kombinasyon, Cümle Mimarisi ve aktif tahmin yenilemesi) tamamlandı. Şu an bekleyen kırık test, derleme hatası veya açık kritik hata yok.
+- **Aktif Görev:** `T-20` (Gramer mimari yenilemesi ve tıklanan tüm alt ekranlarda birleşik modern tasarım dili) tamamlandı. Şu an bekleyen kırık test, derleme hatası veya açık kritik hata yok.
 
 ---
 

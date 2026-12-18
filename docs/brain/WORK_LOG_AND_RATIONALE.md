@@ -4,6 +4,58 @@
 
 ---
 
+## 2026-12-18 · `T-20` — Gramer Mimari Yenilemesi: 3 Büyük Direk Kartı, 6 CEFR Seviye Kartı, 2 Görünümlü Atölye & Tıklanan Tüm Alt Ekranlarda Birleşik Modern Tasarım Dili
+
+- **Ne istendi?**
+  - `Gramer` bölümünün karmaşık ve göz korkutucu yapısının giderilmesi; neyin neye ait olduğunun ilk bakışta rahatça görülebildiği büyük, modern ve kaliteli bir arayüz kurulması ve tıklanan tüm alt ekranların da aynı modern arayüz dilini taşıması.
+- **Neden istendi?**
+  - Eski `Gramer` ekranında üstteki 3 küçük metin sekmesi arkasındaki devasa 3 ayrı ekosistemi gizliyor, 30 ünitelik dikey liste + 3 kenar çubuğu aracı + 30 atölye modülü tek ekranda yüksek bilişsel yük oluşturuyor, ders ekranı çift üst başlık ve iç içe kartlarla daralıyor, alt ekranlar arasında genişlik ve hiyerarşi kopukluğu yaşanıyordu.
+- **Ne yapıldı?**
+  - **1. Saf Mimari Veri Katmanı (`src/lib/ingilizce/grammar-hub-architecture.ts`, `tests/ingilizce/grammar.test.ts`):**
+    - `buildGrammarPillarSummaries`, `buildCefrLevelCards` ve `groupTopicLabsByCategory` saf yardımcıları oluşturuldu; mobil 3 direk kartının taşma/kesilme yapmadan (`...` olmadan) sığması için kısa `mobileStatusText` (`"0/30 ünite"`, `"6 yöntem"`, `"5 araç"`) eklendi ve birim testleriyle korundu.
+  - **2. Büyük, Ferah ve Unmistakable Gramer Girişi (`src/components/ingilizce/grammar-roadmap-screen.tsx`):**
+    - 3 kelimelik sekme çubuğu yerine **3 büyük Mimari Direk Kartı** (`01 Dersler (A1–C2)`, `02 Pratik Atölyesi`, `03 İnteraktif Araçlar`), aktif kartta içten oturan yuvarlatılmış teal üst çizgi (sıfır köşe taşması) ve 1 ferah **Odak Devam** kahraman kartı kuruldu.
+    - 30 satırlık yorucu liste + 3 widget'lı yan sütun kaldırılarak yerine **6 büyük CEFR Seviye Kartı** (`A1`–`C2`, ilerleme oranı, konu önizlemesi ve tek tıkla 5 ünitelik odaklı 2 sütunlu `UnitArchitecturalCard` ızgarasına giriş + üstte anlık `A1–C2` seviye değiştirici) getirildi.
+  - **3. Pratik Atölyesi & İnteraktif Araçlar Hizalaması (`grammar-lab-hub.tsx`, `grammar-interactive-labs.tsx`):**
+    - `Pratik Atölyesi` `max-w-[1120px]` kanvasa, `rounded-3xl` kahraman kartına ve 2 görünümlü anahtara (`Aktif Yöntemler (6)` varsayılan ↔ kategorili `Konu Atölyeleri (24)`) geçirildi; `İnteraktif Araçlar` `max-w-[1120px]` hizalı, `rounded-3xl p-6` ve büyük `18px–19px` başlıklı 5 Bento kartına yükseltildi.
+  - **4. Tıklanan Tüm Alt Ekranlarda Tek Mimari Dil (`grammar-lesson-screen.tsx`, `grammar-guided-lesson.tsx`, `grammar-practice-panel.tsx`, `grammar-lab-session.tsx`, `lab-ui-primitives.tsx`):**
+    - Çift yığılmış ders başlığı tek bir `max-w-[1120px]` mimari başlıkta birleştirildi (`Dersler › {level} › Ünite {order}` ekmek kırıntısı + satır içi `Adım adım | Tümü` ve `Anlatım | Alıştırma`).
+    - Rehberli ders ve alıştırma sahneleri `680px → 820px`, atölye oturumu `840px`, tüm `LabHeader` başlıkları `1120px` + `Atölye › ...` / `Araçlar › {no}` ekmek kırıntısına yükseltildi; `Öz Mantık` ve 2 sütunlu `Türkçe → İngilizce Zihin Köprüsü` kutu-içinde-kutu yığmadan düzleştirilmiş `rounded-3xl` kartlara ayrıldı, seçenek dokunma hedefleri `min-h-[54px] rounded-2xl` büyütüldü.
+  - **5. 2 Turlu Canlı Tarayıcı Öz-Eleştirisi ve Düzeltmeler:**
+    - 1. turda yakalanan 4 görsel kusur giderildi: (a) tembel sekme geçişinde `initial={{ opacity: 0 }}` + gecikmeli stagger yüzünden geciken/görünmeyen Atölye ve Araçlar kartları anında `opacity: 1` açılacak biçimde düzeltildi; (b) mobil 3 direk kartındaki `"6 yöntem · ..."` / `"5 canlı gör..."` kesilmeleri `mobileStatusText` ile sıfırlandı; (c) mobil kahraman üst satırındaki sarkan nokta (`·`) gizlendi; (d) pasif Direk `03` köşesindeki ince boya taşması `opacity-85` + `overflow-hidden` kaldırılıp üst çubuğun yalnızca aktif karta bağlanmasıyla giderildi.
+- **Nasıl doğrulandı?**
+  - **Birim Testleri (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **127/127 geçti (14 suite · 12 dosya · 0 hata)** — yeni `grammar-hub-architecture.ts` testleri (`buildGrammarPillarSummaries`, `buildCefrLevelCards`, `groupTopicLabsByCategory`) ve `us-english-corpus.test.ts` dâhil.
+  - **2 Turlu Canlı Headless Chromium Doğrulaması (`http://localhost:3000`):** Masaüstü `1440×900` (Koyu + Açık `Mimari Porselen`, 3 direk kartı, 6 CEFR kartı → `A1` 5 ünite ızgarası → `Ünite 01` tek başlıklı rehberli ders, `02 Pratik Atölyesi` 6 yöntem + 24 konu + oturum `Atölye ›` ekmek kırıntısı, `03 İnteraktif Araçlar` 5 Bento kartı anında görünür + `Araçlar ›` ekmek kırıntısı) ve Mobil `390×844` (3 direk kartı `0` kesilme, tek satır kahraman başlık, `overflow: false`, `blurred: 0`, `selects: 0`, `searchInputs: 0`, `errors: []`).
+  - Final `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-18 · `T-20` — Gramer Mimari Yenilemesi: 3 Büyük Direk Kartı, 6 CEFR Seviye Kartı, 2 Görünümlü Atölye & Tıklanan Tüm Alt Ekranlarda Birleşik Modern Tasarım Dili
+
+- **Ne istendi?**
+  - `Gramer` bölümünün karmaşık ve göz korkutucu yapısının giderilmesi; neyin neye ait olduğunun ilk bakışta rahatça görülebildiği büyük, modern ve kaliteli bir arayüz kurulması ve tıklanan tüm alt ekranların da aynı modern arayüz dilini taşıması.
+- **Neden istendi?**
+  - Eski `Gramer` ekranında üstteki 3 küçük metin sekmesi arkasındaki devasa 3 ayrı ekosistemi gizliyor, 30 ünitelik dikey liste + 3 kenar çubuğu aracı + 30 atölye modülü tek ekranda yüksek bilişsel yük oluşturuyor, ders ekranı çift üst başlık ve iç içe kartlarla daralıyor, alt ekranlar arasında genişlik ve hiyerarşi kopukluğu yaşanıyordu.
+- **Ne yapıldı?**
+  - **1. Saf Mimari Veri Katmanı (`src/lib/ingilizce/grammar-hub-architecture.ts`, `tests/ingilizce/grammar.test.ts`):**
+    - `buildGrammarPillarSummaries`, `buildCefrLevelCards` ve `groupTopicLabsByCategory` saf yardımcıları oluşturuldu; mobil 3 direk kartının taşma/kesilme yapmadan (`...` olmadan) sığması için kısa `mobileStatusText` (`"0/30 ünite"`, `"6 yöntem"`, `"5 araç"`) eklendi ve birim testleriyle korundu.
+  - **2. Büyük, Ferah ve Unmistakable Gramer Girişi (`src/components/ingilizce/grammar-roadmap-screen.tsx`):**
+    - 3 kelimelik sekme çubuğu yerine **3 büyük Mimari Direk Kartı** (`01 Dersler (A1–C2)`, `02 Pratik Atölyesi`, `03 İnteraktif Araçlar`), aktif kartta içten oturan yuvarlatılmış teal üst çizgi (sıfır köşe taşması) ve 1 ferah **Odak Devam** kahraman kartı kuruldu.
+    - 30 satırlık yorucu liste + 3 widget'lı yan sütun kaldırılarak yerine **6 büyük CEFR Seviye Kartı** (`A1`–`C2`, ilerleme oranı, konu önizlemesi ve tek tıkla 5 ünitelik odaklı 2 sütunlu `UnitArchitecturalCard` ızgarasına giriş + üstte anlık `A1–C2` seviye değiştirici) getirildi.
+  - **3. Pratik Atölyesi & İnteraktif Araçlar Hizalaması (`grammar-lab-hub.tsx`, `grammar-interactive-labs.tsx`):**
+    - `Pratik Atölyesi` `max-w-[1120px]` kanvasa, `rounded-3xl` kahraman kartına ve 2 görünümlü anahtara (`Aktif Yöntemler (6)` varsayılan ↔ kategorili `Konu Atölyeleri (24)`) geçirildi; `İnteraktif Araçlar` `max-w-[1120px]` hizalı, `rounded-3xl p-6` ve büyük `18px–19px` başlıklı 5 Bento kartına yükseltildi.
+  - **4. Tıklanan Tüm Alt Ekranlarda Tek Mimari Dil (`grammar-lesson-screen.tsx`, `grammar-guided-lesson.tsx`, `grammar-practice-panel.tsx`, `grammar-lab-session.tsx`, `lab-ui-primitives.tsx`):**
+    - Çift yığılmış ders başlığı tek bir `max-w-[1120px]` mimari başlıkta birleştirildi (`Dersler › {level} › Ünite {order}` ekmek kırıntısı + satır içi `Adım adım | Tümü` ve `Anlatım | Alıştırma`).
+    - Rehberli ders ve alıştırma sahneleri `680px → 820px`, atölye oturumu `840px`, tüm `LabHeader` başlıkları `1120px` + `Atölye › ...` / `Araçlar › {no}` ekmek kırıntısına yükseltildi; `Öz Mantık` ve 2 sütunlu `Türkçe → İngilizce Zihin Köprüsü` kutu-içinde-kutu yığmadan düzleştirilmiş `rounded-3xl` kartlara ayrıldı, seçenek dokunma hedefleri `min-h-[54px] rounded-2xl` büyütüldü.
+  - **5. 2 Turlu Canlı Tarayıcı Öz-Eleştirisi ve Düzeltmeler:**
+    - 1. turda yakalanan 4 görsel kusur giderildi: (a) tembel sekme geçişinde `initial={{ opacity: 0 }}` + gecikmeli stagger yüzünden geciken/görünmeyen Atölye ve Araçlar kartları anında `opacity: 1` açılacak biçimde düzeltildi; (b) mobil 3 direk kartındaki `"6 yöntem · ..."` / `"5 canlı gör..."` kesilmeleri `mobileStatusText` ile sıfırlandı; (c) mobil kahraman üst satırındaki sarkan nokta (`·`) gizlendi; (d) pasif Direk `03` köşesindeki ince boya taşması `opacity-85` + `overflow-hidden` kaldırılıp üst çubuğun yalnızca aktif karta bağlanmasıyla giderildi.
+- **Nasıl doğrulandı?**
+  - **Birim Testleri (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **127/127 geçti (14 suite · 12 dosya · 0 hata)** — yeni `grammar-hub-architecture.ts` testleri (`buildGrammarPillarSummaries`, `buildCefrLevelCards`, `groupTopicLabsByCategory`) ve `us-english-corpus.test.ts` dâhil.
+  - **2 Turlu Canlı Headless Chromium Doğrulaması (`http://localhost:3000`):** Masaüstü `1440×900` (Koyu + Açık `Mimari Porselen`, 3 direk kartı, 6 CEFR kartı → `A1` 5 ünite ızgarası → `Ünite 01` tek başlıklı rehberli ders, `02 Pratik Atölyesi` 6 yöntem + 24 konu + oturum `Atölye ›` ekmek kırıntısı, `03 İnteraktif Araçlar` 5 Bento kartı anında görünür + `Araçlar ›` ekmek kırıntısı) ve Mobil `390×844` (3 direk kartı `0` kesilme, tek satır kahraman başlık, `overflow: false`, `blurred: 0`, `selects: 0`, `searchInputs: 0`, `errors: []`).
+  - Final `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
 ## 2026-12-17 · `T-19` — Canlı Cümle Mutasyon Makinesi (`03`): 6 Eksen × 1.320 Kombinasyon, Cümle Mimarisi, Delta Açıklama, Aktif Yazmalı Tahmin & 2 Sütunlu Mimari Kontrol Paneli
 
 - **Ne istendi?**

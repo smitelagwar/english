@@ -2394,10 +2394,10 @@ export const GrammarLabSession = memo(function GrammarLabSession({
       data-testid="grammar-lab-session"
       className="flex h-full w-full flex-col overflow-hidden"
     >
-      {/* Clean Sticky Session Header */}
-      <header className="pt-safe mx-auto w-full max-w-[820px] shrink-0 border-b border-border/70 px-4 lg:px-6">
-        <div className="flex min-h-14 items-center justify-between gap-3 lg:min-h-16">
-          <div className="flex min-w-0 items-center gap-2.5">
+      {/* Unified Architectural Session Header */}
+      <header className="pt-safe mx-auto w-full max-w-[1120px] shrink-0 border-b border-border/65 px-4 sm:px-6 lg:px-8">
+        <div className="flex min-h-[64px] items-center justify-between gap-3 py-2 lg:min-h-[72px]">
+          <div className="flex min-w-0 items-center gap-3">
             <button
               type="button"
               data-testid="grammar-lab-back-btn"
@@ -2411,22 +2411,28 @@ export const GrammarLabSession = memo(function GrammarLabSession({
                 onBack();
               }}
               aria-label="Atölyeye dön"
-              className="glass-control inline-flex h-10 w-10 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full text-foreground"
+              className="glass-control inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-full text-foreground"
             >
               <ArrowLeft className="h-[18px] w-[18px]" aria-hidden="true" />
             </button>
             <div className="min-w-0">
-              <div className="truncate font-mono text-[11px] text-muted-foreground tabular-nums">
-                {headerSubtitle}
+              <div className="flex items-center gap-1.5 truncate font-mono text-[11.5px] text-muted-foreground tabular-nums">
+                <span className="font-semibold text-teal-700 dark:text-teal-300">
+                  Atölye
+                </span>
+                <span aria-hidden="true" className="text-muted-foreground/45">
+                  ›
+                </span>
+                <span className="truncate">{headerSubtitle}</span>
               </div>
-              <h1 className="truncate text-[16px] font-semibold tracking-[-0.015em] text-foreground">
+              <h1 className="truncate text-[16.5px] font-semibold tracking-[-0.02em] text-foreground sm:text-[19px]">
                 {headerTitle}
               </h1>
             </div>
           </div>
 
           {!isNotebookDashboard && totalCount > 0 ? (
-            <span className="shrink-0 font-mono text-xs text-muted-foreground tabular-nums">
+            <span className="shrink-0 font-mono text-[12.5px] font-medium text-muted-foreground tabular-nums">
               {Math.min(index + 1, totalCount)} / {totalCount}
             </span>
           ) : null}
@@ -2434,7 +2440,7 @@ export const GrammarLabSession = memo(function GrammarLabSession({
 
         {/* Hairline GPU Progress Bar */}
         {!isNotebookDashboard && totalCount > 0 ? (
-          <div className="h-[2px] w-full overflow-hidden bg-foreground/[0.06]">
+          <div className="h-[2.5px] w-full overflow-hidden rounded-full bg-foreground/[0.06]">
             <div
               className="h-full origin-left bg-teal-600 transition-transform duration-300 dark:bg-teal-400"
               style={{ transform: `scaleX(${progressRatio})` }}
@@ -2444,25 +2450,25 @@ export const GrammarLabSession = memo(function GrammarLabSession({
       </header>
 
       {/* Main Session Body */}
-      <div className="app-scroll min-h-0 flex-1 overflow-y-auto overscroll-y-contain px-4 pt-5 pb-12 lg:px-6">
-        <div className="mx-auto w-full max-w-[760px]">
+      <div className="app-scroll min-h-0 flex-1 overflow-y-auto overscroll-y-contain px-4 pt-6 pb-14 sm:px-6 lg:px-8">
+        <div className="mx-auto w-full max-w-[840px]">
           {/* ================= COMPLETION SUMMARY ================= */}
           {finished ? (
             <div
               data-testid="grammar-lab-session-complete"
-              className="glass-card space-y-5 rounded-2xl p-6 text-center sm:p-8"
+              className="glass-card space-y-6 rounded-3xl p-6 text-center sm:p-8"
             >
               <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-teal-600/15 text-teal-700 dark:bg-teal-400/15 dark:text-teal-300">
                 <Check className="h-6 w-6" aria-hidden="true" />
               </div>
 
-              <div className="space-y-1.5">
-                <h2 className="text-[20px] font-semibold tracking-[-0.02em] text-foreground">
+              <div className="space-y-2">
+                <h2 className="text-[22px] font-semibold tracking-[-0.025em] text-foreground sm:text-[24px]">
                   {mode === "diagnostic"
                     ? "Zayıf nokta taraması tamamlandı"
                     : "Oturum tamamlandı"}
                 </h2>
-                <p className="text-[13.5px] leading-relaxed text-muted-foreground">
+                <p className="mx-auto max-w-lg text-[14.5px] leading-relaxed text-muted-foreground">
                   {sessionStats.wrong > 0
                     ? `${sessionStats.correct} doğru · ${sessionStats.wrong} hata. Hata yaptığın yapılar Kişisel Hata Defterine eklendi ve 1 gün sonra farklı cümlelerle tekrar sorulacak.`
                     : `${sessionStats.correct} doğru yanıtla kusursuz tamamladın.`}
@@ -2475,7 +2481,7 @@ export const GrammarLabSession = memo(function GrammarLabSession({
                     type="button"
                     data-testid="complete-open-srs-btn"
                     onClick={() => onSwitchMode("srs-notebook")}
-                    className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-primary px-4 text-[13.5px] font-semibold whitespace-nowrap text-primary-foreground"
+                    className="inline-flex min-h-[48px] items-center gap-2 rounded-2xl bg-primary px-5 text-[14px] font-semibold whitespace-nowrap text-primary-foreground"
                   >
                     <span>Hata Defterini Gör</span>
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -2492,9 +2498,9 @@ export const GrammarLabSession = memo(function GrammarLabSession({
                       setSrsReviewQueue(null);
                     }
                   }}
-                  className="glass-control inline-flex min-h-[44px] items-center gap-1.5 rounded-xl px-4 text-[13.5px] font-medium text-foreground"
+                  className="glass-control inline-flex min-h-[48px] items-center gap-1.5 rounded-2xl px-5 text-[14px] font-medium text-foreground"
                 >
-                  <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
+                  <RotateCcw className="h-4 w-4" aria-hidden="true" />
                   <span>
                     {srsReviewQueue ? "Deftere Dön" : "Baştan Tekrar Et"}
                   </span>
@@ -2503,7 +2509,7 @@ export const GrammarLabSession = memo(function GrammarLabSession({
                 <button
                   type="button"
                   onClick={onBack}
-                  className="glass-control inline-flex min-h-[44px] items-center rounded-xl px-4 text-[13.5px] font-medium text-foreground"
+                  className="glass-control inline-flex min-h-[48px] items-center rounded-2xl px-5 text-[14px] font-medium text-foreground"
                 >
                   Atölyeye Dön
                 </button>
@@ -2513,35 +2519,35 @@ export const GrammarLabSession = memo(function GrammarLabSession({
             /* ================= METHOD 6: SRS MISTAKE NOTEBOOK DASHBOARD ================= */
             <div data-testid="srs-notebook-dashboard" className="space-y-5">
               {/* Top Stats + Primary Review CTA */}
-              <div className="glass-card space-y-4 rounded-2xl p-5">
+              <div className="glass-card space-y-5 rounded-3xl p-6">
                 <div className="grid grid-cols-3 divide-x divide-border text-center">
                   <div>
-                    <div className="font-mono text-[20px] font-semibold tabular-nums text-foreground">
+                    <div className="font-mono text-[24px] font-semibold tabular-nums text-foreground">
                       {dueSrsEntries.length}
                     </div>
-                    <div className="text-[11.5px] text-muted-foreground">
+                    <div className="mt-0.5 text-xs text-muted-foreground">
                       Bugün tekrar
                     </div>
                   </div>
                   <div>
-                    <div className="font-mono text-[20px] font-semibold tabular-nums text-foreground">
+                    <div className="font-mono text-[24px] font-semibold tabular-nums text-foreground">
                       {allSrsEntries.length}
                     </div>
-                    <div className="text-[11.5px] text-muted-foreground">
+                    <div className="mt-0.5 text-xs text-muted-foreground">
                       Aktif kayıt
                     </div>
                   </div>
                   <div>
-                    <div className="font-mono text-[20px] font-semibold tabular-nums text-foreground">
+                    <div className="font-mono text-[24px] font-semibold tabular-nums text-foreground">
                       {masteredCount}
                     </div>
-                    <div className="text-[11.5px] text-muted-foreground">
+                    <div className="mt-0.5 text-xs text-muted-foreground">
                       Ustalaşıldı
                     </div>
                   </div>
                 </div>
 
-                <div className="flex flex-wrap items-center gap-2.5 border-t border-border/70 pt-4">
+                <div className="flex flex-wrap items-center gap-2.5 border-t border-border/70 pt-5">
                   {dueSrsEntries.length > 0 ? (
                     <m.button
                       type="button"
@@ -2549,10 +2555,10 @@ export const GrammarLabSession = memo(function GrammarLabSession({
                       transition={SPRING_BUTTON}
                       data-testid="srs-start-due-btn"
                       onClick={() => startSrsReview(dueSrsEntries)}
-                      className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 rounded-xl bg-primary px-4 text-[13.5px] font-semibold whitespace-nowrap text-primary-foreground"
+                      className="inline-flex min-h-[48px] flex-1 items-center justify-center gap-2 rounded-2xl bg-primary px-5 text-[14px] font-semibold whitespace-nowrap text-primary-foreground"
                     >
                       <Play
-                        className="h-3.5 w-3.5 fill-current"
+                        className="h-4 w-4 fill-current"
                         aria-hidden="true"
                       />
                       <span>
