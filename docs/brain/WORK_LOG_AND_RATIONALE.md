@@ -4,6 +4,29 @@
 
 ---
 
+## 2026-12-22 · `T-37` — `muhendislik-site` (`/ingilizce`) Kusursuz Yapay Zekâ Aktarım Hazırlığı, Canlı Site Denetimi & Next.js Taşınabilirlik Sertleştirmesi
+
+- **Ne istendi?**
+  - Bu GitHub deposu başka bir yapay zekâya verildiğinde `https://muhendislik-site.vercel.app/ingilizce` (Next.js App Router + Vercel) portalına tek seferde ve kusursuz biçimde entegre edilebilmesi için gerekli tüm uyumluluk ayarlarının, kod sertleştirmelerinin ve aktarım rehberinin hazırlanması.
+- **Neden istendi?**
+  - Canlı portal hâlâ eski `9.452` kelimelik sürümdeydi ve mevcut `/docs/SITE_AKTARIM_REHBERI.md` belgesi `T-18`'de kalmıştı (`T-19`–`T-36` modülleri eksikti). Ayrıca canlı site denetiminde mikrofonu bloklayan `Permissions-Policy: microphone=()` başlığı ve eski `ingilizce-lexicon-v1` SW önbelleği gibi gizli engellerin önceden belgelenip kod tarafındaki Next.js / React Compiler / Webpack pürüzlerinin temizlenmesi gerekiyordu.
+- **Ne yapıldı?**
+  - **1. Canlı Hedef Site Denetimi (`muhendislik-site.vercel.app/ingilizce`):**
+    - HTTP güvenlik başlıkları, Service Worker (`/ingilizce-sw.js`), DOM kabuğu (`[data-english-studio]` / `.ingilizce-scope`), `ingilizce.css` ve YouTube görsel erişimi yerinde doğrulandı; kritik `Permissions-Policy: microphone=()` engeli ve `ingilizce-lexicon-v1` önbellek sürümlenme gereksinimi tespit edildi (kimlik bilgileri hiçbir depo dosyasına yazılmadı).
+  - **2. Next.js App Router / React Compiler / Webpack Taşınabilirlik Sertleştirmesi:**
+    - `src/components/ingilizce/english-app.tsx` & `english-workspace.tsx`: İsteğe bağlı `onThemeModeChange?: (mode: ThemeMode) => void` portal kancası eklendi; böylece `muhendislik-site` `next-themes` (`setTheme`) bağlantısı için `english-app.tsx` / `english-workspace.tsx` dosyalarını çatallamak zorunda kalmaz.
+    - `src/lib/ingilizce/local-neural-tts.ts`: Çalışma zamanı `/piper-wasm/piper_phonemize.mjs` dinamik import'una `/* webpackIgnore: true */` eklendi.
+    - `src/components/ingilizce/welcome-stack-reveal.tsx` & `real-media-studio-view.tsx`: 3/3 `<img>` öğesinin tamamına `eslint-disable-next-line @next/next/no-img-element` eklendi; `real-media-studio-view.tsx` içindeki iki `useEffect` içi `setState` sıfırlaması türetilmiş duruma (`failedYoutubeId` / `failedPosterYoutubeId`) geçirildi.
+    - `src/components/ingilizce/lab-sentence-xray.tsx`, `lab-turklish-hunter.tsx`, `lab-voice-reflex.tsx`: Mount `useEffect` içindeki gereksiz senkron `setState` tekrarları kaldırıldı (`useState` lazy init + subscription korundu).
+  - **3. Yapay Zekâdan Yapay Zekâya Kesin Entegrasyon Kılavuzu & Kök Yönlendirme:**
+    - Kök `/README.md` oluşturularak depoyu açan her ajanın doğrudan `/docs/SITE_AKTARIM_REHBERI.md`, `/AGENTS.md` ve `/ISTEMEDIKLERIM.md` belgelerine yönlenmesi sağlandı.
+    - `/docs/SITE_AKTARIM_REHBERI.md` `T-37` seviyesine eksiksiz yeniden yazıldı: tek bakışta adım sırası, 58 bileşen / 108 kütüphane / 15 test / statik varlık matrisi + asla kopyalanmayacaklar (`public/assets/aistudio/*` dâhil), tam NPM bağımlılık listesi (`onnxruntime-web` dâhil), canlı siteden tespit edilmiş **8 kritik adaptasyon** (`Permissions-Policy`, `ingilizce-lexicon-v2` SW, Piper Worker `voiceOverride` + `breathGroups`, sıfır-fork `onThemeModeChange` wrapper, `ingilizce.css`, `Toaster` offset, `9.700` meta, 16 kalıcı `localStorage` anahtarı) ve zorunlu doğrulama kapıları.
+- **Nasıl doğrulandı?**
+  - **Tam Birim Test Paketi (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **159/159 geçti (14 suite · 0 hata)**.
+  - **Derleme & Tip Denetimi:** `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti; `.playwright-cli/` temizlendi.
+
+---
+
 ## 2026-12-22 · `T-36` — Dikey Video Üstü Tam Ekran Tuşu, YouTube Tarzı Tam Ekran `⋯` Seçenekler Menüsü ve Tam Ekran İçi Çevrimdışı Sözlük / Transkript Entegrasyonu
 
 - **Ne istendi?**

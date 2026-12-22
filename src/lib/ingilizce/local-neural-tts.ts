@@ -144,7 +144,9 @@ async function loadPiperMetaModule(): Promise<PiperMetaModule> {
 async function loadPhonemizerFactory(): Promise<CreatePiperPhonemizeFn> {
   if (!phonemizerLoaderPromise) {
     phonemizerLoaderPromise = (
-      import(/* @vite-ignore */ PIPER_WASM_PATHS.piperModule) as Promise<{
+      import(
+        /* @vite-ignore */ /* webpackIgnore: true */ PIPER_WASM_PATHS.piperModule
+      ) as Promise<{
         createPiperPhonemize?: CreatePiperPhonemizeFn;
       }>
     )

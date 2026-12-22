@@ -739,6 +739,7 @@ const MetallicCardFace = memo(function MetallicCardFace({
       }}
     >
       {/* Brushed-metal anodized grain texture (ZERO mix-blend-mode, pure GPU normal compositing) */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={style.src}
         alt=""

@@ -51,6 +51,7 @@ import {
   getDocumentResolvedTheme,
   subscribeSystemTheme,
   type ResolvedTheme,
+  type ThemeMode,
 } from "@/lib/ingilizce/theme";
 import {
   resetAudioQuizStats,
@@ -178,6 +179,7 @@ export interface EnglishWorkspaceProps {
   entryPhase: AppEntryPhase;
   appShellRef: RefObject<HTMLDivElement | null>;
   onHydratedChange?: (hydrated: boolean) => void;
+  onThemeModeChange?: (mode: ThemeMode) => void;
 }
 
 /**
@@ -191,6 +193,7 @@ export function EnglishWorkspace({
   entryPhase,
   appShellRef,
   onHydratedChange,
+  onThemeModeChange,
 }: EnglishWorkspaceProps) {
   const [screen, setScreen] = useState<AppScreenMode>("decks");
   const [homeMode, setHomeMode] = useState<HomeStudyMode>("cards");
@@ -283,9 +286,11 @@ export function EnglishWorkspace({
   } = useGrammarLabStore();
 
   const onHydratedChangeRef = useRef(onHydratedChange);
+  const onThemeModeChangeRef = useRef(onThemeModeChange);
   useLayoutEffect(() => {
     onHydratedChangeRef.current = onHydratedChange;
-  }, [onHydratedChange]);
+    onThemeModeChangeRef.current = onThemeModeChange;
+  }, [onHydratedChange, onThemeModeChange]);
 
   useEffect(() => {
     onHydratedChangeRef.current?.(hydrated);
@@ -428,6 +433,7 @@ export function EnglishWorkspace({
   // Apply persisted theme preference to document; listen for OS changes when "system"
   useEffect(() => {
     if (!hydrated) return;
+    onThemeModeChangeRef.current?.(settings.theme);
     setResolvedTheme(applyThemeToDocument(settings.theme));
     if (settings.theme !== "system") return;
     return subscribeSystemTheme(() => {

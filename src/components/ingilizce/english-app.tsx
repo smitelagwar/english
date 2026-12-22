@@ -22,6 +22,7 @@ import {
   type PortalOrigin,
 } from "@/lib/ingilizce/portal-transition";
 import { shouldShowWelcomeIntro } from "@/lib/ingilizce/welcome-stack";
+import type { ThemeMode } from "@/lib/ingilizce/theme";
 import type { LexiconBundle } from "@/lib/ingilizce/types";
 import { FreshStartLoader } from "./fresh-start-loader";
 import { ShopifyPortalTransition } from "./shopify-portal-transition";
@@ -40,16 +41,24 @@ export interface EnglishAppProps {
    * initial welcome/deep-link phase matches identically between server and client.
    */
   initialSearch?: string;
+  /**
+   * Optional host-portal theme sync callback (e.g. Next.js `next-themes` `setTheme`)
+   * invoked whenever the hydrated theme preference (`system` | `light` | `dark`) changes.
+   */
+  onThemeModeChange?: (mode: ThemeMode) => void;
 }
 
 /**
  * Featherweight entry shell for İngilizce Kelime Kartları.
  * - Keeps initial JS minimal so WelcomeStackReveal paints immediately and executes Act 1
  *   at locked 60–120 FPS without competing with 1.5 MB of curriculum/listening/dictionary code.
- * - Streams the 9,528-item lexicon off-thread via Web Worker from t=0, and quietly warms
+ * - Streams the 9,700-item lexicon off-thread via Web Worker from t=0, and quietly warms
  *   the lazy EnglishWorkspace chunk only after Act 1 finishes (or immediately on Başla hover/tap).
  */
-export function EnglishApp({ initialSearch }: EnglishAppProps = {}) {
+export function EnglishApp({
+  initialSearch,
+  onThemeModeChange,
+}: EnglishAppProps = {}) {
   const [bundle, setBundle] = useState<LexiconBundle | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [workspaceHydrated, setWorkspaceHydrated] = useState(false);
@@ -215,6 +224,7 @@ export function EnglishApp({ initialSearch }: EnglishAppProps = {}) {
               entryPhase={entryPhase}
               appShellRef={appShellRef}
               onHydratedChange={setWorkspaceHydrated}
+              onThemeModeChange={onThemeModeChange}
             />
           </Suspense>
         ) : null}

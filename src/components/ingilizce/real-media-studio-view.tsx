@@ -197,11 +197,8 @@ const RealMediaThumb = memo(function RealMediaThumb({
   completed = false,
   bookmarkCount = 0,
 }: RealMediaThumbProps) {
-  const [imgFailed, setImgFailed] = useState(false);
-
-  useEffect(() => {
-    setImgFailed(false);
-  }, [clip.youtubeId]);
+  const [failedYoutubeId, setFailedYoutubeId] = useState<string | null>(null);
+  const imgFailed = failedYoutubeId === clip.youtubeId;
 
   const monogram = useMemo(() => {
     const clean = clip.sourceName.replace(/[^A-Za-z0-9 ]/g, "").trim();
@@ -220,13 +217,14 @@ const RealMediaThumb = memo(function RealMediaThumb({
       )}
     >
       {!imgFailed ? (
+        // eslint-disable-next-line @next/next/no-img-element
         <img
           src={getYoutubeThumbnailUrl(clip.youtubeId)}
           alt=""
           loading="lazy"
           decoding="async"
           referrerPolicy="no-referrer"
-          onError={() => setImgFailed(true)}
+          onError={() => setFailedYoutubeId(clip.youtubeId)}
           className="h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.035]"
         />
       ) : (
@@ -593,7 +591,9 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
   const [hasStartedPlayback, setHasStartedPlayback] = useState(false);
   const [hasRenderedVideoFrame, setHasRenderedVideoFrame] = useState(false);
   const [ttsEnded, setTtsEnded] = useState(false);
-  const [posterImgFailed, setPosterImgFailed] = useState(false);
+  const [failedPosterYoutubeId, setFailedPosterYoutubeId] = useState<
+    string | null
+  >(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [stallNotice, setStallNotice] = useState<string | null>(null);
   const [syncCursor, setSyncCursor] = useState<ActiveSyncCursor>({
@@ -1165,9 +1165,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     };
   }, []);
 
-  useEffect(() => {
-    setPosterImgFailed(false);
-  }, [activeClip.youtubeId]);
+  const posterImgFailed = failedPosterYoutubeId === activeClip.youtubeId;
 
   // Close drawers/sheets on Escape
   useEffect(() => {
@@ -1562,7 +1560,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
       setHasStartedPlayback(false);
       setHasRenderedVideoFrame(false);
       setTtsEnded(false);
-      setPosterImgFailed(false);
+      setFailedPosterYoutubeId(null);
       setSyncOffsetSec(0);
       syncOffsetSecRef.current = 0;
       setLoopSegment(false);
@@ -3421,12 +3419,15 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                   className="pointer-events-none absolute inset-0 z-[5] bg-zinc-950"
                 >
                   {!posterImgFailed ? (
+                    // eslint-disable-next-line @next/next/no-img-element
                     <img
                       src={posterUrl}
                       alt=""
                       decoding="async"
                       referrerPolicy="no-referrer"
-                      onError={() => setPosterImgFailed(true)}
+                      onError={() =>
+                        setFailedPosterYoutubeId(activeClip.youtubeId)
+                      }
                       className={cn(
                         "h-full w-full object-cover transition-opacity duration-200",
                         overlayMode === "ended"

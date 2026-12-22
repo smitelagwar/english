@@ -1,174 +1,317 @@
-# Mühendislik Sitesine (`smitelagwar/muhendislik-site` → `/ingilizce`) Aktarım ve Hız Rehberi
+# `muhendislik-site` (/ingilizce) Yapay Zekâ Entegrasyon Kılavuzu
 
-> **HEDEF KİTLE:** Bu rehber, bu GitHub reposundaki (`smitelagwar/english`) en güncel `İngilizce` modülünü doğrudan **`https://github.com/smitelagwar/muhendislik-site`** (`https://muhendislik-site.vercel.app/ingilizce`, Next.js App Router + Vercel) deposuna aktaran yapay zekâ ajanları için birebir repo incelemesine dayanan teknik el kitabıdır.
-> **KURAL:** Aktarıma başlamadan önce `/MASTER.md`, `/ISTEMEDIKLERIM.md`, `/docs/brain/MISTAKES_AND_GUARDRAILS.md` ve bu dosyanın tamamı okunur. Portal deposundaki mevcut `docs/ingilizce-performans/ADR-061-SENKRONIZASYON-2026-12-15.md` kaydındaki portal adaptörleri korunarak yeni delta (`T-03` – `T-18`) temizce birleştirilir.
-
----
-
-## 1. Gerçek Repo Karşılaştırması: `muhendislik-site`'de Eksik Olan Yeni Modüller ve Delta
-
-`smitelagwar/muhendislik-site` (`main`) incelendiğinde portalın şu an **15 Aralık 2026** (`ADR-061` / `e621dae`) tabanında kaldığı ve aşağıdaki `T-03` – `T-18` geliştirmelerinin henüz portala geçmediği doğrulanmıştır:
-
-### 1.1. Portala Yeni Eklenecek Dosyalar (Henüz `muhendislik-site`'de Yok!)
-
-| Yeni Kaynak Dosya | Görevi |
-| --- | --- |
-| `src/components/ingilizce/english-workspace.tsx` | Tembel (`React.lazy`) yüklenen ana çalışma alanı — `english-app.tsx` giriş kabuğundan ayrılır, `entryPhase === "welcome"` boyunca mount edilmez (~2,5 MB JS başlangıç yolundan çıkar, `T-16`) |
-| `src/lib/ingilizce/navigation-motion.ts` | Kanonik 4 sekme sırası, yön-duyarlı geçiş yönü ve saf GPU WAAPI (`translate3d + opacity`) eğrileri (`T-08`) |
-| `src/components/ingilizce/navigation-stage.tsx` | 4 canlı `KeepAliveTabLayer` + tek canlı örnekli remount'suz `DrilldownOverlayLayer` (`T-08`) |
-| `src/lib/ingilizce/home-hub.ts` | 3 bölgeli Mimari `Anasayfa` saf veri modeli (`T-03`) |
-| `src/components/ingilizce/home-hub-view.tsx` | Mimari `Anasayfa` bileşeni (`T-03`, `T-08` kademeli CEFR hidrasyonu + `cv-auto`) |
-| `src/lib/ingilizce/lookup-weak-words.ts` | Kelime anlam penceresinden akıllı `Bilmediklerime ekle` + sözlük dışı `custom:<lemma>` uygunluk filtresi (`T-04`) |
-| `src/lib/ingilizce/sentence-drag-arbitration.ts` | Cümlede kelime sürükle-seç yaparken slayt kaymasını `0 px` kilitleyen hakem modülü (`T-04`) |
-| `src/lib/ingilizce/listening-comprehension-types.ts` | `Dinle ve Anla` A1–C2 seviye üstverileri (`LISTENING_LEVEL_META`), beceri etiketleri ve tip tanımları (`T-13`) |
-| `src/lib/ingilizce/listening-comprehension-a1-a2.ts` | `Dinle ve Anla` 36 yeni gerçek hayat US English parçası (`A1` 20 parça `lc-21`–`lc-40` + `A2` 16 parça `lc-41`–`lc-56`, `T-13`) |
-| `src/lib/ingilizce/listening-comprehension-b1-b2.ts` | `Dinle ve Anla` 28 yeni gerçek hayat US English parçası (`B1` 14 parça `lc-57`–`lc-70` + `B2` 14 parça `lc-71`–`lc-84`, `T-13`) |
-| `src/lib/ingilizce/listening-comprehension-c1-c2.ts` | `Dinle ve Anla` 36 yeni gerçek hayat US English parçası (`C1` 16 parça `lc-85`–`lc-100` + `C2` 20 parça `lc-101`–`lc-120`, `T-13`) |
-| `src/lib/ingilizce/grammar-tense-timeline-advanced.ts` | İnteraktif Zaman Çizelgesi 72 yeni çok cümlecikli B2–C2 US English örneği, 72 temel kutup dönüşümü ve `resolveTimelineSentenceView` motoru (`T-18`) |
-| `src/components/ingilizce/timeline-stage-visual.tsx` | 12 duraklı hassas kronolojik SVG sahnesi (`TimelineDiagramSvg`) + pointer-capture destekli yüzen göstergeli scrubber (`ChronologicalScrubberBar`, `T-18`) |
-| `tests/ingilizce/home-hub.test.ts` | `Anasayfa` saf mantık birim testleri |
-| `tests/ingilizce/lookup-weak-words.test.ts` | `Bilmediklerime ekle` & özel isim/işlev kelimesi eleme testleri |
-| `tests/ingilizce/navigation-motion.test.ts` | Yön-duyarlı geçiş, katman modu ve WAAPI eğri testleri (6 test) |
-| `tests/ingilizce/sentence-drag-arbitration.test.ts` | Cümle içi sürükleme hakemliği testleri |
-| `tests/ingilizce/us-english-corpus.test.ts` | %100 Amerikan İngilizcesi (`9.528` kart, A–Z `item.s` eşitliği, Genel Amerikan IPA + tüm içerik modülleri) korpus koruma testleri (`T-11`–`T-12`) |
-
-### 1.2. Güncellenecek Ana Bileşenler, Veri ve Modüller (`T-03` – `T-18`)
-- **%100 Amerikan İngilizcesi Sözlük & İçerik (`T-11`–`T-12` — MUTLAKA BİREBİR KOPYALA!):**
-  - `public/data/ingilizce-lexicon.v1.json` (**9.528 kart / 32.959 cümle**, `LEXICON_DATA_REV = "2026-12-16-us-english-v2"` — 120 yeni günlük US kartı, 165 CEFR A1–C2 düzeltmesi, 15 düzeltilmiş A–Z `item.s` harfi ve 51 Genel Amerikan IPA notu; mevcut kullanıcı ilerleme ID'leri korunmuştur!).
-  - `src/lib/ingilizce/lexicon-loader.ts`, `welcome-stack.ts`, `supplemental-glossary.ts`, `phrase-expressions-stage2.ts`, `phrase-expressions-stage3.ts`, `grammar-data-a2.ts`..`grammar-data-c2.ts`, `grammar-lab-data-active.ts`, `grammar-lab-data-core.ts`, `grammar-lab-examples-meaning.ts`, `grammar-lab-examples-pairs.ts`, `grammar-lab-examples-pairs-adv.ts`, `grammar-lab-topics-1.ts`, `grammar-lab-topics-2.ts`, `grammar-tense-timeline.ts`, `grammar-corpus.ts`, `listening-comprehension-data.ts`.
-  - **ÖNEMLİ (`public/ingilizce-sw.js`):** Yeni `ingilizce-lexicon.v1.json` (9.528 US kart) eski kullanıcıların cihazlarına anında düşsün diye portalın `public/ingilizce-sw.js` içindeki veri önbellek sürümünü de (`DATA_CACHE` / SW sürümü) mutlaka artır!
-- **Gezinme, Tüy Hafifliğinde Giriş Ekranı, 3 Halkalı Canlı Obsidyen Spiral & Mobil Hız (`T-08`, `T-10`, `T-14`–`T-17`):** `english-app.tsx` + yeni `english-workspace.tsx` tembel ayrımı (portal adaptörlerini `english-workspace.tsx` / `english-app.tsx` içinde koru!), `lexicon.worker.ts` + `lexicon-loader.ts` (`deferDeliveryUntilEnter` + `signalLexiconAppEntered`), `shopify-portal-transition.tsx` + `portal-transition.ts` (`920 ms` 3 geçişli Canvas2D organik yırtılma), `mobile-bottom-nav.tsx`, `settings-sheet.tsx`, `deck-list.tsx`, `grammar-roadmap-screen.tsx`, `word-list.tsx`, `resume-deck.ts`, `welcome-stack.ts`, `welcome-stack-reveal.tsx` (3 halkalı ön-boyalı CNC obsidyen `<canvas>` spiral + ters-faz canlı salınım + `spiralImpulse` açısal ivme aktarımı + yerel Pointer Events sürükleme + `computeWelcomePromotionStart` ile `0.00 px` merkezden yükselme; ayrıca `src/index.css` sonundaki `.welcome-spiral-outer-drift`, `.welcome-spiral-mid-drift`, `.welcome-spiral-inner-drift`, `.welcome-metallic-sheen` ve `.welcome-hero-breathe` kurallarını portalın `ingilizce.css` dosyasına eksiksiz ekle!).
-- **İnteraktif Zaman Çizelgesi (`02`, `T-18`):** `grammar-tense-timeline.ts`, yeni `grammar-tense-timeline-advanced.ts`, yeni `timeline-stage-visual.tsx`, `lab-tense-timeline.tsx`, `grammar-interactive-labs.tsx` ve güncellenmiş `tests/ingilizce/grammar-interactive-labs.test.ts`.
-- **Cümle Sürükleme & `Bilmediklerime ekle` (`T-04`):** `sentence-carousel.tsx`, `use-sentence-range-drag.ts`, `word-lookup-popover.tsx`, `study-screen.tsx`, `storage.ts`, `deck.ts`, `audio-quiz.ts`, `types.ts`.
-- **`Dinle ve Anla` — 120 Parça A1–C2 Kategori Merkezi & `Tane tane` Thought Groups v3 (`T-05` – `T-07`, `T-13`):** `listening-comprehension-data.ts` (+ 4 yeni `listening-comprehension-*.ts` modülü, 360/360 cümlede `breathGroups`), `listening-comprehension.ts`, `listening-comprehension-view.tsx`, `home-hub.ts`, `speech-pronunciation.ts`, `local-neural-tts.ts`, `speech.ts` (`::darticulated-v3::`).
-
-### 1.3. KESİNLİKLE Portalın Üzerine Yazılmayacak Dosyalar
-- Bu repodaki `server.ts`, `vite.config.ts`, `index.html`, `metadata.json`, `src/main.tsx`, `src/App.tsx` ve `public/assets/aistudio/` portala **taşınmaz**.
-- `@google/genai` portala **kurulmaz** (`src/` içinde sıfır kullanım vardır).
-- Portalda zaten mevcut olan `src/app/ingilizce/*`, `src/components/site-shell.tsx`, `public/ingilizce-sw.js`, `public/ingilizce-pwa.webmanifest`, `public/ingilizce/assets/*`, `src/lib/ingilizce/piper-queue.ts`, `piper-worker-client.ts`, `piper.worker.ts` ve `scripts/check-ingilizce-parite.mjs` **silinmez** — aşağıda Bölüm 2'deki nokta atışı uyarlamalarla güncellenir.
+> **SON GÜNCELLEME:** `T-37` (`2026-12-22`) · **Sözlük Sürümü:** `LEXICON_DATA_REV = "2026-12-20-us-english-v6"` (`9.700` kayıt · `34.048` örnek cümle)
+> **HEDEF SİTE:** `https://muhendislik-site.vercel.app/ingilizce` (Next.js App Router + Vercel)
+> **AMAÇ:** Bu GitHub deposunu (`smitelagwar/english`) alan **herhangi bir yapay zekâ ajanının** tek seferde, sıfır hata ve sıfır regresyonla `muhendislik-site` içindeki `/ingilizce` rotasına entegre etmesini sağlamak.
 
 ---
 
-## 2. `muhendislik-site` Deposuna Özel 6 Kritik Uyarlama (Yapılmazsa Sessiz Hata Çıkar!)
+## 0. Ajan İçin Tek Bakışta Çalışma Sırası
 
-### 2.1. KRİTİK: `piper-worker-client.ts` ve `piper.worker.ts` İçine `delivery` + `breathGroups` Ekle!
-Portalda Piper VITS sentezi ana iş parçacığını kilitlememek için özel bir Web Worker (`src/lib/ingilizce/piper-worker-client.ts` → `piper.worker.ts`) üzerinden çalışır. **Bu iki dosya şu an `delivery` ve `breathGroups` parametrelerini iletmiyor!** Eğer güncellenmezse `Dinle ve Anla`'daki **`Tane tane` (Thought Groups)** modu Piper VITS kullanırken sessizce yok sayılır ve normal okur!
+Bu kılavuzu sırasıyla, hiçbir adımı atlamadan uygula:
 
-- **`src/lib/ingilizce/piper-worker-client.ts` (`SynthesisArgs`) içine ekle:**
-  ```ts
-  import type { SpeechDeliveryStyle } from "./speech-pronunciation";
+1. **Bağımlılıkları kontrol et** (Bölüm 2): `package.json` içinde tüm gerekli paketlerin kurulu olduğundan emin ol.
+2. **Kaynak ve statik varlıkları kopyala** (Bölüm 1): Yalnızca "Kopyalanacaklar" listesini aktar; **"Asla Kopyalanmayacaklar"** listesine (özellikle `public/assets/aistudio/`, `server.ts`, `vite.config.ts`, `src/App.tsx`, `index.html`) dokunma.
+3. **Canlı siteden tespit edilen 8 kritik `muhendislik-site` adaptasyonunu uygula** (Bölüm 3):
+   - **#1 (KRİTİK):** `next.config.*` / `middleware.ts` üzerinde `/ingilizce` rotası için `Permissions-Policy` başlığını `microphone=(self)` yap (canlı sitede şu an `microphone=()` olduğu için Whisper STT / Diyalog Gölgeleme / Sesli Gramer Refleksi engelleniyor!).
+   - **#2 (KRİTİK):** `public/ingilizce-sw.js` içinde `LEXICON_CACHE` adını `ingilizce-lexicon-v2` yap (eski `9.452` kelimelik `v1` önbelleğini temizle) ve `/ingilizce/assets/` kuralını ekle.
+   - **#3 (KRİTİK):** `muhendislik-site` Piper Web Worker köprüsünü (`piper-worker-client.ts`, `piper.worker.ts`, `speech.ts`) **hem `delivery` + `breathGroups` hem de Diyalog çift sesi için `voiceOverride`** geçirecek şekilde güncelle.
+   - **#4:** Portal sarmalayıcısında (`english-studio-portal.tsx` veya `ingilizce-client.tsx`) yeni sıfır-fork `onThemeModeChange={setTheme}` prop'unu kullan; `english-app.tsx` ve `english-workspace.tsx` dosyalarını gereksiz yere çatallama.
+   - **#5:** `src/app/ingilizce/ingilizce.css` dosyasını `src/index.css` ile senkronize et (mobil `%100` opak yüzeyler, `touch-action: manipulation`, welcome spiral & breathe animasyonları, `@keyframes shrink-x`, `.ingilizce-scope` izolasyonu).
+   - **#6:** `src/components/site-shell.tsx` içinde `<Toaster offset={{ top: 72 }} mobileOffset={{ top: 64 }} />` ayarla ve `/ingilizce` rotasında `DeferredCommandPalette`'i devre dışı bırak.
+   - **#7:** `public/ingilizce-pwa.webmanifest` ve `/ingilizce/page.tsx` meta açıklamalarını `9.452` → `9.700` kayıt olarak güncelle.
+   - **#8:** `welcome-stack-reveal.tsx` metalik kart görsellerini (`src/assets/images/card_metal_*.jpg`) kopyala (Next.js `StaticImageData` ve Vite `string` her ikisi de `resolveStaticAssetSrc` ile doğrudan çalışır).
+4. **Zorunlu doğrulama kapılarının tamamını geçir** (Bölüm 5): `159` birim testi + Next.js TypeScript + ESLint + üretim derlemesi + canlı tarayıcı kontrolü.
 
-  interface SynthesisArgs {
-    text: string;
-    voice: string;
-    accent: TtsSpeechLang;
-    rate: number;
-    partOfSpeech?: string;
-    delivery?: SpeechDeliveryStyle;
-    breathGroups?: readonly string[];
-  }
+---
+
+## 1. Kesin Dosya Aktarım Matrisi
+
+### 1.1. Birebir Kopyalanacak Dosyalar
+
+Bu depodaki tüm uygulama modülleri Next.js App Router uyumludur:
+- `src/components/ingilizce/` altındaki **58/58** bileşenin hepsinde `"use client";` direktifi vardır.
+- `0` adet Vite'a özel import (`import.meta.env`, `virtual:pwa-register`, `@google/genai`) içerir.
+- `0` adet SSR'ı kıran üst-düzey `window`/`document`/`localStorage` erişimi içerir.
+- `<img>` kullanılan 3 noktanın hepsinde `/* eslint-disable-next-line @next/next/no-img-element */` vardır.
+- `local-neural-tts.ts` içindeki dinamik `/piper-wasm/piper_phonemize.mjs` import'u hem `/* @vite-ignore */` hem `/* webpackIgnore: true */` taşır.
+
+| Kaynak (Bu Depo) | Hedef (`muhendislik-site`) | Adet / Boyut | Not |
+| :--- | :--- | :--- | :--- |
+| `src/components/ingilizce/*` | `src/components/ingilizce/*` | **58 dosya** | Tamamını senkronize et. (Portal özel adaptörünü ayrı wrapper dosyasında tut; Bölüm 3.4.) |
+| `src/lib/ingilizce/*` | `src/lib/ingilizce/*` | **108 dosya** | Tamamını senkronize et. Eğer `muhendislik-site` özel `piper-worker-client.ts` / `piper.worker.ts` kullanıyorsa `speech.ts` bağlantısını Bölüm 3.3'e göre koru. |
+| `tests/ingilizce/*` | `tests/ingilizce/*` | **15 dosya (`159` test)** | Tüm regresyon testlerini aktar. |
+| `src/lib/utils.ts` | `src/lib/utils.ts` | 1 dosya | `cn(...)` (`clsx` + `tailwind-merge`) zaten varsa uyumluluğu doğrula. |
+| `src/assets/images/card_metal_*.jpg` | `src/assets/images/card_metal_*.jpg` | **3 dosya** | `card_metal_platinum_1797077594412.jpg`, `card_metal_champagne_1797077594634.jpg`, `card_metal_obsidian_1797077591908.jpg` (veya çevrimdışı SW için `public/ingilizce/assets/` altına da kopyala). |
+| `public/data/ingilizce-lexicon.v1.json` | `public/data/ingilizce-lexicon.v1.json` | **1 dosya (`8,59 MB`)** | `9.700` kelime · `34.048` cümle (`rev=2026-12-20-us-english-v6`). |
+| `public/piper-wasm/*` | `public/piper-wasm/*` | **5 dosya** | `ort-wasm-simd-threaded.mjs`, `ort-wasm-simd-threaded.wasm`, `piper_phonemize.mjs`, `piper_phonemize.wasm`, `piper_phonemize.data`. |
+| `public/voice-samples/*` | `public/voice-samples/*` | **9 MP3** | `en_US-{lessac,ryan,hfc_female,joe}-medium.mp3`, `en_GB-{alba,alan}-medium.mp3`, `tr_TR-{dfki,fahrettin,fettah}-medium.mp3`. |
+| `public/fonts/*` | `public/fonts/*` | **7 WOFF2** | `IBM-Plex-Sans-{Regular,Medium,SemiBold,Bold}.woff2`, `IBM-Plex-Mono-{Regular,Medium,Bold}.woff2` (Next.js `next/font/google` kullanıyorsa veya yerel font yüklüyorsa çakışmayı kontrol et). |
+
+### 1.2. ASLA Kopyalanmayacak Dosyalar
+
+Aşağıdaki dosyalar yalnızca bu bağımsız Vite/Express stüdyo deposuna aittir — **`muhendislik-site` deposuna KESİNLİKLE kopyalama**:
+
+- `server.ts`, `vite.config.ts`, `index.html`, `metadata.json`, `tsconfig.json`, `package.json`, `bun.lock`
+- `src/main.tsx`, `src/App.tsx`, `src/index.css` (doğrudan kopyalama; CSS kurallarını Bölüm 3.5'teki gibi `.ingilizce-scope` içine uyarlayarak `src/app/ingilizce/ingilizce.css`'e aktar)
+- **`public/assets/aistudio/*`** (sohbet sırasında yüklenmiş geçici ekran görüntüleri — üretim sitesinde kesinlikle yer almamalı!)
+- `scripts/*`, `data/*`, `dev-dist/*`, `.aistudio/*`
+- `@google/genai` veya herhangi bir bulut/LLM API bağımlılığı (**YASAK** — `ISTEMEDIKLERIM.md`)
+
+---
+
+## 2. Gerekli NPM Bağımlılıkları (`muhendislik-site/package.json`)
+
+`src/components/ingilizce/` ve `src/lib/ingilizce/` dosyalarının doğrudan kullandığı dış paketler aşağıdadır. Eksik olanları kur ve sürümlerin React 19 + Next.js App Router ile uyumlu olduğunu doğrula:
+
+```json
+{
+  "react": "^19.0.1",
+  "react-dom": "^19.0.1",
+  "motion": "^12.23.24",
+  "lucide-react": "^0.546.0",
+  "sonner": "^2.0.8",
+  "clsx": "^2.1.1",
+  "tailwind-merge": "^3.7.3",
+  "@tanstack/react-virtual": "^3.14.32",
+  "@mintplex-labs/piper-tts-web": "^1.0.5",
+  "@huggingface/transformers": "^4.3.2",
+  "onnxruntime-web": "^1.21.0"
+}
+```
+
+> **Not (`onnxruntime-web`):** `src/lib/ingilizce/local-neural-tts.ts` doğrudan `import("onnxruntime-web/wasm")` çağırır. Strict paket yöneticilerinde (`pnpm` / `bun`) geçişli bağımlılık görünmeyebileceği için `onnxruntime-web` paketinin `muhendislik-site/package.json` içinde doğrudan listelenmesi önerilir.
+> **Not (`next.config.*`):** Eğer Next.js Webpack/Turbopack `@huggingface/transformers` içindeki `sharp` veya `onnxruntime-node` modüllerini istemci paketine çekmeye çalışırsa `next.config.*` içinde `resolveAlias` / `webpack.resolve.alias` ile `sharp: false`, `"onnxruntime-node": false` ekle.
+
+---
+
+## 3. Canlı Siteden Tespit Edilen 8 Kritik `muhendislik-site` Adaptasyonu
+
+Bu bölüm, `https://muhendislik-site.vercel.app/ingilizce` canlı dağıtımı üzerinde yapılan HTTP başlığı, DOM, CSS ve Service Worker denetiminden çıkarılmış **gerçek gereksinimlerdir**.
+
+### 3.1. KRİTİK: HTTP Güvenlik Başlıkları (`Permissions-Policy` & YouTube & WASM MIME)
+
+Canlı site denetiminde `/ingilizce` yanıtında şu başlık tespit edildi:
+```http
+permissions-policy: camera=(), microphone=(), geolocation=()
+```
+Bu başlık, tarayıcı düzeyinde `navigator.mediaDevices.getUserMedia({ audio: true })` çağrısını **tamamen engeller** ve şu 3 özelliği çalışmaz hâle getirir:
+1. **Diyalog Stüdyosu — Gölgeleme / Telaffuz Kaydedici** (`dialogue-shadow-recorder.tsx`)
+2. **Gramer — Sesli Gramer Refleksi** (`lab-voice-reflex.tsx`)
+3. **Gramer — Telaffuz Koçu / Çevrimdışı Whisper STT** (`grammar-speak-modal.tsx`, `offline-stt.ts`)
+
+**Zorunlu Düzeltme (`next.config.ts` / `next.config.mjs` veya `middleware.ts`):**
+- `/ingilizce` ve `/ingilizce/:path*` rotaları için `Permissions-Policy` başlığını **`camera=(), microphone=(self), geolocation=()`** olarak ayarla. (Uygulama açılışta asla mikrofon istemez; yalnızca kullanıcı kayıt düğmesine bastığında ister.)
+- **`Referrer-Policy`:** Mevcut `strict-origin-when-cross-origin` başlığını **koru** (YouTube Gömülü Oynatıcı `Error 153` hatasını önler).
+- **`Cross-Origin-Embedder-Policy` / `Cross-Origin-Opener-Policy`:** `/ingilizce` üzerinde `COEP: require-corp` **AÇMA** — aksi hâlde YouTube `iframe` (`www.youtube.com`) ve kapak görselleri (`i.ytimg.com`) tarayıcı tarafından engellenir! (`local-neural-tts.ts` zaten `self.crossOriginIsolated` kontrolü ile tek iş parçacıklı WASM moduna güvenle düşer.)
+- **CSP (eğer projede ileride eklenirse):** YouTube Gerçek Medya (`108` sahne) için aşağıdakilere izin verilmelidir:
+  - `script-src`: `https://www.youtube.com https://s.ytimg.com`
+  - `frame-src`: `https://www.youtube.com https://www.youtube-nocookie.com`
+  - `img-src`: `https://i.ytimg.com`
+  - `connect-src`: `https://huggingface.co https://*.hf.co https://cdn-lfs*.hf.co https://cdn.jsdelivr.net` (tek seferlik Piper/Whisper model indirimi için)
+- **Statik WASM / Ses Başlıkları (`next.config.*` `headers()`):**
+  - `/piper-wasm/:path*.wasm` → `Content-Type: application/wasm`, `Cache-Control: public, max-age=31536000, immutable`
+  - `/piper-wasm/:path*.mjs` → `Content-Type: text/javascript; charset=utf-8`, `Cache-Control: public, max-age=31536000, immutable`
+  - `/piper-wasm/:path*.data` → `Content-Type: application/octet-stream`, `Cache-Control: public, max-age=31536000, immutable`
+  - `/voice-samples/:path*.mp3` → `Content-Type: audio/mpeg`, `Cache-Control: public, max-age=31536000, immutable`
+  - **Auth Middleware İstisnası:** `middleware.ts` oturum yönlendirmesinin (307 → `/giris`) `/piper-wasm/*`, `/voice-samples/*`, `/data/ingilizce-lexicon.v1.json`, `/fonts/*`, `/ingilizce-sw.js`, `/ingilizce-pwa.webmanifest` dosyalarını HTML giriş sayfasına çevirmediğinden emin ol (aksi hâlde WASM/JSON önbelleği zehirlenir!).
+
+### 3.2. KRİTİK: Service Worker (`public/ingilizce-sw.js`) Önbellek Sürüm Artışı
+
+Canlı sitedeki `public/ingilizce-sw.js` hâlâ `LEXICON_CACHE = "ingilizce-lexicon-v1"` kullanıyor. Yeni sözlük `9.700` kelime / `34.048` cümle içerdiği için mevcut kullanıcıların eski `9.452` kelimelik sözlükte takılı kalmaması gerekir:
+
+1. `LEXICON_CACHE` sabitini **`"ingilizce-lexicon-v2"`** yap (`KEEP_CACHES` içine ekle ki `activate` olayı eski `"ingilizce-lexicon-v1"` önbelleğini otomatik silsin).
+2. `PAGE_CACHE` ve `ASSET_CACHE` sürümlerini birer artır (`ingilizce-pages-v2`, `ingilizce-app-assets-v2`) ki yeni JS/CSS yığınları ve `9.700` kelimelik meta etiketleri anında tazelensin.
+3. Kural #5 (`ASSET_CACHE`) içine **`url.pathname.startsWith("/ingilizce/assets/")`** ekle (metalik kart dokuları çevrimdışı çalışsın).
+4. **Dış kaynak geçiş kuralını koru:** `if (url.origin !== self.location.origin) return;` satırı **kesinlikle korunmalıdır** — böylece YouTube video akışları (`youtube.com`, `googlevideo.com`, `i.ytimg.com`) ve Hugging Face model indirmeleri SW tarafından asla yakalanmaz.
+5. `public/ingilizce-pwa.webmanifest` içindeki açıklamayı güncelle: `"9.452 kayıtlık..."` → `"9.700 kayıtlık..."`.
+
+### 3.3. Piper Worker Köprüsü (`speech.ts`, `piper-worker-client.ts`, `piper.worker.ts`)
+
+`muhendislik-site` Piper VITS sentezini ayrı bir Web Worker (`piper-worker-client.ts` + `piper.worker.ts`) üzerinden yürütüyorsa, bu depoda `T-13`–`T-24` arasında eklenen **iki yeni yetenek** korunmalıdır:
+
+1. **Nefesli / Anlam Öbekli Okuma (`Thought Groups`):** `delivery?: SpeechDeliveryStyle` (`"natural" | "articulated"`) ve `breathGroups?: readonly string[]` parametreleri `speech.ts` → `piper-worker-client.ts` → `piper.worker.ts` → `local-neural-tts.ts` zincirinden eksiksiz geçirilmelidir.
+2. **Diyalog Stüdyosu Çift Konuşmacılı Ön-Yükleme (`voiceOverride`):** `prefetchSpeech(...)` son parametre olarak `voiceOverride?: string` kabul eder (`speech.ts:1602`). `voiceOverride` verildiğinde, kullanıcının varsayılan motoru `browser` olsa bile cihazda o ses modeli indiriliyse arka planda Piper ile ön-hazırlık yapar; `speakText` tarafında ise `opts.voice` ve `opts.pitch` (tek cihaz sesi olan tarayıcılarda çift konuşmacı perde ayrımı) desteklenir.
+
+Örnek `piper-worker-client.ts` ve `piper.worker.ts` imza özeti:
+
+```ts
+// piper-worker-client.ts
+export function synthesizeWithLocalNeuralInWorker(
+  text: string,
+  voicePreference: string,
+  lang: TtsSpeechLang,
+  onProgress?: (progress: LocalNeuralDownloadProgress) => void,
+  allowAutoDownload = true,
+  requestedRate = 1,
+  partOfSpeech?: string,
+  delivery: SpeechDeliveryStyle = "natural",
+  breathGroups?: readonly string[]
+): Promise<LocalNeuralSynthesisResult>
+```
+
+> Eğer `muhendislik-site` doğrudan bu depodaki `src/lib/ingilizce/local-neural-tts.ts` + `speech.ts` ikilisini kullanıyorsa ek yama gerekmez; hepsi kutudan çıktığı gibi desteklenir.
+
+### 3.4. Sıfır-Fork Portal Adaptörü (`next-themes` + SW + Fullscreen)
+
+Bu depodaki `EnglishApp` artık iki isteğe bağlı portal prop'u destekler (`src/components/ingilizce/english-app.tsx`):
+
+```tsx
+export interface EnglishAppProps {
+  /** Next.js Server Component `searchParams`'tan gelen "?..." sorgu dizesi (SSR/CSR hydration uyumu için) */
+  initialSearch?: string;
+  /** Portal tema yöneticisi (ör. `next-themes` `setTheme`) ile senkronizasyon geri çağrısı */
+  onThemeModeChange?: (mode: ThemeMode) => void;
+}
+```
+
+Bu sayede `muhendislik-site` içinde **`english-app.tsx` veya `english-workspace.tsx` dosyalarını çatallaman gerekmez!** İnce bir istemci sarmalayıcı (`src/app/ingilizce/ingilizce-client.tsx`) yeterlidir:
+
+```tsx
+"use client";
+
+import { useEffect } from "react";
+import { useTheme } from "next-themes";
+import { EnglishApp } from "@/components/ingilizce/english-app";
+
+export function IngilizcePortalClient({ initialSearch }: { initialSearch?: string }) {
+  const { setTheme } = useTheme();
+
+  useEffect(() => {
+    if ("serviceWorker" in navigator) {
+      void navigator.serviceWorker.register("/ingilizce-sw.js", { scope: "/ingilizce" }).catch(() => {});
+    }
+  }, []);
+
+  return (
+    <div data-english-studio="" className="flex h-[100dvh] flex-col overflow-hidden">
+      <div className="ingilizce-scope h-full w-full overflow-hidden">
+        <EnglishApp initialSearch={initialSearch} onThemeModeChange={setTheme} />
+      </div>
+    </div>
+  );
+}
+```
+
+> **Tam Ekran (`RealMediaStudioView`) Notu:** `english-workspace.tsx` içinde `KeepAliveTabLayer` zaten `disableContainment={isRealMediaFullscreen}` ve `MobileBottomNav` zaten `visible={shouldShowMobileBottomNav(screen) && !isRealMediaFullscreen}` ile bağlanmıştır. Dış sarmalayıcıda (`[data-english-studio]`) `transform`, `filter`, `perspective` veya `contain: paint/layout` kullanma; aksi hâlde tam ekran `fixed inset-0` veya Fullscreen API kırpılabilir.
+
+### 3.5. `src/app/ingilizce/ingilizce.css` Senkronizasyonu
+
+`muhendislik-site`'nin diğer sayfalarını (`/`, `/hesaplayicilar`, vb.) etkilememek için `src/index.css` dosyasını global olarak kopyalama; değişiklikleri `src/app/ingilizce/ingilizce.css` içinde `.ingilizce-scope` kapsamına uyarlayarak senkronize et:
+
+1. **Kök kilidi (yalnızca `/ingilizce` aktifken):**
+   ```css
+   html:has([data-english-studio]),
+   html:has([data-english-studio]) body {
+     height: 100%;
+     overflow: hidden;
+     overscroll-behavior: none;
+   }
+   ```
+2. **Mobil/dokunmatik `%100` opak yüzeyler (`@media (max-width: 1024px), (hover: none) and (pointer: coarse)`):**
+   - Açık modda `--glass-bg: #ffffff; --glass-bg-strong: #ffffff;`
+   - Koyu modda (`html.dark .ingilizce-scope`) `--glass-bg: #131317; --glass-bg-strong: #131317;`
+   - **MOBİLDE (`< 1025px`) SIFIR `backdrop-filter` / `backdrop-blur`** (`.glass-dock` ve `.glass-sheet` blur kuralı yalnızca `@media (min-width: 1025px) and (hover: hover) and (pointer: fine)` içinde!).
+3. **Eksik yeni yardımcı sınıflar & keyframes (`src/index.css` satır 514–676):**
+   - `.cv-auto` (`content-visibility: auto; contain-intrinsic-size: auto 340px;`)
+   - `.ingilizce-scope button, [role="button"], [role="tab"], [role="switch"] { -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; touch-action: manipulation; }`
+   - `.pt-safe`, `.pb-safe`, `.mobile-tab-bar`, `.no-scrollbar`
+   - `.welcome-metallic-sheen`, `.welcome-spiral-outer-drift`, `.welcome-spiral-mid-drift`, `.welcome-spiral-inner-drift`, `.welcome-hero-breathe` + `prefers-reduced-motion: reduce` kuralları
+   - `@keyframes shrink-x` (Hızlı Tepki / Ne Dersin? geri sayım çubuğu için)
+   - `.audio-eq-wave`, `.audio-eq-bar`, `.audio-ripple-ring`
+
+### 3.6. `site-shell.tsx` (`Toaster` Offset & Global Overlay'ler)
+
+- `sonner` `<Toaster>` bileşeninde masaüstü üst gezinme çubuğunu (`Anasayfa | Gramer | Duy ve Seç | Sözlük`) asla kapatmaması için `position="top-center"` ile birlikte şu boşlukları ekle:
+  ```tsx
+  <Toaster
+    position="top-center"
+    offset={{ top: 72 }}
+    mobileOffset={{ top: 64 }}
+    toastOptions={{
+      className: "!rounded-2xl !border !border-border !bg-card !text-card-foreground !shadow-lg",
+    }}
+  />
   ```
-- **`src/lib/ingilizce/piper.worker.ts` içindeki çağrıyı güncelle:**
-  ```ts
-  synthesizeWithLocalNeural(
-    args.text,
-    args.voice,
-    args.accent,
-    undefined,
-    false,
-    args.rate,
-    args.partOfSpeech,
-    args.delivery,
-    args.breathGroups,
-  )
-  ```
-- **`src/lib/ingilizce/speech.ts` (portal birleştirmesi):** `synthesizePiper(...)` çağrısına `delivery` ve `breathGroups` alanlarını da geçir. (Böylece hem Piper Worker hız avantajı korunur hem `Tane tane` Thought Groups %100 çalışır!)
+- `/ingilizce` rotasında portal üst başlığını (`Navbar`) ve `DeferredCommandPalette`'i gizli tut; böylece `100dvh` tek-sayfa stüdyo düzeni (özellikle Gerçek Medya kaydırmasız oynatıcı) tam ekran alanını kullanır.
 
-### 2.2. `src/components/ingilizce/english-app.tsx` Portal Adaptörleri (Çok Daha Temiz Birleşme!)
-Bu repodaki `english-app.tsx` artık **`EnglishAppProps` (`initialSearch?: string`)** desteğini doğuştan içeriyor ve **React Compiler ESLint temiz** (`useLayoutEffect` ref senkronu, sıfır `useEffect` senkron `setState`, `welcomeSettled` erken çıkışı). Portala birleştirirken yalnızca şu 3 mevcut portal adaptörünü koru:
-1. **`next-themes` çift yönlü senkronu (`setNextThemeRef`):** Portal üst çubuğu / `ThemeProvider` ile `settings.theme` uyumunu koru (mevcut `english-app.tsx` içindeki adaptörü taşı).
-2. **`/ingilizce-sw.js` servis çalışanı kaydı:** Yalnızca üretimde `/ingilizce` kapsamıyla kayıtlı kalsın.
-3. **`preparePiperWorker` / `discardPiperWorker`:** Portalın Piper Worker ön ısıtma ve temizleme kancalarını koru.
-4. **DİKKAT:** Bu repodaki `KeepAliveTabLayer` + `DrilldownOverlayLayer` + `navStateRef` + kademeli idle chunk ön ısıtma (`welcomeSettled` sonrası `grammar-roadmap-screen`, `word-list`, `study-screen`, `listening-comprehension-view`, `audio-quiz-screen`, `settings-sheet`) yapısını **kesinlikle eski `<AnimatePresence>` unmount/remount yapısına geri döndürme!**
+### 3.7. `/ingilizce/page.tsx` Meta Verisi & `searchParams`
 
-### 2.3. `src/app/ingilizce/ingilizce.css` Güncellemesi (Sızıntısız & 0 `backdrop-blur`)
-Portal zaten `src/app/ingilizce/ingilizce.css` içinde `.ingilizce-scope` ve `html:has([data-english-studio])` izolasyonunu çok temiz kurmuş. Bu repodaki `src/index.css` ile karşılaştırıp şu eklemeleri `.ingilizce-scope` içine mutlaka yansıt:
-- **Sıfır Mobil Dokunma Gecikmesi (`touch-action: manipulation`):**
-  ```css
-  .ingilizce-scope button,
-  .ingilizce-scope [role="button"],
-  .ingilizce-scope [role="tab"],
-  .ingilizce-scope [role="switch"] {
-    -webkit-tap-highlight-color: transparent;
-    -webkit-touch-callout: none;
-    touch-action: manipulation;
-  }
-  ```
-- **Mobilde 100% Opak Alt Çekmece (`--glass-bg-strong`):** Mobil `@media (max-width: 1024px), (hover: none) and (pointer: coarse)` bloğunda `--glass-bg` ve `--glass-bg-strong` değerlerini açık temada `#ffffff`, koyu temada `#131317` (100% opak) tut; böylece `backdrop-blur` olmadan alttaki metnin `Ayarlar` çekmecesinin arkasından sızması ve mobil GPU alpha-blend maliyeti sıfırlanır.
-- **`.cv-auto`, `.mobile-tab-bar`, `.study-deck-card`, `.study-deck-card-back`, `.virtual-list-surface`, `.quiz-option-surface`, `.welcome-metallic-sheen`:** Hepsinin `.ingilizce-scope` altında birebir güncel olduğunu ve `< 1025px` / mobil kırılımda **hiçbir `backdrop-filter` kuralının aktif olmadığını** doğrula.
-- **Not:** `html, body { overflow: hidden; }` kuralını asla `src/app/globals.css`'e taşıma — mevcut `html:has([data-english-studio])` izolasyonu mükemmeldir, sitenin diğer mühendislik sayfalarının kaydırmasını bozmaz.
+- Metadata açıklamasını `9.700` kayıt olarak güncelle (`"9.700 kayıtlık Amerikan İngilizcesi kelime kartları, 30 ünite gramer, 108 gerçek YouTube sahnesi ve çevrimdışı seslendirme stüdyosu."`).
+- Next.js 15/16 `searchParams` (Promise) parametresini okuyup `initialSearch` prop'u olarak `IngilizcePortalClient`'a geçir (ör. `?autostart=1`, `?deck=B1`, `?mode=grammar&unit=u01` derin bağlantılarının SSR/CSR uyumlu çalışması için).
 
-### 2.4. `welcome-stack-reveal.tsx` Statik Görsel Yolları
-Bu repodaki `welcome-stack-reveal.tsx` artık `resolveStaticAssetSrc(asset: string | { src: string })` yardımcısına sahip (hem Vite `string` hem Next.js `StaticImageData` ile çalışır). Portalda mevcut `/ingilizce/assets/card_metal_*.jpg` yollarını korumaya devam edebilirsin; ayrıca `public/ingilizce-sw.js` içinde `/ingilizce/assets/` yolunu `ASSET_CACHE` (`CacheFirst`) kuralına eklemen önerilir ki çevrimdışı açılışta 3 metalik kart dokusu da anında önbellekten gelsin.
+### 3.8. Kalıcı Kullanıcı İlerleme Anahtarları (Geriye Dönük Uyumluluk)
 
-### 2.5. `src/components/site-shell.tsx` & `GlobalOverlays` Kontrolü
-`site-shell.tsx` içinde `isEnglishStudio` dalı zaten `<Navbar />`, `<Footer />`, `<BottomNav />` ve `<BackToTop />` öğelerini gizliyor ve `Toaster`'da `bg-card/95 md:backdrop-blur-xl` kullanıyor (çok iyi!).
-- **Küçük Hız Tavsiyesi:** `src/components/global-overlays.tsx` içinde `<DeferredCommandPalette key={pathname} />` şu an `/ingilizce` rotasında da `window` üzerinde `keydown` dinleyicisi açıyor; sorun değil (çok hafif), ancak `isEnglishStudio` açıkken `Ctrl+K` / `Cmd+K` çakışmasını önlemek istersen `{!isEnglishStudio && <DeferredCommandPalette key={pathname} />}` yapılabilir.
+Aşağıdaki tarayıcı depolama anahtarları **asla değiştirilmemeli veya silinmemelidir** — mevcut kullanıcıların tüm çalışma ilerlemesi bunlarda saklanır:
 
-### 2.6. Satır Sonu (CRLF/LF) ve React Compiler ESLint Disiplini
-- Portal deposunda CRLF/LF karışık dosyalar olduğu için birleştirmeyi LF uzayında yapıp dosya desenini koru (bkz. `ADR-061`).
-- Bu repodaki yeni/güncel dosyaların tamamı (`navigation-stage.tsx`, `english-app.tsx`, `settings-sheet.tsx`, `grammar-roadmap-screen.tsx`) React Compiler ESLint kurallarına (**render içinde `ref.current = ...` yok**, **`useEffect` içinde senkron `setState` yok**) uygun hâle getirildi (`T-10`). Birleştirme sırasında yeni render-phase ref yazımı veya senkron effect `setState` ekleme.
+- **IndexedDB:** `ingilizce-studyo-v1` (store: `kv`, key: `snapshot`)
+- **OPFS:** `piper/` dizini (indirilen `.onnx` + `.onnx.json` ses modelleri)
+- **Cache Storage:** `ingilizce-tts-audio-v4`, `piper-wasm-runtime-v2`, `ingilizce-whisper-stt-v1`, `ingilizce-lexicon-v2` (SW)
+- **`localStorage` (16 anahtar):**
+  - `ingilizce-studyo-v1:snapshot`, `ingilizce-theme-v1`, `ingilizce-studyo-v1:gesture-hint-seen`
+  - `ingilizce-grammar-v1:progress`, `ingilizce-grammar-lab-v1:store`, `ingilizce:interactive-labs:v1`
+  - `ingilizce.audioQuiz.stats.v1`, `ingilizce:listening-comprehension:v1`
+  - `ingilizce:dialogue-progress:v1`, `ingilizce:dialogue-voices:v1`
+  - `ingilizce:connected-speech:v1`, `ingilizce:minimal-pairs:v1`, `ingilizce:quick-response:v1`, `ingilizce:graded-readings:v1`
+  - `ingilizce:real-media:v1`, `ingilizce_stt_prefs_v1`
 
 ---
 
-## 3. Canlı Sitede (`muhendislik-site.vercel.app/ingilizce`) Tespit Ettiğimiz Hız Darboğazları ve Kök Çözümleri
+## 4. `T-18` → `T-37` Arasında Eklenen Büyük Modüller Özeti
 
-Canlı siteyi `390×844` mobil görünümde ve `6× CPU` kısıtlamasında profilleyerek çözdüğümüz tüm ana darboğazlar (`T-08` – `T-10`):
+Canlı site en son `T-18` öncesi (`9.452` kelime) sürümündedir. Bu aktarımla gelen tüm yeni yetenekler:
 
-1. **4 Ana Sekmede Tam Unmount/Remount + `layoutId` FLIP (`150–335 ms` → `0.3–5.0 ms` JS commit, `-77%` Long Task):**
-   - `Anasayfa`, `Gramer`, `Duy ve Seç`, `Sözlük` artık `KeepAliveTabLayer` sahnesinde canlı tutulur ve basılan sekmenin yönüne sadık saf GPU WAAPI (`translate3d + opacity`, `contain: strict`, pasifte `visibility: hidden` + `inert`) ile kayar.
-   - Mobil alt çubuk (`mobile-bottom-nav.tsx`) ve sekmelerde Framer Motion `layoutId` FLIP yerine saf CSS `translate3d(activeIndex * 100%, 0, 0)` göstergesi kullanılır.
-2. **Alt Ekrandan Geri Çıkışta `StudyScreen` Yeniden Montajı (`755 ms` → `125 ms`, `-82%` Long Task, Sıfır Remount):**
-   - `DrilldownOverlayLayer` (`key=overlay-${instanceId}`) ve `phase`/`transitionId`'den bağımsız `useMemo` sayesinde geri basıldığında canlı ekran sökülmeden pürüzsüzce kayarak kapanır.
-3. **WAAPI `fill: "forwards"` Siyah Sekme Tuzağı (`H-15`):**
-   - `navigation-stage.tsx` içinde `useLayoutEffect` temizliğinde koşulsuz `anim.cancel()` + `el.getAnimations()` iptali şarttır; asla kaldırılmamalıdır.
-4. **`SettingsSheet` Açılış Gecikmesi (`283 ms` → `111 ms`, `-61%` Long Task, `0.3 ms` JS) & `<SectionPickerSheet>` Kırpılması:**
-   - Hafif CSS GPU dış kabuk + `memo` `SettingsSheetContent` ayrımı; OPFS/Cache istatistikleri 230 ms gecikmeyle geçiş bittikten sonra yenilenir; `speechSynthesis.getVoices()` yalnızca `"audio"` alt sayfasında okunur; `<SectionPickerSheet>` portalları `createPortal(..., document.body)` ile render edilir.
-5. **İlk Sekme Tıklamasında 4G Chunk Gecikmesinin Önlenmesi (`T-10`):**
-   - `english-app.tsx` içindeki kademeli idle ön ısıtma `welcomeSettled && bundle` anında (980 ms karşılama yelpazesi bittikten hemen sonra) `grammar-roadmap-screen`, `word-list`, `study-screen`, `listening-comprehension-view`, `audio-quiz-screen` ve `settings-sheet` chunk'larını sessizce indirir.
-6. **Sıfır Silinen Animasyon & Sıfır Mobil `backdrop-blur` (`H-02`):**
-   - Animasyonlar asla silinmez; mobilde (`< md`) görünür `backdrop-filter` sayısı daima `0` kalır; 7,9 MB sözlük + NFD + Kelime Ağı daima `lexicon.worker.ts` üzerinde çalışır (`H-01`).
+- **Sözlük Genişletmesi:** `9.452` → **`9.700` kayıt**, `34.048` ABD İngilizcesi odaklı örnek cümle (`LEXICON_DATA_REV = 2026-12-20-us-english-v6`)
+- **Anasayfa (`HomeHubView`):** `12` eşit ağırlıklı modül kartı (desteler, gramer, interaktif lablar, dinleme, diyalog, gerçek medya, hızlı konuşma, minimal çift, ne dersin?, ABD okuma, sesli test, sözlük)
+- **Gerçek Medya · YouTube (`RealMediaStudioView` + `RealMediaFullscreenOverlays`):**
+  - `108` gerçek film/dizi/animasyon/konuşma sahnesi · `9.948` akustik hizalı kelime
+  - Tek-sayfa kaydırmasız (0 sayfa scroll) sinematik düzen, video üzerinde sıfır YouTube tuşu/filigranı (tek tık oynat/duraklat + bitince yeniden oynat)
+  - Dikey videoda tam ekran tuşu + YouTube tarzı tam ekran deneyimi (yalnızca İngilizce + milisaniye aktif kelime vurgusu + `⋯` ayar menüsü + tam metin + satır içi çevrimdışı Türkçe sözlük)
+  - Çevrimdışı TTS yedeği
+- **Diyalog Stüdyosu (`DialogueStudioView` + `DialogueShadowRecorder` + `DialogueVoiceSheet`):** `30` ABD senaryosu + `30` B Planı varyantı + çift konuşmacı seslendirme + mikrofonlu gölgeleme telaffuz puanlayıcı
+- **Akıcılık Stüdyosu (4 Yeni Modül):** `48` Hızlı Konuşma (`ConnectedSpeechView`), `48` Minimal Çift (`MinimalPairsView`), `50` Ne Dersin? (`QuickResponseView`), `24` ABD Okuma (`GradedReadingsView`)
+- **Dinle ve Anla (`ListeningComprehensionView`):** `162` sesli parça (`18` konu × `9` seviye)
+- **Gramer:** `30` Ünite + `30` Ustalık Laboratuvarı + `5` İnteraktif Laboratuvar (`Cümle Mutatörü`, `Cümle Röntgeni`, `Turklish Avcısı`, `Sesli Gramer Refleksi`, `Kalıp İnşaatçısı`)
 
 ---
 
-## 4. `muhendislik-site` Aktarım Sonrası Zorunlu Doğrulama Kapıları
+## 5. Zorunlu Entegrasyon Sonrası Doğrulama Kapıları
 
-Aktarımı yapan ajan işi tamamlamadan önce portal deposunda şu gerçek komutların tamamını sıfır hata ile geçirmelidir:
+Entegrasyon ancak aşağıdaki **tüm kapılar 0 hata ile geçtiğinde** tamamlanmış sayılır:
 
-1. **Birim Testleri (Portalın `piper-queue.test.ts` ve yeni `us-english-corpus.test.ts` testleri dâhil 13 dosya · 125+ test):**
-   ```bash
-   npx tsx --test tests/ingilizce/*.test.ts
-   ```
-2. **Tip Denetimi (Next.js üretim yapılandırması):**
-   ```bash
-   npx tsc -p tsconfig.next.json --noEmit --incremental false
-   ```
-3. **Strict React Compiler ESLint:**
-   ```bash
-   npx eslint src/components/ingilizce src/lib/ingilizce src/app/ingilizce tests/ingilizce
-   ```
-4. **ADR-061 Parite Kapısı:**
-   ```bash
-   node scripts/check-ingilizce-parite.mjs
-   ```
-5. **Üretim Derlemesi:**
-   ```bash
-   npm run build
-   ```
-6. **Canlı Tarayıcı Kabulü (`chromium-mobile-390` & `chromium-desktop-1366` + `390×700` kompakt mobil):**
-   - `Anasayfa → Gramer → Duy ve Seç → Sözlük → Anasayfa` yön-duyarlı geçişler + 40 ms aralıklı hızlı sekme kesme stres testi (`activeCount: 1, visibleCount: 1, op: 1`).
-   - Kart çalışması `←` Geri (`pop-exit` sıfır takılma), cümlede `"Turkish"` sürükle-seç (`0 px` slayt kayması) + `Bilmediklerime ekle`.
-   - `Dinle ve Anla` (`390×700`): oynatıcı + tek tuşlu `Normal 1.0× → Yavaş 0.78× → Tane tane` (Piper Worker üzerinden `breathGroups` çalıştığını doğrula!) + soru + A/B/C şıkları kaydırmasız ilk ekranda + `⋯` menüsü.
-   - `Ayarlar` aç-kapa + `SectionPickerSheet` kesilmeden portalda açılıyor.
-   - `lexicon.worker` aktif, `/piper-wasm/*.wasm` (`application/wasm`), `/voice-samples/*.mp3` (`audio/mpeg`), açılış kart görselleri sağlam, `blurredVisibleCount === 0`, yatay taşma `false`, `0` konsol/ağ hatası, açılışta `0` mikrofon izni istemi.
-   - Mühendislik sitesinin **diğer sayfalarında** (`/`, `/dokumantasyon`, vb.) kaydırma, tema ve üst menü sorunsuz çalışıyor.
+### 5.1. Otomatik Komut Kapıları
+```bash
+# 1) Tüm İngilizce modül birim testleri (15 dosya, 159 test — 0 hata)
+npx --yes tsx --test tests/ingilizce/*.test.ts
+
+# 2) Next.js TypeScript tip kontrolü (0 hata)
+npx tsc --noEmit
+# (projede ayrı tsconfig.next.json varsa: npx tsc -p tsconfig.next.json --noEmit)
+
+# 3) Katı ESLint (React Compiler + @next/next kuralları — 0 hata)
+npx eslint src/components/ingilizce src/lib/ingilizce src/app/ingilizce
+
+# 4) Varsa parite kontrol betiği
+# node scripts/check-ingilizce-parite.mjs
+
+# 5) Next.js üretim derlemesi (0 hata)
+npm run build
+```
+
+### 5.2. Canlı Tarayıcı & Güvenlik Kontrolleri (`http://localhost:3000/ingilizce`)
+1. **HTTP Başlık Doğrulaması:**
+   - `/ingilizce` yanıtında `permissions-policy` içinde `microphone=(self)` olduğunu ve `referrer-policy: strict-origin-when-cross-origin` olduğunu doğrula.
+   - `/piper-wasm/piper_phonemize.wasm` → `200`, `application/wasm`; `/data/ingilizce-lexicon.v1.json` → `200`, `9700` kayıt; `/voice-samples/en_US-lessac-medium.mp3` → `200`, `audio/mpeg`.
+2. **Anasayfa & Karşılama:**
+   - `/ingilizce` açılışta karşılama ekranını açar; `?autostart=1` doğrudan `12` modüllü Anasayfa'ya girer; `0` konsol/hydration hatası.
+3. **Gerçek Medya · YouTube (Masaüstü `1440×900` + Mobil `390×844`):**
+   - `108` sahne listelenir; bir sahne açıldığında sayfa dışı kaydırma yoktur (`scrollHeight <= clientHeight`).
+   - Dikey videodaki tam ekran tuşu tam ekranı açar; `⋯` menüsü, tam metin ve satır içi Türkçe sözlük sorunsuz çalışır.
+4. **Diyalog & Sesli Gramer Refleksi:**
+   - Diyalog Stüdyosu'nda `30` senaryo + `B Planı` + gölgeleme kaydedici açılır (`Permissions-Policy` engeli olmadan).
+5. **Mobil 60 FPS & Yasak Denetimi (`390×844`):**
+   - Görünür öğelerde `backdropFilter !== "none"` sayısı **0** olmalıdır.
+   - `<select>` sayısı **0**, `input[type="search"]` sayısı **0** olmalıdır.
+   - Yatay taşma (`document.documentElement.scrollWidth <= window.innerWidth`) olmamalıdır.
+6. **Portal İzolasyonu:**
+   - `/ingilizce` dışındaki ana portal sayfalarının (`/`, vb.) tema, stil ve düzeninde sıfır bozulma olduğunu doğrula.
