@@ -9,7 +9,7 @@
 - [ ] `/MASTER.md`, `/ISTEMEDIKLERIM.md` ve `/docs/brain/` altındaki 6 çekirdek dosya okundu.
 - [ ] `MASTER.md` Bölüm 2'deki 5 iç netleştirme sorusu yanıtlandı.
 - [ ] Değişiklik `ISTEMEDIKLERIM.md` içindeki hiçbir kırmızı çizgiyi tetiklemiyor.
-- [ ] Değişiklik `MISTAKES_AND_GUARDRAILS.md` içindeki geçmiş bir hatayı (`H-01`–`H-20`) geri getirme riski taşımıyor.
+- [ ] Değişiklik `MISTAKES_AND_GUARDRAILS.md` içindeki geçmiş bir hatayı (`H-01`–`H-26`) geri getirme riski taşımıyor.
 - [ ] Saf iş mantığı (`src/lib/ingilizce/`) ile UI katmanı (`src/components/ingilizce/`) ayrımı korundu.
 
 ---
@@ -40,11 +40,11 @@
 
 Aşağıdaki komutların tamamı **son kod değişikliğinden sonra** sıfır hata ile geçmelidir:
 
-1. **Tam Birim Test Paketi (15 dosya · 14 suite · 155 test):**
+1. **Tam Birim Test Paketi (15 dosya · 14 suite · 159 test):**
    ```bash
    npx --yes tsx --test tests/ingilizce/*.test.ts
    ```
-   *(Hedef: `%100 pass`, `fail 0` — 9.700 kartlık `engine.test.ts` & `us-english-corpus.test.ts`, 108 sahne / 9.948 akustik kelime / 0 eksik sözlük kelimesi `real-media-studio.test.ts`, 30 diyalog / 30 B Planı `dialogue-studio.test.ts` ve 48 Hızlı Konuşma / 48 Minimal Çift / 50 Anlık Tepki / 24 Okuma `fluency-studio-modules.test.ts` kapıları dâhil.)*
+   *(Hedef: `%100 pass`, `fail 0` — 9.700 kartlık `engine.test.ts` & `us-english-corpus.test.ts`, 108 sahne / 9.948 akustik kelime / 0 eksik sözlük kelimesi / tam ekran sinema kuralları `real-media-studio.test.ts`, 30 diyalog / 30 B Planı `dialogue-studio.test.ts` ve 48 Hızlı Konuşma / 48 Minimal Çift / 50 Anlık Tepki / 24 Okuma `fluency-studio-modules.test.ts` kapıları dâhil.)*
 2. **TypeScript Tip ve Sözdizimi Denetimi (`lint_applet`):**
    ```bash
    npm run lint

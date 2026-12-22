@@ -14,7 +14,9 @@ import { createPortal } from "react-dom";
 import {
   ArrowLeft,
   ArrowRight,
+  BookOpen,
   Bookmark,
+  Captions,
   Check,
   ChevronRight,
   Eye,
@@ -25,6 +27,7 @@ import {
   Minimize2,
   Moon,
   MoreHorizontal,
+  MoreVertical,
   Pause,
   Play,
   RefreshCw,
@@ -49,6 +52,7 @@ import {
   clampClipTime,
   computeClipDuration,
   computeClipProgressRatio,
+  computeFullscreenVideoScale,
   computeRealMediaStats,
   countRealMediaByCategory,
   countRealMediaByLevel,
@@ -64,11 +68,13 @@ import {
   getYoutubeThumbnailUrl,
   hasReachedClipEnd,
   ingestYoutubeClockSample,
+  isPortraitViewport,
   isShortLandscapeViewport,
   loadRealMediaProgress,
   mapSegmentWordIndexToLookupIndex,
   pauseMediaSyncClock,
   recordRealMediaPlayback,
+  resolveFullscreenEscapeAction,
   resolveFullscreenHudVisible,
   resolveNextPlayerStatusAfterSeek,
   resolveSubtitleWordVisualState,
@@ -80,9 +86,11 @@ import {
   shouldAcceptPolledTime,
   shouldSeekYoutubeOnResume,
   shouldShowFullscreenCaption,
+  shouldShowPortraitVideoFullscreenButton,
   subscribeRealMediaProgress,
   toggleRealMediaBookmark,
   tokenizeSegmentWords,
+  type FullscreenVideoFitMode,
 } from "@/lib/ingilizce/real-media-engine";
 import {
   REAL_MEDIA_CATEGORY_SHORT_LABELS,
@@ -100,6 +108,7 @@ import {
   type RealMediaTapMode,
 } from "@/lib/ingilizce/real-media-types";
 import { YoutubeAudioController } from "@/lib/ingilizce/youtube-audio-player";
+import { lookupEnglishWord } from "@/lib/ingilizce/word-lookup";
 import {
   speakText,
   stopSpeech,
@@ -108,8 +117,14 @@ import {
 import type { ResolvedTheme } from "@/lib/ingilizce/theme";
 import type { EnglishSettings } from "@/lib/ingilizce/types";
 import { cn } from "@/lib/utils";
+import {
+  FullscreenCinemaOptionsSheet,
+  FullscreenCinemaTranscriptSheet,
+  FullscreenWordLookupCard,
+  type FullscreenWordLookupState,
+} from "./real-media-fullscreen-overlays";
 import { useSentenceSpeechProgress } from "./use-speech-progress";
-import { InteractiveSentence } from "./word-lookup-popover";
+import { InteractiveSentence, useWordLookup } from "./word-lookup-popover";
 
 export interface RealMediaStudioViewProps {
   settings: EnglishSettings;
@@ -423,15 +438,20 @@ interface FullscreenCinemaCaptionProps {
   activeWordIndex: number;
   passedUntilWordIndex: number;
   largeFont: boolean;
+  wordHighlightEnabled: boolean;
+  tapMode: RealMediaTapMode;
   ttsSpeakingThisRow: boolean;
   hudVisible: boolean;
   isShortLandscape: boolean;
+  isPortraitFs: boolean;
   onSeekToWord: (segIdx: number, wordIdx: number) => void;
+  onLookupWord: (segIdx: number, wordIdx: number, rawWord: string) => void;
 }
 
 /**
  * Tam ekran modunda YouTube altyazı estetiğinde YALNIZCA İngilizce altyazı gösterir;
- * farkı, 60 FPS faz kilitli saatle o an okunan kelimeyi 0 ms gecikmeyle vurgulamasıdır.
+ * YouTube'dan farkı, 60 FPS faz kilitli saatle o an okunan kelimeyi 0 ms gecikmeyle
+ * milisaniye hassasiyetinde vurgulaması ve kelimeye tıklayıp atlama / sözlük bakma sunmasıdır.
  */
 const FullscreenCinemaCaption = memo(function FullscreenCinemaCaption({
   segment,
@@ -439,10 +459,14 @@ const FullscreenCinemaCaption = memo(function FullscreenCinemaCaption({
   activeWordIndex,
   passedUntilWordIndex,
   largeFont,
+  wordHighlightEnabled,
+  tapMode,
   ttsSpeakingThisRow,
   hudVisible,
   isShortLandscape,
+  isPortraitFs,
   onSeekToWord,
+  onLookupWord,
 }: FullscreenCinemaCaptionProps) {
   const ttsProgress = useSentenceSpeechProgress({
     trackingId: `real-media-tts-${segment.id}`,
@@ -467,21 +491,27 @@ const FullscreenCinemaCaption = memo(function FullscreenCinemaCaption({
     <div
       data-testid="real-media-fs-subtitle"
       data-segment-index={index}
+      data-word-highlight={wordHighlightEnabled ? "on" : "off"}
       aria-live="off"
       className={cn(
-        "pointer-events-none absolute inset-x-3 z-30 flex justify-center transition-[bottom] duration-200 ease-out sm:inset-x-6",
-        hudVisible
-          ? isShortLandscape
-            ? "bottom-[5rem]"
-            : "bottom-[5.65rem] sm:bottom-[6.15rem]"
-          : isShortLandscape
-            ? "bottom-3"
-            : "bottom-[max(0.85rem,env(safe-area-inset-bottom))] sm:bottom-6"
+        "pointer-events-none absolute inset-x-3 z-30 flex justify-center sm:inset-x-6",
+        isPortraitFs
+          ? "top-[calc(50%+min(50dvh,50vw*9/16)+14px)]"
+          : cn(
+              "transition-[bottom] duration-200 ease-out",
+              hudVisible
+                ? isShortLandscape
+                  ? "bottom-[5rem]"
+                  : "bottom-[5.65rem] sm:bottom-[6.15rem]"
+                : isShortLandscape
+                  ? "bottom-3"
+                  : "bottom-[max(0.85rem,env(safe-area-inset-bottom))] sm:bottom-6"
+            )
       )}
     >
       <p
         className={cn(
-          "pointer-events-auto max-w-[min(92vw,780px)] rounded-lg bg-black/82 px-3.5 py-1.5 text-center font-sans font-medium tracking-[-0.01em] text-white shadow-[0_6px_24px_rgba(0,0,0,0.45)] [text-shadow:0_1px_2px_rgba(0,0,0,0.92)] sm:px-5 sm:py-2",
+          "pointer-events-auto max-w-[min(92vw,800px)] rounded-lg bg-black/82 px-3.5 py-1.5 text-center font-sans font-medium tracking-[-0.01em] text-white shadow-[0_6px_24px_rgba(0,0,0,0.45)] [text-shadow:0_1px_2px_rgba(0,0,0,0.92)] sm:px-5 sm:py-2",
           largeFont
             ? "text-[clamp(16.5px,3vw,30px)] leading-[1.36]"
             : "text-[clamp(14.5px,2.45vw,25px)] leading-[1.36]"
@@ -501,18 +531,24 @@ const FullscreenCinemaCaption = memo(function FullscreenCinemaCaption({
               key={`fs-w-${tok.wordIndex}`}
               type="button"
               data-testid={`real-media-fs-word-${tok.wordIndex}`}
-              data-word-state={wordState}
+              data-word-state={wordHighlightEnabled ? wordState : "plain"}
               onClick={(e) => {
                 e.stopPropagation();
-                onSeekToWord(index, tok.wordIndex);
+                if (tapMode === "lookup") {
+                  onLookupWord(index, tok.wordIndex, tok.raw);
+                } else {
+                  onSeekToWord(index, tok.wordIndex);
+                }
               }}
               className={cn(
                 "inline cursor-pointer transition-none focus-visible:outline-2 focus-visible:outline-teal-300 touch-manipulation",
-                wordState === "active"
-                  ? "rounded-[5px] bg-teal-400 px-[4px] -mx-[2px] font-semibold text-zinc-950 [text-shadow:none]"
-                  : wordState === "passed"
-                    ? "text-white/62 hover:text-white"
-                    : "text-white hover:text-teal-200"
+                !wordHighlightEnabled
+                  ? "text-white hover:text-teal-200"
+                  : wordState === "active"
+                    ? "rounded-[5px] bg-teal-400 px-[4px] -mx-[2px] font-semibold text-zinc-950 [text-shadow:none]"
+                    : wordState === "passed"
+                      ? "text-white/58 hover:text-white"
+                      : "text-white hover:text-teal-200"
               )}
             >
               {tok.raw}
@@ -575,12 +611,29 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
   const [filterSheetOpen, setFilterSheetOpen] = useState(false);
   const [ttsSpeakingIdx, setTtsSpeakingIdx] = useState<number | null>(null);
   const [ytMountNonce, setYtMountNonce] = useState(0);
+  const wordLookup = useWordLookup();
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [fsHudRevealed, setFsHudRevealed] = useState(true);
-  const [isShortLandscape, setIsShortLandscape] = useState(() =>
+  const [fsCaptionsEnabled, setFsCaptionsEnabled] = useState(true);
+  const [fsWordHighlightEnabled, setFsWordHighlightEnabled] = useState(true);
+  const [fsVideoFitMode, setFsVideoFitMode] =
+    useState<FullscreenVideoFitMode>("contain");
+  const [fsOptionsOpen, setFsOptionsOpen] = useState(false);
+  const [fsTranscriptOpen, setFsTranscriptOpen] = useState(false);
+  const [fsWordLookup, setFsWordLookup] =
+    useState<FullscreenWordLookupState | null>(null);
+  const [viewportSize, setViewportSize] = useState(() =>
     typeof window !== "undefined"
-      ? isShortLandscapeViewport(window.innerWidth, window.innerHeight)
-      : false
+      ? { width: window.innerWidth, height: window.innerHeight }
+      : { width: 1280, height: 800 }
+  );
+  const isShortLandscape = isShortLandscapeViewport(
+    viewportSize.width,
+    viewportSize.height
+  );
+  const isPortrait = isPortraitViewport(
+    viewportSize.width,
+    viewportSize.height
   );
 
   const rootRef = useRef<HTMLDivElement | null>(null);
@@ -943,22 +996,24 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     };
   }, [onPlayerViewChange, viewMode]);
 
-  // Track short phone-landscape viewports (e.g., 667×375, 844×390) to avoid squashing subtitles
+  // Track viewport dimensions for portrait video trigger, short phone-landscape 2-col layout, and Fit/Fill scaling
   useEffect(() => {
     if (typeof window === "undefined") return;
-    const updateViewportClass = () => {
-      setIsShortLandscape(
-        isShortLandscapeViewport(window.innerWidth, window.innerHeight)
+    const updateViewportSize = () => {
+      setViewportSize((prev) =>
+        prev.width === window.innerWidth && prev.height === window.innerHeight
+          ? prev
+          : { width: window.innerWidth, height: window.innerHeight }
       );
     };
-    updateViewportClass();
-    window.addEventListener("resize", updateViewportClass, { passive: true });
-    window.addEventListener("orientationchange", updateViewportClass, {
+    updateViewportSize();
+    window.addEventListener("resize", updateViewportSize, { passive: true });
+    window.addEventListener("orientationchange", updateViewportSize, {
       passive: true,
     });
     return () => {
-      window.removeEventListener("resize", updateViewportClass);
-      window.removeEventListener("orientationchange", updateViewportClass);
+      window.removeEventListener("resize", updateViewportSize);
+      window.removeEventListener("orientationchange", updateViewportSize);
     };
   }, []);
 
@@ -975,6 +1030,9 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
 
   const exitFullscreen = useCallback(() => {
     setIsFullscreen(false);
+    setFsOptionsOpen(false);
+    setFsTranscriptOpen(false);
+    setFsWordLookup(null);
     if (fsHudTimerRef.current !== null) {
       window.clearTimeout(fsHudTimerRef.current);
       fsHudTimerRef.current = null;
@@ -1069,6 +1127,9 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
       } else if (enteredNative) {
         enteredNative = false;
         setIsFullscreen(false);
+        setFsOptionsOpen(false);
+        setFsTranscriptOpen(false);
+        setFsWordLookup(null);
       }
     };
     document.addEventListener("fullscreenchange", onFsChange);
@@ -1507,6 +1568,9 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
       setLoopSegment(false);
       setTranscriptSheetOpen(false);
       setOptionsOpen(false);
+      setFsOptionsOpen(false);
+      setFsTranscriptOpen(false);
+      setFsWordLookup(null);
       setStallNotice(null);
       isDraggingScrubberRef.current = false;
       setYtMountNonce(0);
@@ -1795,7 +1859,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
           seg.startSec - syncOffsetSecRef.current
         )
       );
-      seekYoutubeAndPlay(target, segIdx);
+      seekYoutubeAndPlay(target, segIdx, 0);
     },
     [
       activeClip,
@@ -2006,6 +2070,57 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     [activeClip.id, settings.haptics]
   );
 
+  const handleSelectPlaybackRate = useCallback(
+    (nextRate: RealMediaPlaybackRate) => {
+      triggerHaptic("tap", settings.haptics);
+      playbackRateRef.current = nextRate;
+      setPlaybackRate(nextRate);
+      setRealMediaPlaybackRate(nextRate);
+      controllerRef.current?.setPlaybackRate(nextRate);
+    },
+    [settings.haptics]
+  );
+
+  const handleFullscreenLookupWord = useCallback(
+    (segIdx: number, wordIdx: number, rawWord: string) => {
+      const seg = activeClip.segments[segIdx];
+      if (!seg) return;
+      triggerHaptic("tap", settings.haptics);
+      handlePauseForLookup();
+      setFsOptionsOpen(false);
+      setFsTranscriptOpen(false);
+      const lookupWordIdx = mapSegmentWordIndexToLookupIndex(seg.en, wordIdx);
+      const result = lookupEnglishWord(rawWord, wordLookup?.bundle ?? null, {
+        sentence: seg.en,
+        wordIndex: lookupWordIdx ?? wordIdx,
+      });
+      setFsWordLookup({
+        segmentIndex: segIdx,
+        wordIndex: wordIdx,
+        segment: seg,
+        result,
+      });
+    },
+    [activeClip.segments, handlePauseForLookup, settings.haptics, wordLookup]
+  );
+
+  const handleSpeakFullscreenWord = useCallback(
+    (word: string) => {
+      triggerHaptic("tap", settings.haptics);
+      unlockAudioPlayback();
+      stopSpeech();
+      speakText(word, {
+        accent: "en-US",
+        rate: 0.92,
+        engine: settings.ttsEngine,
+      });
+    },
+    [settings.haptics, settings.ttsEngine]
+  );
+
+  const anyFsOverlayPanelOpen =
+    fsOptionsOpen || fsTranscriptOpen || fsWordLookup !== null;
+
   // Desktop keyboard controls inside player view (only when tab is truly active & no modal open)
   useEffect(() => {
     if (
@@ -2025,6 +2140,34 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
           target.tagName === "TEXTAREA" ||
           target.isContentEditable)
       ) {
+        return;
+      }
+      if (e.key === "Escape" && isFullscreen) {
+        const action = resolveFullscreenEscapeAction({
+          isFullscreen,
+          fsWordLookupOpen: fsWordLookup !== null,
+          fsTranscriptOpen,
+          fsOptionsOpen,
+        });
+        if (action !== "none") {
+          e.preventDefault();
+          if (action === "close-word-lookup") {
+            setFsWordLookup(null);
+            revealFsHud(2400);
+          } else if (action === "close-transcript") {
+            setFsTranscriptOpen(false);
+            revealFsHud(2400);
+          } else if (action === "close-options") {
+            setFsOptionsOpen(false);
+            revealFsHud(2400);
+          } else if (action === "exit-fullscreen") {
+            exitFullscreen();
+          }
+        }
+        return;
+      }
+      // Pause playback shortcuts while a fullscreen options/transcript/word overlay is open
+      if (anyFsOverlayPanelOpen) {
         return;
       }
       if (e.code === "Space") {
@@ -2049,16 +2192,17 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
       } else if (e.key.toLowerCase() === "f") {
         e.preventDefault();
         handleToggleFullscreen();
-      } else if (e.key === "Escape" && isFullscreen) {
-        e.preventDefault();
-        exitFullscreen();
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [
     activeSegmentIdx,
+    anyFsOverlayPanelOpen,
     exitFullscreen,
+    fsOptionsOpen,
+    fsTranscriptOpen,
+    fsWordLookup,
     handleJumpRelative,
     handleSeekToSegment,
     handleToggleFullscreen,
@@ -2066,6 +2210,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     isFullscreen,
     isTabActive,
     optionsOpen,
+    revealFsHud,
     settingsOpen,
     transcriptSheetOpen,
     viewMode,
@@ -2748,12 +2893,26 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     isFullscreen,
     overlayMode,
     hudRevealed: fsHudRevealed,
+    anyOverlayPanelOpen: anyFsOverlayPanelOpen,
   });
   const showFsCaption = shouldShowFullscreenCaption({
     isFullscreen,
     overlayMode,
     hasText: Boolean(activeSegment?.en),
+    captionsEnabled: fsCaptionsEnabled,
   });
+  const showPortraitVideoFsBtn = shouldShowPortraitVideoFullscreenButton({
+    isFullscreen,
+    isPortrait,
+    overlayMode,
+  });
+  const fsVideoScale = isFullscreen
+    ? computeFullscreenVideoScale(
+        viewportSize.width,
+        viewportSize.height,
+        fsVideoFitMode
+      )
+    : 1;
 
   const handleVideoSurfaceTap = () => {
     if (isFullscreen) {
@@ -3226,10 +3385,15 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                   )
             )}
           >
-            {/* Exact 16:9 Cinema Aperture — fills maximum edge-to-edge area in fullscreen on ANY aspect ratio with zero distortion */}
+            {/* Exact 16:9 Cinema Aperture — fills maximum edge-to-edge area in fullscreen on ANY aspect ratio with optional Fit/Fill scaling */}
             <div
+              style={
+                isFullscreen && fsVideoScale > 1
+                  ? { transform: `scale(${fsVideoScale})` }
+                  : undefined
+              }
               className={cn(
-                "relative overflow-hidden bg-black",
+                "relative overflow-hidden bg-black transition-transform duration-200 ease-out",
                 isFullscreen
                   ? "aspect-video h-[min(100dvh,calc(100vw*9/16))] w-[min(100vw,calc(100dvh*16/9))]"
                   : "h-full w-full"
@@ -3322,80 +3486,183 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
               ) : null}
             </button>
 
+            {/* Portrait-Only Discreet Bottom-Right Fullscreen Button on Video (YouTube-style one-tap entry) */}
+            {showPortraitVideoFsBtn ? (
+              <button
+                type="button"
+                data-testid="real-media-video-fs-btn"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  handleToggleFullscreen();
+                }}
+                aria-label="Videoyu tam ekran yap"
+                title="Tam ekran (F)"
+                className="absolute right-2.5 bottom-2.5 z-20 inline-flex h-9 w-9 items-center justify-center rounded-xl bg-black/62 text-white ring-1 ring-white/20 transition-transform hover:bg-black/82 active:scale-95 focus-visible:outline-2 focus-visible:outline-teal-300 touch-manipulation"
+              >
+                <Maximize2 className="h-4 w-4" aria-hidden="true" />
+              </button>
+            ) : null}
+
             {/* Fullscreen YouTube-Style English-Only Millisecond Word-Sync Subtitle Caption */}
-            {showFsCaption ? (
+            {showFsCaption && !anyFsOverlayPanelOpen ? (
               <FullscreenCinemaCaption
                 segment={activeSegment}
                 index={safeActiveIdx}
                 activeWordIndex={activeWordIdx}
                 passedUntilWordIndex={passedUntilWordIdx}
                 largeFont={largeFont}
+                wordHighlightEnabled={fsWordHighlightEnabled}
+                tapMode={tapMode}
                 ttsSpeakingThisRow={
                   audioSource === "tts" && ttsSpeakingIdx === safeActiveIdx
                 }
                 hudVisible={fsHudVisible}
                 isShortLandscape={isShortLandscape}
+                isPortraitFs={isPortrait}
                 onSeekToWord={handleSeekToWord}
+                onLookupWord={handleFullscreenLookupWord}
               />
             ) : null}
 
-            {/* Fullscreen Minimal Top HUD + Always-Accessible Quiet Exit Button */}
+            {/* Fullscreen YouTube-Style Top Bar + Always-Accessible Top-Right Action Cluster */}
             {isFullscreen ? (
               <>
                 <div
                   className={cn(
-                    "pointer-events-none absolute inset-x-0 top-0 z-20 flex items-center justify-between gap-3 bg-gradient-to-b from-black/75 via-black/35 to-transparent px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-6 transition-opacity duration-200 sm:px-6",
-                    fsHudVisible ? "opacity-100" : "opacity-0"
-                  )}
-                >
-                  <div className="min-w-0">
-                    <div className="flex items-center gap-1.5 font-mono text-[11px] text-white/70">
-                      <span className="font-semibold text-teal-300">
-                        {activeClip.level}
-                      </span>
-                      <span aria-hidden="true">·</span>
-                      <span className="truncate">{activeClip.sourceName}</span>
-                      <span aria-hidden="true">·</span>
-                      <span className="tabular-nums">
-                        {safeActiveIdx + 1}/{activeClip.segments.length}
-                      </span>
-                    </div>
-                    <div className="truncate text-[14px] font-semibold text-white sm:text-[15.5px]">
-                      {cleanActiveTitle}
-                    </div>
-                  </div>
-                </div>
-
-                {/* Corner Exit Button: stays gently reachable on touchscreens even while HUD auto-hides */}
-                <button
-                  type="button"
-                  data-testid="real-media-fs-exit-btn"
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    handleToggleFullscreen();
-                  }}
-                  aria-label="Tam ekrandan çık"
-                  title="Tam ekrandan çık (Esc)"
-                  className={cn(
-                    "absolute top-[max(0.75rem,env(safe-area-inset-top))] right-4 z-30 inline-flex h-9 w-9 items-center justify-center rounded-full bg-black/65 text-white ring-1 ring-white/20 transition-opacity duration-200 hover:bg-black/85 hover:opacity-100 active:scale-95 touch-manipulation sm:right-6",
-                    fsHudVisible ? "opacity-100" : "opacity-45"
-                  )}
-                >
-                  <Minimize2 className="h-4 w-4" aria-hidden="true" />
-                </button>
-
-                {/* Fullscreen Slim Bottom Timeline & Utility HUD (single active scrubber instance — zero duplicate refs!) */}
-                <div
-                  data-testid="real-media-fs-hud"
-                  className={cn(
-                    "pointer-events-none absolute inset-x-0 bottom-0 z-25 bg-gradient-to-t from-black/85 via-black/55 to-transparent px-4 pt-5 pb-[max(0.75rem,env(safe-area-inset-bottom))] transition-opacity duration-200 sm:px-6",
+                    "pointer-events-none absolute inset-x-0 top-0 z-20 flex items-start justify-between gap-3 bg-gradient-to-b from-black/80 via-black/38 to-transparent px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-7 transition-opacity duration-200 sm:px-6",
                     fsHudVisible ? "opacity-100" : "opacity-0"
                   )}
                 >
                   <div
                     onClick={(e) => e.stopPropagation()}
                     className={cn(
-                      "mx-auto max-w-[920px] space-y-1.5",
+                      "flex min-w-0 items-center gap-2.5 pr-32",
+                      fsHudVisible ? "pointer-events-auto" : "pointer-events-none"
+                    )}
+                  >
+                    <button
+                      type="button"
+                      data-testid="real-media-fs-top-back-btn"
+                      onClick={handleToggleFullscreen}
+                      aria-label="Tam ekrandan çık"
+                      title="Tam ekrandan çık (Esc)"
+                      className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-black/55 text-white ring-1 ring-white/15 transition-colors hover:bg-black/80 active:scale-95 touch-manipulation"
+                    >
+                      <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+                    </button>
+                    <div className="min-w-0">
+                      <div className="flex items-center gap-1.5 font-mono text-[11px] text-white/70">
+                        <span className="font-semibold text-teal-300">
+                          {activeClip.level}
+                        </span>
+                        <span aria-hidden="true">·</span>
+                        <span className="truncate">{activeClip.sourceName}</span>
+                        <span aria-hidden="true">·</span>
+                        <span className="tabular-nums">
+                          {safeActiveIdx + 1}/{activeClip.segments.length}
+                        </span>
+                      </div>
+                      <div className="truncate text-[14px] font-semibold text-white sm:text-[15.5px]">
+                        {cleanActiveTitle}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Top-Right YouTube-Style Cinema Actions: Bookmark · CC · Three-Dot Options (always gently reachable on touchscreens) */}
+                {!anyFsOverlayPanelOpen ? (
+                  <div
+                    onClick={(e) => e.stopPropagation()}
+                    className={cn(
+                      "absolute top-[max(0.75rem,env(safe-area-inset-top))] right-4 z-30 flex items-center gap-1.5 transition-opacity duration-200 sm:right-6",
+                      fsHudVisible ? "opacity-100" : "opacity-45 hover:opacity-100"
+                    )}
+                  >
+                    <button
+                      type="button"
+                      data-testid="real-media-fs-bookmark-btn"
+                      aria-pressed={bookmarkedSet.has(activeSegment.id)}
+                      onClick={() => {
+                        revealFsHud(2600);
+                        handleToggleBookmark(activeSegment.id);
+                      }}
+                      aria-label={
+                        bookmarkedSet.has(activeSegment.id)
+                          ? "Cümle yer imini kaldır"
+                          : "Bu cümleyi işaretle"
+                      }
+                      title="Cümleyi işaretle"
+                      className={cn(
+                        "inline-flex h-9 w-9 items-center justify-center rounded-full bg-black/62 ring-1 ring-white/18 transition-colors hover:bg-black/85 active:scale-95 touch-manipulation",
+                        bookmarkedSet.has(activeSegment.id)
+                          ? "text-amber-400"
+                          : "text-white/90"
+                      )}
+                    >
+                      <Bookmark
+                        className={cn(
+                          "h-4 w-4",
+                          bookmarkedSet.has(activeSegment.id) && "fill-current"
+                        )}
+                        aria-hidden="true"
+                      />
+                    </button>
+
+                    <button
+                      type="button"
+                      data-testid="real-media-fs-cc-btn"
+                      aria-pressed={fsCaptionsEnabled}
+                      onClick={() => {
+                        revealFsHud(2600);
+                        triggerHaptic("tap", settings.haptics);
+                        setFsCaptionsEnabled((v) => !v);
+                      }}
+                      aria-label={
+                        fsCaptionsEnabled
+                          ? "İngilizce altyazıyı kapat"
+                          : "İngilizce altyazıyı aç"
+                      }
+                      title="İngilizce Altyazı (CC)"
+                      className={cn(
+                        "inline-flex h-9 w-9 items-center justify-center rounded-full bg-black/62 ring-1 transition-colors hover:bg-black/85 active:scale-95 touch-manipulation",
+                        fsCaptionsEnabled
+                          ? "text-teal-300 ring-teal-400/55"
+                          : "text-white/70 ring-white/18"
+                      )}
+                    >
+                      <Captions className="h-[17px] w-[17px]" aria-hidden="true" />
+                    </button>
+
+                    <button
+                      type="button"
+                      data-testid="real-media-fs-menu-btn"
+                      onClick={() => {
+                        triggerHaptic("tap", settings.haptics);
+                        setFsWordLookup(null);
+                        setFsTranscriptOpen(false);
+                        setFsOptionsOpen(true);
+                      }}
+                      aria-label="Tam ekran seçenekleri"
+                      title="Seçenekler"
+                      className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-black/62 text-white ring-1 ring-white/18 transition-colors hover:bg-black/85 active:scale-95 touch-manipulation"
+                    >
+                      <MoreVertical className="h-4 w-4" aria-hidden="true" />
+                    </button>
+                  </div>
+                ) : null}
+
+                {/* Fullscreen Slim Bottom Timeline & Custom Learning Controls (single active scrubber instance — zero duplicate refs!) */}
+                <div
+                  data-testid="real-media-fs-hud"
+                  className={cn(
+                    "pointer-events-none absolute inset-x-0 bottom-0 z-25 bg-gradient-to-t from-black/88 via-black/58 to-transparent px-4 pt-5 pb-[max(0.75rem,env(safe-area-inset-bottom))] transition-opacity duration-200 sm:px-6",
+                    fsHudVisible ? "opacity-100" : "opacity-0"
+                  )}
+                >
+                  <div
+                    onClick={(e) => e.stopPropagation()}
+                    className={cn(
+                      "mx-auto max-w-[940px] space-y-1.5",
                       fsHudVisible ? "pointer-events-auto" : "pointer-events-none"
                     )}
                   >
@@ -3457,7 +3724,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
 
                     {/* Minimal Cinema Controls (NO play/pause clutter — video single tap controls play/pause!) */}
                     <div className="flex items-center justify-between gap-2 text-white">
-                      <div className="flex items-center gap-1">
+                      <div className="flex items-center gap-0.5 sm:gap-1">
                         <button
                           type="button"
                           onClick={() => {
@@ -3476,7 +3743,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                             handleJumpRelative(-5);
                           }}
                           aria-label="5 saniye geri"
-                          className="inline-flex h-8 items-center gap-0.5 rounded-full px-2 font-mono text-[11px] text-white/85 transition-colors hover:bg-white/15 hover:text-white active:scale-95 touch-manipulation"
+                          className="inline-flex h-8 items-center gap-0.5 rounded-full px-1.5 font-mono text-[11px] text-white/85 transition-colors hover:bg-white/15 hover:text-white active:scale-95 touch-manipulation sm:px-2"
                         >
                           <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
                           <span>5</span>
@@ -3488,7 +3755,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                             handleJumpRelative(5);
                           }}
                           aria-label="5 saniye ileri"
-                          className="inline-flex h-8 items-center gap-0.5 rounded-full px-2 font-mono text-[11px] text-white/85 transition-colors hover:bg-white/15 hover:text-white active:scale-95 touch-manipulation"
+                          className="inline-flex h-8 items-center gap-0.5 rounded-full px-1.5 font-mono text-[11px] text-white/85 transition-colors hover:bg-white/15 hover:text-white active:scale-95 touch-manipulation sm:px-2"
                         >
                           <span>5</span>
                           <RotateCw className="h-3.5 w-3.5" aria-hidden="true" />
@@ -3504,11 +3771,29 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                         >
                           <SkipForward className="h-4 w-4" aria-hidden="true" />
                         </button>
-                      </div>
-
-                      <div className="flex items-center gap-1">
                         <button
                           type="button"
+                          data-testid="real-media-fs-transcript-btn"
+                          onClick={() => {
+                            triggerHaptic("tap", settings.haptics);
+                            setFsOptionsOpen(false);
+                            setFsWordLookup(null);
+                            setFsTranscriptOpen(true);
+                          }}
+                          aria-label="Tüm cümleleri aç"
+                          className="ml-0.5 inline-flex h-8 items-center gap-1 rounded-lg px-2 font-mono text-[11px] text-white/80 tabular-nums transition-colors hover:bg-white/15 hover:text-white touch-manipulation"
+                        >
+                          <List className="h-3.5 w-3.5" aria-hidden="true" />
+                          <span>
+                            {safeActiveIdx + 1}/{activeClip.segments.length}
+                          </span>
+                        </button>
+                      </div>
+
+                      <div className="flex items-center gap-0.5 sm:gap-1">
+                        <button
+                          type="button"
+                          data-testid="real-media-fs-speed-btn"
                           onClick={() => {
                             revealFsHud(2600);
                             handleCycleSpeed();
@@ -3520,6 +3805,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                         </button>
                         <button
                           type="button"
+                          data-testid="real-media-fs-loop-btn"
                           aria-pressed={loopSegment}
                           onClick={() => {
                             revealFsHud(2600);
@@ -3542,22 +3828,144 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                         </button>
                         <button
                           type="button"
+                          data-testid="real-media-fs-tap-mode-btn"
+                          aria-pressed={tapMode === "lookup"}
+                          onClick={() => {
+                            revealFsHud(2600);
+                            triggerHaptic("tap", settings.haptics);
+                            setTapMode((m) => (m === "seek" ? "lookup" : "seek"));
+                          }}
+                          aria-label={
+                            tapMode === "lookup"
+                              ? "Sözlük modu açık, kelimeye atlamaya geç"
+                              : "Sözlük modunu aç"
+                          }
+                          title={
+                            tapMode === "lookup"
+                              ? "Kelimeye tıklayınca sözlük açılır"
+                              : "Kelimeye tıklayınca o ana atlar"
+                          }
+                          className={cn(
+                            "inline-flex h-8 items-center justify-center gap-1 rounded-lg px-2 text-[11.5px] font-medium transition-colors touch-manipulation",
+                            tapMode === "lookup"
+                              ? "bg-teal-400/25 text-teal-200"
+                              : "text-white/80 hover:bg-white/15 hover:text-white"
+                          )}
+                        >
+                          <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+                          <span className="hidden sm:inline">Sözlük</span>
+                        </button>
+                        <button
+                          type="button"
+                          data-testid="real-media-fs-exit-btn"
                           onClick={handleToggleFullscreen}
                           aria-label="Tam ekrandan çık"
-                          className="inline-flex h-8 items-center gap-1 rounded-lg px-2 text-[11.5px] font-medium text-white/90 transition-colors hover:bg-white/15 hover:text-white touch-manipulation"
+                          title="Tam ekrandan çık (Esc)"
+                          className="inline-flex h-8 w-8 items-center justify-center rounded-lg text-white/95 transition-colors hover:bg-white/15 hover:text-white active:scale-95 touch-manipulation sm:w-auto sm:gap-1 sm:px-2"
                         >
-                          <Minimize2 className="h-3.5 w-3.5" aria-hidden="true" />
-                          <span className="hidden sm:inline">Çık</span>
+                          <Minimize2 className="h-4 w-4" aria-hidden="true" />
+                          <span className="hidden text-[11.5px] font-medium sm:inline">
+                            Çık
+                          </span>
                         </button>
                       </div>
                     </div>
                   </div>
                 </div>
+
+                {/* Top-Layer-Safe Fullscreen Three-Dot Options Sheet */}
+                <FullscreenCinemaOptionsSheet
+                  open={fsOptionsOpen}
+                  onClose={() => {
+                    setFsOptionsOpen(false);
+                    revealFsHud(2400);
+                  }}
+                  playbackRate={playbackRate}
+                  onSelectPlaybackRate={handleSelectPlaybackRate}
+                  captionsEnabled={fsCaptionsEnabled}
+                  onToggleCaptions={() => {
+                    triggerHaptic("tap", settings.haptics);
+                    setFsCaptionsEnabled((v) => !v);
+                  }}
+                  wordHighlightEnabled={fsWordHighlightEnabled}
+                  onToggleWordHighlight={() => {
+                    triggerHaptic("tap", settings.haptics);
+                    setFsWordHighlightEnabled((v) => !v);
+                  }}
+                  tapMode={tapMode}
+                  onSelectTapMode={(mode) => {
+                    triggerHaptic("tap", settings.haptics);
+                    setTapMode(mode);
+                  }}
+                  loopSegment={loopSegment}
+                  onToggleLoop={handleToggleLoop}
+                  largeFont={largeFont}
+                  onToggleLargeFont={() => {
+                    triggerHaptic("tap", settings.haptics);
+                    setLargeFont((v) => !v);
+                  }}
+                  videoFitMode={fsVideoFitMode}
+                  onSelectVideoFitMode={(mode) => {
+                    triggerHaptic("tap", settings.haptics);
+                    setFsVideoFitMode(mode);
+                  }}
+                  syncOffsetMs={syncOffsetMs}
+                  onAdjustSyncOffset={(delta) =>
+                    setFineSyncOffset((s) => s + delta)
+                  }
+                  onResetSyncOffset={() => setFineSyncOffset(0)}
+                  audioSource={audioSource}
+                  onSwitchAudioSource={handleSwitchAudioSource}
+                  activeSegmentNumber={safeActiveIdx + 1}
+                  totalSegments={activeClip.segments.length}
+                  onOpenTranscript={() => {
+                    setFsOptionsOpen(false);
+                    setFsTranscriptOpen(true);
+                  }}
+                  prevClip={prevClip}
+                  nextClip={nextClip}
+                  onSelectClip={(clip) => {
+                    setFsOptionsOpen(false);
+                    handleOpenClip(clip);
+                  }}
+                />
+
+                {/* Top-Layer-Safe Fullscreen Transcript & Key Expressions Sheet */}
+                <FullscreenCinemaTranscriptSheet
+                  open={fsTranscriptOpen}
+                  onClose={() => {
+                    setFsTranscriptOpen(false);
+                    revealFsHud(2400);
+                  }}
+                  clip={activeClip}
+                  cleanTitle={cleanActiveTitle}
+                  activeSegmentIndex={safeActiveIdx}
+                  onSelectSegment={(idx) => {
+                    setFsTranscriptOpen(false);
+                    revealFsHud(2400);
+                    handleSeekToSegment(idx);
+                  }}
+                />
+
+                {/* Top-Layer-Safe Fullscreen Inline Offline Word Lookup Card */}
+                <FullscreenWordLookupCard
+                  lookup={fsWordLookup}
+                  onClose={() => {
+                    setFsWordLookup(null);
+                    revealFsHud(2400);
+                  }}
+                  onSpeakWord={handleSpeakFullscreenWord}
+                  onSeekToWord={(segIdx, wordIdx) => {
+                    setFsWordLookup(null);
+                    revealFsHud(2200);
+                    handleSeekToWord(segIdx, wordIdx);
+                  }}
+                />
               </>
             ) : null}
 
             {/* Optional quick Next Scene pill when clip ends */}
-            {isEnded && nextClip ? (
+            {isEnded && nextClip && !anyFsOverlayPanelOpen ? (
               <button
                 type="button"
                 data-testid="real-media-ended-next-btn"

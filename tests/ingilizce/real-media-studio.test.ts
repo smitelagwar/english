@@ -15,6 +15,7 @@ import {
   computeClipDuration,
   computeClipProgressRatio,
   computeFullscreenOverscanPx,
+  computeFullscreenVideoScale,
   computeRealMediaStats,
   computeWordTimings,
   countRealMediaByCategory,
@@ -37,11 +38,13 @@ import {
   getYoutubeThumbnailUrl,
   hasReachedClipEnd,
   ingestYoutubeClockSample,
+  isPortraitViewport,
   isShortLandscapeViewport,
   isValidYoutubeVideoId,
   mapSegmentWordIndexToLookupIndex,
   normalizeRealMediaSearchText,
   pauseMediaSyncClock,
+  resolveFullscreenEscapeAction,
   resolveFullscreenHudVisible,
   resolveNextPlayerStatusAfterSeek,
   resolveSubtitleWordVisualState,
@@ -52,6 +55,7 @@ import {
   shouldAcceptPolledTime,
   shouldSeekYoutubeOnResume,
   shouldShowFullscreenCaption,
+  shouldShowPortraitVideoFullscreenButton,
   tokenizeSegmentWords,
 } from "../../src/lib/ingilizce/real-media-engine";
 import {
@@ -1114,6 +1118,171 @@ test("fullscreen cinema helpers compute safe overscan, short-landscape detection
   assert.equal(resolveSubtitleWordVisualState(2, -1, 2), "passed");
   assert.equal(resolveSubtitleWordVisualState(3, -1, 2), "upcoming");
 });
+
+test("portrait video fullscreen button, Escape arbitration, CC toggle, and fit scaling stay deterministic", () => {
+  // Portrait viewport detection
+  assert.equal(isPortraitViewport(390, 844), true);
+  assert.equal(isPortraitViewport(768, 1024), true);
+  assert.equal(isPortraitViewport(667, 375), false);
+  assert.equal(isPortraitViewport(844, 390), false);
+  assert.equal(isPortraitViewport(1440, 900), false);
+  assert.equal(isPortraitViewport(500, 500), false);
+
+  // Portrait on-video fullscreen button appears ONLY in portrait normal mode (never landscape, fullscreen, or ended)
+  assert.equal(
+    shouldShowPortraitVideoFullscreenButton({
+      isFullscreen: false,
+      isPortrait: true,
+      overlayMode: "poster-play",
+    }),
+    true
+  );
+  assert.equal(
+    shouldShowPortraitVideoFullscreenButton({
+      isFullscreen: false,
+      isPortrait: true,
+      overlayMode: "playing",
+    }),
+    true
+  );
+  assert.equal(
+    shouldShowPortraitVideoFullscreenButton({
+      isFullscreen: false,
+      isPortrait: true,
+      overlayMode: "paused",
+    }),
+    true
+  );
+  assert.equal(
+    shouldShowPortraitVideoFullscreenButton({
+      isFullscreen: false,
+      isPortrait: true,
+      overlayMode: "ended",
+    }),
+    false
+  );
+  assert.equal(
+    shouldShowPortraitVideoFullscreenButton({
+      isFullscreen: false,
+      isPortrait: false,
+      overlayMode: "playing",
+    }),
+    false
+  );
+  assert.equal(
+    shouldShowPortraitVideoFullscreenButton({
+      isFullscreen: true,
+      isPortrait: true,
+      overlayMode: "playing",
+    }),
+    false
+  );
+
+  // Opening any fullscreen top-layer panel hides background HUD controls
+  assert.equal(
+    resolveFullscreenHudVisible({
+      isFullscreen: true,
+      overlayMode: "paused",
+      hudRevealed: true,
+      anyOverlayPanelOpen: true,
+    }),
+    false
+  );
+  assert.equal(
+    resolveFullscreenHudVisible({
+      isFullscreen: true,
+      overlayMode: "paused",
+      hudRevealed: true,
+      anyOverlayPanelOpen: false,
+    }),
+    true
+  );
+
+  // Disabling CC hides fullscreen captions immediately even while playing
+  assert.equal(
+    shouldShowFullscreenCaption({
+      isFullscreen: true,
+      overlayMode: "playing",
+      hasText: true,
+      captionsEnabled: false,
+    }),
+    false
+  );
+  assert.equal(
+    shouldShowFullscreenCaption({
+      isFullscreen: true,
+      overlayMode: "playing",
+      hasText: true,
+      captionsEnabled: true,
+    }),
+    true
+  );
+
+  // Layered Escape arbitration: word lookup → transcript → options → exit fullscreen
+  assert.equal(
+    resolveFullscreenEscapeAction({
+      isFullscreen: false,
+      fsWordLookupOpen: true,
+      fsTranscriptOpen: true,
+      fsOptionsOpen: true,
+    }),
+    "none"
+  );
+  assert.equal(
+    resolveFullscreenEscapeAction({
+      isFullscreen: true,
+      fsWordLookupOpen: true,
+      fsTranscriptOpen: true,
+      fsOptionsOpen: true,
+    }),
+    "close-word-lookup"
+  );
+  assert.equal(
+    resolveFullscreenEscapeAction({
+      isFullscreen: true,
+      fsWordLookupOpen: false,
+      fsTranscriptOpen: true,
+      fsOptionsOpen: true,
+    }),
+    "close-transcript"
+  );
+  assert.equal(
+    resolveFullscreenEscapeAction({
+      isFullscreen: true,
+      fsWordLookupOpen: false,
+      fsTranscriptOpen: false,
+      fsOptionsOpen: true,
+    }),
+    "close-options"
+  );
+  assert.equal(
+    resolveFullscreenEscapeAction({
+      isFullscreen: true,
+      fsWordLookupOpen: false,
+      fsTranscriptOpen: false,
+      fsOptionsOpen: false,
+    }),
+    "exit-fullscreen"
+  );
+
+  // Video fit mode scaling (contain = 1, fill adapts landscape aspect ratios safely in [1, 1.38])
+  assert.equal(computeFullscreenVideoScale(844, 390, "contain"), 1);
+  assert.equal(computeFullscreenVideoScale(390, 844, "fill"), 1);
+  assert.equal(computeFullscreenVideoScale(1920, 1080, "fill"), 1);
+  const widePhoneScale = computeFullscreenVideoScale(844, 390, "fill");
+  assert.ok(
+    widePhoneScale > 1.2 && widePhoneScale < 1.25,
+    `Expected ~1.217 fill scale on 844x390, got ${widePhoneScale}`
+  );
+  const desktop1610Scale = computeFullscreenVideoScale(1440, 900, "fill");
+  assert.ok(
+    desktop1610Scale > 1.1 && desktop1610Scale < 1.13,
+    `Expected ~1.111 fill scale on 1440x900, got ${desktop1610Scale}`
+  );
+  const ultraWideScale = computeFullscreenVideoScale(3440, 1080, "fill");
+  assert.equal(ultraWideScale, 1.38);
+});
+
 
 
 

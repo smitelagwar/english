@@ -4,6 +4,33 @@
 
 ---
 
+## 2026-12-22 · `T-36` — Dikey Video Üstü Tam Ekran Tuşu, YouTube Tarzı Tam Ekran `⋯` Seçenekler Menüsü ve Tam Ekran İçi Çevrimdışı Sözlük / Transkript Entegrasyonu
+
+- **Ne istendi?**
+  - Kullanıcının onayladığı yatay 2 sütunlu tasarım (`resim_f7493283.png`) korunurken: (1) dikey moddayken videonun üzerinde sade bir tam ekran yapma tuşunun yer alması; (2) tıklandığında videonun tam ekran açılıp altta YouTube'daki gibi yalnızca İngilizce altyazı + milisaniye hassasiyetli canlı kelime vurgusu göstermesi; (3) tam ekrana geçildiğinde YouTube deneyimine benzer üç nokta (`⋯`) seçenekler menüsü ve kendi İngilizce öğrenme sistemimizin (hız, altyazı/kelime vurgusu, kelimeye dokunma/çevrimdışı sözlük, cümle tekrarı, tüm cümleler, ses kaynağı, milisaniye senkron ince ayarı, video sığdır/doldur) tam ekran deneyimine kusursuz entegre edilmesi.
+- **Neden istendi?**
+  - Dikey telefon tutuşunda kullanıcılar YouTube alışkanlığıyla doğrudan video köşesindeki tam ekran simgesine dokunmak istiyor; tam ekrana geçtikten sonra ise hız, canlı kelime vurgusu, kelime anlamı bakma, cümle listesi veya Bluetooth senkron ayarı için tam ekrandan çıkmak akışı kırıyordu. Ayrıca yerel Fullscreen API Top-Layer kısıtı nedeniyle `document.body` portallı modallar yerel tam ekranda görünmez kalırdı.
+- **Ne yapıldı?**
+  - **1. Saf Tam Ekran Politikaları & Ölçekleme (`src/lib/ingilizce/real-media-engine.ts`):**
+    - `isPortraitViewport`, `shouldShowPortraitVideoFullscreenButton`, `resolveFullscreenEscapeAction` (`close-word-lookup → close-transcript → close-options → exit-fullscreen → none`) ve `computeFullscreenVideoScale` (`contain` = `1`, `fill` = yatay oranlara göre güvenli `[1, 1.38]`) eklendi; `resolveFullscreenHudVisible` (`anyOverlayPanelOpen`) ve `shouldShowFullscreenCaption` (`captionsEnabled`) genişletildi.
+  - **2. Top-Layer Güvenli Modüler Tam Ekran Katmanları (`src/components/ingilizce/real-media-fullscreen-overlays.tsx`):**
+    - `FullscreenCinemaOptionsSheet` (`⋯` YouTube tarzı karanlık tam ekran seçenekler penceresi): Oynatma Hızı (`0.75×/1×/1.25×`), İngilizce Altyazı (CC), Canlı Kelime Vurgusu (0 ms açık/kapalı), Kelimeye Dokunma (`Atla` / `Sözlük`), Aktif Cümleyi Tekrarla, Altyazı Boyutu (`Normal` / `Büyük`), Video Görüntü (`Sığdır` / `Doldur`), Tüm Cümleler ve İfadeler (`3/8`), Ses Kaynağı (`Video` / `Çevrimdışı`), Senkron İnce Ayar (`-250ms/-50ms/+50ms/+250ms` + `Sıfırla`) ve `Önceki/Sonraki Sahne`.
+    - `FullscreenCinemaTranscriptSheet`: Tam ekrandan çıkmadan tüm cümlelere (EN+TR) ve doğal ifadelere bakıp tek dokunuşla ilgili cümleye atlama.
+    - `FullscreenWordLookupCard`: Tam ekranda `Sözlük` modundayken altyazıdaki herhangi bir kelimeye dokununca doğrudan sinema üzerinde açılan çevrimdışı Türkçe sözlük kartı (`lookupEnglishWord`, kök/CEFR/tür/çekim etiketi, Türkçe anlam + diğer anlamlar, çevrimdışı `Dinle`, `Bu Kelimeden Oynat` ve isteğe bağlı `Cümle TR` önizlemesi).
+    - Üç bileşen de `createPortal` yerine doğrudan `cinemaStageRef` içinde render edilir (hem yerel Fullscreen API Top-Layer hem iOS/iframe CSS yedeğinde %100 görünür, mobilde `0` `backdrop-blur`).
+  - **3. Dikey Video Üstü Tam Ekran Tuşu & YouTube Tarzı Sinema HUD (`src/components/ingilizce/real-media-studio-view.tsx`):**
+    - Yalnızca dikey normal modda (`shouldShowPortraitVideoFullscreenButton`) videonun sağ alt köşesinde sade dairesel tam ekran düğmesi (`real-media-video-fs-btn`) eklendi (yatay normal 2 sütunlu tasarım 100% temiz korundu).
+    - Tam ekran üst çubuğuna `←` çıkış, başlık + `3/8` sayacı ve sağda `Bookmark`, `CC` ve `⋯` düğmeleri; alt HUD'a `3/8` tüm cümleler, hız, tekrar, `Atla/Sözlük` anahtarı ve `Çık` eklendi.
+    - `FullscreenCinemaCaption` çerçevesiz gerçek YouTube CC (`bg-black/82`) estetiğine, `wordHighlightEnabled` + `tapMode` (`seek`/`lookup`) desteğine ve dikey tam ekranda videonun hemen `14 px` altına oturan hizalamaya (`top-[calc(50%+min(50dvh,50vw*9/16)+14px)]`) kavuşturuldu; `handleSeekToSegment` atlamada ilk kelimeyi anında vurgular (`explicitWordIdx = 0`).
+- **Nasıl doğrulandı?**
+  - **Tam Birim Test Paketi (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **159/159 geçti (14 suite · 0 hata)** — yeni `isPortraitViewport`, `shouldShowPortraitVideoFullscreenButton`, `resolveFullscreenEscapeAction`, `computeFullscreenVideoScale`, `anyOverlayPanelOpen` ve `captionsEnabled` testleri dâhil.
+  - **2 Turlu Canlı Headless Chromium Doğrulaması (`1440×900` Masaüstü, `667×375` & `844×390` Yatay Telefon, `390×844` Dikey Telefon):**
+    - 1. turda tam ekran altyazı dış çerçevesi sadeleştirildi ve cümle atlamada ilk kelime vurgusu (`explicitWordIdx = 0`) hizalandı.
+    - 2. turda tüm kontroller geçti: dikey normalde sağ altta sade tam ekran düğmesi (`hasVideoFsBtn: true`, `oy: 0`, `ox: 0`), yatay normalde görünmez (`landNormalPortraitBtn: 0`), tek tıkla iframe yeniden yüklenmeden tam ekran (`persisted: true`), dikey tam ekranda altyazı videonun hemen altında (`videoBottom: 532`, `capTop: 546`, `capBottom: 577`, `hudTop: 754`, `capClean: true`), tüm tam ekran panelleri `cinemaStageRef` içinde (`insideStageTopLayer: true`), `Esc` önce açık paneli kapatır, `390×844` mobilde `blur: 0`, `0` konsol/sayfa hatası.
+  - **Final Derleme & Tip Denetimi:** `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti; `.playwright-cli/` temizlendi.
+
+---
+
 ## 2026-12-22 · `T-35` — Gerçek Medya Tam Ekran Sinema Modu, YouTube Tarzı Yalnızca İngilizce Milisaniyelik Kelime Altyazısı ve Yatay Telefon Düzeni
 
 - **Ne istendi?**

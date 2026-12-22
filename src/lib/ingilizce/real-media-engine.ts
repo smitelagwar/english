@@ -1209,8 +1209,33 @@ export function isShortLandscapeViewport(
 }
 
 /**
+ * Ekranın dikey (portre) yönde olup olmadığını deterministik olarak belirler
+ * (ör. 390×844 telefon veya 768×1024 dikey tablet).
+ */
+export function isPortraitViewport(widthPx: number, heightPx: number): boolean {
+  if (!Number.isFinite(widthPx) || !Number.isFinite(heightPx)) return false;
+  return heightPx > widthPx;
+}
+
+/**
+ * Dikey modda videonun sağ alt köşesindeki sade tam ekran düğmesinin
+ * görünüp görünmeyeceğini belirler (yatay normal görünümde kontrol konsolu
+ * düğmesi yeterlidir; video bitiş ekranında veya tam ekranda gizlenir).
+ */
+export function shouldShowPortraitVideoFullscreenButton(params: {
+  isFullscreen: boolean;
+  isPortrait: boolean;
+  overlayMode: RealMediaVideoOverlayMode;
+}): boolean {
+  if (params.isFullscreen || !params.isPortrait) return false;
+  return params.overlayMode !== "ended";
+}
+
+/**
  * Tam ekran sinema modunda üst/alt minimal HUD kontrollerinin görünürlüğünü
  * saf ve deterministik olarak belirler:
+ * - Tam ekran içi bir çekmece/kart (⋯, Tüm Cümleler, Sözlük) açıkken arka HUD
+ *   kalabalık yapmamak için gizlenir.
  * - Oynatma sürerken yalnızca kullanıcı etkileşimi sonrası kısa süre görünür.
  * - Duraklatıldığında, beklemede veya video bittiğinde her zaman erişilebilirdir.
  */
@@ -1218,23 +1243,84 @@ export function resolveFullscreenHudVisible(params: {
   isFullscreen: boolean;
   overlayMode: RealMediaVideoOverlayMode;
   hudRevealed: boolean;
+  anyOverlayPanelOpen?: boolean;
 }): boolean {
   if (!params.isFullscreen) return false;
+  if (params.anyOverlayPanelOpen) return false;
   if (params.overlayMode !== "playing") return true;
   return params.hudRevealed;
 }
 
 /**
  * Tam ekran YouTube tarzı yalnızca İngilizce altyazı katmanının görünür olup
- * olmayacağını belirler (video bitimindeki Tekrar İzle ekranında gizlenir).
+ * olmayacağını belirler (CC kapalıysa veya bitiş ekranındaysa gizlenir).
  */
 export function shouldShowFullscreenCaption(params: {
   isFullscreen: boolean;
   overlayMode: RealMediaVideoOverlayMode;
   hasText: boolean;
+  captionsEnabled?: boolean;
 }): boolean {
   if (!params.isFullscreen || !params.hasText) return false;
+  if (params.captionsEnabled === false) return false;
   return params.overlayMode !== "ended";
+}
+
+export type FullscreenEscapeAction =
+  | "close-word-lookup"
+  | "close-transcript"
+  | "close-options"
+  | "exit-fullscreen"
+  | "none";
+
+/**
+ * Tam ekranda `Esc` tuşuna basıldığında katman önceliğini çözer:
+ * önce en üstteki yerel panel (Sözlük Kartı → Tüm Cümleler → ⋯ Seçenekler)
+ * kapanır, hiçbiri açık değilse tam ekrandan çıkılır.
+ */
+export function resolveFullscreenEscapeAction(params: {
+  isFullscreen: boolean;
+  fsWordLookupOpen: boolean;
+  fsTranscriptOpen: boolean;
+  fsOptionsOpen: boolean;
+}): FullscreenEscapeAction {
+  if (!params.isFullscreen) return "none";
+  if (params.fsWordLookupOpen) return "close-word-lookup";
+  if (params.fsTranscriptOpen) return "close-transcript";
+  if (params.fsOptionsOpen) return "close-options";
+  return "exit-fullscreen";
+}
+
+export type FullscreenVideoFitMode = "contain" | "fill";
+
+/**
+ * YouTube tarzı "Sığdır (contain)" / "Doldur (fill)" görüntü oranı ölçeğini hesaplar.
+ * Geniş ekranlı telefonlarda (ör. 19.5:9) "Doldur" seçildiğinde yan siyah şeritleri
+ * kaldırmak için güvenli [1, 1.38] aralığında ölçek döndürür.
+ */
+export function computeFullscreenVideoScale(
+  viewportW: number,
+  viewportH: number,
+  fitMode: FullscreenVideoFitMode
+): number {
+  if (
+    fitMode !== "fill" ||
+    !Number.isFinite(viewportW) ||
+    !Number.isFinite(viewportH) ||
+    viewportW <= 0 ||
+    viewportH <= 0
+  ) {
+    return 1;
+  }
+  const screenRatio = viewportW / viewportH;
+  const videoRatio = 16 / 9;
+  // Yalnızca yatay (veya geniş) tam ekranlarda anlamlı büyütme uygula
+  if (screenRatio <= 1) return 1;
+  const rawScale =
+    screenRatio > videoRatio
+      ? screenRatio / videoRatio
+      : videoRatio / screenRatio;
+  return Number(Math.min(1.38, Math.max(1, rawScale)).toFixed(3));
 }
 
 export type SubtitleWordVisualState = "active" | "passed" | "upcoming";
@@ -1251,4 +1337,5 @@ export function resolveSubtitleWordVisualState(
   if (passedUntilWordIndex >= wordIndex) return "passed";
   return "upcoming";
 }
+
 

@@ -114,5 +114,11 @@
 - **Gerekçe:** Portal ile tam ekrana taşımak YouTube `<iframe>`'ini yeniden yükleyip oynatmayı keserdi; `contain: strict` kaldırılmadan `fixed inset-0` alt gezinme çubuğunu aşamazdı; yalnızca native Fullscreen API'ye güvenmek ise iOS Safari ve iframe ortamlarında tam ekranı bozardı.
 - **Elenen Alternatifler:** `createPortal(..., document.body)` ile iframe'i yeniden bağlamak (ses/video kesintisi ve YouTube soğuk yeniden yükleme yaratır) veya tam ekranda Türkçe çeviri göstermek (kullanıcı tam ekranda yalnızca İngilizce YouTube CC istedi).
 
+## ADR-23: Dikey Video-Üstü Tam Ekran Tetikleyicisi ve Top-Layer Güvenli Tam Ekran Öğrenme Ekosistemi (`T-36`)
+- **Karar:** Dikey ekranlarda (`isPortraitViewport`) videonun sağ alt köşesine yalnızca tam ekranı açan sade dairesel bir `real-media-video-fs-btn` düğmesi yerleştirilir (yatay 2 sütunlu normal ekran 0 ek bindirmeyle korunur). Tam ekran içindeki tüm YouTube tarzı öğrenme panelleri — `FullscreenCinemaOptionsSheet` (`⋯` Seçenekler), `FullscreenCinemaTranscriptSheet` (Tüm Cümleler/İfadeler) ve `FullscreenWordLookupCard` (Çevrimdışı Türkçe Sözlük Kartı, `src/components/ingilizce/real-media-fullscreen-overlays.tsx`) — `createPortal(..., document.body)` yerine doğrudan `cinemaStageRef` içinde render edilir; `Esc` tuşu katman önceliği `resolveFullscreenEscapeAction` ile çözülür; dikey tam ekranda altyazı videonun hemen `14 px` altına oturur ve `Sığdır/Doldur` ölçeklemesi `computeFullscreenVideoScale` ile `[1, 1.38]` aralığında güvenli hesaplanır.
+- **Gerekçe:** W3C Fullscreen API yerel tam ekranda yalnızca `cinemaStageRef` alt ağacını Top-Layer üzerinde boyar (`document.body` portalları görünmez kalır). Panelleri doğrudan `cinemaStageRef` içinde tutmak hem yerel Fullscreen API hem iOS/iframe CSS yedeğinde %100 görünür, klavye öncelikli ve mobilde 0 `backdrop-blur`'lu tek bir tam ekran deneyimi sunar.
+- **Elenen Alternatifler:** Mevcut `document.body` portallı `WordLookupPopover` veya `Settings` modalını tam ekranda açmaya çalışmak (Chrome/Android/Firefox yerel tam ekranında tamamen görünmez kalır) veya yatay normal videonun üzerine ekstra buton bindirmek (onaylanan `resim_f7493283.png` sadeliğini bozar).
+
+
 
 
