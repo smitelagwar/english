@@ -151,7 +151,7 @@ export function findCorpusExamplesForUnit(
   bundle: LexiconBundle | null,
   unitId: string,
   level: GrammarLevelId,
-  limit = 6
+  limit = 8
 ): GrammarCorpusExample[] {
   if (!bundle || bundle.items.length === 0) return [];
 

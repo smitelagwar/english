@@ -1,6 +1,7 @@
 import { LISTENING_PASSAGES_A1_A2 } from "./listening-comprehension-a1-a2";
 import { LISTENING_PASSAGES_B1_B2 } from "./listening-comprehension-b1-b2";
 import { LISTENING_PASSAGES_C1_C2 } from "./listening-comprehension-c1-c2";
+import { LISTENING_PASSAGES_EXTRA } from "./listening-comprehension-extra";
 import type { ListeningPassage } from "./listening-comprehension-types";
 
 export {
@@ -1291,18 +1292,24 @@ const CORE_LISTENING_PASSAGES: readonly ListeningPassage[] = [
 ];
 
 /**
- * A1'den C2'ye her seviyede tam 20 adet olmak üzere toplam 120 adet
- * Amerikan İngilizcesi çok cümleli dinleme kavrama parçası (360 cümle).
+ * A1'den C2'ye her seviyede tam 27 adet olmak üzere toplam 162 adet
+ * Amerikan İngilizcesi çok cümleli dinleme kavrama parçası (486 cümle).
  */
 export const LISTENING_PASSAGES: readonly ListeningPassage[] = [
   ...LISTENING_PASSAGES_A1_A2.filter((p) => p.level === "A1"),
+  ...LISTENING_PASSAGES_EXTRA.filter((p) => p.level === "A1"),
   ...CORE_LISTENING_PASSAGES.filter((p) => p.level === "A2"),
   ...LISTENING_PASSAGES_A1_A2.filter((p) => p.level === "A2"),
+  ...LISTENING_PASSAGES_EXTRA.filter((p) => p.level === "A2"),
   ...CORE_LISTENING_PASSAGES.filter((p) => p.level === "B1"),
   ...LISTENING_PASSAGES_B1_B2.filter((p) => p.level === "B1"),
+  ...LISTENING_PASSAGES_EXTRA.filter((p) => p.level === "B1"),
   ...CORE_LISTENING_PASSAGES.filter((p) => p.level === "B2"),
   ...LISTENING_PASSAGES_B1_B2.filter((p) => p.level === "B2"),
+  ...LISTENING_PASSAGES_EXTRA.filter((p) => p.level === "B2"),
   ...CORE_LISTENING_PASSAGES.filter((p) => p.level === "C1"),
   ...LISTENING_PASSAGES_C1_C2.filter((p) => p.level === "C1"),
+  ...LISTENING_PASSAGES_EXTRA.filter((p) => p.level === "C1"),
   ...LISTENING_PASSAGES_C1_C2.filter((p) => p.level === "C2"),
+  ...LISTENING_PASSAGES_EXTRA.filter((p) => p.level === "C2"),
 ];

@@ -39,15 +39,15 @@ function byId(id: string) {
   return found;
 }
 
-describe("Dinle ve Anla (120 Parça · A1–C2) — İçerik & Pedagojik Bütünlük", () => {
-  it("contains 120 unique, well-structured multi-sentence passages evenly split across A1–C2 (20 per level)", () => {
-    assert.equal(LISTENING_PASSAGES.length, 120);
+describe("Dinle ve Anla (162 Parça · A1–C2) — İçerik & Pedagojik Bütünlük", () => {
+  it("contains 162 unique, well-structured multi-sentence passages evenly split across A1–C2 (27 per level)", () => {
+    assert.equal(LISTENING_PASSAGES.length, 162);
     assert.deepEqual(LISTENING_LEVEL_ORDER, ["A1", "A2", "B1", "B2", "C1", "C2"]);
 
     const counts = countPassagesByLevel();
-    assert.equal(counts.ALL, 120);
+    assert.equal(counts.ALL, 162);
     for (const lvl of LISTENING_LEVEL_ORDER) {
-      assert.equal(counts[lvl], 20, `${lvl} seviyesi tam 20 parça içermeli`);
+      assert.equal(counts[lvl], 27, `${lvl} seviyesi tam 27 parça içermeli`);
       assert.ok(
         LISTENING_LEVEL_META[lvl].titleTr.length >= 4,
         `Eksik seviye başlığı: ${lvl}`
@@ -177,18 +177,17 @@ describe("Dinle ve Anla (120 Parça · A1–C2) — İçerik & Pedagojik Bütün
       levelCorrectDist[p.level][p.correctIndex] += 1;
     }
 
-    // Genel doğru şık dağılımı tam dengeli olmalı (A/B/C her biri 40 kez)
-    assert.deepEqual(correctDistribution, [40, 40, 40]);
+    // Genel doğru şık dağılımı tam dengeli olmalı (A/B/C her biri 54 kez)
+    assert.deepEqual(correctDistribution, [54, 54, 54]);
 
-    // Her CEFR seviyesinin kendi içinde de dengeli dağılım olmalı (6–7 arası)
+    // Her CEFR seviyesinin kendi içinde de tam dengeli dağılım olmalı (tam [9, 9, 9])
     for (const lvl of LISTENING_LEVEL_ORDER) {
       const dist = levelCorrectDist[lvl];
-      for (const count of dist) {
-        assert.ok(
-          count >= 6 && count <= 7,
-          `${lvl} seviyesi doğru şık dağılımı dengesiz: ${JSON.stringify(dist)}`
-        );
-      }
+      assert.deepEqual(
+        dist,
+        [9, 9, 9],
+        `${lvl} seviyesi doğru şık dağılımı tam [9, 9, 9] olmalı: ${JSON.stringify(dist)}`
+      );
     }
   });
 });
@@ -217,14 +216,14 @@ describe("Dinle ve Anla — Değerlendirme, Filtreleme, Kategori Merkezi ve Depo
   });
 
   it("filters by level, parses/sanitizes persisted progress, and computes stats", () => {
-    assert.equal(filterListeningPassages("ALL").length, 120);
+    assert.equal(filterListeningPassages("ALL").length, 162);
     for (const lvl of LISTENING_LEVEL_ORDER) {
-      assert.equal(filterListeningPassages(lvl).length, 20);
+      assert.equal(filterListeningPassages(lvl).length, 27);
     }
 
     const empty = createEmptyListeningProgress();
     const emptyStats = computeListeningStats(empty);
-    assert.equal(emptyStats.totalPassages, 120);
+    assert.equal(emptyStats.totalPassages, 162);
     assert.equal(emptyStats.answeredCount, 0);
     assert.equal(emptyStats.accuracyPct, null);
 
@@ -287,7 +286,7 @@ describe("Dinle ve Anla — Değerlendirme, Filtreleme, Kategori Merkezi ve Depo
     const freshSummaries = computeLevelMasterySummaries(progress);
     assert.equal(freshSummaries.length, 6);
     assert.equal(freshSummaries[0].level, "A1");
-    assert.equal(freshSummaries[0].total, 20);
+    assert.equal(freshSummaries[0].total, 27);
     assert.equal(freshSummaries[0].mastered, 0);
     assert.equal(freshSummaries[0].firstUnmasteredIndex, 0);
 
@@ -544,7 +543,7 @@ describe("Dinle ve Anla — 3. Okuma Modu (Tane tane / Thought Groups)", () => {
     }
   });
 
-  it("enforces hand-crafted native English Thought Groups (breathGroups) across all 360 sentences", () => {
+  it("enforces hand-crafted native English Thought Groups (breathGroups) across all 486 sentences", () => {
     const stripPunct = (s: string) =>
       s
         .replace(/[,.;:!?—–]/g, " ")
@@ -599,7 +598,7 @@ describe("Dinle ve Anla — 3. Okuma Modu (Tane tane / Thought Groups)", () => {
       }
     }
 
-    assert.equal(totalSentences, 360);
+    assert.equal(totalSentences, 486);
 
     // Mevcut noktalama ("However," / "Good news:" / em-dash) çiftlenmemeli
     const lc01Sent2 = byId("lc-01").sentences[1];

@@ -636,7 +636,7 @@ test("lexicon-loader & speech: Türkçe arama, 9.528 kayıt performansı ve ses 
   const fullBundle = JSON.parse(
     fs.readFileSync(lexiconPath, "utf8")
   ) as LexiconBundle;
-  assert.equal(fullBundle.total, 9528);
+  assert.equal(fullBundle.total, 9700);
 
   // Arama dizinini ısıt ve hızı ölç
   const firstHit = filterLexicon(fullBundle, {}, {
@@ -1050,9 +1050,9 @@ test("A1 multi-examples: 1.162 A1 kaydının tamamı kaliteli cümleler, sorular
     fs.readFileSync(lexiconPath, "utf8")
   ) as LexiconBundle;
 
-  assert.equal(fullBundle.total, 9528);
+  assert.equal(fullBundle.total, 9700);
   const a1Items = fullBundle.items.filter((it) => it.t === "A1");
-  assert.equal(a1Items.length, 1177);
+  assert.equal(a1Items.length, 1195);
 
   let totalSentences = 0;
   let highlighted = 0;
@@ -1128,9 +1128,9 @@ test("A2 multi-examples: 1.229 A2 kaydının tamamı kaliteli cümleler, sorular
     fs.readFileSync(lexiconPath, "utf8")
   ) as LexiconBundle;
 
-  assert.equal(fullBundle.total, 9528);
+  assert.equal(fullBundle.total, 9700);
   const a2Items = fullBundle.items.filter((it) => it.t === "A2");
-  assert.equal(a2Items.length, 1352);
+  assert.equal(a2Items.length, 1374);
 
   let totalSentences = 0;
   let highlighted = 0;
@@ -1228,9 +1228,9 @@ test("B1 multi-examples: 2.158 B1 kaydının tamamı kaliteli cümleler, sorular
     fs.readFileSync(lexiconPath, "utf8")
   ) as LexiconBundle;
 
-  assert.equal(fullBundle.total, 9528);
+  assert.equal(fullBundle.total, 9700);
   const b1Items = fullBundle.items.filter((it) => it.t === "B1");
-  assert.equal(b1Items.length, 2158);
+  assert.equal(b1Items.length, 2186);
 
   // B1 ile eklenen highlight yetenekleri (düzensizler, Latince/Yunanca çoğullar, tireli çoğullar, slash kısaltmaları, used to)
   assert.equal(splitHighlightedExample("A golden opportunity arose yesterday.", "arise")?.match, "arose");
@@ -1349,9 +1349,9 @@ test("B2 multi-examples: 2.362 B2 kaydının tamamı kaliteli cümleler, sorular
     fs.readFileSync(lexiconPath, "utf8")
   ) as LexiconBundle;
 
-  assert.equal(fullBundle.total, 9528);
+  assert.equal(fullBundle.total, 9700);
   const b2Items = fullBundle.items.filter((it) => it.t === "B2");
-  assert.equal(b2Items.length, 2362);
+  assert.equal(b2Items.length, 2394);
 
   // B2 ile eklenen highlight yetenekleri (düzensiz çekimler, -in-law çoğulları, aksanlı isimler, -eing koruyan fiiller)
   assert.equal(splitHighlightedExample("Members are tiptoeing around the shortage.", "tiptoe")?.match, "tiptoeing");
@@ -1405,7 +1405,7 @@ test("B2 multi-examples: 2.362 B2 kaydının tamamı kaliteli cümleler, sorular
       assert.ok(!/[()]/.test(extra.en), `${item.id} ek cümle parantez meta-metni içermemeli: ${extra.en}`);
       assert.ok(!/\?\s*—/.test(extra.en), `${item.id} iki konuşmacılı Q&A diyaloğu içermemeli: ${extra.en}`);
       assert.ok(!/\?.*\?/.test(extra.en), `${item.id} çift soru içermemeli: ${extra.en}`);
-      if (extra.k !== "q") {
+      if (extra.k !== "q" && extra.k !== "dial") {
         assert.ok(!/\?/.test(extra.en), `${item.id} (${extra.k}) soru işareti içermemeli: ${extra.en}`);
       }
       assert.equal(
@@ -1482,9 +1482,9 @@ test("C1 multi-examples: 903 C1 kaydının tamamı kaliteli cümleler, sorular, 
     fs.readFileSync(lexiconPath, "utf8")
   ) as LexiconBundle;
 
-  assert.equal(fullBundle.total, 9528);
+  assert.equal(fullBundle.total, 9700);
   const c1Items = fullBundle.items.filter((it) => it.t === "C1");
-  assert.equal(c1Items.length, 903);
+  assert.equal(c1Items.length, 927);
 
   // C1 ile eklenen highlight yetenekleri (oversee düzensiz çekimleri, -eeing koruma, qu- CVC çiftleme)
   assert.equal(
@@ -1568,7 +1568,7 @@ test("C1 multi-examples: 903 C1 kaydının tamamı kaliteli cümleler, sorular, 
       assert.ok(!/\?.*\?/.test(extra.en), `${item.id} çift soru içermemeli: ${extra.en}`);
       assert.ok(terminalPunct.test(extra.en.trim()), `${item.id} ek en bitiş noktalaması eksik: ${extra.en}`);
       assert.ok(terminalPunct.test(extra.tr.trim()), `${item.id} ek tr bitiş noktalaması eksik: ${extra.tr}`);
-      if (extra.k !== "q") {
+      if (extra.k !== "q" && extra.k !== "dial") {
         assert.ok(!/\?/.test(extra.en), `${item.id} (${extra.k}) soru işareti içermemeli: ${extra.en}`);
       }
       assert.equal(
@@ -1678,9 +1678,9 @@ test("C2 multi-examples: 871 C2 kaydının tamamı kaliteli cümleler, sorular, 
     fs.readFileSync(lexiconPath, "utf8")
   ) as LexiconBundle;
 
-  assert.equal(fullBundle.total, 9528);
+  assert.equal(fullBundle.total, 9700);
   const c2Items = fullBundle.items.filter((it) => it.t === "C2");
-  assert.equal(c2Items.length, 871);
+  assert.equal(c2Items.length, 889);
 
   // C2 ile eklenen highlight yetenekleri (frolicked, interwoven, overlaid, portent, sheaves, singeing, syntheses, vortices)
   assert.equal(
@@ -1788,7 +1788,7 @@ test("C2 multi-examples: 871 C2 kaydının tamamı kaliteli cümleler, sorular, 
       assert.ok(!/\?.*\?/.test(extra.en), `${item.id} çift soru içermemeli: ${extra.en}`);
       assert.ok(terminalPunct.test(extra.en.trim()), `${item.id} ek en bitiş noktalaması eksik: ${extra.en}`);
       assert.ok(terminalPunct.test(extra.tr.trim()), `${item.id} ek tr bitiş noktalaması eksik: ${extra.tr}`);
-      if (extra.k !== "q") {
+      if (extra.k !== "q" && extra.k !== "dial") {
         assert.ok(!/\?/.test(extra.en), `${item.id} (${extra.k}) soru işareti içermemeli: ${extra.en}`);
       }
       assert.equal(
@@ -2032,13 +2032,13 @@ test("PV, GK ve ED multi-examples: 705 deyim/kalıp/eşdizim kaydının tamamı 
     fs.readFileSync(lexiconPath, "utf8")
   ) as LexiconBundle;
 
-  assert.equal(fullBundle.total, 9528);
+  assert.equal(fullBundle.total, 9700);
   const pvItems = fullBundle.items.filter((i) => i.t === "PV");
   const gkItems = fullBundle.items.filter((i) => i.t === "GK");
   const edItems = fullBundle.items.filter((i) => i.t === "ED");
-  assert.equal(pvItems.length, 240);
-  assert.equal(gkItems.length, 115);
-  assert.equal(edItems.length, 350);
+  assert.equal(pvItems.length, 250);
+  assert.equal(gkItems.length, 125);
+  assert.equal(edItems.length, 360);
 
   const otherSentences = new Set<string>();
   for (const it of fullBundle.items) {
@@ -2113,8 +2113,8 @@ test("PV, GK ve ED multi-examples: 705 deyim/kalıp/eşdizim kaydının tamamı 
     `Tüm PV/GK/ED cümlelerinde hedef ifade vurgulanmalı (${highlighted}/${totalSentences})`
   );
   assert.ok(totalSentences >= 4300, `Toplam PV/GK/ED cümle >= 4300 bekleniyordu, gelen: ${totalSentences}`);
-  assert.ok(dialCount >= 705, `Her kayıtta en az 1 diyalog bekleniyordu, gelen: ${dialCount}`);
-  assert.ok(warnBadGoodCount >= 705, `Her kayıtta Yanlış/Doğru kıyaslı uyarı bekleniyordu, gelen: ${warnBadGoodCount}`);
+  assert.ok(dialCount >= 735, `Her kayıtta en az 1 diyalog bekleniyordu, gelen: ${dialCount}`);
+  assert.ok(warnBadGoodCount >= 735, `Her kayıtta Yanlış/Doğru kıyaslı uyarı bekleniyordu, gelen: ${warnBadGoodCount}`);
 
   // Diyalog, uyarı ve bad/good alanları aramada bulunabilmeli
   const trapSearch = filterLexicon(fullBundle, {}, {
@@ -3501,7 +3501,7 @@ test("speech-pronunciation (9.528 tam sözlük denetimi): apt/kısaltma tuzağı
   const fullBundle = JSON.parse(
     fs.readFileSync(lexiconPath, "utf8")
   ) as LexiconBundle;
-  assert.equal(fullBundle.items.length, 9528);
+  assert.equal(fullBundle.items.length, 9700);
 
   // 1) "apt" ve tüm kısaltma riskli kısa kelimelerde sonuna ASLA yapay nokta eklenmemeli
   for (const risky of [

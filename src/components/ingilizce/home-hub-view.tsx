@@ -5,18 +5,36 @@ import {
   ArrowRight,
   AudioLines,
   BookOpen,
+  BookOpenText,
   ChevronRight,
+  Clapperboard,
+  Ear,
   FlaskConical,
   GraduationCap,
   Headphones,
+  MessageSquareQuote,
+  MessagesSquare,
   Play,
   Target,
+  Zap,
 } from "lucide-react";
+import {
+  loadConnectedSpeechProgress,
+  subscribeConnectedSpeechProgress,
+} from "@/lib/ingilizce/connected-speech";
+import {
+  loadDialogueProgress,
+  subscribeDialogueProgress,
+} from "@/lib/ingilizce/dialogue-voices";
 import {
   loadAudioQuizStats,
   subscribeAudioQuizStats,
 } from "@/lib/ingilizce/audio-quiz";
 import type { DeckSummary } from "@/lib/ingilizce/deck";
+import {
+  loadGradedReadingsProgress,
+  subscribeGradedReadingsProgress,
+} from "@/lib/ingilizce/graded-readings";
 import {
   loadInteractiveLabsProgress,
   subscribeInteractiveLabsProgress,
@@ -32,6 +50,18 @@ import {
   loadListeningProgress,
   subscribeListeningComprehensionProgress,
 } from "@/lib/ingilizce/listening-comprehension";
+import {
+  loadMinimalPairsProgress,
+  subscribeMinimalPairsProgress,
+} from "@/lib/ingilizce/minimal-pairs";
+import {
+  loadQuickResponseProgress,
+  subscribeQuickResponseProgress,
+} from "@/lib/ingilizce/quick-response";
+import {
+  loadRealMediaProgress,
+  subscribeRealMediaProgress,
+} from "@/lib/ingilizce/real-media-engine";
 import type { ResumeDeckSuggestion } from "@/lib/ingilizce/resume-deck";
 import type {
   CardDirection,
@@ -49,6 +79,18 @@ function getDeckShortCode(id: DeckId): string {
 
 function getFeatureIcon(id: HomeFeatureId) {
   switch (id) {
+    case "real-media":
+      return Clapperboard;
+    case "dialogue-studio":
+      return MessagesSquare;
+    case "connected-speech":
+      return Zap;
+    case "minimal-pairs":
+      return Ear;
+    case "quick-response":
+      return MessageSquareQuote;
+    case "graded-readings":
+      return BookOpenText;
     case "grammar-roadmap":
       return GraduationCap;
     case "grammar-studio":
@@ -107,10 +149,22 @@ export const HomeHubView = memo(function HomeHubView({
     const bump = () => setLiveTick((t) => t + 1);
     const unsubAudio = subscribeAudioQuizStats(bump);
     const unsubListening = subscribeListeningComprehensionProgress(bump);
+    const unsubDialogues = subscribeDialogueProgress(bump);
+    const unsubConnected = subscribeConnectedSpeechProgress(bump);
+    const unsubMinimalPairs = subscribeMinimalPairsProgress(bump);
+    const unsubQuickResponse = subscribeQuickResponseProgress(bump);
+    const unsubReadings = subscribeGradedReadingsProgress(bump);
+    const unsubRealMedia = subscribeRealMediaProgress(bump);
     const unsubLabs = subscribeInteractiveLabsProgress(bump);
     return () => {
       unsubAudio();
       unsubListening();
+      unsubDialogues();
+      unsubConnected();
+      unsubMinimalPairs();
+      unsubQuickResponse();
+      unsubReadings();
+      unsubRealMedia();
       unsubLabs();
     };
   }, []);
@@ -122,6 +176,12 @@ export const HomeHubView = memo(function HomeHubView({
       grammarLabSnapshot,
       interactiveLabsSnapshot: loadInteractiveLabsProgress(),
       listeningProgress: loadListeningProgress(),
+      dialogueProgress: loadDialogueProgress(),
+      connectedSpeechProgress: loadConnectedSpeechProgress(),
+      minimalPairsProgress: loadMinimalPairsProgress(),
+      quickResponseProgress: loadQuickResponseProgress(),
+      gradedReadingsProgress: loadGradedReadingsProgress(),
+      realMediaProgress: loadRealMediaProgress(),
       audioQuizStats: loadAudioQuizStats(),
       totalLexiconCount,
     });
@@ -321,18 +381,18 @@ export const HomeHubView = memo(function HomeHubView({
         />
       </section>
 
-      {/* ZONE 2: All 6 Learning Modules — 1-Tap Direct Access */}
+      {/* ZONE 2: All 12 Learning Modules — Balanced Grid (3×4 desktop, 6×2 mobile), Zero Orphans */}
       <section aria-label="Çalışma alanları" className="space-y-2">
         <div className="flex items-baseline justify-between px-1">
           <h2 className="text-[13px] font-medium text-muted-foreground">
             Çalışma alanları
           </h2>
           <span className="font-mono text-[11.5px] text-muted-foreground/75 tabular-nums">
-            6 modül
+            {features.length} modül
           </span>
         </div>
 
-        <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:gap-3">
+        <div className="grid grid-cols-2 gap-2.5 lg:grid-cols-4 lg:gap-3">
           {features.map((item) => {
             const Icon = getFeatureIcon(item.id);
             return (

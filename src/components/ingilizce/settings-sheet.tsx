@@ -678,7 +678,7 @@ const SettingsSheetContent = memo(function SettingsSheetContent({
     audioQuizStats.bestStreak > 0 ||
     listeningStats.answeredCount > 0;
 
-  const totalLexiconCount = bundle?.items.length ?? 9528;
+  const totalLexiconCount = bundle?.items.length ?? 9700;
 
   const summaries = useMemo(
     () =>

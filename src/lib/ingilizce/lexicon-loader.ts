@@ -126,7 +126,7 @@ export function buildSearchIndex(bundle: LexiconBundle): string[] {
   return state.entries;
 }
 
-export const LEXICON_DATA_REV = "2026-12-16-us-english-v2";
+export const LEXICON_DATA_REV = "2026-12-20-us-english-v6";
 const LEXICON_BUNDLE_PATH = "/data/ingilizce-lexicon.v1.json";
 const LEXICON_BUNDLE_URL = `${LEXICON_BUNDLE_PATH}?rev=${LEXICON_DATA_REV}`;
 const LEXICON_CACHE_NAME = "ingilizce-lexicon-v1";

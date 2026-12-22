@@ -75,6 +75,11 @@ export interface SpeakOptions {
   breathGroups?: readonly string[];
   engine?: TtsEngineId;
   voice?: string;
+  /**
+   * Tarayıcı ses sentezinde isteğe bağlı perde (pitch) ayarı (0.75–1.25).
+   * Tek cihaz sesi olan ortamlarda çift konuşmacılı diyalog ayrımı için kullanılır.
+   */
+  pitch?: number;
   partOfSpeech?: string;
   dialogue?: readonly TtsDialogueTurn[];
   /**
@@ -1410,8 +1415,12 @@ function speakWithBrowser(
       utterance.voice = bestVoice;
     }
     const effectiveRate = Math.max(0.5, Math.min(1.5, plan.rate));
+    const effectivePitch =
+      typeof opts.pitch === "number" && Number.isFinite(opts.pitch)
+        ? Math.max(0.75, Math.min(1.25, opts.pitch))
+        : 1;
     utterance.rate = effectiveRate;
-    utterance.pitch = 1;
+    utterance.pitch = effectivePitch;
     utterance.volume = 1;
 
     const trackContext = createTrackContext(cleanText, opts, sessionId, false);
@@ -1596,13 +1605,14 @@ export function prefetchSpeech(
   partOfSpeech?: string,
   rate = 1,
   delivery: SpeechDeliveryStyle = "natural",
-  breathGroups?: readonly string[]
+  breathGroups?: readonly string[],
+  voiceOverride?: string
 ): void {
   const cleanText = text.replace(/\s+/g, " ").trim();
   if (!cleanText || typeof window === "undefined") return;
 
   const { engine, voice, turkishVoice } = activePrefs;
-  if (engine !== "local-neural" || !isLocalNeuralSupported()) return;
+  if ((!voiceOverride && engine !== "local-neural") || !isLocalNeuralSupported()) return;
 
   const safeRate = Math.max(0.5, Math.min(1.5, rate || 1));
 
@@ -1613,10 +1623,11 @@ export function prefetchSpeech(
         : await listStoredLocalNeuralEnglishVoices();
     if (stored.length === 0) return;
 
+    const requestedVoice = voiceOverride ?? (accent === "tr-TR" ? turkishVoice : voice);
     const effectiveVoice =
       accent === "tr-TR"
-        ? resolveLocalNeuralTurkishVoiceId(turkishVoice, stored)
-        : resolveLocalNeuralVoiceId(voice, accent, stored);
+        ? resolveLocalNeuralTurkishVoiceId(requestedVoice, stored)
+        : resolveLocalNeuralVoiceId(requestedVoice, accent, stored);
     if (!stored.includes(effectiveVoice)) return;
 
     const key = buildClientCacheKey(

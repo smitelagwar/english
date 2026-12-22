@@ -28,6 +28,12 @@ import {
   resolveResumeDeckSuggestion,
   type ResumeDeckSuggestion,
 } from "@/lib/ingilizce/resume-deck";
+import { DIALOGUE_SCENARIOS } from "@/lib/ingilizce/dialogue-data";
+import {
+  computeDialogueStats,
+  loadDialogueProgress,
+  subscribeDialogueProgress,
+} from "@/lib/ingilizce/dialogue-voices";
 import {
   computeListeningStats,
   LISTENING_PASSAGES,
@@ -56,8 +62,52 @@ const ListeningComprehensionView = lazy(() =>
   }))
 );
 
+const DialogueStudioView = lazy(() =>
+  import("./dialogue-studio-view").then((mod) => ({
+    default: mod.DialogueStudioView,
+  }))
+);
+
+const ConnectedSpeechView = lazy(() =>
+  import("./connected-speech-view").then((mod) => ({
+    default: mod.ConnectedSpeechView,
+  }))
+);
+
+const MinimalPairsView = lazy(() =>
+  import("./minimal-pairs-view").then((mod) => ({
+    default: mod.MinimalPairsView,
+  }))
+);
+
+const QuickResponseView = lazy(() =>
+  import("./quick-response-view").then((mod) => ({
+    default: mod.QuickResponseView,
+  }))
+);
+
+const GradedReadingsView = lazy(() =>
+  import("./graded-readings-view").then((mod) => ({
+    default: mod.GradedReadingsView,
+  }))
+);
+
+const RealMediaStudioView = lazy(() =>
+  import("./real-media-studio-view").then((mod) => ({
+    default: mod.RealMediaStudioView,
+  }))
+);
+
 export type HomeStudyMode = "cards" | "audio-quiz";
-export type AudioQuizWorkspaceTab = "words" | "comprehension";
+export type AudioQuizWorkspaceTab =
+  | "words"
+  | "comprehension"
+  | "dialogues"
+  | "connected-speech"
+  | "minimal-pairs"
+  | "quick-response"
+  | "readings"
+  | "real-media";
 
 const numberFmt = new Intl.NumberFormat("tr-TR");
 
@@ -131,6 +181,7 @@ export interface DeckListProps {
   resolvedTheme: ResolvedTheme;
   settings: EnglishSettings;
   settingsOpen: boolean;
+  isTabActive?: boolean;
   /** Optional precomputed summaries shared across Home and Audio tabs */
   sharedDeckData?: SharedDeckSummaryData;
   /** Optional precomputed resume suggestion shared from parent */
@@ -150,6 +201,7 @@ export interface DeckListProps {
   onOpenList: () => void;
   onOpenGrammar: () => void;
   onOpenSettings: () => void;
+  onRealMediaFullscreenChange?: (fullscreen: boolean) => void;
 }
 
 export const DeckList = memo(function DeckList({
@@ -169,6 +221,7 @@ export const DeckList = memo(function DeckList({
   resolvedTheme,
   settings,
   settingsOpen,
+  isTabActive = true,
   sharedDeckData,
   sharedResumeSuggestion,
   onUpdateSettings,
@@ -186,6 +239,7 @@ export const DeckList = memo(function DeckList({
   onOpenList,
   onOpenGrammar,
   onOpenSettings,
+  onRealMediaFullscreenChange,
 }: DeckListProps) {
   const localComputed = useMemo(() => {
     if (sharedDeckData) return null;
@@ -233,6 +287,25 @@ export const DeckList = memo(function DeckList({
 
   const [audioStatsTick, setAudioStatsTick] = useState(0);
   const [listeningTick, setListeningTick] = useState(0);
+  const [dialogueTick, setDialogueTick] = useState(0);
+  const [realMediaPlayerOpen, setRealMediaPlayerOpen] = useState(false);
+  const [realMediaFullscreen, setRealMediaFullscreen] = useState(false);
+
+  const handleRealMediaFullscreenChange = useCallback(
+    (fullscreen: boolean) => {
+      setRealMediaFullscreen(fullscreen);
+      onRealMediaFullscreenChange?.(fullscreen);
+    },
+    [onRealMediaFullscreenChange]
+  );
+
+  useEffect(() => {
+    if (homeMode !== "audio-quiz" || audioSubTab !== "real-media") {
+      setRealMediaPlayerOpen(false);
+      setRealMediaFullscreen(false);
+      onRealMediaFullscreenChange?.(false);
+    }
+  }, [audioSubTab, homeMode, onRealMediaFullscreenChange]);
 
   useEffect(() => {
     if (homeMode !== "audio-quiz") return;
@@ -242,9 +315,13 @@ export const DeckList = memo(function DeckList({
     const unsubComp = subscribeListeningComprehensionProgress(() => {
       setListeningTick((t) => t + 1);
     });
+    const unsubDlg = subscribeDialogueProgress(() => {
+      setDialogueTick((t) => t + 1);
+    });
     return () => {
       unsubQuiz();
       unsubComp();
+      unsubDlg();
     };
   }, [homeMode]);
 
@@ -263,6 +340,15 @@ export const DeckList = memo(function DeckList({
     [homeMode, listeningTick]
   );
 
+  const dialogueStats = useMemo(
+    () =>
+      homeMode === "audio-quiz"
+        ? computeDialogueStats(loadDialogueProgress(), DIALOGUE_SCENARIOS)
+        : null,
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [homeMode, dialogueTick]
+  );
+
   const handleChangeAudioSubTab = useCallback(
     (next: AudioQuizWorkspaceTab) => {
       if (next === audioSubTab) return;
@@ -273,8 +359,13 @@ export const DeckList = memo(function DeckList({
   );
 
   const isAudioQuizMode = homeMode === "audio-quiz";
-  const isFocusedListening =
-    isAudioQuizMode && audioSubTab === "comprehension";
+  const isFocusedListening = isAudioQuizMode && audioSubTab !== "words";
+  const isRealMediaPlayerLocked =
+    isAudioQuizMode && audioSubTab === "real-media" && realMediaPlayerOpen;
+  const isRealMediaFullscreenActive =
+    isRealMediaPlayerLocked && realMediaFullscreen;
+  const audioSubTabIdx =
+    audioSubTab === "words" ? 0 : audioSubTab === "comprehension" ? 1 : 2;
   const handleOpenWeak = useCallback(
     () => onSelectDeck("WEAK"),
     [onSelectDeck]
@@ -343,7 +434,8 @@ export const DeckList = memo(function DeckList({
       <header
         className={cn(
           "pt-safe mx-auto flex min-h-14 w-full max-w-[560px] shrink-0 items-center justify-between gap-6 px-4 lg:min-h-16 lg:max-w-[1040px] lg:px-8",
-          isFocusedListening && "hidden lg:flex"
+          isFocusedListening && "hidden lg:flex",
+          isRealMediaFullscreenActive && "hidden lg:hidden"
         )}
       >
         {/* Zone 1: Brand wordmark */}
@@ -458,14 +550,27 @@ export const DeckList = memo(function DeckList({
         </div>
       </header>
 
-      {/* Main Scrollable Content */}
+      {/* Main Content — Viewport-locked with zero page scroll inside Real Media player */}
       <div
         className={cn(
-          "app-scroll min-h-0 flex-1 overflow-y-auto overscroll-y-contain px-4 pb-[calc(5.25rem+env(safe-area-inset-bottom))] lg:px-8 lg:pb-10",
-          isFocusedListening ? "pt-safe pt-1 lg:pt-2" : "pt-1 lg:pt-3"
+          isRealMediaFullscreenActive
+            ? "flex min-h-0 flex-1 flex-col overflow-hidden p-0"
+            : isRealMediaPlayerLocked
+              ? "flex min-h-0 flex-1 flex-col overflow-hidden px-3 pt-safe pt-1.5 pb-[calc(4.15rem+env(safe-area-inset-bottom))] sm:px-6 lg:px-8 lg:pt-2.5 lg:pb-4"
+              : "app-scroll min-h-0 flex-1 overflow-y-auto overscroll-y-contain px-4 pb-[calc(5.25rem+env(safe-area-inset-bottom))] lg:px-8 lg:pb-10",
+          !isRealMediaPlayerLocked &&
+            (isFocusedListening ? "pt-safe pt-1 lg:pt-2" : "pt-1 lg:pt-3")
         )}
       >
-        <div className="mx-auto w-full max-w-[560px] space-y-5 lg:max-w-[1040px]">
+        <div
+          className={cn(
+            isRealMediaFullscreenActive
+              ? "flex h-full min-h-0 w-full flex-1 flex-col overflow-hidden"
+              : isRealMediaPlayerLocked
+                ? "mx-auto flex h-full min-h-0 w-full max-w-[1180px] flex-1 flex-col overflow-hidden"
+                : "mx-auto w-full max-w-[560px] space-y-5 lg:max-w-[1040px]"
+          )}
+        >
           {!isAudioQuizMode && resumeSuggestion ? (
             <HomeHubView
               resumeSuggestion={resumeSuggestion}
@@ -492,7 +597,7 @@ export const DeckList = memo(function DeckList({
                   <div
                     role="tablist"
                     aria-label="Duy ve Seç çalışma modu"
-                    className="relative isolate inline-grid w-full grid-cols-2 rounded-2xl border border-border/80 bg-background/60 p-1 sm:w-auto sm:min-w-[340px]"
+                    className="relative isolate inline-grid w-full grid-cols-3 rounded-2xl border border-border/80 bg-background/60 p-1 sm:w-auto sm:min-w-[440px]"
                   >
                     <span
                       aria-hidden="true"
@@ -500,9 +605,9 @@ export const DeckList = memo(function DeckList({
                     >
                       <span
                         style={{
-                          transform: `translate3d(${audioSubTab === "comprehension" ? 100 : 0}%, 0, 0)`,
+                          transform: `translate3d(${audioSubTabIdx * 100}%, 0, 0)`,
                         }}
-                        className="block h-full w-1/2 rounded-xl bg-card shadow-xs ring-1 ring-border/70 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)]"
+                        className="block h-full w-1/3 rounded-xl bg-card shadow-xs ring-1 ring-border/70 transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)]"
                       />
                     </span>
                     <button
@@ -512,7 +617,7 @@ export const DeckList = memo(function DeckList({
                       data-testid="audio-tab-words"
                       onClick={() => handleChangeAudioSubTab("words")}
                       className={cn(
-                        "relative z-10 min-h-[40px] rounded-xl px-3.5 text-[13px] font-medium whitespace-nowrap transition-colors sm:text-[13.5px] focus-visible:outline-2 focus-visible:outline-ring",
+                        "relative z-10 min-h-[40px] rounded-xl px-2.5 text-[12.5px] font-medium whitespace-nowrap transition-colors sm:px-3.5 sm:text-[13.5px] focus-visible:outline-2 focus-visible:outline-ring",
                         audioSubTab === "words"
                           ? "font-semibold text-foreground"
                           : "text-muted-foreground hover:text-foreground"
@@ -527,17 +632,37 @@ export const DeckList = memo(function DeckList({
                       data-testid="audio-tab-comprehension"
                       onClick={() => handleChangeAudioSubTab("comprehension")}
                       className={cn(
-                        "relative z-10 inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-xl px-3.5 text-[13px] font-medium whitespace-nowrap transition-colors sm:text-[13.5px] focus-visible:outline-2 focus-visible:outline-ring",
+                        "relative z-10 inline-flex min-h-[40px] items-center justify-center gap-1 rounded-xl px-2.5 text-[12.5px] font-medium whitespace-nowrap transition-colors sm:px-3.5 sm:text-[13.5px] focus-visible:outline-2 focus-visible:outline-ring",
                         audioSubTab === "comprehension"
                           ? "font-semibold text-foreground"
                           : "text-muted-foreground hover:text-foreground"
                       )}
                     >
                       <span>Dinle ve Anla</span>
-                      <span className="font-mono text-[11px] font-semibold text-teal-700 tabular-nums dark:text-teal-300">
+                      <span className="hidden font-mono text-[11px] font-semibold text-teal-700 tabular-nums sm:inline dark:text-teal-300">
                         {listeningStats && listeningStats.masteredCount > 0
                           ? `${listeningStats.masteredCount}/${LISTENING_PASSAGES.length}`
                           : LISTENING_PASSAGES.length}
+                      </span>
+                    </button>
+                    <button
+                      type="button"
+                      role="tab"
+                      aria-selected={audioSubTab === "dialogues"}
+                      data-testid="audio-tab-dialogues"
+                      onClick={() => handleChangeAudioSubTab("dialogues")}
+                      className={cn(
+                        "relative z-10 inline-flex min-h-[40px] items-center justify-center gap-1 rounded-xl px-2.5 text-[12.5px] font-medium whitespace-nowrap transition-colors sm:px-3.5 sm:text-[13.5px] focus-visible:outline-2 focus-visible:outline-ring",
+                        audioSubTab === "dialogues"
+                          ? "font-semibold text-foreground"
+                          : "text-muted-foreground hover:text-foreground"
+                      )}
+                    >
+                      <span>Diyaloglar</span>
+                      <span className="hidden font-mono text-[11px] font-semibold text-teal-700 tabular-nums sm:inline dark:text-teal-300">
+                        {dialogueStats && dialogueStats.completedCount > 0
+                          ? `${dialogueStats.completedCount}/${DIALOGUE_SCENARIOS.length}`
+                          : DIALOGUE_SCENARIOS.length}
                       </span>
                     </button>
                   </div>
@@ -548,7 +673,7 @@ export const DeckList = memo(function DeckList({
                 </div>
               ) : null}
 
-              {isFocusedListening ? (
+              {audioSubTab === "comprehension" ? (
                 <Suspense
                   fallback={
                     <div
@@ -562,6 +687,7 @@ export const DeckList = memo(function DeckList({
                   <ListeningComprehensionView
                     settings={settings}
                     settingsOpen={settingsOpen}
+                    isTabActive={isTabActive}
                     resolvedTheme={resolvedTheme}
                     onToggleTheme={onToggleTheme}
                     onBackToHome={() => {
@@ -571,6 +697,146 @@ export const DeckList = memo(function DeckList({
                     onSwitchToWordQuiz={() => handleChangeAudioSubTab("words")}
                     onUpdateSettings={onUpdateSettings}
                     onOpenSettings={onOpenSettings}
+                  />
+                </Suspense>
+              ) : audioSubTab === "dialogues" ? (
+                <Suspense
+                  fallback={
+                    <div
+                      aria-busy="true"
+                      className="flex min-h-[260px] w-full items-center justify-center"
+                    >
+                      <div className="h-6 w-6 animate-spin rounded-full border-2 border-foreground/15 border-t-foreground/65" />
+                    </div>
+                  }
+                >
+                  <DialogueStudioView
+                    settings={settings}
+                    resolvedTheme={resolvedTheme}
+                    onToggleTheme={onToggleTheme}
+                    onBackToHome={() => {
+                      stopSpeech();
+                      onChangeHomeMode("cards");
+                    }}
+                    onSwitchToWordQuiz={() => handleChangeAudioSubTab("words")}
+                    onSwitchToComprehension={() =>
+                      handleChangeAudioSubTab("comprehension")
+                    }
+                    onOpenSettings={onOpenSettings}
+                  />
+                </Suspense>
+              ) : audioSubTab === "connected-speech" ? (
+                <Suspense
+                  fallback={
+                    <div
+                      aria-busy="true"
+                      className="flex min-h-[260px] w-full items-center justify-center"
+                    >
+                      <div className="h-6 w-6 animate-spin rounded-full border-2 border-foreground/15 border-t-foreground/65" />
+                    </div>
+                  }
+                >
+                  <ConnectedSpeechView
+                    settings={settings}
+                    resolvedTheme={resolvedTheme}
+                    onToggleTheme={onToggleTheme}
+                    onBackToHome={() => {
+                      stopSpeech();
+                      onChangeHomeMode("cards");
+                    }}
+                    onOpenSettings={onOpenSettings}
+                  />
+                </Suspense>
+              ) : audioSubTab === "minimal-pairs" ? (
+                <Suspense
+                  fallback={
+                    <div
+                      aria-busy="true"
+                      className="flex min-h-[260px] w-full items-center justify-center"
+                    >
+                      <div className="h-6 w-6 animate-spin rounded-full border-2 border-foreground/15 border-t-foreground/65" />
+                    </div>
+                  }
+                >
+                  <MinimalPairsView
+                    settings={settings}
+                    resolvedTheme={resolvedTheme}
+                    onToggleTheme={onToggleTheme}
+                    onBackToHome={() => {
+                      stopSpeech();
+                      onChangeHomeMode("cards");
+                    }}
+                    onOpenSettings={onOpenSettings}
+                  />
+                </Suspense>
+              ) : audioSubTab === "quick-response" ? (
+                <Suspense
+                  fallback={
+                    <div
+                      aria-busy="true"
+                      className="flex min-h-[260px] w-full items-center justify-center"
+                    >
+                      <div className="h-6 w-6 animate-spin rounded-full border-2 border-foreground/15 border-t-foreground/65" />
+                    </div>
+                  }
+                >
+                  <QuickResponseView
+                    settings={settings}
+                    resolvedTheme={resolvedTheme}
+                    onToggleTheme={onToggleTheme}
+                    onBackToHome={() => {
+                      stopSpeech();
+                      onChangeHomeMode("cards");
+                    }}
+                    onOpenSettings={onOpenSettings}
+                  />
+                </Suspense>
+              ) : audioSubTab === "readings" ? (
+                <Suspense
+                  fallback={
+                    <div
+                      aria-busy="true"
+                      className="flex min-h-[260px] w-full items-center justify-center"
+                    >
+                      <div className="h-6 w-6 animate-spin rounded-full border-2 border-foreground/15 border-t-foreground/65" />
+                    </div>
+                  }
+                >
+                  <GradedReadingsView
+                    settings={settings}
+                    resolvedTheme={resolvedTheme}
+                    onToggleTheme={onToggleTheme}
+                    onBackToHome={() => {
+                      stopSpeech();
+                      onChangeHomeMode("cards");
+                    }}
+                    onOpenSettings={onOpenSettings}
+                  />
+                </Suspense>
+              ) : audioSubTab === "real-media" ? (
+                <Suspense
+                  fallback={
+                    <div
+                      aria-busy="true"
+                      className="flex min-h-[260px] w-full items-center justify-center"
+                    >
+                      <div className="h-6 w-6 animate-spin rounded-full border-2 border-foreground/15 border-t-foreground/65" />
+                    </div>
+                  }
+                >
+                  <RealMediaStudioView
+                    settings={settings}
+                    settingsOpen={settingsOpen}
+                    isTabActive={isTabActive}
+                    resolvedTheme={resolvedTheme}
+                    onToggleTheme={onToggleTheme}
+                    onBackToHome={() => {
+                      stopSpeech();
+                      onChangeHomeMode("cards");
+                    }}
+                    onOpenSettings={onOpenSettings}
+                    onPlayerViewChange={setRealMediaPlayerOpen}
+                    onFullscreenChange={handleRealMediaFullscreenChange}
                   />
                 </Suspense>
               ) : (
@@ -727,12 +993,40 @@ export const DeckList = memo(function DeckList({
                         Tek bir seviye için listeden istediğin desteye dokun.
                       </p>
 
-                      <div className="border-t border-border/70 pt-3">
+                      <div className="space-y-2.5 border-t border-border/70 pt-3">
+                        <button
+                          type="button"
+                          data-testid="audio-quiz-switch-real-media"
+                          onClick={() => handleChangeAudioSubTab("real-media")}
+                          className="group flex w-full items-center justify-between gap-2 text-left text-[12.5px] font-medium text-teal-700 transition-colors hover:text-teal-600 dark:text-teal-300 dark:hover:text-teal-200"
+                        >
+                          <span>
+                            Gerçek Medya · YouTube (Haber, Film, Dizi & Konuşma)
+                          </span>
+                          <ArrowRight
+                            className="h-3.5 w-3.5 shrink-0 transition-transform group-hover:translate-x-0.5"
+                            aria-hidden="true"
+                          />
+                        </button>
+                        <button
+                          type="button"
+                          data-testid="audio-quiz-switch-dialogues"
+                          onClick={() => handleChangeAudioSubTab("dialogues")}
+                          className="group flex w-full items-center justify-between gap-2 text-left text-[12.5px] font-medium text-muted-foreground transition-colors hover:text-foreground"
+                        >
+                          <span>
+                            Çift sesli Diyalog & Rol Yapma ({DIALOGUE_SCENARIOS.length} senaryo · A1–C2)
+                          </span>
+                          <ArrowRight
+                            className="h-3.5 w-3.5 shrink-0 transition-transform group-hover:translate-x-0.5"
+                            aria-hidden="true"
+                          />
+                        </button>
                         <button
                           type="button"
                           data-testid="audio-quiz-switch-comprehension"
                           onClick={() => handleChangeAudioSubTab("comprehension")}
-                          className="group flex w-full items-center justify-between gap-2 text-left text-[12.5px] font-medium text-teal-700 transition-colors hover:text-teal-600 dark:text-teal-300 dark:hover:text-teal-200"
+                          className="group flex w-full items-center justify-between gap-2 text-left text-[12.5px] font-medium text-muted-foreground transition-colors hover:text-foreground"
                         >
                           <span>
                             Çok cümleli Dinle ve Anla ({LISTENING_PASSAGES.length} parça · 3 yakın şık)

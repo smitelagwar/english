@@ -326,8 +326,8 @@ export const LabSentenceMutator = memo(function LabSentenceMutator({
     >
       <LabHeader
         indexLabel="03"
-        compactKicker="10 Cümle · 6 Eksen"
-        fullKicker="10 Çekirdek Cümle · 6 Canlı Dönüşüm Ekseni"
+        compactKicker={`${MUTATOR_CORE_SENTENCES.length} Cümle · 6 Eksen`}
+        fullKicker={`${MUTATOR_CORE_SENTENCES.length} Çekirdek Cümle · 6 Canlı Dönüşüm Ekseni`}
         title="Canlı Cümle Mutasyon Makinesi"
         stackActionOnMobile
         onBack={onBack}

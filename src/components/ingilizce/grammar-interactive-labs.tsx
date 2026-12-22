@@ -72,7 +72,7 @@ const INTERACTIVE_LAB_CARDS: InteractiveLabMeta[] = [
     titleTr: "12 Zaman Çizelgesi",
     subtitleTr:
       "12 duraklı zaman eksenini sürükle; temel ve karmaşık cümlelerin nasıl kurulduğunu canlı gör.",
-    statsText: `12 zaman × ${TENSE_SCENARIOS.length} senaryo · 144 örnek`,
+    statsText: `12 zaman × ${TENSE_SCENARIOS.length} senaryo · ${TENSE_SCENARIOS.length * 12 * 2} örnek`,
     icon: Clock,
     gridSpanClass: "lg:col-span-2",
   },
@@ -83,7 +83,7 @@ const INTERACTIVE_LAB_CARDS: InteractiveLabMeta[] = [
     titleTr: "Cümle Mutasyon Makinesi",
     subtitleTr:
       "Tek cümlede zaman, çatı, kip, koşul ve üslup anahtarlarını çevirip değişimi canlı izle.",
-    statsText: `${MUTATOR_CORE_SENTENCES.length} cümle · 6 eksen · 1.320 kombinasyon`,
+    statsText: `${MUTATOR_CORE_SENTENCES.length} cümle · 6 eksen · ${(MUTATOR_CORE_SENTENCES.length * 132).toLocaleString("tr-TR")} kombinasyon`,
     icon: Sliders,
     gridSpanClass: "lg:col-span-2",
   },

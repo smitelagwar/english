@@ -24,6 +24,8 @@ export default function App() {
       </main>
       <Toaster
         position="top-center"
+        offset={{ top: 72 }}
+        mobileOffset={{ top: 64 }}
         richColors
         theme={resolvedTheme}
         toastOptions={{

@@ -1,3 +1,7 @@
+import {
+  EXTRA_PRODUCTION_ITEMS,
+  EXTRA_TRANSFORMATION_CHAINS,
+} from "./grammar-lab-expansions-methods";
 import type {
   ProductionItem,
   SrsVariantQuestion,
@@ -779,6 +783,7 @@ export const TRANSFORMATION_CHAINS: readonly TransformationChain[] = [
       },
     ],
   },
+  ...EXTRA_TRANSFORMATION_CHAINS,
 ];
 
 /**
@@ -1200,6 +1205,7 @@ export const PRODUCTION_ITEMS: readonly ProductionItem[] = [
     ],
     whyTr: "Amerikan İngilizcesinde “prison / school / college / bed” gibi kurumlarda asli amaç (mahkûm, öğrenci vb.) vurgulanırken artikelsiz “to prison” kullanılır; ziyaretçi olsaydı “to the prison” denirdi.",
   },
+  ...EXTRA_PRODUCTION_ITEMS,
 ];
 
 /**

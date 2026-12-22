@@ -27,6 +27,7 @@ export interface KeepAliveTabLayerProps {
   transitionId: number;
   overlayUnderlayRole: "push-underlay" | "pop-underlay" | null;
   overlayTransitionId: number;
+  disableContainment?: boolean;
   onEnterSettled?: (transitionId: number) => void;
   children: ReactNode;
 }
@@ -46,6 +47,7 @@ export const KeepAliveTabLayer = memo(function KeepAliveTabLayer({
   transitionId,
   overlayUnderlayRole,
   overlayTransitionId,
+  disableContainment = false,
   onEnterSettled,
   children,
 }: KeepAliveTabLayerProps) {
@@ -194,8 +196,15 @@ export const KeepAliveTabLayer = memo(function KeepAliveTabLayer({
       style={{
         visibility: isHidden ? "hidden" : "visible",
         pointerEvents: isHidden || isExiting ? "none" : "auto",
-        contain: "strict",
-        zIndex: mode === "entering" || mode === "active" ? 2 : isExiting ? 1 : 0,
+        contain: disableContainment && !isHidden && !isExiting ? "none" : "strict",
+        zIndex:
+          disableContainment && mode === "active"
+            ? 60
+            : mode === "entering" || mode === "active"
+              ? 2
+              : isExiting
+                ? 1
+                : 0,
       }}
       className="absolute inset-0 h-full w-full bg-background"
     >

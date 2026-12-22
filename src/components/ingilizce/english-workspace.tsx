@@ -57,7 +57,13 @@ import {
   type AudioQuizDifficulty,
   type AudioQuizLength,
 } from "@/lib/ingilizce/audio-quiz";
+import { resetConnectedSpeechProgress } from "@/lib/ingilizce/connected-speech";
+import { resetDialogueProgress } from "@/lib/ingilizce/dialogue-voices";
+import { resetGradedReadingsProgress } from "@/lib/ingilizce/graded-readings";
 import { resetListeningProgress } from "@/lib/ingilizce/listening-comprehension";
+import { resetMinimalPairsProgress } from "@/lib/ingilizce/minimal-pairs";
+import { resetQuickResponseProgress } from "@/lib/ingilizce/quick-response";
+import { resetRealMediaProgress } from "@/lib/ingilizce/real-media-engine";
 import type {
   CardDirection,
   DeckId,
@@ -211,6 +217,7 @@ export function EnglishWorkspace({
 
   const [audioSubTab, setAudioSubTab] =
     useState<AudioQuizWorkspaceTab>("words");
+  const [realMediaFullscreen, setRealMediaFullscreen] = useState(false);
   const [grammarWorkspace, setGrammarWorkspace] =
     useState<GrammarWorkspaceTab>("roadmap");
   const [grammarWorkspaceNonce, setGrammarWorkspaceNonce] = useState(0);
@@ -808,6 +815,24 @@ export function EnglishWorkspace({
   const handleOpenHomeFeature = useCallback(
     (featureId: HomeFeatureId) => {
       switch (featureId) {
+        case "real-media":
+          navigateToPrimaryTab("audio", { audioTab: "real-media" });
+          return;
+        case "dialogue-studio":
+          navigateToPrimaryTab("audio", { audioTab: "dialogues" });
+          return;
+        case "connected-speech":
+          navigateToPrimaryTab("audio", { audioTab: "connected-speech" });
+          return;
+        case "minimal-pairs":
+          navigateToPrimaryTab("audio", { audioTab: "minimal-pairs" });
+          return;
+        case "quick-response":
+          navigateToPrimaryTab("audio", { audioTab: "quick-response" });
+          return;
+        case "graded-readings":
+          navigateToPrimaryTab("audio", { audioTab: "readings" });
+          return;
         case "grammar-roadmap":
           navigateToPrimaryTab("grammar", { grammarTab: "roadmap" });
           return;
@@ -1018,7 +1043,13 @@ export function EnglishWorkspace({
   const handleResetAudioQuiz = useCallback(() => {
     resetAudioQuizStats();
     resetListeningProgress();
-    toast.success("Duy ve Seç ve Dinle ve Anla ilerlemesi sıfırlandı.");
+    resetDialogueProgress();
+    resetConnectedSpeechProgress();
+    resetMinimalPairsProgress();
+    resetQuickResponseProgress();
+    resetGradedReadingsProgress();
+    resetRealMediaProgress();
+    toast.success("Dinleme, Medya, Diyalog ve Okuma ilerlemesi sıfırlandı.");
   }, []);
 
   const handleResetAll = useCallback(() => {
@@ -1028,6 +1059,12 @@ export function EnglishWorkspace({
     resetInteractiveLabsProgress();
     resetAudioQuizStats();
     resetListeningProgress();
+    resetDialogueProgress();
+    resetConnectedSpeechProgress();
+    resetMinimalPairsProgress();
+    resetQuickResponseProgress();
+    resetGradedReadingsProgress();
+    resetRealMediaProgress();
     setSessionVersion((v) => v + 1);
     toast.success("Tüm ilerleme sıfırlandı.");
   }, [resetAllGrammar, resetAllGrammarLab, resetAllProgress]);
@@ -1179,10 +1216,8 @@ export function EnglishWorkspace({
     settings,
   ]);
 
-  const audioSettingsOpen =
-    activePrimaryTab === "audio" && audioSubTab === "comprehension"
-      ? settingsOpen
-      : false;
+  const isAudioTabActive = activePrimaryTab === "audio" && !activeOverlay;
+  const audioSettingsOpen = activePrimaryTab === "audio" ? settingsOpen : false;
 
   const audioTabElement = useMemo(() => {
     if (!mountedTabs.audio) return null;
@@ -1204,6 +1239,7 @@ export function EnglishWorkspace({
         resolvedTheme={resolvedTheme}
         settings={settings}
         settingsOpen={audioSettingsOpen}
+        isTabActive={isAudioTabActive}
         sharedDeckData={sharedDeckData}
         onUpdateSettings={updateSettings}
         onChangeHomeMode={handleChangeHomeMode}
@@ -1220,6 +1256,7 @@ export function EnglishWorkspace({
         onOpenList={handleOpenList}
         onOpenGrammar={handleOpenGrammar}
         onOpenSettings={handleOpenSettings}
+        onRealMediaFullscreenChange={setRealMediaFullscreen}
       />
     );
   }, [
@@ -1243,6 +1280,7 @@ export function EnglishWorkspace({
     handleQuickToggleTheme,
     handleResumeDeck,
     handleStartAudioQuizQuick,
+    isAudioTabActive,
     lastActiveDeck,
     mountedTabs.audio,
     progress,
@@ -1446,6 +1484,11 @@ export function EnglishWorkspace({
 
   const activeTabDirection = tabTransition?.direction ?? 1;
   const activeTabTransitionId = tabTransition?.id ?? 0;
+  const isRealMediaFullscreen =
+    realMediaFullscreen &&
+    activePrimaryTab === "audio" &&
+    !activeOverlay &&
+    !settingsOpen;
 
   return (
     <WordLookupProvider
@@ -1553,6 +1596,7 @@ export function EnglishWorkspace({
                     ? activeOverlayTransitionId
                     : 0
                 }
+                disableContainment={isRealMediaFullscreen}
                 onEnterSettled={handleTabEnterSettled}
               >
                 {audioTabElement}
@@ -1602,7 +1646,7 @@ export function EnglishWorkspace({
           </div>
 
           <MobileBottomNav
-            visible={shouldShowMobileBottomNav(screen)}
+            visible={shouldShowMobileBottomNav(screen) && !isRealMediaFullscreen}
             activeTab={resolveMobileBottomNavTab({
               screen,
               homeMode,

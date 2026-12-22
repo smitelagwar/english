@@ -66,8 +66,8 @@ import {
 describe("Lab 1: Sesli Gramer Refleksi — Drills & Dual Evaluation", () => {
   it("contains rich, unique drills covering all 8 categories and A1–C2 levels", () => {
     assert.ok(
-      VOICE_REFLEX_DRILLS.length >= 30,
-      `En az 30 sesli refleks görevi bekleniyor (mevcut: ${VOICE_REFLEX_DRILLS.length})`
+      VOICE_REFLEX_DRILLS.length >= 60,
+      `En az 60 sesli refleks görevi bekleniyor (mevcut: ${VOICE_REFLEX_DRILLS.length})`
     );
     const ids = new Set<string>();
     const levels = new Set<string>();
@@ -82,6 +82,17 @@ describe("Lab 1: Sesli Gramer Refleksi — Drills & Dual Evaluation", () => {
       assert.ok(d.acceptedVariants.length >= 1);
       assert.ok(d.requiredAnyPatterns.length >= 1);
       assert.ok(d.hintChunks.length >= 2);
+      // Every targetEn and acceptedVariant must pass its own validator cleanly
+      for (const variant of [d.targetEn, ...d.acceptedVariants]) {
+        const res = evaluateVoiceReflexAttempt(d, variant);
+        assert.equal(
+          res.verdict,
+          "mastered",
+          `Voice Reflex kabul edilen varyant doğrulanamadı (${d.id}): ${variant}`
+        );
+        assert.equal(res.grammarPassed, true, `Grammar geçmedi (${d.id}): ${variant}`);
+        assert.equal(res.detectedTrapTr, null, `Kendi tuzağına takıldı (${d.id}): ${variant}`);
+      }
     }
     for (const c of VOICE_REFLEX_CATEGORIES) {
       assert.ok(cats.has(c.id), `Eksik refleks kategorisi: ${c.id}`);
@@ -170,10 +181,10 @@ describe("Lab 1: Sesli Gramer Refleksi — Drills & Dual Evaluation", () => {
 });
 
 describe("Lab 2: 12 Zaman Çizelgesi Simülatörü — Integrity & Coordinates", () => {
-  it("defines all 12 tenses and complete 12x6 = 72 scenario examples", () => {
+  it("defines all 12 tenses and complete 12x8 = 96 scenario examples", () => {
     const allIds = getAllTenseIds();
     assert.equal(allIds.length, 12);
-    assert.equal(TENSE_SCENARIOS.length, 6);
+    assert.equal(TENSE_SCENARIOS.length, 8);
 
     let totalExamples = 0;
     for (const tid of allIds) {
@@ -196,7 +207,7 @@ describe("Lab 2: 12 Zaman Çizelgesi Simülatörü — Integrity & Coordinates",
         totalExamples++;
       }
     }
-    assert.equal(totalExamples, 72);
+    assert.equal(totalExamples, 96);
   });
 
   it("maps timeline scrub coordinates cleanly and validates all compare presets", () => {
@@ -246,7 +257,7 @@ describe("Lab 2: 12 Zaman Çizelgesi Simülatörü — Integrity & Coordinates",
     assert.equal(coordinateToChronologicalTenseId(100), CHRONOLOGICAL_TENSE_ORDER[11]);
   });
 
-  it("provides complete 72 B2-C2 complex examples, real polarity transforms, and guidance blueprints", () => {
+  it("provides complete 96 B2-C2 complex examples, real polarity transforms, and guidance blueprints", () => {
     const allIds = getAllTenseIds();
     const assertHighlightInSentence = (sentence: string, highlight: string) => {
       const parts = highlight
@@ -354,13 +365,13 @@ describe("Lab 2: 12 Zaman Çizelgesi Simülatörü — Integrity & Coordinates",
         totalResolvedVariants += 6;
       }
     }
-    assert.equal(totalResolvedVariants, 432);
+    assert.equal(totalResolvedVariants, 576);
   });
 });
 
 describe("Lab 3: Canlı Cümle Mutasyon Makinesi — Exhaustive Morphological Integrity", () => {
-  it("generates grammatically clean English, natural Turkish, exact blueprint slots, and unique mistakes across all 1,320 combinations", () => {
-    assert.equal(MUTATOR_CORE_SENTENCES.length, 10);
+  it("generates grammatically clean English, natural Turkish, exact blueprint slots, and unique mistakes across all 1,848 combinations", () => {
+    assert.equal(MUTATOR_CORE_SENTENCES.length, 14);
 
     const tenses: MutatorTense[] = [
       "present",
@@ -488,8 +499,8 @@ describe("Lab 3: Canlı Cümle Mutasyon Makinesi — Exhaustive Morphological In
         }
       }
     }
-    // 10 sentences × (6 tenses + 3 modals + 2 conditionals = 11) × 2 voices × 3 polarities × 2 registers = 1,320!
-    assert.equal(checkedCount, 1320);
+    // 14 sentences × (6 tenses + 3 modals + 2 conditionals = 11) × 2 voices × 3 polarities × 2 registers = 1,848!
+    assert.equal(checkedCount, 1848);
   });
 
   it("produces exact passive, continuous passive, modal, delta explanations, recipes, diff tokens, and prediction checks", () => {
@@ -590,11 +601,11 @@ describe("Lab 3: Canlı Cümle Mutasyon Makinesi — Exhaustive Morphological In
     );
 
     // Curated recipes produce distinct, valid sentences
-    assert.equal(MUTATOR_CURATED_RECIPES.length, 4);
+    assert.equal(MUTATOR_CURATED_RECIPES.length, 6);
     const recipeOutputs = new Set(
       MUTATOR_CURATED_RECIPES.map((r) => mutateSentence(core, r.state).en)
     );
-    assert.equal(recipeOutputs.size, 4);
+    assert.equal(recipeOutputs.size, 6);
 
     // Prediction evaluator: exact, contraction-only mismatch, and partial
     const exactPred = evaluateMutatorPrediction(
@@ -655,11 +666,11 @@ describe("Lab 3: Canlı Cümle Mutasyon Makinesi — Exhaustive Morphological In
 });
 
 describe("Lab 4: Cümle Röntgeni (B2–C2) — Syntactic Integrity & Core-Finder", () => {
-  it("contains 18 unique B2–C2 sentences whose segments reconstruct the exact fullEn", () => {
-    assert.equal(XRAY_SENTENCES.length, 18);
-    assert.equal(filterXraySentences("B2").length, 6);
-    assert.equal(filterXraySentences("C1").length, 6);
-    assert.equal(filterXraySentences("C2").length, 6);
+  it("contains 36 unique B2–C2 sentences (12/12/12) whose segments reconstruct the exact fullEn", () => {
+    assert.equal(XRAY_SENTENCES.length, 36);
+    assert.equal(filterXraySentences("B2").length, 12);
+    assert.equal(filterXraySentences("C1").length, 12);
+    assert.equal(filterXraySentences("C2").length, 12);
 
     const ids = new Set<string>();
     for (const item of XRAY_SENTENCES) {
@@ -726,14 +737,63 @@ describe("Lab 4: Cümle Röntgeni (B2–C2) — Syntactic Integrity & Core-Finde
       reconstructXraySentence(c2_01, 1),
       "Were it not for the emergency liquidity reserve, several regional banks would face insolvency today."
     );
+    const c1_01 = XRAY_SENTENCES.find((x) => x.id === "xr-c1-01")!;
+    assert.equal(
+      reconstructXraySentence(c1_01, 1),
+      "The new tram line cut commute times in half."
+    );
+    const b2_10 = XRAY_SENTENCES.find((x) => x.id === "xr-b2-10")!;
+    assert.equal(
+      reconstructXraySentence(b2_10, 2),
+      "Younger engineers increasingly prioritize flexible remote schedules."
+    );
+    const c1_07 = XRAY_SENTENCES.find((x) => x.id === "xr-c1-07")!;
+    assert.equal(
+      reconstructXraySentence(c1_07, 1),
+      "Little did Wall Street analysts anticipate that the central bank would announce such an aggressive rate cut."
+    );
+    const c2_07 = XRAY_SENTENCES.find((x) => x.id === "xr-c2-07")!;
+    assert.equal(
+      reconstructXraySentence(c2_07, 1),
+      "The retailer cut its annual forecast."
+    );
+    const b2_11 = XRAY_SENTENCES.find((x) => x.id === "xr-b2-11")!;
+    assert.equal(
+      reconstructXraySentence(b2_11, 1),
+      "What ultimately persuaded commuters to switch was the reliability of five-minute departures."
+    );
+    const c1_10 = XRAY_SENTENCES.find((x) => x.id === "xr-c1-10")!;
+    assert.equal(
+      reconstructXraySentence(c1_10, 1),
+      "Should the municipal bond measure pass, regional hospitals will expand emergency trauma capacity."
+    );
+    const c2_10 = XRAY_SENTENCES.find((x) => x.id === "xr-c2-10")!;
+    assert.equal(
+      reconstructXraySentence(c2_10, 1),
+      "The appellate panel insisted that the agency narrow its subpoena."
+    );
+    const c2_11 = XRAY_SENTENCES.find((x) => x.id === "xr-c2-11")!;
+    assert.equal(
+      reconstructXraySentence(c2_11, 1),
+      "The more aggressively platforms optimize feeds, the less patience readers retain for nuanced reporting."
+    );
+    const c2_12 = XRAY_SENTENCES.find((x) => x.id === "xr-c2-12")!;
+    assert.equal(
+      reconstructXraySentence(c2_12, 1),
+      "The treaty negotiators inserted binding verification timelines."
+    );
   });
 });
 
-describe("Lab 5: Türkçe Beyin Tuzak Avcısı — Cases & 42-Rule Live Scanner", () => {
+describe("Lab 5: Türkçe Beyin Tuzak Avcısı — Cases & 55-Rule Live Scanner", () => {
   it("validates all curated Turklish cases, token joins, culprit indices, and balanced fix distribution", () => {
     assert.ok(
-      TURKLISH_CASES.length >= 36,
-      `En az 36 Turklish vakası bekleniyor (mevcut: ${TURKLISH_CASES.length})`
+      TURKLISH_CASES.length >= 60,
+      `En az 60 Turklish vakası bekleniyor (mevcut: ${TURKLISH_CASES.length})`
+    );
+    assert.ok(
+      TURKLISH_SCANNER_PRESETS.length >= 6,
+      `En az 6 tarayıcı hazır metni bekleniyor (mevcut: ${TURKLISH_SCANNER_PRESETS.length})`
     );
     const ids = new Set<string>();
     const cats = new Set<string>();
@@ -844,7 +904,7 @@ describe("Lab 5: Türkçe Beyin Tuzak Avcısı — Cases & 42-Rule Live Scanner"
       "He couldn't attend, and I am looking forward to coming."
     );
 
-    // No spoiler hints inside fixChoices
+    // No spoiler hints inside fixChoices, and every correctEn + bonusExample must scan clean
     for (const c of TURKLISH_CASES) {
       for (const ch of c.fixChoices) {
         assert.ok(
@@ -852,7 +912,50 @@ describe("Lab 5: Türkçe Beyin Tuzak Avcısı — Cases & 42-Rule Live Scanner"
           `Seçenek cevabı ele vermemeli (${c.id}): ${ch}`
         );
       }
+      for (const cleanEx of [c.correctEn, ...c.bonusExamples.map((b) => b.en)]) {
+        const res = scanTurklishText(cleanEx);
+        assert.equal(
+          res.clean,
+          true,
+          `Temiz örnek yanlış pozitif verdi (${c.id}): ${cleanEx} -> ${res.hits.map((h) => h.ruleId).join(",")}`
+        );
+      }
     }
+
+    // False-positive precision guards for tricky valid American English
+    const trickyValidSentences = [
+      "She closed the laptop and walked out.",
+      "Open your laptop and check the spreadsheet.",
+      "Do not stress about the deadline.",
+      "She is explaining her research methodology clearly.",
+      "He spent an hour explaining them clearly.",
+      "Volunteers arrived to feed the stray dogs.",
+      "It depends to a large extent on the budget.",
+      "I am not sure when you will return.",
+      "Please tell me when he will arrive.",
+      "He is happily married with two kids.",
+      "We work with very like-minded engineers.",
+      "She reached to the top shelf for the jar.",
+      "The open window let in fresh air.",
+    ];
+    for (const valid of trickyValidSentences) {
+      const res = scanTurklishText(valid);
+      assert.equal(
+        res.clean,
+        true,
+        `Geçerli İngilizce cümlede yanlış pozitif: "${valid}" -> ${res.hits.map((h) => h.ruleId).join(",")}`
+      );
+    }
+
+    // Capitalized sentence-initial & city arrive-to precision
+    assert.equal(
+      scanTurklishText("Arrived to Chicago before noon.").suggestedRewriteEn,
+      "Arrived in Chicago before noon."
+    );
+    assert.equal(
+      scanTurklishText("Arriving to the hotel at noon.").suggestedRewriteEn,
+      "Arriving at the hotel at noon."
+    );
   });
 });
 

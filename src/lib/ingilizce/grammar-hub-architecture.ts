@@ -10,6 +10,9 @@ import {
   countInteractiveLabsProgress,
   type InteractiveLabsProgressSnapshot,
 } from "./grammar-interactive-storage";
+import { XRAY_SENTENCES } from "./grammar-sentence-xray";
+import { TURKLISH_CASES } from "./grammar-turklish-hunter";
+import { VOICE_REFLEX_DRILLS } from "./grammar-voice-reflex";
 import {
   computeLabOverallStats,
   GRAMMAR_ERROR_CATEGORIES,
@@ -139,7 +142,16 @@ export function buildGrammarPillarSummaries(params: {
       tagline: "Zaman çizelgesi, mutasyon, röntgen ve sesli refleks",
       statusText: labsStatus,
       mobileStatusText: labsMobileStatus,
-      progressRatio: interactiveDone > 0 ? Math.min(1, interactiveDone / 99) : 0,
+      progressRatio:
+        interactiveDone > 0
+          ? Math.min(
+              1,
+              interactiveDone /
+                (VOICE_REFLEX_DRILLS.length +
+                  XRAY_SENTENCES.length +
+                  TURKLISH_CASES.length)
+            )
+          : 0,
     },
   ];
 }

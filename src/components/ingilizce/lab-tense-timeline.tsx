@@ -336,7 +336,7 @@ export const LabTenseTimeline = memo(function LabTenseTimeline({
       <LabHeader
         indexLabel="02"
         compactKicker="12 Zaman · Temel + İleri"
-        fullKicker="12 Zaman × 6 Senaryo · 144 Örnek"
+        fullKicker={`12 Zaman × ${TENSE_SCENARIOS.length} Senaryo · ${TENSE_SCENARIOS.length * 12 * 2} Örnek`}
         title="İnteraktif Zaman Çizelgesi"
         stackActionOnMobile
         onBack={onBack}
@@ -379,11 +379,11 @@ export const LabTenseTimeline = memo(function LabTenseTimeline({
       <div className="app-scroll min-h-0 flex-1 overflow-y-auto overscroll-y-contain px-4 pt-2 pb-[calc(5.5rem+env(safe-area-inset-bottom))] lg:px-8 lg:pb-12">
         <div className="mx-auto w-full max-w-[1060px] space-y-5">
           {/* Üst Araç Çubuğu: Senaryolar + Temel / İleri Seviye */}
-          <div className="flex flex-col gap-2.5 lg:flex-row lg:items-center lg:justify-between">
+          <div className="flex flex-col gap-2.5 lg:flex-row lg:items-start lg:justify-between">
             <div
               role="group"
               aria-label="Günlük senaryo seç"
-              className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 pr-6 [mask-image:linear-gradient(to_right,black_calc(100%-24px),transparent)] sm:pr-0 sm:[mask-image:none]"
+              className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 pr-6 [mask-image:linear-gradient(to_right,black_calc(100%-24px),transparent)] sm:flex-wrap sm:overflow-visible sm:pr-0 sm:[mask-image:none]"
             >
               {TENSE_SCENARIOS.map((sc) => {
                 const active = sc.id === activeScenario.id;

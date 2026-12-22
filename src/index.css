@@ -665,5 +665,11 @@ button,
   }
 }
 
-
-
+@keyframes shrink-x {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}

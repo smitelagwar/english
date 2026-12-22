@@ -69,10 +69,22 @@ test("grammar curriculum passes full structural integrity validation (A1–C2)",
   const totalTraps = GRAMMAR_UNITS.reduce((s, u) => s + u.traps.length, 0);
   const totalExercises = GRAMMAR_UNITS.reduce((s, u) => s + u.exercises.length, 0);
 
-  assert.ok(totalExamples >= 240, `expected >=240 examples, got ${totalExamples}`);
-  assert.ok(totalPairs >= 60, `expected >=60 minimal pairs, got ${totalPairs}`);
+  assert.ok(totalExamples >= 300, `expected >=300 examples, got ${totalExamples}`);
+  assert.ok(totalPairs >= 90, `expected >=90 minimal pairs, got ${totalPairs}`);
   assert.ok(totalTraps >= 60, `expected >=60 traps, got ${totalTraps}`);
   assert.ok(totalExercises >= 210, `expected >=210 exercises, got ${totalExercises}`);
+
+  // Every example highlight (except discontinuous "...") must appear in its English sentence
+  for (const unit of GRAMMAR_UNITS) {
+    for (const ex of unit.examples) {
+      if (ex.highlight && !ex.highlight.includes("...")) {
+        assert.ok(
+          ex.en.toLowerCase().includes(ex.highlight.toLowerCase()),
+          `Highlight "${ex.highlight}" not found in ${unit.id}: "${ex.en}"`
+        );
+      }
+    }
+  }
 
   // All 4 exercise modalities are represented across the curriculum
   const types = new Set(

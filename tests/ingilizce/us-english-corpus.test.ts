@@ -118,9 +118,9 @@ const UK_IDIOM_STRICT =
 const UK_META_TR =
   /(İngiltere'de|BK'de|İngiliz İng|Britanya|Birleşik Krallık|İng\.|Cambridge\/IELTS|hem Cambridge hem Oxford|sterlin|şehirler arası otobüs|şehirlerarası otobüs)/i;
 
-test("US English lexicon has exact 9,528 clean items with zero banned UK-only headwords or slash variants", () => {
-  assert.equal(bundle.total, 9528);
-  assert.equal(bundle.items.length, 9528);
+test("US English lexicon has exact 9,700 clean items with zero banned UK-only headwords or slash variants", () => {
+  assert.equal(bundle.total, 9700);
+  assert.equal(bundle.items.length, 9700);
 
   const violations: string[] = [];
   for (const it of bundle.items) {
@@ -209,6 +209,21 @@ test("US English lexicon keeps EN/TR currency, city, soccer, and holiday/vacatio
       ) {
         violations.push(`vacation/holiday semantic mismatch ${it.id}`);
       }
+      if (/\bflats?\b/i.test(en) && /\bdaire/i.test(tr)) {
+        violations.push(`contextual UK flat=apartment ${it.id}: ${en}`);
+      }
+      if (/\blifts?\b/i.test(en) && /\basansör/i.test(tr)) {
+        violations.push(`contextual UK lift=elevator ${it.id}: ${en}`);
+      }
+      if (/\btorch(?:es)?\b/i.test(en) && /\bel feneri/i.test(tr)) {
+        violations.push(`contextual UK torch=flashlight ${it.id}: ${en}`);
+      }
+      if (/\bdischarged from hospital\b/i.test(en)) {
+        violations.push(`UK bare 'from hospital' ${it.id}: ${en}`);
+      }
+      if (/\bis comprised of\b/i.test(en)) {
+        violations.push(`nonstandard 'is comprised of' ${it.id}: ${en}`);
+      }
     }
   }
 
@@ -264,6 +279,15 @@ test("Key US headwords, CEFR reclassifications, new US essentials, and track cou
     "B2:copay",
     "B2:deductible",
     "B2:credit score",
+    "A1:drive-thru",
+    "A2:curbside",
+    "B1:waive",
+    "B2:bandwidth",
+    "C1:bottleneck",
+    "C2:post-mortem",
+    "PV:head out",
+    "GK:for here or to go",
+    "ED:split the check",
   ]) {
     assert.ok(byTrackWord.has(expected), `Missing US essential ${expected}`);
   }

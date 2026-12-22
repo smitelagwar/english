@@ -2091,7 +2091,7 @@ export function WelcomeStackReveal({
             <p className="mt-1.5 font-mono text-[11px] tracking-[0.02em] text-white/38 tabular-nums sm:text-[11.5px]">
               {totalWords
                 ? `${totalWords.toLocaleString("tr-TR")} kelime · A1–C2 · Çevrimdışı`
-                : "9.528 kelime · A1–C2 · Çevrimdışı"}
+                : "9.700 kelime · A1–C2 · Çevrimdışı"}
             </p>
 
             {/* Revolut-inspired high-contrast solid pure-white full-width pill CTA */}

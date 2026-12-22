@@ -2,7 +2,7 @@
  * İnteraktif Zaman Çizelgesi — Gelişmiş (B2–C2) Çok Cümlecikli US English Örnekler
  * ve Gerçek Olumlu / Olumsuz / Soru Cümle Dönüşümleri.
  *
- * 6 senaryo × 12 zaman = 72 Temel + 72 İleri (144 ana örnek) + tüm olumsuz & soru dönüşümleri.
+ * 8 senaryo × 12 zaman = 96 Temel + 96 İleri (192 ana örnek) + tüm olumsuz & soru dönüşümleri.
  * Tamamı %100 Amerikan İngilizcesi (US English) standardında ve doğal Türkçe çevirilidir.
  */
 
@@ -63,7 +63,7 @@ function slot(
 }
 
 /**
- * 6 Senaryo × 12 Zaman için Temel (A1–B1) cümlelerin doğal Olumsuz & Soru karşılıkları.
+ * 8 Senaryo × 12 Zaman için Temel (A1–B1) cümlelerin doğal Olumsuz & Soru karşılıkları.
  */
 export const CORE_SCENARIO_POLARITIES: Record<
   string,
@@ -945,10 +945,302 @@ export const CORE_SCENARIO_POLARITIES: Record<
       },
     },
   },
+  flight: {
+    "past-perfect-continuous": {
+      negative: {
+        en: "We hadn't been comparing flights for long before we spotted that deal.",
+        tr: "O fırsatı yakalamadan önce uzun süredir uçuş karşılaştırmıyorduk.",
+        highlight: "hadn't been comparing",
+      },
+      question: {
+        en: "Had you been comparing flights for two hours before you picked one?",
+        tr: "Birini seçmeden önce iki saattir uçuşları mı karşılaştırıyordunuz?",
+        highlight: "Had...been comparing",
+      },
+    },
+    "past-perfect": {
+      negative: {
+        en: "We hadn't booked the return flight yet when the hotel confirmed.",
+        tr: "Otel onayladığında dönüş uçuşunu henüz ayırtmamıştık.",
+        highlight: "hadn't booked",
+      },
+      question: {
+        en: "Had you already booked the return flight before the hotel confirmed?",
+        tr: "Otel onaylamadan önce dönüş uçuşunu çoktan ayırtmış mıydınız?",
+        highlight: "Had...booked",
+      },
+    },
+    "past-continuous": {
+      negative: {
+        en: "We weren't booking our tickets yet when the fare dropped.",
+        tr: "Fiyat düştüğünde biletlerimizi henüz ayırtmıyorduk.",
+        highlight: "weren't booking",
+      },
+      question: {
+        en: "Were you booking your tickets when the fare suddenly dropped?",
+        tr: "Fiyat aniden düştüğünde biletlerinizi mi ayırtıyordunuz?",
+        highlight: "Were...booking",
+      },
+    },
+    "past-simple": {
+      negative: {
+        en: "We didn't book a nonstop flight to Denver last night.",
+        tr: "Dün gece Denver'a aktarmasız bir uçuş ayırtmadık.",
+        highlight: "didn't book",
+      },
+      question: {
+        en: "Did you book a nonstop flight to Denver last night?",
+        tr: "Dün gece Denver'a aktarmasız bir uçuş ayırttınız mı?",
+        highlight: "Did...book",
+      },
+    },
+    "present-perfect-continuous": {
+      negative: {
+        en: "We haven't been tracking ticket prices since January.",
+        tr: "Ocak ayından beri bilet fiyatlarını takip etmiyoruz.",
+        highlight: "haven't been tracking",
+      },
+      question: {
+        en: "Have you been tracking ticket prices since early January?",
+        tr: "Ocak başından beri bilet fiyatlarını mı takip ediyorsunuz?",
+        highlight: "Have...been tracking",
+      },
+    },
+    "present-perfect": {
+      negative: {
+        en: "I haven't booked our seats or downloaded the boarding passes yet.",
+        tr: "Henüz koltuklarımızı ayırtmadım ve biniş kartlarını indirmedim.",
+        highlight: "haven't booked",
+      },
+      question: {
+        en: "Have you booked our seats and downloaded the boarding passes?",
+        tr: "Koltuklarımızı ayırtıp biniş kartlarını indirdin mi?",
+        highlight: "Have...booked",
+      },
+    },
+    "present-simple": {
+      negative: {
+        en: "She doesn't book a window seat on red-eye flights.",
+        tr: "Gece uçuşlarında cam kenarı koltuk ayırtmaz.",
+        highlight: "doesn't book",
+      },
+      question: {
+        en: "Does she always book a window seat on morning flights?",
+        tr: "Sabah uçuşlarında her zaman cam kenarı koltuk mu ayırtır?",
+        highlight: "Does...book",
+      },
+    },
+    "present-continuous": {
+      negative: {
+        en: "I am not booking a shuttle right now — I'm checking our gate.",
+        tr: "Şu an servis ayırtmıyorum — kapımıza bakıyorum.",
+        highlight: "am not booking",
+      },
+      question: {
+        en: "Are you booking a shuttle to the airport right now?",
+        tr: "Şu anda havalimanına bir servis mi ayırtıyorsun?",
+        highlight: "Are...booking",
+      },
+    },
+    "future-simple": {
+      negative: {
+        en: "I won't book an earlier flight if the meeting runs late.",
+        tr: "Toplantı uzarsa daha erken bir uçuş ayırtmayacağım.",
+        highlight: "won't book",
+      },
+      question: {
+        en: "Will you book an earlier flight if the meeting ends early?",
+        tr: "Toplantı erken biterse daha erken bir uçuş ayırtacak mısın?",
+        highlight: "Will...book",
+      },
+    },
+    "future-continuous": {
+      negative: {
+        en: "At this time tomorrow, we won't be waiting at security anymore.",
+        tr: "Yarın bu saatte artık güvenlikte bekliyor olmayacağız.",
+        highlight: "won't be waiting",
+      },
+      question: {
+        en: "Will you be boarding your flight to Boston at this time tomorrow?",
+        tr: "Yarın bu saatte Boston uçağınıza biniyor olacak mısınız?",
+        highlight: "Will...be boarding",
+      },
+    },
+    "future-perfect": {
+      negative: {
+        en: "By Friday evening, we won't have booked the rental car yet.",
+        tr: "Cuma akşamına kadar kiralık aracı henüz ayırtmış olmayacağız.",
+        highlight: "won't have booked",
+      },
+      question: {
+        en: "Will you have booked every hotel along the route by Friday evening?",
+        tr: "Cuma akşamına kadar güzergâhtaki her oteli ayırtmış olacak mısınız?",
+        highlight: "Will...have booked",
+      },
+    },
+    "future-perfect-continuous": {
+      negative: {
+        en: "By noon, we won't have been flying for eleven hours yet.",
+        tr: "Öğlene kadar henüz on bir saattir uçuyor olmayacağız.",
+        highlight: "won't have been flying",
+      },
+      question: {
+        en: "By the time we land, will we have been flying for eleven hours?",
+        tr: "İndiğimizde on bir saattir uçuyor olacak mıyız?",
+        highlight: "will...have been flying",
+      },
+    },
+  },
+  fitness: {
+    "past-perfect-continuous": {
+      negative: {
+        en: "She hadn't been running uphill for long when her knee tightened.",
+        tr: "Dizi kasıldığında uzun süredir yokuş yukarı koşmuyordu.",
+        highlight: "hadn't been running",
+      },
+      question: {
+        en: "Had she been running uphill for forty minutes before her knee tightened?",
+        tr: "Dizi kasılmadan önce kırk dakikadır yokuş yukarı mı koşuyordu?",
+        highlight: "Had...been running",
+      },
+    },
+    "past-perfect": {
+      negative: {
+        en: "He hadn't trained with a coach before he entered his first race.",
+        tr: "İlk yarışına katılmadan önce bir antrenörle çalışmamıştı.",
+        highlight: "hadn't trained",
+      },
+      question: {
+        en: "Had he trained for months before he entered his first half marathon?",
+        tr: "İlk yarı maratonuna katılmadan önce aylarca antrenman yapmış mıydı?",
+        highlight: "Had...trained",
+      },
+    },
+    "past-continuous": {
+      negative: {
+        en: "He wasn't stretching by the track when the coach blew the whistle.",
+        tr: "Antrenör düdüğü çaldığında pist kenarında esneme yapmıyordu.",
+        highlight: "wasn't stretching",
+      },
+      question: {
+        en: "Was he stretching by the track when the coach blew the whistle?",
+        tr: "Antrenör düdüğü çaldığında pist kenarında esneme mi yapıyordu?",
+        highlight: "Was...stretching",
+      },
+    },
+    "past-simple": {
+      negative: {
+        en: "He didn't train with the local running club last spring.",
+        tr: "Geçen bahar yerel koşu kulübüyle antrenman yapmadı.",
+        highlight: "didn't train",
+      },
+      question: {
+        en: "Did he train with a local running club all spring?",
+        tr: "Bütün bahar yerel bir koşu kulübüyle antrenman yaptı mı?",
+        highlight: "Did...train",
+      },
+    },
+    "present-perfect-continuous": {
+      negative: {
+        en: "They haven't been swimming together since October.",
+        tr: "Ekimden beri birlikte yüzmüyorlar.",
+        highlight: "haven't been swimming",
+      },
+      question: {
+        en: "Have they been swimming together since last October?",
+        tr: "Geçen ekimden beri birlikte mi yüzüyorlar?",
+        highlight: "Have...been swimming",
+      },
+    },
+    "present-perfect": {
+      negative: {
+        en: "I haven't completed twelve strength workouts this month yet.",
+        tr: "Bu ay henüz on iki güç antrenmanı tamamlamadım.",
+        highlight: "haven't completed",
+      },
+      question: {
+        en: "Have you completed twelve strength workouts so far this month?",
+        tr: "Bu ay şu ana kadar on iki güç antrenmanı tamamladın mı?",
+        highlight: "Have...completed",
+      },
+    },
+    "present-simple": {
+      negative: {
+        en: "I don't jog around the park when the paths are icy.",
+        tr: "Yollar buzlu olduğunda parkın etrafında koşmam.",
+        highlight: "don't jog",
+      },
+      question: {
+        en: "Do you jog five miles around the park every Tuesday morning?",
+        tr: "Her salı sabahı parkın etrafında beş mil koşar mısın?",
+        highlight: "Do...jog",
+      },
+    },
+    "present-continuous": {
+      negative: {
+        en: "She isn't training for a full marathon this season.",
+        tr: "Bu sezon tam maraton için antrenman yapmıyor.",
+        highlight: "isn't training",
+      },
+      question: {
+        en: "Is she training for the Chicago marathon this season?",
+        tr: "Bu sezon Şikago maratonu için mi antrenman yapıyor?",
+        highlight: "Is...training",
+      },
+    },
+    "future-simple": {
+      negative: {
+        en: "I won't join you at the gym tonight — my legs are sore.",
+        tr: "Bu akşam spor salonunda sana katılmayacağım — bacaklarım ağrıyor.",
+        highlight: "won't join",
+      },
+      question: {
+        en: "Will you join me at the gym right after work?",
+        tr: "İşten hemen sonra spor salonunda bana katılacak mısın?",
+        highlight: "Will...join",
+      },
+    },
+    "future-continuous": {
+      negative: {
+        en: "At seven tomorrow morning, we won't be sleeping in.",
+        tr: "Yarın sabah yedide uyuyor olmayacağız.",
+        highlight: "won't be sleeping",
+      },
+      question: {
+        en: "Will you be cycling along the river trail at seven tomorrow morning?",
+        tr: "Yarın sabah yedide nehir parkurunda bisiklet sürüyor olacak mısınız?",
+        highlight: "Will...be cycling",
+      },
+    },
+    "future-perfect": {
+      negative: {
+        en: "By the end of August, she won't have missed a single session.",
+        tr: "Ağustos sonuna kadar tek bir antrenmanı bile kaçırmış olmayacak.",
+        highlight: "won't have missed",
+      },
+      question: {
+        en: "Will she have logged over two hundred miles by the end of August?",
+        tr: "Ağustos sonuna kadar iki yüz milden fazla koşmuş olacak mı?",
+        highlight: "Will...have logged",
+      },
+    },
+    "future-perfect-continuous": {
+      negative: {
+        en: "By next spring, I won't have been lifting weights for five years yet.",
+        tr: "Gelecek baharda henüz beş yıldır ağırlık çalışıyor olmayacağım.",
+        highlight: "won't have been lifting",
+      },
+      question: {
+        en: "By next spring, will you have been lifting weights for three full years?",
+        tr: "Gelecek baharda tam üç yıldır ağırlık çalışıyor olacak mısın?",
+        highlight: "will...have been lifting",
+      },
+    },
+  },
 };
 
 /**
- * 6 Senaryo × 12 Zaman = 72 İleri / Karmaşık (B2–C2) Çok Cümlecikli US English Örneği.
+ * 8 Senaryo × 12 Zaman = 96 İleri / Karmaşık (B2–C2) Çok Cümlecikli US English Örneği.
  * Her örnek yan zaman çıpası + ana fiil mimarisi + olumsuz/soru dönüşümleri içerir.
  */
 export const ADVANCED_TENSE_EXAMPLES: Record<
@@ -1501,25 +1793,25 @@ export const ADVANCED_TENSE_EXAMPLES: Record<
       ],
     },
     "future-continuous": {
-      en: "This time next autumn, she will be welcoming visiting designers to her newly expanded riverfront studio.",
+      en: "This time next fall, she will be welcoming visiting designers to her newly expanded riverfront studio.",
       tr: "Gelecek sonbahar bu vakitlerde yeni genişletilmiş nehir kenarı stüdyosunda konuk tasarımcıları ağırlıyor olacak.",
       highlight: "will be welcoming",
-      anchorClauseEn: "This time next autumn,",
+      anchorClauseEn: "This time next fall,",
       anchorLabelTr: "Gelecek sonbahar",
       timeContextTr:
         "Gelecek sonbahardaki canlı ev sahipliği sahnesini bugünden göz önüne getirir.",
       negative: {
-        en: "This time next autumn, she won't be working out of her cramped basement studio anymore.",
+        en: "This time next fall, she won't be working out of her cramped basement studio anymore.",
         tr: "Gelecek sonbahar bu vakitlerde artık dar bodrum stüdyosunda çalışıyor olmayacak.",
         highlight: "won't be working",
       },
       question: {
-        en: "Will she be welcoming visiting designers to her expanded studio this time next autumn?",
+        en: "Will she be welcoming visiting designers to her expanded studio this time next fall?",
         tr: "Gelecek sonbahar bu vakitlerde genişletilmiş stüdyosunda konuk tasarımcıları ağırlıyor olacak mı?",
         highlight: "Will...be welcoming",
       },
       slots: [
-        slot("anchor", "Gelecek Kesit", "This time next autumn,"),
+        slot("anchor", "Gelecek Kesit", "This time next fall,"),
         slot("subject", "Özne", "she"),
         slot("aux", "will be", "will be"),
         slot("verb", "Akış Fiili (V-ing)", "welcoming"),
@@ -2824,6 +3116,629 @@ export const ADVANCED_TENSE_EXAMPLES: Record<
         slot("aux", "will have been", "will have been"),
         slot("verb", "Akış Fiili (V-ing)", "meeting"),
         slot("complement", "Ritim + Süre", "every second Tuesday for five straight years."),
+      ],
+    },
+  },
+  flight: {
+    "past-perfect-continuous": {
+      en: "Before the airline finally opened a new gate, stranded passengers had been waiting near Terminal B for nearly five hours.",
+      tr: "Hava yolu sonunda yeni bir kapı açmadan önce mahsur kalan yolcular yaklaşık beş saattir Terminal B yakınında bekliyorlardı.",
+      highlight: "had been waiting",
+      anchorClauseEn: "Before the airline finally opened a new gate,",
+      anchorLabelTr: "Yeni kapı (V2)",
+      timeContextTr:
+        "Kapı açılma anına gelindiğinde birikmiş 5 saatlik bekleyişi vurgular.",
+      negative: {
+        en: "Before the gate reopened, passengers hadn't been receiving clear updates from the desk.",
+        tr: "Kapı yeniden açılmadan önce yolcular bankodan net bilgi almıyorlardı.",
+        highlight: "hadn't been receiving",
+      },
+      question: {
+        en: "How long had passengers been waiting near Terminal B before the airline opened a new gate?",
+        tr: "Hava yolu yeni bir kapı açmadan önce yolcular ne zamandır Terminal B yakınında bekliyorlardı?",
+        highlight: "had...been waiting",
+      },
+      slots: [
+        slot("anchor", "Geçmiş Sınır (V2)", "Before the airline finally opened a new gate,"),
+        slot("subject", "Özne", "stranded passengers"),
+        slot("aux", "had been", "had been"),
+        slot("verb", "Akış Fiili (V-ing)", "waiting"),
+        slot("complement", "Yer + Süre", "near Terminal B for nearly five hours."),
+      ],
+    },
+    "past-perfect": {
+      en: "By the time we reached the check-in counter, the agent had already rebooked us onto the afternoon express flight.",
+      tr: "Check-in bankosuna ulaştığımızda görevli bizi çoktan öğleden sonraki ekspres uçuşa yeniden kaydetmişti.",
+      highlight: "had already rebooked",
+      anchorClauseEn: "By the time we reached the check-in counter,",
+      anchorLabelTr: "Bankoya varış (V2)",
+      timeContextTr:
+        "Varış anımızdan önce tamamlanmış yeniden rezervasyonu anlatır.",
+      negative: {
+        en: "By the time we reached the counter, the airline hadn't released the standby list yet.",
+        tr: "Bankoya ulaştığımızda hava yolu yedek listesini henüz açıklamamıştı.",
+        highlight: "hadn't released",
+      },
+      question: {
+        en: "Had the agent already rebooked you before you reached the check-in counter?",
+        tr: "Check-in bankosuna ulaşmadan önce görevli biletinizi çoktan yenilemiş miydi?",
+        highlight: "Had...rebooked",
+      },
+      slots: [
+        slot("anchor", "Geçmiş Çıpa (V2)", "By the time we reached the check-in counter,"),
+        slot("subject", "Özne", "the agent"),
+        slot("aux", "had already", "had already"),
+        slot("verb", "Fiil (V3)", "rebooked"),
+        slot("complement", "Nesne + Uçuş", "us onto the afternoon express flight."),
+      ],
+    },
+    "past-continuous": {
+      en: "While we were rushing through airport security with our carry-on bags, our boarding group started lining up at Gate 14.",
+      tr: "El bagajlarımızla havalimanı güvenliğinden aceleyle geçerken biniş grubumuz 14. Kapıda sıraya girmeye başladı.",
+      highlight: "were rushing",
+      anchorClauseEn: "While we were rushing through airport security with our carry-on bags,",
+      anchorLabelTr: "Güvenlik geçişi",
+      timeContextTr:
+        "Devam eden acele geçişi ve o esnada başlayan biniş sırasını aynı kareye koyar.",
+      negative: {
+        en: "We weren't checking any luggage when our boarding group lined up at Gate 14.",
+        tr: "Biniş grubumuz 14. Kapıda sıraya girdiğinde bavul teslim etmiyorduk.",
+        highlight: "weren't checking",
+      },
+      question: {
+        en: "Were you still rushing through security when your boarding group started lining up?",
+        tr: "Biniş grubunuz sıraya girmeye başladığında hâlâ güvenlikten mi geçiyordunuz?",
+        highlight: "Were...rushing",
+      },
+      slots: [
+        slot("anchor", "Arka Plan Akışı", "While we were rushing through airport security with our carry-on bags,"),
+        slot("subject", "Özne", "our boarding group"),
+        slot("verb", "Kesen Olay (V2)", "started"),
+        slot("complement", "Eylem + Yer", "lining up at Gate 14."),
+      ],
+    },
+    "past-simple": {
+      en: "Once the pilot announced a tailwind over the Rockies, the flight touched down in San Francisco twenty minutes ahead of schedule.",
+      tr: "Pilot Rocky Dağları üzerinde kuyruk rüzgârı olduğunu duyurduktan sonra uçak San Francisco'ya planlanandan yirmi dakika erken indi.",
+      highlight: "touched down",
+      anchorClauseEn: "Once the pilot announced a tailwind over the Rockies,",
+      anchorLabelTr: "Pilot anonsu",
+      timeContextTr:
+        "Geçmişte art arda gerçekleşen iki net olayı V2 + V2 dizisiyle verir.",
+      negative: {
+        en: "The flight didn't miss its connecting window in San Francisco despite the brief delay.",
+        tr: "Kısa gecikmeye rağmen uçuş San Francisco'daki aktarma penceresini kaçırmadı.",
+        highlight: "didn't miss",
+      },
+      question: {
+        en: "Did the flight touch down ahead of schedule once the pilot caught the tailwind?",
+        tr: "Pilot kuyruk rüzgârını yakalayınca uçak planlanandan erken mi indi?",
+        highlight: "Did...touch down",
+      },
+      slots: [
+        slot("anchor", "Önceki Olay (V2)", "Once the pilot announced a tailwind over the Rockies,"),
+        slot("subject", "Özne", "the flight"),
+        slot("verb", "Ana Fiil (V2)", "touched down"),
+        slot("complement", "Varış + Zaman", "in San Francisco twenty minutes ahead of schedule."),
+      ],
+    },
+    "present-perfect-continuous": {
+      en: "Ever since the holiday fare sale went live this morning, travelers have been refreshing the booking page every few minutes.",
+      tr: "Tatil indirimi bu sabah yayına girdiğinden beri yolcular birkaç dakikada bir rezervasyon sayfasını yeniliyor.",
+      highlight: "have been refreshing",
+      anchorClauseEn: "Ever since the holiday fare sale went live this morning,",
+      anchorLabelTr: "Sabah indiriminden beri",
+      timeContextTr:
+        "Sabah başlayan ve hâlâ kesintisiz süren yoğun aktiviteyi taşır.",
+      negative: {
+        en: "Travelers haven't been finding many direct seats since the sale went live.",
+        tr: "İndirim başladığından beri yolcular pek fazla aktarmasız koltuk bulamıyor.",
+        highlight: "haven't been finding",
+      },
+      question: {
+        en: "Have you been refreshing the booking page ever since the sale went live?",
+        tr: "İndirim yayına girdiğinden beri rezervasyon sayfasını mı yeniliyorsun?",
+        highlight: "Have...been refreshing",
+      },
+      slots: [
+        slot("anchor", "Başlangıç Noktası", "Ever since the holiday fare sale went live this morning,"),
+        slot("subject", "Özne", "travelers"),
+        slot("aux", "have been", "have been"),
+        slot("verb", "Akış Fiili (V-ing)", "refreshing"),
+        slot("complement", "Nesne + Sıklık", "the booking page every few minutes."),
+      ],
+    },
+    "present-perfect": {
+      en: "Now that the airline has added two weekly nonstop routes, visiting family on the West Coast has become much simpler.",
+      tr: "Hava yolu haftada iki aktarmasız sefer eklediğine göre Batı Yakası'ndaki aileyi ziyaret etmek çok daha kolaylaştı.",
+      highlight: "has added",
+      anchorClauseEn: "Now that the airline has added two weekly nonstop routes,",
+      anchorLabelTr: "Güncel sonuç",
+      timeContextTr:
+        "Yeni eklenen seferlerin bugünkü yaşamı doğrudan kolaylaştırdığını gösterir.",
+      negative: {
+        en: "The regional carrier hasn't restored its direct winter flights to Portland yet.",
+        tr: "Bölgesel hava yolu Portland'a direkt kış uçuşlarını henüz geri getirmedi.",
+        highlight: "hasn't restored",
+      },
+      question: {
+        en: "Has the airline added any nonstop routes to the West Coast this year?",
+        tr: "Hava yolu bu yıl Batı Yakası'na aktarmasız sefer ekledi mi?",
+        highlight: "Has...added",
+      },
+      slots: [
+        slot("anchor", "Güncel Sebep (has + V3)", "Now that the airline has added two weekly nonstop routes,"),
+        slot("subject", "Özne", "visiting family on the West Coast"),
+        slot("aux", "has", "has"),
+        slot("verb", "Fiil (V3)", "become"),
+        slot("complement", "Sonuç", "much simpler."),
+      ],
+    },
+    "present-simple": {
+      en: "Whenever a major winter storm threatens the Midwest hub, airlines waive change fees automatically for affected passengers.",
+      tr: "Büyük bir kış fırtınası Ortabatı aktarma merkezini tehdit ettiğinde hava yolları etkilenen yolcular için değişiklik ücretini otomatik olarak kaldırır.",
+      highlight: "waive",
+      anchorClauseEn: "Whenever a major winter storm threatens the Midwest hub,",
+      anchorLabelTr: "Her fırtınada",
+      timeContextTr:
+        "Koşul oluştuğunda her zaman işleyen standart havacılık politikasını anlatır.",
+      negative: {
+        en: "Most budget carriers don't include a free carry-on bag in their basic fare.",
+        tr: "Çoğu ekonomik hava yolu temel tarifeye ücretsiz kabin bagajı dâhil etmez.",
+        highlight: "don't include",
+      },
+      question: {
+        en: "Do airlines automatically waive change fees whenever a storm threatens the hub?",
+        tr: "Bir fırtına aktarma merkezini tehdit ettiğinde hava yolları değişiklik ücretini otomatik kaldırır mı?",
+        highlight: "Do...waive",
+      },
+      slots: [
+        slot("anchor", "Yinelenen Koşul", "Whenever a major winter storm threatens the Midwest hub,"),
+        slot("subject", "Özne", "airlines"),
+        slot("verb", "Genel Kural (V1)", "waive"),
+        slot("complement", "Nesne + Koşul", "change fees automatically for affected passengers."),
+      ],
+    },
+    "present-continuous": {
+      en: "Because the airport is renovating Concourse C this summer, passengers are taking a temporary shuttle between gates.",
+      tr: "Havalimanı bu yaz C Salonunu yenilediği için yolcular kapılar arasında geçici bir servis kullanıyor.",
+      highlight: "are taking",
+      anchorClauseEn: "Because the airport is renovating Concourse C this summer,",
+      anchorLabelTr: "Bu yaz (geçici)",
+      timeContextTr:
+        "Sadece bu yaz dönemi boyunca yürürlükte olan geçici düzenlemeyi verir.",
+      negative: {
+        en: "The airport isn't closing Concourse C completely while crews replace the flooring.",
+        tr: "Ekipler zemini yenilerken havalimanı C Salonunu tamamen kapatmıyor.",
+        highlight: "isn't closing",
+      },
+      question: {
+        en: "Are passengers still taking a temporary shuttle while crews renovate Concourse C?",
+        tr: "Ekipler C Salonunu yenilerken yolcular hâlâ geçici servis mi kullanıyor?",
+        highlight: "Are...taking",
+      },
+      slots: [
+        slot("anchor", "Geçici Neden", "Because the airport is renovating Concourse C this summer,"),
+        slot("subject", "Özne", "passengers"),
+        slot("aux", "are", "are"),
+        slot("verb", "Süren Eylem (V-ing)", "taking"),
+        slot("complement", "Nesne", "a temporary shuttle between gates."),
+      ],
+    },
+    "future-simple": {
+      en: "As soon as our hotel sends the confirmation code, I will finalize the airport transfer and share the itinerary.",
+      tr: "Otelimiz onay kodunu gönderir göndermez havalimanı transferini kesinleştirip seyahat planını paylaşacağım.",
+      highlight: "will finalize",
+      anchorClauseEn: "As soon as our hotel sends the confirmation code,",
+      anchorLabelTr: "Onay gelir gelmez (V1!)",
+      timeContextTr:
+        "'As soon as' yan cümlesinde will kullanılmaz (V1); ana cümlede 'will + V1' gelir.",
+      negative: {
+        en: "I won't finalize the airport transfer until the hotel sends the confirmation code.",
+        tr: "Otel onay kodunu gönderene kadar havalimanı transferini kesinleştirmeyeceğim.",
+        highlight: "won't finalize",
+      },
+      question: {
+        en: "Will you share the itinerary as soon as the hotel sends the confirmation code?",
+        tr: "Otel onay kodunu gönderir göndermez seyahat planını paylaşacak mısın?",
+        highlight: "Will...share",
+      },
+      slots: [
+        slot("anchor", "Gelecek Çıpası (V1!)", "As soon as our hotel sends the confirmation code,"),
+        slot("subject", "Özne", "I"),
+        slot("aux", "will", "will"),
+        slot("verb", "Fiil (V1)", "finalize"),
+        slot("complement", "Nesne", "the airport transfer and share the itinerary."),
+      ],
+    },
+    "future-continuous": {
+      en: "While you wrap up your Friday shift in Seattle, we will be cruising at thirty-five thousand feet over the Atlantic.",
+      tr: "Sen Seattle'da cuma mesaini toparlarken biz Atlantik üzerinde otuz beş bin fitte uçuyor olacağız.",
+      highlight: "will be cruising",
+      anchorClauseEn: "While you wrap up your Friday shift in Seattle,",
+      anchorLabelTr: "Cuma mesaisi (V1!)",
+      timeContextTr:
+        "Gelecekteki iki eşzamanlı sahneyi sinematik kontrastla kurar.",
+      negative: {
+        en: "At five o'clock Friday, we won't be answering calls — we'll be flying over the Atlantic.",
+        tr: "Cuma saat beşte telefonlara bakıyor olmayacağız — Atlantik üzerinde uçuyor olacağız.",
+        highlight: "won't be answering",
+      },
+      question: {
+        en: "Will you already be cruising over the Atlantic while I finish my Friday shift?",
+        tr: "Ben cuma mesaimi bitirirken siz çoktan Atlantik üzerinde uçuyor olacak mısınız?",
+        highlight: "Will...be cruising",
+      },
+      slots: [
+        slot("anchor", "Paralel Gelecek (V1!)", "While you wrap up your Friday shift in Seattle,"),
+        slot("subject", "Özne", "we"),
+        slot("aux", "will be", "will be"),
+        slot("verb", "Akış Fiili (V-ing)", "cruising"),
+        slot("complement", "İrtifa + Konum", "at thirty-five thousand feet over the Atlantic."),
+      ],
+    },
+    "future-perfect": {
+      en: "By the time the conference kicks off on Monday morning, our international speakers will have cleared customs and checked in.",
+      tr: "Konferans pazartesi sabahı başladığında uluslararası konuşmacılarımız gümrükten geçmiş ve otele giriş yapmış olacaklar.",
+      highlight: "will have cleared",
+      anchorClauseEn: "By the time the conference kicks off on Monday morning,",
+      anchorLabelTr: "Pazartesi açılışı (V1!)",
+      timeContextTr:
+        "Açılış anından önce tamamlanmış olacak lojistik adımları güvenceye alır.",
+      negative: {
+        en: "By Monday morning, the late arrivals won't have recovered from jet lag yet.",
+        tr: "Pazartesi sabahına kadar geç gelenler henüz saat farkı yorgunluğunu atlatmış olmayacak.",
+        highlight: "won't have recovered",
+      },
+      question: {
+        en: "Will all international speakers have checked in by the time the conference kicks off?",
+        tr: "Konferans başladığında tüm uluslararası konuşmacılar otele giriş yapmış olacak mı?",
+        highlight: "Will...have checked",
+      },
+      slots: [
+        slot("anchor", "Son Tarih Çıpası (V1!)", "By the time the conference kicks off on Monday morning,"),
+        slot("subject", "Özne", "our international speakers"),
+        slot("aux", "will have", "will have"),
+        slot("verb", "Fiil (V3)", "cleared"),
+        slot("complement", "Sonuç", "customs and checked in."),
+      ],
+    },
+    "future-perfect-continuous": {
+      en: "By the time the connecting flight touches down in Austin, we will have been traveling door to door for nearly sixteen hours.",
+      tr: "Aktarmalı uçuş Austin'e indiğinde kapıdan kapıya neredeyse on altı saattir yolda oluyor olacağız.",
+      highlight: "will have been traveling",
+      anchorClauseEn: "By the time the connecting flight touches down in Austin,",
+      anchorLabelTr: "Austin inişi (V1!)",
+      timeContextTr:
+        "İniş anında dolacak toplam kapıdan kapıya seyahat süresini hesaplar.",
+      negative: {
+        en: "By noon, we won't have been sitting in the terminal for more than two hours.",
+        tr: "Öğlene kadar terminalde iki saatten fazla oturuyor olmayacağız.",
+        highlight: "won't have been sitting",
+      },
+      question: {
+        en: "Will we have been traveling for sixteen hours by the time we reach Austin?",
+        tr: "Austin'e ulaştığımızda on altı saattir yolda oluyor olacak mıyız?",
+        highlight: "Will...have been traveling",
+      },
+      slots: [
+        slot("anchor", "Gelecek Sınırı (V1!)", "By the time the connecting flight touches down in Austin,"),
+        slot("subject", "Özne", "we"),
+        slot("aux", "will have been", "will have been"),
+        slot("verb", "Akış Fiili (V-ing)", "traveling"),
+        slot("complement", "Süre", "door to door for nearly sixteen hours."),
+      ],
+    },
+  },
+  fitness: {
+    "past-perfect-continuous": {
+      en: "Before she finally qualified for the Boston marathon, Maya had been building her weekly mileage steadily for nearly two years.",
+      tr: "Sonunda Boston maratonuna katılma hakkı kazanmadan önce Maya neredeyse iki yıldır haftalık koşu mesafesini istikrarlı biçimde artırıyordu.",
+      highlight: "had been building",
+      anchorClauseEn: "Before she finally qualified for the Boston marathon,",
+      anchorLabelTr: "Barajı geçiş (V2)",
+      timeContextTr:
+        "Başarı anının arkasındaki 2 yıllık kesintisiz antrenman birikimini gösterir.",
+      negative: {
+        en: "Before she hired a coach, Maya hadn't been tracking her recovery sleep closely.",
+        tr: "Bir antrenörle çalışmadan önce Maya toparlanma uykusunu yakından takip etmiyordu.",
+        highlight: "hadn't been tracking",
+      },
+      question: {
+        en: "Had Maya been building her weekly mileage for two years before she qualified?",
+        tr: "Barajı geçmeden önce Maya iki yıldır haftalık mesafesini mi artırıyordu?",
+        highlight: "Had...been building",
+      },
+      slots: [
+        slot("anchor", "Geçmiş Sınır (V2)", "Before she finally qualified for the Boston marathon,"),
+        slot("subject", "Özne", "Maya"),
+        slot("aux", "had been", "had been"),
+        slot("verb", "Akış Fiili (V-ing)", "building"),
+        slot("complement", "Nesne + Süre", "her weekly mileage steadily for nearly two years."),
+      ],
+    },
+    "past-perfect": {
+      en: "By the time the starting horn sounded at dawn, every runner had already taped their race bib and warmed up.",
+      tr: "Şafakta başlangıç kornası çaldığında her koşucu göğüs numarasını çoktan takmış ve ısınmıştı.",
+      highlight: "had already taped",
+      anchorClauseEn: "By the time the starting horn sounded at dawn,",
+      anchorLabelTr: "Başlangıç kornası (V2)",
+      timeContextTr:
+        "Yarış startından önce bitmiş olan tüm hazırlıkları netleştirir.",
+      negative: {
+        en: "By the time the race started, several newcomers hadn't checked the water-station map.",
+        tr: "Yarış başladığında bazı yeni katılımcılar su istasyonu haritasına bakmamıştı.",
+        highlight: "hadn't checked",
+      },
+      question: {
+        en: "Had every runner already warmed up by the time the starting horn sounded?",
+        tr: "Başlangıç kornası çaldığında her koşucu çoktan ısınmış mıydı?",
+        highlight: "Had...warmed up",
+      },
+      slots: [
+        slot("anchor", "Geçmiş Çıpa (V2)", "By the time the starting horn sounded at dawn,"),
+        slot("subject", "Özne", "every runner"),
+        slot("aux", "had already", "had already"),
+        slot("verb", "Fiil (V3)", "taped"),
+        slot("complement", "Hazırlık", "their race bib and warmed up."),
+      ],
+    },
+    "past-continuous": {
+      en: "While the runners were climbing the steepest hill at mile nine, volunteers were handing out cold electrolyte cups along the curb.",
+      tr: "Koşucular dokuzuncu mildeki en dik yokuşu tırmanırken gönüllüler kaldırım boyunca soğuk elektrolit bardakları dağıtıyordu.",
+      highlight: "were climbing",
+      anchorClauseEn: "While the runners were climbing the steepest hill at mile nine,",
+      anchorLabelTr: "Dokuzuncu mil yokuşu",
+      timeContextTr:
+        "Yarış sırasında eşzamanlı akan iki hareketli sahneyi yan yana kurar.",
+      negative: {
+        en: "The lead pack wasn't slowing down even while they were climbing the hill at mile nine.",
+        tr: "Öncü grup dokuzuncu mildeki yokuşu tırmanırken bile yavaşlamıyordu.",
+        highlight: "wasn't slowing down",
+      },
+      question: {
+        en: "Were volunteers handing out electrolyte cups while the runners were climbing the hill?",
+        tr: "Koşucular yokuşu tırmanırken gönüllüler elektrolit bardakları mı dağıtıyordu?",
+        highlight: "Were...handing out",
+      },
+      slots: [
+        slot("anchor", "Eşzamanlı Akış", "While the runners were climbing the steepest hill at mile nine,"),
+        slot("subject", "Özne", "volunteers"),
+        slot("aux", "were", "were"),
+        slot("verb", "Paralel Akış (V-ing)", "handing out"),
+        slot("complement", "Nesne + Yer", "cold electrolyte cups along the curb."),
+      ],
+    },
+    "past-simple": {
+      en: "As soon as she crossed the finish line under four hours, her teammates cheered and wrapped a foil blanket around her shoulders.",
+      tr: "Dört saatin altında bitiş çizgisini geçer geçmez takım arkadaşları tezahürat yaptı ve omuzlarına termal battaniye sardı.",
+      highlight: "cheered",
+      anchorClauseEn: "As soon as she crossed the finish line under four hours,",
+      anchorLabelTr: "Bitiş çizgisi",
+      timeContextTr:
+        "Bitiş anında peş peşe yaşanan iki canlı geçmiş olayı bağlar.",
+      negative: {
+        en: "She didn't stop walking right away after she crossed the finish line.",
+        tr: "Bitiş çizgisini geçtikten hemen sonra yürümeyi bırakmadı.",
+        highlight: "didn't stop",
+      },
+      question: {
+        en: "Did her teammates cheer as soon as she crossed the finish line?",
+        tr: "Bitiş çizgisini geçer geçmez takım arkadaşları tezahürat yaptı mı?",
+        highlight: "Did...cheer",
+      },
+      slots: [
+        slot("anchor", "Önceki Olay (V2)", "As soon as she crossed the finish line under four hours,"),
+        slot("subject", "Özne", "her teammates"),
+        slot("verb", "Ana Fiil (V2)", "cheered"),
+        slot("complement", "Devamı", "and wrapped a foil blanket around her shoulders."),
+      ],
+    },
+    "present-perfect-continuous": {
+      en: "Ever since his physical therapist adjusted his running form, David has been finishing long runs without any ankle pain.",
+      tr: "Fizyoterapisti koşu formunu düzelttiğinden beri David uzun koşuları hiç bilek ağrısı olmadan bitiriyor.",
+      highlight: "has been finishing",
+      anchorClauseEn: "Ever since his physical therapist adjusted his running form,",
+      anchorLabelTr: "Form düzeltmesinden beri",
+      timeContextTr:
+        "Geçmişteki değişiklikten bugüne kesintisiz devam eden olumlu sonucu anlatır.",
+      negative: {
+        en: "David hasn't been skipping his post-run mobility drills since he changed his form.",
+        tr: "Formunu değiştirdiğinden beri David koşu sonrası esneme egzersizlerini aksatmıyor.",
+        highlight: "hasn't been skipping",
+      },
+      question: {
+        en: "Has David been finishing long runs pain-free since his therapist adjusted his form?",
+        tr: "Terapisti formunu düzelttiğinden beri David uzun koşuları ağrısız mı bitiriyor?",
+        highlight: "Has...been finishing",
+      },
+      slots: [
+        slot("anchor", "Başlangıç Çıpası", "Ever since his physical therapist adjusted his running form,"),
+        slot("subject", "Özne", "David"),
+        slot("aux", "has been", "has been"),
+        slot("verb", "Akış Fiili (V-ing)", "finishing"),
+        slot("complement", "Sonuç", "long runs without any ankle pain."),
+      ],
+    },
+    "present-perfect": {
+      en: "Since our company launched a wellness challenge in March, more than forty employees have signed up for the city 5K.",
+      tr: "Şirketimiz mart ayında sağlıklı yaşam meydan okumasını başlattığından beri kırktan fazla çalışan şehir 5K koşusuna kaydoldu.",
+      highlight: "have signed up",
+      anchorClauseEn: "Since our company launched a wellness challenge in March,",
+      anchorLabelTr: "Mart başlangıcından beri",
+      timeContextTr:
+        "Marttan bugüne kadar biriken somut katılım sayısını verir.",
+      negative: {
+        en: "Only a few beginners haven't picked up their race packets from the front desk yet.",
+        tr: "Yalnızca birkaç yeni katılımcı yarış paketini resepsiyondan henüz almadı.",
+        highlight: "haven't picked up",
+      },
+      question: {
+        en: "How many employees have signed up for the city 5K since March?",
+        tr: "Marttan beri kaç çalışan şehir 5K koşusuna kaydoldu?",
+        highlight: "have signed up",
+      },
+      slots: [
+        slot("anchor", "Başlangıç Noktası", "Since our company launched a wellness challenge in March,"),
+        slot("subject", "Özne", "more than forty employees"),
+        slot("aux", "have", "have"),
+        slot("verb", "Fiil (V3)", "signed up"),
+        slot("complement", "Hedef", "for the city 5K."),
+      ],
+    },
+    "present-simple": {
+      en: "Whenever athletes increase their weekly mileage too quickly, minor tendon injuries show up almost immediately.",
+      tr: "Sporcular haftalık mesafelerini çok hızlı artırdıklarında küçük tendon sakatlıkları neredeyse anında ortaya çıkar.",
+      highlight: "show up",
+      anchorClauseEn: "Whenever athletes increase their weekly mileage too quickly,",
+      anchorLabelTr: "Her aşırı yüklenmede",
+      timeContextTr:
+        "Spor biliminde her zaman geçerli sebep-sonuç kuralını anlatır.",
+      negative: {
+        en: "Experienced coaches don't raise weekly mileage by more than ten percent at once.",
+        tr: "Deneyimli antrenörler haftalık mesafeyi tek seferde yüzde ondan fazla artırmaz.",
+        highlight: "don't raise",
+      },
+      question: {
+        en: "Do tendon injuries really show up whenever athletes ramp up mileage too fast?",
+        tr: "Sporcular mesafeyi çok hızlı artırdığında tendon sakatlıkları gerçekten hemen çıkar mı?",
+        highlight: "Do...show up",
+      },
+      slots: [
+        slot("anchor", "Genel Koşul", "Whenever athletes increase their weekly mileage too quickly,"),
+        slot("subject", "Özne", "minor tendon injuries"),
+        slot("verb", "Genel Sonuç (V1)", "show up"),
+        slot("complement", "Zarf", "almost immediately."),
+      ],
+    },
+    "present-continuous": {
+      en: "While the outdoor track is undergoing repairs this month, our club is doing speed intervals along the lakefront path.",
+      tr: "Açık pist bu ay onarımdan geçerken kulübümüz hız intervallerini göl kenarı parkurunda yapıyor.",
+      highlight: "is doing",
+      anchorClauseEn: "While the outdoor track is undergoing repairs this month,",
+      anchorLabelTr: "Bu ayki onarım",
+      timeContextTr:
+        "Sadece bu aya özgü geçici antrenman değişikliğini anlatır.",
+      negative: {
+        en: "Our club isn't canceling Tuesday track nights while the stadium is under repair.",
+        tr: "Stadyum onarımdayken kulübümüz salı akşamı hız antrenmanlarını iptal etmiyor.",
+        highlight: "isn't canceling",
+      },
+      question: {
+        en: "Where is your club doing speed intervals while the track is undergoing repairs?",
+        tr: "Pist onarımdan geçerken kulübünüz hız intervallerini nerede yapıyor?",
+        highlight: "is...doing",
+      },
+      slots: [
+        slot("anchor", "Geçici Süreç", "While the outdoor track is undergoing repairs this month,"),
+        slot("subject", "Özne", "our club"),
+        slot("aux", "is", "is"),
+        slot("verb", "Geçici Eylem (V-ing)", "doing"),
+        slot("complement", "Yer", "speed intervals along the lakefront path."),
+      ],
+    },
+    "future-simple": {
+      en: "Once the heat advisory lifts later this evening, I will lace up my sneakers and head out for an easy four-mile jog.",
+      tr: "Bu akşam sıcaklık uyarısı kalkar kalkmaz spor ayakkabılarımı bağlayıp rahat bir dört millik koşuya çıkacağım.",
+      highlight: "will lace up",
+      anchorClauseEn: "Once the heat advisory lifts later this evening,",
+      anchorLabelTr: "Uyarı kalkınca (V1!)",
+      timeContextTr:
+        "'Once + V1' yan cümlesi gelecek koşulunu verir; ana karar 'will + V1' ile gelir.",
+      negative: {
+        en: "I won't run outdoors today if the heat advisory stays in effect.",
+        tr: "Sıcaklık uyarısı yürürlükte kalırsa bugün açık havada koşmayacağım.",
+        highlight: "won't run",
+      },
+      question: {
+        en: "Will you head out for a jog once the heat advisory lifts this evening?",
+        tr: "Bu akşam sıcaklık uyarısı kalkınca koşuya çıkacak mısın?",
+        highlight: "Will...head out",
+      },
+      slots: [
+        slot("anchor", "Gelecek Çıpası (V1!)", "Once the heat advisory lifts later this evening,"),
+        slot("subject", "Özne", "I"),
+        slot("aux", "will", "will"),
+        slot("verb", "Fiil (V1)", "lace up"),
+        slot("complement", "Plan", "my sneakers and head out for an easy four-mile jog."),
+      ],
+    },
+    "future-continuous": {
+      en: "While the rest of the neighborhood is still brewing coffee on Saturday morning, our pace group will be cruising past the bay bridge.",
+      tr: "Cumartesi sabahı mahallenin geri kalanı hâlâ kahve demlerken tempo grubumuz körfez köprüsünü geçiyor olacak.",
+      highlight: "will be cruising",
+      anchorClauseEn: "While the rest of the neighborhood is still brewing coffee on Saturday morning,",
+      anchorLabelTr: "Cumartesi sabahı",
+      timeContextTr:
+        "Cumartesi sabahı eşzamanlı akacak hareketli koşu sahnesini çizer.",
+      negative: {
+        en: "At six thirty Saturday, our pace group won't be lingering at the trailhead.",
+        tr: "Cumartesi altı buçukta tempo grubumuz parkur başında oyalanıyor olmayacak.",
+        highlight: "won't be lingering",
+      },
+      question: {
+        en: "Will your pace group be running past the bay bridge early Saturday morning?",
+        tr: "Cumartesi sabah erken saatte tempo grubunuz körfez köprüsünden geçiyor olacak mı?",
+        highlight: "Will...be running",
+      },
+      slots: [
+        slot("anchor", "Paralel Gelecek", "While the rest of the neighborhood is still brewing coffee on Saturday morning,"),
+        slot("subject", "Özne", "our pace group"),
+        slot("aux", "will be", "will be"),
+        slot("verb", "Akış Fiili (V-ing)", "cruising"),
+        slot("complement", "Konum", "past the bay bridge."),
+      ],
+    },
+    "future-perfect": {
+      en: "By the time race weekend arrives in October, our whole training group will have completed three twenty-mile practice runs.",
+      tr: "Ekimde yarış hafta sonu geldiğinde tüm antrenman grubumuz üç adet yirmi millik deneme koşusunu tamamlamış olacak.",
+      highlight: "will have completed",
+      anchorClauseEn: "By the time race weekend arrives in October,",
+      anchorLabelTr: "Ekim yarış hafta sonu (V1!)",
+      timeContextTr:
+        "Yarış tarihine varıldığında bitirilmiş olacak kilometre taşını belirler.",
+      negative: {
+        en: "By the end of September, we won't have started our final taper week yet.",
+        tr: "Eylül sonuna kadar son yük azaltma haftamıza henüz başlamış olmayacağız.",
+        highlight: "won't have started",
+      },
+      question: {
+        en: "Will your training group have completed three twenty-mile runs by October?",
+        tr: "Ekime kadar antrenman grubunuz üç yirmi millik koşuyu tamamlamış olacak mı?",
+        highlight: "Will...have completed",
+      },
+      slots: [
+        slot("anchor", "Son Tarih Çıpası (V1!)", "By the time race weekend arrives in October,"),
+        slot("subject", "Özne", "our whole training group"),
+        slot("aux", "will have", "will have"),
+        slot("verb", "Fiil (V3)", "completed"),
+        slot("complement", "Hedef", "three twenty-mile practice runs."),
+      ],
+    },
+    "future-perfect-continuous": {
+      en: "By next June, our Saturday cycling crew will have been riding the coastal loop together for four consecutive summers.",
+      tr: "Gelecek haziranda cumartesi bisiklet ekibimiz art arda dört yazdır kıyı parkurunu birlikte sürüyor olacak.",
+      highlight: "will have been riding",
+      anchorClauseEn: "By next June,",
+      anchorLabelTr: "Gelecek Haziran",
+      timeContextTr:
+        "Gelecek Haziran dönüm noktasında 4 yazlık kesintisiz spor geleneğini vurgular.",
+      negative: {
+        en: "By next June, the newest members won't have been riding with the crew for a full year yet.",
+        tr: "Gelecek haziranda en yeni üyeler henüz tam bir yıldır ekiple sürüyor olmayacak.",
+        highlight: "won't have been riding",
+      },
+      question: {
+        en: "By next June, will your cycling crew have been riding the coastal loop for four summers?",
+        tr: "Gelecek haziranda bisiklet ekibiniz dört yazdır kıyı parkurunu birlikte sürüyor olacak mı?",
+        highlight: "will...have been riding",
+      },
+      slots: [
+        slot("anchor", "Gelecek Dönüm Noktası", "By next June,"),
+        slot("subject", "Özne", "our Saturday cycling crew"),
+        slot("aux", "will have been", "will have been"),
+        slot("verb", "Akış Fiili (V-ing)", "riding"),
+        slot("complement", "Rota + Süre", "the coastal loop together for four consecutive summers."),
       ],
     },
   },

@@ -1,4 +1,20 @@
 import type { AudioQuizStats } from "./audio-quiz";
+import {
+  computeConnectedSpeechStats,
+  createEmptyConnectedSpeechProgress,
+  type ConnectedSpeechProgressSnapshot,
+} from "./connected-speech";
+import { DIALOGUE_SCENARIOS } from "./dialogue-data";
+import type { DialogueProgressSnapshot } from "./dialogue-types";
+import {
+  computeDialogueStats,
+  createEmptyDialogueProgress,
+} from "./dialogue-voices";
+import {
+  computeGradedReadingsStats,
+  createEmptyGradedReadingsProgress,
+  type GradedReadingsProgressSnapshot,
+} from "./graded-readings";
 import { computeGrammarStats, getNextRecommendedUnit } from "./grammar-curriculum";
 import {
   countInteractiveLabsProgress,
@@ -13,9 +29,32 @@ import {
   LISTENING_PASSAGES,
   type ListeningComprehensionProgress,
 } from "./listening-comprehension";
+import {
+  computeMinimalPairsStats,
+  createEmptyMinimalPairsProgress,
+  MINIMAL_PAIR_GROUPS,
+  type MinimalPairsProgressSnapshot,
+} from "./minimal-pairs";
+import {
+  computeQuickResponseStats,
+  createEmptyQuickResponseProgress,
+  type QuickResponseProgressSnapshot,
+} from "./quick-response";
+import { REAL_MEDIA_CLIP_IDS } from "./real-media-meta";
+import {
+  computeRealMediaStats,
+  createEmptyRealMediaProgress,
+} from "./real-media-engine";
+import type { RealMediaProgressSnapshot } from "./real-media-types";
 import type { DeckId } from "./types";
 
 export type HomeFeatureId =
+  | "real-media"
+  | "dialogue-studio"
+  | "connected-speech"
+  | "minimal-pairs"
+  | "quick-response"
+  | "graded-readings"
   | "grammar-roadmap"
   | "grammar-studio"
   | "grammar-labs"
@@ -38,6 +77,12 @@ export interface HomeHubMetricsInput {
   grammarLabSnapshot: GrammarLabSnapshot;
   interactiveLabsSnapshot: InteractiveLabsProgressSnapshot;
   listeningProgress: ListeningComprehensionProgress;
+  dialogueProgress?: DialogueProgressSnapshot;
+  connectedSpeechProgress?: ConnectedSpeechProgressSnapshot;
+  minimalPairsProgress?: MinimalPairsProgressSnapshot;
+  quickResponseProgress?: QuickResponseProgressSnapshot;
+  gradedReadingsProgress?: GradedReadingsProgressSnapshot;
+  realMediaProgress?: RealMediaProgressSnapshot;
   audioQuizStats: AudioQuizStats;
   totalLexiconCount: number;
 }
@@ -60,6 +105,26 @@ export function buildHomeFeatureSummaries(
     input.interactiveLabsSnapshot
   );
   const listeningStats = computeListeningStats(input.listeningProgress);
+  const dialogueStats = computeDialogueStats(
+    input.dialogueProgress ?? createEmptyDialogueProgress(),
+    DIALOGUE_SCENARIOS
+  );
+  const connectedSpeechStats = computeConnectedSpeechStats(
+    input.connectedSpeechProgress ?? createEmptyConnectedSpeechProgress()
+  );
+  const minimalPairsStats = computeMinimalPairsStats(
+    input.minimalPairsProgress ?? createEmptyMinimalPairsProgress()
+  );
+  const quickResponseStats = computeQuickResponseStats(
+    input.quickResponseProgress ?? createEmptyQuickResponseProgress()
+  );
+  const gradedReadingsStats = computeGradedReadingsStats(
+    input.gradedReadingsProgress ?? createEmptyGradedReadingsProgress()
+  );
+  const realMediaStats = computeRealMediaStats(
+    input.realMediaProgress ?? createEmptyRealMediaProgress(),
+    REAL_MEDIA_CLIP_IDS
+  );
 
   const audioAccuracy =
     input.audioQuizStats.totalAnswered > 0
@@ -69,6 +134,59 @@ export function buildHomeFeatureSummaries(
             100
         )
       : null;
+
+  const realMediaHasProgress =
+    realMediaStats.completedCount > 0 || realMediaStats.listenedCount > 0;
+  const realMediaMeta =
+    realMediaStats.completedCount > 0
+      ? `${realMediaStats.completedCount}/${realMediaStats.totalClips} dinlendi · YouTube`
+      : realMediaStats.listenedCount > 0
+        ? `${realMediaStats.listenedCount}/${realMediaStats.totalClips} başlandı · YouTube`
+        : `${realMediaStats.totalClips} YouTube kesiti · Sesli kitap`;
+
+  const dialogueHasProgress = dialogueStats.completedCount > 0;
+  const dialogueMeta = dialogueHasProgress
+    ? `${dialogueStats.completedCount}/${dialogueStats.totalScenarios} tamamlandı · Çift ses`
+    : `${dialogueStats.totalScenarios} ABD diyalogu · A1–C2`;
+
+  const connectedHasProgress =
+    connectedSpeechStats.decodedCount > 0 || connectedSpeechStats.attempts > 0;
+  const connectedMeta =
+    connectedSpeechStats.decodedCount > 0
+      ? `${connectedSpeechStats.decodedCount}/${connectedSpeechStats.total} çözüldü${
+          connectedSpeechStats.accuracyPercent !== null
+            ? ` · %${connectedSpeechStats.accuracyPercent}`
+            : ""
+        }`
+      : `${connectedSpeechStats.total} ABD kalıbı · Kulak çözümü`;
+
+  const minimalPairsHasProgress =
+    minimalPairsStats.masteredCount > 0 || minimalPairsStats.attempts > 0;
+  const minimalPairsMeta =
+    minimalPairsStats.masteredCount > 0
+      ? `${minimalPairsStats.masteredCount}/${minimalPairsStats.totalPairs} çift${
+          minimalPairsStats.accuracyPercent !== null
+            ? ` · %${minimalPairsStats.accuracyPercent}`
+            : ""
+        }`
+      : `${minimalPairsStats.totalPairs} çift · ${MINIMAL_PAIR_GROUPS.length} ses`;
+
+  const quickResponseHasProgress =
+    quickResponseStats.completedCount > 0 ||
+    quickResponseStats.practicedCount > 0;
+  const quickResponseMeta =
+    quickResponseStats.completedCount > 0
+      ? `${quickResponseStats.completedCount}/${quickResponseStats.total} refleks${
+          quickResponseStats.avgBestScore !== null
+            ? ` · %${quickResponseStats.avgBestScore}`
+            : ""
+        }`
+      : `${quickResponseStats.total} ABD durumu · 3 sn refleks`;
+
+  const readingsHasProgress = gradedReadingsStats.completedCount > 0;
+  const readingsMeta = readingsHasProgress
+    ? `${gradedReadingsStats.completedCount}/${gradedReadingsStats.total} okundu · A1–C2`
+    : `${gradedReadingsStats.total} ABD okuma · A1–C2`;
 
   const grammarHasProgress =
     grammarStats.completedUnits > 0 || grammarStats.solvedExercises > 0;
@@ -105,6 +223,48 @@ export function buildHomeFeatureSummaries(
       : "4 şık · Sesli test";
 
   return [
+    {
+      id: "real-media",
+      title: "Gerçek Medya · YouTube",
+      meta: realMediaMeta,
+      tone: realMediaHasProgress ? "teal" : "neutral",
+      hasProgress: realMediaHasProgress,
+    },
+    {
+      id: "dialogue-studio",
+      title: "Diyalog & Rol Yapma",
+      meta: dialogueMeta,
+      tone: dialogueHasProgress ? "teal" : "neutral",
+      hasProgress: dialogueHasProgress,
+    },
+    {
+      id: "connected-speech",
+      title: "Hızlı Konuşma Çözücü",
+      meta: connectedMeta,
+      tone: connectedHasProgress ? "teal" : "neutral",
+      hasProgress: connectedHasProgress,
+    },
+    {
+      id: "minimal-pairs",
+      title: "Minimal Çiftler Labı",
+      meta: minimalPairsMeta,
+      tone: minimalPairsHasProgress ? "teal" : "neutral",
+      hasProgress: minimalPairsHasProgress,
+    },
+    {
+      id: "quick-response",
+      title: "Ne Dersin? · Refleks",
+      meta: quickResponseMeta,
+      tone: quickResponseHasProgress ? "teal" : "neutral",
+      hasProgress: quickResponseHasProgress,
+    },
+    {
+      id: "graded-readings",
+      title: "ABD Okuma Parçaları",
+      meta: readingsMeta,
+      tone: readingsHasProgress ? "teal" : "neutral",
+      hasProgress: readingsHasProgress,
+    },
     {
       id: "grammar-roadmap",
       title: "Gramer Yolu",

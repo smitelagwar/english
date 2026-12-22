@@ -507,7 +507,7 @@ export const GRAMMAR_UNITS_A2: readonly GrammarUnit[] = [
         context: "Söz verme",
       },
       {
-        en: "She's going to take a Spanish course this fall.",
+        en: "She is going to take a Spanish course this fall.",
         tr: "Bu sonbahar İspanyolca kursuna yazılacak.",
         highlight: "is going to take",
         context: "Önceden niyet",

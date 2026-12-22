@@ -84,6 +84,7 @@ import { cn } from "@/lib/utils";
 export interface ListeningComprehensionViewProps {
   settings: EnglishSettings;
   settingsOpen?: boolean;
+  isTabActive?: boolean;
   resolvedTheme?: ResolvedTheme;
   onToggleTheme?: () => void;
   onBackToHome?: () => void;
@@ -118,6 +119,7 @@ export const ListeningComprehensionView = memo(
   function ListeningComprehensionView({
     settings,
     settingsOpen = false,
+    isTabActive = true,
     resolvedTheme,
     onToggleTheme,
     onBackToHome,
@@ -285,6 +287,13 @@ export const ListeningComprehensionView = memo(
         setSingleSentenceIdx(null);
       }
     }, []);
+
+    // KeepAlive sekmesi arka plana geçtiğinde devam eden sesli okumayı hemen durdur
+    useEffect(() => {
+      if (!isTabActive) {
+        stopPassageAudio();
+      }
+    }, [isTabActive, stopPassageAudio]);
 
     const playPassageSequentially = useCallback(
       (
@@ -715,6 +724,7 @@ export const ListeningComprehensionView = memo(
     // Masaüstü klavye kısayolları: Space/R tümünü dinle, 1-3 şık seç, Enter/Sağ Ok sonraki
     useEffect(() => {
       if (
+        !isTabActive ||
         viewMode !== "practice" ||
         settingsOpen ||
         optionsOpen ||
@@ -774,6 +784,7 @@ export const ListeningComprehensionView = memo(
       handleNext,
       handleSelectOption,
       handleToggleMainAudio,
+      isTabActive,
       optionsOpen,
       passage,
       selectedChoice,

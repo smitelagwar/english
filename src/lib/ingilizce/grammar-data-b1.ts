@@ -289,7 +289,7 @@ export const GRAMMAR_UNITS_B1: readonly GrammarUnit[] = [
         context: "How long",
       },
       {
-        en: "She's been trying to reach customer support for forty minutes.",
+        en: "She has been trying to reach customer support for forty minutes.",
         tr: "Kırk dakikadır müşteri hizmetlerine ulaşmaya çalışıyor.",
         highlight: "has been trying",
         context: "Süreç vurgusu",

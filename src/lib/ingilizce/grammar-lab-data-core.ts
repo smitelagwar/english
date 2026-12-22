@@ -1,3 +1,8 @@
+import {
+  EXTRA_AUDIO_PATTERN_ITEMS,
+  EXTRA_MEANING_FIRST_ITEMS,
+  EXTRA_MINIMAL_PAIR_DRILLS,
+} from "./grammar-lab-expansions-methods";
 import type {
   AudioPatternItem,
   MeaningFirstItem,
@@ -598,6 +603,7 @@ export const MEANING_FIRST_ITEMS: readonly MeaningFirstItem[] = [
     contrastTagA: "Düz sıralama",
     contrastTagB: "Devrik vurgu (Inversion)",
   },
+  ...EXTRA_MEANING_FIRST_ITEMS,
 ];
 
 /**
@@ -1228,6 +1234,7 @@ export const MINIMAL_PAIR_DRILLS: readonly MinimalPairDrillItem[] = [
     shiftExplanationTr:
       "Üst düzey İngilizcede “disinterested” “ilgisiz” değil, “tarafsız/nesnel” demektir; “ilgisiz/meraksız” için “uninterested” kullanılır.",
   },
+  ...EXTRA_MINIMAL_PAIR_DRILLS,
 ];
 
 /**
@@ -1613,4 +1620,5 @@ export const AUDIO_PATTERN_ITEMS: readonly AudioPatternItem[] = [
     meaningTr: "Argümanı o denli berraktı ki şüpheciler bile hak verdi.",
     earTipTr: "“Such + be + isim öbeği + that” — yüksek edebi/akademik vurgu için kusursuz ritim.",
   },
+  ...EXTRA_AUDIO_PATTERN_ITEMS,
 ];

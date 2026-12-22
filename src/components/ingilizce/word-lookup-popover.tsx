@@ -2037,7 +2037,9 @@ export const InteractiveSentence = memo(function InteractiveSentence({
                       });
                     }}
                     className={cn(
-                      "inline cursor-pointer select-none [-webkit-touch-callout:none] rounded-[5px] bg-transparent px-[1.5px] -mx-[1.5px] align-baseline text-inherit [font:inherit] [text-decoration:inherit] transition-[background-color,color,opacity,box-shadow] duration-150 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
+                      "inline cursor-pointer select-none [-webkit-touch-callout:none] rounded-[5px] bg-transparent px-[1.5px] -mx-[1.5px] align-baseline text-inherit [font:inherit] [text-decoration:inherit] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
+                      effectiveActiveWordIndex === null &&
+                        "transition-[background-color,color,opacity,box-shadow] duration-150",
                       isRangeLocked ? "touch-none" : "touch-pan-y",
                       !isSelected &&
                         !isWordInRange &&
@@ -2210,7 +2212,9 @@ export const InteractiveSentence = memo(function InteractiveSentence({
               }
             }}
             className={cn(
-              "inline cursor-pointer select-none [-webkit-touch-callout:none] rounded-[6px] px-[2px] -mx-[2px] align-baseline transition-[background-color,color,opacity,box-shadow] duration-150",
+              "inline cursor-pointer select-none [-webkit-touch-callout:none] rounded-[6px] px-[2px] -mx-[2px] align-baseline",
+              effectiveActiveWordIndex === null &&
+                "transition-[background-color,color,opacity,box-shadow] duration-150",
               isRangeLocked ? "touch-none" : "touch-pan-y",
               "focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
               !isWordInRange && toneClass,

@@ -842,8 +842,7 @@ export const LISTENING_PASSAGES_A1_A2: readonly ListeningPassage[] = [
       {
         en: "I ordered a simple wooden desk online last Monday.",
         breathGroups: [
-          "I ordered a simple wooden desk",
-          "online",
+          "I ordered a simple wooden desk online",
           "last Monday.",
         ],
         tr: "Geçen pazartesi internetten sade bir ahşap çalışma masası sipariş ettim.",
@@ -1809,8 +1808,7 @@ export const LISTENING_PASSAGES_A1_A2: readonly ListeningPassage[] = [
       {
         en: "I found a used commuter bike online listed for two hundred dollars.",
         breathGroups: [
-          "I found a used commuter bike",
-          "online",
+          "I found a used commuter bike online",
           "listed for two hundred dollars.",
         ],
         tr: "İnternette iki yüz dolara ilan verilmiş ikinci el bir şehir bisikleti buldum.",
