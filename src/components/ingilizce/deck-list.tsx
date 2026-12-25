@@ -50,8 +50,10 @@ import type {
   DeckOrder,
   EnglishSettings,
   LexiconBundle,
+  MasteryStatus,
   ProgressRecord,
 } from "@/lib/ingilizce/types";
+import type { WeakContextScope } from "@/lib/ingilizce/weak-context-engine";
 import { cn } from "@/lib/utils";
 import { HomeHubView } from "./home-hub-view";
 import { PWAInstallButton } from "./pwa-controls";
@@ -98,6 +100,12 @@ const RealMediaStudioView = lazy(() =>
   }))
 );
 
+const WeakContextStudioView = lazy(() =>
+  import("./weak-context-studio-view").then((mod) => ({
+    default: mod.WeakContextStudioView,
+  }))
+);
+
 export type HomeStudyMode = "cards" | "audio-quiz";
 export type AudioQuizWorkspaceTab =
   | "words"
@@ -107,7 +115,8 @@ export type AudioQuizWorkspaceTab =
   | "minimal-pairs"
   | "quick-response"
   | "readings"
-  | "real-media";
+  | "real-media"
+  | "weak-context";
 
 const numberFmt = new Intl.NumberFormat("tr-TR");
 
@@ -201,6 +210,10 @@ export interface DeckListProps {
   onOpenList: () => void;
   onOpenGrammar: () => void;
   onOpenSettings: () => void;
+  weakContextInitialScope?: WeakContextScope | null;
+  weakContextSyncKey?: number;
+  onOpenWeakContext?: (scope?: WeakContextScope) => void;
+  onMarkWordStatus?: (id: string, status: MasteryStatus) => void;
   onRealMediaFullscreenChange?: (fullscreen: boolean) => void;
 }
 
@@ -239,6 +252,10 @@ export const DeckList = memo(function DeckList({
   onOpenList,
   onOpenGrammar,
   onOpenSettings,
+  weakContextInitialScope = null,
+  weakContextSyncKey = 0,
+  onOpenWeakContext,
+  onMarkWordStatus,
   onRealMediaFullscreenChange,
 }: DeckListProps) {
   const localComputed = useMemo(() => {
@@ -369,6 +386,10 @@ export const DeckList = memo(function DeckList({
   const handleOpenWeak = useCallback(
     () => onSelectDeck("WEAK"),
     [onSelectDeck]
+  );
+  const handleOpenWeakContextHome = useCallback(
+    () => onOpenWeakContext?.(),
+    [onOpenWeakContext]
   );
 
   const accuracyPct =
@@ -586,6 +607,9 @@ export const DeckList = memo(function DeckList({
               onResumeDeck={onResumeDeck}
               onSelectDeck={onSelectDeck}
               onOpenWeak={handleOpenWeak}
+              onOpenWeakContext={
+                onOpenWeakContext ? handleOpenWeakContextHome : undefined
+              }
               onOpenFeature={onOpenFeature}
               onChangeDirection={onChangeDirection}
               onChangeOrder={onChangeOrder}
@@ -837,6 +861,36 @@ export const DeckList = memo(function DeckList({
                     onOpenSettings={onOpenSettings}
                     onPlayerViewChange={setRealMediaPlayerOpen}
                     onFullscreenChange={handleRealMediaFullscreenChange}
+                  />
+                </Suspense>
+              ) : audioSubTab === "weak-context" ? (
+                <Suspense
+                  fallback={
+                    <div
+                      aria-busy="true"
+                      className="flex min-h-[260px] w-full items-center justify-center"
+                    >
+                      <div className="h-6 w-6 animate-spin rounded-full border-2 border-foreground/15 border-t-foreground/65" />
+                    </div>
+                  }
+                >
+                  <WeakContextStudioView
+                    bundle={bundle}
+                    progress={progress}
+                    customWeakWords={customWeakWords}
+                    settings={settings}
+                    resolvedTheme={resolvedTheme}
+                    isTabActive={isTabActive}
+                    settingsOpen={settingsOpen}
+                    initialScope={weakContextInitialScope}
+                    scopeSyncKey={weakContextSyncKey}
+                    onMarkWordStatus={onMarkWordStatus ?? (() => {})}
+                    onToggleTheme={onToggleTheme}
+                    onBackToHome={() => {
+                      stopSpeech();
+                      onChangeHomeMode("cards");
+                    }}
+                    onOpenSettings={onOpenSettings}
                   />
                 </Suspense>
               ) : (

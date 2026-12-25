@@ -1,0 +1,307 @@
+{
+  "id": "rm-mov-04",
+  "segments": [
+    {
+      "id": "rm-mov-04-s1",
+      "startSec": 6.7,
+      "endSec": 11.5,
+      "speaker": "Cobb",
+      "en": "What are you doing? It's too soon!",
+      "tr": "Ne yapıyorsun? Henüz çok erken!",
+      "wordTimings": [
+        [
+          6.7,
+          7.404
+        ],
+        [
+          7.404,
+          8.008
+        ],
+        [
+          8.008,
+          8.612
+        ],
+        [
+          8.612,
+          9.409
+        ],
+        [
+          9.589,
+          10.193
+        ],
+        [
+          10.193,
+          10.797
+        ],
+        [
+          10.797,
+          11.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-04-s2",
+      "startSec": 11.6,
+      "endSec": 13.44,
+      "speaker": "Arthur",
+      "en": "I know, but the dream's collapsing.",
+      "tr": "Biliyorum ama rüya çöküyor.",
+      "wordTimings": [
+        [
+          11.6,
+          11.742
+        ],
+        [
+          11.742,
+          12.016
+        ],
+        [
+          12.156,
+          12.391
+        ],
+        [
+          12.391,
+          12.626
+        ],
+        [
+          12.626,
+          12.971
+        ],
+        [
+          12.971,
+          13.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-04-s3",
+      "startSec": 13.64,
+      "endSec": 15.5,
+      "speaker": "Cobb",
+      "en": "Try to keep Saito under a little bit longer.",
+      "tr": "Saito'yu biraz daha rüyada tutmaya çalış.",
+      "wordTimings": [
+        [
+          13.64,
+          13.823
+        ],
+        [
+          13.823,
+          13.973
+        ],
+        [
+          13.973,
+          14.186
+        ],
+        [
+          14.186,
+          14.428
+        ],
+        [
+          14.428,
+          14.67
+        ],
+        [
+          14.67,
+          14.781
+        ],
+        [
+          14.781,
+          15.049
+        ],
+        [
+          15.049,
+          15.232
+        ],
+        [
+          15.232,
+          15.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-04-s4",
+      "startSec": 16.14,
+      "endSec": 16.82,
+      "speaker": "Cobb",
+      "en": "We're almost there.",
+      "tr": "Neredeyse bitti.",
+      "wordTimings": [
+        [
+          16.14,
+          16.341
+        ],
+        [
+          16.341,
+          16.593
+        ],
+        [
+          16.593,
+          16.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-04-s5",
+      "startSec": 76.5,
+      "endSec": 78.5,
+      "speaker": "Arthur",
+      "en": "It's not gonna work. Wake him up!",
+      "tr": "İşe yaramayacak. Onu uyandır!",
+      "wordTimings": [
+        [
+          76.5,
+          76.744
+        ],
+        [
+          76.744,
+          76.988
+        ],
+        [
+          76.988,
+          77.31
+        ],
+        [
+          77.31,
+          77.594
+        ],
+        [
+          77.774,
+          78.058
+        ],
+        [
+          78.058,
+          78.302
+        ],
+        [
+          78.302,
+          78.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-04-s6",
+      "startSec": 99.1,
+      "endSec": 101,
+      "speaker": "Nash",
+      "en": "He won't wake!",
+      "tr": "Uyanmıyor!",
+      "wordTimings": [
+        [
+          99.1,
+          99.593
+        ],
+        [
+          99.593,
+          100.296
+        ],
+        [
+          100.296,
+          101
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-04-s7",
+      "startSec": 105.5,
+      "endSec": 107,
+      "speaker": "Arthur",
+      "en": "Give him the kick!",
+      "tr": "Ona düşüş şokunu ver!",
+      "wordTimings": [
+        [
+          105.5,
+          105.904
+        ],
+        [
+          105.904,
+          106.25
+        ],
+        [
+          106.25,
+          106.596
+        ],
+        [
+          106.596,
+          107
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-04-s8",
+      "startSec": 107.06,
+      "endSec": 107.96,
+      "speaker": "Nash",
+      "en": "What?",
+      "tr": "Ne?",
+      "wordTimings": [
+        [
+          107.06,
+          107.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-04-s9",
+      "startSec": 108.24,
+      "endSec": 109.04,
+      "speaker": "Arthur",
+      "en": "Dunk him!",
+      "tr": "Suya daldır onu!",
+      "wordTimings": [
+        [
+          108.24,
+          108.671
+        ],
+        [
+          108.671,
+          109.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-04-s10",
+      "startSec": 152,
+      "endSec": 155,
+      "speaker": "Arthur",
+      "en": "He's out!",
+      "tr": "Uyandı!",
+      "wordTimings": [
+        [
+          152,
+          153.5
+        ],
+        [
+          153.5,
+          155
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-mov-04-c1",
+      "startSec": 18,
+      "endSec": 74,
+      "kind": "music",
+      "en": "[Explosions shake the palace; dramatic score]",
+      "tr": "Patlamalar sarayı sarsar; dramatik müzik"
+    },
+    {
+      "id": "rm-mov-04-c2",
+      "startSec": 79.5,
+      "endSec": 98,
+      "kind": "music",
+      "en": "[Riots & collapsing walls; tense score]",
+      "tr": "İsyan sesleri ve yıkılan duvarlar; gergin müzik"
+    },
+    {
+      "id": "rm-mov-04-c3",
+      "startSec": 110,
+      "endSec": 150,
+      "kind": "sfx",
+      "en": "[Cobb falls into bath; water floods the palace]",
+      "tr": "Cobb küvete düşer; sular sarayı basar"
+    }
+  ]
+}

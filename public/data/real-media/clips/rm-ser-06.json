@@ -1,0 +1,2789 @@
+{
+  "id": "rm-ser-06",
+  "segments": [
+    {
+      "id": "rm-ser-06-s1",
+      "startSec": 0.9,
+      "endSec": 8.01,
+      "speaker": "Host Student",
+      "en": "Welcome everyone to Woodbridge High School Student Theater Showcase written and directed by us the students.",
+      "tr": "Woodbridge Lisesi Öğrenci Tiyatro Gösterisi'ne hoş geldiniz; tamamen biz öğrenciler tarafından yazılıp yönetildi.",
+      "wordTimings": [
+        [
+          0.9,
+          1.408
+        ],
+        [
+          1.408,
+          1.959
+        ],
+        [
+          1.959,
+          2.218
+        ],
+        [
+          2.218,
+          2.849
+        ],
+        [
+          2.849,
+          3.218
+        ],
+        [
+          3.218,
+          3.682
+        ],
+        [
+          3.682,
+          4.19
+        ],
+        [
+          4.19,
+          4.698
+        ],
+        [
+          4.698,
+          5.249
+        ],
+        [
+          5.249,
+          5.757
+        ],
+        [
+          5.757,
+          6.073
+        ],
+        [
+          6.073,
+          6.624
+        ],
+        [
+          6.624,
+          6.883
+        ],
+        [
+          6.883,
+          7.142
+        ],
+        [
+          7.142,
+          7.458
+        ],
+        [
+          7.458,
+          8.01
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s2",
+      "startSec": 10.28,
+      "endSec": 23.24,
+      "speaker": "Host Student",
+      "en": "And yes, it's very hard for us to be up here doing theater in this current political climate, but now more than ever, we artists cannot and will not be silenced. So without further ado, please enjoy our show.",
+      "tr": "Ve evet, bu mevcut siyasi iklimde burada tiyatro yapmak bizim için çok zor; ama artık her zamankinden daha fazla, biz sanatçılar susturulamayız ve susturulmayacağız. O hâlde sözü uzatmadan gösterimizin tadını çıkarın.",
+      "wordTimings": [
+        [
+          10.28,
+          10.546
+        ],
+        [
+          10.546,
+          10.812
+        ],
+        [
+          10.952,
+          11.218
+        ],
+        [
+          11.218,
+          11.529
+        ],
+        [
+          11.529,
+          11.84
+        ],
+        [
+          11.84,
+          12.106
+        ],
+        [
+          12.106,
+          12.324
+        ],
+        [
+          12.324,
+          12.542
+        ],
+        [
+          12.542,
+          12.76
+        ],
+        [
+          12.76,
+          12.978
+        ],
+        [
+          12.978,
+          13.289
+        ],
+        [
+          13.289,
+          13.641
+        ],
+        [
+          13.641,
+          14.069
+        ],
+        [
+          14.069,
+          14.287
+        ],
+        [
+          14.287,
+          14.598
+        ],
+        [
+          14.598,
+          15.026
+        ],
+        [
+          15.026,
+          15.524
+        ],
+        [
+          15.524,
+          15.952
+        ],
+        [
+          16.092,
+          16.358
+        ],
+        [
+          16.358,
+          16.624
+        ],
+        [
+          16.624,
+          16.935
+        ],
+        [
+          16.935,
+          17.246
+        ],
+        [
+          17.246,
+          17.557
+        ],
+        [
+          17.697,
+          17.915
+        ],
+        [
+          17.915,
+          18.343
+        ],
+        [
+          18.343,
+          18.734
+        ],
+        [
+          18.734,
+          19
+        ],
+        [
+          19,
+          19.311
+        ],
+        [
+          19.311,
+          19.577
+        ],
+        [
+          19.577,
+          19.795
+        ],
+        [
+          19.795,
+          20.259
+        ],
+        [
+          20.439,
+          20.657
+        ],
+        [
+          20.657,
+          21.085
+        ],
+        [
+          21.085,
+          21.513
+        ],
+        [
+          21.513,
+          21.779
+        ],
+        [
+          21.919,
+          22.31
+        ],
+        [
+          22.31,
+          22.662
+        ],
+        [
+          22.662,
+          22.928
+        ],
+        [
+          22.928,
+          23.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s3",
+      "startSec": 36.82,
+      "endSec": 38.97,
+      "speaker": "Student Actor",
+      "en": "We open on a very dark day for the world.",
+      "tr": "Dünya için çok karanlık bir günle perdemizi açıyoruz.",
+      "wordTimings": [
+        [
+          36.82,
+          36.995
+        ],
+        [
+          36.995,
+          37.244
+        ],
+        [
+          37.244,
+          37.419
+        ],
+        [
+          37.419,
+          37.548
+        ],
+        [
+          37.548,
+          37.797
+        ],
+        [
+          37.797,
+          38.046
+        ],
+        [
+          38.046,
+          38.26
+        ],
+        [
+          38.26,
+          38.474
+        ],
+        [
+          38.474,
+          38.688
+        ],
+        [
+          38.688,
+          38.97
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s4",
+      "startSec": 40.12,
+      "endSec": 41.88,
+      "speaker": "Student Actor",
+      "en": "Okay, folks, let's move out.",
+      "tr": "Tamam millet, haydi yürüyün.",
+      "wordTimings": [
+        [
+          40.12,
+          40.417
+        ],
+        [
+          40.557,
+          40.893
+        ],
+        [
+          41.033,
+          41.33
+        ],
+        [
+          41.33,
+          41.627
+        ],
+        [
+          41.627,
+          41.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s5",
+      "startSec": 43.5,
+      "endSec": 45,
+      "speaker": "Student Actress",
+      "en": "Mommy, do we have to?",
+      "tr": "Anneciğim, gitmek zorunda mıyız?",
+      "wordTimings": [
+        [
+          43.5,
+          43.864
+        ],
+        [
+          44.004,
+          44.229
+        ],
+        [
+          44.229,
+          44.454
+        ],
+        [
+          44.454,
+          44.775
+        ],
+        [
+          44.775,
+          45
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s6",
+      "startSec": 45.74,
+      "endSec": 47.92,
+      "speaker": "Student Actress",
+      "en": "Yes, honey. That's the rules of the Holocaust.",
+      "tr": "Evet tatlım. Holokost'un kuralları böyle.",
+      "wordTimings": [
+        [
+          45.74,
+          45.933
+        ],
+        [
+          46.073,
+          46.328
+        ],
+        [
+          46.508,
+          46.763
+        ],
+        [
+          46.763,
+          46.956
+        ],
+        [
+          46.956,
+          47.211
+        ],
+        [
+          47.211,
+          47.369
+        ],
+        [
+          47.369,
+          47.562
+        ],
+        [
+          47.562,
+          47.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s7",
+      "startSec": 49.24,
+      "endSec": 49.97,
+      "speaker": "Student Actress",
+      "en": "Okay, Mommy.",
+      "tr": "Tamam anneciğim.",
+      "wordTimings": [
+        [
+          49.24,
+          49.517
+        ],
+        [
+          49.657,
+          49.97
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s8",
+      "startSec": 50.56,
+      "endSec": 52,
+      "speaker": "Student Actress",
+      "en": "And Mommy, one more question.",
+      "tr": "Anneciğim, bir sorum daha var.",
+      "wordTimings": [
+        [
+          50.56,
+          50.769
+        ],
+        [
+          50.769,
+          51.045
+        ],
+        [
+          51.185,
+          51.394
+        ],
+        [
+          51.394,
+          51.637
+        ],
+        [
+          51.637,
+          52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s9",
+      "startSec": 52.68,
+      "endSec": 53.58,
+      "speaker": "Student Actress",
+      "en": "What year is it again?",
+      "tr": "Hangi yıldayız demiştin?",
+      "wordTimings": [
+        [
+          52.68,
+          52.878
+        ],
+        [
+          52.878,
+          53.076
+        ],
+        [
+          53.076,
+          53.215
+        ],
+        [
+          53.215,
+          53.354
+        ],
+        [
+          53.354,
+          53.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s10",
+      "startSec": 54.34,
+      "endSec": 55.64,
+      "speaker": "Student Actress",
+      "en": "Honey, you know what year it is.",
+      "tr": "Tatlım, hangi yılda olduğumuzu biliyorsun.",
+      "wordTimings": [
+        [
+          54.34,
+          54.546
+        ],
+        [
+          54.686,
+          54.842
+        ],
+        [
+          54.842,
+          55.023
+        ],
+        [
+          55.023,
+          55.204
+        ],
+        [
+          55.204,
+          55.385
+        ],
+        [
+          55.385,
+          55.512
+        ],
+        [
+          55.512,
+          55.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s11",
+      "startSec": 56.06,
+      "endSec": 58,
+      "speaker": "Student Actress",
+      "en": "It's 2017.",
+      "tr": "2017 yılındayız.",
+      "wordTimings": [
+        [
+          56.06,
+          56.956
+        ],
+        [
+          56.956,
+          58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s12",
+      "startSec": 59.22,
+      "endSec": 60,
+      "speaker": "Student Actors",
+      "en": "Surprise!",
+      "tr": "Sürpriz!",
+      "wordTimings": [
+        [
+          59.22,
+          60
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s13",
+      "startSec": 63.58,
+      "endSec": 64.92,
+      "speaker": "Parent (Emma Stone)",
+      "en": "Oh, my god.",
+      "tr": "Aman Tanrım.",
+      "wordTimings": [
+        [
+          63.58,
+          63.952
+        ],
+        [
+          64.092,
+          64.464
+        ],
+        [
+          64.464,
+          64.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s14",
+      "startSec": 65.32,
+      "endSec": 67.44,
+      "speaker": "Parent (Emma Stone)",
+      "en": "I always forget how bad these are.",
+      "tr": "Bunların ne kadar kötü olduğunu hep unutuyorum.",
+      "wordTimings": [
+        [
+          65.32,
+          65.483
+        ],
+        [
+          65.483,
+          65.879
+        ],
+        [
+          65.879,
+          66.275
+        ],
+        [
+          66.275,
+          66.545
+        ],
+        [
+          66.545,
+          66.815
+        ],
+        [
+          66.815,
+          67.171
+        ],
+        [
+          67.171,
+          67.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s15",
+      "startSec": 68.36,
+      "endSec": 70.4,
+      "speaker": "Parent (Beck)",
+      "en": "That one kind of made a good point though.",
+      "tr": "Yalnız bu biraz haklı bir noktaya değindi gibi.",
+      "wordTimings": [
+        [
+          68.36,
+          68.601
+        ],
+        [
+          68.601,
+          68.808
+        ],
+        [
+          68.808,
+          69.049
+        ],
+        [
+          69.049,
+          69.218
+        ],
+        [
+          69.218,
+          69.459
+        ],
+        [
+          69.459,
+          69.584
+        ],
+        [
+          69.584,
+          69.825
+        ],
+        [
+          69.825,
+          70.098
+        ],
+        [
+          70.098,
+          70.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s16",
+      "startSec": 70.62,
+      "endSec": 72.3,
+      "speaker": "Parent (Emma Stone)",
+      "en": "They can never know you said that.",
+      "tr": "Bunu söylediğini asla öğrenmemeliler.",
+      "wordTimings": [
+        [
+          70.62,
+          70.865
+        ],
+        [
+          70.865,
+          71.075
+        ],
+        [
+          71.075,
+          71.353
+        ],
+        [
+          71.353,
+          71.598
+        ],
+        [
+          71.598,
+          71.808
+        ],
+        [
+          71.808,
+          72.053
+        ],
+        [
+          72.053,
+          72.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s17",
+      "startSec": 74.82,
+      "endSec": 77,
+      "speaker": "Student Actor",
+      "en": "Look, look, it's Kylie Jenner.",
+      "tr": "Bak, bak, Kylie Jenner!",
+      "wordTimings": [
+        [
+          74.82,
+          75.182
+        ],
+        [
+          75.322,
+          75.684
+        ],
+        [
+          75.824,
+          76.134
+        ],
+        [
+          76.134,
+          76.544
+        ],
+        [
+          76.544,
+          77
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s18",
+      "startSec": 77.7,
+      "endSec": 79.16,
+      "speaker": "Student Actress",
+      "en": "Can I get a selfie?",
+      "tr": "Özçekim yapabilir miyim?",
+      "wordTimings": [
+        [
+          77.7,
+          78.012
+        ],
+        [
+          78.012,
+          78.201
+        ],
+        [
+          78.201,
+          78.513
+        ],
+        [
+          78.513,
+          78.702
+        ],
+        [
+          78.702,
+          79.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s19",
+      "startSec": 79.34,
+      "endSec": 80.82,
+      "speaker": "Student Actor",
+      "en": "Can I get a selfie?",
+      "tr": "Özçekim yapabilir miyim?",
+      "wordTimings": [
+        [
+          79.34,
+          79.656
+        ],
+        [
+          79.656,
+          79.848
+        ],
+        [
+          79.848,
+          80.164
+        ],
+        [
+          80.164,
+          80.356
+        ],
+        [
+          80.356,
+          80.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s20",
+      "startSec": 81.58,
+      "endSec": 83.76,
+      "speaker": "Student Actress",
+      "en": "Look, look, it's Chris Hemsworth.",
+      "tr": "Bak, bak, Chris Hemsworth!",
+      "wordTimings": [
+        [
+          81.58,
+          81.92
+        ],
+        [
+          82.06,
+          82.4
+        ],
+        [
+          82.54,
+          82.831
+        ],
+        [
+          82.831,
+          83.216
+        ],
+        [
+          83.216,
+          83.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s21",
+      "startSec": 83.883,
+      "endSec": 87.353,
+      "speaker": "Student Actor",
+      "en": "Can I get a selfie?",
+      "tr": "Bir selfie çekilebilir miyiz?",
+      "wordTimings": [
+        [
+          83.883,
+          84.625
+        ],
+        [
+          84.625,
+          85.074
+        ],
+        [
+          85.074,
+          85.816
+        ],
+        [
+          85.816,
+          86.265
+        ],
+        [
+          86.265,
+          87.353
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s22",
+      "startSec": 88.1,
+      "endSec": 90.91,
+      "speaker": "Student Actress",
+      "en": "Look, look, it's a scientist.",
+      "tr": "Bak, bak, bir bilim insanı!",
+      "wordTimings": [
+        [
+          88.1,
+          88.608
+        ],
+        [
+          88.748,
+          89.256
+        ],
+        [
+          89.396,
+          89.832
+        ],
+        [
+          89.832,
+          90.096
+        ],
+        [
+          90.096,
+          90.91
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s23",
+      "startSec": 93.24,
+      "endSec": 94,
+      "speaker": "Student Actor",
+      "en": "No thanks.",
+      "tr": "Yok, sağ ol.",
+      "wordTimings": [
+        [
+          93.24,
+          93.512
+        ],
+        [
+          93.512,
+          94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s24",
+      "startSec": 95.4,
+      "endSec": 96.72,
+      "speaker": "Student Actors",
+      "en": "Wow.",
+      "tr": "Vay be.",
+      "wordTimings": [
+        [
+          95.4,
+          96.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s25",
+      "startSec": 100.02,
+      "endSec": 103.61,
+      "speaker": "Parent (Aidy)",
+      "en": "The program says tonight's proceeds go to Standing Rock.",
+      "tr": "Programda bu akşamın gelirinin Standing Rock'a gideceği yazıyor.",
+      "wordTimings": [
+        [
+          100.02,
+          100.324
+        ],
+        [
+          100.324,
+          100.813
+        ],
+        [
+          100.813,
+          101.168
+        ],
+        [
+          101.168,
+          101.698
+        ],
+        [
+          101.698,
+          102.228
+        ],
+        [
+          102.228,
+          102.477
+        ],
+        [
+          102.477,
+          102.726
+        ],
+        [
+          102.726,
+          103.256
+        ],
+        [
+          103.256,
+          103.61
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s26",
+      "startSec": 104.02,
+      "endSec": 107.36,
+      "speaker": "Student Actor",
+      "en": "Let's get those Native Americans the pipeline they want.",
+      "tr": "Haydi o yerlilere istedikleri petrol boru hattını kazandıralım!",
+      "wordTimings": [
+        [
+          104.02,
+          104.347
+        ],
+        [
+          104.347,
+          104.628
+        ],
+        [
+          104.628,
+          104.999
+        ],
+        [
+          104.999,
+          105.411
+        ],
+        [
+          105.411,
+          105.936
+        ],
+        [
+          105.936,
+          106.217
+        ],
+        [
+          106.217,
+          106.706
+        ],
+        [
+          106.706,
+          107.033
+        ],
+        [
+          107.033,
+          107.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s27",
+      "startSec": 108.16,
+      "endSec": 110.56,
+      "speaker": "Parent (Beck)",
+      "en": "Yeah, I don't think they know what's happening there.",
+      "tr": "Evet, orada ne olup bittiğinden hiç haberleri yok bence.",
+      "wordTimings": [
+        [
+          108.16,
+          108.397
+        ],
+        [
+          108.537,
+          108.66
+        ],
+        [
+          108.66,
+          108.897
+        ],
+        [
+          108.897,
+          109.166
+        ],
+        [
+          109.166,
+          109.403
+        ],
+        [
+          109.403,
+          109.64
+        ],
+        [
+          109.64,
+          109.909
+        ],
+        [
+          109.909,
+          110.29
+        ],
+        [
+          110.29,
+          110.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s28",
+      "startSec": 113.14,
+      "endSec": 113.83,
+      "speaker": "Student Actor",
+      "en": "Ni hao...",
+      "tr": "(Uydurma Çince konuşma)",
+      "wordTimings": [
+        [
+          113.14,
+          113.45
+        ],
+        [
+          113.45,
+          113.83
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s29",
+      "startSec": 114.18,
+      "endSec": 116.36,
+      "speaker": "Student Actress",
+      "en": "Perro, perro...",
+      "tr": "(Uydurma Çince konuşma)",
+      "wordTimings": [
+        [
+          114.18,
+          115.2
+        ],
+        [
+          115.34,
+          116.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s30",
+      "startSec": 117.02,
+      "endSec": 119.2,
+      "speaker": "Student Actor",
+      "en": "Ni hao, perro...",
+      "tr": "(Uydurma Çince konuşma)",
+      "wordTimings": [
+        [
+          117.02,
+          117.551
+        ],
+        [
+          117.551,
+          118.201
+        ],
+        [
+          118.341,
+          119.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s31",
+      "startSec": 119.42,
+      "endSec": 121.32,
+      "speaker": "Student Actress",
+      "en": "Perro, hao...",
+      "tr": "(Uydurma Çince konuşma)",
+      "wordTimings": [
+        [
+          119.42,
+          120.422
+        ],
+        [
+          120.562,
+          121.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s32",
+      "startSec": 121.74,
+      "endSec": 123.38,
+      "speaker": "Student Actor",
+      "en": "Perro, hao, hao.",
+      "tr": "(Uydurma Çince konuşma)",
+      "wordTimings": [
+        [
+          121.74,
+          122.281
+        ],
+        [
+          122.421,
+          122.831
+        ],
+        [
+          122.971,
+          123.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s33",
+      "startSec": 124.42,
+      "endSec": 125.42,
+      "speaker": "Student Actor",
+      "en": "And scene.",
+      "tr": "Ve sahne bitti.",
+      "wordTimings": [
+        [
+          124.42,
+          124.851
+        ],
+        [
+          124.851,
+          125.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s34",
+      "startSec": 126.45,
+      "endSec": 126.98,
+      "speaker": "Student Actor",
+      "en": "Excuse me, ma'am.",
+      "tr": "Affedersiniz hanımefendi.",
+      "wordTimings": [
+        [
+          126.45,
+          126.629
+        ],
+        [
+          126.629,
+          126.728
+        ],
+        [
+          126.838,
+          126.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s35",
+      "startSec": 127.56,
+      "endSec": 128.48,
+      "speaker": "Student Actor",
+      "en": "Could you understand that?",
+      "tr": "Bunu anlayabildiniz mi?",
+      "wordTimings": [
+        [
+          127.56,
+          127.782
+        ],
+        [
+          127.782,
+          127.95
+        ],
+        [
+          127.95,
+          128.285
+        ],
+        [
+          128.285,
+          128.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s36",
+      "startSec": 129.16,
+      "endSec": 129.98,
+      "speaker": "Parent (Emma Stone)",
+      "en": "Uh, no.",
+      "tr": "Şey, hayır.",
+      "wordTimings": [
+        [
+          129.16,
+          129.5
+        ],
+        [
+          129.64,
+          129.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s37",
+      "startSec": 130.84,
+      "endSec": 132.42,
+      "speaker": "Student Actor",
+      "en": "Is it because we were speaking Mandarin?",
+      "tr": "Mandarin konuştuğumuz için mi?",
+      "wordTimings": [
+        [
+          130.84,
+          130.988
+        ],
+        [
+          130.988,
+          131.136
+        ],
+        [
+          131.136,
+          131.428
+        ],
+        [
+          131.428,
+          131.576
+        ],
+        [
+          131.576,
+          131.788
+        ],
+        [
+          131.788,
+          132.104
+        ],
+        [
+          132.104,
+          132.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s38",
+      "startSec": 133.1,
+      "endSec": 134.02,
+      "speaker": "Parent (Emma Stone)",
+      "en": "Um, yes.",
+      "tr": "Şey, evet.",
+      "wordTimings": [
+        [
+          133.1,
+          133.451
+        ],
+        [
+          133.591,
+          134.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s39",
+      "startSec": 134.84,
+      "endSec": 136.13,
+      "speaker": "Student Actor",
+      "en": "And you only know English?",
+      "tr": "Ve siz sadece İngilizce mi biliyorsunuz?",
+      "wordTimings": [
+        [
+          134.84,
+          135.057
+        ],
+        [
+          135.057,
+          135.274
+        ],
+        [
+          135.274,
+          135.527
+        ],
+        [
+          135.527,
+          135.78
+        ],
+        [
+          135.78,
+          136.13
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s40",
+      "startSec": 136.9,
+      "endSec": 137.54,
+      "speaker": "Student Actor",
+      "en": "Sad!",
+      "tr": "Ne acı!",
+      "wordTimings": [
+        [
+          136.9,
+          137.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s41",
+      "startSec": 138.8,
+      "endSec": 139.48,
+      "speaker": "Student Actress",
+      "en": "Sad.",
+      "tr": "Ne üzücü.",
+      "wordTimings": [
+        [
+          138.8,
+          139.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s42",
+      "startSec": 142.98,
+      "endSec": 144.12,
+      "speaker": "Parent (Aidy)",
+      "en": "That was not Mandarin.",
+      "tr": "O kesinlikle Mandarin değildi.",
+      "wordTimings": [
+        [
+          142.98,
+          143.251
+        ],
+        [
+          143.251,
+          143.483
+        ],
+        [
+          143.483,
+          143.715
+        ],
+        [
+          143.715,
+          144.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s43",
+      "startSec": 144.88,
+      "endSec": 147.74,
+      "speaker": "Parent (Beck)",
+      "en": "I heard them say 'dog' in Spanish a few times.",
+      "tr": "Birkaç kez İspanyolca 'köpek' dediklerini duydum.",
+      "wordTimings": [
+        [
+          144.88,
+          145.046
+        ],
+        [
+          145.046,
+          145.408
+        ],
+        [
+          145.408,
+          145.727
+        ],
+        [
+          145.727,
+          146.001
+        ],
+        [
+          146.001,
+          146.275
+        ],
+        [
+          146.275,
+          146.499
+        ],
+        [
+          146.499,
+          146.939
+        ],
+        [
+          146.939,
+          147.105
+        ],
+        [
+          147.105,
+          147.379
+        ],
+        [
+          147.379,
+          147.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s44",
+      "startSec": 154.22,
+      "endSec": 156.08,
+      "speaker": "Student Actor",
+      "en": "Yep, you guessed it.",
+      "tr": "Evet, doğru tahmin ettiniz.",
+      "wordTimings": [
+        [
+          154.22,
+          154.609
+        ],
+        [
+          154.749,
+          155.138
+        ],
+        [
+          155.138,
+          155.763
+        ],
+        [
+          155.763,
+          156.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s45",
+      "startSec": 156.38,
+      "endSec": 157.66,
+      "speaker": "Student Actor",
+      "en": "I have AIDS.",
+      "tr": "AIDS hastasıyım.",
+      "wordTimings": [
+        [
+          156.38,
+          156.644
+        ],
+        [
+          156.644,
+          157.152
+        ],
+        [
+          157.152,
+          157.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s46",
+      "startSec": 159.42,
+      "endSec": 161.42,
+      "speaker": "Student Actor",
+      "en": "I used to be sad about my AIDS.",
+      "tr": "Eskiden hastalığım yüzünden üzülürdüm.",
+      "wordTimings": [
+        [
+          159.42,
+          159.577
+        ],
+        [
+          159.577,
+          159.879
+        ],
+        [
+          159.879,
+          160.091
+        ],
+        [
+          160.091,
+          160.303
+        ],
+        [
+          160.303,
+          160.562
+        ],
+        [
+          160.562,
+          160.905
+        ],
+        [
+          160.905,
+          161.117
+        ],
+        [
+          161.117,
+          161.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s47",
+      "startSec": 161.66,
+      "endSec": 163.16,
+      "speaker": "Student Actor",
+      "en": "I didn't want AIDS.",
+      "tr": "Bunu istemiyordum.",
+      "wordTimings": [
+        [
+          161.66,
+          161.873
+        ],
+        [
+          161.873,
+          162.338
+        ],
+        [
+          162.338,
+          162.749
+        ],
+        [
+          162.749,
+          163.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s48",
+      "startSec": 163.48,
+      "endSec": 169.22,
+      "speaker": "Student Actor",
+      "en": "My AIDS made me feel less than, but now I don't let AIDS define me.",
+      "tr": "Kendimi eksik hissetmeme yol açıyordu ama artık beni tanımlamasına izin vermiyorum.",
+      "wordTimings": [
+        [
+          163.48,
+          163.772
+        ],
+        [
+          163.772,
+          164.188
+        ],
+        [
+          164.188,
+          164.604
+        ],
+        [
+          164.604,
+          164.896
+        ],
+        [
+          164.896,
+          165.312
+        ],
+        [
+          165.312,
+          165.728
+        ],
+        [
+          165.728,
+          166.144
+        ],
+        [
+          166.284,
+          166.641
+        ],
+        [
+          166.641,
+          166.998
+        ],
+        [
+          166.998,
+          167.214
+        ],
+        [
+          167.214,
+          167.63
+        ],
+        [
+          167.63,
+          167.987
+        ],
+        [
+          167.987,
+          168.403
+        ],
+        [
+          168.403,
+          168.927
+        ],
+        [
+          168.927,
+          169.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s49",
+      "startSec": 170.86,
+      "endSec": 172.9,
+      "speaker": "Parent (Emma Stone)",
+      "en": "This one's actually nice.",
+      "tr": "Bu aslında hoş olmuş.",
+      "wordTimings": [
+        [
+          170.86,
+          171.314
+        ],
+        [
+          171.314,
+          171.768
+        ],
+        [
+          171.768,
+          172.446
+        ],
+        [
+          172.446,
+          172.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s50",
+      "startSec": 173.12,
+      "endSec": 175.18,
+      "speaker": "Student Actor",
+      "en": "I'm okay with AIDS.",
+      "tr": "Bununla barışığım.",
+      "wordTimings": [
+        [
+          173.12,
+          173.51
+        ],
+        [
+          173.51,
+          174.067
+        ],
+        [
+          174.067,
+          174.624
+        ],
+        [
+          174.624,
+          175.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s51",
+      "startSec": 175.38,
+      "endSec": 177.06,
+      "speaker": "Student Actor",
+      "en": "I love my AIDS.",
+      "tr": "Hastalığımı seviyorum.",
+      "wordTimings": [
+        [
+          175.38,
+          175.651
+        ],
+        [
+          175.651,
+          176.173
+        ],
+        [
+          176.173,
+          176.539
+        ],
+        [
+          176.539,
+          177.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s52",
+      "startSec": 177.26,
+      "endSec": 185.02,
+      "speaker": "Student Actor",
+      "en": "I'm glad I have AIDS, and I wish everyone in the world had AIDS, because frankly, AIDS rocks.",
+      "tr": "İyi ki buna yakalanmışım ve keşke dünyadaki herkeste olsaydı, çünkü açıkçası muhteşem bir şey!",
+      "wordTimings": [
+        [
+          177.26,
+          177.554
+        ],
+        [
+          177.554,
+          177.973
+        ],
+        [
+          177.973,
+          178.19
+        ],
+        [
+          178.19,
+          178.609
+        ],
+        [
+          178.609,
+          179.028
+        ],
+        [
+          179.168,
+          179.527
+        ],
+        [
+          179.527,
+          179.744
+        ],
+        [
+          179.744,
+          180.163
+        ],
+        [
+          180.163,
+          180.788
+        ],
+        [
+          180.788,
+          181.082
+        ],
+        [
+          181.082,
+          181.441
+        ],
+        [
+          181.441,
+          181.915
+        ],
+        [
+          181.915,
+          182.274
+        ],
+        [
+          182.274,
+          182.693
+        ],
+        [
+          182.833,
+          183.41
+        ],
+        [
+          183.41,
+          183.987
+        ],
+        [
+          184.127,
+          184.546
+        ],
+        [
+          184.546,
+          185.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s53",
+      "startSec": 189.6,
+      "endSec": 192.9,
+      "speaker": "Parent (Emma Stone)",
+      "en": "That sort of became pro getting AIDS.",
+      "tr": "Bu bir şekilde hastalık propagandasına dönüştü.",
+      "wordTimings": [
+        [
+          189.6,
+          190.059
+        ],
+        [
+          190.059,
+          190.518
+        ],
+        [
+          190.518,
+          190.839
+        ],
+        [
+          190.839,
+          191.416
+        ],
+        [
+          191.416,
+          191.809
+        ],
+        [
+          191.809,
+          192.441
+        ],
+        [
+          192.441,
+          192.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s54",
+      "startSec": 193.34,
+      "endSec": 196.1,
+      "speaker": "Parent (Beck)",
+      "en": "Yeah, they overshot the runway at the end.",
+      "tr": "Evet, sonda pistten biraz taştılar.",
+      "wordTimings": [
+        [
+          193.34,
+          193.667
+        ],
+        [
+          193.807,
+          194.134
+        ],
+        [
+          194.134,
+          194.621
+        ],
+        [
+          194.621,
+          194.901
+        ],
+        [
+          194.901,
+          195.312
+        ],
+        [
+          195.312,
+          195.541
+        ],
+        [
+          195.541,
+          195.821
+        ],
+        [
+          195.821,
+          196.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s55",
+      "startSec": 199.48,
+      "endSec": 202.83,
+      "speaker": "Student Host",
+      "en": "Hey guys, for this next part, we're going to do something really fun.",
+      "tr": "Hey millet, sıradaki bölümde gerçekten eğlenceli bir şey yapacağız.",
+      "wordTimings": [
+        [
+          199.48,
+          199.683
+        ],
+        [
+          199.683,
+          199.92
+        ],
+        [
+          200.06,
+          200.263
+        ],
+        [
+          200.263,
+          200.5
+        ],
+        [
+          200.5,
+          200.737
+        ],
+        [
+          200.737,
+          200.974
+        ],
+        [
+          201.114,
+          201.351
+        ],
+        [
+          201.351,
+          201.619
+        ],
+        [
+          201.619,
+          201.785
+        ],
+        [
+          201.785,
+          201.951
+        ],
+        [
+          201.951,
+          202.331
+        ],
+        [
+          202.331,
+          202.629
+        ],
+        [
+          202.629,
+          202.83
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s56",
+      "startSec": 203.06,
+      "endSec": 205.38,
+      "speaker": "Student Host",
+      "en": "We've been studying improv all semester.",
+      "tr": "Bütün dönem doğaçlama çalıştık.",
+      "wordTimings": [
+        [
+          203.06,
+          203.387
+        ],
+        [
+          203.387,
+          203.714
+        ],
+        [
+          203.714,
+          204.202
+        ],
+        [
+          204.202,
+          204.613
+        ],
+        [
+          204.613,
+          204.893
+        ],
+        [
+          204.893,
+          205.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s57",
+      "startSec": 205.76,
+      "endSec": 209,
+      "speaker": "Student Host",
+      "en": "So all we need is a word and we'll use it to inform this next scene.",
+      "tr": "Tek ihtiyacımız bir kelime; bir sonraki sahneyi o kelimeye göre kuracağız.",
+      "wordTimings": [
+        [
+          205.76,
+          205.922
+        ],
+        [
+          205.922,
+          206.121
+        ],
+        [
+          206.121,
+          206.283
+        ],
+        [
+          206.283,
+          206.515
+        ],
+        [
+          206.515,
+          206.677
+        ],
+        [
+          206.677,
+          206.797
+        ],
+        [
+          206.797,
+          207.029
+        ],
+        [
+          207.029,
+          207.228
+        ],
+        [
+          207.228,
+          207.46
+        ],
+        [
+          207.46,
+          207.659
+        ],
+        [
+          207.659,
+          207.821
+        ],
+        [
+          207.821,
+          207.983
+        ],
+        [
+          207.983,
+          208.274
+        ],
+        [
+          208.274,
+          208.506
+        ],
+        [
+          208.506,
+          208.738
+        ],
+        [
+          208.738,
+          209
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s58",
+      "startSec": 210.36,
+      "endSec": 211.14,
+      "speaker": "Parent (Beck)",
+      "en": "Basketball.",
+      "tr": "Basketbol.",
+      "wordTimings": [
+        [
+          210.36,
+          211.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s59",
+      "startSec": 211.96,
+      "endSec": 212.76,
+      "speaker": "Student Host",
+      "en": "Okay, basketball.",
+      "tr": "Tamam, \"basketbol\".",
+      "wordTimings": [
+        [
+          211.96,
+          212.203
+        ],
+        [
+          212.343,
+          212.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s60",
+      "startSec": 213.14,
+      "endSec": 213.84,
+      "speaker": "Student Host",
+      "en": "Here we go.",
+      "tr": "Başlıyoruz.",
+      "wordTimings": [
+        [
+          213.14,
+          213.431
+        ],
+        [
+          213.431,
+          213.635
+        ],
+        [
+          213.635,
+          213.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s61",
+      "startSec": 216.22,
+      "endSec": 218.1,
+      "speaker": "Student Actress",
+      "en": "Honey, why are you crying?",
+      "tr": "Tatlım, neden ağlıyorsun?",
+      "wordTimings": [
+        [
+          216.22,
+          216.617
+        ],
+        [
+          216.757,
+          217.058
+        ],
+        [
+          217.058,
+          217.359
+        ],
+        [
+          217.359,
+          217.66
+        ],
+        [
+          217.66,
+          218.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s62",
+      "startSec": 218.46,
+      "endSec": 220.14,
+      "speaker": "Student Actor",
+      "en": "A kid at school called me a fairy.",
+      "tr": "Okuldaki bir çocuk bana hakaret etti.",
+      "wordTimings": [
+        [
+          218.46,
+          218.586
+        ],
+        [
+          218.586,
+          218.793
+        ],
+        [
+          218.793,
+          218.962
+        ],
+        [
+          218.962,
+          219.266
+        ],
+        [
+          219.266,
+          219.57
+        ],
+        [
+          219.57,
+          219.739
+        ],
+        [
+          219.739,
+          219.865
+        ],
+        [
+          219.865,
+          220.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s63",
+      "startSec": 220.92,
+      "endSec": 223.2,
+      "speaker": "Student Actress",
+      "en": "Don't listen to him, it's great to be gay.",
+      "tr": "Onu dinleme, kimliğinle gurur duymalısın.",
+      "wordTimings": [
+        [
+          220.92,
+          221.185
+        ],
+        [
+          221.185,
+          221.519
+        ],
+        [
+          221.519,
+          221.705
+        ],
+        [
+          221.705,
+          221.933
+        ],
+        [
+          222.073,
+          222.301
+        ],
+        [
+          222.301,
+          222.602
+        ],
+        [
+          222.602,
+          222.788
+        ],
+        [
+          222.788,
+          222.974
+        ],
+        [
+          222.974,
+          223.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s64",
+      "startSec": 223.46,
+      "endSec": 225,
+      "speaker": "Student Actress",
+      "en": "I love you no matter who you are.",
+      "tr": "Kim olursan ol seni seviyorum.",
+      "wordTimings": [
+        [
+          223.46,
+          223.576
+        ],
+        [
+          223.576,
+          223.799
+        ],
+        [
+          223.799,
+          223.99
+        ],
+        [
+          223.99,
+          224.146
+        ],
+        [
+          224.146,
+          224.426
+        ],
+        [
+          224.426,
+          224.617
+        ],
+        [
+          224.617,
+          224.808
+        ],
+        [
+          224.808,
+          225
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s65",
+      "startSec": 225.3,
+      "endSec": 227.68,
+      "speaker": "Student Actor",
+      "en": "Thanks, Mom. That's important for me to hear.",
+      "tr": "Teşekkürler anne. Bunu duymak benim için çok önemli.",
+      "wordTimings": [
+        [
+          225.3,
+          225.62
+        ],
+        [
+          225.76,
+          225.978
+        ],
+        [
+          226.158,
+          226.446
+        ],
+        [
+          226.446,
+          226.853
+        ],
+        [
+          226.853,
+          227.071
+        ],
+        [
+          227.071,
+          227.249
+        ],
+        [
+          227.249,
+          227.427
+        ],
+        [
+          227.427,
+          227.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s66",
+      "startSec": 228.22,
+      "endSec": 230,
+      "speaker": "Student Actress",
+      "en": "Of course. Now go wash up for dinner.",
+      "tr": "Elbette. Şimdi akşam yemeği için ellerini yıka.",
+      "wordTimings": [
+        [
+          228.22,
+          228.373
+        ],
+        [
+          228.373,
+          228.647
+        ],
+        [
+          228.827,
+          229.014
+        ],
+        [
+          229.014,
+          229.167
+        ],
+        [
+          229.167,
+          229.385
+        ],
+        [
+          229.385,
+          229.538
+        ],
+        [
+          229.538,
+          229.725
+        ],
+        [
+          229.725,
+          230
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s67",
+      "startSec": 230.54,
+      "endSec": 231.06,
+      "speaker": "Student Actor",
+      "en": "What are we having?",
+      "tr": "Akşam yemeğinde ne var?",
+      "wordTimings": [
+        [
+          230.54,
+          230.676
+        ],
+        [
+          230.676,
+          230.793
+        ],
+        [
+          230.793,
+          230.888
+        ],
+        [
+          230.888,
+          231.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s68",
+      "startSec": 231.98,
+      "endSec": 232.64,
+      "speaker": "Student Actress",
+      "en": "Basketball.",
+      "tr": "Basketbol.",
+      "wordTimings": [
+        [
+          231.98,
+          232.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s69",
+      "startSec": 236.68,
+      "endSec": 237.2,
+      "speaker": "Student Actor",
+      "en": "That's it.",
+      "tr": "İşte bu kadar.",
+      "wordTimings": [
+        [
+          236.68,
+          237.001
+        ],
+        [
+          237.001,
+          237.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s70",
+      "startSec": 238.24,
+      "endSec": 241.08,
+      "speaker": "Parent (Aidy)",
+      "en": "I paid a thousand dollars for that improv class.",
+      "tr": "O doğaçlama dersi için bin dolar ödedim.",
+      "wordTimings": [
+        [
+          238.24,
+          238.401
+        ],
+        [
+          238.401,
+          238.711
+        ],
+        [
+          238.711,
+          238.872
+        ],
+        [
+          238.872,
+          239.335
+        ],
+        [
+          239.335,
+          239.762
+        ],
+        [
+          239.762,
+          240.028
+        ],
+        [
+          240.028,
+          240.338
+        ],
+        [
+          240.338,
+          240.728
+        ],
+        [
+          240.728,
+          241.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s71",
+      "startSec": 252.88,
+      "endSec": 257.74,
+      "speaker": "Student Actor",
+      "en": "How about, from now on, less shooting, more kissing?",
+      "tr": "Bundan sonra biraz daha az çatışma, daha çok öpüşme olsun ne dersiniz?",
+      "wordTimings": [
+        [
+          252.88,
+          253.284
+        ],
+        [
+          253.284,
+          253.818
+        ],
+        [
+          253.958,
+          254.429
+        ],
+        [
+          254.429,
+          254.833
+        ],
+        [
+          254.833,
+          255.163
+        ],
+        [
+          255.303,
+          255.774
+        ],
+        [
+          255.774,
+          256.478
+        ],
+        [
+          256.618,
+          257.089
+        ],
+        [
+          257.089,
+          257.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s72",
+      "startSec": 258.4,
+      "endSec": 259.22,
+      "speaker": "Student Actors",
+      "en": "BLACK! BLACK!",
+      "tr": "SİYAH! SİYAH!",
+      "wordTimings": [
+        [
+          258.4,
+          258.72
+        ],
+        [
+          258.9,
+          259.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s73",
+      "startSec": 259.68,
+      "endSec": 260.2,
+      "speaker": "Student Actors",
+      "en": "BLACK!",
+      "tr": "SİYAH!",
+      "wordTimings": [
+        [
+          259.68,
+          260.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s74",
+      "startSec": 260.42,
+      "endSec": 260.94,
+      "speaker": "Student Actors",
+      "en": "BLACK!",
+      "tr": "SİYAH!",
+      "wordTimings": [
+        [
+          260.42,
+          260.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s75",
+      "startSec": 263.2,
+      "endSec": 265,
+      "speaker": "Parent (Aidy)",
+      "en": "That was their Black Lives Matter scene.",
+      "tr": "Bu onların toplumsal adalet sahnesiydi.",
+      "wordTimings": [
+        [
+          263.2,
+          263.435
+        ],
+        [
+          263.435,
+          263.637
+        ],
+        [
+          263.637,
+          263.904
+        ],
+        [
+          263.904,
+          264.171
+        ],
+        [
+          264.171,
+          264.438
+        ],
+        [
+          264.438,
+          264.734
+        ],
+        [
+          264.734,
+          265
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s76",
+      "startSec": 266.68,
+      "endSec": 271,
+      "speaker": "Parent (Emma Stone)",
+      "en": "I'm pretty sure they all just wanted to kiss each other and then made it about something.",
+      "tr": "Eminim hepsi sadece birbirini öpmek istedi, sonra da buna bir anlam uydurdu.",
+      "wordTimings": [
+        [
+          266.68,
+          266.856
+        ],
+        [
+          266.856,
+          267.172
+        ],
+        [
+          267.172,
+          267.423
+        ],
+        [
+          267.423,
+          267.674
+        ],
+        [
+          267.674,
+          267.889
+        ],
+        [
+          267.889,
+          268.14
+        ],
+        [
+          268.14,
+          268.456
+        ],
+        [
+          268.456,
+          268.632
+        ],
+        [
+          268.632,
+          268.883
+        ],
+        [
+          268.883,
+          269.134
+        ],
+        [
+          269.134,
+          269.418
+        ],
+        [
+          269.418,
+          269.633
+        ],
+        [
+          269.633,
+          269.884
+        ],
+        [
+          269.884,
+          270.135
+        ],
+        [
+          270.135,
+          270.311
+        ],
+        [
+          270.311,
+          270.595
+        ],
+        [
+          270.595,
+          271
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s77",
+      "startSec": 273.84,
+      "endSec": 275.56,
+      "speaker": "Host Student",
+      "en": "Thank you. That's our show.",
+      "tr": "Teşekkürler. Gösterimiz bu kadardı.",
+      "wordTimings": [
+        [
+          273.84,
+          274.19
+        ],
+        [
+          274.19,
+          274.455
+        ],
+        [
+          274.635,
+          274.985
+        ],
+        [
+          274.985,
+          275.25
+        ],
+        [
+          275.25,
+          275.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s78",
+      "startSec": 275.64,
+      "endSec": 280.72,
+      "speaker": "Host Student",
+      "en": "And remember guys, don't throw away your tickets because if you save them, you can frame them.",
+      "tr": "Ve unutmayın arkadaşlar, biletlerinizi atmayın çünkü saklarsanız çerçeveletebilirsiniz.",
+      "wordTimings": [
+        [
+          275.64,
+          275.873
+        ],
+        [
+          275.873,
+          276.279
+        ],
+        [
+          276.279,
+          276.551
+        ],
+        [
+          276.691,
+          276.963
+        ],
+        [
+          276.963,
+          277.271
+        ],
+        [
+          277.271,
+          277.543
+        ],
+        [
+          277.543,
+          277.815
+        ],
+        [
+          277.815,
+          278.19
+        ],
+        [
+          278.19,
+          278.565
+        ],
+        [
+          278.565,
+          278.756
+        ],
+        [
+          278.756,
+          278.989
+        ],
+        [
+          278.989,
+          279.261
+        ],
+        [
+          279.261,
+          279.533
+        ],
+        [
+          279.673,
+          279.906
+        ],
+        [
+          279.906,
+          280.139
+        ],
+        [
+          280.139,
+          280.447
+        ],
+        [
+          280.447,
+          280.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-06-s79",
+      "startSec": 281.34,
+      "endSec": 281.86,
+      "speaker": "Student Actors",
+      "en": "Yes!",
+      "tr": "Evet!",
+      "wordTimings": [
+        [
+          281.34,
+          281.86
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-ser-06-c1",
+      "startSec": 27.494,
+      "endSec": 36.66,
+      "kind": "music",
+      "en": "[Music]",
+      "tr": "Müzik"
+    },
+    {
+      "id": "rm-ser-06-c2",
+      "startSec": 96.963,
+      "endSec": 99.86,
+      "kind": "music",
+      "en": "[Music]",
+      "tr": "Müzik"
+    },
+    {
+      "id": "rm-ser-06-c3",
+      "startSec": 233.466,
+      "endSec": 236.202,
+      "kind": "reaction",
+      "en": "[Audience laughter]",
+      "tr": "Kahkahalar"
+    },
+    {
+      "id": "rm-ser-06-c4",
+      "startSec": 251.451,
+      "endSec": 252.72,
+      "kind": "reaction",
+      "en": "[Audience laughter]",
+      "tr": "Kahkahalar"
+    },
+    {
+      "id": "rm-ser-06-c5",
+      "startSec": 261.1,
+      "endSec": 262.729,
+      "kind": "reaction",
+      "en": "[Audience laughter]",
+      "tr": "Kahkahalar"
+    },
+    {
+      "id": "rm-ser-06-c6",
+      "startSec": 282.382,
+      "endSec": 283.883,
+      "kind": "applause",
+      "en": "[Cheers and applause]",
+      "tr": "Tezahürat ve alkışlar"
+    }
+  ]
+}

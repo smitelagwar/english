@@ -1,0 +1,6245 @@
+{
+  "id": "rm-nws-03",
+  "segments": [
+    {
+      "id": "rm-nws-03-s1",
+      "startSec": 0.76,
+      "endSec": 3.46,
+      "speaker": "Narrator",
+      "en": "Okay, I read this book back in grade school.",
+      "tr": "Tamam, bu kitabı ilkokuldayken okumuştum.",
+      "wordTimings": [
+        [
+          0.76,
+          1.057
+        ],
+        [
+          1.197,
+          1.351
+        ],
+        [
+          1.351,
+          1.648
+        ],
+        [
+          1.648,
+          1.945
+        ],
+        [
+          1.945,
+          2.242
+        ],
+        [
+          2.242,
+          2.539
+        ],
+        [
+          2.539,
+          2.747
+        ],
+        [
+          2.747,
+          3.084
+        ],
+        [
+          3.084,
+          3.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s2",
+      "startSec": 3.48,
+      "endSec": 4.62,
+      "speaker": "Narrator",
+      "en": "The title says it all.",
+      "tr": "Başlığı her şeyi anlatıyor.",
+      "wordTimings": [
+        [
+          3.48,
+          3.695
+        ],
+        [
+          3.695,
+          3.979
+        ],
+        [
+          3.979,
+          4.23
+        ],
+        [
+          4.23,
+          4.406
+        ],
+        [
+          4.406,
+          4.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s3",
+      "startSec": 5.28,
+      "endSec": 10.72,
+      "speaker": "Narrator",
+      "en": "Dear Napoleon, I know you're dead, but it's about a kid who writes letters to Napoleon Bonaparte,",
+      "tr": "\"Sevgili Napolyon, Öldüğünü Biliyorum\"; elbette ölü olan Napolyon Bonapart'a mektuplar yazan bir çocuk hakkında.",
+      "wordTimings": [
+        [
+          5.28,
+          5.572
+        ],
+        [
+          5.572,
+          6.008
+        ],
+        [
+          6.148,
+          6.3
+        ],
+        [
+          6.3,
+          6.592
+        ],
+        [
+          6.592,
+          6.923
+        ],
+        [
+          6.923,
+          7.215
+        ],
+        [
+          7.355,
+          7.606
+        ],
+        [
+          7.606,
+          7.857
+        ],
+        [
+          7.857,
+          8.188
+        ],
+        [
+          8.188,
+          8.34
+        ],
+        [
+          8.34,
+          8.591
+        ],
+        [
+          8.591,
+          8.842
+        ],
+        [
+          8.842,
+          9.21
+        ],
+        [
+          9.21,
+          9.613
+        ],
+        [
+          9.613,
+          9.818
+        ],
+        [
+          9.818,
+          10.254
+        ],
+        [
+          10.254,
+          10.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s4",
+      "startSec": 10.82,
+      "endSec": 13.13,
+      "speaker": "Narrator",
+      "en": "Who is of course dead.",
+      "tr": "Elbette artık hayatta olmayan.",
+      "wordTimings": [
+        [
+          10.82,
+          11.259
+        ],
+        [
+          11.259,
+          11.617
+        ],
+        [
+          11.617,
+          11.975
+        ],
+        [
+          11.975,
+          12.618
+        ],
+        [
+          12.618,
+          13.13
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s5",
+      "startSec": 13.28,
+      "endSec": 19.74,
+      "speaker": "Narrator",
+      "en": "The cover design is classic 90s chapter book, and shows something the main character is obsessed with.",
+      "tr": "Kapak tasarımı klasik bir 90'lar çocuk kitabı gibi ve ana karakterin takıntılı olduğu bir şeyi gösteriyor.",
+      "wordTimings": [
+        [
+          13.28,
+          13.568
+        ],
+        [
+          13.568,
+          13.949
+        ],
+        [
+          13.949,
+          14.372
+        ],
+        [
+          14.372,
+          14.607
+        ],
+        [
+          14.607,
+          15.07
+        ],
+        [
+          15.07,
+          15.358
+        ],
+        [
+          15.358,
+          15.821
+        ],
+        [
+          15.821,
+          16.157
+        ],
+        [
+          16.297,
+          16.585
+        ],
+        [
+          16.585,
+          16.966
+        ],
+        [
+          16.966,
+          17.505
+        ],
+        [
+          17.505,
+          17.793
+        ],
+        [
+          17.793,
+          18.129
+        ],
+        [
+          18.129,
+          18.668
+        ],
+        [
+          18.668,
+          18.903
+        ],
+        [
+          18.903,
+          19.405
+        ],
+        [
+          19.405,
+          19.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s6",
+      "startSec": 20.24,
+      "endSec": 23.4,
+      "speaker": "Narrator",
+      "en": "This weird thing Napoleon seemed to always do.",
+      "tr": "Napolyon'un hep yaptığı şu tuhaf hareketi.",
+      "wordTimings": [
+        [
+          20.24,
+          20.604
+        ],
+        [
+          20.604,
+          21.017
+        ],
+        [
+          21.017,
+          21.43
+        ],
+        [
+          21.43,
+          21.974
+        ],
+        [
+          21.974,
+          22.432
+        ],
+        [
+          22.432,
+          22.687
+        ],
+        [
+          22.687,
+          23.145
+        ],
+        [
+          23.145,
+          23.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s7",
+      "startSec": 23.84,
+      "endSec": 26.1,
+      "speaker": "Narrator",
+      "en": "Pose with one hand in his coat.",
+      "tr": "Bir elini ceketinin içine sokarak poz vermek.",
+      "wordTimings": [
+        [
+          23.84,
+          24.192
+        ],
+        [
+          24.192,
+          24.544
+        ],
+        [
+          24.544,
+          24.846
+        ],
+        [
+          24.846,
+          25.198
+        ],
+        [
+          25.198,
+          25.445
+        ],
+        [
+          25.445,
+          25.747
+        ],
+        [
+          25.747,
+          26.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s8",
+      "startSec": 26.18,
+      "endSec": 29.46,
+      "speaker": "Narrator",
+      "en": "I don't know why, but that part of the book always stuck with me.",
+      "tr": "Neden bilmiyorum ama kitabın o kısmı hep aklımda kalmıştı.",
+      "wordTimings": [
+        [
+          26.18,
+          26.307
+        ],
+        [
+          26.307,
+          26.551
+        ],
+        [
+          26.551,
+          26.795
+        ],
+        [
+          26.795,
+          27.004
+        ],
+        [
+          27.144,
+          27.353
+        ],
+        [
+          27.353,
+          27.597
+        ],
+        [
+          27.597,
+          27.841
+        ],
+        [
+          27.841,
+          28.012
+        ],
+        [
+          28.012,
+          28.221
+        ],
+        [
+          28.221,
+          28.465
+        ],
+        [
+          28.465,
+          28.772
+        ],
+        [
+          28.772,
+          29.048
+        ],
+        [
+          29.048,
+          29.292
+        ],
+        [
+          29.292,
+          29.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s9",
+      "startSec": 29.66,
+      "endSec": 35.02,
+      "speaker": "Narrator",
+      "en": "And I honestly thought everyone pictured Napoleon this way, until I asked my coworkers about it.",
+      "tr": "İş arkadaşlarıma sorana kadar herkesin Napolyon'u böyle hayal ettiğini sanıyordum.",
+      "wordTimings": [
+        [
+          29.66,
+          29.916
+        ],
+        [
+          29.916,
+          30.071
+        ],
+        [
+          30.071,
+          30.516
+        ],
+        [
+          30.516,
+          30.927
+        ],
+        [
+          30.927,
+          31.372
+        ],
+        [
+          31.372,
+          31.817
+        ],
+        [
+          31.817,
+          32.262
+        ],
+        [
+          32.262,
+          32.56
+        ],
+        [
+          32.56,
+          32.816
+        ],
+        [
+          32.956,
+          33.294
+        ],
+        [
+          33.294,
+          33.449
+        ],
+        [
+          33.449,
+          33.787
+        ],
+        [
+          33.787,
+          33.996
+        ],
+        [
+          33.996,
+          34.474
+        ],
+        [
+          34.474,
+          34.812
+        ],
+        [
+          34.812,
+          35.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s10",
+      "startSec": 35.2,
+      "endSec": 41.1,
+      "speaker": "Narrator",
+      "en": "If I were to ask you to strike a pose like Napoleon Bonaparte, what would you do?",
+      "tr": "Sizden Napolyon Bonapart gibi poz vermenizi istesem ne yapardınız?",
+      "wordTimings": [
+        [
+          35.2,
+          35.454
+        ],
+        [
+          35.454,
+          35.642
+        ],
+        [
+          35.642,
+          36.004
+        ],
+        [
+          36.004,
+          36.258
+        ],
+        [
+          36.258,
+          36.569
+        ],
+        [
+          36.569,
+          36.88
+        ],
+        [
+          36.88,
+          37.134
+        ],
+        [
+          37.134,
+          37.59
+        ],
+        [
+          37.59,
+          37.778
+        ],
+        [
+          37.778,
+          38.14
+        ],
+        [
+          38.14,
+          38.502
+        ],
+        [
+          38.502,
+          39.043
+        ],
+        [
+          39.043,
+          39.624
+        ],
+        [
+          39.764,
+          40.126
+        ],
+        [
+          40.126,
+          40.536
+        ],
+        [
+          40.536,
+          40.847
+        ],
+        [
+          40.847,
+          41.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s11",
+      "startSec": 41.84,
+      "endSec": 42.37,
+      "speaker": "Narrator",
+      "en": "Um...",
+      "tr": "Iı...",
+      "wordTimings": [
+        [
+          41.84,
+          42.37
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s12",
+      "startSec": 55.02,
+      "endSec": 55.56,
+      "speaker": "Narrator",
+      "en": "Really?",
+      "tr": "Gerçekten mi?",
+      "wordTimings": [
+        [
+          55.02,
+          55.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s13",
+      "startSec": 56.72,
+      "endSec": 57.54,
+      "speaker": "Narrator",
+      "en": "Is this wrong?",
+      "tr": "Yanlış mı bu?",
+      "wordTimings": [
+        [
+          56.72,
+          56.923
+        ],
+        [
+          56.923,
+          57.212
+        ],
+        [
+          57.212,
+          57.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s14",
+      "startSec": 57.98,
+      "endSec": 63.58,
+      "speaker": "Narrator",
+      "en": "Almost everyone I asked did a sort of variation of a typical hero pose, which makes sense.",
+      "tr": "Sorduğum neredeyse herkes tipik bir kahraman pozunun bir çeşidini yaptı ki bu mantıklı.",
+      "wordTimings": [
+        [
+          57.98,
+          58.382
+        ],
+        [
+          58.382,
+          58.859
+        ],
+        [
+          58.859,
+          59.025
+        ],
+        [
+          59.025,
+          59.387
+        ],
+        [
+          59.387,
+          59.661
+        ],
+        [
+          59.661,
+          59.827
+        ],
+        [
+          59.827,
+          60.147
+        ],
+        [
+          60.147,
+          60.371
+        ],
+        [
+          60.371,
+          60.884
+        ],
+        [
+          60.884,
+          61.108
+        ],
+        [
+          61.108,
+          61.274
+        ],
+        [
+          61.274,
+          61.714
+        ],
+        [
+          61.714,
+          62.034
+        ],
+        [
+          62.034,
+          62.354
+        ],
+        [
+          62.494,
+          62.856
+        ],
+        [
+          62.856,
+          63.218
+        ],
+        [
+          63.218,
+          63.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s15",
+      "startSec": 64.08,
+      "endSec": 67.18,
+      "speaker": "Narrator",
+      "en": "But once you see the shirt thing, you can't unsee it.",
+      "tr": "Ama gömlek olayını bir kez gördünüz mü bir daha unutamıyorsunuz.",
+      "wordTimings": [
+        [
+          64.08,
+          64.324
+        ],
+        [
+          64.324,
+          64.609
+        ],
+        [
+          64.609,
+          64.853
+        ],
+        [
+          64.853,
+          65.097
+        ],
+        [
+          65.097,
+          65.341
+        ],
+        [
+          65.341,
+          65.664
+        ],
+        [
+          65.664,
+          65.987
+        ],
+        [
+          66.127,
+          66.371
+        ],
+        [
+          66.371,
+          66.656
+        ],
+        [
+          66.656,
+          66.979
+        ],
+        [
+          66.979,
+          67.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s16",
+      "startSec": 67.4,
+      "endSec": 72.68,
+      "speaker": "Narrator",
+      "en": "Oh, wow, okay. Oh, that's a lot more sultry than I knew Napoleon to be.",
+      "tr": "Ah, vay, tamam. Bu benim bildiğim Napolyon'dan çok daha iddialı bir poz.",
+      "wordTimings": [
+        [
+          67.4,
+          67.644
+        ],
+        [
+          67.784,
+          68.083
+        ],
+        [
+          68.223,
+          68.571
+        ],
+        [
+          68.751,
+          68.995
+        ],
+        [
+          69.135,
+          69.529
+        ],
+        [
+          69.529,
+          69.71
+        ],
+        [
+          69.71,
+          70.009
+        ],
+        [
+          70.009,
+          70.357
+        ],
+        [
+          70.357,
+          70.795
+        ],
+        [
+          70.795,
+          71.143
+        ],
+        [
+          71.143,
+          71.324
+        ],
+        [
+          71.324,
+          71.672
+        ],
+        [
+          71.672,
+          72.192
+        ],
+        [
+          72.192,
+          72.436
+        ],
+        [
+          72.436,
+          72.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s17",
+      "startSec": 73,
+      "endSec": 75.08,
+      "speaker": "Narrator",
+      "en": "Yeah, what stands out to you about that?",
+      "tr": "Evet, burada en çok ne dikkatinizi çekiyor?",
+      "wordTimings": [
+        [
+          73,
+          73.249
+        ],
+        [
+          73.389,
+          73.638
+        ],
+        [
+          73.638,
+          73.951
+        ],
+        [
+          73.951,
+          74.164
+        ],
+        [
+          74.164,
+          74.338
+        ],
+        [
+          74.338,
+          74.551
+        ],
+        [
+          74.551,
+          74.832
+        ],
+        [
+          74.832,
+          75.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s18",
+      "startSec": 75.26,
+      "endSec": 76.5,
+      "speaker": "Narrator",
+      "en": "I mean, definitely like his hand.",
+      "tr": "Yani, kesinlikle eli.",
+      "wordTimings": [
+        [
+          75.26,
+          75.354
+        ],
+        [
+          75.354,
+          75.535
+        ],
+        [
+          75.675,
+          75.984
+        ],
+        [
+          75.984,
+          76.165
+        ],
+        [
+          76.165,
+          76.32
+        ],
+        [
+          76.32,
+          76.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s19",
+      "startSec": 76.66,
+      "endSec": 78.66,
+      "speaker": "Narrator",
+      "en": "Why is his hand in his shirt?",
+      "tr": "Eli neden gömleğinin içinde?",
+      "wordTimings": [
+        [
+          76.66,
+          76.941
+        ],
+        [
+          76.941,
+          77.171
+        ],
+        [
+          77.171,
+          77.452
+        ],
+        [
+          77.452,
+          77.779
+        ],
+        [
+          77.779,
+          78.009
+        ],
+        [
+          78.009,
+          78.29
+        ],
+        [
+          78.29,
+          78.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s20",
+      "startSec": 78.86,
+      "endSec": 79.38,
+      "speaker": "Narrator",
+      "en": "What?",
+      "tr": "Ne?",
+      "wordTimings": [
+        [
+          78.86,
+          79.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s21",
+      "startSec": 79.58,
+      "endSec": 81.68,
+      "speaker": "Narrator",
+      "en": "Yeah, why does he have his hand in his coat?",
+      "tr": "Evet, eli neden ceketinin içinde?",
+      "wordTimings": [
+        [
+          79.58,
+          79.798
+        ],
+        [
+          79.938,
+          80.125
+        ],
+        [
+          80.125,
+          80.343
+        ],
+        [
+          80.343,
+          80.496
+        ],
+        [
+          80.496,
+          80.714
+        ],
+        [
+          80.714,
+          80.901
+        ],
+        [
+          80.901,
+          81.119
+        ],
+        [
+          81.119,
+          81.272
+        ],
+        [
+          81.272,
+          81.459
+        ],
+        [
+          81.459,
+          81.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s22",
+      "startSec": 84.3,
+      "endSec": 87.44,
+      "speaker": "Narrator",
+      "en": "Napoleon Bonaparte is one of history's most famous figures.",
+      "tr": "Napolyon Bonapart tarihin en ünlü figürlerinden biridir.",
+      "wordTimings": [
+        [
+          84.3,
+          84.747
+        ],
+        [
+          84.747,
+          85.227
+        ],
+        [
+          85.227,
+          85.437
+        ],
+        [
+          85.437,
+          85.694
+        ],
+        [
+          85.694,
+          85.904
+        ],
+        [
+          85.904,
+          86.351
+        ],
+        [
+          86.351,
+          86.65
+        ],
+        [
+          86.65,
+          87.027
+        ],
+        [
+          87.027,
+          87.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s23",
+      "startSec": 87.58,
+      "endSec": 95.18,
+      "speaker": "Narrator",
+      "en": "His many successful military campaigns in the early 1800s expanded the size and influence of what's known as the first French Empire,",
+      "tr": "1800'lerin başındaki pek çok başarılı askerî seferi, Birinci Fransız İmparatorluğu olarak bilinen yapının sınırlarını ve nüfuzunu genişletti,",
+      "wordTimings": [
+        [
+          87.58,
+          87.846
+        ],
+        [
+          87.846,
+          88.157
+        ],
+        [
+          88.157,
+          88.688
+        ],
+        [
+          88.688,
+          89.152
+        ],
+        [
+          89.152,
+          89.65
+        ],
+        [
+          89.65,
+          89.868
+        ],
+        [
+          89.868,
+          90.134
+        ],
+        [
+          90.134,
+          90.486
+        ],
+        [
+          90.486,
+          90.838
+        ],
+        [
+          90.838,
+          91.302
+        ],
+        [
+          91.302,
+          91.568
+        ],
+        [
+          91.568,
+          91.879
+        ],
+        [
+          91.879,
+          92.145
+        ],
+        [
+          92.145,
+          92.643
+        ],
+        [
+          92.643,
+          92.861
+        ],
+        [
+          92.861,
+          93.213
+        ],
+        [
+          93.213,
+          93.565
+        ],
+        [
+          93.565,
+          93.783
+        ],
+        [
+          93.783,
+          94.049
+        ],
+        [
+          94.049,
+          94.401
+        ],
+        [
+          94.401,
+          94.792
+        ],
+        [
+          94.792,
+          95.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s24",
+      "startSec": 95.32,
+      "endSec": 97.44,
+      "speaker": "Narrator",
+      "en": "Over which he ruled as Emperor.",
+      "tr": "Ki burada imparator olarak hüküm sürdü.",
+      "wordTimings": [
+        [
+          95.32,
+          95.671
+        ],
+        [
+          95.671,
+          96.068
+        ],
+        [
+          96.068,
+          96.314
+        ],
+        [
+          96.314,
+          96.711
+        ],
+        [
+          96.711,
+          96.957
+        ],
+        [
+          96.957,
+          97.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s25",
+      "startSec": 97.8,
+      "endSec": 103.58,
+      "speaker": "Narrator",
+      "en": "Napoleon is remembered as both an influential military commander and a ruthless power-hungry tyrant.",
+      "tr": "Napolyon hem etkili bir askerî komutan hem de güce aç acımasız bir tiran olarak hatırlanır.",
+      "wordTimings": [
+        [
+          97.8,
+          98.303
+        ],
+        [
+          98.303,
+          98.539
+        ],
+        [
+          98.539,
+          99.115
+        ],
+        [
+          99.115,
+          99.351
+        ],
+        [
+          99.351,
+          99.688
+        ],
+        [
+          99.688,
+          99.924
+        ],
+        [
+          99.924,
+          100.536
+        ],
+        [
+          100.536,
+          101.039
+        ],
+        [
+          101.039,
+          101.579
+        ],
+        [
+          101.579,
+          101.868
+        ],
+        [
+          101.868,
+          102.043
+        ],
+        [
+          102.043,
+          102.546
+        ],
+        [
+          102.546,
+          103.158
+        ],
+        [
+          103.158,
+          103.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s26",
+      "startSec": 103.74,
+      "endSec": 108.94,
+      "speaker": "Narrator",
+      "en": "He was depicted in dozens of portraits and painted scenes throughout his life and well beyond his death,",
+      "tr": "Yaşamı boyunca ve ölümünden çok sonra bile düzinelerce portrede ve tabloda resmedildi,",
+      "wordTimings": [
+        [
+          103.74,
+          103.927
+        ],
+        [
+          103.927,
+          104.156
+        ],
+        [
+          104.156,
+          104.554
+        ],
+        [
+          104.554,
+          104.741
+        ],
+        [
+          104.741,
+          105.077
+        ],
+        [
+          105.077,
+          105.264
+        ],
+        [
+          105.264,
+          105.692
+        ],
+        [
+          105.692,
+          105.921
+        ],
+        [
+          105.921,
+          106.289
+        ],
+        [
+          106.289,
+          106.625
+        ],
+        [
+          106.625,
+          107.082
+        ],
+        [
+          107.082,
+          107.311
+        ],
+        [
+          107.311,
+          107.578
+        ],
+        [
+          107.578,
+          107.807
+        ],
+        [
+          107.807,
+          108.074
+        ],
+        [
+          108.074,
+          108.41
+        ],
+        [
+          108.41,
+          108.639
+        ],
+        [
+          108.639,
+          108.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s27",
+      "startSec": 109.18,
+      "endSec": 112.56,
+      "speaker": "Narrator",
+      "en": "And an overwhelming number of them looked just like that book cover.",
+      "tr": "Ve bunların ezici çoğunluğu tıpkı o kitap kapağına benziyordu.",
+      "wordTimings": [
+        [
+          109.18,
+          109.406
+        ],
+        [
+          109.406,
+          109.591
+        ],
+        [
+          109.591,
+          110.096
+        ],
+        [
+          110.096,
+          110.428
+        ],
+        [
+          110.428,
+          110.613
+        ],
+        [
+          110.613,
+          110.877
+        ],
+        [
+          110.877,
+          111.209
+        ],
+        [
+          111.209,
+          111.473
+        ],
+        [
+          111.473,
+          111.737
+        ],
+        [
+          111.737,
+          112.001
+        ],
+        [
+          112.001,
+          112.265
+        ],
+        [
+          112.265,
+          112.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s28",
+      "startSec": 112.74,
+      "endSec": 115.92,
+      "speaker": "Narrator",
+      "en": "Napoleon standing with his right hand concealed inside his coat.",
+      "tr": "Sağ elini ceketinin içine gizleyerek duran Napolyon.",
+      "wordTimings": [
+        [
+          112.74,
+          113.146
+        ],
+        [
+          113.146,
+          113.552
+        ],
+        [
+          113.552,
+          113.824
+        ],
+        [
+          113.824,
+          114.057
+        ],
+        [
+          114.057,
+          114.365
+        ],
+        [
+          114.365,
+          114.637
+        ],
+        [
+          114.637,
+          115.073
+        ],
+        [
+          115.073,
+          115.415
+        ],
+        [
+          115.415,
+          115.648
+        ],
+        [
+          115.648,
+          115.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s29",
+      "startSec": 116.78,
+      "endSec": 119.56,
+      "speaker": "Narrator",
+      "en": "The more you look at it, the weirder it is.",
+      "tr": "Baktıkça daha da tuhaf geliyor.",
+      "wordTimings": [
+        [
+          116.78,
+          117.039
+        ],
+        [
+          117.039,
+          117.341
+        ],
+        [
+          117.341,
+          117.6
+        ],
+        [
+          117.6,
+          117.902
+        ],
+        [
+          117.902,
+          118.113
+        ],
+        [
+          118.113,
+          118.324
+        ],
+        [
+          118.464,
+          118.723
+        ],
+        [
+          118.723,
+          119.139
+        ],
+        [
+          119.139,
+          119.35
+        ],
+        [
+          119.35,
+          119.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s30",
+      "startSec": 119.88,
+      "endSec": 120.4,
+      "speaker": "Narrator",
+      "en": "Why?",
+      "tr": "Neden?",
+      "wordTimings": [
+        [
+          119.88,
+          120.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s31",
+      "startSec": 120.94,
+      "endSec": 126.08,
+      "speaker": "Narrator",
+      "en": "Why? It kind of seems like no matter what Napoleon was up to, gazing at Charlemagne's throne,",
+      "tr": "Neden? Görünüşe göre Napolyon ne yapıyor olursa olsun; Şarlman'ın tahtına bakarken,",
+      "wordTimings": [
+        [
+          120.94,
+          121.18
+        ],
+        [
+          121.36,
+          121.556
+        ],
+        [
+          121.556,
+          121.836
+        ],
+        [
+          121.836,
+          122.032
+        ],
+        [
+          122.032,
+          122.349
+        ],
+        [
+          122.349,
+          122.629
+        ],
+        [
+          122.629,
+          122.825
+        ],
+        [
+          122.825,
+          123.177
+        ],
+        [
+          123.177,
+          123.457
+        ],
+        [
+          123.457,
+          123.874
+        ],
+        [
+          123.874,
+          124.114
+        ],
+        [
+          124.114,
+          124.31
+        ],
+        [
+          124.31,
+          124.506
+        ],
+        [
+          124.646,
+          124.998
+        ],
+        [
+          124.998,
+          125.194
+        ],
+        [
+          125.194,
+          125.73
+        ],
+        [
+          125.73,
+          126.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s32",
+      "startSec": 126.36,
+      "endSec": 132.98,
+      "speaker": "Narrator",
+      "en": "Rejecting people's ideas, crossing the Alps, riding on a boat, retreating from Russia, or just hanging at home.",
+      "tr": "İnsanların fikirlerini reddederken, Alpleri aşarken, teknede giderken, Rusya'dan çekilirken ya da sadece evde takılırken.",
+      "wordTimings": [
+        [
+          126.36,
+          126.854
+        ],
+        [
+          126.854,
+          127.278
+        ],
+        [
+          127.278,
+          127.627
+        ],
+        [
+          127.767,
+          128.226
+        ],
+        [
+          128.226,
+          128.49
+        ],
+        [
+          128.49,
+          128.798
+        ],
+        [
+          128.938,
+          129.325
+        ],
+        [
+          129.325,
+          129.541
+        ],
+        [
+          129.541,
+          129.701
+        ],
+        [
+          129.701,
+          130.009
+        ],
+        [
+          130.149,
+          130.676
+        ],
+        [
+          130.676,
+          130.984
+        ],
+        [
+          130.984,
+          131.371
+        ],
+        [
+          131.511,
+          131.727
+        ],
+        [
+          131.727,
+          132.035
+        ],
+        [
+          132.035,
+          132.459
+        ],
+        [
+          132.459,
+          132.675
+        ],
+        [
+          132.675,
+          132.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s33",
+      "startSec": 133.6,
+      "endSec": 136.3,
+      "speaker": "Narrator",
+      "en": "That hand was just always jammed right in there.",
+      "tr": "O el hep oraya sıkıştırılmış duruyordu.",
+      "wordTimings": [
+        [
+          133.6,
+          133.889
+        ],
+        [
+          133.889,
+          134.178
+        ],
+        [
+          134.178,
+          134.426
+        ],
+        [
+          134.426,
+          134.715
+        ],
+        [
+          134.715,
+          135.079
+        ],
+        [
+          135.079,
+          135.443
+        ],
+        [
+          135.443,
+          135.77
+        ],
+        [
+          135.77,
+          135.973
+        ],
+        [
+          135.973,
+          136.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s34",
+      "startSec": 136.4,
+      "endSec": 141.38,
+      "speaker": "Narrator",
+      "en": "And I really thought everyone I asked to do a Napoleon impression would immediately do the hand thing.",
+      "tr": "Ve Napolyon taklidi yapmasını istediğim herkesin hemen o el hareketini yapacağını sanmıştım.",
+      "wordTimings": [
+        [
+          136.4,
+          136.626
+        ],
+        [
+          136.626,
+          136.763
+        ],
+        [
+          136.763,
+          137.094
+        ],
+        [
+          137.094,
+          137.457
+        ],
+        [
+          137.457,
+          137.85
+        ],
+        [
+          137.85,
+          137.987
+        ],
+        [
+          137.987,
+          138.285
+        ],
+        [
+          138.285,
+          138.469
+        ],
+        [
+          138.469,
+          138.653
+        ],
+        [
+          138.653,
+          138.79
+        ],
+        [
+          138.79,
+          139.183
+        ],
+        [
+          139.183,
+          139.633
+        ],
+        [
+          139.633,
+          139.931
+        ],
+        [
+          139.931,
+          140.409
+        ],
+        [
+          140.409,
+          140.593
+        ],
+        [
+          140.593,
+          140.819
+        ],
+        [
+          140.819,
+          141.082
+        ],
+        [
+          141.082,
+          141.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s35",
+      "startSec": 141.76,
+      "endSec": 143.22,
+      "speaker": "Narrator",
+      "en": "Who would know that?",
+      "tr": "Bunu kim bilir ki?",
+      "wordTimings": [
+        [
+          141.76,
+          142.074
+        ],
+        [
+          142.074,
+          142.488
+        ],
+        [
+          142.488,
+          142.854
+        ],
+        [
+          142.854,
+          143.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s36",
+      "startSec": 143.5,
+      "endSec": 145.06,
+      "speaker": "Narrator",
+      "en": "Well, actually, a few people did.",
+      "tr": "Aslında birkaç kişi bildi.",
+      "wordTimings": [
+        [
+          143.5,
+          143.714
+        ],
+        [
+          143.854,
+          144.173
+        ],
+        [
+          144.313,
+          144.424
+        ],
+        [
+          144.424,
+          144.607
+        ],
+        [
+          144.607,
+          144.876
+        ],
+        [
+          144.876,
+          145.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s37",
+      "startSec": 145.26,
+      "endSec": 149.1,
+      "speaker": "Narrator",
+      "en": "Isn't he like this and then he's got his hand in his jacket or something?",
+      "tr": "Şöyle durup elini ceketinin içine falan sokmuyor mu?",
+      "wordTimings": [
+        [
+          145.26,
+          145.529
+        ],
+        [
+          145.529,
+          145.718
+        ],
+        [
+          145.718,
+          145.987
+        ],
+        [
+          145.987,
+          146.256
+        ],
+        [
+          146.256,
+          146.487
+        ],
+        [
+          146.487,
+          146.756
+        ],
+        [
+          146.756,
+          146.987
+        ],
+        [
+          146.987,
+          147.218
+        ],
+        [
+          147.218,
+          147.449
+        ],
+        [
+          147.449,
+          147.718
+        ],
+        [
+          147.718,
+          147.907
+        ],
+        [
+          147.907,
+          148.138
+        ],
+        [
+          148.138,
+          148.477
+        ],
+        [
+          148.477,
+          148.666
+        ],
+        [
+          148.666,
+          149.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s38",
+      "startSec": 149.26,
+      "endSec": 155.3,
+      "speaker": "Narrator",
+      "en": "The gesture has appeared in caricatures of Napoleon, and actors portraying him over the years.",
+      "tr": "Bu hareket yıllar boyunca Napolyon karikatürlerinde ve onu canlandıran oyuncularda yer aldı.",
+      "wordTimings": [
+        [
+          149.26,
+          149.558
+        ],
+        [
+          149.558,
+          150.037
+        ],
+        [
+          150.037,
+          150.335
+        ],
+        [
+          150.335,
+          150.854
+        ],
+        [
+          150.854,
+          151.098
+        ],
+        [
+          151.098,
+          151.729
+        ],
+        [
+          151.729,
+          151.973
+        ],
+        [
+          151.973,
+          152.492
+        ],
+        [
+          152.632,
+          152.93
+        ],
+        [
+          152.93,
+          153.367
+        ],
+        [
+          153.367,
+          153.962
+        ],
+        [
+          153.962,
+          154.26
+        ],
+        [
+          154.26,
+          154.608
+        ],
+        [
+          154.608,
+          154.906
+        ],
+        [
+          154.906,
+          155.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s39",
+      "startSec": 155.8,
+      "endSec": 159.25,
+      "speaker": "Narrator",
+      "en": "Watch for it in this bowling scene from Bill and Ted's excellent adventure.",
+      "tr": "Bill ve Ted'in Maceraları filmindeki şu bovling sahnesinde buna dikkat edin.",
+      "wordTimings": [
+        [
+          155.8,
+          156.08
+        ],
+        [
+          156.08,
+          156.292
+        ],
+        [
+          156.292,
+          156.465
+        ],
+        [
+          156.465,
+          156.638
+        ],
+        [
+          156.638,
+          156.885
+        ],
+        [
+          156.885,
+          157.225
+        ],
+        [
+          157.225,
+          157.505
+        ],
+        [
+          157.505,
+          157.752
+        ],
+        [
+          157.752,
+          157.999
+        ],
+        [
+          157.999,
+          158.211
+        ],
+        [
+          158.211,
+          158.458
+        ],
+        [
+          158.458,
+          158.854
+        ],
+        [
+          158.854,
+          159.25
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s40",
+      "startSec": 161.84,
+      "endSec": 162.46,
+      "speaker": "Narrator",
+      "en": "See?",
+      "tr": "Gördünüz mü?",
+      "wordTimings": [
+        [
+          161.84,
+          162.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s41",
+      "startSec": 163.08,
+      "endSec": 164.86,
+      "speaker": "Narrator",
+      "en": "That's all! That's all!",
+      "tr": "Hepsi bu! Hepsi bu!",
+      "wordTimings": [
+        [
+          163.08,
+          163.535
+        ],
+        [
+          163.535,
+          163.88
+        ],
+        [
+          164.06,
+          164.515
+        ],
+        [
+          164.515,
+          164.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s42",
+      "startSec": 165.44,
+      "endSec": 172,
+      "speaker": "Narrator",
+      "en": "People have speculated that Napoleon's hidden hand may have been deformed, or that he was relieving chronic stomach pain caused by cancer.",
+      "tr": "İnsanlar Napolyon'un saklanan elinin biçimsiz olabileceğini ya da kanserin yol açtığı kronik mide ağrısını dindirmeye çalıştığını öne sürdü.",
+      "wordTimings": [
+        [
+          165.44,
+          165.763
+        ],
+        [
+          165.763,
+          166.02
+        ],
+        [
+          166.02,
+          166.459
+        ],
+        [
+          166.459,
+          166.716
+        ],
+        [
+          166.716,
+          167.128
+        ],
+        [
+          167.128,
+          167.451
+        ],
+        [
+          167.451,
+          167.708
+        ],
+        [
+          167.708,
+          167.928
+        ],
+        [
+          167.928,
+          168.185
+        ],
+        [
+          168.185,
+          168.442
+        ],
+        [
+          168.442,
+          168.825
+        ],
+        [
+          168.965,
+          169.145
+        ],
+        [
+          169.145,
+          169.402
+        ],
+        [
+          169.402,
+          169.582
+        ],
+        [
+          169.582,
+          169.802
+        ],
+        [
+          169.802,
+          170.214
+        ],
+        [
+          170.214,
+          170.568
+        ],
+        [
+          170.568,
+          170.922
+        ],
+        [
+          170.922,
+          171.179
+        ],
+        [
+          171.179,
+          171.502
+        ],
+        [
+          171.502,
+          171.682
+        ],
+        [
+          171.682,
+          172
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s43",
+      "startSec": 172.72,
+      "endSec": 175,
+      "speaker": "Narrator",
+      "en": "And he did eventually die of stomach cancer.",
+      "tr": "Ve gerçekten de sonunda mide kanserinden öldü.",
+      "wordTimings": [
+        [
+          172.72,
+          172.955
+        ],
+        [
+          172.955,
+          173.147
+        ],
+        [
+          173.147,
+          173.382
+        ],
+        [
+          173.382,
+          173.851
+        ],
+        [
+          173.851,
+          174.086
+        ],
+        [
+          174.086,
+          174.278
+        ],
+        [
+          174.278,
+          174.656
+        ],
+        [
+          174.656,
+          175
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s44",
+      "startSec": 175.26,
+      "endSec": 180.86,
+      "speaker": "Narrator",
+      "en": "But the real reason Napoleon was always painted like this had nothing to do with organ pain or a deformity,",
+      "tr": "Ancak Napolyon'un hep böyle resmedilmesinin gerçek sebebinin ne bir organ ağrısıyla ne de bir sakatlıkla ilgisi vardı,",
+      "wordTimings": [
+        [
+          175.26,
+          175.494
+        ],
+        [
+          175.494,
+          175.728
+        ],
+        [
+          175.728,
+          176
+        ],
+        [
+          176,
+          176.343
+        ],
+        [
+          176.343,
+          176.75
+        ],
+        [
+          176.75,
+          176.984
+        ],
+        [
+          176.984,
+          177.327
+        ],
+        [
+          177.327,
+          177.702
+        ],
+        [
+          177.702,
+          177.974
+        ],
+        [
+          177.974,
+          178.246
+        ],
+        [
+          178.246,
+          178.48
+        ],
+        [
+          178.48,
+          178.855
+        ],
+        [
+          178.855,
+          179.046
+        ],
+        [
+          179.046,
+          179.237
+        ],
+        [
+          179.237,
+          179.509
+        ],
+        [
+          179.509,
+          179.818
+        ],
+        [
+          179.818,
+          180.09
+        ],
+        [
+          180.09,
+          180.281
+        ],
+        [
+          180.281,
+          180.422
+        ],
+        [
+          180.422,
+          180.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s45",
+      "startSec": 181.52,
+      "endSec": 184,
+      "speaker": "Narrator",
+      "en": "And everything to do with his public image.",
+      "tr": "Tamamen kamuoyundaki imajıyla ilgiliydi.",
+      "wordTimings": [
+        [
+          181.52,
+          181.779
+        ],
+        [
+          181.779,
+          182.295
+        ],
+        [
+          182.295,
+          182.506
+        ],
+        [
+          182.506,
+          182.717
+        ],
+        [
+          182.717,
+          183.019
+        ],
+        [
+          183.019,
+          183.278
+        ],
+        [
+          183.278,
+          183.658
+        ],
+        [
+          183.658,
+          184
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s46",
+      "startSec": 188.68,
+      "endSec": 192.88,
+      "speaker": "Narrator",
+      "en": "Well, it wouldn't be a Vox video if we didn't roll the clock back.",
+      "tr": "Zamanı geri sarmasak bu bir Vox videosu olmazdı elbette.",
+      "wordTimings": [
+        [
+          188.68,
+          188.997
+        ],
+        [
+          189.137,
+          189.359
+        ],
+        [
+          189.359,
+          189.796
+        ],
+        [
+          189.796,
+          190.018
+        ],
+        [
+          190.018,
+          190.183
+        ],
+        [
+          190.183,
+          190.455
+        ],
+        [
+          190.455,
+          190.814
+        ],
+        [
+          190.814,
+          191.036
+        ],
+        [
+          191.036,
+          191.258
+        ],
+        [
+          191.258,
+          191.617
+        ],
+        [
+          191.617,
+          191.934
+        ],
+        [
+          191.934,
+          192.206
+        ],
+        [
+          192.206,
+          192.565
+        ],
+        [
+          192.565,
+          192.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s47",
+      "startSec": 193.38,
+      "endSec": 200.54,
+      "speaker": "Narrator",
+      "en": "Concealing a hand in one's coat was a portraiture cliche long before Napoleon was painted that way in the early 1800s.",
+      "tr": "Bir eli ceketin içine gizlemek, Napolyon 1800'lerin başında bu şekilde resmedilmeden çok önce bir portre klişesiydi.",
+      "wordTimings": [
+        [
+          193.38,
+          193.936
+        ],
+        [
+          193.936,
+          194.105
+        ],
+        [
+          194.105,
+          194.43
+        ],
+        [
+          194.43,
+          194.658
+        ],
+        [
+          194.658,
+          194.983
+        ],
+        [
+          194.983,
+          195.308
+        ],
+        [
+          195.308,
+          195.586
+        ],
+        [
+          195.586,
+          195.755
+        ],
+        [
+          195.755,
+          196.345
+        ],
+        [
+          196.345,
+          196.754
+        ],
+        [
+          196.754,
+          197.079
+        ],
+        [
+          197.079,
+          197.488
+        ],
+        [
+          197.488,
+          197.973
+        ],
+        [
+          197.973,
+          198.251
+        ],
+        [
+          198.251,
+          198.698
+        ],
+        [
+          198.698,
+          199.023
+        ],
+        [
+          199.023,
+          199.301
+        ],
+        [
+          199.301,
+          199.529
+        ],
+        [
+          199.529,
+          199.807
+        ],
+        [
+          199.807,
+          200.175
+        ],
+        [
+          200.175,
+          200.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s48",
+      "startSec": 201.02,
+      "endSec": 206.36,
+      "speaker": "Narrator",
+      "en": "This is George Washington doing it in 1776, and Mozart over a decade before that.",
+      "tr": "İşte 1776'da George Washington bunu yapıyor, ondan on yıldan fazla önce de Mozart.",
+      "wordTimings": [
+        [
+          201.02,
+          201.359
+        ],
+        [
+          201.359,
+          201.596
+        ],
+        [
+          201.596,
+          202.022
+        ],
+        [
+          202.022,
+          202.602
+        ],
+        [
+          202.602,
+          202.986
+        ],
+        [
+          202.986,
+          203.223
+        ],
+        [
+          203.223,
+          203.46
+        ],
+        [
+          203.46,
+          203.799
+        ],
+        [
+          203.939,
+          204.229
+        ],
+        [
+          204.229,
+          204.655
+        ],
+        [
+          204.655,
+          204.994
+        ],
+        [
+          204.994,
+          205.17
+        ],
+        [
+          205.17,
+          205.596
+        ],
+        [
+          205.596,
+          206.022
+        ],
+        [
+          206.022,
+          206.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s49",
+      "startSec": 206.92,
+      "endSec": 211.5,
+      "speaker": "Narrator",
+      "en": "This painting of Spanish conquistador Francisco Pizarro is from 1540.",
+      "tr": "İspanyol fatih Francisco Pizarro'nun bu tablosu ise 1540 tarihli.",
+      "wordTimings": [
+        [
+          206.92,
+          207.296
+        ],
+        [
+          207.296,
+          207.858
+        ],
+        [
+          207.858,
+          208.122
+        ],
+        [
+          208.122,
+          208.64
+        ],
+        [
+          208.64,
+          209.362
+        ],
+        [
+          209.362,
+          209.965
+        ],
+        [
+          209.965,
+          210.483
+        ],
+        [
+          210.483,
+          210.747
+        ],
+        [
+          210.747,
+          211.123
+        ],
+        [
+          211.123,
+          211.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s50",
+      "startSec": 211.84,
+      "endSec": 219.06,
+      "speaker": "Narrator",
+      "en": "The pose's documented roots go all the way back to ancient Greece, where famed orator Aeschines claimed that restricting the movement of",
+      "tr": "Pozun belgelenmiş kökleri antik Yunan'a kadar uzanır; ünlü hatip Aiskhines, bir elin hareketini kısıtlamanın",
+      "wordTimings": [
+        [
+          211.84,
+          212.085
+        ],
+        [
+          212.085,
+          212.408
+        ],
+        [
+          212.408,
+          212.896
+        ],
+        [
+          212.896,
+          213.219
+        ],
+        [
+          213.219,
+          213.419
+        ],
+        [
+          213.419,
+          213.664
+        ],
+        [
+          213.664,
+          213.909
+        ],
+        [
+          213.909,
+          214.154
+        ],
+        [
+          214.154,
+          214.439
+        ],
+        [
+          214.439,
+          214.639
+        ],
+        [
+          214.639,
+          215.032
+        ],
+        [
+          215.032,
+          215.391
+        ],
+        [
+          215.531,
+          215.854
+        ],
+        [
+          215.854,
+          216.177
+        ],
+        [
+          216.177,
+          216.536
+        ],
+        [
+          216.536,
+          216.994
+        ],
+        [
+          216.994,
+          217.387
+        ],
+        [
+          217.387,
+          217.672
+        ],
+        [
+          217.672,
+          218.19
+        ],
+        [
+          218.19,
+          218.435
+        ],
+        [
+          218.435,
+          218.861
+        ],
+        [
+          218.861,
+          219.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s51",
+      "startSec": 219.06,
+      "endSec": 225.28,
+      "speaker": "Narrator",
+      "en": "One hand was the proper way to speak in public, as opposed to the more animated gesturing of his rival,",
+      "tr": "Halk önünde konuşmanın doğru yolu olduğunu savunmuş, rakibi Demosthenes'in daha hareketli jestlerini ise",
+      "wordTimings": [
+        [
+          219.06,
+          219.322
+        ],
+        [
+          219.322,
+          219.627
+        ],
+        [
+          219.627,
+          219.889
+        ],
+        [
+          219.889,
+          220.151
+        ],
+        [
+          220.151,
+          220.535
+        ],
+        [
+          220.535,
+          220.797
+        ],
+        [
+          220.797,
+          221.011
+        ],
+        [
+          221.011,
+          221.357
+        ],
+        [
+          221.357,
+          221.571
+        ],
+        [
+          221.571,
+          221.955
+        ],
+        [
+          222.095,
+          222.309
+        ],
+        [
+          222.309,
+          222.73
+        ],
+        [
+          222.73,
+          222.944
+        ],
+        [
+          222.944,
+          223.206
+        ],
+        [
+          223.206,
+          223.511
+        ],
+        [
+          223.511,
+          223.967
+        ],
+        [
+          223.967,
+          224.457
+        ],
+        [
+          224.457,
+          224.671
+        ],
+        [
+          224.671,
+          224.933
+        ],
+        [
+          224.933,
+          225.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s52",
+      "startSec": 225.36,
+      "endSec": 228.36,
+      "speaker": "Narrator",
+      "en": "Demosthenes, which was apparently unbecoming.",
+      "tr": "Görünüşe göre yakışıksız bulmuştu.",
+      "wordTimings": [
+        [
+          225.36,
+          226.078
+        ],
+        [
+          226.218,
+          226.666
+        ],
+        [
+          226.666,
+          227.005
+        ],
+        [
+          227.005,
+          227.682
+        ],
+        [
+          227.682,
+          228.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s53",
+      "startSec": 229.4,
+      "endSec": 236.02,
+      "speaker": "Narrator",
+      "en": "That association of restraint as a sign of respectability stuck, except the tunics became jackets.",
+      "tr": "Ölçülülüğün saygınlık işareti sayılması geleneği kalıcı oldu, sadece tuniklerin yerini ceketler aldı.",
+      "wordTimings": [
+        [
+          229.4,
+          229.775
+        ],
+        [
+          229.775,
+          230.455
+        ],
+        [
+          230.455,
+          230.718
+        ],
+        [
+          230.718,
+          231.319
+        ],
+        [
+          231.319,
+          231.582
+        ],
+        [
+          231.582,
+          231.776
+        ],
+        [
+          231.776,
+          232.151
+        ],
+        [
+          232.151,
+          232.414
+        ],
+        [
+          232.414,
+          233.206
+        ],
+        [
+          233.206,
+          233.63
+        ],
+        [
+          233.77,
+          234.241
+        ],
+        [
+          234.241,
+          234.562
+        ],
+        [
+          234.562,
+          235.033
+        ],
+        [
+          235.033,
+          235.504
+        ],
+        [
+          235.504,
+          236.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s54",
+      "startSec": 237.64,
+      "endSec": 246.06,
+      "speaker": "Narrator",
+      "en": "This 1737 British etiquette guide, The Rudiments of Genteel Behavior, declared that keeping a hand in one's coat was key to posturing",
+      "tr": "1737 tarihli bu İngiliz görgü kılavuzu, bir eli cekette tutmanın vakur bir duruşun anahtarı olduğunu ilan ediyordu",
+      "wordTimings": [
+        [
+          237.64,
+          237.976
+        ],
+        [
+          237.976,
+          238.312
+        ],
+        [
+          238.312,
+          238.774
+        ],
+        [
+          238.774,
+          239.312
+        ],
+        [
+          239.312,
+          239.692
+        ],
+        [
+          239.832,
+          240.12
+        ],
+        [
+          240.12,
+          240.658
+        ],
+        [
+          240.658,
+          240.893
+        ],
+        [
+          240.893,
+          241.355
+        ],
+        [
+          241.355,
+          241.856
+        ],
+        [
+          241.996,
+          242.497
+        ],
+        [
+          242.497,
+          242.833
+        ],
+        [
+          242.833,
+          243.295
+        ],
+        [
+          243.295,
+          243.469
+        ],
+        [
+          243.469,
+          243.805
+        ],
+        [
+          243.805,
+          244.04
+        ],
+        [
+          244.04,
+          244.376
+        ],
+        [
+          244.376,
+          244.712
+        ],
+        [
+          244.712,
+          245
+        ],
+        [
+          245,
+          245.288
+        ],
+        [
+          245.288,
+          245.523
+        ],
+        [
+          245.523,
+          246.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s55",
+      "startSec": 246.06,
+      "endSec": 250.02,
+      "speaker": "Narrator",
+      "en": "Oneself with manly boldness tempered with becoming modesty.",
+      "tr": "Mert bir cesaretle\" duruş sergilemenin anahtarı olduğunu ilan etti.",
+      "wordTimings": [
+        [
+          246.06,
+          246.586
+        ],
+        [
+          246.586,
+          246.968
+        ],
+        [
+          246.968,
+          247.401
+        ],
+        [
+          247.401,
+          247.971
+        ],
+        [
+          247.971,
+          248.541
+        ],
+        [
+          248.541,
+          248.923
+        ],
+        [
+          248.923,
+          249.493
+        ],
+        [
+          249.493,
+          250.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s56",
+      "startSec": 250.06,
+      "endSec": 256.6,
+      "speaker": "Narrator",
+      "en": "The gesture became a stock pose in portraits painted in the mid-1700s, like it was everywhere.",
+      "tr": "Bu jest 1700'lerin ortasındaki portrelerde kalıp bir pozu hâline geldi, adeta her yerdeydi.",
+      "wordTimings": [
+        [
+          250.06,
+          250.38
+        ],
+        [
+          250.38,
+          250.894
+        ],
+        [
+          250.894,
+          251.364
+        ],
+        [
+          251.364,
+          251.558
+        ],
+        [
+          251.558,
+          251.981
+        ],
+        [
+          251.981,
+          252.354
+        ],
+        [
+          252.354,
+          252.616
+        ],
+        [
+          252.616,
+          253.215
+        ],
+        [
+          253.215,
+          253.729
+        ],
+        [
+          253.729,
+          253.991
+        ],
+        [
+          253.991,
+          254.311
+        ],
+        [
+          254.311,
+          254.868
+        ],
+        [
+          255.008,
+          255.381
+        ],
+        [
+          255.381,
+          255.643
+        ],
+        [
+          255.643,
+          255.963
+        ],
+        [
+          255.963,
+          256.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s57",
+      "startSec": 257.58,
+      "endSec": 264.34,
+      "speaker": "Narrator",
+      "en": "It was a popular choice for men and, less frequently, women who wanted to visually align themselves with nobility,",
+      "tr": "Kendilerini görsel olarak soylulukla ilişkilendirmek isteyen erkekler ve daha nadir olarak kadınlar için popüler bir seçimdi,",
+      "wordTimings": [
+        [
+          257.58,
+          257.799
+        ],
+        [
+          257.799,
+          258.066
+        ],
+        [
+          258.066,
+          258.228
+        ],
+        [
+          258.228,
+          258.658
+        ],
+        [
+          258.658,
+          259.05
+        ],
+        [
+          259.05,
+          259.317
+        ],
+        [
+          259.317,
+          259.584
+        ],
+        [
+          259.584,
+          259.851
+        ],
+        [
+          259.991,
+          260.303
+        ],
+        [
+          260.303,
+          260.837
+        ],
+        [
+          260.977,
+          261.33
+        ],
+        [
+          261.33,
+          261.597
+        ],
+        [
+          261.597,
+          261.989
+        ],
+        [
+          261.989,
+          262.208
+        ],
+        [
+          262.208,
+          262.674
+        ],
+        [
+          262.674,
+          263.027
+        ],
+        [
+          263.027,
+          263.561
+        ],
+        [
+          263.561,
+          263.873
+        ],
+        [
+          263.873,
+          264.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s58",
+      "startSec": 264.72,
+      "endSec": 268.94,
+      "speaker": "Narrator",
+      "en": "And for less talented portrait artists since hands are hard to paint.",
+      "tr": "Ayrıca elleri çizmek zor olduğu için daha az yetenekli portre ressamlarının da gözdesiydi.",
+      "wordTimings": [
+        [
+          264.72,
+          264.998
+        ],
+        [
+          264.998,
+          265.276
+        ],
+        [
+          265.276,
+          265.6
+        ],
+        [
+          265.6,
+          266.083
+        ],
+        [
+          266.083,
+          266.566
+        ],
+        [
+          266.566,
+          267.012
+        ],
+        [
+          267.012,
+          267.379
+        ],
+        [
+          267.379,
+          267.746
+        ],
+        [
+          267.746,
+          268.024
+        ],
+        [
+          268.024,
+          268.348
+        ],
+        [
+          268.348,
+          268.575
+        ],
+        [
+          268.575,
+          268.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s59",
+      "startSec": 269.42,
+      "endSec": 274.98,
+      "speaker": "Narrator",
+      "en": "And unsurprisingly, as the pose became more and more common in paintings, its reputation cheapened.",
+      "tr": "Ve şaşırtıcı olmayan bir şekilde poz tablolarda sıradanlaştıkça itibarı da ucuzladı.",
+      "wordTimings": [
+        [
+          269.42,
+          269.68
+        ],
+        [
+          269.68,
+          270.322
+        ],
+        [
+          270.462,
+          270.675
+        ],
+        [
+          270.675,
+          270.935
+        ],
+        [
+          270.935,
+          271.239
+        ],
+        [
+          271.239,
+          271.621
+        ],
+        [
+          271.621,
+          271.925
+        ],
+        [
+          271.925,
+          272.185
+        ],
+        [
+          272.185,
+          272.489
+        ],
+        [
+          272.489,
+          272.871
+        ],
+        [
+          272.871,
+          273.084
+        ],
+        [
+          273.084,
+          273.571
+        ],
+        [
+          273.711,
+          273.971
+        ],
+        [
+          273.971,
+          274.491
+        ],
+        [
+          274.491,
+          274.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s60",
+      "startSec": 276.08,
+      "endSec": 281.5,
+      "speaker": "Narrator",
+      "en": "That is until one of the most powerful people in the world made it his trademark.",
+      "tr": "Ta ki dünyanın en güçlü insanlarından biri onu kendi imzası hâline getirene dek.",
+      "wordTimings": [
+        [
+          276.08,
+          276.422
+        ],
+        [
+          276.422,
+          276.662
+        ],
+        [
+          276.662,
+          277.049
+        ],
+        [
+          277.049,
+          277.342
+        ],
+        [
+          277.342,
+          277.582
+        ],
+        [
+          277.582,
+          277.875
+        ],
+        [
+          277.875,
+          278.217
+        ],
+        [
+          278.217,
+          278.727
+        ],
+        [
+          278.727,
+          279.157
+        ],
+        [
+          279.157,
+          279.397
+        ],
+        [
+          279.397,
+          279.69
+        ],
+        [
+          279.69,
+          280.077
+        ],
+        [
+          280.077,
+          280.419
+        ],
+        [
+          280.419,
+          280.659
+        ],
+        [
+          280.659,
+          280.952
+        ],
+        [
+          280.952,
+          281.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s61",
+      "startSec": 283.26,
+      "endSec": 288.52,
+      "speaker": "Narrator",
+      "en": "Napoleon was famous for many things, namely his innovative and successful strategies in warfare.",
+      "tr": "Napolyon pek çok şeyle, özellikle de savaştaki yenilikçi ve başarılı stratejileriyle ünlüydü.",
+      "wordTimings": [
+        [
+          283.26,
+          283.712
+        ],
+        [
+          283.712,
+          283.972
+        ],
+        [
+          283.972,
+          284.353
+        ],
+        [
+          284.353,
+          284.613
+        ],
+        [
+          284.613,
+          284.916
+        ],
+        [
+          284.916,
+          285.297
+        ],
+        [
+          285.437,
+          285.818
+        ],
+        [
+          285.818,
+          286.078
+        ],
+        [
+          286.078,
+          286.596
+        ],
+        [
+          286.596,
+          286.856
+        ],
+        [
+          286.856,
+          287.374
+        ],
+        [
+          287.374,
+          287.892
+        ],
+        [
+          287.892,
+          288.104
+        ],
+        [
+          288.104,
+          288.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s62",
+      "startSec": 288.88,
+      "endSec": 295.73,
+      "speaker": "Narrator",
+      "en": "He was obsessed with gaining power at all costs and won battle after battle in what are now called the Napoleonic Wars,",
+      "tr": "Ne pahasına olursa olsun güç kazanmaya takıntılıydı ve bugün Napolyon Savaşları olarak adlandırılan savaşlarda peş peşe zaferler kazandı,",
+      "wordTimings": [
+        [
+          288.88,
+          289.09
+        ],
+        [
+          289.09,
+          289.347
+        ],
+        [
+          289.347,
+          289.794
+        ],
+        [
+          289.794,
+          290.094
+        ],
+        [
+          290.094,
+          290.507
+        ],
+        [
+          290.507,
+          290.846
+        ],
+        [
+          290.846,
+          291.056
+        ],
+        [
+          291.056,
+          291.313
+        ],
+        [
+          291.313,
+          291.652
+        ],
+        [
+          291.652,
+          291.909
+        ],
+        [
+          291.909,
+          292.166
+        ],
+        [
+          292.166,
+          292.543
+        ],
+        [
+          292.543,
+          292.882
+        ],
+        [
+          292.882,
+          293.259
+        ],
+        [
+          293.259,
+          293.469
+        ],
+        [
+          293.469,
+          293.769
+        ],
+        [
+          293.769,
+          294.026
+        ],
+        [
+          294.026,
+          294.283
+        ],
+        [
+          294.283,
+          294.66
+        ],
+        [
+          294.66,
+          294.917
+        ],
+        [
+          294.917,
+          295.43
+        ],
+        [
+          295.43,
+          295.73
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s63",
+      "startSec": 296.06,
+      "endSec": 305.98,
+      "speaker": "Narrator",
+      "en": "Briefly establishing French domination in Europe, all while fostering a grandiose image, like organizing an elaborate coronation ceremony for himself in 1804,",
+      "tr": "Kısa süreliğine Avrupa'da Fransız egemenliğini kurarken, 1804'te kendisi için görkemli bir taç giyme töreni düzenlemek gibi büyük bir imaj inşa etti,",
+      "wordTimings": [
+        [
+          296.06,
+          296.548
+        ],
+        [
+          296.548,
+          297.227
+        ],
+        [
+          297.227,
+          297.672
+        ],
+        [
+          297.672,
+          298.278
+        ],
+        [
+          298.278,
+          298.526
+        ],
+        [
+          298.526,
+          298.971
+        ],
+        [
+          299.111,
+          299.415
+        ],
+        [
+          299.415,
+          299.816
+        ],
+        [
+          299.816,
+          300.384
+        ],
+        [
+          300.384,
+          300.568
+        ],
+        [
+          300.568,
+          301.136
+        ],
+        [
+          301.136,
+          301.537
+        ],
+        [
+          301.677,
+          302.031
+        ],
+        [
+          302.031,
+          302.637
+        ],
+        [
+          302.637,
+          302.885
+        ],
+        [
+          302.885,
+          303.453
+        ],
+        [
+          303.453,
+          304.059
+        ],
+        [
+          304.059,
+          304.587
+        ],
+        [
+          304.587,
+          304.891
+        ],
+        [
+          304.891,
+          305.379
+        ],
+        [
+          305.379,
+          305.627
+        ],
+        [
+          305.627,
+          305.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s64",
+      "startSec": 306.18,
+      "endSec": 309.56,
+      "speaker": "Narrator",
+      "en": "Immortalized in this state-sanctioned painting of the event.",
+      "tr": "Bu olay devlet onaylı şu tabloda ölümsüzleştirildi.",
+      "wordTimings": [
+        [
+          306.18,
+          306.827
+        ],
+        [
+          306.827,
+          307.064
+        ],
+        [
+          307.064,
+          307.402
+        ],
+        [
+          307.402,
+          308.148
+        ],
+        [
+          308.148,
+          308.652
+        ],
+        [
+          308.652,
+          308.889
+        ],
+        [
+          308.889,
+          309.178
+        ],
+        [
+          309.178,
+          309.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s65",
+      "startSec": 309.8,
+      "endSec": 317.04,
+      "speaker": "Narrator",
+      "en": "But outside of France, he was a popular figure for caricature, and was repeatedly portrayed as a small man with a hot",
+      "tr": "Ancak Fransa dışında popüler bir karikatür konusuydu ve sık sık çabuk öfkelenen ufak tefek bir adam olarak çiziliyordu,",
+      "wordTimings": [
+        [
+          309.8,
+          310.07
+        ],
+        [
+          310.07,
+          310.504
+        ],
+        [
+          310.504,
+          310.725
+        ],
+        [
+          310.725,
+          311.121
+        ],
+        [
+          311.261,
+          311.482
+        ],
+        [
+          311.482,
+          311.752
+        ],
+        [
+          311.752,
+          311.916
+        ],
+        [
+          311.916,
+          312.35
+        ],
+        [
+          312.35,
+          312.746
+        ],
+        [
+          312.746,
+          313.016
+        ],
+        [
+          313.016,
+          313.555
+        ],
+        [
+          313.695,
+          313.965
+        ],
+        [
+          313.965,
+          314.235
+        ],
+        [
+          314.235,
+          314.774
+        ],
+        [
+          314.774,
+          315.279
+        ],
+        [
+          315.279,
+          315.5
+        ],
+        [
+          315.5,
+          315.664
+        ],
+        [
+          315.664,
+          316.021
+        ],
+        [
+          316.021,
+          316.291
+        ],
+        [
+          316.291,
+          316.606
+        ],
+        [
+          316.606,
+          316.77
+        ],
+        [
+          316.77,
+          317.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s66",
+      "startSec": 317.04,
+      "endSec": 324.32,
+      "speaker": "Narrator",
+      "en": "like in this 1803 British political cartoon, Maniac Ravings, or Little Boney in a Strong Fit,",
+      "tr": "tıpkı 1803 tarihli bu İngiliz siyasi karikatürü 'Maniac Ravings'te olduğu gibi,",
+      "wordTimings": [
+        [
+          317.04,
+          317.449
+        ],
+        [
+          317.449,
+          317.735
+        ],
+        [
+          317.735,
+          318.144
+        ],
+        [
+          318.144,
+          318.553
+        ],
+        [
+          318.553,
+          319.116
+        ],
+        [
+          319.116,
+          319.772
+        ],
+        [
+          319.772,
+          320.335
+        ],
+        [
+          320.475,
+          320.989
+        ],
+        [
+          320.989,
+          321.552
+        ],
+        [
+          321.692,
+          321.978
+        ],
+        [
+          321.978,
+          322.492
+        ],
+        [
+          322.492,
+          322.955
+        ],
+        [
+          322.955,
+          323.241
+        ],
+        [
+          323.241,
+          323.453
+        ],
+        [
+          323.453,
+          323.967
+        ],
+        [
+          323.967,
+          324.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s67",
+      "startSec": 324.6,
+      "endSec": 328.78,
+      "speaker": "Narrator",
+      "en": "Which is why this famous portrait of Napoleon in his study is significant.",
+      "tr": "İşte Napolyon'u çalışma odasında gösteren bu ünlü portre tam da bu yüzden önemlidir.",
+      "wordTimings": [
+        [
+          324.6,
+          324.942
+        ],
+        [
+          324.942,
+          325.154
+        ],
+        [
+          325.154,
+          325.413
+        ],
+        [
+          325.413,
+          325.715
+        ],
+        [
+          325.715,
+          326.095
+        ],
+        [
+          326.095,
+          326.546
+        ],
+        [
+          326.546,
+          326.758
+        ],
+        [
+          326.758,
+          327.209
+        ],
+        [
+          327.209,
+          327.421
+        ],
+        [
+          327.421,
+          327.68
+        ],
+        [
+          327.68,
+          328.022
+        ],
+        [
+          328.022,
+          328.234
+        ],
+        [
+          328.234,
+          328.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s68",
+      "startSec": 328.94,
+      "endSec": 335.88,
+      "speaker": "Narrator",
+      "en": "It was done in 1812 by his official painter Jacques-Louis David, who also made some of the period's most recognized paintings.",
+      "tr": "1812'de, dönemin en tanınmış tablolarından bazılarını da yapan resmî ressamı Jacques-Louis David tarafından yapıldı.",
+      "wordTimings": [
+        [
+          328.94,
+          329.149
+        ],
+        [
+          329.149,
+          329.404
+        ],
+        [
+          329.404,
+          329.702
+        ],
+        [
+          329.702,
+          329.911
+        ],
+        [
+          329.911,
+          330.209
+        ],
+        [
+          330.209,
+          330.418
+        ],
+        [
+          330.418,
+          330.673
+        ],
+        [
+          330.673,
+          331.117
+        ],
+        [
+          331.117,
+          331.527
+        ],
+        [
+          331.527,
+          332.098
+        ],
+        [
+          332.098,
+          332.435
+        ],
+        [
+          332.575,
+          332.83
+        ],
+        [
+          332.83,
+          333.128
+        ],
+        [
+          333.128,
+          333.426
+        ],
+        [
+          333.426,
+          333.724
+        ],
+        [
+          333.724,
+          333.933
+        ],
+        [
+          333.933,
+          334.188
+        ],
+        [
+          334.188,
+          334.598
+        ],
+        [
+          334.598,
+          334.896
+        ],
+        [
+          334.896,
+          335.405
+        ],
+        [
+          335.405,
+          335.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s69",
+      "startSec": 336.44,
+      "endSec": 344.82,
+      "speaker": "Narrator",
+      "en": "It's a departure from many previous depictions of the conqueror, including some by David himself, and represents an effective example of propaganda.",
+      "tr": "Fatihin önceki pek çok tasvirinden —David'in kendi eserlerinden bazıları dâhil— bir kopuştur ve etkili bir propaganda örneğidir.",
+      "wordTimings": [
+        [
+          336.44,
+          336.709
+        ],
+        [
+          336.709,
+          336.872
+        ],
+        [
+          336.872,
+          337.375
+        ],
+        [
+          337.375,
+          337.689
+        ],
+        [
+          337.689,
+          338.003
+        ],
+        [
+          338.003,
+          338.471
+        ],
+        [
+          338.471,
+          339.008
+        ],
+        [
+          339.008,
+          339.228
+        ],
+        [
+          339.228,
+          339.497
+        ],
+        [
+          339.497,
+          340
+        ],
+        [
+          340.14,
+          340.643
+        ],
+        [
+          340.643,
+          340.957
+        ],
+        [
+          340.957,
+          341.177
+        ],
+        [
+          341.177,
+          341.532
+        ],
+        [
+          341.532,
+          341.964
+        ],
+        [
+          342.104,
+          342.373
+        ],
+        [
+          342.373,
+          342.91
+        ],
+        [
+          342.91,
+          343.13
+        ],
+        [
+          343.13,
+          343.633
+        ],
+        [
+          343.633,
+          344.065
+        ],
+        [
+          344.065,
+          344.285
+        ],
+        [
+          344.285,
+          344.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s70",
+      "startSec": 345.58,
+      "endSec": 350.07,
+      "speaker": "Narrator",
+      "en": "There are key details here that tell a story of a modest, hardworking leader.",
+      "tr": "Burada mütevazı, çalışkan bir liderin hikâyesini anlatan temel ayrıntılar var.",
+      "wordTimings": [
+        [
+          345.58,
+          345.921
+        ],
+        [
+          345.921,
+          346.18
+        ],
+        [
+          346.18,
+          346.439
+        ],
+        [
+          346.439,
+          346.854
+        ],
+        [
+          346.854,
+          347.155
+        ],
+        [
+          347.155,
+          347.456
+        ],
+        [
+          347.456,
+          347.757
+        ],
+        [
+          347.757,
+          347.914
+        ],
+        [
+          347.914,
+          348.255
+        ],
+        [
+          348.255,
+          348.466
+        ],
+        [
+          348.466,
+          348.623
+        ],
+        [
+          348.623,
+          349.002
+        ],
+        [
+          349.142,
+          349.689
+        ],
+        [
+          349.689,
+          350.07
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s71",
+      "startSec": 350.38,
+      "endSec": 355.98,
+      "speaker": "Narrator",
+      "en": "The candles are burned all the way down and the clock shows that it's almost 4.15 in the morning.",
+      "tr": "Mumlar dibine kadar erimiş ve saat neredeyse sabah 4.15'i gösteriyor.",
+      "wordTimings": [
+        [
+          350.38,
+          350.622
+        ],
+        [
+          350.622,
+          351.011
+        ],
+        [
+          351.011,
+          351.253
+        ],
+        [
+          351.253,
+          351.609
+        ],
+        [
+          351.609,
+          351.851
+        ],
+        [
+          351.851,
+          352.093
+        ],
+        [
+          352.093,
+          352.335
+        ],
+        [
+          352.335,
+          352.618
+        ],
+        [
+          352.618,
+          352.86
+        ],
+        [
+          352.86,
+          353.102
+        ],
+        [
+          353.102,
+          353.422
+        ],
+        [
+          353.422,
+          353.742
+        ],
+        [
+          353.742,
+          354.025
+        ],
+        [
+          354.025,
+          354.267
+        ],
+        [
+          354.267,
+          354.623
+        ],
+        [
+          354.623,
+          354.77
+        ],
+        [
+          354.95,
+          355.148
+        ],
+        [
+          355.148,
+          355.346
+        ],
+        [
+          355.346,
+          355.588
+        ],
+        [
+          355.588,
+          355.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s72",
+      "startSec": 356.34,
+      "endSec": 362.87,
+      "speaker": "Narrator",
+      "en": "Napoleon stands from his desk having worked all night completing his signature legislation the Napoleonic Code.",
+      "tr": "Napolyon, imzası niteliğindeki Napolyon Yasası'nı tamamlamak için bütün gece çalıştıktan sonra masasından kalkıyor.",
+      "wordTimings": [
+        [
+          356.34,
+          356.836
+        ],
+        [
+          356.836,
+          357.254
+        ],
+        [
+          357.254,
+          357.586
+        ],
+        [
+          357.586,
+          357.871
+        ],
+        [
+          357.871,
+          358.203
+        ],
+        [
+          358.203,
+          358.621
+        ],
+        [
+          358.621,
+          359.039
+        ],
+        [
+          359.039,
+          359.324
+        ],
+        [
+          359.324,
+          359.7
+        ],
+        [
+          359.7,
+          360.268
+        ],
+        [
+          360.268,
+          360.553
+        ],
+        [
+          360.553,
+          361.085
+        ],
+        [
+          361.085,
+          361.688
+        ],
+        [
+          361.688,
+          361.973
+        ],
+        [
+          361.973,
+          362.541
+        ],
+        [
+          362.541,
+          362.87
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s73",
+      "startSec": 363.1,
+      "endSec": 369.76,
+      "speaker": "Narrator",
+      "en": "This map on the floor and Napoleon's sword at the ready are reminders of his successes on the battlefield.",
+      "tr": "Yerdeki bu harita ve hazır bekleyen kılıcı ise savaş alanındaki başarılarının birer hatırlatıcısı.",
+      "wordTimings": [
+        [
+          363.1,
+          363.436
+        ],
+        [
+          363.436,
+          363.724
+        ],
+        [
+          363.724,
+          363.959
+        ],
+        [
+          363.959,
+          364.247
+        ],
+        [
+          364.247,
+          364.627
+        ],
+        [
+          364.627,
+          364.915
+        ],
+        [
+          364.915,
+          365.454
+        ],
+        [
+          365.454,
+          365.834
+        ],
+        [
+          365.834,
+          366.069
+        ],
+        [
+          366.069,
+          366.357
+        ],
+        [
+          366.357,
+          366.737
+        ],
+        [
+          366.737,
+          367.025
+        ],
+        [
+          367.025,
+          367.564
+        ],
+        [
+          367.564,
+          367.799
+        ],
+        [
+          367.799,
+          368.087
+        ],
+        [
+          368.087,
+          368.626
+        ],
+        [
+          368.626,
+          368.861
+        ],
+        [
+          368.861,
+          369.149
+        ],
+        [
+          369.149,
+          369.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s74",
+      "startSec": 369.96,
+      "endSec": 375.74,
+      "speaker": "Narrator",
+      "en": "But it's the restrained pose with centuries of context surrounding it that stands out.",
+      "tr": "Ama asıl öne çıkan, etrafında yüzyıllık bir bağlam barındıran o ölçülü pozdur.",
+      "wordTimings": [
+        [
+          369.96,
+          370.278
+        ],
+        [
+          370.278,
+          370.596
+        ],
+        [
+          370.596,
+          370.914
+        ],
+        [
+          370.914,
+          371.548
+        ],
+        [
+          371.548,
+          371.919
+        ],
+        [
+          371.919,
+          372.29
+        ],
+        [
+          372.29,
+          372.884
+        ],
+        [
+          372.884,
+          373.144
+        ],
+        [
+          373.144,
+          373.655
+        ],
+        [
+          373.655,
+          374.328
+        ],
+        [
+          374.328,
+          374.588
+        ],
+        [
+          374.588,
+          374.959
+        ],
+        [
+          374.959,
+          375.425
+        ],
+        [
+          375.425,
+          375.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s75",
+      "startSec": 376.12,
+      "endSec": 383.06,
+      "speaker": "Narrator",
+      "en": "Crowds of people apparently came to see the painting in 1812, and David himself wrote that the portrait's popularity was due to",
+      "tr": "Görünüşe göre 1812'de kalabalıklar bu tabloyu görmeye akın etti ve David, portrenin popülerliğinin",
+      "wordTimings": [
+        [
+          376.12,
+          376.482
+        ],
+        [
+          376.482,
+          376.684
+        ],
+        [
+          376.684,
+          377.046
+        ],
+        [
+          377.046,
+          377.539
+        ],
+        [
+          377.539,
+          377.827
+        ],
+        [
+          377.827,
+          378.029
+        ],
+        [
+          378.029,
+          378.276
+        ],
+        [
+          378.276,
+          378.523
+        ],
+        [
+          378.523,
+          378.953
+        ],
+        [
+          378.953,
+          379.155
+        ],
+        [
+          379.155,
+          379.443
+        ],
+        [
+          379.583,
+          379.83
+        ],
+        [
+          379.83,
+          380.156
+        ],
+        [
+          380.156,
+          380.553
+        ],
+        [
+          380.553,
+          380.879
+        ],
+        [
+          380.879,
+          381.167
+        ],
+        [
+          381.167,
+          381.414
+        ],
+        [
+          381.414,
+          381.876
+        ],
+        [
+          381.876,
+          382.369
+        ],
+        [
+          382.369,
+          382.616
+        ],
+        [
+          382.616,
+          382.863
+        ],
+        [
+          382.863,
+          383.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s76",
+      "startSec": 383.06,
+      "endSec": 389,
+      "speaker": "Narrator",
+      "en": "The exceedingly close resemblance to that immortal man in that air of benevolence and composure.",
+      "tr": "O ölümsüz adamın iyilikseverlik ve soğukkanlılık havasına olağanüstü yakın benzerliğinden kaynaklandığını yazdı.",
+      "wordTimings": [
+        [
+          383.06,
+          383.356
+        ],
+        [
+          383.356,
+          383.983
+        ],
+        [
+          383.983,
+          384.374
+        ],
+        [
+          384.374,
+          385.001
+        ],
+        [
+          385.001,
+          385.243
+        ],
+        [
+          385.243,
+          385.588
+        ],
+        [
+          385.588,
+          386.103
+        ],
+        [
+          386.103,
+          386.399
+        ],
+        [
+          386.399,
+          386.641
+        ],
+        [
+          386.641,
+          386.986
+        ],
+        [
+          386.986,
+          387.282
+        ],
+        [
+          387.282,
+          387.524
+        ],
+        [
+          387.524,
+          388.151
+        ],
+        [
+          388.151,
+          388.447
+        ],
+        [
+          388.447,
+          389
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s77",
+      "startSec": 389.38,
+      "endSec": 393.03,
+      "speaker": "Narrator",
+      "en": "A stark contrast to other contemporary images of the ruler.",
+      "tr": "Hükümdarın diğer çağdaş tasvirleriyle keskin bir tezat oluşturuyordu.",
+      "wordTimings": [
+        [
+          389.38,
+          389.555
+        ],
+        [
+          389.555,
+          389.936
+        ],
+        [
+          389.936,
+          390.438
+        ],
+        [
+          390.438,
+          390.674
+        ],
+        [
+          390.674,
+          391.055
+        ],
+        [
+          391.055,
+          391.7
+        ],
+        [
+          391.7,
+          392.123
+        ],
+        [
+          392.123,
+          392.359
+        ],
+        [
+          392.359,
+          392.648
+        ],
+        [
+          392.648,
+          393.03
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s78",
+      "startSec": 393.46,
+      "endSec": 397.81,
+      "speaker": "Narrator",
+      "en": "Napoleon didn't actually pose for this portrait but he's quoted to have said upon seeing it,",
+      "tr": "Napolyon aslında bu portre için poz vermedi ama tabloyu gördüğünde şöyle dediği aktarılır:",
+      "wordTimings": [
+        [
+          393.46,
+          393.84
+        ],
+        [
+          393.84,
+          394.128
+        ],
+        [
+          394.128,
+          394.508
+        ],
+        [
+          394.508,
+          394.762
+        ],
+        [
+          394.762,
+          394.98
+        ],
+        [
+          394.98,
+          395.234
+        ],
+        [
+          395.234,
+          395.614
+        ],
+        [
+          395.614,
+          395.832
+        ],
+        [
+          395.832,
+          396.05
+        ],
+        [
+          396.05,
+          396.37
+        ],
+        [
+          396.37,
+          396.548
+        ],
+        [
+          396.548,
+          396.802
+        ],
+        [
+          396.802,
+          397.056
+        ],
+        [
+          397.056,
+          397.31
+        ],
+        [
+          397.31,
+          397.63
+        ],
+        [
+          397.63,
+          397.81
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s79",
+      "startSec": 398.42,
+      "endSec": 400.5,
+      "speaker": "Narrator",
+      "en": "You have understood me, my dear David.",
+      "tr": "Beni anladın, sevgili David'im.",
+      "wordTimings": [
+        [
+          398.42,
+          398.654
+        ],
+        [
+          398.654,
+          398.927
+        ],
+        [
+          398.927,
+          399.394
+        ],
+        [
+          399.394,
+          399.585
+        ],
+        [
+          399.725,
+          399.916
+        ],
+        [
+          399.916,
+          400.189
+        ],
+        [
+          400.189,
+          400.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s80",
+      "startSec": 401.64,
+      "endSec": 408.38,
+      "speaker": "Narrator",
+      "en": "The suggestion of modesty and steady leadership became a common way to depict Napoleon and stuck with him well beyond his death",
+      "tr": "Alçakgönüllülük ve kararlı liderlik çağrışımı Napolyon'u tasvir etmenin yaygın bir yolu oldu ve 1821'deki ölümünden çok sonra bile onunla kaldı.",
+      "wordTimings": [
+        [
+          401.64,
+          401.882
+        ],
+        [
+          401.882,
+          402.364
+        ],
+        [
+          402.364,
+          402.562
+        ],
+        [
+          402.562,
+          402.95
+        ],
+        [
+          402.95,
+          403.192
+        ],
+        [
+          403.192,
+          403.547
+        ],
+        [
+          403.547,
+          404.029
+        ],
+        [
+          404.029,
+          404.384
+        ],
+        [
+          404.384,
+          404.53
+        ],
+        [
+          404.53,
+          404.885
+        ],
+        [
+          404.885,
+          405.127
+        ],
+        [
+          405.127,
+          405.325
+        ],
+        [
+          405.325,
+          405.68
+        ],
+        [
+          405.68,
+          406.101
+        ],
+        [
+          406.101,
+          406.343
+        ],
+        [
+          406.343,
+          406.662
+        ],
+        [
+          406.662,
+          406.944
+        ],
+        [
+          406.944,
+          407.186
+        ],
+        [
+          407.186,
+          407.468
+        ],
+        [
+          407.468,
+          407.823
+        ],
+        [
+          407.823,
+          408.065
+        ],
+        [
+          408.065,
+          408.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s81",
+      "startSec": 408.38,
+      "endSec": 413.36,
+      "speaker": "Narrator",
+      "en": "In 1821. But the pose's legacy didn't end with Napoleon.",
+      "tr": "1821'deki ölümünden sonra. Ancak pozun mirası Napolyon'la sona ermedi.",
+      "wordTimings": [
+        [
+          408.38,
+          408.707
+        ],
+        [
+          408.707,
+          409.173
+        ],
+        [
+          409.353,
+          409.753
+        ],
+        [
+          409.753,
+          410.153
+        ],
+        [
+          410.153,
+          410.681
+        ],
+        [
+          410.681,
+          411.268
+        ],
+        [
+          411.268,
+          411.796
+        ],
+        [
+          411.796,
+          412.196
+        ],
+        [
+          412.196,
+          412.662
+        ],
+        [
+          412.662,
+          413.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s82",
+      "startSec": 413.94,
+      "endSec": 422.1,
+      "speaker": "Narrator",
+      "en": "The well-established portrait cliche was also a trend in early portrait photography with notable sitters like Karl Marx and even the celebrated",
+      "tr": "Bu köklü portre klişesi erken dönem portre fotoğrafçılığında da bir trend oldu; Karl Marx gibi ünlü isimler ve hatta fotoğrafçılığın",
+      "wordTimings": [
+        [
+          413.94,
+          414.213
+        ],
+        [
+          414.213,
+          414.916
+        ],
+        [
+          414.916,
+          415.391
+        ],
+        [
+          415.391,
+          415.791
+        ],
+        [
+          415.791,
+          416.064
+        ],
+        [
+          416.064,
+          416.382
+        ],
+        [
+          416.382,
+          416.547
+        ],
+        [
+          416.547,
+          416.907
+        ],
+        [
+          416.907,
+          417.13
+        ],
+        [
+          417.13,
+          417.49
+        ],
+        [
+          417.49,
+          417.965
+        ],
+        [
+          417.965,
+          418.543
+        ],
+        [
+          418.543,
+          418.861
+        ],
+        [
+          418.861,
+          419.299
+        ],
+        [
+          419.299,
+          419.737
+        ],
+        [
+          419.737,
+          420.055
+        ],
+        [
+          420.055,
+          420.373
+        ],
+        [
+          420.373,
+          420.691
+        ],
+        [
+          420.691,
+          420.964
+        ],
+        [
+          420.964,
+          421.282
+        ],
+        [
+          421.282,
+          421.555
+        ],
+        [
+          421.555,
+          422.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s83",
+      "startSec": 422.1,
+      "endSec": 426.28,
+      "speaker": "Narrator",
+      "en": "Inventor of photography himself, Louis Daguerre, adopting the gesture.",
+      "tr": "Ünlü mucidi Louis Daguerre bile bu jesti benimsedi.",
+      "wordTimings": [
+        [
+          422.1,
+          422.596
+        ],
+        [
+          422.596,
+          422.829
+        ],
+        [
+          422.829,
+          423.432
+        ],
+        [
+          423.432,
+          423.89
+        ],
+        [
+          424.03,
+          424.406
+        ],
+        [
+          424.406,
+          424.902
+        ],
+        [
+          425.042,
+          425.538
+        ],
+        [
+          425.538,
+          425.823
+        ],
+        [
+          425.823,
+          426.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s84",
+      "startSec": 426.48,
+      "endSec": 430.82,
+      "speaker": "Narrator",
+      "en": "It was also a common appearance in portraits of soldiers fighting in the American Civil War.",
+      "tr": "Amerikan İç Savaşı'nda savaşan askerlerin portrelerinde de sıkça görülüyordu.",
+      "wordTimings": [
+        [
+          426.48,
+          426.658
+        ],
+        [
+          426.658,
+          426.876
+        ],
+        [
+          426.876,
+          427.13
+        ],
+        [
+          427.13,
+          427.262
+        ],
+        [
+          427.262,
+          427.582
+        ],
+        [
+          427.582,
+          428.017
+        ],
+        [
+          428.017,
+          428.195
+        ],
+        [
+          428.195,
+          428.603
+        ],
+        [
+          428.603,
+          428.781
+        ],
+        [
+          428.781,
+          429.16
+        ],
+        [
+          429.16,
+          429.539
+        ],
+        [
+          429.539,
+          429.717
+        ],
+        [
+          429.717,
+          429.935
+        ],
+        [
+          429.935,
+          430.314
+        ],
+        [
+          430.314,
+          430.602
+        ],
+        [
+          430.602,
+          430.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s85",
+      "startSec": 431.16,
+      "endSec": 438.04,
+      "speaker": "Narrator",
+      "en": "Concealing a hand gave the subject a distinguished look and helped keep them in sharp focus during the long exposure times of",
+      "tr": "Eli gizlemek kişiye seçkin bir görünüm kazandırıyor ve erken dönem fotoğrafçılığının genellikle bulanık ellere yol açan",
+      "wordTimings": [
+        [
+          431.16,
+          431.66
+        ],
+        [
+          431.66,
+          431.812
+        ],
+        [
+          431.812,
+          432.104
+        ],
+        [
+          432.104,
+          432.396
+        ],
+        [
+          432.396,
+          432.647
+        ],
+        [
+          432.647,
+          433.05
+        ],
+        [
+          433.05,
+          433.202
+        ],
+        [
+          433.202,
+          433.792
+        ],
+        [
+          433.792,
+          434.084
+        ],
+        [
+          434.084,
+          434.335
+        ],
+        [
+          434.335,
+          434.703
+        ],
+        [
+          434.703,
+          434.995
+        ],
+        [
+          434.995,
+          435.287
+        ],
+        [
+          435.287,
+          435.492
+        ],
+        [
+          435.492,
+          435.823
+        ],
+        [
+          435.823,
+          436.154
+        ],
+        [
+          436.154,
+          436.522
+        ],
+        [
+          436.522,
+          436.773
+        ],
+        [
+          436.773,
+          437.065
+        ],
+        [
+          437.065,
+          437.502
+        ],
+        [
+          437.502,
+          437.833
+        ],
+        [
+          437.833,
+          438.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s86",
+      "startSec": 438.04,
+      "endSec": 441.42,
+      "speaker": "Narrator",
+      "en": "Early photography, which often rendered blurred hands.",
+      "tr": "Uzun pozlama sürelerinde net kalmalarına yardımcı oluyordu.",
+      "wordTimings": [
+        [
+          438.04,
+          438.438
+        ],
+        [
+          438.438,
+          439.076
+        ],
+        [
+          439.216,
+          439.614
+        ],
+        [
+          439.614,
+          440.012
+        ],
+        [
+          440.012,
+          440.537
+        ],
+        [
+          440.537,
+          441.021
+        ],
+        [
+          441.021,
+          441.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s87",
+      "startSec": 443.76,
+      "endSec": 444.86,
+      "speaker": "Narrator",
+      "en": "Is this familiar at all to you?",
+      "tr": "Bu size hiç tanıdık geliyor mu?",
+      "wordTimings": [
+        [
+          443.76,
+          443.882
+        ],
+        [
+          443.882,
+          444.056
+        ],
+        [
+          444.056,
+          444.316
+        ],
+        [
+          444.316,
+          444.438
+        ],
+        [
+          444.438,
+          444.587
+        ],
+        [
+          444.587,
+          444.709
+        ],
+        [
+          444.709,
+          444.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s88",
+      "startSec": 445.16,
+      "endSec": 446.58,
+      "speaker": "Narrator",
+      "en": "I mean, sort of.",
+      "tr": "Yani, biraz.",
+      "wordTimings": [
+        [
+          445.16,
+          445.366
+        ],
+        [
+          445.366,
+          445.764
+        ],
+        [
+          445.904,
+          446.302
+        ],
+        [
+          446.302,
+          446.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s89",
+      "startSec": 446.64,
+      "endSec": 448.78,
+      "speaker": "Narrator",
+      "en": "That's actually not really what I imagine him looking like.",
+      "tr": "Aslında onu zihnimde hiç böyle canlandırmıyorum.",
+      "wordTimings": [
+        [
+          446.64,
+          446.863
+        ],
+        [
+          446.863,
+          447.157
+        ],
+        [
+          447.157,
+          447.326
+        ],
+        [
+          447.326,
+          447.574
+        ],
+        [
+          447.574,
+          447.771
+        ],
+        [
+          447.771,
+          447.873
+        ],
+        [
+          447.873,
+          448.144
+        ],
+        [
+          448.144,
+          448.313
+        ],
+        [
+          448.313,
+          448.584
+        ],
+        [
+          448.584,
+          448.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s90",
+      "startSec": 448.86,
+      "endSec": 450.24,
+      "speaker": "Narrator",
+      "en": "That's what Napoleon looked like.",
+      "tr": "Napolyon işte böyle görünüyordu.",
+      "wordTimings": [
+        [
+          448.86,
+          449.126
+        ],
+        [
+          449.126,
+          449.361
+        ],
+        [
+          449.361,
+          449.711
+        ],
+        [
+          449.711,
+          450.006
+        ],
+        [
+          450.006,
+          450.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s91",
+      "startSec": 450.7,
+      "endSec": 454.38,
+      "speaker": "Narrator",
+      "en": "If you showed me that, I wouldn't guess it was Napoleon, probably because he doesn't have the hat on.",
+      "tr": "Bana bunu gösterseniz Napolyon olduğunu tahmin etmezdim, muhtemelen şapkası başında olmadığı için.",
+      "wordTimings": [
+        [
+          450.7,
+          450.826
+        ],
+        [
+          450.826,
+          450.981
+        ],
+        [
+          450.981,
+          451.208
+        ],
+        [
+          451.208,
+          451.334
+        ],
+        [
+          451.334,
+          451.514
+        ],
+        [
+          451.654,
+          451.748
+        ],
+        [
+          451.748,
+          451.997
+        ],
+        [
+          451.997,
+          452.201
+        ],
+        [
+          452.201,
+          452.327
+        ],
+        [
+          452.327,
+          452.482
+        ],
+        [
+          452.482,
+          452.751
+        ],
+        [
+          452.891,
+          453.16
+        ],
+        [
+          453.16,
+          453.409
+        ],
+        [
+          453.409,
+          453.535
+        ],
+        [
+          453.535,
+          453.762
+        ],
+        [
+          453.762,
+          453.942
+        ],
+        [
+          453.942,
+          454.097
+        ],
+        [
+          454.097,
+          454.252
+        ],
+        [
+          454.252,
+          454.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s92",
+      "startSec": 454.82,
+      "endSec": 462.08,
+      "speaker": "Narrator",
+      "en": "It's probably pretty telling that almost everyone I asked to do an impression of Napoleon adopted poses based around Napoleon's supposedly short",
+      "tr": "Napolyon taklidi yapmasını istediğim neredeyse herkesin onun sözde kısa boyuna ve kibrine dayalı pozlar vermesi",
+      "wordTimings": [
+        [
+          454.82,
+          455.062
+        ],
+        [
+          455.062,
+          455.483
+        ],
+        [
+          455.483,
+          455.838
+        ],
+        [
+          455.838,
+          456.227
+        ],
+        [
+          456.227,
+          456.509
+        ],
+        [
+          456.509,
+          456.864
+        ],
+        [
+          456.864,
+          457.285
+        ],
+        [
+          457.285,
+          457.431
+        ],
+        [
+          457.431,
+          457.75
+        ],
+        [
+          457.75,
+          457.948
+        ],
+        [
+          457.948,
+          458.146
+        ],
+        [
+          458.146,
+          458.344
+        ],
+        [
+          458.344,
+          458.827
+        ],
+        [
+          458.827,
+          459.025
+        ],
+        [
+          459.025,
+          459.446
+        ],
+        [
+          459.446,
+          459.835
+        ],
+        [
+          459.835,
+          460.154
+        ],
+        [
+          460.154,
+          460.473
+        ],
+        [
+          460.473,
+          460.828
+        ],
+        [
+          460.828,
+          461.28
+        ],
+        [
+          461.28,
+          461.763
+        ],
+        [
+          461.763,
+          462.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s93",
+      "startSec": 462.08,
+      "endSec": 463.6,
+      "speaker": "Narrator",
+      "en": "Stature and his vanity.",
+      "tr": "Muhtemelen oldukça anlamlı.",
+      "wordTimings": [
+        [
+          462.08,
+          462.561
+        ],
+        [
+          462.561,
+          462.861
+        ],
+        [
+          462.861,
+          463.161
+        ],
+        [
+          463.161,
+          463.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s94",
+      "startSec": 463.82,
+      "endSec": 464.74,
+      "speaker": "Narrator",
+      "en": "This is my pose.",
+      "tr": "Benim pozum bu.",
+      "wordTimings": [
+        [
+          463.82,
+          464.09
+        ],
+        [
+          464.09,
+          464.28
+        ],
+        [
+          464.28,
+          464.47
+        ],
+        [
+          464.47,
+          464.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s95",
+      "startSec": 465.42,
+      "endSec": 465.94,
+      "speaker": "Narrator",
+      "en": "Okay.",
+      "tr": "Tamam.",
+      "wordTimings": [
+        [
+          465.42,
+          465.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s96",
+      "startSec": 466.58,
+      "endSec": 467.1,
+      "speaker": "Narrator",
+      "en": "Napoleon.",
+      "tr": "Napolyon.",
+      "wordTimings": [
+        [
+          466.58,
+          467.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s97",
+      "startSec": 467.62,
+      "endSec": 469.52,
+      "speaker": "Narrator",
+      "en": "Tiny man, proud chest.",
+      "tr": "Ufak adam, gururlu göğüs.",
+      "wordTimings": [
+        [
+          467.62,
+          468.047
+        ],
+        [
+          468.047,
+          468.413
+        ],
+        [
+          468.553,
+          469.037
+        ],
+        [
+          469.037,
+          469.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s98",
+      "startSec": 469.86,
+      "endSec": 473.1,
+      "speaker": "Narrator",
+      "en": "and didn't recognize David's depiction of Napoleon.",
+      "tr": "ve David'in Napolyon tasvirini tanımadı.",
+      "wordTimings": [
+        [
+          469.86,
+          470.181
+        ],
+        [
+          470.181,
+          470.605
+        ],
+        [
+          470.605,
+          471.206
+        ],
+        [
+          471.206,
+          471.677
+        ],
+        [
+          471.677,
+          472.278
+        ],
+        [
+          472.278,
+          472.541
+        ],
+        [
+          472.541,
+          473.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s99",
+      "startSec": 473.64,
+      "endSec": 476.44,
+      "speaker": "Narrator",
+      "en": "Or this arguably more important one.",
+      "tr": "Ya da tartışmasız çok daha önemli olan şu fotoğrafı.",
+      "wordTimings": [
+        [
+          473.64,
+          473.935
+        ],
+        [
+          473.935,
+          474.356
+        ],
+        [
+          474.356,
+          474.984
+        ],
+        [
+          474.984,
+          475.405
+        ],
+        [
+          475.405,
+          476.08
+        ],
+        [
+          476.08,
+          476.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s100",
+      "startSec": 476.98,
+      "endSec": 478.98,
+      "speaker": "Narrator",
+      "en": "At least in my mind.",
+      "tr": "En azından benim gözümde.",
+      "wordTimings": [
+        [
+          476.98,
+          477.311
+        ],
+        [
+          477.311,
+          477.846
+        ],
+        [
+          477.846,
+          478.177
+        ],
+        [
+          478.177,
+          478.508
+        ],
+        [
+          478.508,
+          478.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s101",
+      "startSec": 480.2,
+      "endSec": 486.36,
+      "speaker": "Narrator",
+      "en": "This is a photo of Charlie Chaplin dressed as Napoleon, and it features not one but two portraiture cliches.",
+      "tr": "Bu, Charlie Chaplin'in Napolyon kılığındaki bir fotoğrafı ve bir değil tam iki portre klişesini barındırıyor.",
+      "wordTimings": [
+        [
+          480.2,
+          480.5
+        ],
+        [
+          480.5,
+          480.71
+        ],
+        [
+          480.71,
+          480.866
+        ],
+        [
+          480.866,
+          481.206
+        ],
+        [
+          481.206,
+          481.416
+        ],
+        [
+          481.416,
+          481.83
+        ],
+        [
+          481.83,
+          482.244
+        ],
+        [
+          482.244,
+          482.658
+        ],
+        [
+          482.658,
+          482.868
+        ],
+        [
+          482.868,
+          483.316
+        ],
+        [
+          483.456,
+          483.713
+        ],
+        [
+          483.713,
+          483.923
+        ],
+        [
+          483.923,
+          484.371
+        ],
+        [
+          484.371,
+          484.628
+        ],
+        [
+          484.628,
+          484.885
+        ],
+        [
+          484.885,
+          485.142
+        ],
+        [
+          485.142,
+          485.399
+        ],
+        [
+          485.399,
+          485.944
+        ],
+        [
+          485.944,
+          486.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s102",
+      "startSec": 486.72,
+      "endSec": 489.94,
+      "speaker": "Narrator",
+      "en": "The hand-in-waistcoat gesture and this wicker chair.",
+      "tr": "Yelek içindeki el jesti ve şu hasır sandalye.",
+      "wordTimings": [
+        [
+          486.72,
+          487.038
+        ],
+        [
+          487.038,
+          487.857
+        ],
+        [
+          487.857,
+          488.367
+        ],
+        [
+          488.367,
+          488.685
+        ],
+        [
+          488.685,
+          489.055
+        ],
+        [
+          489.055,
+          489.521
+        ],
+        [
+          489.521,
+          489.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s103",
+      "startSec": 490.67,
+      "endSec": 495.575,
+      "speaker": "Narrator",
+      "en": "It's called the peacock chair, and like the hand gesture, it shows up in tons of photos.",
+      "tr": "Buna tavus kuşu sandalyesi deniyor ve tıpkı el hareketi gibi bir sürü fotoğrafta karşımıza çıkıyor.",
+      "wordTimings": [
+        [
+          490.67,
+          490.906
+        ],
+        [
+          490.906,
+          491.253
+        ],
+        [
+          491.253,
+          491.489
+        ],
+        [
+          491.489,
+          491.869
+        ],
+        [
+          491.869,
+          492.181
+        ],
+        [
+          492.321,
+          492.557
+        ],
+        [
+          492.557,
+          492.833
+        ],
+        [
+          492.833,
+          493.069
+        ],
+        [
+          493.069,
+          493.345
+        ],
+        [
+          493.345,
+          493.725
+        ],
+        [
+          493.865,
+          494.058
+        ],
+        [
+          494.058,
+          494.37
+        ],
+        [
+          494.37,
+          494.563
+        ],
+        [
+          494.563,
+          494.756
+        ],
+        [
+          494.756,
+          495.032
+        ],
+        [
+          495.032,
+          495.225
+        ],
+        [
+          495.225,
+          495.575
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s104",
+      "startSec": 495.585,
+      "endSec": 498.125,
+      "speaker": "Narrator",
+      "en": "There's a whole history of how it became so popular.",
+      "tr": "Nasıl bu kadar popüler olduğunun koca bir tarihi var.",
+      "wordTimings": [
+        [
+          495.585,
+          495.908
+        ],
+        [
+          495.908,
+          496.041
+        ],
+        [
+          496.041,
+          496.332
+        ],
+        [
+          496.332,
+          496.686
+        ],
+        [
+          496.686,
+          496.866
+        ],
+        [
+          496.866,
+          497.086
+        ],
+        [
+          497.086,
+          497.266
+        ],
+        [
+          497.266,
+          497.589
+        ],
+        [
+          497.589,
+          497.769
+        ],
+        [
+          497.769,
+          498.125
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-03-s105",
+      "startSec": 498.2,
+      "endSec": 500.72,
+      "speaker": "Narrator",
+      "en": "And lucky for you, Estelle already made a video about it.",
+      "tr": "Ve şanslısınız ki Estelle bu konuda zaten bir video hazırladı.",
+      "wordTimings": [
+        [
+          498.2,
+          498.386
+        ],
+        [
+          498.386,
+          498.632
+        ],
+        [
+          498.632,
+          498.818
+        ],
+        [
+          498.818,
+          499.004
+        ],
+        [
+          499.144,
+          499.444
+        ],
+        [
+          499.444,
+          499.744
+        ],
+        [
+          499.744,
+          499.961
+        ],
+        [
+          499.961,
+          500.074
+        ],
+        [
+          500.074,
+          500.32
+        ],
+        [
+          500.32,
+          500.566
+        ],
+        [
+          500.566,
+          500.72
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-nws-03-c1",
+      "startSec": 46.42,
+      "endSec": 53.819,
+      "kind": "music",
+      "en": "[Music]",
+      "tr": "Müzik"
+    },
+    {
+      "id": "rm-nws-03-c2",
+      "startSec": 159.41,
+      "endSec": 161.68,
+      "kind": "music",
+      "en": "[Music]",
+      "tr": "Müzik"
+    },
+    {
+      "id": "rm-nws-03-c3",
+      "startSec": 184.88,
+      "endSec": 187.949,
+      "kind": "music",
+      "en": "[Music]",
+      "tr": "Müzik"
+    },
+    {
+      "id": "rm-nws-03-c4",
+      "startSec": 441.58,
+      "endSec": 443.6,
+      "kind": "music",
+      "en": "[Music]",
+      "tr": "Müzik"
+    }
+  ]
+}

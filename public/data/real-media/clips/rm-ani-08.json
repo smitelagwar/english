@@ -1,0 +1,5523 @@
+{
+  "id": "rm-ani-08",
+  "segments": [
+    {
+      "id": "rm-ani-08-s1",
+      "startSec": 0.44,
+      "endSec": 0.96,
+      "speaker": "Chicken Joe",
+      "en": "Hey!",
+      "tr": "Hey!",
+      "wordTimings": [
+        [
+          0.44,
+          0.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s2",
+      "startSec": 2.68,
+      "endSec": 3.2,
+      "speaker": "Chicken Joe",
+      "en": "Whoa!",
+      "tr": "Vay!",
+      "wordTimings": [
+        [
+          2.68,
+          3.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s3",
+      "startSec": 3.9,
+      "endSec": 5.96,
+      "speaker": "Chicken Joe",
+      "en": "You gotta try this blowhole thing, man.",
+      "tr": "Bu hava deliği olayını mutlaka denemelisin dostum.",
+      "wordTimings": [
+        [
+          3.9,
+          4.125
+        ],
+        [
+          4.125,
+          4.422
+        ],
+        [
+          4.422,
+          4.647
+        ],
+        [
+          4.647,
+          4.909
+        ],
+        [
+          4.909,
+          5.3
+        ],
+        [
+          5.3,
+          5.597
+        ],
+        [
+          5.737,
+          5.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s4",
+      "startSec": 6.1,
+      "endSec": 7.94,
+      "speaker": "Chicken Joe",
+      "en": "This whale dude is giving me a brain freeze.",
+      "tr": "Bu balina dostum beynimi donduruyor.",
+      "wordTimings": [
+        [
+          6.1,
+          6.311
+        ],
+        [
+          6.311,
+          6.55
+        ],
+        [
+          6.55,
+          6.761
+        ],
+        [
+          6.761,
+          6.909
+        ],
+        [
+          6.909,
+          7.175
+        ],
+        [
+          7.175,
+          7.323
+        ],
+        [
+          7.323,
+          7.433
+        ],
+        [
+          7.433,
+          7.672
+        ],
+        [
+          7.672,
+          7.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s5",
+      "startSec": 10,
+      "endSec": 11,
+      "speaker": "Cody Maverick",
+      "en": "We got you. We got you.",
+      "tr": "Seni yakaladık. Seni yakaladık.",
+      "wordTimings": [
+        [
+          10,
+          10.122
+        ],
+        [
+          10.122,
+          10.271
+        ],
+        [
+          10.271,
+          10.42
+        ],
+        [
+          10.58,
+          10.702
+        ],
+        [
+          10.702,
+          10.851
+        ],
+        [
+          10.851,
+          11
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s6",
+      "startSec": 11.36,
+      "endSec": 13,
+      "speaker": "Cody Maverick",
+      "en": "Oh, you were heavier than you look.",
+      "tr": "Vay, göründüğünden daha ağırmışsın.",
+      "wordTimings": [
+        [
+          11.36,
+          11.515
+        ],
+        [
+          11.655,
+          11.844
+        ],
+        [
+          11.844,
+          12.065
+        ],
+        [
+          12.065,
+          12.369
+        ],
+        [
+          12.369,
+          12.59
+        ],
+        [
+          12.59,
+          12.779
+        ],
+        [
+          12.779,
+          13
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s7",
+      "startSec": 13.5,
+      "endSec": 15,
+      "speaker": "Chicken Joe",
+      "en": "Oh, man, we did it.",
+      "tr": "Ah dostum, başardık.",
+      "wordTimings": [
+        [
+          13.5,
+          13.724
+        ],
+        [
+          13.864,
+          14.138
+        ],
+        [
+          14.278,
+          14.502
+        ],
+        [
+          14.502,
+          14.776
+        ],
+        [
+          14.776,
+          15
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s8",
+      "startSec": 15.6,
+      "endSec": 16.1,
+      "speaker": "Cody Maverick",
+      "en": "It worked.",
+      "tr": "İşe yaradı.",
+      "wordTimings": [
+        [
+          15.6,
+          15.779
+        ],
+        [
+          15.779,
+          16.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s9",
+      "startSec": 16.14,
+      "endSec": 18,
+      "speaker": "Chicken Joe",
+      "en": "Always pays off. I'm Chicken Joe, man.",
+      "tr": "Her zaman işe yarar. Ben Tavuk Joe, dostum.",
+      "wordTimings": [
+        [
+          16.14,
+          16.42
+        ],
+        [
+          16.42,
+          16.643
+        ],
+        [
+          16.643,
+          16.834
+        ],
+        [
+          17.014,
+          17.17
+        ],
+        [
+          17.17,
+          17.477
+        ],
+        [
+          17.477,
+          17.668
+        ],
+        [
+          17.808,
+          18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s10",
+      "startSec": 18.24,
+      "endSec": 18.8,
+      "speaker": "Cody Maverick",
+      "en": "Oh, I'm sure.",
+      "tr": "Ah, eminim.",
+      "wordTimings": [
+        [
+          18.24,
+          18.364
+        ],
+        [
+          18.498,
+          18.622
+        ],
+        [
+          18.622,
+          18.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s11",
+      "startSec": 19.28,
+      "endSec": 20,
+      "speaker": "Cody Maverick",
+      "en": "My name's Cody Maverick.",
+      "tr": "Benim adım Cody Maverick.",
+      "wordTimings": [
+        [
+          19.28,
+          19.397
+        ],
+        [
+          19.397,
+          19.586
+        ],
+        [
+          19.586,
+          19.752
+        ],
+        [
+          19.752,
+          20
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s12",
+      "startSec": 20.4,
+      "endSec": 20.88,
+      "speaker": "Cody Maverick",
+      "en": "Shiverpool.",
+      "tr": "Shiverpool'dan.",
+      "wordTimings": [
+        [
+          20.4,
+          20.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s13",
+      "startSec": 21.6,
+      "endSec": 22.12,
+      "speaker": "Cody Maverick",
+      "en": "You?",
+      "tr": "Sen?",
+      "wordTimings": [
+        [
+          21.6,
+          22.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s14",
+      "startSec": 22.42,
+      "endSec": 24,
+      "speaker": "Chicken Joe",
+      "en": "No, I'm not from Shiverpool.",
+      "tr": "Hayır, Shiverpool'dan değilim.",
+      "wordTimings": [
+        [
+          22.42,
+          22.623
+        ],
+        [
+          22.763,
+          22.966
+        ],
+        [
+          22.966,
+          23.214
+        ],
+        [
+          23.214,
+          23.504
+        ],
+        [
+          23.504,
+          24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s15",
+      "startSec": 25.22,
+      "endSec": 26.16,
+      "speaker": "Cody Maverick",
+      "en": "Where are you from?",
+      "tr": "Nerelisin peki?",
+      "wordTimings": [
+        [
+          25.22,
+          25.497
+        ],
+        [
+          25.497,
+          25.706
+        ],
+        [
+          25.706,
+          25.915
+        ],
+        [
+          25.915,
+          26.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s16",
+      "startSec": 27.04,
+      "endSec": 28.32,
+      "speaker": "Chicken Joe",
+      "en": "Dude, I'm from Lake Michigan.",
+      "tr": "Dostum, ben Michigan Gölü'ndenim.",
+      "wordTimings": [
+        [
+          27.04,
+          27.26
+        ],
+        [
+          27.4,
+          27.554
+        ],
+        [
+          27.554,
+          27.774
+        ],
+        [
+          27.774,
+          27.994
+        ],
+        [
+          27.994,
+          28.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s17",
+      "startSec": 28.54,
+      "endSec": 29.42,
+      "speaker": "Chicken Joe",
+      "en": "That's where I surf.",
+      "tr": "Orada sörf yaparım.",
+      "wordTimings": [
+        [
+          28.54,
+          28.803
+        ],
+        [
+          28.803,
+          29.066
+        ],
+        [
+          29.066,
+          29.187
+        ],
+        [
+          29.187,
+          29.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s18",
+      "startSec": 29.76,
+      "endSec": 32.96,
+      "speaker": "Chicken Joe",
+      "en": "I was the only one around my town who did it.",
+      "tr": "Kasabamda bunu yapan tek kişi bendim.",
+      "wordTimings": [
+        [
+          29.76,
+          29.936
+        ],
+        [
+          29.936,
+          30.226
+        ],
+        [
+          30.226,
+          30.516
+        ],
+        [
+          30.516,
+          30.854
+        ],
+        [
+          30.854,
+          31.144
+        ],
+        [
+          31.144,
+          31.569
+        ],
+        [
+          31.569,
+          31.806
+        ],
+        [
+          31.806,
+          32.144
+        ],
+        [
+          32.144,
+          32.434
+        ],
+        [
+          32.434,
+          32.724
+        ],
+        [
+          32.724,
+          32.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s19",
+      "startSec": 33.16,
+      "endSec": 36.56,
+      "speaker": "Chicken Joe",
+      "en": "A lot of people thought it was crazy, but I'm used to that.",
+      "tr": "Bir sürü insan bunun delilik olduğunu düşünüyordu ama buna alıştım.",
+      "wordTimings": [
+        [
+          33.16,
+          33.305
+        ],
+        [
+          33.305,
+          33.545
+        ],
+        [
+          33.545,
+          33.741
+        ],
+        [
+          33.741,
+          34.093
+        ],
+        [
+          34.093,
+          34.478
+        ],
+        [
+          34.478,
+          34.674
+        ],
+        [
+          34.674,
+          34.914
+        ],
+        [
+          34.914,
+          35.231
+        ],
+        [
+          35.371,
+          35.611
+        ],
+        [
+          35.611,
+          35.807
+        ],
+        [
+          35.807,
+          36.086
+        ],
+        [
+          36.086,
+          36.282
+        ],
+        [
+          36.282,
+          36.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s20",
+      "startSec": 36.66,
+      "endSec": 37.78,
+      "speaker": "Cody Maverick",
+      "en": "I know how you feel, Joe.",
+      "tr": "Nasıl hissettiğini anlıyorum Joe.",
+      "wordTimings": [
+        [
+          36.66,
+          36.76
+        ],
+        [
+          36.76,
+          36.952
+        ],
+        [
+          36.952,
+          37.117
+        ],
+        [
+          37.117,
+          37.282
+        ],
+        [
+          37.282,
+          37.474
+        ],
+        [
+          37.614,
+          37.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s21",
+      "startSec": 38.4,
+      "endSec": 39.147,
+      "speaker": "Chicken Joe",
+      "en": "You do?",
+      "tr": "Öyle mi?",
+      "wordTimings": [
+        [
+          38.4,
+          38.811
+        ],
+        [
+          38.811,
+          39.147
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s22",
+      "startSec": 39.187,
+      "endSec": 39.707,
+      "speaker": "Cody Maverick",
+      "en": "Yeah.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          39.187,
+          39.707
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s23",
+      "startSec": 40.36,
+      "endSec": 41.12,
+      "speaker": "Chicken Joe",
+      "en": "Radical.",
+      "tr": "Müthiş.",
+      "wordTimings": [
+        [
+          40.36,
+          41.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s24",
+      "startSec": 43.64,
+      "endSec": 44.8,
+      "speaker": "Chicken Joe",
+      "en": "Whoo hoo hoo!",
+      "tr": "Vuhuu!",
+      "wordTimings": [
+        [
+          43.64,
+          44.067
+        ],
+        [
+          44.067,
+          44.433
+        ],
+        [
+          44.433,
+          44.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s25",
+      "startSec": 45.32,
+      "endSec": 46.06,
+      "speaker": "Chicken Joe",
+      "en": "Butt freeze!",
+      "tr": "Popo donması!",
+      "wordTimings": [
+        [
+          45.32,
+          45.648
+        ],
+        [
+          45.648,
+          46.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s26",
+      "startSec": 46.42,
+      "endSec": 47.82,
+      "speaker": "Surfer",
+      "en": "Woo! Somebody help the chicken.",
+      "tr": "Vuu! Biri şu tavuğa yardım etsin.",
+      "wordTimings": [
+        [
+          46.42,
+          46.607
+        ],
+        [
+          46.787,
+          47.113
+        ],
+        [
+          47.113,
+          47.331
+        ],
+        [
+          47.331,
+          47.518
+        ],
+        [
+          47.518,
+          47.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s27",
+      "startSec": 48.04,
+      "endSec": 50.04,
+      "speaker": "Chicken Joe",
+      "en": "Dude, you gotta try this.",
+      "tr": "Dostum, şunu mutlaka tatmalısın.",
+      "wordTimings": [
+        [
+          48.04,
+          48.424
+        ],
+        [
+          48.564,
+          48.893
+        ],
+        [
+          48.893,
+          49.328
+        ],
+        [
+          49.328,
+          49.657
+        ],
+        [
+          49.657,
+          50.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s28",
+      "startSec": 50.6,
+      "endSec": 51.448,
+      "speaker": "Cody Maverick",
+      "en": "No, I'm okay.",
+      "tr": "Hayır, ben iyiyim.",
+      "wordTimings": [
+        [
+          50.6,
+          50.807
+        ],
+        [
+          50.947,
+          51.154
+        ],
+        [
+          51.154,
+          51.448
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s29",
+      "startSec": 51.488,
+      "endSec": 52.9,
+      "speaker": "Chicken Joe",
+      "en": "Come on, just one bite.",
+      "tr": "Hadi ama, sadece bir lokma.",
+      "wordTimings": [
+        [
+          51.488,
+          51.767
+        ],
+        [
+          51.767,
+          51.963
+        ],
+        [
+          52.103,
+          52.382
+        ],
+        [
+          52.382,
+          52.621
+        ],
+        [
+          52.621,
+          52.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s30",
+      "startSec": 53.22,
+      "endSec": 54.02,
+      "speaker": "Cody Maverick",
+      "en": "All right.",
+      "tr": "Pekâlâ.",
+      "wordTimings": [
+        [
+          53.22,
+          53.565
+        ],
+        [
+          53.565,
+          54.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s31",
+      "startSec": 54.42,
+      "endSec": 56.32,
+      "speaker": "Cody Maverick",
+      "en": "One bite, that's it.",
+      "tr": "Tek bir lokma, o kadar.",
+      "wordTimings": [
+        [
+          54.42,
+          54.829
+        ],
+        [
+          54.829,
+          55.306
+        ],
+        [
+          55.446,
+          55.986
+        ],
+        [
+          55.986,
+          56.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s32",
+      "startSec": 57.06,
+      "endSec": 58.68,
+      "speaker": "Chicken Joe",
+      "en": "You know, now what do you think?",
+      "tr": "Eee, ne diyorsun?",
+      "wordTimings": [
+        [
+          57.06,
+          57.258
+        ],
+        [
+          57.258,
+          57.489
+        ],
+        [
+          57.629,
+          57.827
+        ],
+        [
+          57.827,
+          58.058
+        ],
+        [
+          58.058,
+          58.22
+        ],
+        [
+          58.22,
+          58.418
+        ],
+        [
+          58.418,
+          58.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s33",
+      "startSec": 59.08,
+      "endSec": 61.1,
+      "speaker": "Cody Maverick",
+      "en": "It's not bad. It kind of tastes like chicken.",
+      "tr": "Fena değil. Biraz tavuğa benziyor tadı.",
+      "wordTimings": [
+        [
+          59.08,
+          59.263
+        ],
+        [
+          59.263,
+          59.446
+        ],
+        [
+          59.446,
+          59.629
+        ],
+        [
+          59.809,
+          59.959
+        ],
+        [
+          59.959,
+          60.173
+        ],
+        [
+          60.173,
+          60.323
+        ],
+        [
+          60.323,
+          60.592
+        ],
+        [
+          60.592,
+          60.806
+        ],
+        [
+          60.806,
+          61.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s34",
+      "startSec": 61.72,
+      "endSec": 64.12,
+      "speaker": "Chicken Joe",
+      "en": "Yeah, what are you standing here next to me for?",
+      "tr": "Ya, benim yanımda ne dikiliyorsun hâlâ?",
+      "wordTimings": [
+        [
+          61.72,
+          61.959
+        ],
+        [
+          62.099,
+          62.338
+        ],
+        [
+          62.338,
+          62.543
+        ],
+        [
+          62.543,
+          62.748
+        ],
+        [
+          62.748,
+          63.104
+        ],
+        [
+          63.104,
+          63.343
+        ],
+        [
+          63.343,
+          63.582
+        ],
+        [
+          63.582,
+          63.749
+        ],
+        [
+          63.749,
+          63.916
+        ],
+        [
+          63.916,
+          64.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s35",
+      "startSec": 64.26,
+      "endSec": 65.47,
+      "speaker": "Chicken Joe",
+      "en": "Go talk to her, man.",
+      "tr": "Git onunla konuş dostum.",
+      "wordTimings": [
+        [
+          64.26,
+          64.442
+        ],
+        [
+          64.442,
+          64.702
+        ],
+        [
+          64.702,
+          64.884
+        ],
+        [
+          64.884,
+          65.107
+        ],
+        [
+          65.247,
+          65.47
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s36",
+      "startSec": 65.62,
+      "endSec": 66.635,
+      "speaker": "Cody Maverick",
+      "en": "No, I'm not going to talk to you.",
+      "tr": "Hayır, seninle konuşmayacağım.",
+      "wordTimings": [
+        [
+          65.62,
+          65.727
+        ],
+        [
+          65.727,
+          65.834
+        ],
+        [
+          65.834,
+          65.965
+        ],
+        [
+          65.965,
+          66.138
+        ],
+        [
+          66.138,
+          66.245
+        ],
+        [
+          66.245,
+          66.398
+        ],
+        [
+          66.398,
+          66.505
+        ],
+        [
+          66.505,
+          66.635
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s37",
+      "startSec": 66.82,
+      "endSec": 68.44,
+      "speaker": "Chicken Joe",
+      "en": "She's digging on you, dude, totally!",
+      "tr": "Senden hoşlanıyor dostum, kesinlikle!",
+      "wordTimings": [
+        [
+          66.82,
+          67.032
+        ],
+        [
+          67.032,
+          67.324
+        ],
+        [
+          67.324,
+          67.473
+        ],
+        [
+          67.473,
+          67.655
+        ],
+        [
+          67.795,
+          68.007
+        ],
+        [
+          68.147,
+          68.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s38",
+      "startSec": 68.68,
+      "endSec": 70.48,
+      "speaker": "Cody Maverick",
+      "en": "Joe, you're going to kiss her once.",
+      "tr": "Joe, onu bir kez öpeceksin.",
+      "wordTimings": [
+        [
+          68.68,
+          68.893
+        ],
+        [
+          69.033,
+          69.314
+        ],
+        [
+          69.314,
+          69.595
+        ],
+        [
+          69.595,
+          69.769
+        ],
+        [
+          69.769,
+          70.017
+        ],
+        [
+          70.017,
+          70.23
+        ],
+        [
+          70.23,
+          70.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s39",
+      "startSec": 71.94,
+      "endSec": 72.46,
+      "speaker": "Chicken Joe",
+      "en": "Come on, Joe.",
+      "tr": "Hadi Joe.",
+      "wordTimings": [
+        [
+          71.94,
+          72.104
+        ],
+        [
+          72.104,
+          72.219
+        ],
+        [
+          72.319,
+          72.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s40",
+      "startSec": 72.72,
+      "endSec": 73.955,
+      "speaker": "Chicken Joe",
+      "en": "Dude, you were saying you were in love with me.",
+      "tr": "Dostum, bana âşık olduğunu söylüyordun.",
+      "wordTimings": [
+        [
+          72.72,
+          72.852
+        ],
+        [
+          72.852,
+          72.965
+        ],
+        [
+          72.965,
+          73.097
+        ],
+        [
+          73.097,
+          73.263
+        ],
+        [
+          73.263,
+          73.376
+        ],
+        [
+          73.376,
+          73.508
+        ],
+        [
+          73.508,
+          73.6
+        ],
+        [
+          73.6,
+          73.732
+        ],
+        [
+          73.732,
+          73.864
+        ],
+        [
+          73.864,
+          73.955
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s41",
+      "startSec": 74.38,
+      "endSec": 75.76,
+      "speaker": "Chicken Joe",
+      "en": "All right, look, he really did.",
+      "tr": "Tamam bak, gerçekten öyleydi.",
+      "wordTimings": [
+        [
+          74.38,
+          74.542
+        ],
+        [
+          74.542,
+          74.757
+        ],
+        [
+          74.897,
+          75.086
+        ],
+        [
+          75.226,
+          75.359
+        ],
+        [
+          75.359,
+          75.597
+        ],
+        [
+          75.597,
+          75.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s42",
+      "startSec": 76.34,
+      "endSec": 76.86,
+      "speaker": "Chicken Joe",
+      "en": "He liked me.",
+      "tr": "Benden hoşlandı.",
+      "wordTimings": [
+        [
+          76.34,
+          76.484
+        ],
+        [
+          76.484,
+          76.716
+        ],
+        [
+          76.716,
+          76.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s43",
+      "startSec": 77.2,
+      "endSec": 77.72,
+      "speaker": "Chicken Joe",
+      "en": "He liked me.",
+      "tr": "Benden hoşlandı.",
+      "wordTimings": [
+        [
+          77.2,
+          77.344
+        ],
+        [
+          77.344,
+          77.576
+        ],
+        [
+          77.576,
+          77.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s44",
+      "startSec": 78.24,
+      "endSec": 80.36,
+      "speaker": "Chicken Joe",
+      "en": "See y'all just lay some feeling on her.",
+      "tr": "Gördün mü, ona biraz duygularını aç yeter.",
+      "wordTimings": [
+        [
+          78.24,
+          78.478
+        ],
+        [
+          78.478,
+          78.755
+        ],
+        [
+          78.755,
+          79.032
+        ],
+        [
+          79.032,
+          79.27
+        ],
+        [
+          79.27,
+          79.547
+        ],
+        [
+          79.547,
+          79.929
+        ],
+        [
+          79.929,
+          80.123
+        ],
+        [
+          80.123,
+          80.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s45",
+      "startSec": 80.67,
+      "endSec": 82.88,
+      "speaker": "Chicken Joe",
+      "en": "You know, through words, through touch.",
+      "tr": "Bilirsin, sözlerle, dokunuşla.",
+      "wordTimings": [
+        [
+          80.67,
+          80.911
+        ],
+        [
+          80.911,
+          81.192
+        ],
+        [
+          81.332,
+          81.719
+        ],
+        [
+          81.719,
+          82.037
+        ],
+        [
+          82.177,
+          82.564
+        ],
+        [
+          82.564,
+          82.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s46",
+      "startSec": 83.05,
+      "endSec": 84.16,
+      "speaker": "Cody Maverick",
+      "en": "Walk me through the approach.",
+      "tr": "Bana nasıl yaklaştığını adım adım anlat.",
+      "wordTimings": [
+        [
+          83.05,
+          83.254
+        ],
+        [
+          83.254,
+          83.397
+        ],
+        [
+          83.397,
+          83.679
+        ],
+        [
+          83.679,
+          83.854
+        ],
+        [
+          83.854,
+          84.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s47",
+      "startSec": 84.51,
+      "endSec": 85.37,
+      "speaker": "Chicken Joe",
+      "en": "I'm Lani.",
+      "tr": "Ben Lani.",
+      "wordTimings": [
+        [
+          84.51,
+          84.864
+        ],
+        [
+          84.864,
+          85.37
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s48",
+      "startSec": 85.41,
+      "endSec": 85.87,
+      "speaker": "Chicken Joe",
+      "en": "You're me.",
+      "tr": "Sen de bensin.",
+      "wordTimings": [
+        [
+          85.41,
+          85.694
+        ],
+        [
+          85.694,
+          85.87
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s49",
+      "startSec": 85.91,
+      "endSec": 86.61,
+      "speaker": "Cody Maverick",
+      "en": "You sure about this?",
+      "tr": "Bundan emin misin?",
+      "wordTimings": [
+        [
+          85.91,
+          86.06
+        ],
+        [
+          86.06,
+          86.235
+        ],
+        [
+          86.235,
+          86.434
+        ],
+        [
+          86.434,
+          86.61
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s50",
+      "startSec": 87.32,
+      "endSec": 87.98,
+      "speaker": "Chicken Joe",
+      "en": "I get real serious.",
+      "tr": "Ben bu işleri ciddiye alırım.",
+      "wordTimings": [
+        [
+          87.32,
+          87.411
+        ],
+        [
+          87.411,
+          87.562
+        ],
+        [
+          87.562,
+          87.738
+        ],
+        [
+          87.738,
+          87.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s51",
+      "startSec": 88.62,
+      "endSec": 89.14,
+      "speaker": "Cody Maverick",
+      "en": "Relax, man.",
+      "tr": "Rahat ol dostum.",
+      "wordTimings": [
+        [
+          88.62,
+          88.845
+        ],
+        [
+          88.97,
+          89.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s52",
+      "startSec": 89.54,
+      "endSec": 91.49,
+      "speaker": "Cody Maverick",
+      "en": "Relax... Hey people, come on now.",
+      "tr": "Rahat ol... Hey millet, yapmayın ama.",
+      "wordTimings": [
+        [
+          89.54,
+          89.858
+        ],
+        [
+          90.038,
+          90.279
+        ],
+        [
+          90.279,
+          90.632
+        ],
+        [
+          90.772,
+          91.053
+        ],
+        [
+          91.053,
+          91.25
+        ],
+        [
+          91.25,
+          91.49
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s53",
+      "startSec": 91.72,
+      "endSec": 92.44,
+      "speaker": "Surfer",
+      "en": "Watch it, bro.",
+      "tr": "Dikkat et kardeşim.",
+      "wordTimings": [
+        [
+          91.72,
+          91.964
+        ],
+        [
+          91.964,
+          92.115
+        ],
+        [
+          92.255,
+          92.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s54",
+      "startSec": 92.54,
+      "endSec": 94,
+      "speaker": "Surfer",
+      "en": "Keep your girlfriend out of this.",
+      "tr": "Kız arkadaşını bu işin dışında tut.",
+      "wordTimings": [
+        [
+          92.54,
+          92.773
+        ],
+        [
+          92.773,
+          93.006
+        ],
+        [
+          93.006,
+          93.405
+        ],
+        [
+          93.405,
+          93.605
+        ],
+        [
+          93.605,
+          93.768
+        ],
+        [
+          93.768,
+          94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s55",
+      "startSec": 94.54,
+      "endSec": 95.06,
+      "speaker": "Cody Maverick",
+      "en": "Hey, what was...",
+      "tr": "Hey, ne oldu...",
+      "wordTimings": [
+        [
+          94.54,
+          94.673
+        ],
+        [
+          94.773,
+          94.928
+        ],
+        [
+          94.928,
+          95.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s56",
+      "startSec": 95.54,
+      "endSec": 96.06,
+      "speaker": "Lani",
+      "en": "Cody.",
+      "tr": "Cody.",
+      "wordTimings": [
+        [
+          95.54,
+          96.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s57",
+      "startSec": 96.26,
+      "endSec": 96.78,
+      "speaker": "Lani",
+      "en": "Cody.",
+      "tr": "Cody.",
+      "wordTimings": [
+        [
+          96.26,
+          96.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s58",
+      "startSec": 97.14,
+      "endSec": 98.28,
+      "speaker": "Chicken Joe",
+      "en": "How is it... Is he okay?",
+      "tr": "Nasıl... İyi mi?",
+      "wordTimings": [
+        [
+          97.14,
+          97.317
+        ],
+        [
+          97.317,
+          97.461
+        ],
+        [
+          97.461,
+          97.605
+        ],
+        [
+          97.785,
+          97.929
+        ],
+        [
+          97.929,
+          98.073
+        ],
+        [
+          98.073,
+          98.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s59",
+      "startSec": 98.56,
+      "endSec": 99.08,
+      "speaker": "Chicken Joe",
+      "en": "What can I do?",
+      "tr": "Ne yapabilirim?",
+      "wordTimings": [
+        [
+          98.56,
+          98.729
+        ],
+        [
+          98.729,
+          98.874
+        ],
+        [
+          98.874,
+          98.962
+        ],
+        [
+          98.962,
+          99.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s60",
+      "startSec": 99.68,
+      "endSec": 100.4,
+      "speaker": "Chicken Joe",
+      "en": "I can help, though.",
+      "tr": "Yine de yardım edebilirim.",
+      "wordTimings": [
+        [
+          99.68,
+          99.763
+        ],
+        [
+          99.763,
+          99.9
+        ],
+        [
+          99.9,
+          100.06
+        ],
+        [
+          100.2,
+          100.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s61",
+      "startSec": 100.64,
+      "endSec": 101.48,
+      "speaker": "Chicken Joe",
+      "en": "Wait, there's blood.",
+      "tr": "Dur, kan var.",
+      "wordTimings": [
+        [
+          100.64,
+          100.846
+        ],
+        [
+          100.986,
+          101.246
+        ],
+        [
+          101.246,
+          101.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s62",
+      "startSec": 102.06,
+      "endSec": 103.12,
+      "speaker": "Chicken Joe",
+      "en": "Just the thought of blood makes me...",
+      "tr": "Sadece kan düşüncesi bile beni...",
+      "wordTimings": [
+        [
+          102.06,
+          102.214
+        ],
+        [
+          102.214,
+          102.346
+        ],
+        [
+          102.346,
+          102.558
+        ],
+        [
+          102.558,
+          102.666
+        ],
+        [
+          102.666,
+          102.84
+        ],
+        [
+          102.84,
+          103.014
+        ],
+        [
+          103.014,
+          103.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s63",
+      "startSec": 103.77,
+      "endSec": 104.37,
+      "speaker": "Tank Evans",
+      "en": "Miss me?",
+      "tr": "Beni özledin mi?",
+      "wordTimings": [
+        [
+          103.77,
+          104.123
+        ],
+        [
+          104.123,
+          104.37
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s64",
+      "startSec": 105.7,
+      "endSec": 106.74,
+      "speaker": "Surfer",
+      "en": "Somebody help the chicken.",
+      "tr": "Biri şu tavuğa yardım etsin.",
+      "wordTimings": [
+        [
+          105.7,
+          106.028
+        ],
+        [
+          106.028,
+          106.248
+        ],
+        [
+          106.248,
+          106.437
+        ],
+        [
+          106.437,
+          106.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s65",
+      "startSec": 107.24,
+      "endSec": 108.46,
+      "speaker": "Lani",
+      "en": "You can't stand the sight of blood.",
+      "tr": "Kan görmeye dayanamıyorsun.",
+      "wordTimings": [
+        [
+          107.24,
+          107.394
+        ],
+        [
+          107.394,
+          107.573
+        ],
+        [
+          107.573,
+          107.776
+        ],
+        [
+          107.776,
+          107.93
+        ],
+        [
+          107.93,
+          108.133
+        ],
+        [
+          108.133,
+          108.258
+        ],
+        [
+          108.258,
+          108.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s66",
+      "startSec": 108.94,
+      "endSec": 111.48,
+      "speaker": "Chicken Joe",
+      "en": "I can't stand the sight of blood.",
+      "tr": "Kan görmeye dayanamıyorum.",
+      "wordTimings": [
+        [
+          108.94,
+          109.144
+        ],
+        [
+          109.144,
+          109.536
+        ],
+        [
+          109.536,
+          109.98
+        ],
+        [
+          109.98,
+          110.316
+        ],
+        [
+          110.316,
+          110.76
+        ],
+        [
+          110.76,
+          111.035
+        ],
+        [
+          111.035,
+          111.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s67",
+      "startSec": 112.32,
+      "endSec": 112.86,
+      "speaker": "Chicken Joe",
+      "en": "Cody.",
+      "tr": "Cody.",
+      "wordTimings": [
+        [
+          112.32,
+          112.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s68",
+      "startSec": 114.18,
+      "endSec": 116.6,
+      "speaker": "Chicken Joe",
+      "en": "Dude, have you seen my friend Cody?",
+      "tr": "Dostum, arkadaşım Cody'yi gördün mü?",
+      "wordTimings": [
+        [
+          114.18,
+          114.514
+        ],
+        [
+          114.654,
+          114.988
+        ],
+        [
+          114.988,
+          115.275
+        ],
+        [
+          115.275,
+          115.609
+        ],
+        [
+          115.609,
+          115.843
+        ],
+        [
+          115.843,
+          116.264
+        ],
+        [
+          116.264,
+          116.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s69",
+      "startSec": 117.58,
+      "endSec": 118.1,
+      "speaker": "Penguin",
+      "en": "Uh-uh.",
+      "tr": "Hı-ıh.",
+      "wordTimings": [
+        [
+          117.58,
+          118.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s70",
+      "startSec": 118.38,
+      "endSec": 118.9,
+      "speaker": "Penguin",
+      "en": "No.",
+      "tr": "Hayır.",
+      "wordTimings": [
+        [
+          118.38,
+          118.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s71",
+      "startSec": 119.42,
+      "endSec": 119.94,
+      "speaker": "Chicken Joe",
+      "en": "Cody?",
+      "tr": "Cody?",
+      "wordTimings": [
+        [
+          119.42,
+          119.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s72",
+      "startSec": 121.07,
+      "endSec": 122.03,
+      "speaker": "Chicken Joe",
+      "en": "Cody!",
+      "tr": "Cody!",
+      "wordTimings": [
+        [
+          121.07,
+          122.03
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s73",
+      "startSec": 124.58,
+      "endSec": 125.7,
+      "speaker": "Chicken Joe",
+      "en": "He's not over there.",
+      "tr": "O tarafta değil.",
+      "wordTimings": [
+        [
+          124.58,
+          124.83
+        ],
+        [
+          124.83,
+          125.08
+        ],
+        [
+          125.08,
+          125.371
+        ],
+        [
+          125.371,
+          125.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s74",
+      "startSec": 126.34,
+      "endSec": 128.71,
+      "speaker": "Chicken Joe",
+      "en": "Oh, hey.",
+      "tr": "Ah, selam.",
+      "wordTimings": [
+        [
+          126.34,
+          127.343
+        ],
+        [
+          127.483,
+          128.71
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s75",
+      "startSec": 130.9,
+      "endSec": 132.1,
+      "speaker": "Chicken Joe",
+      "en": "How's it going, man?",
+      "tr": "Nasıl gidiyor dostum?",
+      "wordTimings": [
+        [
+          130.9,
+          131.187
+        ],
+        [
+          131.187,
+          131.388
+        ],
+        [
+          131.388,
+          131.713
+        ],
+        [
+          131.853,
+          132.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s76",
+      "startSec": 133.34,
+      "endSec": 133.86,
+      "speaker": "Chicken Joe",
+      "en": "Cody.",
+      "tr": "Cody.",
+      "wordTimings": [
+        [
+          133.34,
+          133.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s77",
+      "startSec": 134.18,
+      "endSec": 135.64,
+      "speaker": "Chicken Joe",
+      "en": "Oh.",
+      "tr": "Ah.",
+      "wordTimings": [
+        [
+          134.18,
+          135.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s78",
+      "startSec": 136.82,
+      "endSec": 137.51,
+      "speaker": "Chicken Joe",
+      "en": "That's cool.",
+      "tr": "Bu havalıymış.",
+      "wordTimings": [
+        [
+          136.82,
+          137.186
+        ],
+        [
+          137.186,
+          137.51
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s79",
+      "startSec": 138.32,
+      "endSec": 141.02,
+      "speaker": "Interviewer",
+      "en": "Joe, can you just tell us why you're out here looking for Cody?",
+      "tr": "Joe, burada neden Cody'yi aradığını anlatır mısın?",
+      "wordTimings": [
+        [
+          138.32,
+          138.498
+        ],
+        [
+          138.638,
+          138.816
+        ],
+        [
+          138.816,
+          138.994
+        ],
+        [
+          138.994,
+          139.201
+        ],
+        [
+          139.201,
+          139.408
+        ],
+        [
+          139.408,
+          139.553
+        ],
+        [
+          139.553,
+          139.731
+        ],
+        [
+          139.731,
+          139.966
+        ],
+        [
+          139.966,
+          140.144
+        ],
+        [
+          140.144,
+          140.351
+        ],
+        [
+          140.351,
+          140.636
+        ],
+        [
+          140.636,
+          140.814
+        ],
+        [
+          140.814,
+          141.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s80",
+      "startSec": 141.26,
+      "endSec": 146.62,
+      "speaker": "Chicken Joe",
+      "en": "You know, we've known each other way back since, like, yesterday, I think it was.",
+      "tr": "Biliyorsun, birbirimizi ta dünden beri tanıyoruz, sanırım dündü.",
+      "wordTimings": [
+        [
+          141.26,
+          141.536
+        ],
+        [
+          141.536,
+          141.858
+        ],
+        [
+          141.998,
+          142.32
+        ],
+        [
+          142.32,
+          142.684
+        ],
+        [
+          142.684,
+          143.006
+        ],
+        [
+          143.006,
+          143.37
+        ],
+        [
+          143.37,
+          143.646
+        ],
+        [
+          143.646,
+          143.968
+        ],
+        [
+          143.968,
+          144.332
+        ],
+        [
+          144.472,
+          144.794
+        ],
+        [
+          144.934,
+          145.45
+        ],
+        [
+          145.59,
+          145.757
+        ],
+        [
+          145.757,
+          146.121
+        ],
+        [
+          146.121,
+          146.346
+        ],
+        [
+          146.346,
+          146.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s81",
+      "startSec": 147,
+      "endSec": 148.38,
+      "speaker": "Chicken Joe",
+      "en": "We got a lot in common.",
+      "tr": "Pek çok ortak noktamız var.",
+      "wordTimings": [
+        [
+          147,
+          147.198
+        ],
+        [
+          147.198,
+          147.44
+        ],
+        [
+          147.44,
+          147.586
+        ],
+        [
+          147.586,
+          147.828
+        ],
+        [
+          147.828,
+          148.026
+        ],
+        [
+          148.026,
+          148.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s82",
+      "startSec": 149.11,
+      "endSec": 152.26,
+      "speaker": "Chicken Joe",
+      "en": "I never really knew my father either.",
+      "tr": "Ben de babamı hiç tanımadım.",
+      "wordTimings": [
+        [
+          149.11,
+          149.339
+        ],
+        [
+          149.339,
+          149.84
+        ],
+        [
+          149.84,
+          150.396
+        ],
+        [
+          150.396,
+          150.838
+        ],
+        [
+          150.838,
+          151.148
+        ],
+        [
+          151.148,
+          151.704
+        ],
+        [
+          151.704,
+          152.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s83",
+      "startSec": 157.44,
+      "endSec": 158.96,
+      "speaker": "Cody Maverick",
+      "en": "Anybody seen the chicken?",
+      "tr": "Tavuğu gören oldu mu?",
+      "wordTimings": [
+        [
+          157.44,
+          157.894
+        ],
+        [
+          157.894,
+          158.223
+        ],
+        [
+          158.223,
+          158.506
+        ],
+        [
+          158.506,
+          158.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s84",
+      "startSec": 161.42,
+      "endSec": 166.24,
+      "speaker": "Chicken Joe",
+      "en": "No, he's out here. I can feel it in my nuggets, man. I get nervous out here.",
+      "tr": "Hayır, o buralarda; içimden bir ses öyle diyor dostum, burada gergin oluyorum.",
+      "wordTimings": [
+        [
+          161.42,
+          161.619
+        ],
+        [
+          161.759,
+          162.002
+        ],
+        [
+          162.002,
+          162.245
+        ],
+        [
+          162.245,
+          162.529
+        ],
+        [
+          162.709,
+          162.856
+        ],
+        [
+          162.856,
+          163.099
+        ],
+        [
+          163.099,
+          163.383
+        ],
+        [
+          163.383,
+          163.582
+        ],
+        [
+          163.582,
+          163.781
+        ],
+        [
+          163.781,
+          163.98
+        ],
+        [
+          163.98,
+          164.371
+        ],
+        [
+          164.511,
+          164.754
+        ],
+        [
+          164.934,
+          165.081
+        ],
+        [
+          165.081,
+          165.324
+        ],
+        [
+          165.324,
+          165.715
+        ],
+        [
+          165.715,
+          165.958
+        ],
+        [
+          165.958,
+          166.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s85",
+      "startSec": 166.36,
+      "endSec": 168.28,
+      "speaker": "Interviewer",
+      "en": "Joe, and the jungle is kind of dangerous.",
+      "tr": "Joe, orman biraz tehlikelidir.",
+      "wordTimings": [
+        [
+          166.36,
+          166.555
+        ],
+        [
+          166.695,
+          166.89
+        ],
+        [
+          166.89,
+          167.085
+        ],
+        [
+          167.085,
+          167.371
+        ],
+        [
+          167.371,
+          167.53
+        ],
+        [
+          167.53,
+          167.757
+        ],
+        [
+          167.757,
+          167.916
+        ],
+        [
+          167.916,
+          168.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s86",
+      "startSec": 168.68,
+      "endSec": 171,
+      "speaker": "Chicken Joe",
+      "en": "See, the jungle's the most peaceful place on the planet.",
+      "tr": "Baksana, orman gezegendeki en huzurlu yer.",
+      "wordTimings": [
+        [
+          168.68,
+          168.86
+        ],
+        [
+          169,
+          169.18
+        ],
+        [
+          169.18,
+          169.469
+        ],
+        [
+          169.469,
+          169.649
+        ],
+        [
+          169.649,
+          169.859
+        ],
+        [
+          169.859,
+          170.172
+        ],
+        [
+          170.172,
+          170.41
+        ],
+        [
+          170.41,
+          170.557
+        ],
+        [
+          170.557,
+          170.737
+        ],
+        [
+          170.737,
+          171
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s87",
+      "startSec": 173.86,
+      "endSec": 174.38,
+      "speaker": "Chicken Joe",
+      "en": "Oh!",
+      "tr": "Ah!",
+      "wordTimings": [
+        [
+          173.86,
+          174.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s88",
+      "startSec": 176.64,
+      "endSec": 177.92,
+      "speaker": "Chicken Joe",
+      "en": "So it's day three, yeah.",
+      "tr": "Üçüncü gündeyim, evet.",
+      "wordTimings": [
+        [
+          176.64,
+          176.816
+        ],
+        [
+          176.816,
+          177.031
+        ],
+        [
+          177.031,
+          177.246
+        ],
+        [
+          177.246,
+          177.53
+        ],
+        [
+          177.67,
+          177.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s89",
+      "startSec": 179.67,
+      "endSec": 182.18,
+      "speaker": "Chicken Joe",
+      "en": "I come across penguins.",
+      "tr": "Penguenlerle karşılaştım.",
+      "wordTimings": [
+        [
+          179.67,
+          179.975
+        ],
+        [
+          179.975,
+          180.563
+        ],
+        [
+          180.563,
+          181.303
+        ],
+        [
+          181.303,
+          182.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s90",
+      "startSec": 182.56,
+      "endSec": 183.62,
+      "speaker": "Chicken Joe",
+      "en": "I'm Chicken Joe.",
+      "tr": "Ben Tavuk Joe.",
+      "wordTimings": [
+        [
+          182.56,
+          182.813
+        ],
+        [
+          182.813,
+          183.31
+        ],
+        [
+          183.31,
+          183.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s91",
+      "startSec": 184.12,
+      "endSec": 185.3,
+      "speaker": "Chicken Joe",
+      "en": "Joseph, it's long for Joe.",
+      "tr": "Joseph, Joe'nun uzun hâli.",
+      "wordTimings": [
+        [
+          184.12,
+          184.391
+        ],
+        [
+          184.531,
+          184.716
+        ],
+        [
+          184.716,
+          184.931
+        ],
+        [
+          184.931,
+          185.116
+        ],
+        [
+          185.116,
+          185.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s92",
+      "startSec": 186.98,
+      "endSec": 192.48,
+      "speaker": "Chicken Joe",
+      "en": "Sweet, man. And, you know, they treat me as their king, and put me in a hot tub.",
+      "tr": "Süper dostum. Bana kralları gibi davrandılar ve beni sıcak bir küvete koydular.",
+      "wordTimings": [
+        [
+          186.98,
+          187.323
+        ],
+        [
+          187.463,
+          187.723
+        ],
+        [
+          187.903,
+          188.163
+        ],
+        [
+          188.303,
+          188.563
+        ],
+        [
+          188.563,
+          188.866
+        ],
+        [
+          189.006,
+          189.309
+        ],
+        [
+          189.309,
+          189.652
+        ],
+        [
+          189.652,
+          189.864
+        ],
+        [
+          189.864,
+          190.076
+        ],
+        [
+          190.076,
+          190.419
+        ],
+        [
+          190.419,
+          190.722
+        ],
+        [
+          190.862,
+          191.122
+        ],
+        [
+          191.122,
+          191.382
+        ],
+        [
+          191.382,
+          191.594
+        ],
+        [
+          191.594,
+          191.806
+        ],
+        [
+          191.806,
+          191.963
+        ],
+        [
+          191.963,
+          192.223
+        ],
+        [
+          192.223,
+          192.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s93",
+      "startSec": 192.64,
+      "endSec": 194.38,
+      "speaker": "Chicken Joe",
+      "en": "It is, I guess, their royal hot tub.",
+      "tr": "Sanırım bu onların kraliyet küveti.",
+      "wordTimings": [
+        [
+          192.64,
+          192.785
+        ],
+        [
+          192.785,
+          192.93
+        ],
+        [
+          193.07,
+          193.178
+        ],
+        [
+          193.178,
+          193.413
+        ],
+        [
+          193.553,
+          193.788
+        ],
+        [
+          193.788,
+          194.023
+        ],
+        [
+          194.023,
+          194.201
+        ],
+        [
+          194.201,
+          194.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s94",
+      "startSec": 194.74,
+      "endSec": 195.26,
+      "speaker": "Chicken Joe",
+      "en": "Hot tubs.",
+      "tr": "Sıcak küvetler.",
+      "wordTimings": [
+        [
+          194.74,
+          194.98
+        ],
+        [
+          194.98,
+          195.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s95",
+      "startSec": 195.46,
+      "endSec": 195.98,
+      "speaker": "Chicken Joe",
+      "en": "Hot tubs.",
+      "tr": "Sıcak küvetler.",
+      "wordTimings": [
+        [
+          195.46,
+          195.7
+        ],
+        [
+          195.7,
+          195.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s96",
+      "startSec": 196.43,
+      "endSec": 196.95,
+      "speaker": "Chicken Joe",
+      "en": "I knew it!",
+      "tr": "Biliyordum!",
+      "wordTimings": [
+        [
+          196.43,
+          196.552
+        ],
+        [
+          196.552,
+          196.786
+        ],
+        [
+          196.786,
+          196.95
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s97",
+      "startSec": 211.09,
+      "endSec": 216.95,
+      "speaker": "Chicken Joe",
+      "en": "That kind of hot and steamy—it really opened up my pores, you know.",
+      "tr": "Öyle sıcak ve buharlıydı ki gözeneklerimi resmen açtı, bilirsin.",
+      "wordTimings": [
+        [
+          211.09,
+          211.509
+        ],
+        [
+          211.509,
+          211.928
+        ],
+        [
+          211.928,
+          212.222
+        ],
+        [
+          212.222,
+          212.582
+        ],
+        [
+          212.582,
+          212.942
+        ],
+        [
+          212.942,
+          213.47
+        ],
+        [
+          213.62,
+          213.914
+        ],
+        [
+          213.914,
+          214.442
+        ],
+        [
+          214.442,
+          214.97
+        ],
+        [
+          214.97,
+          215.264
+        ],
+        [
+          215.264,
+          215.558
+        ],
+        [
+          215.558,
+          216.033
+        ],
+        [
+          216.173,
+          216.533
+        ],
+        [
+          216.533,
+          216.95
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s98",
+      "startSec": 218.05,
+      "endSec": 221.71,
+      "speaker": "Chicken Joe",
+      "en": "It was kind of cool, they kind of served me food while I was in there.",
+      "tr": "Bayağı havalıydı, ben içerideyken bana yemek bile ikram ettiler.",
+      "wordTimings": [
+        [
+          218.05,
+          218.223
+        ],
+        [
+          218.223,
+          218.435
+        ],
+        [
+          218.435,
+          218.682
+        ],
+        [
+          218.682,
+          218.855
+        ],
+        [
+          218.855,
+          219.102
+        ],
+        [
+          219.242,
+          219.489
+        ],
+        [
+          219.489,
+          219.736
+        ],
+        [
+          219.736,
+          219.909
+        ],
+        [
+          219.909,
+          220.22
+        ],
+        [
+          220.22,
+          220.393
+        ],
+        [
+          220.393,
+          220.64
+        ],
+        [
+          220.64,
+          220.92
+        ],
+        [
+          220.92,
+          221.048
+        ],
+        [
+          221.048,
+          221.26
+        ],
+        [
+          221.26,
+          221.433
+        ],
+        [
+          221.433,
+          221.71
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s99",
+      "startSec": 222.4,
+      "endSec": 224.4,
+      "speaker": "Chicken Joe",
+      "en": "It was like dinner and a show.",
+      "tr": "Hem yemek hem gösteri gibiydi.",
+      "wordTimings": [
+        [
+          222.4,
+          222.626
+        ],
+        [
+          222.626,
+          222.903
+        ],
+        [
+          222.903,
+          223.226
+        ],
+        [
+          223.226,
+          223.632
+        ],
+        [
+          223.632,
+          223.909
+        ],
+        [
+          223.909,
+          224.077
+        ],
+        [
+          224.077,
+          224.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s100",
+      "startSec": 224.53,
+      "endSec": 225.97,
+      "speaker": "Chicken Joe",
+      "en": "Hey, hey, hey, go!",
+      "tr": "Hey, hey, hadi gidin!",
+      "wordTimings": [
+        [
+          224.53,
+          224.817
+        ],
+        [
+          224.932,
+          225.219
+        ],
+        [
+          225.334,
+          225.621
+        ],
+        [
+          225.736,
+          225.97
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s101",
+      "startSec": 226.13,
+      "endSec": 226.63,
+      "speaker": "Chicken Joe",
+      "en": "Hey!",
+      "tr": "Hey!",
+      "wordTimings": [
+        [
+          226.13,
+          226.63
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s102",
+      "startSec": 226.67,
+      "endSec": 227.87,
+      "speaker": "Penguin",
+      "en": "Yum, yum, yum!",
+      "tr": "Nefis, nefis!",
+      "wordTimings": [
+        [
+          226.67,
+          226.977
+        ],
+        [
+          227.117,
+          227.424
+        ],
+        [
+          227.564,
+          227.87
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s103",
+      "startSec": 229.56,
+      "endSec": 230.9,
+      "speaker": "Penguin",
+      "en": "Oh, gimme, gimme, gimme, gimme, gimme.",
+      "tr": "Ah, ver, ver, ver, ver, ver.",
+      "wordTimings": [
+        [
+          229.56,
+          229.672
+        ],
+        [
+          229.736,
+          229.918
+        ],
+        [
+          229.982,
+          230.164
+        ],
+        [
+          230.228,
+          230.41
+        ],
+        [
+          230.474,
+          230.656
+        ],
+        [
+          230.72,
+          230.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s104",
+      "startSec": 231.48,
+      "endSec": 232.605,
+      "speaker": "Penguin",
+      "en": "Hey, gimme, gimme, gimme!",
+      "tr": "Hey, ver, ver, ver!",
+      "wordTimings": [
+        [
+          231.48,
+          231.652
+        ],
+        [
+          231.742,
+          231.97
+        ],
+        [
+          232.06,
+          232.288
+        ],
+        [
+          232.378,
+          232.605
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s105",
+      "startSec": 233.78,
+      "endSec": 234.3,
+      "speaker": "Penguin",
+      "en": "Gimme, gimme, gimme.",
+      "tr": "Ver, ver, ver.",
+      "wordTimings": [
+        [
+          233.78,
+          233.92
+        ],
+        [
+          233.97,
+          234.11
+        ],
+        [
+          234.16,
+          234.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s106",
+      "startSec": 235.56,
+      "endSec": 239.46,
+      "speaker": "Chicken Joe",
+      "en": "As enjoyable as it was, I still had a vision of my quest.",
+      "tr": "Her ne kadar keyifli olsa da görevim hâlâ aklımdaydı.",
+      "wordTimings": [
+        [
+          235.56,
+          235.791
+        ],
+        [
+          235.791,
+          236.321
+        ],
+        [
+          236.321,
+          236.552
+        ],
+        [
+          236.552,
+          236.783
+        ],
+        [
+          236.783,
+          237.066
+        ],
+        [
+          237.206,
+          237.377
+        ],
+        [
+          237.377,
+          237.751
+        ],
+        [
+          237.751,
+          238.034
+        ],
+        [
+          238.034,
+          238.205
+        ],
+        [
+          238.205,
+          238.621
+        ],
+        [
+          238.621,
+          238.852
+        ],
+        [
+          238.852,
+          239.083
+        ],
+        [
+          239.083,
+          239.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s107",
+      "startSec": 242.92,
+      "endSec": 243.56,
+      "speaker": "Chicken Joe",
+      "en": "See you guys there.",
+      "tr": "Orada görüşürüz çocuklar.",
+      "wordTimings": [
+        [
+          242.92,
+          243.063
+        ],
+        [
+          243.063,
+          243.206
+        ],
+        [
+          243.206,
+          243.372
+        ],
+        [
+          243.372,
+          243.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s108",
+      "startSec": 243.68,
+      "endSec": 245,
+      "speaker": "Chicken Joe",
+      "en": "I still gotta get going.",
+      "tr": "Hâlâ gitmem gerekiyor.",
+      "wordTimings": [
+        [
+          243.68,
+          243.824
+        ],
+        [
+          243.824,
+          244.137
+        ],
+        [
+          244.137,
+          244.45
+        ],
+        [
+          244.45,
+          244.687
+        ],
+        [
+          244.687,
+          245
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s109",
+      "startSec": 246.76,
+      "endSec": 249,
+      "speaker": "Chicken Joe",
+      "en": "I can't. Look at this.",
+      "tr": "Yapamam. Şuna bak.",
+      "wordTimings": [
+        [
+          246.76,
+          247.013
+        ],
+        [
+          247.013,
+          247.501
+        ],
+        [
+          247.681,
+          248.169
+        ],
+        [
+          248.169,
+          248.511
+        ],
+        [
+          248.511,
+          249
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s110",
+      "startSec": 249.52,
+      "endSec": 253.04,
+      "speaker": "Chicken Joe",
+      "en": "On my search for Cody, I bump into my hot tub buddies again.",
+      "tr": "Cody'yi ararken sıcak küvet arkadaşlarıma yine denk geldim.",
+      "wordTimings": [
+        [
+          249.52,
+          249.718
+        ],
+        [
+          249.718,
+          249.916
+        ],
+        [
+          249.916,
+          250.271
+        ],
+        [
+          250.271,
+          250.513
+        ],
+        [
+          250.513,
+          250.796
+        ],
+        [
+          250.936,
+          251.083
+        ],
+        [
+          251.083,
+          251.366
+        ],
+        [
+          251.366,
+          251.649
+        ],
+        [
+          251.649,
+          251.847
+        ],
+        [
+          251.847,
+          252.089
+        ],
+        [
+          252.089,
+          252.331
+        ],
+        [
+          252.331,
+          252.72
+        ],
+        [
+          252.72,
+          253.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s111",
+      "startSec": 254.96,
+      "endSec": 256.92,
+      "speaker": "Chicken Joe",
+      "en": "Oh, I bet you guys look hungry.",
+      "tr": "Ah, sanırım acıkmış görünüyorsunuz.",
+      "wordTimings": [
+        [
+          254.96,
+          255.166
+        ],
+        [
+          255.306,
+          255.459
+        ],
+        [
+          255.459,
+          255.711
+        ],
+        [
+          255.711,
+          255.963
+        ],
+        [
+          255.963,
+          256.257
+        ],
+        [
+          256.257,
+          256.551
+        ],
+        [
+          256.551,
+          256.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s112",
+      "startSec": 256.98,
+      "endSec": 259.52,
+      "speaker": "Chicken Joe",
+      "en": "Yeah, yeah, yeah. You probably got the munchies or something.",
+      "tr": "Evet, evet, evet. Bir şeyler atıştırmak istiyorsunuz herhâlde.",
+      "wordTimings": [
+        [
+          256.98,
+          257.171
+        ],
+        [
+          257.311,
+          257.502
+        ],
+        [
+          257.642,
+          257.833
+        ],
+        [
+          258.013,
+          258.177
+        ],
+        [
+          258.177,
+          258.463
+        ],
+        [
+          258.463,
+          258.627
+        ],
+        [
+          258.627,
+          258.791
+        ],
+        [
+          258.791,
+          259.077
+        ],
+        [
+          259.077,
+          259.211
+        ],
+        [
+          259.211,
+          259.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s113",
+      "startSec": 260.06,
+      "endSec": 261.16,
+      "speaker": "Chicken Joe",
+      "en": "I know I'm a mentor.",
+      "tr": "Akıl hocası olduğumu biliyorum.",
+      "wordTimings": [
+        [
+          260.06,
+          260.203
+        ],
+        [
+          260.203,
+          260.478
+        ],
+        [
+          260.478,
+          260.671
+        ],
+        [
+          260.671,
+          260.814
+        ],
+        [
+          260.814,
+          261.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s114",
+      "startSec": 262.74,
+      "endSec": 264.72,
+      "speaker": "Chicken Joe",
+      "en": "Squid on a stick!",
+      "tr": "Çubukta kalamar!",
+      "wordTimings": [
+        [
+          262.74,
+          263.383
+        ],
+        [
+          263.383,
+          263.781
+        ],
+        [
+          263.781,
+          264.076
+        ],
+        [
+          264.076,
+          264.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s115",
+      "startSec": 266.06,
+      "endSec": 266.56,
+      "speaker": "Penguin",
+      "en": "Mmm.",
+      "tr": "Mmm.",
+      "wordTimings": [
+        [
+          266.06,
+          266.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s116",
+      "startSec": 270.22,
+      "endSec": 271.98,
+      "speaker": "Penguin",
+      "en": "Calamari! Aah!",
+      "tr": "Kalamar! Aah!",
+      "wordTimings": [
+        [
+          270.22,
+          271.224
+        ],
+        [
+          271.404,
+          271.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s117",
+      "startSec": 274.96,
+      "endSec": 278.06,
+      "speaker": "Chicken Joe",
+      "en": "Check it out. Dude, dude, have you seen my friend Cody?",
+      "tr": "Şuna bak. Dostum, dostum, arkadaşım Cody'yi gördün mü?",
+      "wordTimings": [
+        [
+          274.96,
+          275.245
+        ],
+        [
+          275.245,
+          275.421
+        ],
+        [
+          275.421,
+          275.636
+        ],
+        [
+          275.816,
+          276.067
+        ],
+        [
+          276.207,
+          276.458
+        ],
+        [
+          276.598,
+          276.849
+        ],
+        [
+          276.849,
+          277.064
+        ],
+        [
+          277.064,
+          277.315
+        ],
+        [
+          277.315,
+          277.491
+        ],
+        [
+          277.491,
+          277.807
+        ],
+        [
+          277.807,
+          278.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s118",
+      "startSec": 278.62,
+      "endSec": 279.96,
+      "speaker": "Chicken Joe",
+      "en": "You know he's kind of like a penguin.",
+      "tr": "Biliyorsun, biraz penguene benziyor.",
+      "wordTimings": [
+        [
+          278.62,
+          278.777
+        ],
+        [
+          278.777,
+          278.96
+        ],
+        [
+          278.96,
+          279.117
+        ],
+        [
+          279.117,
+          279.3
+        ],
+        [
+          279.3,
+          279.428
+        ],
+        [
+          279.428,
+          279.611
+        ],
+        [
+          279.611,
+          279.706
+        ],
+        [
+          279.706,
+          279.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s119",
+      "startSec": 280.48,
+      "endSec": 282.595,
+      "speaker": "Chicken Joe",
+      "en": "I'm glad he's not done a lot of work.",
+      "tr": "Çok uğraşmamış olmasına sevindim.",
+      "wordTimings": [
+        [
+          280.48,
+          280.678
+        ],
+        [
+          280.678,
+          280.96
+        ],
+        [
+          280.96,
+          281.202
+        ],
+        [
+          281.202,
+          281.444
+        ],
+        [
+          281.444,
+          281.726
+        ],
+        [
+          281.726,
+          281.873
+        ],
+        [
+          281.873,
+          282.115
+        ],
+        [
+          282.115,
+          282.313
+        ],
+        [
+          282.313,
+          282.595
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s120",
+      "startSec": 284.38,
+      "endSec": 285.52,
+      "speaker": "Chicken Joe",
+      "en": "I told him he's funny!",
+      "tr": "Ona komik olduğunu söyledim!",
+      "wordTimings": [
+        [
+          284.38,
+          284.516
+        ],
+        [
+          284.516,
+          284.777
+        ],
+        [
+          284.777,
+          285.001
+        ],
+        [
+          285.001,
+          285.225
+        ],
+        [
+          285.225,
+          285.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s121",
+      "startSec": 285.84,
+      "endSec": 286.36,
+      "speaker": "Cody Maverick",
+      "en": "Joe!",
+      "tr": "Joe!",
+      "wordTimings": [
+        [
+          285.84,
+          286.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s122",
+      "startSec": 286.88,
+      "endSec": 288.45,
+      "speaker": "Cody Maverick",
+      "en": "I've been looking everywhere for you.",
+      "tr": "Seni her yerde arıyordum.",
+      "wordTimings": [
+        [
+          286.88,
+          287.082
+        ],
+        [
+          287.082,
+          287.318
+        ],
+        [
+          287.318,
+          287.643
+        ],
+        [
+          287.643,
+          288.046
+        ],
+        [
+          288.046,
+          288.248
+        ],
+        [
+          288.248,
+          288.45
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s123",
+      "startSec": 288.62,
+      "endSec": 289.8,
+      "speaker": "Chicken Joe",
+      "en": "Really? You've been looking for me?",
+      "tr": "Gerçekten mi? Beni mi arıyordun?",
+      "wordTimings": [
+        [
+          288.62,
+          288.819
+        ],
+        [
+          288.999,
+          289.178
+        ],
+        [
+          289.178,
+          289.336
+        ],
+        [
+          289.336,
+          289.554
+        ],
+        [
+          289.554,
+          289.69
+        ],
+        [
+          289.69,
+          289.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s124",
+      "startSec": 289.8,
+      "endSec": 290.32,
+      "speaker": "Chicken Joe",
+      "en": "Cody!",
+      "tr": "Cody!",
+      "wordTimings": [
+        [
+          289.8,
+          290.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s125",
+      "startSec": 290.57,
+      "endSec": 291.86,
+      "speaker": "Cody Maverick",
+      "en": "Dude, I didn't lose you on the whale.",
+      "tr": "Dostum, seni balinada kaybetmedim.",
+      "wordTimings": [
+        [
+          290.57,
+          290.73
+        ],
+        [
+          290.87,
+          290.953
+        ],
+        [
+          290.953,
+          291.134
+        ],
+        [
+          291.134,
+          291.294
+        ],
+        [
+          291.294,
+          291.431
+        ],
+        [
+          291.431,
+          291.543
+        ],
+        [
+          291.543,
+          291.68
+        ],
+        [
+          291.68,
+          291.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s126",
+      "startSec": 291.87,
+      "endSec": 292.97,
+      "speaker": "Cody Maverick",
+      "en": "I'm not going to lose you now.",
+      "tr": "Şimdi de kaybetmeyeceğim.",
+      "wordTimings": [
+        [
+          291.87,
+          291.996
+        ],
+        [
+          291.996,
+          292.15
+        ],
+        [
+          292.15,
+          292.354
+        ],
+        [
+          292.354,
+          292.48
+        ],
+        [
+          292.48,
+          292.66
+        ],
+        [
+          292.66,
+          292.814
+        ],
+        [
+          292.814,
+          292.97
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s127",
+      "startSec": 293.3,
+      "endSec": 294.5,
+      "speaker": "Chicken Joe",
+      "en": "Thank you seriously. Thank you.",
+      "tr": "Gerçekten çok teşekkürler. Teşekkür ederim.",
+      "wordTimings": [
+        [
+          293.3,
+          293.507
+        ],
+        [
+          293.507,
+          293.664
+        ],
+        [
+          293.664,
+          293.957
+        ],
+        [
+          294.137,
+          294.344
+        ],
+        [
+          294.344,
+          294.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s128",
+      "startSec": 295.18,
+      "endSec": 295.72,
+      "speaker": "Chicken Joe",
+      "en": "Radical.",
+      "tr": "Müthiş.",
+      "wordTimings": [
+        [
+          295.18,
+          295.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s129",
+      "startSec": 297.24,
+      "endSec": 297.76,
+      "speaker": "Chicken Joe",
+      "en": "Whoa!",
+      "tr": "Vay!",
+      "wordTimings": [
+        [
+          297.24,
+          297.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s130",
+      "startSec": 298.38,
+      "endSec": 298.9,
+      "speaker": "Cody Maverick",
+      "en": "Oh, there's...",
+      "tr": "Ah, işte...",
+      "wordTimings": [
+        [
+          298.38,
+          298.521
+        ],
+        [
+          298.646,
+          298.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s131",
+      "startSec": 299.22,
+      "endSec": 299.72,
+      "speaker": "Cody Maverick",
+      "en": "There's Cody!",
+      "tr": "İşte Cody orada!",
+      "wordTimings": [
+        [
+          299.22,
+          299.499
+        ],
+        [
+          299.499,
+          299.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s132",
+      "startSec": 299.8,
+      "endSec": 301.18,
+      "speaker": "Cody Maverick",
+      "en": "We gotta go. Come on.",
+      "tr": "Gitmemiz lazım. Hadi.",
+      "wordTimings": [
+        [
+          299.8,
+          299.999
+        ],
+        [
+          299.999,
+          300.32
+        ],
+        [
+          300.32,
+          300.519
+        ],
+        [
+          300.699,
+          300.982
+        ],
+        [
+          300.982,
+          301.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s133",
+      "startSec": 301.72,
+      "endSec": 302.24,
+      "speaker": "Chicken Joe",
+      "en": "Wait a minute.",
+      "tr": "Bir dakika.",
+      "wordTimings": [
+        [
+          301.72,
+          301.907
+        ],
+        [
+          301.907,
+          302.004
+        ],
+        [
+          302.004,
+          302.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s134",
+      "startSec": 302.56,
+      "endSec": 303.82,
+      "speaker": "Cody Maverick",
+      "en": "Joe?",
+      "tr": "Joe?",
+      "wordTimings": [
+        [
+          302.56,
+          303.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s135",
+      "startSec": 304.6,
+      "endSec": 305.12,
+      "speaker": "Chicken Joe",
+      "en": "Uh, I'm sorry.",
+      "tr": "Iı, özür dilerim.",
+      "wordTimings": [
+        [
+          304.6,
+          304.716
+        ],
+        [
+          304.816,
+          304.932
+        ],
+        [
+          304.932,
+          305.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s136",
+      "startSec": 305.9,
+      "endSec": 307.44,
+      "speaker": "Chicken Joe",
+      "en": "Watch this dude. I can speak their language.",
+      "tr": "Şimdi izle dostum. Onların dilini konuşabiliyorum.",
+      "wordTimings": [
+        [
+          305.9,
+          306.086
+        ],
+        [
+          306.086,
+          306.25
+        ],
+        [
+          306.25,
+          306.414
+        ],
+        [
+          306.594,
+          306.679
+        ],
+        [
+          306.679,
+          306.82
+        ],
+        [
+          306.82,
+          307.006
+        ],
+        [
+          307.006,
+          307.192
+        ],
+        [
+          307.192,
+          307.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s137",
+      "startSec": 307.86,
+      "endSec": 309,
+      "speaker": "Chicken Joe",
+      "en": "Hello, my friends!",
+      "tr": "Merhaba dostlarım!",
+      "wordTimings": [
+        [
+          307.86,
+          308.213
+        ],
+        [
+          308.353,
+          308.571
+        ],
+        [
+          308.571,
+          309
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s138",
+      "startSec": 309.84,
+      "endSec": 310.36,
+      "speaker": "Chicken Joe",
+      "en": "Ah!",
+      "tr": "Ah!",
+      "wordTimings": [
+        [
+          309.84,
+          310.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s139",
+      "startSec": 311.4,
+      "endSec": 312.78,
+      "speaker": "Cody Maverick",
+      "en": "Dude, I totally need my board.",
+      "tr": "Dostum, sörf tahtam kesinlikle lazım.",
+      "wordTimings": [
+        [
+          311.4,
+          311.616
+        ],
+        [
+          311.756,
+          311.868
+        ],
+        [
+          311.868,
+          312.166
+        ],
+        [
+          312.166,
+          312.382
+        ],
+        [
+          312.382,
+          312.534
+        ],
+        [
+          312.534,
+          312.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s140",
+      "startSec": 312.94,
+      "endSec": 313.58,
+      "speaker": "Cody Maverick",
+      "en": "I don't even know where it is.",
+      "tr": "Nerede olduğunu bile bilmiyorum.",
+      "wordTimings": [
+        [
+          312.94,
+          312.995
+        ],
+        [
+          312.995,
+          313.101
+        ],
+        [
+          313.101,
+          313.207
+        ],
+        [
+          313.207,
+          313.313
+        ],
+        [
+          313.313,
+          313.433
+        ],
+        [
+          313.433,
+          313.507
+        ],
+        [
+          313.507,
+          313.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s141",
+      "startSec": 313.7,
+      "endSec": 314.4,
+      "speaker": "Cody Maverick",
+      "en": "I gotta go find it.",
+      "tr": "Gidip onu bulmalıyım.",
+      "wordTimings": [
+        [
+          313.7,
+          313.79
+        ],
+        [
+          313.79,
+          313.986
+        ],
+        [
+          313.986,
+          314.107
+        ],
+        [
+          314.107,
+          314.28
+        ],
+        [
+          314.28,
+          314.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s142",
+      "startSec": 314.68,
+      "endSec": 315.76,
+      "speaker": "Cody Maverick",
+      "en": "I'll see you in the line up then.",
+      "tr": "O zaman dalgaların orada görüşürüz.",
+      "wordTimings": [
+        [
+          314.68,
+          314.816
+        ],
+        [
+          314.816,
+          314.952
+        ],
+        [
+          314.952,
+          315.088
+        ],
+        [
+          315.088,
+          315.199
+        ],
+        [
+          315.199,
+          315.335
+        ],
+        [
+          315.335,
+          315.493
+        ],
+        [
+          315.493,
+          315.604
+        ],
+        [
+          315.604,
+          315.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s143",
+      "startSec": 316.24,
+      "endSec": 317.7,
+      "speaker": "Chicken Joe",
+      "en": "See you, Joe. It's gonna be fun.",
+      "tr": "Görüşürüz Joe. Çok eğlenceli olacak.",
+      "wordTimings": [
+        [
+          316.24,
+          316.4
+        ],
+        [
+          316.4,
+          316.56
+        ],
+        [
+          316.7,
+          316.86
+        ],
+        [
+          317.04,
+          317.2
+        ],
+        [
+          317.2,
+          317.411
+        ],
+        [
+          317.411,
+          317.542
+        ],
+        [
+          317.542,
+          317.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s144",
+      "startSec": 319.46,
+      "endSec": 321,
+      "speaker": "Announcer",
+      "en": "And Chicken Joe from Sheboygan.",
+      "tr": "Ve Sheboygan'dan Tavuk Joe.",
+      "wordTimings": [
+        [
+          319.46,
+          319.692
+        ],
+        [
+          319.692,
+          320.064
+        ],
+        [
+          320.064,
+          320.296
+        ],
+        [
+          320.296,
+          320.566
+        ],
+        [
+          320.566,
+          321
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s145",
+      "startSec": 321.42,
+      "endSec": 322.24,
+      "speaker": "Announcer",
+      "en": "Who would've guessed it?",
+      "tr": "Kim tahmin ederdi ki?",
+      "wordTimings": [
+        [
+          321.42,
+          321.583
+        ],
+        [
+          321.583,
+          321.845
+        ],
+        [
+          321.845,
+          322.107
+        ],
+        [
+          322.107,
+          322.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s146",
+      "startSec": 322.36,
+      "endSec": 323.18,
+      "speaker": "Announcer",
+      "en": "In the finals, Joe?",
+      "tr": "Finalde misin Joe?",
+      "wordTimings": [
+        [
+          322.36,
+          322.49
+        ],
+        [
+          322.49,
+          322.649
+        ],
+        [
+          322.649,
+          322.882
+        ],
+        [
+          323.022,
+          323.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s147",
+      "startSec": 323.34,
+      "endSec": 324.8,
+      "speaker": "Chicken Joe",
+      "en": "No way, we get to surf some more?",
+      "tr": "Hadi canım, biraz daha sörf mü yapacağız?",
+      "wordTimings": [
+        [
+          323.34,
+          323.476
+        ],
+        [
+          323.476,
+          323.642
+        ],
+        [
+          323.782,
+          323.918
+        ],
+        [
+          323.918,
+          324.084
+        ],
+        [
+          324.084,
+          324.22
+        ],
+        [
+          324.22,
+          324.414
+        ],
+        [
+          324.414,
+          324.608
+        ],
+        [
+          324.608,
+          324.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s148",
+      "startSec": 324.86,
+      "endSec": 325.73,
+      "speaker": "Cody Maverick",
+      "en": "Isn't it exciting?",
+      "tr": "Heyecan verici değil mi?",
+      "wordTimings": [
+        [
+          324.86,
+          325.132
+        ],
+        [
+          325.132,
+          325.323
+        ],
+        [
+          325.323,
+          325.73
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s149",
+      "startSec": 325.77,
+      "endSec": 326.14,
+      "speaker": "Chicken Joe",
+      "en": "Yeah.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          325.77,
+          326.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s150",
+      "startSec": 326.18,
+      "endSec": 326.74,
+      "speaker": "Chicken Joe",
+      "en": "Look at that.",
+      "tr": "Şuna bak.",
+      "wordTimings": [
+        [
+          326.18,
+          326.387
+        ],
+        [
+          326.387,
+          326.532
+        ],
+        [
+          326.532,
+          326.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s151",
+      "startSec": 327.3,
+      "endSec": 328.2,
+      "speaker": "Chicken Joe",
+      "en": "This is great.",
+      "tr": "Bu harika.",
+      "wordTimings": [
+        [
+          327.3,
+          327.618
+        ],
+        [
+          327.618,
+          327.841
+        ],
+        [
+          327.841,
+          328.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s152",
+      "startSec": 328.68,
+      "endSec": 330.12,
+      "speaker": "Cody Maverick",
+      "en": "Hey, you know, you should know this.",
+      "tr": "Hey, bunu bilmelisin.",
+      "wordTimings": [
+        [
+          328.68,
+          328.826
+        ],
+        [
+          328.966,
+          329.112
+        ],
+        [
+          329.112,
+          329.282
+        ],
+        [
+          329.422,
+          329.568
+        ],
+        [
+          329.568,
+          329.782
+        ],
+        [
+          329.782,
+          329.952
+        ],
+        [
+          329.952,
+          330.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s153",
+      "startSec": 330.46,
+      "endSec": 332.58,
+      "speaker": "Cody Maverick",
+      "en": "Tank, and the waves are huge.",
+      "tr": "Tank var ve dalgalar devasa.",
+      "wordTimings": [
+        [
+          330.46,
+          330.807
+        ],
+        [
+          330.947,
+          331.245
+        ],
+        [
+          331.245,
+          331.543
+        ],
+        [
+          331.543,
+          331.936
+        ],
+        [
+          331.936,
+          332.234
+        ],
+        [
+          332.234,
+          332.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s154",
+      "startSec": 333.06,
+      "endSec": 335.07,
+      "speaker": "Tank Evans",
+      "en": "Looks like this will be the easiest year ever.",
+      "tr": "Görünüşe göre bugüne kadarki en kolay yıl olacak.",
+      "wordTimings": [
+        [
+          333.06,
+          333.311
+        ],
+        [
+          333.311,
+          333.533
+        ],
+        [
+          333.533,
+          333.755
+        ],
+        [
+          333.755,
+          333.977
+        ],
+        [
+          333.977,
+          334.132
+        ],
+        [
+          334.132,
+          334.322
+        ],
+        [
+          334.322,
+          334.627
+        ],
+        [
+          334.627,
+          334.849
+        ],
+        [
+          334.849,
+          335.07
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s155",
+      "startSec": 336.24,
+      "endSec": 337.58,
+      "speaker": "Cody Maverick",
+      "en": "Don't let it go to your head.",
+      "tr": "Fazla havaya girme.",
+      "wordTimings": [
+        [
+          336.24,
+          336.465
+        ],
+        [
+          336.465,
+          336.658
+        ],
+        [
+          336.658,
+          336.816
+        ],
+        [
+          336.816,
+          336.974
+        ],
+        [
+          336.974,
+          337.132
+        ],
+        [
+          337.132,
+          337.357
+        ],
+        [
+          337.357,
+          337.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s156",
+      "startSec": 337.73,
+      "endSec": 338.33,
+      "speaker": "Tank Evans",
+      "en": "It's going to be easy.",
+      "tr": "Çok kolay olacak.",
+      "wordTimings": [
+        [
+          337.73,
+          337.847
+        ],
+        [
+          337.847,
+          338.002
+        ],
+        [
+          338.002,
+          338.098
+        ],
+        [
+          338.098,
+          338.194
+        ],
+        [
+          338.194,
+          338.33
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s157",
+      "startSec": 339.02,
+      "endSec": 339.54,
+      "speaker": "Chicken Joe",
+      "en": "Oh.",
+      "tr": "Ah.",
+      "wordTimings": [
+        [
+          339.02,
+          339.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s158",
+      "startSec": 340.13,
+      "endSec": 342.14,
+      "speaker": "Tank Evans",
+      "en": "Come on, come on, come here!",
+      "tr": "Hadi, hadi, gel buraya!",
+      "wordTimings": [
+        [
+          340.13,
+          340.45
+        ],
+        [
+          340.45,
+          340.674
+        ],
+        [
+          340.814,
+          341.134
+        ],
+        [
+          341.134,
+          341.358
+        ],
+        [
+          341.498,
+          341.818
+        ],
+        [
+          341.818,
+          342.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s159",
+      "startSec": 343.1,
+      "endSec": 350.24,
+      "speaker": "Chicken Joe",
+      "en": "Come on, cloud looks just like a kitten.",
+      "tr": "Hadi ama, şu bulut tıpkı bir kedi yavrusuna benziyor.",
+      "wordTimings": [
+        [
+          343.1,
+          344.004
+        ],
+        [
+          344.004,
+          344.638
+        ],
+        [
+          344.778,
+          345.802
+        ],
+        [
+          345.802,
+          346.826
+        ],
+        [
+          346.826,
+          347.73
+        ],
+        [
+          347.73,
+          348.634
+        ],
+        [
+          348.634,
+          349.103
+        ],
+        [
+          349.103,
+          350.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s160",
+      "startSec": 350.74,
+      "endSec": 351.6,
+      "speaker": "Chicken Joe",
+      "en": "Aww.",
+      "tr": "Aaah.",
+      "wordTimings": [
+        [
+          350.74,
+          351.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s161",
+      "startSec": 352.14,
+      "endSec": 354.38,
+      "speaker": "Chicken Joe",
+      "en": "It's so cute. It's getting a little hot.",
+      "tr": "Çok tatlı. Hava biraz ısınmaya başladı.",
+      "wordTimings": [
+        [
+          352.14,
+          352.378
+        ],
+        [
+          352.378,
+          352.572
+        ],
+        [
+          352.572,
+          352.849
+        ],
+        [
+          353.029,
+          353.267
+        ],
+        [
+          353.267,
+          353.649
+        ],
+        [
+          353.649,
+          353.793
+        ],
+        [
+          353.793,
+          354.142
+        ],
+        [
+          354.142,
+          354.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s162",
+      "startSec": 355.3,
+      "endSec": 358.46,
+      "speaker": "Chicken Joe",
+      "en": "The whiskers. Whoa.",
+      "tr": "Bıyıkları da var. Vay.",
+      "wordTimings": [
+        [
+          355.3,
+          356.063
+        ],
+        [
+          356.063,
+          357.391
+        ],
+        [
+          357.571,
+          358.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s163",
+      "startSec": 359.64,
+      "endSec": 361.64,
+      "speaker": "Announcer",
+      "en": "Chicken Joe with a no-paddle run!",
+      "tr": "Tavuk Joe ellerini bile kullanmadan ilerliyor!",
+      "wordTimings": [
+        [
+          359.64,
+          360.091
+        ],
+        [
+          360.091,
+          360.372
+        ],
+        [
+          360.372,
+          360.7
+        ],
+        [
+          360.7,
+          360.87
+        ],
+        [
+          360.87,
+          361.359
+        ],
+        [
+          361.359,
+          361.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s164",
+      "startSec": 362,
+      "endSec": 362.52,
+      "speaker": "Announcer",
+      "en": "Ha!",
+      "tr": "Ha!",
+      "wordTimings": [
+        [
+          362,
+          362.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s165",
+      "startSec": 363.94,
+      "endSec": 366.66,
+      "speaker": "Announcer",
+      "en": "You know, nobody should underestimate this chicken.",
+      "tr": "Biliyorsun, kimsenin bu tavuğu hafife almaması gerek.",
+      "wordTimings": [
+        [
+          363.94,
+          364.192
+        ],
+        [
+          364.192,
+          364.486
+        ],
+        [
+          364.626,
+          364.996
+        ],
+        [
+          364.996,
+          365.366
+        ],
+        [
+          365.366,
+          365.96
+        ],
+        [
+          365.96,
+          366.254
+        ],
+        [
+          366.254,
+          366.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s166",
+      "startSec": 366.8,
+      "endSec": 368.955,
+      "speaker": "Chicken Joe",
+      "en": "Woo-hoo! On fire! Woo-hoo!",
+      "tr": "Vuhu! Yanıyor ortalık! Vuhu!",
+      "wordTimings": [
+        [
+          366.8,
+          367.336
+        ],
+        [
+          367.516,
+          367.814
+        ],
+        [
+          367.814,
+          368.24
+        ],
+        [
+          368.42,
+          368.955
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s167",
+      "startSec": 370.36,
+      "endSec": 370.88,
+      "speaker": "Cody Maverick",
+      "en": "Oh, man.",
+      "tr": "Ah dostum.",
+      "wordTimings": [
+        [
+          370.36,
+          370.538
+        ],
+        [
+          370.663,
+          370.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s168",
+      "startSec": 371.14,
+      "endSec": 372.54,
+      "speaker": "Cody Maverick",
+      "en": "This is it, this wave wins it, huh?",
+      "tr": "İşte bu, bu dalga yarışı kazandırır, ha?",
+      "wordTimings": [
+        [
+          371.14,
+          371.301
+        ],
+        [
+          371.301,
+          371.414
+        ],
+        [
+          371.414,
+          371.527
+        ],
+        [
+          371.667,
+          371.828
+        ],
+        [
+          371.828,
+          371.989
+        ],
+        [
+          371.989,
+          372.15
+        ],
+        [
+          372.15,
+          372.263
+        ],
+        [
+          372.403,
+          372.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s169",
+      "startSec": 372.76,
+      "endSec": 373.6,
+      "speaker": "Chicken Joe",
+      "en": "Yeah, man!",
+      "tr": "Evet dostum!",
+      "wordTimings": [
+        [
+          372.76,
+          373.137
+        ],
+        [
+          373.277,
+          373.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s170",
+      "startSec": 374.18,
+      "endSec": 374.7,
+      "speaker": "Chicken Joe",
+      "en": "Woo!",
+      "tr": "Vuu!",
+      "wordTimings": [
+        [
+          374.18,
+          374.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s171",
+      "startSec": 376.58,
+      "endSec": 380.42,
+      "speaker": "Announcer",
+      "en": "This wave is stacking up to be a beautiful tube.",
+      "tr": "Bu dalga harika bir tünel oluşturuyor.",
+      "wordTimings": [
+        [
+          376.58,
+          376.988
+        ],
+        [
+          376.988,
+          377.396
+        ],
+        [
+          377.396,
+          377.682
+        ],
+        [
+          377.682,
+          378.291
+        ],
+        [
+          378.291,
+          378.577
+        ],
+        [
+          378.577,
+          378.863
+        ],
+        [
+          378.863,
+          379.149
+        ],
+        [
+          379.149,
+          379.361
+        ],
+        [
+          379.361,
+          380.015
+        ],
+        [
+          380.015,
+          380.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s172",
+      "startSec": 381.3,
+      "endSec": 383.5,
+      "speaker": "Announcer",
+      "en": "On this wave, Evans drops in.",
+      "tr": "Bu dalgada Evans da devreye giriyor.",
+      "wordTimings": [
+        [
+          381.3,
+          381.555
+        ],
+        [
+          381.555,
+          381.919
+        ],
+        [
+          381.919,
+          382.283
+        ],
+        [
+          382.423,
+          382.835
+        ],
+        [
+          382.835,
+          383.247
+        ],
+        [
+          383.247,
+          383.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s173",
+      "startSec": 383.74,
+      "endSec": 387,
+      "speaker": "Announcer",
+      "en": "Oh, it looks like Evans is gonna take out the chicken.",
+      "tr": "Ah, görünüşe göre Evans tavuğu saf dışı bırakacak.",
+      "wordTimings": [
+        [
+          383.74,
+          383.946
+        ],
+        [
+          384.086,
+          384.292
+        ],
+        [
+          384.292,
+          384.626
+        ],
+        [
+          384.626,
+          384.921
+        ],
+        [
+          384.921,
+          385.255
+        ],
+        [
+          385.255,
+          385.461
+        ],
+        [
+          385.461,
+          385.795
+        ],
+        [
+          385.795,
+          386.09
+        ],
+        [
+          386.09,
+          386.343
+        ],
+        [
+          386.343,
+          386.596
+        ],
+        [
+          386.596,
+          387
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s174",
+      "startSec": 393.26,
+      "endSec": 394.28,
+      "speaker": "Cody Maverick",
+      "en": "What is he doing?",
+      "tr": "Ne yapıyor bu?",
+      "wordTimings": [
+        [
+          393.26,
+          393.549
+        ],
+        [
+          393.549,
+          393.751
+        ],
+        [
+          393.751,
+          393.953
+        ],
+        [
+          393.953,
+          394.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s175",
+      "startSec": 394.6,
+      "endSec": 395.5,
+      "speaker": "Cody Maverick",
+      "en": "Go, Joe, go!",
+      "tr": "Hadi Joe, yürü!",
+      "wordTimings": [
+        [
+          394.6,
+          394.812
+        ],
+        [
+          394.92,
+          395.18
+        ],
+        [
+          395.288,
+          395.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s176",
+      "startSec": 396.04,
+      "endSec": 396.56,
+      "speaker": "Cody Maverick",
+      "en": "Got it.",
+      "tr": "Yakaladım.",
+      "wordTimings": [
+        [
+          396.04,
+          396.326
+        ],
+        [
+          396.326,
+          396.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s177",
+      "startSec": 397.08,
+      "endSec": 398.44,
+      "speaker": "Reporter",
+      "en": "Guys, can we get a few words?",
+      "tr": "Çocuklar, birkaç söz alabilir miyiz?",
+      "wordTimings": [
+        [
+          397.08,
+          397.286
+        ],
+        [
+          397.426,
+          397.603
+        ],
+        [
+          397.603,
+          397.747
+        ],
+        [
+          397.747,
+          397.924
+        ],
+        [
+          397.924,
+          398.031
+        ],
+        [
+          398.031,
+          398.208
+        ],
+        [
+          398.208,
+          398.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s178",
+      "startSec": 398.74,
+      "endSec": 401,
+      "speaker": "Reporter",
+      "en": "So Cody, you gave up the trophy to help Joe, man.",
+      "tr": "Peki Cody, Joe'ya yardım etmek için kupadan vazgeçtin dostum.",
+      "wordTimings": [
+        [
+          398.74,
+          398.882
+        ],
+        [
+          398.882,
+          399.084
+        ],
+        [
+          399.224,
+          399.397
+        ],
+        [
+          399.397,
+          399.599
+        ],
+        [
+          399.599,
+          399.741
+        ],
+        [
+          399.741,
+          399.914
+        ],
+        [
+          399.914,
+          400.168
+        ],
+        [
+          400.168,
+          400.31
+        ],
+        [
+          400.31,
+          400.512
+        ],
+        [
+          400.512,
+          400.685
+        ],
+        [
+          400.825,
+          401
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s179",
+      "startSec": 401.32,
+      "endSec": 402.298,
+      "speaker": "Reporter",
+      "en": "What's that about?",
+      "tr": "Bunun sebebi ne?",
+      "wordTimings": [
+        [
+          401.32,
+          401.659
+        ],
+        [
+          401.659,
+          401.959
+        ],
+        [
+          401.959,
+          402.298
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s180",
+      "startSec": 402.338,
+      "endSec": 404.62,
+      "speaker": "Cody Maverick",
+      "en": "Well, you know, that's what friends do.",
+      "tr": "Eh biliyorsun, dostlar bunu yapar.",
+      "wordTimings": [
+        [
+          402.338,
+          402.621
+        ],
+        [
+          402.761,
+          403.004
+        ],
+        [
+          403.004,
+          403.287
+        ],
+        [
+          403.427,
+          403.748
+        ],
+        [
+          403.748,
+          404.031
+        ],
+        [
+          404.031,
+          404.421
+        ],
+        [
+          404.421,
+          404.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s181",
+      "startSec": 405.2,
+      "endSec": 406.26,
+      "speaker": "Reporter",
+      "en": "How's it feel to win, Joe?",
+      "tr": "Kazanmak nasıl bir his Joe?",
+      "wordTimings": [
+        [
+          405.2,
+          405.38
+        ],
+        [
+          405.38,
+          405.506
+        ],
+        [
+          405.506,
+          405.686
+        ],
+        [
+          405.686,
+          405.812
+        ],
+        [
+          405.812,
+          405.966
+        ],
+        [
+          406.106,
+          406.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-08-s182",
+      "startSec": 407.46,
+      "endSec": 407.98,
+      "speaker": "Chicken Joe",
+      "en": "I won?",
+      "tr": "Kazandım mı?",
+      "wordTimings": [
+        [
+          407.46,
+          407.656
+        ],
+        [
+          407.656,
+          407.98
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-ani-08-c1",
+      "startSec": 128.87,
+      "endSec": 130.74,
+      "kind": "music",
+      "en": "[Music]",
+      "tr": "Müzik"
+    },
+    {
+      "id": "rm-ani-08-c2",
+      "startSec": 159.12,
+      "endSec": 161.099,
+      "kind": "music",
+      "en": "[Music]",
+      "tr": "Müzik"
+    },
+    {
+      "id": "rm-ani-08-c3",
+      "startSec": 387.16,
+      "endSec": 391.29,
+      "kind": "music",
+      "en": "[Music]",
+      "tr": "Müzik"
+    }
+  ]
+}

@@ -142,7 +142,7 @@ export function buildHomeFeatureSummaries(
       ? `${realMediaStats.completedCount}/${realMediaStats.totalClips} dinlendi · YouTube`
       : realMediaStats.listenedCount > 0
         ? `${realMediaStats.listenedCount}/${realMediaStats.totalClips} başlandı · YouTube`
-        : `${realMediaStats.totalClips} YouTube kesiti · Sesli kitap`;
+        : `${realMediaStats.totalClips} tam sahne · Film & dizi`;
 
   const dialogueHasProgress = dialogueStats.completedCount > 0;
   const dialogueMeta = dialogueHasProgress

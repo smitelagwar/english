@@ -1,0 +1,1175 @@
+{
+  "id": "rm-ani-16",
+  "segments": [
+    {
+      "id": "rm-ani-16-s1",
+      "startSec": 0.82,
+      "endSec": 3.64,
+      "speaker": "Dru",
+      "en": "Now feast your eyes on...",
+      "tr": "Şimdi gözlerin bayram etsin...",
+      "wordTimings": [
+        [
+          0.82,
+          1.336
+        ],
+        [
+          1.336,
+          2.017
+        ],
+        [
+          2.017,
+          2.618
+        ],
+        [
+          2.618,
+          3.219
+        ],
+        [
+          3.219,
+          3.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s2",
+      "startSec": 5.2,
+      "endSec": 7.28,
+      "speaker": "Dru",
+      "en": "Dad's Lair!",
+      "tr": "Babamızın gizli sığınağı!",
+      "wordTimings": [
+        [
+          5.2,
+          6.24
+        ],
+        [
+          6.24,
+          7.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s3",
+      "startSec": 7.78,
+      "endSec": 9.1,
+      "speaker": "Dru",
+      "en": "Ta-da!",
+      "tr": "Tadaa!",
+      "wordTimings": [
+        [
+          7.78,
+          9.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s4",
+      "startSec": 10.26,
+      "endSec": 11.72,
+      "speaker": "Gru",
+      "en": "Whoa, whoa, whoa.",
+      "tr": "Vay, vay, vay.",
+      "wordTimings": [
+        [
+          10.26,
+          10.653
+        ],
+        [
+          10.793,
+          11.186
+        ],
+        [
+          11.326,
+          11.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s5",
+      "startSec": 12.04,
+      "endSec": 15.12,
+      "speaker": "Gru",
+      "en": "Wait, so our dad was a villain?",
+      "tr": "Bir dakika, yani babamız bir süper kötü müydü?",
+      "wordTimings": [
+        [
+          12.04,
+          12.516
+        ],
+        [
+          12.656,
+          12.99
+        ],
+        [
+          12.99,
+          13.399
+        ],
+        [
+          13.399,
+          13.808
+        ],
+        [
+          13.808,
+          14.217
+        ],
+        [
+          14.217,
+          14.464
+        ],
+        [
+          14.464,
+          15.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s6",
+      "startSec": 15.64,
+      "endSec": 21,
+      "speaker": "Dru",
+      "en": "No, no, not just a villain, but one of the greatest of all time.",
+      "tr": "Hayır, sadece bir kötü adam değil, tüm zamanların en büyük kötülerinden biriydi!",
+      "wordTimings": [
+        [
+          15.64,
+          15.917
+        ],
+        [
+          16.057,
+          16.334
+        ],
+        [
+          16.474,
+          16.813
+        ],
+        [
+          16.813,
+          17.209
+        ],
+        [
+          17.209,
+          17.415
+        ],
+        [
+          17.415,
+          17.96
+        ],
+        [
+          18.1,
+          18.439
+        ],
+        [
+          18.439,
+          18.778
+        ],
+        [
+          18.778,
+          19.055
+        ],
+        [
+          19.055,
+          19.394
+        ],
+        [
+          19.394,
+          19.985
+        ],
+        [
+          19.985,
+          20.262
+        ],
+        [
+          20.262,
+          20.601
+        ],
+        [
+          20.601,
+          21
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s7",
+      "startSec": 21.58,
+      "endSec": 24.99,
+      "speaker": "Dru",
+      "en": "He was known as the Bald Terror.",
+      "tr": "Kel Dehşet olarak bilinirdi.",
+      "wordTimings": [
+        [
+          21.58,
+          21.947
+        ],
+        [
+          21.947,
+          22.396
+        ],
+        [
+          22.396,
+          22.99
+        ],
+        [
+          22.99,
+          23.357
+        ],
+        [
+          23.357,
+          23.806
+        ],
+        [
+          23.806,
+          24.33
+        ],
+        [
+          24.33,
+          24.99
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s8",
+      "startSec": 25.96,
+      "endSec": 27,
+      "speaker": "Gru",
+      "en": "That's him?",
+      "tr": "O muymuş?",
+      "wordTimings": [
+        [
+          25.96,
+          26.552
+        ],
+        [
+          26.552,
+          27
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s9",
+      "startSec": 28.02,
+      "endSec": 28.76,
+      "speaker": "Gru",
+      "en": "Our dad?",
+      "tr": "Babamız?",
+      "wordTimings": [
+        [
+          28.02,
+          28.39
+        ],
+        [
+          28.39,
+          28.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s10",
+      "startSec": 29.08,
+      "endSec": 38.08,
+      "speaker": "Dru",
+      "en": "He was so proud of you and what a great villain you were. Me? Not so much.",
+      "tr": "Seninle ve ne kadar büyük bir kötü olduğunla gurur duyardı. Benimle mi? Pek değil.",
+      "wordTimings": [
+        [
+          29.08,
+          29.485
+        ],
+        [
+          29.485,
+          29.98
+        ],
+        [
+          29.98,
+          30.385
+        ],
+        [
+          30.385,
+          31.039
+        ],
+        [
+          31.039,
+          31.444
+        ],
+        [
+          31.444,
+          31.939
+        ],
+        [
+          31.939,
+          32.434
+        ],
+        [
+          32.434,
+          33.012
+        ],
+        [
+          33.012,
+          33.312
+        ],
+        [
+          33.312,
+          33.966
+        ],
+        [
+          33.966,
+          34.762
+        ],
+        [
+          34.762,
+          35.257
+        ],
+        [
+          35.257,
+          35.835
+        ],
+        [
+          36.015,
+          36.42
+        ],
+        [
+          36.6,
+          37.095
+        ],
+        [
+          37.095,
+          37.5
+        ],
+        [
+          37.5,
+          38.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s11",
+      "startSec": 38.13,
+      "endSec": 42.86,
+      "speaker": "Dru",
+      "en": "To him, I was just a failure.",
+      "tr": "Onun gözünde ben sadece bir hayal kırıklığıydım.",
+      "wordTimings": [
+        [
+          38.13,
+          38.682
+        ],
+        [
+          38.682,
+          39.357
+        ],
+        [
+          39.497,
+          39.906
+        ],
+        [
+          39.906,
+          40.581
+        ],
+        [
+          40.581,
+          41.368
+        ],
+        [
+          41.368,
+          41.777
+        ],
+        [
+          41.777,
+          42.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s12",
+      "startSec": 43.9,
+      "endSec": 45.86,
+      "speaker": "Dru",
+      "en": "Never thought I had what it took to be a villain.",
+      "tr": "Bir kötü adam olacak kumaşa sahip olduğumu hiç düşünmedi.",
+      "wordTimings": [
+        [
+          43.9,
+          44.125
+        ],
+        [
+          44.125,
+          44.398
+        ],
+        [
+          44.398,
+          44.501
+        ],
+        [
+          44.501,
+          44.671
+        ],
+        [
+          44.671,
+          44.869
+        ],
+        [
+          44.869,
+          45.008
+        ],
+        [
+          45.008,
+          45.206
+        ],
+        [
+          45.206,
+          45.345
+        ],
+        [
+          45.345,
+          45.484
+        ],
+        [
+          45.484,
+          45.587
+        ],
+        [
+          45.587,
+          45.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s13",
+      "startSec": 46.85,
+      "endSec": 50.22,
+      "speaker": "Dru",
+      "en": "But now you can help me prove him wrong!",
+      "tr": "Ama şimdi onu haksız çıkarmama yardım edebilirsin.",
+      "wordTimings": [
+        [
+          46.85,
+          47.2
+        ],
+        [
+          47.2,
+          47.55
+        ],
+        [
+          47.55,
+          47.9
+        ],
+        [
+          47.9,
+          48.25
+        ],
+        [
+          48.25,
+          48.658
+        ],
+        [
+          48.658,
+          48.944
+        ],
+        [
+          48.944,
+          49.406
+        ],
+        [
+          49.406,
+          49.756
+        ],
+        [
+          49.756,
+          50.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s14",
+      "startSec": 50.68,
+      "endSec": 54.68,
+      "speaker": "Dru",
+      "en": "Brother, teach me the art of villainy!",
+      "tr": "Kardeşim, bana kötülük sanatını öğret!",
+      "wordTimings": [
+        [
+          50.68,
+          51.427
+        ],
+        [
+          51.567,
+          52.181
+        ],
+        [
+          52.181,
+          52.561
+        ],
+        [
+          52.561,
+          53.026
+        ],
+        [
+          53.026,
+          53.491
+        ],
+        [
+          53.491,
+          53.871
+        ],
+        [
+          53.871,
+          54.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s15",
+      "startSec": 57.12,
+      "endSec": 59.96,
+      "speaker": "Gru",
+      "en": "No, no, no, I can't do that.",
+      "tr": "Bunu yapamam.",
+      "wordTimings": [
+        [
+          57.12,
+          57.439
+        ],
+        [
+          57.579,
+          57.898
+        ],
+        [
+          58.038,
+          58.357
+        ],
+        [
+          58.497,
+          58.733
+        ],
+        [
+          58.733,
+          59.188
+        ],
+        [
+          59.188,
+          59.507
+        ],
+        [
+          59.507,
+          59.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s16",
+      "startSec": 60.13,
+      "endSec": 60.63,
+      "speaker": "Dru",
+      "en": "What?",
+      "tr": "Ne?",
+      "wordTimings": [
+        [
+          60.13,
+          60.63
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s17",
+      "startSec": 60.67,
+      "endSec": 62.8,
+      "speaker": "Dru",
+      "en": "But it's our family tradition!",
+      "tr": "Ama bu bizim aile geleneğimiz!",
+      "wordTimings": [
+        [
+          60.67,
+          61.006
+        ],
+        [
+          61.006,
+          61.342
+        ],
+        [
+          61.342,
+          61.678
+        ],
+        [
+          61.678,
+          62.171
+        ],
+        [
+          62.171,
+          62.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s18",
+      "startSec": 62.94,
+      "endSec": 64.7,
+      "speaker": "Dru",
+      "en": "You can't say no to that!",
+      "tr": "Buna hayır diyemezsin.",
+      "wordTimings": [
+        [
+          62.94,
+          63.235
+        ],
+        [
+          63.235,
+          63.579
+        ],
+        [
+          63.579,
+          63.874
+        ],
+        [
+          63.874,
+          64.115
+        ],
+        [
+          64.115,
+          64.356
+        ],
+        [
+          64.356,
+          64.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s19",
+      "startSec": 65.24,
+      "endSec": 66.4,
+      "speaker": "Gru",
+      "en": "Look, I'm sorry.",
+      "tr": "Bak, üzgünüm.",
+      "wordTimings": [
+        [
+          65.24,
+          65.6
+        ],
+        [
+          65.74,
+          65.992
+        ],
+        [
+          65.992,
+          66.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s20",
+      "startSec": 66.68,
+      "endSec": 68.58,
+      "speaker": "Gru",
+      "en": "I left that life behind me.",
+      "tr": "O hayatı geride bıraktım.",
+      "wordTimings": [
+        [
+          66.68,
+          66.86
+        ],
+        [
+          66.86,
+          67.207
+        ],
+        [
+          67.207,
+          67.554
+        ],
+        [
+          67.554,
+          67.901
+        ],
+        [
+          67.901,
+          68.337
+        ],
+        [
+          68.337,
+          68.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s21",
+      "startSec": 68.7,
+      "endSec": 69.58,
+      "speaker": "Gru",
+      "en": "End of story.",
+      "tr": "Konu kapanmıştır.",
+      "wordTimings": [
+        [
+          68.7,
+          68.98
+        ],
+        [
+          68.98,
+          69.209
+        ],
+        [
+          69.209,
+          69.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s22",
+      "startSec": 70.06,
+      "endSec": 71.4,
+      "speaker": "Dru",
+      "en": "Oh.",
+      "tr": "Ah.",
+      "wordTimings": [
+        [
+          70.06,
+          71.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s23",
+      "startSec": 72.18,
+      "endSec": 72.7,
+      "speaker": "Dru",
+      "en": "Okay.",
+      "tr": "Tamam.",
+      "wordTimings": [
+        [
+          72.18,
+          72.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s24",
+      "startSec": 72.86,
+      "endSec": 74.76,
+      "speaker": "Dru",
+      "en": "I understand. Hmm.",
+      "tr": "Anlıyorum. Hım.",
+      "wordTimings": [
+        [
+          72.86,
+          73.149
+        ],
+        [
+          73.149,
+          74.102
+        ],
+        [
+          74.282,
+          74.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s25",
+      "startSec": 75.14,
+      "endSec": 76.34,
+      "speaker": "Dru",
+      "en": "I wonder what this does.",
+      "tr": "Acaba bu ne işe yarıyor?",
+      "wordTimings": [
+        [
+          75.14,
+          75.27
+        ],
+        [
+          75.27,
+          75.586
+        ],
+        [
+          75.586,
+          75.837
+        ],
+        [
+          75.837,
+          76.088
+        ],
+        [
+          76.088,
+          76.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s26",
+      "startSec": 94.02,
+      "endSec": 95.06,
+      "speaker": "Gru",
+      "en": "Holy moly!",
+      "tr": "Aman Tanrım!",
+      "wordTimings": [
+        [
+          94.02,
+          94.54
+        ],
+        [
+          94.54,
+          95.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s27",
+      "startSec": 95.2,
+      "endSec": 96.8,
+      "speaker": "Dru",
+      "en": "Dad's villain wheels!",
+      "tr": "Babamızın süper kötü arabası!",
+      "wordTimings": [
+        [
+          95.2,
+          95.64
+        ],
+        [
+          95.64,
+          96.246
+        ],
+        [
+          96.246,
+          96.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s28",
+      "startSec": 97.54,
+      "endSec": 98.3,
+      "speaker": "Dru",
+      "en": "Let's take it for a spin!",
+      "tr": "Hadi bir tura çıkalım!",
+      "wordTimings": [
+        [
+          97.54,
+          97.69
+        ],
+        [
+          97.69,
+          97.84
+        ],
+        [
+          97.84,
+          97.945
+        ],
+        [
+          97.945,
+          98.073
+        ],
+        [
+          98.073,
+          98.151
+        ],
+        [
+          98.151,
+          98.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s29",
+      "startSec": 112.16,
+      "endSec": 113,
+      "speaker": "Dru",
+      "en": "Oh, oh, look out!",
+      "tr": "Eyvah, dikkat et!",
+      "wordTimings": [
+        [
+          112.16,
+          112.297
+        ],
+        [
+          112.398,
+          112.535
+        ],
+        [
+          112.636,
+          112.832
+        ],
+        [
+          112.832,
+          113
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s30",
+      "startSec": 117.86,
+      "endSec": 119.56,
+      "speaker": "Dru",
+      "en": "What a beautiful day!",
+      "tr": "Ne harika bir gün!",
+      "wordTimings": [
+        [
+          117.86,
+          118.287
+        ],
+        [
+          118.287,
+          118.509
+        ],
+        [
+          118.509,
+          119.194
+        ],
+        [
+          119.194,
+          119.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s31",
+      "startSec": 119.92,
+      "endSec": 124.18,
+      "speaker": "Dru",
+      "en": "Zero to 400 in three seconds, able to withstand a nuclear blast!",
+      "tr": "Üç saniyede sıfırdan 400'e çıkar, nükleer patlamaya bile dayanıklıdır!",
+      "wordTimings": [
+        [
+          119.92,
+          120.26
+        ],
+        [
+          120.26,
+          120.499
+        ],
+        [
+          120.499,
+          120.791
+        ],
+        [
+          120.791,
+          121.03
+        ],
+        [
+          121.03,
+          121.416
+        ],
+        [
+          121.416,
+          121.885
+        ],
+        [
+          122.025,
+          122.365
+        ],
+        [
+          122.365,
+          122.604
+        ],
+        [
+          122.604,
+          123.15
+        ],
+        [
+          123.15,
+          123.327
+        ],
+        [
+          123.327,
+          123.796
+        ],
+        [
+          123.796,
+          124.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s32",
+      "startSec": 124.36,
+      "endSec": 125.42,
+      "speaker": "Dru",
+      "en": "On to the beach!",
+      "tr": "Sahile doğru!",
+      "wordTimings": [
+        [
+          124.36,
+          124.579
+        ],
+        [
+          124.579,
+          124.798
+        ],
+        [
+          124.798,
+          125.066
+        ],
+        [
+          125.066,
+          125.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s33",
+      "startSec": 126.66,
+      "endSec": 128.26,
+      "speaker": "Dru",
+      "en": "Oh, oh, yeah!",
+      "tr": "İşte bu be!",
+      "wordTimings": [
+        [
+          126.66,
+          127.045
+        ],
+        [
+          127.185,
+          127.57
+        ],
+        [
+          127.71,
+          128.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s34",
+      "startSec": 128.42,
+      "endSec": 129.26,
+      "speaker": "Dru",
+      "en": "That's pretty!",
+      "tr": "Ne kadar havalı!",
+      "wordTimings": [
+        [
+          128.42,
+          128.818
+        ],
+        [
+          128.818,
+          129.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s35",
+      "startSec": 130.24,
+      "endSec": 131.56,
+      "speaker": "Dru",
+      "en": "And it's a hybrid!",
+      "tr": "Üstelik hibrit motorlu!",
+      "wordTimings": [
+        [
+          130.24,
+          130.564
+        ],
+        [
+          130.564,
+          130.888
+        ],
+        [
+          130.888,
+          131.084
+        ],
+        [
+          131.084,
+          131.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s36",
+      "startSec": 132.18,
+      "endSec": 132.8,
+      "speaker": "Dru",
+      "en": "Go!",
+      "tr": "Bas gaza!",
+      "wordTimings": [
+        [
+          132.18,
+          132.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s37",
+      "startSec": 136.46,
+      "endSec": 137.52,
+      "speaker": "Dru",
+      "en": "Do it again!",
+      "tr": "Bir daha yap!",
+      "wordTimings": [
+        [
+          136.46,
+          136.753
+        ],
+        [
+          136.753,
+          137.046
+        ],
+        [
+          137.046,
+          137.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s38",
+      "startSec": 153.22,
+      "endSec": 156.09,
+      "speaker": "Gru",
+      "en": "I'm not...",
+      "tr": "Bundan hiç...",
+      "wordTimings": [
+        [
+          153.22,
+          154.511
+        ],
+        [
+          154.511,
+          156.09
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s39",
+      "startSec": 161.18,
+      "endSec": 162.42,
+      "speaker": "Gru",
+      "en": "...enjoying this!",
+      "tr": "...keyif almıyorum!",
+      "wordTimings": [
+        [
+          161.18,
+          161.923
+        ],
+        [
+          161.923,
+          162.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-16-s40",
+      "startSec": 164.5,
+      "endSec": 165.6,
+      "speaker": "Dru",
+      "en": "Yee-haw!",
+      "tr": "Yii-haa!",
+      "wordTimings": [
+        [
+          164.5,
+          165.6
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-ani-16-c1",
+      "startSec": 77.5,
+      "endSec": 93.5,
+      "kind": "sfx",
+      "en": "[Hidden platform rises to reveal Dad's sleek super-car]",
+      "tr": "Gizli platform yükselir ve babanın süper arabası ortaya çıkar"
+    },
+    {
+      "id": "rm-ani-16-c2",
+      "startSec": 99,
+      "endSec": 111.5,
+      "kind": "music",
+      "en": "[Engine roars; super-car rockets through the coastal tunnel]",
+      "tr": "Motor kükrer; süper araba sahil tünelinden roket gibi fırlar"
+    }
+  ]
+}

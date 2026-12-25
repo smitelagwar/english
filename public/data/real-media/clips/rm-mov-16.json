@@ -1,0 +1,2135 @@
+{
+  "id": "rm-mov-16",
+  "segments": [
+    {
+      "id": "rm-mov-16-s1",
+      "startSec": 0.08,
+      "endSec": 2.6,
+      "speaker": "Scouts",
+      "en": "You can't deny his offensive output, he can play.",
+      "tr": "Hücum katkısını inkâr edemezsin, oynayabiliyor.",
+      "wordTimings": [
+        [
+          0.08,
+          0.303
+        ],
+        [
+          0.303,
+          0.564
+        ],
+        [
+          0.564,
+          0.825
+        ],
+        [
+          0.825,
+          1.048
+        ],
+        [
+          1.048,
+          1.466
+        ],
+        [
+          1.466,
+          1.794
+        ],
+        [
+          1.934,
+          2.117
+        ],
+        [
+          2.117,
+          2.34
+        ],
+        [
+          2.34,
+          2.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s2",
+      "startSec": 3.28,
+      "endSec": 4.93,
+      "speaker": "Scouts",
+      "en": "And we need people who can play.",
+      "tr": "Ve sahada oynayabilecek adamlara ihtiyacımız var.",
+      "wordTimings": [
+        [
+          3.28,
+          3.497
+        ],
+        [
+          3.497,
+          3.674
+        ],
+        [
+          3.674,
+          3.927
+        ],
+        [
+          3.927,
+          4.245
+        ],
+        [
+          4.245,
+          4.462
+        ],
+        [
+          4.462,
+          4.679
+        ],
+        [
+          4.679,
+          4.93
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s3",
+      "startSec": 12.46,
+      "endSec": 13.36,
+      "speaker": "Scouts",
+      "en": "Who do you want to talk about?",
+      "tr": "Kimin hakkında konuşmak istiyorsun?",
+      "wordTimings": [
+        [
+          12.46,
+          12.583
+        ],
+        [
+          12.583,
+          12.684
+        ],
+        [
+          12.684,
+          12.807
+        ],
+        [
+          12.807,
+          12.951
+        ],
+        [
+          12.951,
+          13.052
+        ],
+        [
+          13.052,
+          13.196
+        ],
+        [
+          13.196,
+          13.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s4",
+      "startSec": 31.62,
+      "endSec": 32.76,
+      "speaker": "Billy Beane",
+      "en": "None of them.",
+      "tr": "Hiçbiri.",
+      "wordTimings": [
+        [
+          31.62,
+          32.042
+        ],
+        [
+          32.042,
+          32.338
+        ],
+        [
+          32.338,
+          32.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s5",
+      "startSec": 34.4,
+      "endSec": 37,
+      "speaker": "Scouts",
+      "en": "Billy, we got 38 home runs, 120 RBIs.",
+      "tr": "Billy, 38 sayı vuruşu ve 120 koşu kaybettik.",
+      "wordTimings": [
+        [
+          34.4,
+          34.762
+        ],
+        [
+          34.902,
+          35.126
+        ],
+        [
+          35.126,
+          35.4
+        ],
+        [
+          35.4,
+          35.624
+        ],
+        [
+          35.624,
+          35.944
+        ],
+        [
+          35.944,
+          36.264
+        ],
+        [
+          36.404,
+          36.678
+        ],
+        [
+          36.678,
+          37
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s6",
+      "startSec": 37.48,
+      "endSec": 39.58,
+      "speaker": "Billy Beane",
+      "en": "You guys are still trying to replace Giambi.",
+      "tr": "Hâlâ Giambi'nin yerini doldurmaya çalışıyorsunuz.",
+      "wordTimings": [
+        [
+          37.48,
+          37.693
+        ],
+        [
+          37.693,
+          37.942
+        ],
+        [
+          37.942,
+          38.155
+        ],
+        [
+          38.155,
+          38.437
+        ],
+        [
+          38.437,
+          38.75
+        ],
+        [
+          38.75,
+          38.924
+        ],
+        [
+          38.924,
+          39.267
+        ],
+        [
+          39.267,
+          39.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s7",
+      "startSec": 39.98,
+      "endSec": 42.98,
+      "speaker": "Billy Beane",
+      "en": "I told you we can't do it, and we can't do it.",
+      "tr": "Yapamayacağımızı söyledim ve yapamayız.",
+      "wordTimings": [
+        [
+          39.98,
+          40.137
+        ],
+        [
+          40.137,
+          40.44
+        ],
+        [
+          40.44,
+          40.7
+        ],
+        [
+          40.7,
+          40.912
+        ],
+        [
+          40.912,
+          41.215
+        ],
+        [
+          41.215,
+          41.427
+        ],
+        [
+          41.427,
+          41.639
+        ],
+        [
+          41.779,
+          42.039
+        ],
+        [
+          42.039,
+          42.251
+        ],
+        [
+          42.251,
+          42.554
+        ],
+        [
+          42.554,
+          42.766
+        ],
+        [
+          42.766,
+          42.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s8",
+      "startSec": 44.08,
+      "endSec": 48.12,
+      "speaker": "Billy Beane",
+      "en": "Now what we might be able to do is recreate him.",
+      "tr": "Ama yapabileceğimiz şey onu yeniden yaratmak.",
+      "wordTimings": [
+        [
+          44.08,
+          44.432
+        ],
+        [
+          44.432,
+          44.842
+        ],
+        [
+          44.842,
+          45.13
+        ],
+        [
+          45.13,
+          45.595
+        ],
+        [
+          45.595,
+          45.883
+        ],
+        [
+          45.883,
+          46.293
+        ],
+        [
+          46.293,
+          46.581
+        ],
+        [
+          46.581,
+          46.869
+        ],
+        [
+          46.869,
+          47.157
+        ],
+        [
+          47.157,
+          47.77
+        ],
+        [
+          47.77,
+          48.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s9",
+      "startSec": 48.42,
+      "endSec": 49.87,
+      "speaker": "Billy Beane",
+      "en": "Recreate him in the aggregate.",
+      "tr": "Onu toplam istatistiklerde yeniden yaratabiliriz.",
+      "wordTimings": [
+        [
+          48.42,
+          48.813
+        ],
+        [
+          48.813,
+          49.039
+        ],
+        [
+          49.039,
+          49.223
+        ],
+        [
+          49.223,
+          49.449
+        ],
+        [
+          49.449,
+          49.87
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s10",
+      "startSec": 50.28,
+      "endSec": 50.92,
+      "speaker": "Scouts",
+      "en": "The what?",
+      "tr": "Ne dedin?",
+      "wordTimings": [
+        [
+          50.28,
+          50.575
+        ],
+        [
+          50.575,
+          50.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s11",
+      "startSec": 51.72,
+      "endSec": 54.02,
+      "speaker": "Billy Beane",
+      "en": "Giambi's on-base percentage was .477.",
+      "tr": "Giambi'nin kaleye çıkma yüzdesi .477'ydi.",
+      "wordTimings": [
+        [
+          51.72,
+          52.202
+        ],
+        [
+          52.202,
+          52.642
+        ],
+        [
+          52.642,
+          53.24
+        ],
+        [
+          53.24,
+          53.54
+        ],
+        [
+          53.72,
+          54.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s12",
+      "startSec": 54.56,
+      "endSec": 56.9,
+      "speaker": "Billy Beane",
+      "en": "Damon's on-base, .324.",
+      "tr": "Damon'ın kaleye çıkma yüzdesi .324.",
+      "wordTimings": [
+        [
+          54.56,
+          55.365
+        ],
+        [
+          55.365,
+          56.17
+        ],
+        [
+          56.35,
+          56.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s13",
+      "startSec": 57.46,
+      "endSec": 58.75,
+      "speaker": "Billy Beane",
+      "en": "And Olmedo's was .291.",
+      "tr": "Olmedo'nunki ise .291'di.",
+      "wordTimings": [
+        [
+          57.46,
+          57.701
+        ],
+        [
+          57.701,
+          58.088
+        ],
+        [
+          58.088,
+          58.329
+        ],
+        [
+          58.509,
+          58.75
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s14",
+      "startSec": 59.06,
+      "endSec": 60.12,
+      "speaker": "Billy Beane",
+      "en": "Add that up, and what do you get?",
+      "tr": "Bunları topla, ne çıkar?",
+      "wordTimings": [
+        [
+          59.06,
+          59.193
+        ],
+        [
+          59.193,
+          59.348
+        ],
+        [
+          59.348,
+          59.457
+        ],
+        [
+          59.457,
+          59.59
+        ],
+        [
+          59.59,
+          59.745
+        ],
+        [
+          59.745,
+          59.854
+        ],
+        [
+          59.854,
+          59.987
+        ],
+        [
+          59.987,
+          60.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s15",
+      "startSec": 64.04,
+      "endSec": 64.88,
+      "speaker": "Peter Brand",
+      "en": "You want me to speak?",
+      "tr": "Konuşmamı istiyor musun?",
+      "wordTimings": [
+        [
+          64.04,
+          64.204
+        ],
+        [
+          64.204,
+          64.395
+        ],
+        [
+          64.395,
+          64.529
+        ],
+        [
+          64.529,
+          64.663
+        ],
+        [
+          64.663,
+          64.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s16",
+      "startSec": 66.36,
+      "endSec": 67,
+      "speaker": "Billy Beane",
+      "en": "When I point at you, yeah.",
+      "tr": "Sana işaret ettiğimde evet.",
+      "wordTimings": [
+        [
+          66.36,
+          66.483
+        ],
+        [
+          66.483,
+          66.547
+        ],
+        [
+          66.547,
+          66.686
+        ],
+        [
+          66.686,
+          66.772
+        ],
+        [
+          66.772,
+          66.877
+        ],
+        [
+          66.877,
+          67
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s17",
+      "startSec": 68.6,
+      "endSec": 69.12,
+      "speaker": "Peter Brand",
+      "en": "1.092.",
+      "tr": "1.092.",
+      "wordTimings": [
+        [
+          68.6,
+          68.749
+        ],
+        [
+          68.874,
+          69.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s18",
+      "startSec": 69.68,
+      "endSec": 70.74,
+      "speaker": "Billy Beane",
+      "en": "Divided by three.",
+      "tr": "Üçe böl.",
+      "wordTimings": [
+        [
+          69.68,
+          70.135
+        ],
+        [
+          70.135,
+          70.366
+        ],
+        [
+          70.366,
+          70.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s19",
+      "startSec": 71.6,
+      "endSec": 72.12,
+      "speaker": "Peter Brand",
+      "en": ".364.",
+      "tr": ".364.",
+      "wordTimings": [
+        [
+          71.6,
+          72.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s20",
+      "startSec": 73.1,
+      "endSec": 74,
+      "speaker": "Billy Beane",
+      "en": "That's what we're looking for.",
+      "tr": "Aradığımız şey bu.",
+      "wordTimings": [
+        [
+          73.1,
+          73.29
+        ],
+        [
+          73.29,
+          73.458
+        ],
+        [
+          73.458,
+          73.626
+        ],
+        [
+          73.626,
+          73.857
+        ],
+        [
+          73.857,
+          74
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s21",
+      "startSec": 74.48,
+      "endSec": 75,
+      "speaker": "Billy Beane",
+      "en": "Three ball players.",
+      "tr": "Üç beyzbol oyuncusu.",
+      "wordTimings": [
+        [
+          74.48,
+          74.648
+        ],
+        [
+          74.648,
+          74.796
+        ],
+        [
+          74.796,
+          75
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s22",
+      "startSec": 75.46,
+      "endSec": 76.02,
+      "speaker": "Billy Beane",
+      "en": "Three ball players.",
+      "tr": "Üç oyuncu.",
+      "wordTimings": [
+        [
+          75.46,
+          75.641
+        ],
+        [
+          75.641,
+          75.801
+        ],
+        [
+          75.801,
+          76.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s23",
+      "startSec": 76.42,
+      "endSec": 78.01,
+      "speaker": "Billy Beane",
+      "en": "whose average OBP is...",
+      "tr": "ortalama kaleye çıkma yüzdesi...",
+      "wordTimings": [
+        [
+          76.42,
+          76.863
+        ],
+        [
+          76.863,
+          77.401
+        ],
+        [
+          77.401,
+          77.736
+        ],
+        [
+          77.736,
+          78.01
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s24",
+      "startSec": 78.9,
+      "endSec": 79.64,
+      "speaker": "Peter Brand",
+      "en": ".364.",
+      "tr": ".364.",
+      "wordTimings": [
+        [
+          78.9,
+          79.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s25",
+      "startSec": 80.62,
+      "endSec": 81.46,
+      "speaker": "Scouts",
+      "en": "That doesn't look right.",
+      "tr": "Bu doğru görünmüyor.",
+      "wordTimings": [
+        [
+          80.62,
+          80.811
+        ],
+        [
+          80.811,
+          81.052
+        ],
+        [
+          81.052,
+          81.243
+        ],
+        [
+          81.243,
+          81.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s26",
+      "startSec": 81.66,
+      "endSec": 82.18,
+      "speaker": "Scouts",
+      "en": "Doesn't come out right.",
+      "tr": "Hesap tutmuyor.",
+      "wordTimings": [
+        [
+          81.66,
+          81.814
+        ],
+        [
+          81.814,
+          81.936
+        ],
+        [
+          81.936,
+          82.041
+        ],
+        [
+          82.041,
+          82.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s27",
+      "startSec": 82.35,
+      "endSec": 83,
+      "speaker": "Billy Beane",
+      "en": "It's right, Artie.",
+      "tr": "Hesap doğru, Artie.",
+      "wordTimings": [
+        [
+          82.35,
+          82.49
+        ],
+        [
+          82.49,
+          82.675
+        ],
+        [
+          82.815,
+          83
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s28",
+      "startSec": 84,
+      "endSec": 85.28,
+      "speaker": "Scouts",
+      "en": "Billy, you gotta carry the one, right?",
+      "tr": "Billy, elde var biri eklemen gerekmiyor mu?",
+      "wordTimings": [
+        [
+          84,
+          84.159
+        ],
+        [
+          84.299,
+          84.42
+        ],
+        [
+          84.42,
+          84.579
+        ],
+        [
+          84.579,
+          84.738
+        ],
+        [
+          84.738,
+          84.859
+        ],
+        [
+          84.859,
+          84.98
+        ],
+        [
+          85.12,
+          85.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s29",
+      "startSec": 85.92,
+      "endSec": 87.72,
+      "speaker": "Billy Beane",
+      "en": "He's right, Artie.",
+      "tr": "Haklı, Artie.",
+      "wordTimings": [
+        [
+          85.92,
+          86.376
+        ],
+        [
+          86.376,
+          86.978
+        ],
+        [
+          87.118,
+          87.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s30",
+      "startSec": 88.3,
+      "endSec": 88.82,
+      "speaker": "Billy Beane",
+      "en": "Yeah.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          88.3,
+          88.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s31",
+      "startSec": 89.48,
+      "endSec": 90.84,
+      "speaker": "Scouts",
+      "en": "Who's that?",
+      "tr": "O kim?",
+      "wordTimings": [
+        [
+          89.48,
+          90.16
+        ],
+        [
+          90.16,
+          90.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s32",
+      "startSec": 91.3,
+      "endSec": 92.88,
+      "speaker": "Billy Beane",
+      "en": "That's Pete.",
+      "tr": "O Pete.",
+      "wordTimings": [
+        [
+          91.3,
+          92.139
+        ],
+        [
+          92.139,
+          92.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s33",
+      "startSec": 93.8,
+      "endSec": 95.76,
+      "speaker": "Scouts",
+      "en": "Does Pete really need to be here?",
+      "tr": "Pete'in gerçekten burada olması gerekiyor mu?",
+      "wordTimings": [
+        [
+          93.8,
+          94.094
+        ],
+        [
+          94.094,
+          94.388
+        ],
+        [
+          94.388,
+          94.758
+        ],
+        [
+          94.758,
+          95.052
+        ],
+        [
+          95.052,
+          95.258
+        ],
+        [
+          95.258,
+          95.464
+        ],
+        [
+          95.464,
+          95.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s34",
+      "startSec": 96.7,
+      "endSec": 98.32,
+      "speaker": "Billy Beane",
+      "en": "Yes, he does.",
+      "tr": "Evet, gerekiyor.",
+      "wordTimings": [
+        [
+          96.7,
+          97.196
+        ],
+        [
+          97.336,
+          97.741
+        ],
+        [
+          97.741,
+          98.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s35",
+      "startSec": 99.44,
+      "endSec": 101.04,
+      "speaker": "Billy Beane",
+      "en": "OK, here's who we want.",
+      "tr": "Tamam, işte istediğimiz isimler.",
+      "wordTimings": [
+        [
+          99.44,
+          99.673
+        ],
+        [
+          99.813,
+          100.19
+        ],
+        [
+          100.19,
+          100.475
+        ],
+        [
+          100.475,
+          100.708
+        ],
+        [
+          100.708,
+          101.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s36",
+      "startSec": 101.66,
+      "endSec": 104.38,
+      "speaker": "Billy Beane",
+      "en": "Number one, Jason's little brother, Jeremy.",
+      "tr": "Bir numara: Jason'ın küçük kardeşi Jeremy.",
+      "wordTimings": [
+        [
+          101.66,
+          102.082
+        ],
+        [
+          102.082,
+          102.37
+        ],
+        [
+          102.51,
+          102.932
+        ],
+        [
+          102.932,
+          103.354
+        ],
+        [
+          103.354,
+          103.817
+        ],
+        [
+          103.957,
+          104.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s37",
+      "startSec": 105.36,
+      "endSec": 107.24,
+      "speaker": "Scouts",
+      "en": "Oh, Billy, that's trouble.",
+      "tr": "Ah Billy, o tam bir baş belası.",
+      "wordTimings": [
+        [
+          105.36,
+          105.618
+        ],
+        [
+          105.758,
+          106.175
+        ],
+        [
+          106.315,
+          106.732
+        ],
+        [
+          106.732,
+          107.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s38",
+      "startSec": 108,
+      "endSec": 113.14,
+      "speaker": "Scouts",
+      "en": "Uh, Billy, look, if I, yeah, Billy, if I may, uh, certainly he's had his problems off the field,",
+      "tr": "Billy, bak, izninle... saha dışında sorunları olduğu kesin,",
+      "wordTimings": [
+        [
+          108,
+          108.161
+        ],
+        [
+          108.301,
+          108.561
+        ],
+        [
+          108.701,
+          108.931
+        ],
+        [
+          109.071,
+          109.232
+        ],
+        [
+          109.232,
+          109.351
+        ],
+        [
+          109.491,
+          109.721
+        ],
+        [
+          109.861,
+          110.121
+        ],
+        [
+          110.261,
+          110.422
+        ],
+        [
+          110.422,
+          110.541
+        ],
+        [
+          110.541,
+          110.738
+        ],
+        [
+          110.878,
+          111.039
+        ],
+        [
+          111.179,
+          111.548
+        ],
+        [
+          111.548,
+          111.745
+        ],
+        [
+          111.745,
+          111.942
+        ],
+        [
+          111.942,
+          112.139
+        ],
+        [
+          112.139,
+          112.482
+        ],
+        [
+          112.482,
+          112.679
+        ],
+        [
+          112.679,
+          112.876
+        ],
+        [
+          112.876,
+          113.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s39",
+      "startSec": 113.26,
+      "endSec": 115.39,
+      "speaker": "Scouts",
+      "en": "And we know what he can't do on the field.",
+      "tr": "Ve sahada neleri yapamadığını da biliyoruz.",
+      "wordTimings": [
+        [
+          113.26,
+          113.471
+        ],
+        [
+          113.471,
+          113.644
+        ],
+        [
+          113.644,
+          113.89
+        ],
+        [
+          113.89,
+          114.136
+        ],
+        [
+          114.136,
+          114.309
+        ],
+        [
+          114.309,
+          114.555
+        ],
+        [
+          114.555,
+          114.728
+        ],
+        [
+          114.728,
+          114.901
+        ],
+        [
+          114.901,
+          115.112
+        ],
+        [
+          115.112,
+          115.39
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s40",
+      "startSec": 115.82,
+      "endSec": 117.3,
+      "speaker": "Scouts",
+      "en": "He's got a little thick around the waist.",
+      "tr": "Bel çevresi biraz kalınlaşmış.",
+      "wordTimings": [
+        [
+          115.82,
+          115.981
+        ],
+        [
+          115.981,
+          116.142
+        ],
+        [
+          116.142,
+          116.24
+        ],
+        [
+          116.24,
+          116.476
+        ],
+        [
+          116.476,
+          116.689
+        ],
+        [
+          116.689,
+          116.925
+        ],
+        [
+          116.925,
+          117.086
+        ],
+        [
+          117.086,
+          117.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s41",
+      "startSec": 117.62,
+      "endSec": 120.34,
+      "speaker": "Scouts",
+      "en": "And there's reports about him on the weed and the strip clubs.",
+      "tr": "Ot ve striptiz kulüpleri hakkında raporları da var.",
+      "wordTimings": [
+        [
+          117.62,
+          117.814
+        ],
+        [
+          117.814,
+          118.099
+        ],
+        [
+          118.099,
+          118.411
+        ],
+        [
+          118.411,
+          118.667
+        ],
+        [
+          118.667,
+          118.861
+        ],
+        [
+          118.861,
+          119.02
+        ],
+        [
+          119.02,
+          119.214
+        ],
+        [
+          119.214,
+          119.44
+        ],
+        [
+          119.44,
+          119.634
+        ],
+        [
+          119.634,
+          119.828
+        ],
+        [
+          119.828,
+          120.084
+        ],
+        [
+          120.084,
+          120.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s42",
+      "startSec": 120.46,
+      "endSec": 122.8,
+      "speaker": "Billy Beane",
+      "en": "Well, his on-base percentage is all we're looking at now.",
+      "tr": "Şu an baktığımız tek şey kaleye çıkma yüzdesi.",
+      "wordTimings": [
+        [
+          120.46,
+          120.673
+        ],
+        [
+          120.813,
+          120.996
+        ],
+        [
+          120.996,
+          121.264
+        ],
+        [
+          121.264,
+          121.629
+        ],
+        [
+          121.629,
+          121.778
+        ],
+        [
+          121.778,
+          121.961
+        ],
+        [
+          121.961,
+          122.174
+        ],
+        [
+          122.174,
+          122.468
+        ],
+        [
+          122.468,
+          122.617
+        ],
+        [
+          122.617,
+          122.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s43",
+      "startSec": 123.44,
+      "endSec": 128.06,
+      "speaker": "Billy Beane",
+      "en": "And Jeremy gets on base an awful lot for a guy who only costs $285,000.",
+      "tr": "Ve Jeremy, sadece 285.000 dolar maliyetli bir oyuncuya göre olağanüstü sık üsse çıkıyor.",
+      "wordTimings": [
+        [
+          123.44,
+          123.706
+        ],
+        [
+          123.706,
+          124.096
+        ],
+        [
+          124.096,
+          124.406
+        ],
+        [
+          124.406,
+          124.623
+        ],
+        [
+          124.623,
+          124.933
+        ],
+        [
+          124.933,
+          125.15
+        ],
+        [
+          125.15,
+          125.501
+        ],
+        [
+          125.501,
+          125.767
+        ],
+        [
+          125.767,
+          126.033
+        ],
+        [
+          126.033,
+          126.194
+        ],
+        [
+          126.194,
+          126.46
+        ],
+        [
+          126.46,
+          126.726
+        ],
+        [
+          126.726,
+          127.036
+        ],
+        [
+          127.036,
+          127.387
+        ],
+        [
+          127.387,
+          127.653
+        ],
+        [
+          127.793,
+          128.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s44",
+      "startSec": 129.12,
+      "endSec": 129.82,
+      "speaker": "Scouts",
+      "en": "Gee, Billy.",
+      "tr": "Vay be Billy.",
+      "wordTimings": [
+        [
+          129.12,
+          129.361
+        ],
+        [
+          129.501,
+          129.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s45",
+      "startSec": 130.2,
+      "endSec": 130.94,
+      "speaker": "Billy Beane",
+      "en": "Number two.",
+      "tr": "İki numara.",
+      "wordTimings": [
+        [
+          130.2,
+          130.64
+        ],
+        [
+          130.64,
+          130.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s46",
+      "startSec": 133.84,
+      "endSec": 134.46,
+      "speaker": "Billy Beane",
+      "en": "David Justice.",
+      "tr": "David Justice.",
+      "wordTimings": [
+        [
+          133.84,
+          134.12
+        ],
+        [
+          134.12,
+          134.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s47",
+      "startSec": 136.14,
+      "endSec": 137.24,
+      "speaker": "Scouts",
+      "en": "Not a good idea, Billy.",
+      "tr": "İyi fikir değil, Billy.",
+      "wordTimings": [
+        [
+          136.14,
+          136.323
+        ],
+        [
+          136.323,
+          136.434
+        ],
+        [
+          136.434,
+          136.647
+        ],
+        [
+          136.647,
+          136.86
+        ],
+        [
+          137,
+          137.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s48",
+      "startSec": 137.44,
+      "endSec": 138.54,
+      "speaker": "Scouts",
+      "en": "Old man Justice.",
+      "tr": "İhtiyar Justice.",
+      "wordTimings": [
+        [
+          137.44,
+          137.745
+        ],
+        [
+          137.745,
+          138.05
+        ],
+        [
+          138.05,
+          138.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s49",
+      "startSec": 139.38,
+      "endSec": 144.28,
+      "speaker": "Billy Beane",
+      "en": "Steinbrenner's so pissed at his decline that he's willing to eat a big chunk of his contract just to get rid of him.",
+      "tr": "Steinbrenner düşüşüne o kadar kızgın ki ondan kurtulmak için sözleşmesinin büyük kısmını ödemeye razı.",
+      "wordTimings": [
+        [
+          139.38,
+          139.825
+        ],
+        [
+          139.825,
+          139.979
+        ],
+        [
+          139.979,
+          140.256
+        ],
+        [
+          140.256,
+          140.41
+        ],
+        [
+          140.41,
+          140.599
+        ],
+        [
+          140.599,
+          140.903
+        ],
+        [
+          140.903,
+          141.123
+        ],
+        [
+          141.123,
+          141.312
+        ],
+        [
+          141.312,
+          141.616
+        ],
+        [
+          141.616,
+          141.77
+        ],
+        [
+          141.77,
+          141.959
+        ],
+        [
+          141.959,
+          142.073
+        ],
+        [
+          142.073,
+          142.262
+        ],
+        [
+          142.262,
+          142.512
+        ],
+        [
+          142.512,
+          142.666
+        ],
+        [
+          142.666,
+          142.855
+        ],
+        [
+          142.855,
+          143.184
+        ],
+        [
+          143.184,
+          143.404
+        ],
+        [
+          143.404,
+          143.558
+        ],
+        [
+          143.558,
+          143.747
+        ],
+        [
+          143.747,
+          143.936
+        ],
+        [
+          143.936,
+          144.09
+        ],
+        [
+          144.09,
+          144.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s50",
+      "startSec": 144.28,
+      "endSec": 147.54,
+      "speaker": "Scouts",
+      "en": "Exactly. Ten years ago, David Justice, big name.",
+      "tr": "Kesinlikle. On yıl önce David Justice büyük bir isimdi.",
+      "wordTimings": [
+        [
+          144.28,
+          144.729
+        ],
+        [
+          144.909,
+          145.188
+        ],
+        [
+          145.188,
+          145.557
+        ],
+        [
+          145.557,
+          145.836
+        ],
+        [
+          145.976,
+          146.345
+        ],
+        [
+          146.345,
+          146.794
+        ],
+        [
+          146.934,
+          147.213
+        ],
+        [
+          147.213,
+          147.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s51",
+      "startSec": 147.8,
+      "endSec": 148.8,
+      "speaker": "Scouts",
+      "en": "Been a lot of big games.",
+      "tr": "Çok büyük maçlar oynadı.",
+      "wordTimings": [
+        [
+          147.8,
+          147.997
+        ],
+        [
+          147.997,
+          148.099
+        ],
+        [
+          148.099,
+          148.268
+        ],
+        [
+          148.268,
+          148.406
+        ],
+        [
+          148.406,
+          148.575
+        ],
+        [
+          148.575,
+          148.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s52",
+      "startSec": 148.9,
+      "endSec": 154.04,
+      "speaker": "Scouts",
+      "en": "He's going to really help our season tickets early in the year, but when we get in the dog days in July and August...",
+      "tr": "Sezon başında bilet satışlarına yardımcı olur ama temmuz ve ağustosun bunaltıcı günleri gelince...",
+      "wordTimings": [
+        [
+          148.9,
+          149.088
+        ],
+        [
+          149.088,
+          149.337
+        ],
+        [
+          149.337,
+          149.491
+        ],
+        [
+          149.491,
+          149.767
+        ],
+        [
+          149.767,
+          149.986
+        ],
+        [
+          149.986,
+          150.174
+        ],
+        [
+          150.174,
+          150.45
+        ],
+        [
+          150.45,
+          150.752
+        ],
+        [
+          150.752,
+          151.001
+        ],
+        [
+          151.001,
+          151.155
+        ],
+        [
+          151.155,
+          151.343
+        ],
+        [
+          151.343,
+          151.562
+        ],
+        [
+          151.702,
+          151.89
+        ],
+        [
+          151.89,
+          152.109
+        ],
+        [
+          152.109,
+          152.263
+        ],
+        [
+          152.263,
+          152.451
+        ],
+        [
+          152.451,
+          152.605
+        ],
+        [
+          152.605,
+          152.793
+        ],
+        [
+          152.793,
+          152.981
+        ],
+        [
+          152.981,
+          153.2
+        ],
+        [
+          153.2,
+          153.354
+        ],
+        [
+          153.354,
+          153.573
+        ],
+        [
+          153.573,
+          153.761
+        ],
+        [
+          153.761,
+          154.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s53",
+      "startSec": 154.18,
+      "endSec": 156.38,
+      "speaker": "Scouts",
+      "en": "He's lucky if he's going to hit his weight.",
+      "tr": "Doğru düzgün vuruş yapabilirse şanslıyız.",
+      "wordTimings": [
+        [
+          154.18,
+          154.406
+        ],
+        [
+          154.406,
+          154.704
+        ],
+        [
+          154.704,
+          154.889
+        ],
+        [
+          154.889,
+          155.115
+        ],
+        [
+          155.115,
+          155.413
+        ],
+        [
+          155.413,
+          155.598
+        ],
+        [
+          155.598,
+          155.824
+        ],
+        [
+          155.824,
+          156.05
+        ],
+        [
+          156.05,
+          156.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s54",
+      "startSec": 156.94,
+      "endSec": 158.42,
+      "speaker": "Scouts",
+      "en": "Billy, his legs are gone.",
+      "tr": "Billy, bacakları artık gitmiyor.",
+      "wordTimings": [
+        [
+          156.94,
+          157.253
+        ],
+        [
+          157.393,
+          157.63
+        ],
+        [
+          157.63,
+          157.906
+        ],
+        [
+          157.906,
+          158.143
+        ],
+        [
+          158.143,
+          158.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s55",
+      "startSec": 158.58,
+      "endSec": 163,
+      "speaker": "Scouts",
+      "en": "Billy, he's a defensive liability, and I question whether the bat speed is still there.",
+      "tr": "Billy, savunmada büyük bir zaaf ve sopa hızının hâlâ yerinde olup olmadığından şüpheliyim.",
+      "wordTimings": [
+        [
+          158.58,
+          158.877
+        ],
+        [
+          159.017,
+          159.242
+        ],
+        [
+          159.242,
+          159.378
+        ],
+        [
+          159.378,
+          159.799
+        ],
+        [
+          159.799,
+          160.22
+        ],
+        [
+          160.36,
+          160.585
+        ],
+        [
+          160.585,
+          160.721
+        ],
+        [
+          160.721,
+          161.113
+        ],
+        [
+          161.113,
+          161.475
+        ],
+        [
+          161.475,
+          161.7
+        ],
+        [
+          161.7,
+          161.925
+        ],
+        [
+          161.925,
+          162.222
+        ],
+        [
+          162.222,
+          162.406
+        ],
+        [
+          162.406,
+          162.703
+        ],
+        [
+          162.703,
+          163
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s56",
+      "startSec": 163.08,
+      "endSec": 164.08,
+      "speaker": "Scouts",
+      "en": "His legs are gone.",
+      "tr": "Bacakları bitmiş.",
+      "wordTimings": [
+        [
+          163.08,
+          163.311
+        ],
+        [
+          163.311,
+          163.58
+        ],
+        [
+          163.58,
+          163.811
+        ],
+        [
+          163.811,
+          164.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s57",
+      "startSec": 164.22,
+      "endSec": 164.74,
+      "speaker": "Scouts",
+      "en": "Great.",
+      "tr": "Harika.",
+      "wordTimings": [
+        [
+          164.22,
+          164.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s58",
+      "startSec": 164.8,
+      "endSec": 166.61,
+      "speaker": "Scouts",
+      "en": "We'll be lucky to get 60 games out of him.",
+      "tr": "Ondan 60 maç çıkarabilirsek kendimizi şanslı sayarız.",
+      "wordTimings": [
+        [
+          164.8,
+          165.009
+        ],
+        [
+          165.009,
+          165.156
+        ],
+        [
+          165.156,
+          165.393
+        ],
+        [
+          165.393,
+          165.54
+        ],
+        [
+          165.54,
+          165.72
+        ],
+        [
+          165.72,
+          165.867
+        ],
+        [
+          165.867,
+          166.104
+        ],
+        [
+          166.104,
+          166.284
+        ],
+        [
+          166.284,
+          166.431
+        ],
+        [
+          166.431,
+          166.61
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s59",
+      "startSec": 167.04,
+      "endSec": 167.82,
+      "speaker": "Billy Beane",
+      "en": "Why do you like him?",
+      "tr": "Onu neden beğeniyorsun?",
+      "wordTimings": [
+        [
+          167.04,
+          167.197
+        ],
+        [
+          167.197,
+          167.325
+        ],
+        [
+          167.325,
+          167.482
+        ],
+        [
+          167.482,
+          167.665
+        ],
+        [
+          167.665,
+          167.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-16-s60",
+      "startSec": 170.02,
+      "endSec": 170.88,
+      "speaker": "Peter Brand",
+      "en": "Because he gets on base.",
+      "tr": "Çünkü üsse çıkıyor.",
+      "wordTimings": [
+        [
+          170.02,
+          170.268
+        ],
+        [
+          170.268,
+          170.394
+        ],
+        [
+          170.394,
+          170.574
+        ],
+        [
+          170.574,
+          170.7
+        ],
+        [
+          170.7,
+          170.88
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-mov-16-c1",
+      "startSec": 14,
+      "endSec": 30.8,
+      "kind": "reaction",
+      "en": "[Tense silence as Billy taps the whiteboard]",
+      "tr": "Billy tahtaya vururken odada gergin sessizlik çöker"
+    }
+  ]
+}

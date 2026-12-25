@@ -1,6 +1,6 @@
 "use client";
 
-import { memo, useState } from "react";
+import { memo, useEffect, useRef, useState } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -27,9 +27,11 @@ import {
   REAL_MEDIA_PLAYBACK_RATES,
   type RealMediaAudioSource,
   type RealMediaClip,
+  type RealMediaClipMeta,
   type RealMediaPlaybackRate,
   type RealMediaSegment,
   type RealMediaTapMode,
+  type RealMediaTimingPrecision,
 } from "@/lib/ingilizce/real-media-types";
 import type { WordLookupResult } from "@/lib/ingilizce/word-lookup";
 import { cn } from "@/lib/utils";
@@ -43,6 +45,7 @@ export interface FullscreenCinemaOptionsSheetProps {
   onToggleCaptions: () => void;
   wordHighlightEnabled: boolean;
   onToggleWordHighlight: () => void;
+  timingPrecision?: RealMediaTimingPrecision;
   tapMode: RealMediaTapMode;
   onSelectTapMode: (mode: RealMediaTapMode) => void;
   loopSegment: boolean;
@@ -59,9 +62,9 @@ export interface FullscreenCinemaOptionsSheetProps {
   activeSegmentNumber: number;
   totalSegments: number;
   onOpenTranscript: () => void;
-  prevClip: RealMediaClip | null;
-  nextClip: RealMediaClip | null;
-  onSelectClip: (clip: RealMediaClip) => void;
+  prevClip: RealMediaClipMeta | null;
+  nextClip: RealMediaClipMeta | null;
+  onSelectClip: (clip: RealMediaClipMeta) => void;
 }
 
 /**
@@ -79,6 +82,7 @@ export const FullscreenCinemaOptionsSheet = memo(
     onToggleCaptions,
     wordHighlightEnabled,
     onToggleWordHighlight,
+    timingPrecision = "segment",
     tapMode,
     onSelectTapMode,
     loopSegment,
@@ -100,6 +104,7 @@ export const FullscreenCinemaOptionsSheet = memo(
     onSelectClip,
   }: FullscreenCinemaOptionsSheetProps) {
     if (!open) return null;
+    const isAcousticClip = timingPrecision === "acoustic";
 
     return (
       <div
@@ -201,37 +206,62 @@ export const FullscreenCinemaOptionsSheet = memo(
               </span>
             </button>
 
-            {/* 3. Kelime Vurgusu (Milisaniye Takip) */}
-            <button
-              type="button"
-              data-testid="fs-opt-word-highlight"
-              aria-pressed={wordHighlightEnabled}
-              onClick={onToggleWordHighlight}
-              className="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl px-3 text-left transition-colors hover:bg-white/[0.06] touch-manipulation"
-            >
-              <span className="flex min-w-0 items-center gap-2.5">
-                <Sparkles
-                  className="h-4 w-4 shrink-0 text-white/65"
-                  aria-hidden="true"
-                />
-                <span className="min-w-0">
-                  <span className="block truncate text-[13.5px] font-medium text-white">
-                    Canlı Kelime Vurgusu
-                  </span>
-                  <span className="block truncate text-[11px] text-white/55">
-                    Okunan kelimeyi milisaniyesinde vurgula
+            {/* 3. Kelime Vurgusu (Yalnızca akustik hizalamalı sahnelerde etkileşimli düğme; segment sahnelerinde dürüst durum satırı) */}
+            {isAcousticClip ? (
+              <button
+                type="button"
+                data-testid="fs-opt-word-highlight"
+                aria-pressed={wordHighlightEnabled}
+                onClick={onToggleWordHighlight}
+                className="flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl px-3 text-left transition-colors hover:bg-white/[0.06] touch-manipulation"
+              >
+                <span className="flex min-w-0 items-center gap-2.5">
+                  <Sparkles
+                    className="h-4 w-4 shrink-0 text-white/65"
+                    aria-hidden="true"
+                  />
+                  <span className="min-w-0">
+                    <span className="block truncate text-[13.5px] font-medium text-white">
+                      Canlı Kelime Vurgusu
+                    </span>
+                    <span className="block truncate text-[11px] text-white/55">
+                      Okunan kelimeyi milisaniyesinde vurgula
+                    </span>
                   </span>
                 </span>
-              </span>
-              <span
-                className={cn(
-                  "shrink-0 font-mono text-[11.5px] font-semibold",
-                  wordHighlightEnabled ? "text-teal-300" : "text-white/45"
-                )}
+                <span
+                  className={cn(
+                    "shrink-0 font-mono text-[11.5px] font-semibold",
+                    wordHighlightEnabled ? "text-teal-300" : "text-white/55"
+                  )}
+                >
+                  {wordHighlightEnabled ? "Açık" : "Kapalı"}
+                </span>
+              </button>
+            ) : (
+              <div
+                data-testid="fs-opt-word-highlight"
+                className="flex min-h-[48px] w-full items-center justify-between gap-3 px-3 text-left"
               >
-                {wordHighlightEnabled ? "Açık" : "Kapalı"}
-              </span>
-            </button>
+                <span className="flex min-w-0 items-center gap-2.5">
+                  <Sparkles
+                    className="h-4 w-4 shrink-0 text-white/55"
+                    aria-hidden="true"
+                  />
+                  <span className="min-w-0">
+                    <span className="block truncate text-[13.5px] font-medium text-white/90">
+                      Altyazı Senkronu
+                    </span>
+                    <span className="block truncate text-[11px] text-white/55">
+                      Bu sahnede net cümle senkronu etkin
+                    </span>
+                  </span>
+                </span>
+                <span className="shrink-0 font-mono text-[11.5px] font-semibold text-teal-300">
+                  Cümle
+                </span>
+              </div>
+            )}
 
             {/* 4. Kelimeye Dokunma Modu (Kelimeye Atla / Sözlük Bak) */}
             <div className="flex items-center justify-between gap-3 px-3 py-3">
@@ -582,6 +612,19 @@ export const FullscreenCinemaTranscriptSheet = memo(
     activeSegmentIndex,
     onSelectSegment,
   }: FullscreenCinemaTranscriptSheetProps) {
+    const activeRowRef = useRef<HTMLButtonElement | null>(null);
+
+    useEffect(() => {
+      if (!open) return;
+      const frame = window.requestAnimationFrame(() => {
+        activeRowRef.current?.scrollIntoView({
+          block: "center",
+          behavior: "instant" as ScrollBehavior,
+        });
+      });
+      return () => window.cancelAnimationFrame(frame);
+    }, [open]);
+
     if (!open) return null;
 
     return (
@@ -628,6 +671,7 @@ export const FullscreenCinemaTranscriptSheet = memo(
                 return (
                   <button
                     key={seg.id}
+                    ref={isCurrent ? activeRowRef : undefined}
                     type="button"
                     data-testid={`fs-transcript-seg-${idx}`}
                     onClick={() => onSelectSegment(idx)}
@@ -647,6 +691,11 @@ export const FullscreenCinemaTranscriptSheet = memo(
                       {formatMediaTimestamp(relSec)}
                     </span>
                     <div className="min-w-0 flex-1 space-y-0.5">
+                      {seg.speaker ? (
+                        <span className="block font-mono text-[10px] font-semibold uppercase tracking-[0.06em] text-teal-300/90">
+                          {seg.speaker}
+                        </span>
+                      ) : null}
                       <p className="text-[13.5px] font-medium leading-snug text-white">
                         {seg.en}
                       </p>
@@ -709,11 +758,13 @@ export const FullscreenWordLookupCard = memo(function FullscreenWordLookupCard({
   onSpeakWord,
   onSeekToWord,
 }: FullscreenWordLookupCardProps) {
-  const [showSentenceTr, setShowSentenceTr] = useState(false);
+  const [trOpenForKey, setTrOpenForKey] = useState<string | null>(null);
 
   if (!lookup) return null;
 
   const { result, segment, segmentIndex, wordIndex } = lookup;
+  const lookupKey = `${segment.id}:${wordIndex}`;
+  const showSentenceTr = trOpenForKey === lookupKey;
   const speakTarget = result.speakText || result.lemma || result.surface;
 
   return (
@@ -725,7 +776,7 @@ export const FullscreenWordLookupCard = memo(function FullscreenWordLookupCard({
       onClick={(e) => {
         e.stopPropagation();
         if (e.target === e.currentTarget) {
-          setShowSentenceTr(false);
+          setTrOpenForKey(null);
           onClose();
         }
       }}
@@ -773,7 +824,7 @@ export const FullscreenWordLookupCard = memo(function FullscreenWordLookupCard({
             type="button"
             data-testid="real-media-fs-word-close"
             onClick={() => {
-              setShowSentenceTr(false);
+              setTrOpenForKey(null);
               onClose();
             }}
             aria-label="Sözlük kartını kapat"
@@ -826,7 +877,7 @@ export const FullscreenWordLookupCard = memo(function FullscreenWordLookupCard({
             type="button"
             data-testid="fs-word-play-from-btn"
             onClick={() => {
-              setShowSentenceTr(false);
+              setTrOpenForKey(null);
               onClose();
               onSeekToWord(segmentIndex, wordIndex);
             }}
@@ -839,7 +890,9 @@ export const FullscreenWordLookupCard = memo(function FullscreenWordLookupCard({
           <button
             type="button"
             data-testid="fs-word-peek-tr-btn"
-            onClick={() => setShowSentenceTr((v) => !v)}
+            onClick={() =>
+              setTrOpenForKey((prev) => (prev === lookupKey ? null : lookupKey))
+            }
             className="inline-flex min-h-[38px] items-center rounded-xl border border-white/12 px-2.5 text-[11.5px] font-medium text-white/75 hover:bg-white/10 hover:text-white touch-manipulation"
           >
             {showSentenceTr ? "Çeviriyi Gizle" : "Cümle TR"}

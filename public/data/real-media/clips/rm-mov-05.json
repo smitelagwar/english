@@ -1,0 +1,493 @@
+{
+  "id": "rm-mov-05",
+  "segments": [
+    {
+      "id": "rm-mov-05-s1",
+      "startSec": 7.4,
+      "endSec": 8,
+      "speaker": "Brand",
+      "en": "Cooper!",
+      "tr": "Cooper!",
+      "wordTimings": [
+        [
+          7.4,
+          8
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-05-s2",
+      "startSec": 15.62,
+      "endSec": 16.14,
+      "speaker": "Brand",
+      "en": "CASE!",
+      "tr": "CASE!",
+      "wordTimings": [
+        [
+          15.62,
+          16.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-05-s3",
+      "startSec": 21.46,
+      "endSec": 21.98,
+      "speaker": "Brand",
+      "en": "Cooper!",
+      "tr": "Cooper!",
+      "wordTimings": [
+        [
+          21.46,
+          21.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-05-s4",
+      "startSec": 22.24,
+      "endSec": 23.28,
+      "speaker": "Brand",
+      "en": "Cooper, we're coming!",
+      "tr": "Cooper, geliyoruz!",
+      "wordTimings": [
+        [
+          22.24,
+          22.562
+        ],
+        [
+          22.702,
+          22.958
+        ],
+        [
+          22.958,
+          23.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-05-s5",
+      "startSec": 25.6,
+      "endSec": 26.12,
+      "speaker": "Brand",
+      "en": "Let's go, go, go!",
+      "tr": "Hadi, çabuk, çabuk!",
+      "wordTimings": [
+        [
+          25.6,
+          25.768
+        ],
+        [
+          25.768,
+          25.885
+        ],
+        [
+          25.885,
+          26.002
+        ],
+        [
+          26.002,
+          26.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-05-s6",
+      "startSec": 30.06,
+      "endSec": 33.37,
+      "speaker": "Brand",
+      "en": "I'm on my way!",
+      "tr": "Yoldayım, geliyorum!",
+      "wordTimings": [
+        [
+          30.06,
+          30.844
+        ],
+        [
+          30.844,
+          31.628
+        ],
+        [
+          31.628,
+          32.412
+        ],
+        [
+          32.412,
+          33.37
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-05-s7",
+      "startSec": 41,
+      "endSec": 44,
+      "speaker": "Brand",
+      "en": "Hang in there. Don't talk. Try to breathe as little as possible.",
+      "tr": "Dayan. Konuşma. Olabildiğince az nefes almaya çalış.",
+      "wordTimings": [
+        [
+          41,
+          41.221
+        ],
+        [
+          41.221,
+          41.376
+        ],
+        [
+          41.376,
+          41.627
+        ],
+        [
+          41.807,
+          42.028
+        ],
+        [
+          42.028,
+          42.249
+        ],
+        [
+          42.429,
+          42.619
+        ],
+        [
+          42.619,
+          42.774
+        ],
+        [
+          42.774,
+          43.079
+        ],
+        [
+          43.079,
+          43.234
+        ],
+        [
+          43.234,
+          43.513
+        ],
+        [
+          43.513,
+          43.668
+        ],
+        [
+          43.668,
+          44
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-05-s8",
+      "startSec": 44.18,
+      "endSec": 45,
+      "speaker": "Brand",
+      "en": "We're almost there.",
+      "tr": "Neredeyse geldik.",
+      "wordTimings": [
+        [
+          44.18,
+          44.422
+        ],
+        [
+          44.422,
+          44.726
+        ],
+        [
+          44.726,
+          45
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-05-s9",
+      "startSec": 48.36,
+      "endSec": 50.04,
+      "speaker": "CASE",
+      "en": "There's a security lockout, sir.",
+      "tr": "Güvenlik kilidi devrede, efendim.",
+      "wordTimings": [
+        [
+          48.36,
+          48.712
+        ],
+        [
+          48.712,
+          48.857
+        ],
+        [
+          48.857,
+          49.275
+        ],
+        [
+          49.275,
+          49.66
+        ],
+        [
+          49.8,
+          50.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-05-s10",
+      "startSec": 50.12,
+      "endSec": 53,
+      "speaker": "CASE",
+      "en": "It requires a person to access that function.",
+      "tr": "Bu işleve erişmek için bir insan gerekiyor.",
+      "wordTimings": [
+        [
+          50.12,
+          50.36
+        ],
+        [
+          50.36,
+          50.87
+        ],
+        [
+          50.87,
+          51.048
+        ],
+        [
+          51.048,
+          51.478
+        ],
+        [
+          51.478,
+          51.718
+        ],
+        [
+          51.718,
+          52.148
+        ],
+        [
+          52.148,
+          52.49
+        ],
+        [
+          52.49,
+          53
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-05-s11",
+      "startSec": 70.15,
+      "endSec": 71.84,
+      "speaker": "Brand",
+      "en": "We're coming!",
+      "tr": "Geliyoruz!",
+      "wordTimings": [
+        [
+          70.15,
+          70.898
+        ],
+        [
+          70.898,
+          71.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-05-s12",
+      "startSec": 74.64,
+      "endSec": 76.24,
+      "speaker": "Brand",
+      "en": "We gotta go faster, we gotta go faster!",
+      "tr": "Daha hızlı gitmeliyiz, daha hızlı!",
+      "wordTimings": [
+        [
+          74.64,
+          74.775
+        ],
+        [
+          74.775,
+          74.993
+        ],
+        [
+          74.993,
+          75.128
+        ],
+        [
+          75.128,
+          75.37
+        ],
+        [
+          75.51,
+          75.645
+        ],
+        [
+          75.645,
+          75.863
+        ],
+        [
+          75.863,
+          75.998
+        ],
+        [
+          75.998,
+          76.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-05-s13",
+      "startSec": 76.38,
+      "endSec": 77.4,
+      "speaker": "Brand",
+      "en": "Faster, faster, faster!",
+      "tr": "Daha hızlı, daha hızlı!",
+      "wordTimings": [
+        [
+          76.38,
+          76.639
+        ],
+        [
+          76.761,
+          77.02
+        ],
+        [
+          77.142,
+          77.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-05-s14",
+      "startSec": 77.75,
+      "endSec": 78.27,
+      "speaker": "Brand",
+      "en": "Come on!",
+      "tr": "Hadi!",
+      "wordTimings": [
+        [
+          77.75,
+          78.056
+        ],
+        [
+          78.056,
+          78.27
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-05-s15",
+      "startSec": 82.34,
+      "endSec": 84.75,
+      "speaker": "Brand",
+      "en": "Hang in there, come on!",
+      "tr": "Dayan, hadi!",
+      "wordTimings": [
+        [
+          82.34,
+          82.841
+        ],
+        [
+          82.841,
+          83.192
+        ],
+        [
+          83.192,
+          83.759
+        ],
+        [
+          83.899,
+          84.4
+        ],
+        [
+          84.4,
+          84.75
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-05-s16",
+      "startSec": 90.2,
+      "endSec": 92.22,
+      "speaker": "Brand",
+      "en": "It's him, it's him, I see him!",
+      "tr": "O, o işte, onu görüyorum!",
+      "wordTimings": [
+        [
+          90.2,
+          90.463
+        ],
+        [
+          90.463,
+          90.726
+        ],
+        [
+          90.866,
+          91.129
+        ],
+        [
+          91.129,
+          91.392
+        ],
+        [
+          91.532,
+          91.691
+        ],
+        [
+          91.691,
+          91.954
+        ],
+        [
+          91.954,
+          92.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-05-s17",
+      "startSec": 92.67,
+      "endSec": 94.03,
+      "speaker": "Cooper",
+      "en": "Thank you. Thank you.",
+      "tr": "Teşekkür ederim. Teşekkür ederim.",
+      "wordTimings": [
+        [
+          92.67,
+          93.006
+        ],
+        [
+          93.006,
+          93.26
+        ],
+        [
+          93.44,
+          93.776
+        ],
+        [
+          93.776,
+          94.03
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-mov-05-c1",
+      "startSec": 1,
+      "endSec": 6.8,
+      "kind": "reaction",
+      "en": "[Cooper gasps for air in cracked helmet]",
+      "tr": "Cooper çatlak kaskında nefes almaya çalışır"
+    },
+    {
+      "id": "rm-mov-05-c2",
+      "startSec": 54,
+      "endSec": 69,
+      "kind": "music",
+      "en": "[Ranger rockets across icy valley; urgent score]",
+      "tr": "Ranger buzlu vadide hızla uçar; gergin müzik"
+    },
+    {
+      "id": "rm-mov-05-c3",
+      "startSec": 95.5,
+      "endSec": 123.5,
+      "kind": "reaction",
+      "en": "[Cooper catches his breath inside the Ranger]",
+      "tr": "Cooper Ranger'ın içinde nefesini toparlar"
+    }
+  ]
+}

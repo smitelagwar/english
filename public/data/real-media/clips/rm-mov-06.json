@@ -1,0 +1,757 @@
+{
+  "id": "rm-mov-06",
+  "segments": [
+    {
+      "id": "rm-mov-06-s1",
+      "startSec": 1.2,
+      "endSec": 5.8,
+      "speaker": "Cooper",
+      "en": "Those aren't mountains... they're waves.",
+      "tr": "Onlar dağ değil... onlar dalga.",
+      "wordTimings": [
+        [
+          1.2,
+          2
+        ],
+        [
+          2,
+          2.8
+        ],
+        [
+          2.8,
+          3.932
+        ],
+        [
+          4.112,
+          5
+        ],
+        [
+          5,
+          5.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s2",
+      "startSec": 6.74,
+      "endSec": 7.8,
+      "speaker": "Cooper",
+      "en": "That one's moving away from us.",
+      "tr": "Şu dalga bizden uzaklaşıyor.",
+      "wordTimings": [
+        [
+          6.74,
+          6.918
+        ],
+        [
+          6.918,
+          7.096
+        ],
+        [
+          7.096,
+          7.32
+        ],
+        [
+          7.32,
+          7.498
+        ],
+        [
+          7.498,
+          7.676
+        ],
+        [
+          7.676,
+          7.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s3",
+      "startSec": 14.9,
+      "endSec": 19.8,
+      "speaker": "Brand",
+      "en": "We need the recorder.",
+      "tr": "Kayıt cihazına ihtiyacımız var.",
+      "wordTimings": [
+        [
+          14.9,
+          15.748
+        ],
+        [
+          15.748,
+          16.958
+        ],
+        [
+          16.958,
+          17.995
+        ],
+        [
+          17.995,
+          19.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s4",
+      "startSec": 26.98,
+      "endSec": 28.86,
+      "speaker": "Cooper",
+      "en": "Brand, Doyle, back to the Ranger now!",
+      "tr": "Brand, Doyle, hemen Ranger'a dönün!",
+      "wordTimings": [
+        [
+          26.98,
+          27.241
+        ],
+        [
+          27.381,
+          27.642
+        ],
+        [
+          27.782,
+          28.013
+        ],
+        [
+          28.013,
+          28.175
+        ],
+        [
+          28.175,
+          28.373
+        ],
+        [
+          28.373,
+          28.663
+        ],
+        [
+          28.663,
+          28.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s5",
+      "startSec": 29.02,
+      "endSec": 32,
+      "speaker": "Brand",
+      "en": "We're not leaving without her data!",
+      "tr": "Onun verileri olmadan gitmiyoruz!",
+      "wordTimings": [
+        [
+          29.02,
+          29.481
+        ],
+        [
+          29.481,
+          29.876
+        ],
+        [
+          29.876,
+          30.511
+        ],
+        [
+          30.511,
+          31.146
+        ],
+        [
+          31.146,
+          31.541
+        ],
+        [
+          31.541,
+          32
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s6",
+      "startSec": 32.7,
+      "endSec": 33.98,
+      "speaker": "Cooper",
+      "en": "Get back here now!",
+      "tr": "Hemen buraya dön!",
+      "wordTimings": [
+        [
+          32.7,
+          32.995
+        ],
+        [
+          32.995,
+          33.34
+        ],
+        [
+          33.34,
+          33.685
+        ],
+        [
+          33.685,
+          33.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s7",
+      "startSec": 34.2,
+      "endSec": 35.84,
+      "speaker": "Cooper",
+      "en": "We do not have time.",
+      "tr": "Zamanımız yok.",
+      "wordTimings": [
+        [
+          34.2,
+          34.47
+        ],
+        [
+          34.47,
+          34.74
+        ],
+        [
+          34.74,
+          35.07
+        ],
+        [
+          35.07,
+          35.455
+        ],
+        [
+          35.455,
+          35.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s8",
+      "startSec": 35.94,
+      "endSec": 38.76,
+      "speaker": "Cooper",
+      "en": "The second wave is coming! We're in the middle of the swell!",
+      "tr": "İkinci dalga geliyor! Yükseltinin tam ortasındayız!",
+      "wordTimings": [
+        [
+          35.94,
+          36.135
+        ],
+        [
+          36.135,
+          36.422
+        ],
+        [
+          36.422,
+          36.65
+        ],
+        [
+          36.65,
+          36.81
+        ],
+        [
+          36.81,
+          37.097
+        ],
+        [
+          37.277,
+          37.505
+        ],
+        [
+          37.505,
+          37.665
+        ],
+        [
+          37.665,
+          37.86
+        ],
+        [
+          37.86,
+          38.147
+        ],
+        [
+          38.147,
+          38.307
+        ],
+        [
+          38.307,
+          38.502
+        ],
+        [
+          38.502,
+          38.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s9",
+      "startSec": 39.86,
+      "endSec": 41,
+      "speaker": "Brand",
+      "en": "I got it!",
+      "tr": "Aldım!",
+      "wordTimings": [
+        [
+          39.86,
+          40.145
+        ],
+        [
+          40.145,
+          40.616
+        ],
+        [
+          40.616,
+          41
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s10",
+      "startSec": 41.38,
+      "endSec": 44,
+      "speaker": "Cooper",
+      "en": "Get your ass back to the Ranger now!",
+      "tr": "Derhal Ranger'a geri dön!",
+      "wordTimings": [
+        [
+          41.38,
+          41.684
+        ],
+        [
+          41.684,
+          42.039
+        ],
+        [
+          42.039,
+          42.343
+        ],
+        [
+          42.343,
+          42.698
+        ],
+        [
+          42.698,
+          42.946
+        ],
+        [
+          42.946,
+          43.25
+        ],
+        [
+          43.25,
+          43.696
+        ],
+        [
+          43.696,
+          44
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s11",
+      "startSec": 48.23,
+      "endSec": 51,
+      "speaker": "Cooper",
+      "en": "Brand, get back here now!",
+      "tr": "Brand, hemen buraya gel!",
+      "wordTimings": [
+        [
+          48.23,
+          48.845
+        ],
+        [
+          48.985,
+          49.45
+        ],
+        [
+          49.45,
+          49.993
+        ],
+        [
+          49.993,
+          50.536
+        ],
+        [
+          50.536,
+          51
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s12",
+      "startSec": 52.58,
+      "endSec": 53.18,
+      "speaker": "Brand",
+      "en": "Cooper, Cooper, Cooper!",
+      "tr": "Cooper, Cooper, Cooper!",
+      "wordTimings": [
+        [
+          52.58,
+          52.732
+        ],
+        [
+          52.804,
+          52.956
+        ],
+        [
+          53.028,
+          53.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s13",
+      "startSec": 54,
+      "endSec": 54.78,
+      "speaker": "Brand",
+      "en": "I can't make it!",
+      "tr": "Yetişemeyeceğim!",
+      "wordTimings": [
+        [
+          54,
+          54.126
+        ],
+        [
+          54.126,
+          54.368
+        ],
+        [
+          54.368,
+          54.61
+        ],
+        [
+          54.61,
+          54.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s14",
+      "startSec": 55.84,
+      "endSec": 57,
+      "speaker": "Cooper",
+      "en": "CASE, go get her!",
+      "tr": "CASE, git onu al!",
+      "wordTimings": [
+        [
+          55.84,
+          56.139
+        ],
+        [
+          56.279,
+          56.488
+        ],
+        [
+          56.488,
+          56.744
+        ],
+        [
+          56.744,
+          57
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s15",
+      "startSec": 62.88,
+      "endSec": 64,
+      "speaker": "Cooper",
+      "en": "Get up, get up, Brand!",
+      "tr": "Kalk, kalk, Brand!",
+      "wordTimings": [
+        [
+          62.88,
+          63.052
+        ],
+        [
+          63.052,
+          63.193
+        ],
+        [
+          63.327,
+          63.499
+        ],
+        [
+          63.499,
+          63.64
+        ],
+        [
+          63.774,
+          64
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s16",
+      "startSec": 65.14,
+      "endSec": 67.34,
+      "speaker": "Cooper",
+      "en": "Go, go, go!",
+      "tr": "Hadi, koş, koş!",
+      "wordTimings": [
+        [
+          65.14,
+          65.78
+        ],
+        [
+          65.92,
+          66.56
+        ],
+        [
+          66.7,
+          67.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s17",
+      "startSec": 68.14,
+      "endSec": 69.01,
+      "speaker": "Brand",
+      "en": "All right, I'm not gonna make it...",
+      "tr": "Tamam, yetişemeyeceğim...",
+      "wordTimings": [
+        [
+          68.14,
+          68.257
+        ],
+        [
+          68.257,
+          68.411
+        ],
+        [
+          68.411,
+          68.507
+        ],
+        [
+          68.507,
+          68.624
+        ],
+        [
+          68.624,
+          68.778
+        ],
+        [
+          68.778,
+          68.914
+        ],
+        [
+          68.914,
+          69.01
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s18",
+      "startSec": 69.34,
+      "endSec": 70.18,
+      "speaker": "Cooper",
+      "en": "Yes, you are!",
+      "tr": "Yetişeceksin!",
+      "wordTimings": [
+        [
+          69.34,
+          69.573
+        ],
+        [
+          69.713,
+          69.946
+        ],
+        [
+          69.946,
+          70.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s19",
+      "startSec": 70.46,
+      "endSec": 73.06,
+      "speaker": "Cooper",
+      "en": "Yes, you are!",
+      "tr": "Yetişeceksin!",
+      "wordTimings": [
+        [
+          70.46,
+          71.28
+        ],
+        [
+          71.42,
+          72.24
+        ],
+        [
+          72.24,
+          73.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s20",
+      "startSec": 77.96,
+      "endSec": 78.86,
+      "speaker": "Cooper",
+      "en": "Come on, CASE has her!",
+      "tr": "Hadi, CASE onu yakaladı!",
+      "wordTimings": [
+        [
+          77.96,
+          78.132
+        ],
+        [
+          78.132,
+          78.253
+        ],
+        [
+          78.393,
+          78.565
+        ],
+        [
+          78.565,
+          78.713
+        ],
+        [
+          78.713,
+          78.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s21",
+      "startSec": 80.2,
+      "endSec": 84.9,
+      "speaker": "Cooper",
+      "en": "Get back here, Doyle! Come on!",
+      "tr": "Buraya gel, Doyle! Hadi!",
+      "wordTimings": [
+        [
+          80.2,
+          80.86
+        ],
+        [
+          80.86,
+          81.63
+        ],
+        [
+          81.63,
+          82.4
+        ],
+        [
+          82.54,
+          83.412
+        ],
+        [
+          83.592,
+          84.362
+        ],
+        [
+          84.362,
+          84.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s22",
+      "startSec": 87.5,
+      "endSec": 89.5,
+      "speaker": "Cooper",
+      "en": "Come on, let's go!",
+      "tr": "Hadi, gidiyoruz!",
+      "wordTimings": [
+        [
+          87.5,
+          88.047
+        ],
+        [
+          88.047,
+          88.43
+        ],
+        [
+          88.57,
+          89.117
+        ],
+        [
+          89.117,
+          89.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s23",
+      "startSec": 101.64,
+      "endSec": 103.24,
+      "speaker": "Cooper",
+      "en": "CASE, get her inside!",
+      "tr": "CASE, onu içeri al!",
+      "wordTimings": [
+        [
+          101.64,
+          102.007
+        ],
+        [
+          102.147,
+          102.462
+        ],
+        [
+          102.462,
+          102.777
+        ],
+        [
+          102.777,
+          103.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s24",
+      "startSec": 117.1,
+      "endSec": 117.64,
+      "speaker": "Cooper",
+      "en": "Close the hatch!",
+      "tr": "Kapağı kapat!",
+      "wordTimings": [
+        [
+          117.1,
+          117.296
+        ],
+        [
+          117.296,
+          117.444
+        ],
+        [
+          117.444,
+          117.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-06-s25",
+      "startSec": 117.68,
+      "endSec": 119.4,
+      "speaker": "Cooper",
+      "en": "Hold on!",
+      "tr": "Tutunun!",
+      "wordTimings": [
+        [
+          117.68,
+          118.691
+        ],
+        [
+          118.691,
+          119.4
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-mov-06-c1",
+      "startSec": 92,
+      "endSec": 101,
+      "kind": "sfx",
+      "en": "[Roaring wave looms overhead]",
+      "tr": "Kükreyen dalga tepelerine yükselir"
+    },
+    {
+      "id": "rm-mov-06-c2",
+      "startSec": 120,
+      "endSec": 144.8,
+      "kind": "sfx",
+      "en": "[Massive wave slams into the Ranger]",
+      "tr": "Dev dalga Ranger'a şiddetle çarpar"
+    }
+  ]
+}

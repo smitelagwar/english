@@ -1,0 +1,642 @@
+{
+  "id": "rm-mov-04",
+  "youtubeId": "i9zjvUywVG8",
+  "srcType": "mc",
+  "audioDurationSec": 165.84,
+  "clipStartSec": 5.34,
+  "clipEndSec": 165.84,
+  "segmentCount": 36,
+  "wordCount": 85,
+  "recoveredWords": 51,
+  "gapSlicesRun": 15,
+  "segments": [
+    {
+      "id": "s1",
+      "startSec": 6.14,
+      "endSec": 7.89,
+      "en": "What",
+      "wordTimings": [
+        [
+          6.14,
+          7.89
+        ]
+      ]
+    },
+    {
+      "id": "s2",
+      "startSec": 10.36,
+      "endSec": 11.5,
+      "en": "Are you doing this too soon?",
+      "wordTimings": [
+        [
+          10.36,
+          10.42
+        ],
+        [
+          10.42,
+          10.62
+        ],
+        [
+          10.62,
+          10.8
+        ],
+        [
+          10.8,
+          11.02
+        ],
+        [
+          11.02,
+          11.4
+        ],
+        [
+          11.4,
+          11.5
+        ]
+      ]
+    },
+    {
+      "id": "s3",
+      "startSec": 11.6,
+      "endSec": 13.42,
+      "en": "I don't, but the dream's for us.",
+      "wordTimings": [
+        [
+          11.6,
+          11.76
+        ],
+        [
+          11.76,
+          12.04
+        ],
+        [
+          12.12,
+          12.28
+        ],
+        [
+          12.28,
+          12.42
+        ],
+        [
+          12.42,
+          12.66
+        ],
+        [
+          12.66,
+          12.88
+        ],
+        [
+          12.88,
+          13.42
+        ]
+      ]
+    },
+    {
+      "id": "s4",
+      "startSec": 13.64,
+      "endSec": 15.07,
+      "en": "Try to keep Sato to wonder wander a a little little bit bit longer.",
+      "wordTimings": [
+        [
+          13.64,
+          13.78
+        ],
+        [
+          13.78,
+          13.9
+        ],
+        [
+          13.9,
+          14.06
+        ],
+        [
+          14.06,
+          14.18
+        ],
+        [
+          14.18,
+          14.32
+        ],
+        [
+          14.32,
+          14.46
+        ],
+        [
+          14.46,
+          14.495
+        ],
+        [
+          14.495,
+          14.56
+        ],
+        [
+          14.56,
+          14.595
+        ],
+        [
+          14.595,
+          14.72
+        ],
+        [
+          14.72,
+          14.755
+        ],
+        [
+          14.755,
+          15
+        ],
+        [
+          15,
+          15.035
+        ],
+        [
+          15.035,
+          15.07
+        ]
+      ]
+    },
+    {
+      "id": "s5",
+      "startSec": 15.07,
+      "endSec": 17,
+      "en": "Longer. We're almost there.",
+      "wordTimings": [
+        [
+          15.07,
+          16.08
+        ],
+        [
+          16.14,
+          16.32
+        ],
+        [
+          16.32,
+          16.58
+        ],
+        [
+          16.58,
+          17
+        ]
+      ]
+    },
+    {
+      "id": "s6",
+      "startSec": 27.62,
+      "endSec": 28.88,
+      "en": "I'm",
+      "wordTimings": [
+        [
+          27.62,
+          28.88
+        ]
+      ]
+    },
+    {
+      "id": "s7",
+      "startSec": 31.26,
+      "endSec": 32.86,
+      "en": "You're scarce.",
+      "wordTimings": [
+        [
+          31.26,
+          31.74
+        ],
+        [
+          31.74,
+          32.86
+        ]
+      ]
+    },
+    {
+      "id": "s8",
+      "startSec": 33.48,
+      "endSec": 35.63,
+      "en": "I am scarce.?",
+      "wordTimings": [
+        [
+          33.48,
+          33.7
+        ],
+        [
+          33.7,
+          33.88
+        ],
+        [
+          33.88,
+          35.63
+        ]
+      ]
+    },
+    {
+      "id": "s9",
+      "startSec": 37.65,
+      "endSec": 38.45,
+      "en": "Aah!",
+      "wordTimings": [
+        [
+          37.65,
+          38.45
+        ]
+      ]
+    },
+    {
+      "id": "s10",
+      "startSec": 39.55,
+      "endSec": 40.45,
+      "en": "Aah!",
+      "wordTimings": [
+        [
+          39.55,
+          40.45
+        ]
+      ]
+    },
+    {
+      "id": "s11",
+      "startSec": 41.27,
+      "endSec": 42.21,
+      "en": "Aah!",
+      "wordTimings": [
+        [
+          41.27,
+          42.21
+        ]
+      ]
+    },
+    {
+      "id": "s12",
+      "startSec": 43.13,
+      "endSec": 43.97,
+      "en": "Aah!",
+      "wordTimings": [
+        [
+          43.13,
+          43.97
+        ]
+      ]
+    },
+    {
+      "id": "s13",
+      "startSec": 46.37,
+      "endSec": 46.41,
+      "en": "Aah!",
+      "wordTimings": [
+        [
+          46.37,
+          46.41
+        ]
+      ]
+    },
+    {
+      "id": "s14",
+      "startSec": 48.42,
+      "endSec": 48.86,
+      "en": "Aah!",
+      "wordTimings": [
+        [
+          48.42,
+          48.86
+        ]
+      ]
+    },
+    {
+      "id": "s15",
+      "startSec": 49.45,
+      "endSec": 50.01,
+      "en": "Stop",
+      "wordTimings": [
+        [
+          49.45,
+          50.01
+        ]
+      ]
+    },
+    {
+      "id": "s16",
+      "startSec": 59.32,
+      "endSec": 63.23,
+      "en": "Stop I'm",
+      "wordTimings": [
+        [
+          59.32,
+          61.07
+        ],
+        [
+          61.81,
+          63.23
+        ]
+      ]
+    },
+    {
+      "id": "s17",
+      "startSec": 76.83,
+      "endSec": 77.16,
+      "en": "I This him!",
+      "wordTimings": [
+        [
+          76.83,
+          76.9
+        ],
+        [
+          76.9,
+          77.06
+        ],
+        [
+          77.06,
+          77.16
+        ]
+      ]
+    },
+    {
+      "id": "s18",
+      "startSec": 77.16,
+      "endSec": 77.56,
+      "en": "Isn't gonna work.",
+      "wordTimings": [
+        [
+          77.16,
+          77.195
+        ],
+        [
+          77.195,
+          77.38
+        ],
+        [
+          77.38,
+          77.56
+        ]
+      ]
+    },
+    {
+      "id": "s19",
+      "startSec": 77.58,
+      "endSec": 79.16,
+      "en": "Wake him up.",
+      "wordTimings": [
+        [
+          77.58,
+          77.68
+        ],
+        [
+          77.68,
+          77.82
+        ],
+        [
+          77.82,
+          79.16
+        ]
+      ]
+    },
+    {
+      "id": "s20",
+      "startSec": 89.88,
+      "endSec": 89.92,
+      "en": "We",
+      "wordTimings": [
+        [
+          89.88,
+          89.92
+        ]
+      ]
+    },
+    {
+      "id": "s21",
+      "startSec": 99,
+      "endSec": 102.04,
+      "en": "Won't wake!",
+      "wordTimings": [
+        [
+          99,
+          100.3
+        ],
+        [
+          100.3,
+          102.04
+        ]
+      ]
+    },
+    {
+      "id": "s22",
+      "startSec": 102.94,
+      "endSec": 102.98,
+      "en": "Give",
+      "wordTimings": [
+        [
+          102.94,
+          102.98
+        ]
+      ]
+    },
+    {
+      "id": "s23",
+      "startSec": 105.44,
+      "endSec": 106.96,
+      "en": "Him the kick!",
+      "wordTimings": [
+        [
+          105.44,
+          106.42
+        ],
+        [
+          106.42,
+          106.64
+        ],
+        [
+          106.64,
+          106.96
+        ]
+      ]
+    },
+    {
+      "id": "s24",
+      "startSec": 107.06,
+      "endSec": 107.96,
+      "en": "What?",
+      "wordTimings": [
+        [
+          107.06,
+          107.96
+        ]
+      ]
+    },
+    {
+      "id": "s25",
+      "startSec": 108.24,
+      "endSec": 109.14,
+      "en": "Duncan!",
+      "wordTimings": [
+        [
+          108.24,
+          109.14
+        ]
+      ]
+    },
+    {
+      "id": "s26",
+      "startSec": 120.83,
+      "endSec": 120.945,
+      "en": "The The End",
+      "wordTimings": [
+        [
+          120.83,
+          120.87
+        ],
+        [
+          120.87,
+          120.91
+        ],
+        [
+          120.91,
+          120.945
+        ]
+      ]
+    },
+    {
+      "id": "s27",
+      "startSec": 140.2,
+      "endSec": 141.16,
+      "en": "The",
+      "wordTimings": [
+        [
+          140.2,
+          141.16
+        ]
+      ]
+    },
+    {
+      "id": "s28",
+      "startSec": 143.74,
+      "endSec": 143.94,
+      "en": "Oh I'm",
+      "wordTimings": [
+        [
+          143.74,
+          143.9
+        ],
+        [
+          143.9,
+          143.94
+        ]
+      ]
+    },
+    {
+      "id": "s29",
+      "startSec": 145.28,
+      "endSec": 145.42,
+      "en": "Going",
+      "wordTimings": [
+        [
+          145.28,
+          145.42
+        ]
+      ]
+    },
+    {
+      "id": "s30",
+      "startSec": 147.06,
+      "endSec": 147.1,
+      "en": "To",
+      "wordTimings": [
+        [
+          147.06,
+          147.1
+        ]
+      ]
+    },
+    {
+      "id": "s31",
+      "startSec": 148.28,
+      "endSec": 150.5,
+      "en": "Get Aah!",
+      "wordTimings": [
+        [
+          148.28,
+          149.5
+        ],
+        [
+          149.82,
+          150.5
+        ]
+      ]
+    },
+    {
+      "id": "s32",
+      "startSec": 150.5,
+      "endSec": 150.535,
+      "en": "You.",
+      "wordTimings": [
+        [
+          150.5,
+          150.535
+        ]
+      ]
+    },
+    {
+      "id": "s33",
+      "startSec": 151.26,
+      "endSec": 151.5,
+      "en": "Aah!",
+      "wordTimings": [
+        [
+          151.26,
+          151.5
+        ]
+      ]
+    },
+    {
+      "id": "s34",
+      "startSec": 151.9,
+      "endSec": 153.06,
+      "en": "Aah!",
+      "wordTimings": [
+        [
+          151.9,
+          153.06
+        ]
+      ]
+    },
+    {
+      "id": "s35",
+      "startSec": 153.7,
+      "endSec": 155.5,
+      "en": "He's out!",
+      "wordTimings": [
+        [
+          153.7,
+          153.94
+        ],
+        [
+          153.94,
+          155.5
+        ]
+      ]
+    },
+    {
+      "id": "s36",
+      "startSec": 162.96,
+      "endSec": 164.255,
+      "en": "I'm sorry, but I'm sorry.",
+      "wordTimings": [
+        [
+          162.96,
+          164.11
+        ],
+        [
+          164.11,
+          164.15
+        ],
+        [
+          164.15,
+          164.185
+        ],
+        [
+          164.185,
+          164.22
+        ],
+        [
+          164.22,
+          164.255
+        ]
+      ]
+    }
+  ]
+}

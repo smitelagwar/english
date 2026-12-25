@@ -1,0 +1,4234 @@
+{
+  "id": "rm-nws-02",
+  "segments": [
+    {
+      "id": "rm-nws-02-s1",
+      "startSec": 1.06,
+      "endSec": 6.4,
+      "speaker": "Narrator",
+      "en": "There's only one way to see the stars while the sun is out, and that's during a total solar eclipse.",
+      "tr": "Güneş tepedeyken yıldızları görmenin tek bir yolu vardır; o da tam bir güneş tutulması sırasındadır.",
+      "wordTimings": [
+        [
+          1.06,
+          1.398
+        ],
+        [
+          1.398,
+          1.667
+        ],
+        [
+          1.667,
+          1.898
+        ],
+        [
+          1.898,
+          2.129
+        ],
+        [
+          2.129,
+          2.317
+        ],
+        [
+          2.317,
+          2.548
+        ],
+        [
+          2.548,
+          2.779
+        ],
+        [
+          2.779,
+          3.084
+        ],
+        [
+          3.084,
+          3.389
+        ],
+        [
+          3.389,
+          3.62
+        ],
+        [
+          3.62,
+          3.851
+        ],
+        [
+          3.851,
+          4.039
+        ],
+        [
+          4.039,
+          4.27
+        ],
+        [
+          4.41,
+          4.641
+        ],
+        [
+          4.641,
+          4.946
+        ],
+        [
+          4.946,
+          5.284
+        ],
+        [
+          5.284,
+          5.424
+        ],
+        [
+          5.424,
+          5.729
+        ],
+        [
+          5.729,
+          6.034
+        ],
+        [
+          6.034,
+          6.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s2",
+      "startSec": 7,
+      "endSec": 11.56,
+      "speaker": "Narrator",
+      "en": "You have to be at the right place at the right time, under a clear sky,",
+      "tr": "Açık bir gökyüzü altında, doğru zamanda doğru yerde olmalısınız,",
+      "wordTimings": [
+        [
+          7,
+          7.263
+        ],
+        [
+          7.263,
+          7.57
+        ],
+        [
+          7.57,
+          7.785
+        ],
+        [
+          7.785,
+          8
+        ],
+        [
+          8,
+          8.215
+        ],
+        [
+          8.215,
+          8.478
+        ],
+        [
+          8.478,
+          8.825
+        ],
+        [
+          8.825,
+          9.172
+        ],
+        [
+          9.172,
+          9.387
+        ],
+        [
+          9.387,
+          9.65
+        ],
+        [
+          9.65,
+          9.997
+        ],
+        [
+          9.997,
+          10.304
+        ],
+        [
+          10.444,
+          10.791
+        ],
+        [
+          10.791,
+          10.95
+        ],
+        [
+          10.95,
+          11.297
+        ],
+        [
+          11.297,
+          11.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s3",
+      "startSec": 12,
+      "endSec": 17.98,
+      "speaker": "Narrator",
+      "en": "Standing somewhere along the narrow path where the moon aligns perfectly between the sun and the earth.",
+      "tr": "Ay'ın Güneş ile Dünya arasında kusursuz biçimde hizalandığı o dar şerit boyunca bir yerde durarak.",
+      "wordTimings": [
+        [
+          12,
+          12.466
+        ],
+        [
+          12.466,
+          12.967
+        ],
+        [
+          12.967,
+          13.321
+        ],
+        [
+          13.321,
+          13.589
+        ],
+        [
+          13.589,
+          13.982
+        ],
+        [
+          13.982,
+          14.294
+        ],
+        [
+          14.294,
+          14.648
+        ],
+        [
+          14.648,
+          14.916
+        ],
+        [
+          14.916,
+          15.228
+        ],
+        [
+          15.228,
+          15.621
+        ],
+        [
+          15.621,
+          16.122
+        ],
+        [
+          16.122,
+          16.553
+        ],
+        [
+          16.553,
+          16.821
+        ],
+        [
+          16.821,
+          17.089
+        ],
+        [
+          17.089,
+          17.357
+        ],
+        [
+          17.357,
+          17.625
+        ],
+        [
+          17.625,
+          17.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s4",
+      "startSec": 18.1,
+      "endSec": 24.12,
+      "speaker": "Narrator",
+      "en": "When the moon passes in front of the sun's disk, it darkens the sky just enough for distant stars to become visible.",
+      "tr": "Ay Güneş diskinin önünden geçerken gökyüzünü uzak yıldızların görünür olabileceği kadar karartır.",
+      "wordTimings": [
+        [
+          18.1,
+          18.364
+        ],
+        [
+          18.364,
+          18.59
+        ],
+        [
+          18.59,
+          18.854
+        ],
+        [
+          18.854,
+          19.186
+        ],
+        [
+          19.186,
+          19.371
+        ],
+        [
+          19.371,
+          19.67
+        ],
+        [
+          19.67,
+          19.855
+        ],
+        [
+          19.855,
+          20.081
+        ],
+        [
+          20.081,
+          20.345
+        ],
+        [
+          20.345,
+          20.609
+        ],
+        [
+          20.749,
+          20.934
+        ],
+        [
+          20.934,
+          21.298
+        ],
+        [
+          21.298,
+          21.524
+        ],
+        [
+          21.524,
+          21.75
+        ],
+        [
+          21.75,
+          22.014
+        ],
+        [
+          22.014,
+          22.346
+        ],
+        [
+          22.346,
+          22.572
+        ],
+        [
+          22.572,
+          22.936
+        ],
+        [
+          22.936,
+          23.235
+        ],
+        [
+          23.235,
+          23.42
+        ],
+        [
+          23.42,
+          23.752
+        ],
+        [
+          23.752,
+          24.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s5",
+      "startSec": 24.72,
+      "endSec": 29.16,
+      "speaker": "Narrator",
+      "en": "There have been many photos of total solar eclipses, but this one is special.",
+      "tr": "Tam güneş tutulmalarının pek çok fotoğrafı çekildi ama bu fotoğraf çok özel.",
+      "wordTimings": [
+        [
+          24.72,
+          25.053
+        ],
+        [
+          25.053,
+          25.347
+        ],
+        [
+          25.347,
+          25.641
+        ],
+        [
+          25.641,
+          25.935
+        ],
+        [
+          25.935,
+          26.304
+        ],
+        [
+          26.304,
+          26.51
+        ],
+        [
+          26.51,
+          26.843
+        ],
+        [
+          26.843,
+          27.176
+        ],
+        [
+          27.176,
+          27.614
+        ],
+        [
+          27.754,
+          28.006
+        ],
+        [
+          28.006,
+          28.3
+        ],
+        [
+          28.3,
+          28.552
+        ],
+        [
+          28.552,
+          28.758
+        ],
+        [
+          28.758,
+          29.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s6",
+      "startSec": 29.76,
+      "endSec": 37.24,
+      "speaker": "Narrator",
+      "en": "It helped prove a radical idea that redefined gravity and turned Albert Einstein into a celebrity.",
+      "tr": "Kütle çekimini yeniden tanımlayan radikal bir fikri kanıtlamaya yardımcı oldu ve Albert Einstein'ı bir dünya ünlüsüne dönüştürdü.",
+      "wordTimings": [
+        [
+          29.76,
+          30.052
+        ],
+        [
+          30.052,
+          30.576
+        ],
+        [
+          30.576,
+          31.048
+        ],
+        [
+          31.048,
+          31.264
+        ],
+        [
+          31.264,
+          31.838
+        ],
+        [
+          31.838,
+          32.254
+        ],
+        [
+          32.254,
+          32.67
+        ],
+        [
+          32.67,
+          33.338
+        ],
+        [
+          33.338,
+          33.912
+        ],
+        [
+          33.912,
+          34.269
+        ],
+        [
+          34.269,
+          34.793
+        ],
+        [
+          34.793,
+          35.317
+        ],
+        [
+          35.317,
+          35.939
+        ],
+        [
+          35.939,
+          36.355
+        ],
+        [
+          36.355,
+          36.571
+        ],
+        [
+          36.571,
+          37.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s7",
+      "startSec": 38.44,
+      "endSec": 41.68,
+      "speaker": "Narrator",
+      "en": "Because the stars in this photo aren't where they're supposed to be.",
+      "tr": "Çünkü bu fotoğraftaki yıldızlar olmaları gereken yerde değiller.",
+      "wordTimings": [
+        [
+          38.44,
+          38.794
+        ],
+        [
+          38.794,
+          39.014
+        ],
+        [
+          39.014,
+          39.305
+        ],
+        [
+          39.305,
+          39.485
+        ],
+        [
+          39.485,
+          39.742
+        ],
+        [
+          39.742,
+          40.033
+        ],
+        [
+          40.033,
+          40.324
+        ],
+        [
+          40.324,
+          40.615
+        ],
+        [
+          40.615,
+          40.938
+        ],
+        [
+          40.938,
+          41.321
+        ],
+        [
+          41.321,
+          41.501
+        ],
+        [
+          41.501,
+          41.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s8",
+      "startSec": 45.9,
+      "endSec": 51.85,
+      "speaker": "Narrator",
+      "en": "Isaac Newton laid the foundation for understanding the physical universe in the Principia, published in 1687.",
+      "tr": "Isaac Newton, 1687'de yayımlanan Principia adlı eserinde fiziksel evreni anlamanın temelini attı.",
+      "wordTimings": [
+        [
+          45.9,
+          46.244
+        ],
+        [
+          46.244,
+          46.626
+        ],
+        [
+          46.626,
+          46.929
+        ],
+        [
+          46.929,
+          47.189
+        ],
+        [
+          47.189,
+          47.708
+        ],
+        [
+          47.708,
+          47.968
+        ],
+        [
+          47.968,
+          48.58
+        ],
+        [
+          48.58,
+          48.84
+        ],
+        [
+          48.84,
+          49.293
+        ],
+        [
+          49.293,
+          49.746
+        ],
+        [
+          49.746,
+          49.959
+        ],
+        [
+          49.959,
+          50.219
+        ],
+        [
+          50.219,
+          50.706
+        ],
+        [
+          50.846,
+          51.333
+        ],
+        [
+          51.333,
+          51.546
+        ],
+        [
+          51.546,
+          51.85
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s9",
+      "startSec": 52.34,
+      "endSec": 58.7,
+      "speaker": "Narrator",
+      "en": "In it, he defined gravity as a force of attraction that draws massive objects, like stars and planets,",
+      "tr": "Bu eserde kütle çekimini, yıldızlar ve gezegenler gibi büyük kütleli cisimleri birbirine doğru çeken",
+      "wordTimings": [
+        [
+          52.34,
+          52.566
+        ],
+        [
+          52.566,
+          52.792
+        ],
+        [
+          52.932,
+          53.158
+        ],
+        [
+          53.158,
+          53.602
+        ],
+        [
+          53.602,
+          54.046
+        ],
+        [
+          54.046,
+          54.272
+        ],
+        [
+          54.272,
+          54.439
+        ],
+        [
+          54.439,
+          54.804
+        ],
+        [
+          54.804,
+          55.03
+        ],
+        [
+          55.03,
+          55.581
+        ],
+        [
+          55.581,
+          55.903
+        ],
+        [
+          55.903,
+          56.268
+        ],
+        [
+          56.268,
+          56.712
+        ],
+        [
+          56.712,
+          57.156
+        ],
+        [
+          57.296,
+          57.618
+        ],
+        [
+          57.618,
+          57.983
+        ],
+        [
+          57.983,
+          58.259
+        ],
+        [
+          58.259,
+          58.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s10",
+      "startSec": 58.92,
+      "endSec": 61.58,
+      "speaker": "Narrator",
+      "en": "Toward each other, and keeps them in orbit.",
+      "tr": "Ve onları yörüngede tutan bir çekim kuvveti olarak tanımladı.",
+      "wordTimings": [
+        [
+          58.92,
+          59.306
+        ],
+        [
+          59.306,
+          59.613
+        ],
+        [
+          59.613,
+          59.96
+        ],
+        [
+          60.1,
+          60.363
+        ],
+        [
+          60.363,
+          60.71
+        ],
+        [
+          60.71,
+          61.017
+        ],
+        [
+          61.017,
+          61.232
+        ],
+        [
+          61.232,
+          61.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s11",
+      "startSec": 62.1,
+      "endSec": 67.44,
+      "speaker": "Narrator",
+      "en": "And for more than 200 years, gravity was defined this way, as an attracting force.",
+      "tr": "Ve 200 yılı aşkın bir süre boyunca kütle çekimi bu şekilde, bir çekim kuvveti olarak tanımlandı.",
+      "wordTimings": [
+        [
+          62.1,
+          62.381
+        ],
+        [
+          62.381,
+          62.662
+        ],
+        [
+          62.662,
+          62.99
+        ],
+        [
+          62.99,
+          63.318
+        ],
+        [
+          63.318,
+          63.599
+        ],
+        [
+          63.599,
+          63.971
+        ],
+        [
+          64.111,
+          64.563
+        ],
+        [
+          64.563,
+          64.844
+        ],
+        [
+          64.844,
+          65.296
+        ],
+        [
+          65.296,
+          65.624
+        ],
+        [
+          65.624,
+          65.905
+        ],
+        [
+          66.045,
+          66.275
+        ],
+        [
+          66.275,
+          66.505
+        ],
+        [
+          66.505,
+          67.067
+        ],
+        [
+          67.067,
+          67.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s12",
+      "startSec": 67.64,
+      "endSec": 71.98,
+      "speaker": "Narrator",
+      "en": "But Albert Einstein saw gravity as something completely different.",
+      "tr": "Ancak Albert Einstein kütle çekimini tamamen farklı bir şey olarak görüyordu.",
+      "wordTimings": [
+        [
+          67.64,
+          67.965
+        ],
+        [
+          67.965,
+          68.441
+        ],
+        [
+          68.441,
+          69.006
+        ],
+        [
+          69.006,
+          69.331
+        ],
+        [
+          69.331,
+          69.853
+        ],
+        [
+          69.853,
+          70.118
+        ],
+        [
+          70.118,
+          70.725
+        ],
+        [
+          70.725,
+          71.373
+        ],
+        [
+          71.373,
+          71.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s13",
+      "startSec": 72.64,
+      "endSec": 79.62,
+      "speaker": "Narrator",
+      "en": "According to his theory of general relativity, which he published in 1915, gravity isn't a force between objects in space.",
+      "tr": "1915'te yayımladığı genel görelilik kuramına göre kütle çekimi uzaydaki cisimler arasında bir kuvvet değildir.",
+      "wordTimings": [
+        [
+          72.64,
+          73.129
+        ],
+        [
+          73.129,
+          73.343
+        ],
+        [
+          73.343,
+          73.605
+        ],
+        [
+          73.605,
+          73.989
+        ],
+        [
+          73.989,
+          74.203
+        ],
+        [
+          74.203,
+          74.623
+        ],
+        [
+          74.623,
+          75.145
+        ],
+        [
+          75.285,
+          75.63
+        ],
+        [
+          75.63,
+          75.844
+        ],
+        [
+          75.844,
+          76.333
+        ],
+        [
+          76.333,
+          76.547
+        ],
+        [
+          76.547,
+          76.852
+        ],
+        [
+          76.992,
+          77.412
+        ],
+        [
+          77.412,
+          77.717
+        ],
+        [
+          77.717,
+          77.875
+        ],
+        [
+          77.875,
+          78.22
+        ],
+        [
+          78.22,
+          78.64
+        ],
+        [
+          78.64,
+          79.06
+        ],
+        [
+          79.06,
+          79.274
+        ],
+        [
+          79.274,
+          79.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s14",
+      "startSec": 80,
+      "endSec": 83.68,
+      "speaker": "Narrator",
+      "en": "It's the influence of objects on the shape of space itself.",
+      "tr": "Cisimlerin bizzat uzayın şekli üzerindeki etkisidir.",
+      "wordTimings": [
+        [
+          80,
+          80.282
+        ],
+        [
+          80.282,
+          80.564
+        ],
+        [
+          80.564,
+          81.092
+        ],
+        [
+          81.092,
+          81.323
+        ],
+        [
+          81.323,
+          81.777
+        ],
+        [
+          81.777,
+          82.008
+        ],
+        [
+          82.008,
+          82.29
+        ],
+        [
+          82.29,
+          82.663
+        ],
+        [
+          82.663,
+          82.894
+        ],
+        [
+          82.894,
+          83.267
+        ],
+        [
+          83.267,
+          83.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s15",
+      "startSec": 84,
+      "endSec": 88.6,
+      "speaker": "Narrator",
+      "en": "According to Einstein, massive objects, like the sun, bend the space around them.",
+      "tr": "Einstein'a göre Güneş gibi büyük kütleli cisimler etraflarındaki uzayı büker.",
+      "wordTimings": [
+        [
+          84,
+          84.462
+        ],
+        [
+          84.462,
+          84.664
+        ],
+        [
+          84.664,
+          85.094
+        ],
+        [
+          85.234,
+          85.631
+        ],
+        [
+          85.631,
+          86.028
+        ],
+        [
+          86.168,
+          86.456
+        ],
+        [
+          86.456,
+          86.703
+        ],
+        [
+          86.703,
+          86.95
+        ],
+        [
+          87.09,
+          87.378
+        ],
+        [
+          87.378,
+          87.625
+        ],
+        [
+          87.625,
+          87.951
+        ],
+        [
+          87.951,
+          88.313
+        ],
+        [
+          88.313,
+          88.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s16",
+      "startSec": 88.8,
+      "endSec": 95.1,
+      "speaker": "Narrator",
+      "en": "So when a smaller object moves in a straight line along this space, it gets diverted because of the curve caused by",
+      "tr": "Dolayısıyla daha küçük bir cisim bu uzay boyunca düz bir çizgide ilerlerken, daha büyük cismin kütlesinin yarattığı",
+      "wordTimings": [
+        [
+          88.8,
+          88.995
+        ],
+        [
+          88.995,
+          89.273
+        ],
+        [
+          89.273,
+          89.417
+        ],
+        [
+          89.417,
+          89.8
+        ],
+        [
+          89.8,
+          90.149
+        ],
+        [
+          90.149,
+          90.463
+        ],
+        [
+          90.463,
+          90.658
+        ],
+        [
+          90.658,
+          90.802
+        ],
+        [
+          90.802,
+          91.216
+        ],
+        [
+          91.216,
+          91.494
+        ],
+        [
+          91.494,
+          91.808
+        ],
+        [
+          91.808,
+          92.086
+        ],
+        [
+          92.086,
+          92.4
+        ],
+        [
+          92.54,
+          92.735
+        ],
+        [
+          92.735,
+          93.013
+        ],
+        [
+          93.013,
+          93.427
+        ],
+        [
+          93.427,
+          93.81
+        ],
+        [
+          93.81,
+          94.005
+        ],
+        [
+          94.005,
+          94.243
+        ],
+        [
+          94.243,
+          94.557
+        ],
+        [
+          94.557,
+          94.906
+        ],
+        [
+          94.906,
+          95.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s17",
+      "startSec": 95.1,
+      "endSec": 97.12,
+      "speaker": "Narrator",
+      "en": "The mass of the larger object.",
+      "tr": "Eğrilik yüzünden yolundan sapar.",
+      "wordTimings": [
+        [
+          95.1,
+          95.392
+        ],
+        [
+          95.392,
+          95.733
+        ],
+        [
+          95.733,
+          95.972
+        ],
+        [
+          95.972,
+          96.264
+        ],
+        [
+          96.264,
+          96.692
+        ],
+        [
+          96.692,
+          97.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s18",
+      "startSec": 97.34,
+      "endSec": 99.94,
+      "speaker": "Narrator",
+      "en": "That puts one object in orbit around the other.",
+      "tr": "Bu da bir cismi diğerinin yörüngesine sokar.",
+      "wordTimings": [
+        [
+          97.34,
+          97.623
+        ],
+        [
+          97.623,
+          97.906
+        ],
+        [
+          97.906,
+          98.148
+        ],
+        [
+          98.148,
+          98.504
+        ],
+        [
+          98.504,
+          98.702
+        ],
+        [
+          98.702,
+          99.022
+        ],
+        [
+          99.022,
+          99.378
+        ],
+        [
+          99.378,
+          99.62
+        ],
+        [
+          99.62,
+          99.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s19",
+      "startSec": 100.18,
+      "endSec": 104.74,
+      "speaker": "Narrator",
+      "en": "And if Einstein was right, then the same curve would divert the path of light as well.",
+      "tr": "Ve Einstein haklıysa, aynı eğrilik ışığın yolunu da saptıracaktır.",
+      "wordTimings": [
+        [
+          100.18,
+          100.405
+        ],
+        [
+          100.405,
+          100.589
+        ],
+        [
+          100.589,
+          100.981
+        ],
+        [
+          100.981,
+          101.206
+        ],
+        [
+          101.206,
+          101.504
+        ],
+        [
+          101.644,
+          101.907
+        ],
+        [
+          101.907,
+          102.132
+        ],
+        [
+          102.132,
+          102.395
+        ],
+        [
+          102.395,
+          102.693
+        ],
+        [
+          102.693,
+          102.991
+        ],
+        [
+          102.991,
+          103.322
+        ],
+        [
+          103.322,
+          103.547
+        ],
+        [
+          103.547,
+          103.81
+        ],
+        [
+          103.81,
+          103.994
+        ],
+        [
+          103.994,
+          104.292
+        ],
+        [
+          104.292,
+          104.476
+        ],
+        [
+          104.476,
+          104.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s20",
+      "startSec": 105.02,
+      "endSec": 110,
+      "speaker": "Narrator",
+      "en": "Meaning, if you observe distant stars through a telescope on Earth while the sun is in front of them,",
+      "tr": "Yani Güneş önlerindeyken Dünya'daki bir teleskopla uzak yıldızları gözlemlerseniz,",
+      "wordTimings": [
+        [
+          105.02,
+          105.367
+        ],
+        [
+          105.507,
+          105.683
+        ],
+        [
+          105.683,
+          105.899
+        ],
+        [
+          105.899,
+          106.246
+        ],
+        [
+          106.246,
+          106.593
+        ],
+        [
+          106.593,
+          106.878
+        ],
+        [
+          106.878,
+          107.225
+        ],
+        [
+          107.225,
+          107.356
+        ],
+        [
+          107.356,
+          107.759
+        ],
+        [
+          107.759,
+          107.935
+        ],
+        [
+          107.935,
+          108.22
+        ],
+        [
+          108.22,
+          108.505
+        ],
+        [
+          108.505,
+          108.721
+        ],
+        [
+          108.721,
+          108.937
+        ],
+        [
+          108.937,
+          109.113
+        ],
+        [
+          109.113,
+          109.289
+        ],
+        [
+          109.289,
+          109.574
+        ],
+        [
+          109.574,
+          109.75
+        ],
+        [
+          109.75,
+          110
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s21",
+      "startSec": 110.2,
+      "endSec": 115.16,
+      "speaker": "Narrator",
+      "en": "Their light, deflected by the sun's gravity, would make them appear slightly out of position.",
+      "tr": "Güneş'in kütle çekimiyle sapan ışıkları, onların gerçek konumlarından hafifçe kaymış görünmesine neden olur.",
+      "wordTimings": [
+        [
+          110.2,
+          110.517
+        ],
+        [
+          110.517,
+          110.834
+        ],
+        [
+          110.974,
+          111.422
+        ],
+        [
+          111.422,
+          111.618
+        ],
+        [
+          111.618,
+          111.858
+        ],
+        [
+          111.858,
+          112.138
+        ],
+        [
+          112.138,
+          112.523
+        ],
+        [
+          112.663,
+          112.98
+        ],
+        [
+          112.98,
+          113.26
+        ],
+        [
+          113.26,
+          113.54
+        ],
+        [
+          113.54,
+          113.892
+        ],
+        [
+          113.892,
+          114.309
+        ],
+        [
+          114.309,
+          114.549
+        ],
+        [
+          114.549,
+          114.745
+        ],
+        [
+          114.745,
+          115.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s22",
+      "startSec": 115.76,
+      "endSec": 121.44,
+      "speaker": "Narrator",
+      "en": "It was a revolutionary idea, but there was a big conflict keeping Einstein from testing it.",
+      "tr": "Bu devrim niteliğinde bir fikirdi ancak Einstein'ın bunu test etmesini engelleyen büyük bir çatışma vardı.",
+      "wordTimings": [
+        [
+          115.76,
+          115.992
+        ],
+        [
+          115.992,
+          116.275
+        ],
+        [
+          116.275,
+          116.447
+        ],
+        [
+          116.447,
+          117.114
+        ],
+        [
+          117.114,
+          117.445
+        ],
+        [
+          117.585,
+          117.868
+        ],
+        [
+          117.868,
+          118.242
+        ],
+        [
+          118.242,
+          118.525
+        ],
+        [
+          118.525,
+          118.697
+        ],
+        [
+          118.697,
+          118.98
+        ],
+        [
+          118.98,
+          119.473
+        ],
+        [
+          119.473,
+          119.928
+        ],
+        [
+          119.928,
+          120.421
+        ],
+        [
+          120.421,
+          120.752
+        ],
+        [
+          120.752,
+          121.207
+        ],
+        [
+          121.207,
+          121.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s23",
+      "startSec": 122.98,
+      "endSec": 124.42,
+      "speaker": "Narrator",
+      "en": "The world was at war.",
+      "tr": "Dünya savaştaydı.",
+      "wordTimings": [
+        [
+          122.98,
+          123.26
+        ],
+        [
+          123.26,
+          123.63
+        ],
+        [
+          123.63,
+          123.91
+        ],
+        [
+          123.91,
+          124.139
+        ],
+        [
+          124.139,
+          124.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s24",
+      "startSec": 124.96,
+      "endSec": 131.16,
+      "speaker": "Narrator",
+      "en": "Einstein lived in Germany at the time, but his work landed in the hands of a British astrophysicist Arthur Eddington.",
+      "tr": "Einstein o sırada Almanya'da yaşıyordu ama çalışması Britanyalı astrofizikçi Arthur Eddington'ın eline geçti.",
+      "wordTimings": [
+        [
+          124.96,
+          125.381
+        ],
+        [
+          125.381,
+          125.7
+        ],
+        [
+          125.7,
+          125.898
+        ],
+        [
+          125.898,
+          126.286
+        ],
+        [
+          126.286,
+          126.484
+        ],
+        [
+          126.484,
+          126.726
+        ],
+        [
+          126.726,
+          127.008
+        ],
+        [
+          127.148,
+          127.39
+        ],
+        [
+          127.39,
+          127.632
+        ],
+        [
+          127.632,
+          127.914
+        ],
+        [
+          127.914,
+          128.269
+        ],
+        [
+          128.269,
+          128.467
+        ],
+        [
+          128.467,
+          128.709
+        ],
+        [
+          128.709,
+          129.028
+        ],
+        [
+          129.028,
+          129.226
+        ],
+        [
+          129.226,
+          129.372
+        ],
+        [
+          129.372,
+          129.76
+        ],
+        [
+          129.76,
+          130.356
+        ],
+        [
+          130.356,
+          130.711
+        ],
+        [
+          130.711,
+          131.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s25",
+      "startSec": 131.78,
+      "endSec": 136.58,
+      "speaker": "Narrator",
+      "en": "Even though they were on opposing sides of the war, Eddington, along with astronomer Frank Dyson,",
+      "tr": "Savaşın karşı saflarında olmalarına rağmen Eddington, gök bilimci Frank Dyson ile birlikte,",
+      "wordTimings": [
+        [
+          131.78,
+          132.035
+        ],
+        [
+          132.035,
+          132.356
+        ],
+        [
+          132.356,
+          132.611
+        ],
+        [
+          132.611,
+          132.866
+        ],
+        [
+          132.866,
+          133.045
+        ],
+        [
+          133.045,
+          133.426
+        ],
+        [
+          133.426,
+          133.715
+        ],
+        [
+          133.715,
+          133.894
+        ],
+        [
+          133.894,
+          134.113
+        ],
+        [
+          134.113,
+          134.332
+        ],
+        [
+          134.472,
+          134.881
+        ],
+        [
+          135.021,
+          135.31
+        ],
+        [
+          135.31,
+          135.565
+        ],
+        [
+          135.565,
+          136.002
+        ],
+        [
+          136.002,
+          136.291
+        ],
+        [
+          136.291,
+          136.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s26",
+      "startSec": 136.86,
+      "endSec": 138.77,
+      "speaker": "Narrator",
+      "en": "Set out to test the theory.",
+      "tr": "Kuramı test etmek üzere yola çıktı.",
+      "wordTimings": [
+        [
+          136.86,
+          137.156
+        ],
+        [
+          137.156,
+          137.452
+        ],
+        [
+          137.452,
+          137.694
+        ],
+        [
+          137.694,
+          138.039
+        ],
+        [
+          138.039,
+          138.335
+        ],
+        [
+          138.335,
+          138.77
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s27",
+      "startSec": 138.98,
+      "endSec": 141.39,
+      "speaker": "Narrator",
+      "en": "They would photograph a total solar eclipse.",
+      "tr": "Tam bir güneş tutulmasının fotoğrafını çekeceklerdi.",
+      "wordTimings": [
+        [
+          138.98,
+          139.281
+        ],
+        [
+          139.281,
+          139.622
+        ],
+        [
+          139.622,
+          140.137
+        ],
+        [
+          140.137,
+          140.293
+        ],
+        [
+          140.293,
+          140.634
+        ],
+        [
+          140.634,
+          140.975
+        ],
+        [
+          140.975,
+          141.39
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s28",
+      "startSec": 141.72,
+      "endSec": 147.68,
+      "speaker": "Narrator",
+      "en": "They needed to compare the position of a cluster of stars in the night sky with a photograph of the same stars",
+      "tr": "Gece gökyüzündeki bir yıldız kümesinin konumunu, aynı yıldızların bir tutulma sırasındaki fotoğrafıyla karşılaştırmaları gerekiyordu.",
+      "wordTimings": [
+        [
+          141.72,
+          141.996
+        ],
+        [
+          141.996,
+          142.343
+        ],
+        [
+          142.343,
+          142.536
+        ],
+        [
+          142.536,
+          142.916
+        ],
+        [
+          142.916,
+          143.153
+        ],
+        [
+          143.153,
+          143.565
+        ],
+        [
+          143.565,
+          143.758
+        ],
+        [
+          143.758,
+          143.901
+        ],
+        [
+          143.901,
+          144.281
+        ],
+        [
+          144.281,
+          144.474
+        ],
+        [
+          144.474,
+          144.787
+        ],
+        [
+          144.787,
+          144.98
+        ],
+        [
+          144.98,
+          145.217
+        ],
+        [
+          145.217,
+          145.53
+        ],
+        [
+          145.53,
+          145.767
+        ],
+        [
+          145.767,
+          146.043
+        ],
+        [
+          146.043,
+          146.186
+        ],
+        [
+          146.186,
+          146.658
+        ],
+        [
+          146.658,
+          146.851
+        ],
+        [
+          146.851,
+          147.088
+        ],
+        [
+          147.088,
+          147.364
+        ],
+        [
+          147.364,
+          147.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s29",
+      "startSec": 147.68,
+      "endSec": 154.58,
+      "speaker": "Narrator",
+      "en": "During an eclipse, if the stars' apparent positions had shifted, it would prove that starlight was traveling through space curved by the sun.",
+      "tr": "Bir tutulma sırasında yıldızların görünen konumları kaymışsa, bu, yıldız ışığının Güneş'in büktüğü uzaydan geçtiğini kanıtlayacaktı.",
+      "wordTimings": [
+        [
+          147.68,
+          148.006
+        ],
+        [
+          148.006,
+          148.187
+        ],
+        [
+          148.187,
+          148.544
+        ],
+        [
+          148.684,
+          148.865
+        ],
+        [
+          148.865,
+          149.087
+        ],
+        [
+          149.087,
+          149.38
+        ],
+        [
+          149.38,
+          149.766
+        ],
+        [
+          149.766,
+          150.181
+        ],
+        [
+          150.181,
+          150.403
+        ],
+        [
+          150.403,
+          150.76
+        ],
+        [
+          150.9,
+          151.081
+        ],
+        [
+          151.081,
+          151.374
+        ],
+        [
+          151.374,
+          151.667
+        ],
+        [
+          151.667,
+          151.926
+        ],
+        [
+          151.926,
+          152.341
+        ],
+        [
+          152.341,
+          152.563
+        ],
+        [
+          152.563,
+          152.978
+        ],
+        [
+          152.978,
+          153.335
+        ],
+        [
+          153.335,
+          153.628
+        ],
+        [
+          153.628,
+          153.954
+        ],
+        [
+          153.954,
+          154.135
+        ],
+        [
+          154.135,
+          154.357
+        ],
+        [
+          154.357,
+          154.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s30",
+      "startSec": 154.58,
+      "endSec": 159.62,
+      "speaker": "Narrator",
+      "en": "Sun's gravity. The May 1919 eclipse was the ideal one for this experiment.",
+      "tr": "Mayıs 1919 tutulması bu deney için ideal olandı.",
+      "wordTimings": [
+        [
+          154.58,
+          154.934
+        ],
+        [
+          154.934,
+          155.421
+        ],
+        [
+          155.601,
+          155.904
+        ],
+        [
+          155.904,
+          156.207
+        ],
+        [
+          156.207,
+          156.561
+        ],
+        [
+          156.561,
+          157.048
+        ],
+        [
+          157.048,
+          157.351
+        ],
+        [
+          157.351,
+          157.654
+        ],
+        [
+          157.654,
+          158.055
+        ],
+        [
+          158.055,
+          158.358
+        ],
+        [
+          158.358,
+          158.661
+        ],
+        [
+          158.661,
+          159.015
+        ],
+        [
+          159.015,
+          159.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s31",
+      "startSec": 159.72,
+      "endSec": 165.86,
+      "speaker": "Narrator",
+      "en": "The sun would be in front of a very dense cluster of stars, the Hyades, and that meant multiple bright stars would",
+      "tr": "Güneş çok yoğun bir yıldız kümesi olan Hyades'in tam önünde olacaktı; bu da tutulma sırasında pek çok parlak yıldızın",
+      "wordTimings": [
+        [
+          159.72,
+          159.948
+        ],
+        [
+          159.948,
+          160.176
+        ],
+        [
+          160.176,
+          160.477
+        ],
+        [
+          160.477,
+          160.663
+        ],
+        [
+          160.663,
+          160.849
+        ],
+        [
+          160.849,
+          161.15
+        ],
+        [
+          161.15,
+          161.336
+        ],
+        [
+          161.336,
+          161.474
+        ],
+        [
+          161.474,
+          161.74
+        ],
+        [
+          161.74,
+          162.041
+        ],
+        [
+          162.041,
+          162.407
+        ],
+        [
+          162.407,
+          162.593
+        ],
+        [
+          162.593,
+          162.894
+        ],
+        [
+          163.034,
+          163.262
+        ],
+        [
+          163.262,
+          163.596
+        ],
+        [
+          163.736,
+          163.964
+        ],
+        [
+          163.964,
+          164.23
+        ],
+        [
+          164.23,
+          164.531
+        ],
+        [
+          164.531,
+          164.927
+        ],
+        [
+          164.927,
+          165.261
+        ],
+        [
+          165.261,
+          165.562
+        ],
+        [
+          165.562,
+          165.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s32",
+      "startSec": 165.86,
+      "endSec": 167.48,
+      "speaker": "Narrator",
+      "en": "Be visible during the eclipse.",
+      "tr": "Görünür olacağı anlamına geliyordu.",
+      "wordTimings": [
+        [
+          165.86,
+          166.064
+        ],
+        [
+          166.064,
+          166.465
+        ],
+        [
+          166.465,
+          166.831
+        ],
+        [
+          166.831,
+          167.08
+        ],
+        [
+          167.08,
+          167.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s33",
+      "startSec": 167.84,
+      "endSec": 174.58,
+      "speaker": "Narrator",
+      "en": "Planning began in 1917 and a couple of years later, two expeditions departed England, one led by Eddington,",
+      "tr": "Planlama 1917'de başladı ve birkaç yıl sonra İngiltere'den iki keşif ekibi yola çıktı; Eddington'ın liderliğindeki ekip",
+      "wordTimings": [
+        [
+          167.84,
+          168.335
+        ],
+        [
+          168.335,
+          168.71
+        ],
+        [
+          168.71,
+          168.942
+        ],
+        [
+          168.942,
+          169.273
+        ],
+        [
+          169.273,
+          169.557
+        ],
+        [
+          169.557,
+          169.729
+        ],
+        [
+          169.729,
+          170.146
+        ],
+        [
+          170.146,
+          170.378
+        ],
+        [
+          170.378,
+          170.753
+        ],
+        [
+          170.753,
+          171.128
+        ],
+        [
+          171.268,
+          171.552
+        ],
+        [
+          171.552,
+          172.154
+        ],
+        [
+          172.154,
+          172.649
+        ],
+        [
+          172.649,
+          173.106
+        ],
+        [
+          173.246,
+          173.53
+        ],
+        [
+          173.53,
+          173.814
+        ],
+        [
+          173.814,
+          174.046
+        ],
+        [
+          174.046,
+          174.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s34",
+      "startSec": 174.66,
+      "endSec": 179.54,
+      "speaker": "Narrator",
+      "en": "Went to the island of Principe in West Africa, and the other headed to Sobral, Brazil,",
+      "tr": "Batı Afrika'daki Principe Adası'na, diğeri ise Brezilya'nın Sobral kentine gitti;",
+      "wordTimings": [
+        [
+          174.66,
+          174.942
+        ],
+        [
+          174.942,
+          175.14
+        ],
+        [
+          175.14,
+          175.382
+        ],
+        [
+          175.382,
+          175.737
+        ],
+        [
+          175.737,
+          175.935
+        ],
+        [
+          175.935,
+          176.356
+        ],
+        [
+          176.356,
+          176.554
+        ],
+        [
+          176.554,
+          176.836
+        ],
+        [
+          176.836,
+          177.191
+        ],
+        [
+          177.331,
+          177.573
+        ],
+        [
+          177.573,
+          177.815
+        ],
+        [
+          177.815,
+          178.135
+        ],
+        [
+          178.135,
+          178.49
+        ],
+        [
+          178.49,
+          178.688
+        ],
+        [
+          178.688,
+          179.043
+        ],
+        [
+          179.183,
+          179.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s35",
+      "startSec": 179.7,
+      "endSec": 183.88,
+      "speaker": "Narrator",
+      "en": "Two locations that were in the path of the eclipse and had favorable climates.",
+      "tr": "Tutulma hattında yer alan ve elverişli iklime sahip iki konum.",
+      "wordTimings": [
+        [
+          179.7,
+          179.943
+        ],
+        [
+          179.943,
+          180.397
+        ],
+        [
+          180.397,
+          180.68
+        ],
+        [
+          180.68,
+          180.963
+        ],
+        [
+          180.963,
+          181.161
+        ],
+        [
+          181.161,
+          181.404
+        ],
+        [
+          181.404,
+          181.687
+        ],
+        [
+          181.687,
+          181.885
+        ],
+        [
+          181.885,
+          182.128
+        ],
+        [
+          182.128,
+          182.518
+        ],
+        [
+          182.518,
+          182.761
+        ],
+        [
+          182.761,
+          183.004
+        ],
+        [
+          183.004,
+          183.458
+        ],
+        [
+          183.458,
+          183.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s36",
+      "startSec": 184.14,
+      "endSec": 190,
+      "speaker": "Narrator",
+      "en": "Each group traveled with powerful photographic telescopes that could record detailed photos of space on the glass plates.",
+      "tr": "Her grup, cam plakalar üzerine uzayın ayrıntılı fotoğraflarını kaydedebilen güçlü fotoğraf teleskoplarıyla yolculuk etti.",
+      "wordTimings": [
+        [
+          184.14,
+          184.41
+        ],
+        [
+          184.41,
+          184.716
+        ],
+        [
+          184.716,
+          185.12
+        ],
+        [
+          185.12,
+          185.39
+        ],
+        [
+          185.39,
+          185.794
+        ],
+        [
+          185.794,
+          186.313
+        ],
+        [
+          186.313,
+          186.776
+        ],
+        [
+          186.776,
+          187.046
+        ],
+        [
+          187.046,
+          187.352
+        ],
+        [
+          187.352,
+          187.692
+        ],
+        [
+          187.692,
+          188.096
+        ],
+        [
+          188.096,
+          188.436
+        ],
+        [
+          188.436,
+          188.625
+        ],
+        [
+          188.625,
+          188.931
+        ],
+        [
+          188.931,
+          189.12
+        ],
+        [
+          189.12,
+          189.352
+        ],
+        [
+          189.352,
+          189.658
+        ],
+        [
+          189.658,
+          190
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s37",
+      "startSec": 190.66,
+      "endSec": 198.06,
+      "speaker": "Narrator",
+      "en": "Photographing the eclipse that May required transporting and then carefully assembling them in the field, with the plates tilted 45 degrees.",
+      "tr": "O mayıs ayında tutulmayı fotoğraflamak, bunları taşıyıp sahada özenle kurmayı ve plakaları 45 derece eğmeyi gerektiriyordu.",
+      "wordTimings": [
+        [
+          190.66,
+          191.25
+        ],
+        [
+          191.25,
+          191.501
+        ],
+        [
+          191.501,
+          191.904
+        ],
+        [
+          191.904,
+          192.196
+        ],
+        [
+          192.196,
+          192.447
+        ],
+        [
+          192.447,
+          192.883
+        ],
+        [
+          192.883,
+          193.444
+        ],
+        [
+          193.444,
+          193.695
+        ],
+        [
+          193.695,
+          193.987
+        ],
+        [
+          193.987,
+          194.456
+        ],
+        [
+          194.456,
+          194.956
+        ],
+        [
+          194.956,
+          195.248
+        ],
+        [
+          195.248,
+          195.453
+        ],
+        [
+          195.453,
+          195.704
+        ],
+        [
+          195.704,
+          196.035
+        ],
+        [
+          196.175,
+          196.467
+        ],
+        [
+          196.467,
+          196.718
+        ],
+        [
+          196.718,
+          197.086
+        ],
+        [
+          197.086,
+          197.454
+        ],
+        [
+          197.454,
+          197.659
+        ],
+        [
+          197.659,
+          198.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s38",
+      "startSec": 198.06,
+      "endSec": 201,
+      "speaker": "Narrator",
+      "en": "One of the telescopes to include as many bright stars as possible.",
+      "tr": "Teleskoplardan birindeki plakaları 45 derece eğmeyi gerektiriyordu.",
+      "wordTimings": [
+        [
+          198.06,
+          198.262
+        ],
+        [
+          198.262,
+          198.427
+        ],
+        [
+          198.427,
+          198.629
+        ],
+        [
+          198.629,
+          199.032
+        ],
+        [
+          199.032,
+          199.197
+        ],
+        [
+          199.197,
+          199.521
+        ],
+        [
+          199.521,
+          199.686
+        ],
+        [
+          199.686,
+          199.921
+        ],
+        [
+          199.921,
+          200.217
+        ],
+        [
+          200.217,
+          200.484
+        ],
+        [
+          200.484,
+          200.649
+        ],
+        [
+          200.649,
+          201
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s39",
+      "startSec": 201.82,
+      "endSec": 203.48,
+      "speaker": "Narrator",
+      "en": "And this was the result.",
+      "tr": "Ve sonuç işte buydu.",
+      "wordTimings": [
+        [
+          201.82,
+          202.115
+        ],
+        [
+          202.115,
+          202.459
+        ],
+        [
+          202.459,
+          202.754
+        ],
+        [
+          202.754,
+          203.049
+        ],
+        [
+          203.049,
+          203.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s40",
+      "startSec": 205.5,
+      "endSec": 208.98,
+      "speaker": "Narrator",
+      "en": "This is one of the few successful plates from the 1919 expeditions.",
+      "tr": "Bu, 1919 seferlerinden elde edilen birkaç başarılı plakadan biri.",
+      "wordTimings": [
+        [
+          205.5,
+          205.776
+        ],
+        [
+          205.776,
+          205.969
+        ],
+        [
+          205.969,
+          206.206
+        ],
+        [
+          206.206,
+          206.399
+        ],
+        [
+          206.399,
+          206.636
+        ],
+        [
+          206.636,
+          206.873
+        ],
+        [
+          206.873,
+          207.345
+        ],
+        [
+          207.345,
+          207.692
+        ],
+        [
+          207.692,
+          207.968
+        ],
+        [
+          207.968,
+          208.205
+        ],
+        [
+          208.205,
+          208.481
+        ],
+        [
+          208.481,
+          208.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s41",
+      "startSec": 209.4,
+      "endSec": 211.14,
+      "speaker": "Narrator",
+      "en": "It came from Brazil.",
+      "tr": "Brezilya'dan geldi.",
+      "wordTimings": [
+        [
+          209.4,
+          209.708
+        ],
+        [
+          209.708,
+          210.148
+        ],
+        [
+          210.148,
+          210.588
+        ],
+        [
+          210.588,
+          211.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s42",
+      "startSec": 211.38,
+      "endSec": 218.52,
+      "speaker": "Narrator",
+      "en": "It shows the eclipse during totality, the sun's corona bursting forth, and the rarely seen solar prominence.",
+      "tr": "Tam tutulma anını, Güneş'in parlayan koronasını ve nadiren görülen güneş patlamasını gösteriyor.",
+      "wordTimings": [
+        [
+          211.38,
+          211.628
+        ],
+        [
+          211.628,
+          212.029
+        ],
+        [
+          212.029,
+          212.333
+        ],
+        [
+          212.333,
+          212.821
+        ],
+        [
+          212.821,
+          213.266
+        ],
+        [
+          213.266,
+          213.794
+        ],
+        [
+          213.934,
+          214.238
+        ],
+        [
+          214.238,
+          214.592
+        ],
+        [
+          214.592,
+          215.037
+        ],
+        [
+          215.037,
+          215.565
+        ],
+        [
+          215.565,
+          215.966
+        ],
+        [
+          216.106,
+          216.41
+        ],
+        [
+          216.41,
+          216.714
+        ],
+        [
+          216.714,
+          217.159
+        ],
+        [
+          217.159,
+          217.513
+        ],
+        [
+          217.513,
+          217.914
+        ],
+        [
+          217.914,
+          218.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s43",
+      "startSec": 218.64,
+      "endSec": 222.32,
+      "speaker": "Narrator",
+      "en": "Most importantly, bright stars of the Hyades.",
+      "tr": "En önemlisi de Hyades kümesinin parlak yıldızlarını.",
+      "wordTimings": [
+        [
+          218.64,
+          219.081
+        ],
+        [
+          219.081,
+          219.882
+        ],
+        [
+          220.022,
+          220.577
+        ],
+        [
+          220.577,
+          221.077
+        ],
+        [
+          221.077,
+          221.386
+        ],
+        [
+          221.386,
+          221.764
+        ],
+        [
+          221.764,
+          222.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s44",
+      "startSec": 222.88,
+      "endSec": 228.1,
+      "speaker": "Narrator",
+      "en": "Back in England, Eddington compared the position of the stars from the eclipse plate with another of the night sky,",
+      "tr": "İngiltere'ye dönen Eddington, tutulma plakasındaki yıldızların konumlarını gece gökyüzüne ait bir başka plakayla karşılaştırdı,",
+      "wordTimings": [
+        [
+          222.88,
+          223.116
+        ],
+        [
+          223.116,
+          223.282
+        ],
+        [
+          223.282,
+          223.607
+        ],
+        [
+          223.747,
+          224.126
+        ],
+        [
+          224.126,
+          224.479
+        ],
+        [
+          224.479,
+          224.682
+        ],
+        [
+          224.682,
+          225.035
+        ],
+        [
+          225.035,
+          225.201
+        ],
+        [
+          225.201,
+          225.404
+        ],
+        [
+          225.404,
+          225.671
+        ],
+        [
+          225.671,
+          225.907
+        ],
+        [
+          225.907,
+          226.11
+        ],
+        [
+          226.11,
+          226.435
+        ],
+        [
+          226.435,
+          226.702
+        ],
+        [
+          226.702,
+          226.938
+        ],
+        [
+          226.938,
+          227.263
+        ],
+        [
+          227.263,
+          227.429
+        ],
+        [
+          227.429,
+          227.632
+        ],
+        [
+          227.632,
+          227.899
+        ],
+        [
+          227.899,
+          228.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s45",
+      "startSec": 228.28,
+      "endSec": 232.46,
+      "speaker": "Narrator",
+      "en": "Using a machine that can take measurements within photos at the microscopic level.",
+      "tr": "Fotoğraflar üzerinde mikroskobik düzeyde ölçüm yapabilen bir makine kullanarak.",
+      "wordTimings": [
+        [
+          228.28,
+          228.599
+        ],
+        [
+          228.599,
+          228.745
+        ],
+        [
+          228.745,
+          229.133
+        ],
+        [
+          229.133,
+          229.415
+        ],
+        [
+          229.415,
+          229.657
+        ],
+        [
+          229.657,
+          229.939
+        ],
+        [
+          229.939,
+          230.48
+        ],
+        [
+          230.48,
+          230.835
+        ],
+        [
+          230.835,
+          231.19
+        ],
+        [
+          231.19,
+          231.388
+        ],
+        [
+          231.388,
+          231.63
+        ],
+        [
+          231.63,
+          232.142
+        ],
+        [
+          232.142,
+          232.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s46",
+      "startSec": 232.6,
+      "endSec": 238.88,
+      "speaker": "Narrator",
+      "en": "The comparison revealed that the stars had shifted during the eclipse, by roughly the amount that Einstein predicted.",
+      "tr": "Karşılaştırma, tutulma sırasında yıldızların kabaca Einstein'ın öngördüğü miktarda kaydığını ortaya koydu.",
+      "wordTimings": [
+        [
+          232.6,
+          232.85
+        ],
+        [
+          232.85,
+          233.349
+        ],
+        [
+          233.349,
+          233.784
+        ],
+        [
+          233.784,
+          234.075
+        ],
+        [
+          234.075,
+          234.325
+        ],
+        [
+          234.325,
+          234.655
+        ],
+        [
+          234.655,
+          234.905
+        ],
+        [
+          234.905,
+          235.306
+        ],
+        [
+          235.306,
+          235.673
+        ],
+        [
+          235.673,
+          235.923
+        ],
+        [
+          235.923,
+          236.324
+        ],
+        [
+          236.464,
+          236.668
+        ],
+        [
+          236.668,
+          237.069
+        ],
+        [
+          237.069,
+          237.319
+        ],
+        [
+          237.319,
+          237.686
+        ],
+        [
+          237.686,
+          237.977
+        ],
+        [
+          237.977,
+          238.412
+        ],
+        [
+          238.412,
+          238.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s47",
+      "startSec": 239.32,
+      "endSec": 244.08,
+      "speaker": "Narrator",
+      "en": "According to Newton's calculations, starlight should bend near the sun too, but if Einstein was right,",
+      "tr": "Newton'ın hesaplarına göre de yıldız ışığı Güneş yakınında bükülmeliydi ama Einstein haklıysa,",
+      "wordTimings": [
+        [
+          239.32,
+          239.717
+        ],
+        [
+          239.717,
+          239.891
+        ],
+        [
+          239.891,
+          240.232
+        ],
+        [
+          240.232,
+          240.707
+        ],
+        [
+          240.847,
+          241.244
+        ],
+        [
+          241.244,
+          241.556
+        ],
+        [
+          241.556,
+          241.804
+        ],
+        [
+          241.804,
+          242.052
+        ],
+        [
+          242.052,
+          242.265
+        ],
+        [
+          242.265,
+          242.478
+        ],
+        [
+          242.478,
+          242.691
+        ],
+        [
+          242.831,
+          243.044
+        ],
+        [
+          243.044,
+          243.218
+        ],
+        [
+          243.218,
+          243.588
+        ],
+        [
+          243.588,
+          243.801
+        ],
+        [
+          243.801,
+          244.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s48",
+      "startSec": 244.24,
+      "endSec": 246.92,
+      "speaker": "Narrator",
+      "en": "That deviation would be twice what Newton predicted.",
+      "tr": "Bu sapma Newton'ın öngördüğünün iki katı olmalıydı.",
+      "wordTimings": [
+        [
+          244.24,
+          244.524
+        ],
+        [
+          244.524,
+          244.98
+        ],
+        [
+          244.98,
+          245.302
+        ],
+        [
+          245.302,
+          245.501
+        ],
+        [
+          245.501,
+          245.823
+        ],
+        [
+          245.823,
+          246.107
+        ],
+        [
+          246.107,
+          246.464
+        ],
+        [
+          246.464,
+          246.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s49",
+      "startSec": 247.1,
+      "endSec": 252.28,
+      "speaker": "Narrator",
+      "en": "Eddington's results showed that the deflection of the stars came closer to Einstein's calculation than Newton's.",
+      "tr": "Eddington'ın sonuçları yıldızlardaki sapmanın Newton'ın değil Einstein'ın hesabına daha yakın olduğunu gösterdi.",
+      "wordTimings": [
+        [
+          247.1,
+          247.558
+        ],
+        [
+          247.558,
+          247.927
+        ],
+        [
+          247.927,
+          248.264
+        ],
+        [
+          248.264,
+          248.532
+        ],
+        [
+          248.532,
+          248.761
+        ],
+        [
+          248.761,
+          249.219
+        ],
+        [
+          249.219,
+          249.406
+        ],
+        [
+          249.406,
+          249.635
+        ],
+        [
+          249.635,
+          249.938
+        ],
+        [
+          249.938,
+          250.206
+        ],
+        [
+          250.206,
+          250.543
+        ],
+        [
+          250.543,
+          250.73
+        ],
+        [
+          250.73,
+          251.159
+        ],
+        [
+          251.159,
+          251.645
+        ],
+        [
+          251.645,
+          251.913
+        ],
+        [
+          251.913,
+          252.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s50",
+      "startSec": 252.44,
+      "endSec": 259.38,
+      "speaker": "Narrator",
+      "en": "It wasn't a perfect match, but it was close enough to validate the theory of general relativity and completely shift our understanding",
+      "tr": "Kusursuz bir eşleşme değildi ama genel görelilik kuramını doğrulamaya ve evrene dair anlayışımızı tamamen değiştirmeye",
+      "wordTimings": [
+        [
+          252.44,
+          252.636
+        ],
+        [
+          252.636,
+          252.952
+        ],
+        [
+          252.952,
+          253.097
+        ],
+        [
+          253.097,
+          253.482
+        ],
+        [
+          253.482,
+          253.798
+        ],
+        [
+          253.938,
+          254.178
+        ],
+        [
+          254.178,
+          254.374
+        ],
+        [
+          254.374,
+          254.614
+        ],
+        [
+          254.614,
+          254.93
+        ],
+        [
+          254.93,
+          255.281
+        ],
+        [
+          255.281,
+          255.477
+        ],
+        [
+          255.477,
+          255.894
+        ],
+        [
+          255.894,
+          256.134
+        ],
+        [
+          256.134,
+          256.485
+        ],
+        [
+          256.485,
+          256.681
+        ],
+        [
+          256.681,
+          257.066
+        ],
+        [
+          257.066,
+          257.544
+        ],
+        [
+          257.544,
+          257.784
+        ],
+        [
+          257.784,
+          258.262
+        ],
+        [
+          258.262,
+          258.578
+        ],
+        [
+          258.578,
+          258.818
+        ],
+        [
+          258.818,
+          259.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s51",
+      "startSec": 259.38,
+      "endSec": 261.51,
+      "speaker": "Narrator",
+      "en": "Of the universe.",
+      "tr": "Yetecek kadar yakındı.",
+      "wordTimings": [
+        [
+          259.38,
+          259.869
+        ],
+        [
+          259.869,
+          260.468
+        ],
+        [
+          260.468,
+          261.51
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s52",
+      "startSec": 262.88,
+      "endSec": 267.16,
+      "speaker": "Narrator",
+      "en": "The success of the experiment was first announced in The Times of London on November 7, 1919,",
+      "tr": "Deneyin başarısı ilk olarak 7 Kasım 1919'da The Times of London gazetesinde duyuruldu,",
+      "wordTimings": [
+        [
+          262.88,
+          263.083
+        ],
+        [
+          263.083,
+          263.41
+        ],
+        [
+          263.41,
+          263.576
+        ],
+        [
+          263.576,
+          263.779
+        ],
+        [
+          263.779,
+          264.185
+        ],
+        [
+          264.185,
+          264.388
+        ],
+        [
+          264.388,
+          264.657
+        ],
+        [
+          264.657,
+          265.037
+        ],
+        [
+          265.037,
+          265.203
+        ],
+        [
+          265.203,
+          265.406
+        ],
+        [
+          265.406,
+          265.675
+        ],
+        [
+          265.675,
+          265.841
+        ],
+        [
+          265.841,
+          266.139
+        ],
+        [
+          266.139,
+          266.305
+        ],
+        [
+          266.305,
+          266.659
+        ],
+        [
+          266.659,
+          266.782
+        ],
+        [
+          266.922,
+          267.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s53",
+      "startSec": 267.58,
+      "endSec": 271.76,
+      "speaker": "Narrator",
+      "en": "1919, almost a year to the day after the end of World War I.",
+      "tr": "I. Dünya Savaşı'nın bitiminden neredeyse tam bir yıl sonra.",
+      "wordTimings": [
+        [
+          267.58,
+          267.91
+        ],
+        [
+          268.05,
+          268.465
+        ],
+        [
+          268.465,
+          268.636
+        ],
+        [
+          268.636,
+          268.966
+        ],
+        [
+          268.966,
+          269.197
+        ],
+        [
+          269.197,
+          269.48
+        ],
+        [
+          269.48,
+          269.763
+        ],
+        [
+          269.763,
+          270.137
+        ],
+        [
+          270.137,
+          270.42
+        ],
+        [
+          270.42,
+          270.703
+        ],
+        [
+          270.703,
+          270.934
+        ],
+        [
+          270.934,
+          271.308
+        ],
+        [
+          271.308,
+          271.591
+        ],
+        [
+          271.591,
+          271.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s54",
+      "startSec": 272.06,
+      "endSec": 277.4,
+      "speaker": "Narrator",
+      "en": "An Englishman had gone to great lengths to prove the ideas of a German, and the news that space is warped by",
+      "tr": "Bir İngiliz, bir Almanın fikirlerini kanıtlamak için büyük çaba harcamıştı ve uzayın gezegenler ile yıldızlar tarafından büküldüğü haberi",
+      "wordTimings": [
+        [
+          272.06,
+          272.231
+        ],
+        [
+          272.231,
+          272.649
+        ],
+        [
+          272.649,
+          272.858
+        ],
+        [
+          272.858,
+          273.102
+        ],
+        [
+          273.102,
+          273.273
+        ],
+        [
+          273.273,
+          273.55
+        ],
+        [
+          273.55,
+          273.887
+        ],
+        [
+          273.887,
+          274.058
+        ],
+        [
+          274.058,
+          274.335
+        ],
+        [
+          274.335,
+          274.544
+        ],
+        [
+          274.544,
+          274.821
+        ],
+        [
+          274.821,
+          274.992
+        ],
+        [
+          274.992,
+          275.119
+        ],
+        [
+          275.119,
+          275.426
+        ],
+        [
+          275.566,
+          275.775
+        ],
+        [
+          275.775,
+          275.984
+        ],
+        [
+          275.984,
+          276.228
+        ],
+        [
+          276.228,
+          276.472
+        ],
+        [
+          276.472,
+          276.749
+        ],
+        [
+          276.749,
+          276.92
+        ],
+        [
+          276.92,
+          277.227
+        ],
+        [
+          277.227,
+          277.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s55",
+      "startSec": 277.4,
+      "endSec": 280.24,
+      "speaker": "Narrator",
+      "en": "The planets and stars excited the world.",
+      "tr": "Tüm dünyayı heyecanlandırdı.",
+      "wordTimings": [
+        [
+          277.4,
+          277.721
+        ],
+        [
+          277.721,
+          278.236
+        ],
+        [
+          278.236,
+          278.557
+        ],
+        [
+          278.557,
+          278.981
+        ],
+        [
+          278.981,
+          279.496
+        ],
+        [
+          279.496,
+          279.817
+        ],
+        [
+          279.817,
+          280.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s56",
+      "startSec": 280.62,
+      "endSec": 286.24,
+      "speaker": "Narrator",
+      "en": "Einstein, who, before this moment, was only known in the physics world, essentially became a celebrity overnight.",
+      "tr": "O ana dek yalnızca fizik dünyasında tanınan Einstein, adeta bir gecede dünya çapında üne kavuştu.",
+      "wordTimings": [
+        [
+          280.62,
+          281.003
+        ],
+        [
+          281.143,
+          281.363
+        ],
+        [
+          281.503,
+          281.826
+        ],
+        [
+          281.826,
+          282.083
+        ],
+        [
+          282.083,
+          282.406
+        ],
+        [
+          282.546,
+          282.766
+        ],
+        [
+          282.766,
+          283.023
+        ],
+        [
+          283.023,
+          283.314
+        ],
+        [
+          283.314,
+          283.494
+        ],
+        [
+          283.494,
+          283.714
+        ],
+        [
+          283.714,
+          284.067
+        ],
+        [
+          284.067,
+          284.358
+        ],
+        [
+          284.498,
+          284.964
+        ],
+        [
+          284.964,
+          285.287
+        ],
+        [
+          285.287,
+          285.42
+        ],
+        [
+          285.42,
+          285.831
+        ],
+        [
+          285.831,
+          286.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s57",
+      "startSec": 286.64,
+      "endSec": 293.08,
+      "speaker": "Narrator",
+      "en": "He remained an international pop culture icon for the rest of his life, and a favorite subject of press photographers.",
+      "tr": "Ömrünün geri kalanında uluslararası bir popüler kültür ikonu ve basın fotoğrafçılarının gözdesi olarak kaldı.",
+      "wordTimings": [
+        [
+          286.64,
+          286.845
+        ],
+        [
+          286.845,
+          287.282
+        ],
+        [
+          287.282,
+          287.487
+        ],
+        [
+          287.487,
+          288.078
+        ],
+        [
+          288.078,
+          288.329
+        ],
+        [
+          288.329,
+          288.732
+        ],
+        [
+          288.732,
+          289.025
+        ],
+        [
+          289.025,
+          289.276
+        ],
+        [
+          289.276,
+          289.527
+        ],
+        [
+          289.527,
+          289.82
+        ],
+        [
+          289.82,
+          290.025
+        ],
+        [
+          290.025,
+          290.276
+        ],
+        [
+          290.276,
+          290.569
+        ],
+        [
+          290.709,
+          290.96
+        ],
+        [
+          290.96,
+          291.112
+        ],
+        [
+          291.112,
+          291.549
+        ],
+        [
+          291.549,
+          291.952
+        ],
+        [
+          291.952,
+          292.157
+        ],
+        [
+          292.157,
+          292.489
+        ],
+        [
+          292.489,
+          293.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s58",
+      "startSec": 295.02,
+      "endSec": 303.26,
+      "speaker": "Narrator",
+      "en": "Observing eclipses continued to be one way of testing general relativity for decades to come, with more sophisticated equipment repeatedly confirming the",
+      "tr": "Tutulmaları gözlemlemek onlarca yıl boyunca genel göreliliği test etmenin yollarından biri olmayı sürdürdü; daha gelişmiş aygıtlar",
+      "wordTimings": [
+        [
+          295.02,
+          295.504
+        ],
+        [
+          295.504,
+          295.955
+        ],
+        [
+          295.955,
+          296.439
+        ],
+        [
+          296.439,
+          296.651
+        ],
+        [
+          296.651,
+          296.863
+        ],
+        [
+          296.863,
+          297.122
+        ],
+        [
+          297.122,
+          297.381
+        ],
+        [
+          297.381,
+          297.593
+        ],
+        [
+          297.593,
+          298.009
+        ],
+        [
+          298.009,
+          298.425
+        ],
+        [
+          298.425,
+          298.942
+        ],
+        [
+          298.942,
+          299.201
+        ],
+        [
+          299.201,
+          299.617
+        ],
+        [
+          299.617,
+          299.829
+        ],
+        [
+          299.829,
+          300.131
+        ],
+        [
+          300.271,
+          300.573
+        ],
+        [
+          300.573,
+          300.875
+        ],
+        [
+          300.875,
+          301.484
+        ],
+        [
+          301.484,
+          301.968
+        ],
+        [
+          301.968,
+          302.485
+        ],
+        [
+          302.485,
+          303.002
+        ],
+        [
+          303.002,
+          303.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s59",
+      "startSec": 303.26,
+      "endSec": 304.88,
+      "speaker": "Narrator",
+      "en": "Accuracy of Einstein's theory.",
+      "tr": "Einstein'ın kuramının doğruluğunu tekrar tekrar onayladı.",
+      "wordTimings": [
+        [
+          303.26,
+          303.738
+        ],
+        [
+          303.738,
+          303.963
+        ],
+        [
+          303.963,
+          304.477
+        ],
+        [
+          304.477,
+          304.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s60",
+      "startSec": 305.34,
+      "endSec": 311.71,
+      "speaker": "Narrator",
+      "en": "General relativity allowed physicists to begin to understand advanced concepts about the universe, like black holes,",
+      "tr": "Genel görelilik fizikçilerin kara delikler gibi evrene dair ileri kavramları anlamaya başlamasını sağladı,",
+      "wordTimings": [
+        [
+          305.34,
+          305.766
+        ],
+        [
+          305.766,
+          306.295
+        ],
+        [
+          306.295,
+          306.721
+        ],
+        [
+          306.721,
+          307.25
+        ],
+        [
+          307.25,
+          307.467
+        ],
+        [
+          307.467,
+          307.817
+        ],
+        [
+          307.817,
+          308.034
+        ],
+        [
+          308.034,
+          308.563
+        ],
+        [
+          308.563,
+          309.024
+        ],
+        [
+          309.024,
+          309.485
+        ],
+        [
+          309.485,
+          309.835
+        ],
+        [
+          309.835,
+          310.1
+        ],
+        [
+          310.1,
+          310.561
+        ],
+        [
+          310.701,
+          311.01
+        ],
+        [
+          311.01,
+          311.36
+        ],
+        [
+          311.36,
+          311.71
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s61",
+      "startSec": 312.28,
+      "endSec": 320.88,
+      "speaker": "Narrator",
+      "en": "Which ultimately led to this, the first photograph of a black hole, taken in 2019, a century after Eddington first proved",
+      "tr": "Ve bu nihayetinde Eddington'ın Einstein'ın kuramını bir fotoğrafla kanıtlamasından bir asır sonra, 2019'da çekilen ilk kara delik fotoğrafına ulaştı;",
+      "wordTimings": [
+        [
+          312.28,
+          312.695
+        ],
+        [
+          312.695,
+          313.322
+        ],
+        [
+          313.322,
+          313.636
+        ],
+        [
+          313.636,
+          313.893
+        ],
+        [
+          313.893,
+          314.26
+        ],
+        [
+          314.4,
+          314.714
+        ],
+        [
+          314.714,
+          315.129
+        ],
+        [
+          315.129,
+          315.756
+        ],
+        [
+          315.756,
+          316.013
+        ],
+        [
+          316.013,
+          316.203
+        ],
+        [
+          316.203,
+          316.618
+        ],
+        [
+          316.618,
+          316.985
+        ],
+        [
+          317.125,
+          317.54
+        ],
+        [
+          317.54,
+          317.797
+        ],
+        [
+          317.797,
+          318.164
+        ],
+        [
+          318.304,
+          318.494
+        ],
+        [
+          318.494,
+          318.999
+        ],
+        [
+          318.999,
+          319.414
+        ],
+        [
+          319.414,
+          320.002
+        ],
+        [
+          320.002,
+          320.417
+        ],
+        [
+          320.417,
+          320.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-nws-02-s62",
+      "startSec": 324.64,
+      "endSec": 326.28,
+      "speaker": "Narrator",
+      "en": "Einstein's theory with a photo, and completely changed our definition of gravity.",
+      "tr": "Einstein'ın kuramını bir fotoğrafla kanıtlayıp kütle çekimi tanımımızı tamamen değiştirdi.",
+      "wordTimings": [
+        [
+          324.64,
+          324.826
+        ],
+        [
+          324.826,
+          324.972
+        ],
+        [
+          324.972,
+          325.088
+        ],
+        [
+          325.088,
+          325.148
+        ],
+        [
+          325.148,
+          325.28
+        ],
+        [
+          325.28,
+          325.38
+        ],
+        [
+          325.38,
+          325.579
+        ],
+        [
+          325.579,
+          325.739
+        ],
+        [
+          325.739,
+          325.839
+        ],
+        [
+          325.839,
+          326.038
+        ],
+        [
+          326.038,
+          326.119
+        ],
+        [
+          326.119,
+          326.28
+        ]
+      ]
+    }
+  ],
+  "cues": []
+}

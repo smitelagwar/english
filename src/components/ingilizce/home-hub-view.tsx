@@ -62,6 +62,10 @@ import {
   loadRealMediaProgress,
   subscribeRealMediaProgress,
 } from "@/lib/ingilizce/real-media-engine";
+import {
+  loadWeakContextProgress,
+  subscribeWeakContextProgress,
+} from "@/lib/ingilizce/weak-context-storage";
 import type { ResumeDeckSuggestion } from "@/lib/ingilizce/resume-deck";
 import type {
   CardDirection,
@@ -120,6 +124,7 @@ export interface HomeHubViewProps {
   onResumeDeck: (deckId: DeckId) => void;
   onSelectDeck: (deckId: DeckId) => void;
   onOpenWeak: () => void;
+  onOpenWeakContext?: () => void;
   onOpenFeature: (featureId: HomeFeatureId) => void;
   onChangeDirection: (direction: CardDirection) => void;
   onChangeOrder: (order: DeckOrder) => void;
@@ -139,6 +144,7 @@ export const HomeHubView = memo(function HomeHubView({
   onResumeDeck,
   onSelectDeck,
   onOpenWeak,
+  onOpenWeakContext,
   onOpenFeature,
   onChangeDirection,
   onChangeOrder,
@@ -156,6 +162,7 @@ export const HomeHubView = memo(function HomeHubView({
     const unsubReadings = subscribeGradedReadingsProgress(bump);
     const unsubRealMedia = subscribeRealMediaProgress(bump);
     const unsubLabs = subscribeInteractiveLabsProgress(bump);
+    const unsubWeakContext = subscribeWeakContextProgress(bump);
     return () => {
       unsubAudio();
       unsubListening();
@@ -166,8 +173,14 @@ export const HomeHubView = memo(function HomeHubView({
       unsubReadings();
       unsubRealMedia();
       unsubLabs();
+      unsubWeakContext();
     };
   }, []);
+
+  const weakContextSnapshot = useMemo(() => {
+    void liveTick;
+    return loadWeakContextProgress();
+  }, [liveTick]);
 
   const features = useMemo(() => {
     void liveTick;
@@ -679,6 +692,59 @@ export const HomeHubView = memo(function HomeHubView({
             </div>
           </button>
         </div>
+
+        {/* Bilmediklerim · i+1 Bağlam Cümleleri Hızlı Giriş Şeridi */}
+        {onOpenWeakContext ? (
+          <button
+            type="button"
+            data-testid="home-weak-context-banner"
+            onClick={onOpenWeakContext}
+            className="glass-card group flex w-full items-center justify-between gap-4 rounded-2xl px-4 py-3.5 text-left transition-[transform,border-color,background-color] duration-150 ease-out hover:border-foreground/20 active:scale-[0.992] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring touch-manipulation sm:px-5 sm:py-4"
+          >
+            <div className="flex min-w-0 items-center gap-3.5">
+              <span
+                aria-hidden="true"
+                className={cn(
+                  "flex h-10 w-10 shrink-0 items-center justify-center rounded-xl font-mono text-[12px] font-semibold tracking-tight transition-colors duration-150",
+                  weakCount > 0
+                    ? "bg-teal-500/12 text-teal-700 dark:bg-teal-400/14 dark:text-teal-400"
+                    : "bg-secondary text-foreground/85 group-hover:bg-foreground/10 group-hover:text-foreground"
+                )}
+              >
+                1–6
+              </span>
+              <div className="min-w-0">
+                <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                  <span className="truncate text-[14.5px] font-semibold tracking-[-0.015em] text-foreground">
+                    Bağlam Yazıları
+                  </span>
+                  <span className="font-mono text-[11.5px] text-teal-700 tabular-nums dark:text-teal-400">
+                    {weakCount > 0
+                      ? `${numberFmt.format(weakCount)} bilmediğin hazır`
+                      : "108 senaryo"}
+                  </span>
+                </div>
+                <p className="mt-0.5 truncate text-[12.5px] text-muted-foreground">
+                  {weakCount > 0
+                    ? weakContextSnapshot.practicedSentenceCount > 0
+                      ? `108 gerçek hayat senaryosunda bilmediklerini bir arada gör · ${numberFmt.format(weakContextSnapshot.practicedSentenceCount)} yazı çalışıldı`
+                      : "Haberler, Uber, banka, kafe, mülakat gibi 108 senaryoda 1–6 cümlelik yazılar"
+                    : "Bilmediğin kelimeleri seç · 108 gerçek hayat senaryosunda 1–6 cümlelik yazılarla pekiştir"}
+                </p>
+              </div>
+            </div>
+
+            <span className="inline-flex shrink-0 items-center gap-1.5 text-[13px] font-medium whitespace-nowrap text-foreground/85 transition-colors group-hover:text-foreground">
+              <span className="hidden sm:inline">
+                {weakCount > 0 ? "Yazılarla çalış" : "Kelime seç"}
+              </span>
+              <ArrowRight
+                className="h-4 w-4 transition-transform duration-150 ease-out group-hover:translate-x-0.5"
+                aria-hidden="true"
+              />
+            </span>
+          </button>
+        ) : null}
       </section>
     </div>
   );

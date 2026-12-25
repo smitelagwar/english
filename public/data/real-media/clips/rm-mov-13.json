@@ -1,0 +1,1487 @@
+{
+  "id": "rm-mov-13",
+  "segments": [
+    {
+      "id": "rm-mov-13-s1",
+      "startSec": 8.52,
+      "endSec": 11.18,
+      "speaker": "Dr. Harding",
+      "en": "Don't be scared.",
+      "tr": "Korkma.",
+      "wordTimings": [
+        [
+          8.52,
+          9.419
+        ],
+        [
+          9.419,
+          10.049
+        ],
+        [
+          10.049,
+          11.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s2",
+      "startSec": 11.2,
+      "endSec": 12.22,
+      "speaker": "Dr. Harding",
+      "en": "Come on, it's okay.",
+      "tr": "Hadi, sorun yok.",
+      "wordTimings": [
+        [
+          11.2,
+          11.447
+        ],
+        [
+          11.447,
+          11.62
+        ],
+        [
+          11.76,
+          11.972
+        ],
+        [
+          11.972,
+          12.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s3",
+      "startSec": 12.28,
+      "endSec": 14.08,
+      "speaker": "Dr. Harding",
+      "en": "She's a Triceratops.",
+      "tr": "O bir Triceratops.",
+      "wordTimings": [
+        [
+          12.28,
+          12.82
+        ],
+        [
+          12.82,
+          13.1
+        ],
+        [
+          13.1,
+          14.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s4",
+      "startSec": 14.3,
+      "endSec": 14.8,
+      "speaker": "Ellie",
+      "en": "She's sick.",
+      "tr": "O hasta.",
+      "wordTimings": [
+        [
+          14.3,
+          14.55
+        ],
+        [
+          14.55,
+          14.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s5",
+      "startSec": 15.66,
+      "endSec": 16.18,
+      "speaker": "Ian Malcolm",
+      "en": "Oh.",
+      "tr": "Ah.",
+      "wordTimings": [
+        [
+          15.66,
+          16.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s6",
+      "startSec": 21.66,
+      "endSec": 25.68,
+      "speaker": "Ellie",
+      "en": "Oh, my God.",
+      "tr": "Aman Tanrım.",
+      "wordTimings": [
+        [
+          21.66,
+          22.864
+        ],
+        [
+          23.004,
+          24.208
+        ],
+        [
+          24.208,
+          25.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s7",
+      "startSec": 58.52,
+      "endSec": 59.04,
+      "speaker": "Ellie",
+      "en": "It's okay.",
+      "tr": "Sorun yok, sakin ol.",
+      "wordTimings": [
+        [
+          58.52,
+          58.76
+        ],
+        [
+          58.76,
+          59.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s8",
+      "startSec": 63.22,
+      "endSec": 64.5,
+      "speaker": "Ellie",
+      "en": "Microvesicles.",
+      "tr": "Mikroveziküller.",
+      "wordTimings": [
+        [
+          63.22,
+          64.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s9",
+      "startSec": 64.88,
+      "endSec": 65.5,
+      "speaker": "Ellie",
+      "en": "That's interesting.",
+      "tr": "Bu ilginç.",
+      "wordTimings": [
+        [
+          64.88,
+          65.118
+        ],
+        [
+          65.118,
+          65.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s10",
+      "startSec": 68.58,
+      "endSec": 69.82,
+      "speaker": "Ellie",
+      "en": "What are her symptoms?",
+      "tr": "Belirtileri neler?",
+      "wordTimings": [
+        [
+          68.58,
+          68.875
+        ],
+        [
+          68.875,
+          69.128
+        ],
+        [
+          69.128,
+          69.381
+        ],
+        [
+          69.381,
+          69.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s11",
+      "startSec": 70.68,
+      "endSec": 73.06,
+      "speaker": "Dr. Harding",
+      "en": "Imbalance, disorientation, labored breathing.",
+      "tr": "Denge kaybı, yönelim bozukluğu, zor nefes alma.",
+      "wordTimings": [
+        [
+          70.68,
+          71.183
+        ],
+        [
+          71.323,
+          71.986
+        ],
+        [
+          72.126,
+          72.558
+        ],
+        [
+          72.558,
+          73.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s12",
+      "startSec": 73.76,
+      "endSec": 75.2,
+      "speaker": "Dr. Harding",
+      "en": "It seems to happen about every six weeks.",
+      "tr": "Görünüşe göre yaklaşık altı haftada bir oluyor.",
+      "wordTimings": [
+        [
+          73.76,
+          73.885
+        ],
+        [
+          73.885,
+          74.088
+        ],
+        [
+          74.088,
+          74.213
+        ],
+        [
+          74.213,
+          74.438
+        ],
+        [
+          74.438,
+          74.641
+        ],
+        [
+          74.641,
+          74.844
+        ],
+        [
+          74.844,
+          74.997
+        ],
+        [
+          74.997,
+          75.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s13",
+      "startSec": 80.71,
+      "endSec": 81.23,
+      "speaker": "Dr. Harding",
+      "en": "Six weeks.",
+      "tr": "Altı haftada bir.",
+      "wordTimings": [
+        [
+          80.71,
+          80.934
+        ],
+        [
+          80.934,
+          81.23
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s14",
+      "startSec": 88.66,
+      "endSec": 92.08,
+      "speaker": "Ellie",
+      "en": "The pupils are dilated.",
+      "tr": "Göz bebekleri genişlemiş.",
+      "wordTimings": [
+        [
+          88.66,
+          89.334
+        ],
+        [
+          89.334,
+          90.323
+        ],
+        [
+          90.323,
+          90.997
+        ],
+        [
+          90.997,
+          92.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s15",
+      "startSec": 92.26,
+      "endSec": 93,
+      "speaker": "Ellie",
+      "en": "Take a look.",
+      "tr": "Bir bak.",
+      "wordTimings": [
+        [
+          92.26,
+          92.554
+        ],
+        [
+          92.554,
+          92.707
+        ],
+        [
+          92.707,
+          93
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s16",
+      "startSec": 93.12,
+      "endSec": 93.62,
+      "speaker": "Dr. Harding",
+      "en": "They are?",
+      "tr": "Öyle mi?",
+      "wordTimings": [
+        [
+          93.12,
+          93.389
+        ],
+        [
+          93.389,
+          93.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s17",
+      "startSec": 93.66,
+      "endSec": 94.572,
+      "speaker": "Ellie",
+      "en": "It's okay.",
+      "tr": "Sorun yok.",
+      "wordTimings": [
+        [
+          93.66,
+          94.081
+        ],
+        [
+          94.081,
+          94.572
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s18",
+      "startSec": 94.612,
+      "endSec": 95.98,
+      "speaker": "Dr. Harding",
+      "en": "I'll be damned!",
+      "tr": "Vay canına!",
+      "wordTimings": [
+        [
+          94.612,
+          95.029
+        ],
+        [
+          95.029,
+          95.369
+        ],
+        [
+          95.369,
+          95.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s19",
+      "startSec": 96.22,
+      "endSec": 97.6,
+      "speaker": "Ellie",
+      "en": "This is pharmacological.",
+      "tr": "Bu farmakolojik bir durum.",
+      "wordTimings": [
+        [
+          96.22,
+          96.573
+        ],
+        [
+          96.573,
+          96.82
+        ],
+        [
+          96.82,
+          97.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s20",
+      "startSec": 98.52,
+      "endSec": 100,
+      "speaker": "Ellie",
+      "en": "Local plant life.",
+      "tr": "Bölgedeki bitki örtüsü.",
+      "wordTimings": [
+        [
+          98.52,
+          99.033
+        ],
+        [
+          99.033,
+          99.546
+        ],
+        [
+          99.546,
+          100
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s21",
+      "startSec": 107.26,
+      "endSec": 108.86,
+      "speaker": "Ellie",
+      "en": "Is this West Indian lilac?",
+      "tr": "Bu Batı Hint leylağı mı?",
+      "wordTimings": [
+        [
+          107.26,
+          107.48
+        ],
+        [
+          107.48,
+          107.794
+        ],
+        [
+          107.794,
+          108.108
+        ],
+        [
+          108.108,
+          108.503
+        ],
+        [
+          108.503,
+          108.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s22",
+      "startSec": 110.06,
+      "endSec": 110.7,
+      "speaker": "Dr. Harding",
+      "en": "Yes.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          110.06,
+          110.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s23",
+      "startSec": 111.18,
+      "endSec": 113.14,
+      "speaker": "Dr. Harding",
+      "en": "We know they're toxic, but the animals don't eat them.",
+      "tr": "Zehirli olduğunu biliyoruz ama hayvanlar onu yemiyor.",
+      "wordTimings": [
+        [
+          111.18,
+          111.307
+        ],
+        [
+          111.307,
+          111.488
+        ],
+        [
+          111.488,
+          111.716
+        ],
+        [
+          111.716,
+          111.921
+        ],
+        [
+          112.061,
+          112.216
+        ],
+        [
+          112.216,
+          112.371
+        ],
+        [
+          112.371,
+          112.621
+        ],
+        [
+          112.621,
+          112.802
+        ],
+        [
+          112.802,
+          112.957
+        ],
+        [
+          112.957,
+          113.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s24",
+      "startSec": 117.86,
+      "endSec": 119.14,
+      "speaker": "Ellie",
+      "en": "You sure?",
+      "tr": "Emin misin?",
+      "wordTimings": [
+        [
+          117.86,
+          118.451
+        ],
+        [
+          118.451,
+          119.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s25",
+      "startSec": 119.54,
+      "endSec": 121.57,
+      "speaker": "Dr. Harding",
+      "en": "Pretty sure.",
+      "tr": "Oldukça eminim.",
+      "wordTimings": [
+        [
+          119.54,
+          120.671
+        ],
+        [
+          120.671,
+          121.57
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s26",
+      "startSec": 122.14,
+      "endSec": 123.86,
+      "speaker": "Ellie",
+      "en": "There's only one way to be positive.",
+      "tr": "Kesin emin olmanın tek bir yolu var.",
+      "wordTimings": [
+        [
+          122.14,
+          122.455
+        ],
+        [
+          122.455,
+          122.705
+        ],
+        [
+          122.705,
+          122.92
+        ],
+        [
+          122.92,
+          123.135
+        ],
+        [
+          123.135,
+          123.311
+        ],
+        [
+          123.311,
+          123.487
+        ],
+        [
+          123.487,
+          123.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s27",
+      "startSec": 125.22,
+      "endSec": 126.98,
+      "speaker": "Ellie",
+      "en": "I'd have to see the dinosaur's droppings.",
+      "tr": "Dinozorun dışkısını incelemem gerek.",
+      "wordTimings": [
+        [
+          125.22,
+          125.388
+        ],
+        [
+          125.388,
+          125.628
+        ],
+        [
+          125.628,
+          125.796
+        ],
+        [
+          125.796,
+          126.002
+        ],
+        [
+          126.002,
+          126.208
+        ],
+        [
+          126.208,
+          126.593
+        ],
+        [
+          126.593,
+          126.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s28",
+      "startSec": 131.32,
+      "endSec": 132,
+      "speaker": "Ian Malcolm",
+      "en": "Dino droppings?",
+      "tr": "Dinozor dışkısı mı?",
+      "wordTimings": [
+        [
+          131.32,
+          131.581
+        ],
+        [
+          131.581,
+          132
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s29",
+      "startSec": 132.6,
+      "endSec": 133.72,
+      "speaker": "Dr. Harding",
+      "en": "Yeah.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          132.6,
+          133.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s30",
+      "startSec": 136.28,
+      "endSec": 136.96,
+      "speaker": "Dr. Harding",
+      "en": "Yep.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          136.28,
+          136.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s31",
+      "startSec": 137.74,
+      "endSec": 138.395,
+      "speaker": "Dr. Harding",
+      "en": "Yep.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          137.74,
+          138.395
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s32",
+      "startSec": 138.435,
+      "endSec": 140.4,
+      "speaker": "Ellie",
+      "en": "You got that?",
+      "tr": "Anlaşıldı mı?",
+      "wordTimings": [
+        [
+          138.435,
+          139.056
+        ],
+        [
+          139.056,
+          139.677
+        ],
+        [
+          139.677,
+          140.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s33",
+      "startSec": 141.02,
+      "endSec": 144.06,
+      "speaker": "Muldoon",
+      "en": "That storm center hasn't dissipated or changed course.",
+      "tr": "O fırtına merkezi dağılmadı ya da rotasını değiştirmedi.",
+      "wordTimings": [
+        [
+          141.02,
+          141.338
+        ],
+        [
+          141.338,
+          141.698
+        ],
+        [
+          141.698,
+          142.098
+        ],
+        [
+          142.098,
+          142.458
+        ],
+        [
+          142.458,
+          143.002
+        ],
+        [
+          143.002,
+          143.225
+        ],
+        [
+          143.225,
+          143.663
+        ],
+        [
+          143.663,
+          144.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s34",
+      "startSec": 144.42,
+      "endSec": 146.74,
+      "speaker": "Muldoon",
+      "en": "We're gonna have to cut the tour short, I'm afraid.",
+      "tr": "Korkarım turu kısa kesmek zorunda kalacağız.",
+      "wordTimings": [
+        [
+          144.42,
+          144.646
+        ],
+        [
+          144.646,
+          144.902
+        ],
+        [
+          144.902,
+          145.128
+        ],
+        [
+          145.128,
+          145.286
+        ],
+        [
+          145.286,
+          145.48
+        ],
+        [
+          145.48,
+          145.674
+        ],
+        [
+          145.674,
+          145.9
+        ],
+        [
+          145.9,
+          146.156
+        ],
+        [
+          146.296,
+          146.454
+        ],
+        [
+          146.454,
+          146.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s35",
+      "startSec": 147.07,
+      "endSec": 148.62,
+      "speaker": "Muldoon",
+      "en": "Pick it up again tomorrow where we left off.",
+      "tr": "Yarın kaldığımız yerden devam ederiz.",
+      "wordTimings": [
+        [
+          147.07,
+          147.248
+        ],
+        [
+          147.248,
+          147.373
+        ],
+        [
+          147.373,
+          147.498
+        ],
+        [
+          147.498,
+          147.699
+        ],
+        [
+          147.699,
+          147.964
+        ],
+        [
+          147.964,
+          148.165
+        ],
+        [
+          148.165,
+          148.29
+        ],
+        [
+          148.29,
+          148.468
+        ],
+        [
+          148.468,
+          148.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s36",
+      "startSec": 148.84,
+      "endSec": 149.78,
+      "speaker": "Hammond",
+      "en": "Are you sure we have to?",
+      "tr": "Bunu yapmak zorunda olduğumuzdan emin misin?",
+      "wordTimings": [
+        [
+          148.84,
+          148.998
+        ],
+        [
+          148.998,
+          149.156
+        ],
+        [
+          149.156,
+          149.34
+        ],
+        [
+          149.34,
+          149.469
+        ],
+        [
+          149.469,
+          149.653
+        ],
+        [
+          149.653,
+          149.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s37",
+      "startSec": 149.85,
+      "endSec": 151.04,
+      "speaker": "Arnold",
+      "en": "It's not worth taking the chance, John.",
+      "tr": "Risk almaya değmez, John.",
+      "wordTimings": [
+        [
+          149.85,
+          149.975
+        ],
+        [
+          149.975,
+          150.1
+        ],
+        [
+          150.1,
+          150.265
+        ],
+        [
+          150.265,
+          150.448
+        ],
+        [
+          150.448,
+          150.573
+        ],
+        [
+          150.573,
+          150.756
+        ],
+        [
+          150.896,
+          151.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s38",
+      "startSec": 151.04,
+      "endSec": 153,
+      "speaker": "Hammond",
+      "en": "Well, it's a shame, isn't it?",
+      "tr": "Eh, yazık oldu, değil mi?",
+      "wordTimings": [
+        [
+          151.04,
+          151.362
+        ],
+        [
+          151.502,
+          151.779
+        ],
+        [
+          151.779,
+          151.946
+        ],
+        [
+          151.946,
+          152.311
+        ],
+        [
+          152.451,
+          152.773
+        ],
+        [
+          152.773,
+          153
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s39",
+      "startSec": 153.2,
+      "endSec": 154.42,
+      "speaker": "Arnold",
+      "en": "Tell them when they get back in the cars.",
+      "tr": "Arabalara döndüklerinde onlara söyleyin.",
+      "wordTimings": [
+        [
+          153.2,
+          153.345
+        ],
+        [
+          153.345,
+          153.49
+        ],
+        [
+          153.49,
+          153.635
+        ],
+        [
+          153.635,
+          153.78
+        ],
+        [
+          153.78,
+          153.904
+        ],
+        [
+          153.904,
+          154.049
+        ],
+        [
+          154.049,
+          154.151
+        ],
+        [
+          154.151,
+          154.275
+        ],
+        [
+          154.275,
+          154.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s40",
+      "startSec": 154.56,
+      "endSec": 155.08,
+      "speaker": "Arnold",
+      "en": "Yeah.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          154.56,
+          155.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s41",
+      "startSec": 155.4,
+      "endSec": 157.61,
+      "speaker": "PA Announcer",
+      "en": "Ladies and gentlemen, last",
+      "tr": "Bayanlar ve baylar, iskeleye",
+      "wordTimings": [
+        [
+          155.4,
+          155.952
+        ],
+        [
+          155.952,
+          156.328
+        ],
+        [
+          156.328,
+          157.031
+        ],
+        [
+          157.171,
+          157.61
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s42",
+      "startSec": 157.61,
+      "endSec": 158.42,
+      "speaker": "PA Announcer",
+      "en": "shuttle leaving for the dock",
+      "tr": "gidecek son servis",
+      "wordTimings": [
+        [
+          157.61,
+          157.814
+        ],
+        [
+          157.814,
+          158.018
+        ],
+        [
+          158.018,
+          158.145
+        ],
+        [
+          158.145,
+          158.272
+        ],
+        [
+          158.272,
+          158.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s43",
+      "startSec": 158.54,
+      "endSec": 160.36,
+      "speaker": "PA Announcer",
+      "en": "leaves in approximately five minutes.",
+      "tr": "yaklaşık beş dakika içinde kalkıyor.",
+      "wordTimings": [
+        [
+          158.54,
+          158.9
+        ],
+        [
+          158.9,
+          159.101
+        ],
+        [
+          159.101,
+          159.679
+        ],
+        [
+          159.679,
+          159.965
+        ],
+        [
+          159.965,
+          160.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s44",
+      "startSec": 160.68,
+      "endSec": 161.78,
+      "speaker": "PA Announcer",
+      "en": "Drop what you're doing and leave now.",
+      "tr": "Elinizdekini bırakın ve hemen ayrılın.",
+      "wordTimings": [
+        [
+          160.68,
+          160.835
+        ],
+        [
+          160.835,
+          160.99
+        ],
+        [
+          160.99,
+          161.165
+        ],
+        [
+          161.165,
+          161.34
+        ],
+        [
+          161.34,
+          161.473
+        ],
+        [
+          161.473,
+          161.648
+        ],
+        [
+          161.648,
+          161.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s45",
+      "startSec": 174.18,
+      "endSec": 177.02,
+      "speaker": "Ian Malcolm",
+      "en": "That is one big pile of shit.",
+      "tr": "Bu da amma dev bir dışkı yığınıymış.",
+      "wordTimings": [
+        [
+          174.18,
+          174.644
+        ],
+        [
+          174.644,
+          174.969
+        ],
+        [
+          174.969,
+          175.367
+        ],
+        [
+          175.367,
+          175.765
+        ],
+        [
+          175.765,
+          176.229
+        ],
+        [
+          176.229,
+          176.554
+        ],
+        [
+          176.554,
+          177.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s46",
+      "startSec": 183.52,
+      "endSec": 186.02,
+      "speaker": "Ellie",
+      "en": "You're right. There's no trace of lilac berries.",
+      "tr": "Haklısın. Leylak meyvelerinden eser yok.",
+      "wordTimings": [
+        [
+          183.52,
+          183.827
+        ],
+        [
+          183.827,
+          184.134
+        ],
+        [
+          184.314,
+          184.655
+        ],
+        [
+          184.655,
+          184.845
+        ],
+        [
+          184.845,
+          185.152
+        ],
+        [
+          185.152,
+          185.342
+        ],
+        [
+          185.342,
+          185.649
+        ],
+        [
+          185.649,
+          186.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s47",
+      "startSec": 186.34,
+      "endSec": 188.3,
+      "speaker": "Ellie",
+      "en": "It's so odd though.",
+      "tr": "Ama çok tuhaf.",
+      "wordTimings": [
+        [
+          186.34,
+          186.797
+        ],
+        [
+          186.797,
+          187.171
+        ],
+        [
+          187.171,
+          187.628
+        ],
+        [
+          187.628,
+          188.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s48",
+      "startSec": 188.76,
+      "endSec": 191.93,
+      "speaker": "Ellie",
+      "en": "All right, so she's suffering from melia toxicity.",
+      "tr": "Tamam, demek ki melia zehirlenmesi yaşıyor.",
+      "wordTimings": [
+        [
+          188.76,
+          189.051
+        ],
+        [
+          189.051,
+          189.436
+        ],
+        [
+          189.576,
+          189.814
+        ],
+        [
+          189.814,
+          190.154
+        ],
+        [
+          190.154,
+          190.699
+        ],
+        [
+          190.699,
+          191.039
+        ],
+        [
+          191.039,
+          191.424
+        ],
+        [
+          191.424,
+          191.93
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s49",
+      "startSec": 194.06,
+      "endSec": 195.81,
+      "speaker": "Dr. Harding",
+      "en": "Every six weeks.",
+      "tr": "Altı haftada bir.",
+      "wordTimings": [
+        [
+          194.06,
+          194.695
+        ],
+        [
+          194.695,
+          195.176
+        ],
+        [
+          195.176,
+          195.81
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s50",
+      "startSec": 197.92,
+      "endSec": 199.34,
+      "speaker": "Ellie",
+      "en": "Let's see... that's it.",
+      "tr": "Bakalım... işte bu.",
+      "wordTimings": [
+        [
+          197.92,
+          198.256
+        ],
+        [
+          198.256,
+          198.544
+        ],
+        [
+          198.724,
+          199.105
+        ],
+        [
+          199.105,
+          199.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s51",
+      "startSec": 200.76,
+      "endSec": 201.72,
+      "speaker": "Ellie",
+      "en": "No, not that.",
+      "tr": "Hayır, bu değil.",
+      "wordTimings": [
+        [
+          200.76,
+          200.985
+        ],
+        [
+          201.125,
+          201.4
+        ],
+        [
+          201.4,
+          201.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s52",
+      "startSec": 204.39,
+      "endSec": 204.91,
+      "speaker": "Dr. Harding",
+      "en": "Tenacious.",
+      "tr": "İnatçı.",
+      "wordTimings": [
+        [
+          204.39,
+          204.91
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s53",
+      "startSec": 206.2,
+      "endSec": 207.9,
+      "speaker": "Ian Malcolm",
+      "en": "You have no idea.",
+      "tr": "Hiçbir fikrin yok.",
+      "wordTimings": [
+        [
+          206.2,
+          206.61
+        ],
+        [
+          206.61,
+          207.088
+        ],
+        [
+          207.088,
+          207.423
+        ],
+        [
+          207.423,
+          207.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-13-s54",
+      "startSec": 209.9,
+      "endSec": 211.98,
+      "speaker": "Ian Malcolm",
+      "en": "You will remember to wash your hands before you eat anything.",
+      "tr": "Bir şey yemeden önce ellerini yıkamayı unutmayacaksın, değil mi?",
+      "wordTimings": [
+        [
+          209.9,
+          210.053
+        ],
+        [
+          210.053,
+          210.232
+        ],
+        [
+          210.232,
+          210.499
+        ],
+        [
+          210.499,
+          210.624
+        ],
+        [
+          210.624,
+          210.803
+        ],
+        [
+          210.803,
+          210.982
+        ],
+        [
+          210.982,
+          211.184
+        ],
+        [
+          211.184,
+          211.409
+        ],
+        [
+          211.409,
+          211.562
+        ],
+        [
+          211.562,
+          211.715
+        ],
+        [
+          211.715,
+          211.98
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-mov-13-c1",
+      "startSec": 26.5,
+      "endSec": 57.5,
+      "kind": "sfx",
+      "en": "[Triceratops groans heavily; Alan listens to her breathing]",
+      "tr": "Triceratops derin derin inler; Alan nefesini dinler"
+    },
+    {
+      "id": "rm-mov-13-c2",
+      "startSec": 164,
+      "endSec": 173.5,
+      "kind": "reaction",
+      "en": "[Ian stares at a towering pile of droppings]",
+      "tr": "Ian dev dışkı yığınına bakakalır"
+    }
+  ]
+}

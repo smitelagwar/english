@@ -1,4 +1,7 @@
-import { buildYoutubeEmbedUrl } from "./real-media-engine";
+import {
+  buildYoutubeEmbedUrl,
+  detectYoutubeAdPlayback,
+} from "./real-media-engine";
 import type {
   RealMediaPlaybackRate,
   RealMediaPlayerStatus,
@@ -181,39 +184,116 @@ export interface YoutubeAudioControllerCallbacks {
   onStatusChange: (status: RealMediaPlayerStatus) => void;
   onError: (code: number, messageTr: string) => void;
   onReady: () => void;
+  onAdStateChange?: (isAd: boolean) => void;
 }
 
 export class YoutubeAudioController {
   private player: YTPlayerInstance | null = null;
   private hostEl: HTMLElement | null = null;
+  private iframeEl: HTMLIFrameElement | null = null;
+  private callbacks: YoutubeAudioControllerCallbacks | null = null;
   private ready = false;
   private destroyed = false;
   private hasError = false;
   private pendingPlay = false;
   private pendingSeekSec: number | null = null;
   private initialStartSec = 0;
+  private expectedMinDurationSec = 0;
   private postPlaySeekTargetSec: number | null = null;
   private desiredRate: RealMediaPlaybackRate = 1;
   private currentVideoId: string | null = null;
   private lastYtState = -1;
+  private adPlaying = false;
   private initTimer: number | null = null;
   private pendingMountResolve: (() => void) | null = null;
+
+  private flushPostPlaySeekAndRate(target?: YTPlayerInstance): void {
+    const player = target ?? this.player;
+    if (!player) return;
+    try {
+      player.setPlaybackRate(this.desiredRate);
+      if (this.postPlaySeekTargetSec !== null) {
+        const seekTarget = this.postPlaySeekTargetSec;
+        this.postPlaySeekTargetSec = null;
+        const actual = player.getCurrentTime?.();
+        if (
+          typeof actual === "number" &&
+          Number.isFinite(actual) &&
+          Math.abs(actual - seekTarget) > 0.25
+        ) {
+          player.seekTo(seekTarget, true);
+        }
+      }
+    } catch {
+      // yoksay
+    }
+  }
+
+  private updateAdState(nextAd: boolean, liveState?: number): void {
+    if (this.adPlaying === nextAd) return;
+    const wasAd = this.adPlaying;
+    this.adPlaying = nextAd;
+    if (this.iframeEl) {
+      if (nextAd) {
+        this.iframeEl.classList.remove("pointer-events-none");
+        this.iframeEl.removeAttribute("aria-hidden");
+      } else {
+        this.iframeEl.classList.add("pointer-events-none");
+        this.iframeEl.setAttribute("aria-hidden", "true");
+      }
+    }
+    this.callbacks?.onAdStateChange?.(nextAd);
+    // Reklam yeni onStateChange(1) üretmeden ana videoya geçerse bekleyen başlangıç seek'ini ve hızı hemen uygula
+    if (wasAd && !nextAd && liveState === 1 && this.isReady() && this.player) {
+      this.flushPostPlaySeekAndRate(this.player);
+      this.callbacks?.onStatusChange("playing");
+    }
+  }
+
+  private evaluateAdState(liveStateOverride?: number): boolean {
+    if (!this.isReady() || !this.player) {
+      this.updateAdState(false);
+      return false;
+    }
+    try {
+      const liveState =
+        liveStateOverride ?? this.player.getPlayerState?.() ?? this.lastYtState;
+      const loadedId = this.player.getVideoData?.()?.video_id;
+      const dur = this.player.getDuration?.();
+      const isAd = detectYoutubeAdPlayback({
+        expectedVideoId: this.currentVideoId,
+        loadedVideoId: loadedId,
+        livePlayerState: liveState,
+        reportedDurationSec: dur,
+        expectedMinDurationSec: this.expectedMinDurationSec,
+      });
+      this.updateAdState(isAd, liveState);
+      return isAd;
+    } catch {
+      return this.adPlaying;
+    }
+  }
 
   async mount(
     hostEl: HTMLElement,
     initialVideoId: string,
     startSeconds: number,
-    callbacks: YoutubeAudioControllerCallbacks
+    callbacks: YoutubeAudioControllerCallbacks,
+    expectedMinDurationSec = 0
   ): Promise<void> {
     this.destroy();
     this.destroyed = false;
     this.ready = false;
     this.hasError = false;
+    this.adPlaying = false;
     this.lastYtState = -1;
     this.hostEl = hostEl;
+    this.callbacks = callbacks;
     this.currentVideoId = initialVideoId;
     this.initialStartSec = Math.max(0, startSeconds);
-    this.postPlaySeekTargetSec = null;
+    this.expectedMinDurationSec = Math.max(0, expectedMinDurationSec);
+    this.postPlaySeekTargetSec =
+      this.initialStartSec > 0.25 ? this.initialStartSec : null;
     callbacks.onStatusChange("loading");
 
     const YT = await loadYoutubeIframeApi();
@@ -237,6 +317,7 @@ export class YoutubeAudioController {
     iframe.tabIndex = -1;
     iframe.setAttribute("aria-hidden", "true");
     iframe.src = buildYoutubeEmbedUrl(initialVideoId, startSeconds, origin);
+    this.iframeEl = iframe;
 
     hostEl.innerHTML = "";
     hostEl.appendChild(iframe);
@@ -296,14 +377,24 @@ export class YoutubeAudioController {
               ev.target.setPlaybackRate(this.desiredRate);
               if (queuedSeek !== null && hadPendingPlay) {
                 const safeSec = Math.max(0, queuedSeek);
-                if (Math.abs(safeSec - this.initialStartSec) > 1.5) {
+                if (Math.abs(safeSec - this.initialStartSec) > 0.25 || safeSec > 0.25) {
                   this.postPlaySeekTargetSec = safeSec;
                   ev.target.seekTo(safeSec, true);
                 }
                 ev.target.playVideo();
               } else if (queuedSeek !== null) {
-                ev.target.seekTo(Math.max(0, queuedSeek), true);
+                this.initialStartSec = Math.max(0, queuedSeek);
+                this.postPlaySeekTargetSec = this.initialStartSec;
               } else if (hadPendingPlay) {
+                if (this.initialStartSec > 0.25) {
+                  this.postPlaySeekTargetSec = this.initialStartSec;
+                  if (
+                    Math.abs(this.initialStartSec - Math.floor(this.initialStartSec)) >
+                    0.25
+                  ) {
+                    ev.target.seekTo(this.initialStartSec, true);
+                  }
+                }
                 ev.target.playVideo();
               }
             } catch {
@@ -316,24 +407,13 @@ export class YoutubeAudioController {
           onStateChange: (ev) => {
             if (this.destroyed) return;
             this.lastYtState = ev.data;
+            const isAd = this.evaluateAdState(ev.data);
+            if (isAd) {
+              // Reklam süresince postPlaySeekTargetSec tüketilmez, oynatma durumu dondurulur
+              return;
+            }
             if (ev.data === 1) {
-              try {
-                ev.target.setPlaybackRate(this.desiredRate);
-                if (this.postPlaySeekTargetSec !== null) {
-                  const target = this.postPlaySeekTargetSec;
-                  this.postPlaySeekTargetSec = null;
-                  const actual = ev.target.getCurrentTime?.();
-                  if (
-                    typeof actual === "number" &&
-                    Number.isFinite(actual) &&
-                    Math.abs(actual - target) > 2.0
-                  ) {
-                    ev.target.seekTo(target, true);
-                  }
-                }
-              } catch {
-                // yoksay
-              }
+              this.flushPostPlaySeekAndRate(ev.target);
             }
             callbacks.onStatusChange(mapYoutubeStateToStatus(ev.data));
           },
@@ -344,6 +424,7 @@ export class YoutubeAudioController {
             }
             this.hasError = true;
             this.postPlaySeekTargetSec = null;
+            this.updateAdState(false);
             callbacks.onStatusChange("error");
             callbacks.onError(ev.data, describeYoutubeErrorCode(ev.data));
             done();
@@ -353,11 +434,18 @@ export class YoutubeAudioController {
     });
   }
 
-  cueClip(videoId: string, startSeconds: number): void {
+  cueClip(
+    videoId: string,
+    startSeconds: number,
+    expectedMinDurationSec = 0
+  ): void {
     this.currentVideoId = videoId;
     this.initialStartSec = Math.max(0, startSeconds);
+    this.expectedMinDurationSec = Math.max(0, expectedMinDurationSec);
     this.pendingPlay = false;
-    this.postPlaySeekTargetSec = null;
+    this.postPlaySeekTargetSec =
+      this.initialStartSec > 0.25 ? this.initialStartSec : null;
+    this.updateAdState(false);
     this.lastYtState = 5;
     if (!this.isReady() || !this.player) {
       this.pendingSeekSec = this.initialStartSec;
@@ -391,14 +479,21 @@ export class YoutubeAudioController {
       this.player.setPlaybackRate(this.desiredRate);
 
       // Mobil kullanıcı dokunuşunu (autoplay gesture) korumak için gereksiz loadVideoById yerine
-      // doğrudan playVideo() ve gerekirse hafif başlangıç düzeltmesi kullan.
+      // doğrudan playVideo() ve gerekirse hafif başlangıç düzeltmesi kullan (SYNC-BUG #11).
       const isColdState = liveState === -1 || liveState === 5 || liveState === 0;
       if (isColdState && safeFallback !== undefined) {
         const needsSeek =
-          liveState === 0 || Math.abs(safeFallback - this.initialStartSec) > 1.5;
+          liveState === 0 ||
+          Math.abs(safeFallback - this.initialStartSec) > 0.25 ||
+          safeFallback > 0.25;
         if (needsSeek) {
           this.postPlaySeekTargetSec = safeFallback;
-          this.player.seekTo(safeFallback, true);
+          if (
+            liveState === 0 ||
+            Math.abs(safeFallback - Math.floor(this.initialStartSec)) > 0.25
+          ) {
+            this.player.seekTo(safeFallback, true);
+          }
         } else {
           this.postPlaySeekTargetSec = null;
         }
@@ -429,16 +524,25 @@ export class YoutubeAudioController {
       if (autoPlay) this.pendingPlay = true;
       return;
     }
+    if (this.evaluateAdState()) {
+      // Reklam oynarken reklamı sarma; reklam bitiminde ana videoyu hedef saniyeye al
+      this.postPlaySeekTargetSec = safeSec;
+      return;
+    }
     try {
       const liveState = this.getLivePlayerState() ?? this.lastYtState;
       const isColdState = liveState === -1 || liveState === 5 || liveState === 0;
-      if (autoPlay && isColdState) {
+      if (isColdState) {
+        this.initialStartSec = safeSec;
         this.postPlaySeekTargetSec = safeSec;
-        this.player.unMute();
-        this.player.setVolume(100);
-        this.player.setPlaybackRate(this.desiredRate);
-        this.player.seekTo(safeSec, true);
-        this.player.playVideo();
+        if (autoPlay) {
+          this.player.unMute();
+          this.player.setVolume(100);
+          this.player.setPlaybackRate(this.desiredRate);
+          this.player.seekTo(safeSec, true);
+          this.player.playVideo();
+        }
+        // autoPlay=false iken soğuk durumda player.seekTo çağırma (beklenmedik autoplay/drop önlenir)
         return;
       }
       this.postPlaySeekTargetSec = null;
@@ -478,9 +582,16 @@ export class YoutubeAudioController {
     }
   }
 
+  isAdPlaying(): boolean {
+    return this.evaluateAdState();
+  }
+
   getCurrentTime(): number | null {
     if (!this.isReady() || !this.player) return null;
     try {
+      if (this.evaluateAdState()) {
+        return null;
+      }
       // Çapraz kesit sızıntısını önle: oynatıcı henüz önceki videoyu bildiriyorsa yoksay.
       const loadedId = this.player.getVideoData?.()?.video_id;
       if (loadedId && this.currentVideoId && loadedId !== this.currentVideoId) {
@@ -514,11 +625,14 @@ export class YoutubeAudioController {
     this.destroyed = true;
     this.ready = false;
     this.hasError = false;
+    this.adPlaying = false;
     this.lastYtState = -1;
     this.pendingPlay = false;
     this.pendingSeekSec = null;
     this.postPlaySeekTargetSec = null;
     this.hostEl = null;
+    this.iframeEl = null;
+    this.callbacks = null;
     if (this.initTimer !== null) {
       window.clearTimeout(this.initTimer);
       this.initTimer = null;

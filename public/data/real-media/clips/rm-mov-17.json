@@ -1,0 +1,1373 @@
+{
+  "id": "rm-mov-17",
+  "segments": [
+    {
+      "id": "rm-mov-17-s1",
+      "startSec": 2.48,
+      "endSec": 3,
+      "speaker": "Benoit Blanc",
+      "en": "Yes?",
+      "tr": "Evet?",
+      "wordTimings": [
+        [
+          2.48,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s2",
+      "startSec": 7.14,
+      "endSec": 9.24,
+      "speaker": "Benoit Blanc",
+      "en": "Doctor, that's great news.",
+      "tr": "Doktor, bu harika bir haber.",
+      "wordTimings": [
+        [
+          7.14,
+          7.685
+        ],
+        [
+          7.825,
+          8.316
+        ],
+        [
+          8.316,
+          8.807
+        ],
+        [
+          8.807,
+          9.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s3",
+      "startSec": 9.6,
+      "endSec": 10.48,
+      "speaker": "Benoit Blanc",
+      "en": "We'll be there soon.",
+      "tr": "Birazdan orada olacağız.",
+      "wordTimings": [
+        [
+          9.6,
+          9.83
+        ],
+        [
+          9.83,
+          9.991
+        ],
+        [
+          9.991,
+          10.251
+        ],
+        [
+          10.251,
+          10.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s4",
+      "startSec": 10.56,
+      "endSec": 11.08,
+      "speaker": "Benoit Blanc",
+      "en": "Thank you.",
+      "tr": "Teşekkür ederim.",
+      "wordTimings": [
+        [
+          10.56,
+          10.856
+        ],
+        [
+          10.856,
+          11.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s5",
+      "startSec": 16.32,
+      "endSec": 16.86,
+      "speaker": "Benoit Blanc",
+      "en": "She's okay.",
+      "tr": "İyiymiş.",
+      "wordTimings": [
+        [
+          16.32,
+          16.59
+        ],
+        [
+          16.59,
+          16.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s6",
+      "startSec": 17.9,
+      "endSec": 19.42,
+      "speaker": "Benoit Blanc",
+      "en": "She's ready to talk.",
+      "tr": "Konuşmaya hazır.",
+      "wordTimings": [
+        [
+          17.9,
+          18.297
+        ],
+        [
+          18.297,
+          18.746
+        ],
+        [
+          18.746,
+          19.024
+        ],
+        [
+          19.024,
+          19.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s7",
+      "startSec": 19.82,
+      "endSec": 27.69,
+      "speaker": "Benoit Blanc",
+      "en": "Trooper Wagner, if you could keep Mr. Drysdale in custody while Lieutenant Elliott, Nurse Cabrera, and myself go to the hospital and take Fran's statement.",
+      "tr": "Memur Wagner, Teğmen Elliott, Hemşire Cabrera ve ben hastaneye gidip Fran'ın ifadesini alırken Bay Drysdale'i gözaltında tutabilir misiniz?",
+      "wordTimings": [
+        [
+          19.82,
+          20.18
+        ],
+        [
+          20.18,
+          20.509
+        ],
+        [
+          20.649,
+          20.832
+        ],
+        [
+          20.832,
+          21.056
+        ],
+        [
+          21.056,
+          21.352
+        ],
+        [
+          21.352,
+          21.614
+        ],
+        [
+          21.614,
+          21.797
+        ],
+        [
+          21.977,
+          22.367
+        ],
+        [
+          22.367,
+          22.55
+        ],
+        [
+          22.55,
+          22.91
+        ],
+        [
+          22.91,
+          23.206
+        ],
+        [
+          23.206,
+          23.654
+        ],
+        [
+          23.654,
+          24.014
+        ],
+        [
+          24.154,
+          24.45
+        ],
+        [
+          24.45,
+          24.81
+        ],
+        [
+          24.95,
+          25.174
+        ],
+        [
+          25.174,
+          25.503
+        ],
+        [
+          25.503,
+          25.686
+        ],
+        [
+          25.686,
+          25.869
+        ],
+        [
+          25.869,
+          26.093
+        ],
+        [
+          26.093,
+          26.483
+        ],
+        [
+          26.483,
+          26.707
+        ],
+        [
+          26.707,
+          26.969
+        ],
+        [
+          26.969,
+          27.265
+        ],
+        [
+          27.265,
+          27.69
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s8",
+      "startSec": 27.9,
+      "endSec": 28.516,
+      "speaker": "Trooper Wagner",
+      "en": "All right.",
+      "tr": "Pekâlâ.",
+      "wordTimings": [
+        [
+          27.9,
+          28.165
+        ],
+        [
+          28.165,
+          28.516
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s9",
+      "startSec": 28.556,
+      "endSec": 29.48,
+      "speaker": "Ransom",
+      "en": "Oh, come on!",
+      "tr": "Ah, hadi ama!",
+      "wordTimings": [
+        [
+          28.556,
+          28.785
+        ],
+        [
+          28.925,
+          29.251
+        ],
+        [
+          29.251,
+          29.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s10",
+      "startSec": 35.5,
+      "endSec": 37.32,
+      "speaker": "Ransom",
+      "en": "I'm going to say this just to you.",
+      "tr": "Bunu sadece sana söyleyeceğim.",
+      "wordTimings": [
+        [
+          35.5,
+          35.684
+        ],
+        [
+          35.684,
+          35.981
+        ],
+        [
+          35.981,
+          36.165
+        ],
+        [
+          36.165,
+          36.39
+        ],
+        [
+          36.39,
+          36.652
+        ],
+        [
+          36.652,
+          36.914
+        ],
+        [
+          36.914,
+          37.098
+        ],
+        [
+          37.098,
+          37.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s11",
+      "startSec": 37.66,
+      "endSec": 38.72,
+      "speaker": "Ransom",
+      "en": "No cameras, no courtroom.",
+      "tr": "Kamera yok, mahkeme salonu yok.",
+      "wordTimings": [
+        [
+          37.66,
+          37.807
+        ],
+        [
+          37.807,
+          38.096
+        ],
+        [
+          38.236,
+          38.383
+        ],
+        [
+          38.383,
+          38.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s12",
+      "startSec": 38.98,
+      "endSec": 41.24,
+      "speaker": "Ransom",
+      "en": "Just you, because you know it's true.",
+      "tr": "Sadece sen, çünkü bunun doğru olduğunu biliyorsun.",
+      "wordTimings": [
+        [
+          38.98,
+          39.285
+        ],
+        [
+          39.285,
+          39.547
+        ],
+        [
+          39.687,
+          40.107
+        ],
+        [
+          40.107,
+          40.369
+        ],
+        [
+          40.369,
+          40.674
+        ],
+        [
+          40.674,
+          40.936
+        ],
+        [
+          40.936,
+          41.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s13",
+      "startSec": 41.72,
+      "endSec": 43.32,
+      "speaker": "Ransom",
+      "en": "We allowed you into our home.",
+      "tr": "Seni evimize aldık.",
+      "wordTimings": [
+        [
+          41.72,
+          41.914
+        ],
+        [
+          41.914,
+          42.295
+        ],
+        [
+          42.295,
+          42.532
+        ],
+        [
+          42.532,
+          42.808
+        ],
+        [
+          42.808,
+          43.045
+        ],
+        [
+          43.045,
+          43.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s14",
+      "startSec": 43.6,
+      "endSec": 44.89,
+      "speaker": "Ransom",
+      "en": "We let you watch our granddad.",
+      "tr": "Dedemize bakmana izin verdik.",
+      "wordTimings": [
+        [
+          43.6,
+          43.753
+        ],
+        [
+          43.753,
+          43.941
+        ],
+        [
+          43.941,
+          44.129
+        ],
+        [
+          44.129,
+          44.377
+        ],
+        [
+          44.377,
+          44.565
+        ],
+        [
+          44.565,
+          44.89
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s15",
+      "startSec": 45.06,
+      "endSec": 46.52,
+      "speaker": "Ransom",
+      "en": "We welcomed you into our family.",
+      "tr": "Seni ailemize kabul ettik.",
+      "wordTimings": [
+        [
+          45.06,
+          45.226
+        ],
+        [
+          45.226,
+          45.579
+        ],
+        [
+          45.579,
+          45.782
+        ],
+        [
+          45.782,
+          46.019
+        ],
+        [
+          46.019,
+          46.222
+        ],
+        [
+          46.222,
+          46.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s16",
+      "startSec": 46.82,
+      "endSec": 48.96,
+      "speaker": "Ransom",
+      "en": "And now you think you can steal it from us.",
+      "tr": "Ve şimdi bunu bizden çalabileceğini mi sanıyorsun?",
+      "wordTimings": [
+        [
+          46.82,
+          47.025
+        ],
+        [
+          47.025,
+          47.23
+        ],
+        [
+          47.23,
+          47.435
+        ],
+        [
+          47.435,
+          47.706
+        ],
+        [
+          47.706,
+          47.911
+        ],
+        [
+          47.911,
+          48.116
+        ],
+        [
+          48.116,
+          48.387
+        ],
+        [
+          48.387,
+          48.554
+        ],
+        [
+          48.554,
+          48.793
+        ],
+        [
+          48.793,
+          48.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s17",
+      "startSec": 49.24,
+      "endSec": 52.06,
+      "speaker": "Ransom",
+      "en": "You think I'm not going to fight to protect my home?",
+      "tr": "Evimi korumak için savaşmayacağımı mı sanıyorsun?",
+      "wordTimings": [
+        [
+          49.24,
+          49.475
+        ],
+        [
+          49.475,
+          49.785
+        ],
+        [
+          49.785,
+          49.977
+        ],
+        [
+          49.977,
+          50.212
+        ],
+        [
+          50.212,
+          50.522
+        ],
+        [
+          50.522,
+          50.714
+        ],
+        [
+          50.714,
+          51.024
+        ],
+        [
+          51.024,
+          51.216
+        ],
+        [
+          51.216,
+          51.593
+        ],
+        [
+          51.593,
+          51.785
+        ],
+        [
+          51.785,
+          52.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s18",
+      "startSec": 52.36,
+      "endSec": 53,
+      "speaker": "Ransom",
+      "en": "Our birthright?",
+      "tr": "Doğuştan hakkımız olan bu evi?",
+      "wordTimings": [
+        [
+          52.36,
+          52.574
+        ],
+        [
+          52.574,
+          53
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s19",
+      "startSec": 54.24,
+      "endSec": 56.26,
+      "speaker": "Ransom",
+      "en": "Our ancestral family home?",
+      "tr": "Atalarımızdan kalma aile evimizi?",
+      "wordTimings": [
+        [
+          54.24,
+          54.607
+        ],
+        [
+          54.607,
+          55.293
+        ],
+        [
+          55.293,
+          55.832
+        ],
+        [
+          55.832,
+          56.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s20",
+      "startSec": 59.14,
+      "endSec": 60,
+      "speaker": "Benoit Blanc",
+      "en": "That is hooey.",
+      "tr": "Bu tamamen saçmalık.",
+      "wordTimings": [
+        [
+          59.14,
+          59.444
+        ],
+        [
+          59.444,
+          59.657
+        ],
+        [
+          59.657,
+          60
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s21",
+      "startSec": 60.74,
+      "endSec": 64.97,
+      "speaker": "Benoit Blanc",
+      "en": "Harlan, he bought this place in the '80s from a Pakistani real estate billionaire.",
+      "tr": "Harlan burayı 80'lerde Pakistanlı bir emlak milyarderinden satın aldı.",
+      "wordTimings": [
+        [
+          60.74,
+          61.084
+        ],
+        [
+          61.224,
+          61.416
+        ],
+        [
+          61.416,
+          61.76
+        ],
+        [
+          61.76,
+          62.033
+        ],
+        [
+          62.033,
+          62.343
+        ],
+        [
+          62.343,
+          62.535
+        ],
+        [
+          62.535,
+          62.769
+        ],
+        [
+          62.769,
+          63.003
+        ],
+        [
+          63.003,
+          63.276
+        ],
+        [
+          63.276,
+          63.418
+        ],
+        [
+          63.418,
+          63.856
+        ],
+        [
+          63.856,
+          64.129
+        ],
+        [
+          64.129,
+          64.473
+        ],
+        [
+          64.473,
+          64.97
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s22",
+      "startSec": 64.98,
+      "endSec": 65.5,
+      "speaker": "Ransom",
+      "en": "Oh, shut up, Blanc!",
+      "tr": "Kapa çeneni, Blanc!",
+      "wordTimings": [
+        [
+          64.98,
+          65.083
+        ],
+        [
+          65.083,
+          65.23
+        ],
+        [
+          65.23,
+          65.333
+        ],
+        [
+          65.333,
+          65.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s23",
+      "startSec": 65.64,
+      "endSec": 66.16,
+      "speaker": "Ransom",
+      "en": "Shut up!",
+      "tr": "Kapa çeneni!",
+      "wordTimings": [
+        [
+          65.64,
+          65.946
+        ],
+        [
+          65.946,
+          66.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s24",
+      "startSec": 66.46,
+      "endSec": 67.06,
+      "speaker": "Ransom",
+      "en": "Shut up!",
+      "tr": "Kapa çeneni!",
+      "wordTimings": [
+        [
+          66.46,
+          66.813
+        ],
+        [
+          66.813,
+          67.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s25",
+      "startSec": 67.17,
+      "endSec": 71.12,
+      "speaker": "Ransom",
+      "en": "with that Kentucky-fried Foghorn Leghorn drawl!",
+      "tr": "o güneyli çizgi film horozu aksanınla!",
+      "wordTimings": [
+        [
+          67.17,
+          67.67
+        ],
+        [
+          67.67,
+          68.17
+        ],
+        [
+          68.17,
+          69.178
+        ],
+        [
+          69.178,
+          69.866
+        ],
+        [
+          69.866,
+          70.554
+        ],
+        [
+          70.554,
+          71.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s26",
+      "startSec": 71.52,
+      "endSec": 73.66,
+      "speaker": "Ransom",
+      "en": "Yeah, I killed Fran, but I guess I didn't.",
+      "tr": "Evet, Fran'i öldürdüm ama görünüşe göre becerememişim.",
+      "wordTimings": [
+        [
+          71.52,
+          71.754
+        ],
+        [
+          71.894,
+          72.016
+        ],
+        [
+          72.016,
+          72.311
+        ],
+        [
+          72.311,
+          72.545
+        ],
+        [
+          72.685,
+          72.886
+        ],
+        [
+          72.886,
+          73.008
+        ],
+        [
+          73.008,
+          73.273
+        ],
+        [
+          73.273,
+          73.395
+        ],
+        [
+          73.395,
+          73.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s27",
+      "startSec": 73.66,
+      "endSec": 75.2,
+      "speaker": "Ransom",
+      "en": "So what do you have on me?",
+      "tr": "Peki elinizde bana karşı neyiniz var?",
+      "wordTimings": [
+        [
+          73.66,
+          73.851
+        ],
+        [
+          73.851,
+          74.123
+        ],
+        [
+          74.123,
+          74.314
+        ],
+        [
+          74.314,
+          74.547
+        ],
+        [
+          74.547,
+          74.819
+        ],
+        [
+          74.819,
+          75.01
+        ],
+        [
+          75.01,
+          75.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s28",
+      "startSec": 75.51,
+      "endSec": 76.84,
+      "speaker": "Ransom",
+      "en": "Nothing. What, attempted murder?",
+      "tr": "Hiçbir şey. Ne, cinayete teşebbüs mü?",
+      "wordTimings": [
+        [
+          75.51,
+          75.776
+        ],
+        [
+          75.956,
+          76.149
+        ],
+        [
+          76.289,
+          76.598
+        ],
+        [
+          76.598,
+          76.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s29",
+      "startSec": 77.24,
+      "endSec": 80.47,
+      "speaker": "Ransom",
+      "en": "I get arson for the building and a few other charges with a good lawyer,",
+      "tr": "Binayı kundaklama ve birkaç suçlama daha; iyi bir avukatla —ki bende var—",
+      "wordTimings": [
+        [
+          77.24,
+          77.358
+        ],
+        [
+          77.358,
+          77.553
+        ],
+        [
+          77.553,
+          77.81
+        ],
+        [
+          77.81,
+          78.005
+        ],
+        [
+          78.005,
+          78.2
+        ],
+        [
+          78.2,
+          78.539
+        ],
+        [
+          78.539,
+          78.734
+        ],
+        [
+          78.734,
+          78.852
+        ],
+        [
+          78.852,
+          79.047
+        ],
+        [
+          79.047,
+          79.304
+        ],
+        [
+          79.304,
+          79.617
+        ],
+        [
+          79.617,
+          79.844
+        ],
+        [
+          79.844,
+          79.962
+        ],
+        [
+          79.962,
+          80.189
+        ],
+        [
+          80.189,
+          80.47
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s30",
+      "startSec": 80.72,
+      "endSec": 81.58,
+      "speaker": "Ransom",
+      "en": "which I have.",
+      "tr": "ki öyle bir avukatım var.",
+      "wordTimings": [
+        [
+          80.72,
+          81.087
+        ],
+        [
+          81.087,
+          81.255
+        ],
+        [
+          81.255,
+          81.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s31",
+      "startSec": 82,
+      "endSec": 83.1,
+      "speaker": "Ransom",
+      "en": "I'll be out in no time.",
+      "tr": "Kısa sürede dışarı çıkarım.",
+      "wordTimings": [
+        [
+          82,
+          82.196
+        ],
+        [
+          82.196,
+          82.356
+        ],
+        [
+          82.356,
+          82.552
+        ],
+        [
+          82.552,
+          82.712
+        ],
+        [
+          82.712,
+          82.872
+        ],
+        [
+          82.872,
+          83.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s32",
+      "startSec": 83.59,
+      "endSec": 89.36,
+      "speaker": "Ransom",
+      "en": "And then you'll see just how much hell I can wreak on your life, you vicious little bitch.",
+      "tr": "Ve o zaman hayatını nasıl cehenneme çevireceğimi göreceksin!",
+      "wordTimings": [
+        [
+          83.59,
+          83.865
+        ],
+        [
+          83.865,
+          84.186
+        ],
+        [
+          84.186,
+          84.55
+        ],
+        [
+          84.55,
+          84.825
+        ],
+        [
+          84.825,
+          85.146
+        ],
+        [
+          85.146,
+          85.421
+        ],
+        [
+          85.421,
+          85.742
+        ],
+        [
+          85.742,
+          86.063
+        ],
+        [
+          86.063,
+          86.23
+        ],
+        [
+          86.23,
+          86.505
+        ],
+        [
+          86.505,
+          86.869
+        ],
+        [
+          86.869,
+          87.094
+        ],
+        [
+          87.094,
+          87.415
+        ],
+        [
+          87.415,
+          87.736
+        ],
+        [
+          87.876,
+          88.151
+        ],
+        [
+          88.151,
+          88.593
+        ],
+        [
+          88.593,
+          88.997
+        ],
+        [
+          88.997,
+          89.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s33",
+      "startSec": 96.32,
+      "endSec": 96.976,
+      "speaker": "Benoit Blanc",
+      "en": "Oh, boy.",
+      "tr": "Hay aksi.",
+      "wordTimings": [
+        [
+          96.32,
+          96.552
+        ],
+        [
+          96.692,
+          96.976
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s34",
+      "startSec": 97.016,
+      "endSec": 98,
+      "speaker": "Ransom",
+      "en": "What is this?",
+      "tr": "Bu da ne böyle?",
+      "wordTimings": [
+        [
+          97.016,
+          97.38
+        ],
+        [
+          97.38,
+          97.635
+        ],
+        [
+          97.635,
+          98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s35",
+      "startSec": 98.9,
+      "endSec": 101.15,
+      "speaker": "Ransom",
+      "en": "That means she's lying.",
+      "tr": "Bu onun yalan söylediği anlamına geliyor.",
+      "wordTimings": [
+        [
+          98.9,
+          99.427
+        ],
+        [
+          99.427,
+          100.025
+        ],
+        [
+          100.025,
+          100.552
+        ],
+        [
+          100.552,
+          101.15
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s36",
+      "startSec": 101.58,
+      "endSec": 102.5,
+      "speaker": "Trooper Wagner",
+      "en": "Yeah, man, we know.",
+      "tr": "Evet dostum, biliyoruz.",
+      "wordTimings": [
+        [
+          101.58,
+          101.777
+        ],
+        [
+          101.887,
+          102.056
+        ],
+        [
+          102.166,
+          102.304
+        ],
+        [
+          102.304,
+          102.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s37",
+      "startSec": 102.76,
+      "endSec": 104.75,
+      "speaker": "Marta",
+      "en": "That's right.",
+      "tr": "Aynen öyle.",
+      "wordTimings": [
+        [
+          102.76,
+          103.755
+        ],
+        [
+          103.755,
+          104.75
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s38",
+      "startSec": 104.96,
+      "endSec": 105.48,
+      "speaker": "Marta",
+      "en": "Fran's dead.",
+      "tr": "Fran öldü.",
+      "wordTimings": [
+        [
+          104.96,
+          105.236
+        ],
+        [
+          105.236,
+          105.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s39",
+      "startSec": 110.14,
+      "endSec": 111.6,
+      "speaker": "Marta",
+      "en": "And you just confessed to her murder.",
+      "tr": "Ve sen az önce onu öldürdüğünü itiraf ettin.",
+      "wordTimings": [
+        [
+          110.14,
+          110.315
+        ],
+        [
+          110.315,
+          110.49
+        ],
+        [
+          110.49,
+          110.695
+        ],
+        [
+          110.695,
+          111.023
+        ],
+        [
+          111.023,
+          111.166
+        ],
+        [
+          111.166,
+          111.341
+        ],
+        [
+          111.341,
+          111.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s40",
+      "startSec": 124.98,
+      "endSec": 125.5,
+      "speaker": "Ransom",
+      "en": "Well...",
+      "tr": "Eh...",
+      "wordTimings": [
+        [
+          124.98,
+          125.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-17-s41",
+      "startSec": 127.28,
+      "endSec": 130.89,
+      "speaker": "Ransom",
+      "en": "In for a penny.",
+      "tr": "Madem başladık, sonuna kadar gidelim.",
+      "wordTimings": [
+        [
+          127.28,
+          128.068
+        ],
+        [
+          128.068,
+          129.032
+        ],
+        [
+          129.032,
+          129.616
+        ],
+        [
+          129.616,
+          130.89
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-mov-17-c1",
+      "startSec": 91,
+      "endSec": 95.8,
+      "kind": "reaction",
+      "en": "[Marta suddenly vomits on Ransom]",
+      "tr": "Marta aniden Ransom'ın üzerine kusar"
+    },
+    {
+      "id": "rm-mov-17-c2",
+      "startSec": 112,
+      "endSec": 124.5,
+      "kind": "reaction",
+      "en": "[Stunned silence as Ransom realizes the trap]",
+      "tr": "Ransom tuzağı fark edince şok edici sessizlik çöker"
+    },
+    {
+      "id": "rm-mov-17-c3",
+      "startSec": 132,
+      "endSec": 172,
+      "kind": "sfx",
+      "en": "[Ransom lunges with a retracting prop knife; police tackle him]",
+      "tr": "Ransom oyuncak bıçakla saldırır; polisler onu yere yatırır"
+    }
+  ]
+}

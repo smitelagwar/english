@@ -19,6 +19,7 @@
   - Her ekranda net bir ana odak noktası, ferah boşluklar ve temiz okuma hiyerarşisi.
   - Açık temada **Mimari Porselen & Mürekkep** (`#f7f7f5`, `#ffffff`, `#111315`), koyu temada **Obsidyen Stüdyo & Platin** (`#09090b`, `#121215`, `#f4f4f6`), sakin zümrüt-teal ilerleme (`#0f766e`) ve gül-kızıl tekrar (`#be123c`).
   - Gereksiz çerçeve, rozet/pil yığını, neon parıltı ve ekranı boğan uzun açıklamalar kesinlikle sevilmez.
+  - **Sakin Editoryal Okuma & Yalnızca Hedef Vurgusu (`T-52`):** `Bağlam Yazıları` gibi uzun okuma yüzeylerinde tüm kelimeleri çok renge boyamak yerine kitap sakinliğinde nötr mürekkep kullanılır; **yalnızca bilmediğin hedef kelimeler** sıcak vurgulu renkle öne çıkar, bağlaç notları ve çeviri gibi yardımcılar varsayılan kapalı aşamalı açılımla (`Lute v3` / `LinguaReader` / `Read Frog` ergonomisi) sunulur.
 - **Akıcı, Fiziksel ve Amaca Yönelik Hareket:**
   - Gerçek motion referansları kalitesinde işçilik beklenir: `Plasma Platinum` (`60fps.design`) düzeyinde 3D fırçalanmış metalik kart yelpazesi, `Shopify Editions` (`recent.design`) tarzı parmağın tam bastığı noktadan yırtılarak açılan organik portal geçişi, ışınlanmayan 3 katmanlı opak fiziksel kart destesi ve yönlü push/pop alt sayfa geçişleri uygulamanın imzasıdır.
   - Animasyonlar 60–120 Hz hissi vermeli, hızlı art arda tıklamalarda dağılmamalı, GPU üzerinde akmalıdır.

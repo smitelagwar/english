@@ -1,0 +1,687 @@
+{
+  "id": "rm-ani-13",
+  "segments": [
+    {
+      "id": "rm-ani-13-s1",
+      "startSec": 22.21,
+      "endSec": 22.77,
+      "speaker": "Hiccup",
+      "en": "Oh, it's hot.",
+      "tr": "Of, çok sıcak.",
+      "wordTimings": [
+        [
+          22.21,
+          22.334
+        ],
+        [
+          22.468,
+          22.619
+        ],
+        [
+          22.619,
+          22.77
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s2",
+      "startSec": 31.3,
+      "endSec": 33.2,
+      "speaker": "Stoick",
+      "en": "What is he doing?",
+      "tr": "Ne yapıyor bu çocuk?",
+      "wordTimings": [
+        [
+          31.3,
+          31.838
+        ],
+        [
+          31.838,
+          32.215
+        ],
+        [
+          32.215,
+          32.592
+        ],
+        [
+          32.592,
+          33.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s3",
+      "startSec": 34.4,
+      "endSec": 41.7,
+      "speaker": "Hiccup",
+      "en": "Hey, it's okay. It's okay.",
+      "tr": "Hey, sakin ol. Sorun yok.",
+      "wordTimings": [
+        [
+          34.4,
+          35.709
+        ],
+        [
+          35.849,
+          37.158
+        ],
+        [
+          37.158,
+          38.684
+        ],
+        [
+          38.864,
+          40.173
+        ],
+        [
+          40.173,
+          41.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s4",
+      "startSec": 45.9,
+      "endSec": 47,
+      "speaker": "Hiccup",
+      "en": "I'm not one of them.",
+      "tr": "Onlardan biri değilim.",
+      "wordTimings": [
+        [
+          45.9,
+          46.087
+        ],
+        [
+          46.087,
+          46.316
+        ],
+        [
+          46.316,
+          46.545
+        ],
+        [
+          46.545,
+          46.732
+        ],
+        [
+          46.732,
+          47
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s5",
+      "startSec": 51.96,
+      "endSec": 53.72,
+      "speaker": "Stoick",
+      "en": "What's he thinking?",
+      "tr": "Aklından ne geçiyor?",
+      "wordTimings": [
+        [
+          51.96,
+          52.559
+        ],
+        [
+          52.559,
+          52.93
+        ],
+        [
+          52.93,
+          53.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s6",
+      "startSec": 54.12,
+      "endSec": 54.78,
+      "speaker": "Stoick",
+      "en": "Stop the fight.",
+      "tr": "Dövüşü durdurun.",
+      "wordTimings": [
+        [
+          54.12,
+          54.341
+        ],
+        [
+          54.341,
+          54.53
+        ],
+        [
+          54.53,
+          54.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s7",
+      "startSec": 55.04,
+      "endSec": 58.78,
+      "speaker": "Hiccup",
+      "en": "No, I need you all to see this.",
+      "tr": "Hayır, hepinizin bunu görmesi gerek.",
+      "wordTimings": [
+        [
+          55.04,
+          55.429
+        ],
+        [
+          55.569,
+          55.857
+        ],
+        [
+          55.857,
+          56.411
+        ],
+        [
+          56.411,
+          56.886
+        ],
+        [
+          56.886,
+          57.361
+        ],
+        [
+          57.361,
+          57.75
+        ],
+        [
+          57.75,
+          58.225
+        ],
+        [
+          58.225,
+          58.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s8",
+      "startSec": 59.26,
+      "endSec": 61.62,
+      "speaker": "Hiccup",
+      "en": "They're not what we think they are.",
+      "tr": "Onlar sandığımız gibi yaratıklar değil.",
+      "wordTimings": [
+        [
+          59.26,
+          59.696
+        ],
+        [
+          59.696,
+          59.993
+        ],
+        [
+          59.993,
+          60.34
+        ],
+        [
+          60.34,
+          60.583
+        ],
+        [
+          60.583,
+          60.976
+        ],
+        [
+          60.976,
+          61.323
+        ],
+        [
+          61.323,
+          61.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s9",
+      "startSec": 61.92,
+      "endSec": 64.76,
+      "speaker": "Hiccup",
+      "en": "We don't have to kill them.",
+      "tr": "Onları öldürmek zorunda değiliz.",
+      "wordTimings": [
+        [
+          61.92,
+          62.288
+        ],
+        [
+          62.288,
+          62.814
+        ],
+        [
+          62.814,
+          63.34
+        ],
+        [
+          63.34,
+          63.708
+        ],
+        [
+          63.708,
+          64.234
+        ],
+        [
+          64.234,
+          64.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s10",
+      "startSec": 65.1,
+      "endSec": 67.06,
+      "speaker": "Stoick",
+      "en": "I said stop the fight!",
+      "tr": "Dövüşü durdurun dedim!",
+      "wordTimings": [
+        [
+          65.1,
+          65.326
+        ],
+        [
+          65.326,
+          65.761
+        ],
+        [
+          65.761,
+          66.196
+        ],
+        [
+          66.196,
+          66.569
+        ],
+        [
+          66.569,
+          67.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s11",
+      "startSec": 75.06,
+      "endSec": 75.92,
+      "speaker": "Stoick",
+      "en": "Out of my way!",
+      "tr": "Çekilin yolumdan!",
+      "wordTimings": [
+        [
+          75.06,
+          75.297
+        ],
+        [
+          75.297,
+          75.49
+        ],
+        [
+          75.49,
+          75.683
+        ],
+        [
+          75.683,
+          75.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s12",
+      "startSec": 105.13,
+      "endSec": 107,
+      "speaker": "Astrid",
+      "en": "This way!",
+      "tr": "Bu taraftan!",
+      "wordTimings": [
+        [
+          105.13,
+          106.137
+        ],
+        [
+          106.137,
+          107
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s13",
+      "startSec": 128.04,
+      "endSec": 129.06,
+      "speaker": "Astrid",
+      "en": "Night Fury!",
+      "tr": "Gecenin Öfkesi!",
+      "wordTimings": [
+        [
+          128.04,
+          128.582
+        ],
+        [
+          128.582,
+          129.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s14",
+      "startSec": 147.68,
+      "endSec": 148.42,
+      "speaker": "Hiccup",
+      "en": "All right, Toothless, let's go!",
+      "tr": "Tamam Dişsiz, gidelim!",
+      "wordTimings": [
+        [
+          147.68,
+          147.8
+        ],
+        [
+          147.8,
+          147.958
+        ],
+        [
+          147.958,
+          148.182
+        ],
+        [
+          148.182,
+          148.322
+        ],
+        [
+          148.322,
+          148.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s15",
+      "startSec": 148.54,
+      "endSec": 150.48,
+      "speaker": "Hiccup",
+      "en": "Get out of here!",
+      "tr": "Uzaklaş buradan!",
+      "wordTimings": [
+        [
+          148.54,
+          149.027
+        ],
+        [
+          149.027,
+          149.514
+        ],
+        [
+          149.514,
+          149.912
+        ],
+        [
+          149.912,
+          150.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s16",
+      "startSec": 151.88,
+      "endSec": 152.4,
+      "speaker": "Hiccup",
+      "en": "Go!",
+      "tr": "Koş!",
+      "wordTimings": [
+        [
+          151.88,
+          152.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s17",
+      "startSec": 153.5,
+      "endSec": 154.02,
+      "speaker": "Hiccup",
+      "en": "No, Dad!",
+      "tr": "Hayır, baba!",
+      "wordTimings": [
+        [
+          153.5,
+          153.678
+        ],
+        [
+          153.803,
+          154.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s18",
+      "startSec": 154.28,
+      "endSec": 155.28,
+      "speaker": "Hiccup",
+      "en": "He won't hurt you!",
+      "tr": "Sana zarar vermez!",
+      "wordTimings": [
+        [
+          154.28,
+          154.477
+        ],
+        [
+          154.477,
+          154.758
+        ],
+        [
+          154.758,
+          155.039
+        ],
+        [
+          155.039,
+          155.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s19",
+      "startSec": 156.6,
+      "endSec": 157.12,
+      "speaker": "Hiccup",
+      "en": "Don't!",
+      "tr": "Yapma!",
+      "wordTimings": [
+        [
+          156.6,
+          157.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s20",
+      "startSec": 160.5,
+      "endSec": 162.38,
+      "speaker": "Hiccup",
+      "en": "Toothless, stop!",
+      "tr": "Dişsiz, dur!",
+      "wordTimings": [
+        [
+          160.5,
+          161.572
+        ],
+        [
+          161.712,
+          162.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s21",
+      "startSec": 163.32,
+      "endSec": 164.84,
+      "speaker": "Hiccup",
+      "en": "No. No. No!",
+      "tr": "Hayır. Hayır. Hayır!",
+      "wordTimings": [
+        [
+          163.32,
+          163.707
+        ],
+        [
+          163.887,
+          164.274
+        ],
+        [
+          164.454,
+          164.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s22",
+      "startSec": 166.9,
+      "endSec": 167.42,
+      "speaker": "Hiccup",
+      "en": "No!",
+      "tr": "Hayır!",
+      "wordTimings": [
+        [
+          166.9,
+          167.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s23",
+      "startSec": 173.38,
+      "endSec": 173.9,
+      "speaker": "Hiccup",
+      "en": "Oh, no, no.",
+      "tr": "Ah, hayır, hayır.",
+      "wordTimings": [
+        [
+          173.38,
+          173.52
+        ],
+        [
+          173.57,
+          173.71
+        ],
+        [
+          173.76,
+          173.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s24",
+      "startSec": 173.94,
+      "endSec": 175.94,
+      "speaker": "Hiccup",
+      "en": "Please, just don't hurt him.",
+      "tr": "Lütfen ona zarar vermeyin.",
+      "wordTimings": [
+        [
+          173.94,
+          174.397
+        ],
+        [
+          174.537,
+          174.901
+        ],
+        [
+          174.901,
+          175.265
+        ],
+        [
+          175.265,
+          175.629
+        ],
+        [
+          175.629,
+          175.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s25",
+      "startSec": 176.26,
+      "endSec": 178.28,
+      "speaker": "Hiccup",
+      "en": "Please, don't hurt him!",
+      "tr": "Lütfen, ona zarar vermeyin!",
+      "wordTimings": [
+        [
+          176.26,
+          176.835
+        ],
+        [
+          176.975,
+          177.432
+        ],
+        [
+          177.432,
+          177.889
+        ],
+        [
+          177.889,
+          178.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-13-s26",
+      "startSec": 183.5,
+      "endSec": 185.7,
+      "speaker": "Stoick",
+      "en": "Put it with the others.",
+      "tr": "Onu diğerlerinin yanına koyun.",
+      "wordTimings": [
+        [
+          183.5,
+          183.904
+        ],
+        [
+          183.904,
+          184.234
+        ],
+        [
+          184.234,
+          184.705
+        ],
+        [
+          184.705,
+          185.109
+        ],
+        [
+          185.109,
+          185.7
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-ani-13-c1",
+      "startSec": 1,
+      "endSec": 21.5,
+      "kind": "sfx",
+      "en": "[Monstrous Nightmare erupts in flames inside the arena]",
+      "tr": "Korkunç Kâbus arenada alevler içinde kükreyip saldırır"
+    },
+    {
+      "id": "rm-ani-13-c2",
+      "startSec": 76.5,
+      "endSec": 104,
+      "kind": "sfx",
+      "en": "[Stoick slams his hammer; enraged dragon pins Hiccup]",
+      "tr": "Stoick çekicini vurur; öfkelenen ejderha Hıçkıdık'ı kıstırır"
+    },
+    {
+      "id": "rm-ani-13-c3",
+      "startSec": 108,
+      "endSec": 127.5,
+      "kind": "sfx",
+      "en": "[Toothless blasts through the roof to rescue Hiccup]",
+      "tr": "Dişsiz Hıçkıdık'ı kurtarmak için çatıyı parçalayıp içeri dalar"
+    },
+    {
+      "id": "rm-ani-13-c4",
+      "startSec": 130.5,
+      "endSec": 147,
+      "kind": "sfx",
+      "en": "[Toothless fights off the Nightmare as Vikings swarm the ring]",
+      "tr": "Vikingler arenaya dolarken Dişsiz Kâbus'u püskürtür"
+    }
+  ]
+}

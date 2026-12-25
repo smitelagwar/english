@@ -1,0 +1,1259 @@
+{
+  "id": "rm-ani-10",
+  "segments": [
+    {
+      "id": "rm-ani-10-s1",
+      "startSec": 0.26,
+      "endSec": 1.16,
+      "speaker": "Lord Farquaad",
+      "en": "Who cares?",
+      "tr": "Kimin umurunda?",
+      "wordTimings": [
+        [
+          0.26,
+          0.648
+        ],
+        [
+          0.648,
+          1.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s2",
+      "startSec": 1.56,
+      "endSec": 2.58,
+      "speaker": "Lord Farquaad",
+      "en": "It's preposterous!",
+      "tr": "Bu akıl almaz bir saçmalık!",
+      "wordTimings": [
+        [
+          1.56,
+          1.875
+        ],
+        [
+          1.875,
+          2.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s3",
+      "startSec": 3.1,
+      "endSec": 6.38,
+      "speaker": "Lord Farquaad",
+      "en": "Fiona, my love, we're but a kiss away from our 'happily ever after.'",
+      "tr": "Fiona, aşkım, sonsuza dek mutlu yaşamamıza tek bir öpücük kaldı.",
+      "wordTimings": [
+        [
+          3.1,
+          3.37
+        ],
+        [
+          3.51,
+          3.677
+        ],
+        [
+          3.677,
+          3.916
+        ],
+        [
+          4.056,
+          4.295
+        ],
+        [
+          4.295,
+          4.5
+        ],
+        [
+          4.5,
+          4.624
+        ],
+        [
+          4.624,
+          4.863
+        ],
+        [
+          4.863,
+          5.102
+        ],
+        [
+          5.102,
+          5.341
+        ],
+        [
+          5.341,
+          5.546
+        ],
+        [
+          5.546,
+          5.875
+        ],
+        [
+          5.875,
+          6.114
+        ],
+        [
+          6.114,
+          6.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s4",
+      "startSec": 6.76,
+      "endSec": 7.46,
+      "speaker": "Lord Farquaad",
+      "en": "Now kiss me!",
+      "tr": "Şimdi öp beni!",
+      "wordTimings": [
+        [
+          6.76,
+          6.995
+        ],
+        [
+          6.995,
+          7.269
+        ],
+        [
+          7.269,
+          7.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s5",
+      "startSec": 13.36,
+      "endSec": 15.68,
+      "speaker": "Fiona",
+      "en": "By night, one way, by day, another.",
+      "tr": "Gece başka, gündüz başka.",
+      "wordTimings": [
+        [
+          13.36,
+          13.565
+        ],
+        [
+          13.565,
+          13.897
+        ],
+        [
+          14.037,
+          14.288
+        ],
+        [
+          14.288,
+          14.539
+        ],
+        [
+          14.679,
+          14.884
+        ],
+        [
+          14.884,
+          15.135
+        ],
+        [
+          15.275,
+          15.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s6",
+      "startSec": 19.1,
+      "endSec": 20.2,
+      "speaker": "Fiona",
+      "en": "I wanted to show you...",
+      "tr": "Sana bunu göstermek istemiştim...",
+      "wordTimings": [
+        [
+          19.1,
+          19.232
+        ],
+        [
+          19.232,
+          19.551
+        ],
+        [
+          19.551,
+          19.729
+        ],
+        [
+          19.729,
+          19.983
+        ],
+        [
+          19.983,
+          20.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s7",
+      "startSec": 36.47,
+      "endSec": 38.03,
+      "speaker": "Fiona",
+      "en": "...before.",
+      "tr": "...daha önce.",
+      "wordTimings": [
+        [
+          36.47,
+          38.03
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s8",
+      "startSec": 49.5,
+      "endSec": 51.92,
+      "speaker": "Lord Farquaad",
+      "en": "Ugh, it's disgusting!",
+      "tr": "Iyy, iğrenç bu!",
+      "wordTimings": [
+        [
+          49.5,
+          50.071
+        ],
+        [
+          50.211,
+          50.782
+        ],
+        [
+          50.782,
+          51.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s9",
+      "startSec": 52.7,
+      "endSec": 53.22,
+      "speaker": "Lord Farquaad",
+      "en": "Guards! Guards!",
+      "tr": "Muhafızlar! Muhafızlar!",
+      "wordTimings": [
+        [
+          52.7,
+          52.898
+        ],
+        [
+          53.023,
+          53.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s10",
+      "startSec": 54.12,
+      "endSec": 56.26,
+      "speaker": "Lord Farquaad",
+      "en": "I order you to get them out of my sight!",
+      "tr": "Onları gözümün önünden derhal götürmenizi emrediyorum!",
+      "wordTimings": [
+        [
+          54.12,
+          54.251
+        ],
+        [
+          54.251,
+          54.538
+        ],
+        [
+          54.538,
+          54.755
+        ],
+        [
+          54.755,
+          54.932
+        ],
+        [
+          54.932,
+          55.149
+        ],
+        [
+          55.149,
+          55.402
+        ],
+        [
+          55.402,
+          55.619
+        ],
+        [
+          55.619,
+          55.796
+        ],
+        [
+          55.796,
+          55.973
+        ],
+        [
+          55.973,
+          56.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s11",
+      "startSec": 56.66,
+      "endSec": 57.18,
+      "speaker": "Lord Farquaad",
+      "en": "Now!",
+      "tr": "Derhal!",
+      "wordTimings": [
+        [
+          56.66,
+          57.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s12",
+      "startSec": 57.22,
+      "endSec": 57.74,
+      "speaker": "Lord Farquaad",
+      "en": "Get them!",
+      "tr": "Yakalayın onları!",
+      "wordTimings": [
+        [
+          57.22,
+          57.46
+        ],
+        [
+          57.46,
+          57.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s13",
+      "startSec": 57.98,
+      "endSec": 58.88,
+      "speaker": "Lord Farquaad",
+      "en": "Get them both!",
+      "tr": "İkisini de yakalayın!",
+      "wordTimings": [
+        [
+          57.98,
+          58.25
+        ],
+        [
+          58.25,
+          58.565
+        ],
+        [
+          58.565,
+          58.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s14",
+      "startSec": 59.98,
+      "endSec": 60.62,
+      "speaker": "Fiona",
+      "en": "Oh, no!",
+      "tr": "Olamaz!",
+      "wordTimings": [
+        [
+          59.98,
+          60.23
+        ],
+        [
+          60.37,
+          60.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s15",
+      "startSec": 61.5,
+      "endSec": 64.22,
+      "speaker": "Lord Farquaad",
+      "en": "This marriage is binding, and that makes me king!",
+      "tr": "Bu evlilik geçerli ve bu da beni kral yapar!",
+      "wordTimings": [
+        [
+          61.5,
+          61.779
+        ],
+        [
+          61.779,
+          62.195
+        ],
+        [
+          62.195,
+          62.39
+        ],
+        [
+          62.39,
+          62.774
+        ],
+        [
+          62.914,
+          63.153
+        ],
+        [
+          63.153,
+          63.432
+        ],
+        [
+          63.432,
+          63.748
+        ],
+        [
+          63.748,
+          63.943
+        ],
+        [
+          63.943,
+          64.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s16",
+      "startSec": 64.5,
+      "endSec": 65.02,
+      "speaker": "Lord Farquaad",
+      "en": "See?",
+      "tr": "Gördünüz mü?",
+      "wordTimings": [
+        [
+          64.5,
+          65.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s17",
+      "startSec": 67.44,
+      "endSec": 68.62,
+      "speaker": "Lord Farquaad",
+      "en": "Don't just stand there, you morons!",
+      "tr": "Öyle dikilmeyin, budalalar!",
+      "wordTimings": [
+        [
+          67.44,
+          67.603
+        ],
+        [
+          67.603,
+          67.766
+        ],
+        [
+          67.766,
+          67.951
+        ],
+        [
+          67.951,
+          68.136
+        ],
+        [
+          68.276,
+          68.416
+        ],
+        [
+          68.416,
+          68.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s18",
+      "startSec": 69.2,
+      "endSec": 70.28,
+      "speaker": "Lord Farquaad",
+      "en": "Get out of my way!",
+      "tr": "Çekilin yolumdan!",
+      "wordTimings": [
+        [
+          69.2,
+          69.433
+        ],
+        [
+          69.433,
+          69.666
+        ],
+        [
+          69.666,
+          69.856
+        ],
+        [
+          69.856,
+          70.046
+        ],
+        [
+          70.046,
+          70.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s19",
+      "startSec": 70.44,
+      "endSec": 71.02,
+      "speaker": "Lord Farquaad",
+      "en": "Get him!",
+      "tr": "Yakalayın onu!",
+      "wordTimings": [
+        [
+          70.44,
+          70.73
+        ],
+        [
+          70.73,
+          71.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s20",
+      "startSec": 76.66,
+      "endSec": 77.28,
+      "speaker": "Fiona",
+      "en": "Stay with me!",
+      "tr": "Yanımda kal!",
+      "wordTimings": [
+        [
+          76.66,
+          76.89
+        ],
+        [
+          76.89,
+          77.12
+        ],
+        [
+          77.12,
+          77.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s21",
+      "startSec": 79.56,
+      "endSec": 82.22,
+      "speaker": "Fiona",
+      "en": "Are you all right?",
+      "tr": "İyi misin?",
+      "wordTimings": [
+        [
+          79.56,
+          80.176
+        ],
+        [
+          80.176,
+          80.792
+        ],
+        [
+          80.792,
+          81.408
+        ],
+        [
+          81.408,
+          82.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s22",
+      "startSec": 86.3,
+      "endSec": 88.8,
+      "speaker": "Lord Farquaad",
+      "en": "Back in that tower for the rest of your days!",
+      "tr": "Ömrünün sonuna kadar o kuleye geri döneceksin!",
+      "wordTimings": [
+        [
+          86.3,
+          86.57
+        ],
+        [
+          86.57,
+          86.759
+        ],
+        [
+          86.759,
+          87.029
+        ],
+        [
+          87.029,
+          87.335
+        ],
+        [
+          87.335,
+          87.567
+        ],
+        [
+          87.567,
+          87.799
+        ],
+        [
+          87.799,
+          88.069
+        ],
+        [
+          88.069,
+          88.258
+        ],
+        [
+          88.258,
+          88.528
+        ],
+        [
+          88.528,
+          88.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s23",
+      "startSec": 89.24,
+      "endSec": 91.44,
+      "speaker": "Lord Farquaad",
+      "en": "I will have order!",
+      "tr": "Düzen istiyorum!",
+      "wordTimings": [
+        [
+          89.24,
+          89.553
+        ],
+        [
+          89.553,
+          90.155
+        ],
+        [
+          90.155,
+          90.757
+        ],
+        [
+          90.757,
+          91.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s24",
+      "startSec": 91.62,
+      "endSec": 92.48,
+      "speaker": "Lord Farquaad",
+      "en": "I will have perfection!",
+      "tr": "Kusursuzluk istiyorum!",
+      "wordTimings": [
+        [
+          91.62,
+          91.726
+        ],
+        [
+          91.726,
+          91.929
+        ],
+        [
+          91.929,
+          92.132
+        ],
+        [
+          92.132,
+          92.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s25",
+      "startSec": 93.24,
+      "endSec": 93.94,
+      "speaker": "Lord Farquaad",
+      "en": "I will have—",
+      "tr": "İstediğim—",
+      "wordTimings": [
+        [
+          93.24,
+          93.384
+        ],
+        [
+          93.384,
+          93.662
+        ],
+        [
+          93.662,
+          93.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s26",
+      "startSec": 100.5,
+      "endSec": 104.4,
+      "speaker": "Donkey",
+      "en": "All right, nobody move! I got a dragon here and I'm not afraid to use it!",
+      "tr": "Tamam, kimse kıpırdamasın! Yanımda bir ejderha var ve onu kullanmaktan çekinmem!",
+      "wordTimings": [
+        [
+          100.5,
+          100.714
+        ],
+        [
+          100.714,
+          100.997
+        ],
+        [
+          101.137,
+          101.451
+        ],
+        [
+          101.451,
+          101.701
+        ],
+        [
+          101.881,
+          102.011
+        ],
+        [
+          102.011,
+          102.225
+        ],
+        [
+          102.225,
+          102.355
+        ],
+        [
+          102.355,
+          102.669
+        ],
+        [
+          102.669,
+          102.919
+        ],
+        [
+          102.919,
+          103.133
+        ],
+        [
+          103.133,
+          103.308
+        ],
+        [
+          103.308,
+          103.522
+        ],
+        [
+          103.522,
+          103.836
+        ],
+        [
+          103.836,
+          104.011
+        ],
+        [
+          104.011,
+          104.225
+        ],
+        [
+          104.225,
+          104.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s27",
+      "startSec": 105.26,
+      "endSec": 106.8,
+      "speaker": "Donkey",
+      "en": "I'm a donkey on the edge!",
+      "tr": "Gözü dönmüş bir eşeğim ben!",
+      "wordTimings": [
+        [
+          105.26,
+          105.474
+        ],
+        [
+          105.474,
+          105.633
+        ],
+        [
+          105.633,
+          106.018
+        ],
+        [
+          106.018,
+          106.232
+        ],
+        [
+          106.232,
+          106.494
+        ],
+        [
+          106.494,
+          106.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s28",
+      "startSec": 111.12,
+      "endSec": 114.52,
+      "speaker": "Donkey",
+      "en": "Celebrity marriages, they never last, do they?",
+      "tr": "Ünlülerin evlilikleri hiç uzun sürmüyor, değil mi?",
+      "wordTimings": [
+        [
+          111.12,
+          111.742
+        ],
+        [
+          111.742,
+          112.364
+        ],
+        [
+          112.504,
+          112.892
+        ],
+        [
+          112.892,
+          113.331
+        ],
+        [
+          113.331,
+          113.719
+        ],
+        [
+          113.859,
+          114.131
+        ],
+        [
+          114.131,
+          114.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s29",
+      "startSec": 116.74,
+      "endSec": 118,
+      "speaker": "Donkey",
+      "en": "Go ahead, Shrek.",
+      "tr": "Devam et, Shrek.",
+      "wordTimings": [
+        [
+          116.74,
+          117.005
+        ],
+        [
+          117.005,
+          117.433
+        ],
+        [
+          117.573,
+          118
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s30",
+      "startSec": 119.36,
+      "endSec": 120.86,
+      "speaker": "Shrek",
+      "en": "Uh, Fiona?",
+      "tr": "Şey, Fiona?",
+      "wordTimings": [
+        [
+          119.36,
+          119.88
+        ],
+        [
+          120.02,
+          120.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s31",
+      "startSec": 122.58,
+      "endSec": 123.1,
+      "speaker": "Fiona",
+      "en": "Yes, Shrek?",
+      "tr": "Efendim, Shrek?",
+      "wordTimings": [
+        [
+          122.58,
+          122.75
+        ],
+        [
+          122.875,
+          123.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s32",
+      "startSec": 124.88,
+      "endSec": 128.95,
+      "speaker": "Shrek",
+      "en": "I... I love you.",
+      "tr": "Ben... seni seviyorum.",
+      "wordTimings": [
+        [
+          124.88,
+          125.577
+        ],
+        [
+          125.757,
+          126.454
+        ],
+        [
+          126.454,
+          127.797
+        ],
+        [
+          127.797,
+          128.95
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s33",
+      "startSec": 129.74,
+      "endSec": 131.02,
+      "speaker": "Fiona",
+      "en": "Really?",
+      "tr": "Gerçekten mi?",
+      "wordTimings": [
+        [
+          129.74,
+          131.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s34",
+      "startSec": 132.58,
+      "endSec": 134.12,
+      "speaker": "Shrek",
+      "en": "Really, really.",
+      "tr": "Gerçekten, hem de çok.",
+      "wordTimings": [
+        [
+          132.58,
+          133.28
+        ],
+        [
+          133.42,
+          134.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s35",
+      "startSec": 135.7,
+      "endSec": 137.5,
+      "speaker": "Fiona",
+      "en": "I love you too.",
+      "tr": "Ben de seni seviyorum.",
+      "wordTimings": [
+        [
+          135.7,
+          135.989
+        ],
+        [
+          135.989,
+          136.546
+        ],
+        [
+          136.546,
+          137.023
+        ],
+        [
+          137.023,
+          137.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s36",
+      "startSec": 146.3,
+      "endSec": 153,
+      "speaker": "Spell Voice",
+      "en": "Until you find true love's first kiss, and then take love's true form.",
+      "tr": "Gerçek aşkın ilk öpücüğünü bulana, sonra da aşkın gerçek biçimine bürünene dek.",
+      "wordTimings": [
+        [
+          146.3,
+          146.861
+        ],
+        [
+          146.861,
+          147.286
+        ],
+        [
+          147.286,
+          147.781
+        ],
+        [
+          147.781,
+          148.276
+        ],
+        [
+          148.276,
+          148.837
+        ],
+        [
+          148.837,
+          149.398
+        ],
+        [
+          149.398,
+          149.893
+        ],
+        [
+          150.033,
+          150.458
+        ],
+        [
+          150.458,
+          150.953
+        ],
+        [
+          150.953,
+          151.448
+        ],
+        [
+          151.448,
+          152.009
+        ],
+        [
+          152.009,
+          152.504
+        ],
+        [
+          152.504,
+          153
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s37",
+      "startSec": 186.59,
+      "endSec": 187.11,
+      "speaker": "Shrek",
+      "en": "Fiona?",
+      "tr": "Fiona?",
+      "wordTimings": [
+        [
+          186.59,
+          187.11
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s38",
+      "startSec": 190.82,
+      "endSec": 191.34,
+      "speaker": "Shrek",
+      "en": "Fiona?",
+      "tr": "Fiona?",
+      "wordTimings": [
+        [
+          190.82,
+          191.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s39",
+      "startSec": 193.34,
+      "endSec": 194,
+      "speaker": "Shrek",
+      "en": "Are you all right?",
+      "tr": "İyi misin?",
+      "wordTimings": [
+        [
+          193.34,
+          193.493
+        ],
+        [
+          193.493,
+          193.646
+        ],
+        [
+          193.646,
+          193.799
+        ],
+        [
+          193.799,
+          194
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s40",
+      "startSec": 196.58,
+      "endSec": 198,
+      "speaker": "Fiona",
+      "en": "Well, yes.",
+      "tr": "Şey, evet.",
+      "wordTimings": [
+        [
+          196.58,
+          197.269
+        ],
+        [
+          197.409,
+          198
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s41",
+      "startSec": 198.59,
+      "endSec": 199.86,
+      "speaker": "Fiona",
+      "en": "But I don't understand.",
+      "tr": "Ama anlamıyorum.",
+      "wordTimings": [
+        [
+          198.59,
+          198.856
+        ],
+        [
+          198.856,
+          199.017
+        ],
+        [
+          199.017,
+          199.328
+        ],
+        [
+          199.328,
+          199.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s42",
+      "startSec": 201.51,
+      "endSec": 202.86,
+      "speaker": "Fiona",
+      "en": "I'm supposed to be beautiful.",
+      "tr": "Güzel olmam gerekiyordu.",
+      "wordTimings": [
+        [
+          201.51,
+          201.692
+        ],
+        [
+          201.692,
+          202.08
+        ],
+        [
+          202.08,
+          202.262
+        ],
+        [
+          202.262,
+          202.444
+        ],
+        [
+          202.444,
+          202.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s43",
+      "startSec": 206.18,
+      "endSec": 207.23,
+      "speaker": "Shrek",
+      "en": "But you are beautiful.",
+      "tr": "Ama sen zaten güzelsin.",
+      "wordTimings": [
+        [
+          206.18,
+          206.396
+        ],
+        [
+          206.396,
+          206.612
+        ],
+        [
+          206.612,
+          206.828
+        ],
+        [
+          206.828,
+          207.23
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-10-s44",
+      "startSec": 210.2,
+      "endSec": 212.6,
+      "speaker": "Donkey",
+      "en": "I was hoping this would be a happy ending.",
+      "tr": "Bunun mutlu bir son olmasını umuyordum.",
+      "wordTimings": [
+        [
+          210.2,
+          210.349
+        ],
+        [
+          210.349,
+          210.595
+        ],
+        [
+          210.595,
+          210.955
+        ],
+        [
+          210.955,
+          211.241
+        ],
+        [
+          211.241,
+          211.565
+        ],
+        [
+          211.565,
+          211.766
+        ],
+        [
+          211.766,
+          211.915
+        ],
+        [
+          211.915,
+          212.239
+        ],
+        [
+          212.239,
+          212.6
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-ani-10-c1",
+      "startSec": 21,
+      "endSec": 35.5,
+      "kind": "music",
+      "en": "[Sunlight fades; Fiona transforms into an ogre]",
+      "tr": "Güneş batar; Fiona bir deve dönüşür"
+    },
+    {
+      "id": "rm-ani-10-c2",
+      "startSec": 94.2,
+      "endSec": 100,
+      "kind": "sfx",
+      "en": "[Dragon bursts through the stained glass and swallows Farquaad]",
+      "tr": "Ejderha vitrayı kırıp içeri dalar ve Farquaad'ı yutar"
+    },
+    {
+      "id": "rm-ani-10-c3",
+      "startSec": 154,
+      "endSec": 185.5,
+      "kind": "music",
+      "en": "[Golden magic lifts Fiona into the air; triumphant orchestral swell]",
+      "tr": "Altın ışık Fiona'yı havaya kaldırır; görkemli orkestra yükselir"
+    }
+  ]
+}

@@ -70,6 +70,7 @@ import type {
   ProgressRecord,
   UndoEntry,
 } from "@/lib/ingilizce/types";
+import type { WeakContextScope } from "@/lib/ingilizce/weak-context-engine";
 import {
   createNetworkTrail,
   getActiveTrailItem,
@@ -125,6 +126,7 @@ export interface StudyScreenProps {
   onBackToDecks: () => void;
   onOpenSettings: () => void;
   onOpenWeakDeck: () => void;
+  onOpenWeakContext?: (scope?: WeakContextScope) => void;
   onRestartDeck: () => void;
   onToggleDirection: () => void;
   onToggleOrder: () => void;
@@ -154,6 +156,7 @@ export const StudyScreen = memo(function StudyScreen({
   onBackToDecks,
   onOpenSettings,
   onOpenWeakDeck,
+  onOpenWeakContext,
   onRestartDeck,
   onToggleDirection,
   onToggleOrder,
@@ -1324,6 +1327,30 @@ export const StudyScreen = memo(function StudyScreen({
             />
           </m.button>
         </div>
+      ) : deckId === "WEAK" && !isFinished && totalForDisplay > 0 && onOpenWeakContext ? (
+        <div className="mx-auto w-full max-w-[520px] shrink-0 px-4 pt-2 sm:px-6">
+          <button
+            type="button"
+            data-testid="study-weak-context-bar"
+            onClick={() => {
+              triggerHaptic("tap", settings.haptics);
+              stopSpeech();
+              onOpenWeakContext("ALL");
+            }}
+            className="glass-control flex min-h-[40px] w-full items-center justify-between gap-2 rounded-2xl px-3.5 text-left text-[12.5px] font-medium text-foreground/90 transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+          >
+            <span className="min-w-0 truncate">
+              <span className="font-mono font-semibold text-teal-700 dark:text-teal-400">
+                1–6
+              </span>
+              <span className="mx-1.5 text-muted-foreground/50">·</span>
+              <span>Bu kelimeleri konulu bağlam yazılarında çalış</span>
+            </span>
+            <span className="shrink-0 text-[12px] font-semibold text-teal-700 dark:text-teal-400">
+              Aç →
+            </span>
+          </button>
+        </div>
       ) : null}
 
       {/* Orta alan: kart yığını veya deste sonu (overflow-visible sayesinde kart kenardan kesilmeden süzülür) */}
@@ -1376,27 +1403,55 @@ export const StudyScreen = memo(function StudyScreen({
               </p>
             )}
 
-            <div className="mt-7 flex w-full flex-col gap-2.5 sm:flex-row sm:justify-center">
+            <div className="mt-7 flex w-full flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:justify-center">
               {deckId !== "WEAK" && summaryCounts && summaryCounts.unknown > 0 ? (
-                <m.button
-                  type="button"
-                  whileTap={{ scale: 0.96 }}
-                  transition={SPRING_BUTTON}
-                  onClick={onOpenWeakDeck}
-                  className="inline-flex min-h-[48px] items-center justify-center rounded-2xl bg-foreground px-5 text-sm font-medium text-background transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-                >
-                  Bilmediklerimi çalış
-                </m.button>
+                <>
+                  <m.button
+                    type="button"
+                    whileTap={{ scale: 0.96 }}
+                    transition={SPRING_BUTTON}
+                    onClick={onOpenWeakDeck}
+                    className="inline-flex min-h-[48px] items-center justify-center rounded-2xl bg-foreground px-5 text-sm font-medium text-background transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                  >
+                    Bilmediklerimi çalış
+                  </m.button>
+                  {onOpenWeakContext ? (
+                    <m.button
+                      type="button"
+                      whileTap={{ scale: 0.96 }}
+                      transition={SPRING_BUTTON}
+                      data-testid="study-finished-weak-context-btn"
+                      onClick={() => onOpenWeakContext(deckId)}
+                      className="glass-control inline-flex min-h-[48px] items-center justify-center rounded-2xl px-5 text-sm font-medium text-teal-700 dark:text-teal-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                    >
+                      Bağlam yazıları (1–6 cümle)
+                    </m.button>
+                  ) : null}
+                </>
               ) : totalForDisplay > 0 ? (
-                <m.button
-                  type="button"
-                  whileTap={{ scale: 0.96 }}
-                  transition={SPRING_BUTTON}
-                  onClick={isShuffle ? handleReshuffleClick : onRestartDeck}
-                  className="inline-flex min-h-[48px] items-center justify-center rounded-2xl bg-foreground px-5 text-sm font-medium text-background transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-                >
-                  {isShuffle ? "Yeniden karıştır" : "Baştan başla"}
-                </m.button>
+                <>
+                  <m.button
+                    type="button"
+                    whileTap={{ scale: 0.96 }}
+                    transition={SPRING_BUTTON}
+                    onClick={isShuffle ? handleReshuffleClick : onRestartDeck}
+                    className="inline-flex min-h-[48px] items-center justify-center rounded-2xl bg-foreground px-5 text-sm font-medium text-background transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                  >
+                    {isShuffle ? "Yeniden karıştır" : "Baştan başla"}
+                  </m.button>
+                  {deckId === "WEAK" && onOpenWeakContext ? (
+                    <m.button
+                      type="button"
+                      whileTap={{ scale: 0.96 }}
+                      transition={SPRING_BUTTON}
+                      data-testid="study-finished-weak-context-btn"
+                      onClick={() => onOpenWeakContext("ALL")}
+                      className="glass-control inline-flex min-h-[48px] items-center justify-center rounded-2xl px-5 text-sm font-medium text-teal-700 dark:text-teal-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                    >
+                      Bağlam yazıları (1–6 cümle)
+                    </m.button>
+                  ) : null}
+                </>
               ) : null}
 
               <m.button

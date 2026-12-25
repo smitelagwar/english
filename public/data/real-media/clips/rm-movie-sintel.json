@@ -1,0 +1,763 @@
+{
+  "id": "rm-movie-sintel",
+  "segments": [
+    {
+      "id": "rm-movie-sintel-s1",
+      "startSec": 104.76,
+      "endSec": 109,
+      "speaker": "Shaman",
+      "en": "This blade has a dark past.",
+      "tr": "Bu kılıcın karanlık bir geçmişi var.",
+      "wordTimings": [
+        [
+          104.76,
+          105.53
+        ],
+        [
+          105.53,
+          106.402
+        ],
+        [
+          106.402,
+          107.062
+        ],
+        [
+          107.062,
+          107.462
+        ],
+        [
+          107.462,
+          108.232
+        ],
+        [
+          108.232,
+          109
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s2",
+      "startSec": 111.64,
+      "endSec": 114.66,
+      "speaker": "Shaman",
+      "en": "It has shed much innocent blood.",
+      "tr": "Çok fazla masum kanı döktü.",
+      "wordTimings": [
+        [
+          111.64,
+          111.982
+        ],
+        [
+          111.982,
+          112.401
+        ],
+        [
+          112.401,
+          112.889
+        ],
+        [
+          112.889,
+          113.377
+        ],
+        [
+          113.377,
+          114.106
+        ],
+        [
+          114.106,
+          114.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s3",
+      "startSec": 117.8,
+      "endSec": 120.02,
+      "speaker": "Shaman",
+      "en": "You're a fool for traveling alone, so completely unprepared.",
+      "tr": "Bu kadar hazırlıksız tek başına yola çıkacak kadar akılsızsın.",
+      "wordTimings": [
+        [
+          117.8,
+          118.027
+        ],
+        [
+          118.027,
+          118.131
+        ],
+        [
+          118.131,
+          118.332
+        ],
+        [
+          118.332,
+          118.504
+        ],
+        [
+          118.504,
+          118.826
+        ],
+        [
+          118.826,
+          119.053
+        ],
+        [
+          119.193,
+          119.334
+        ],
+        [
+          119.334,
+          119.677
+        ],
+        [
+          119.677,
+          120.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s4",
+      "startSec": 121.5,
+      "endSec": 122.99,
+      "speaker": "Shaman",
+      "en": "You're lucky your blood's still flowing.",
+      "tr": "Kanın hâlâ damarlarında aktığı için şanslısın.",
+      "wordTimings": [
+        [
+          121.5,
+          121.74
+        ],
+        [
+          121.74,
+          121.98
+        ],
+        [
+          121.98,
+          122.192
+        ],
+        [
+          122.192,
+          122.459
+        ],
+        [
+          122.459,
+          122.699
+        ],
+        [
+          122.699,
+          122.99
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s5",
+      "startSec": 125.25,
+      "endSec": 126.3,
+      "speaker": "Sintel",
+      "en": "Thank you.",
+      "tr": "Teşekkür ederim.",
+      "wordTimings": [
+        [
+          125.25,
+          125.848
+        ],
+        [
+          125.848,
+          126.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s6",
+      "startSec": 127.5,
+      "endSec": 129,
+      "speaker": "Shaman",
+      "en": "So...",
+      "tr": "Peki...",
+      "wordTimings": [
+        [
+          127.5,
+          129
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s7",
+      "startSec": 129.01,
+      "endSec": 132.41,
+      "speaker": "Shaman",
+      "en": "What brings you to the land of the gatekeepers?",
+      "tr": "Seni kapı bekçilerinin diyarına getiren nedir?",
+      "wordTimings": [
+        [
+          129.01,
+          129.386
+        ],
+        [
+          129.386,
+          129.859
+        ],
+        [
+          129.859,
+          130.181
+        ],
+        [
+          130.181,
+          130.444
+        ],
+        [
+          130.444,
+          130.766
+        ],
+        [
+          130.766,
+          131.142
+        ],
+        [
+          131.142,
+          131.405
+        ],
+        [
+          131.405,
+          131.727
+        ],
+        [
+          131.727,
+          132.41
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s8",
+      "startSec": 135.14,
+      "endSec": 136.51,
+      "speaker": "Sintel",
+      "en": "I'm searching for someone.",
+      "tr": "Birini arıyorum.",
+      "wordTimings": [
+        [
+          135.14,
+          135.351
+        ],
+        [
+          135.351,
+          135.835
+        ],
+        [
+          135.835,
+          136.094
+        ],
+        [
+          136.094,
+          136.51
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s9",
+      "startSec": 138,
+      "endSec": 142.2,
+      "speaker": "Shaman",
+      "en": "Someone very dear? A kindred spirit?",
+      "tr": "Çok kıymetli biri mi? Ruh eşin mi?",
+      "wordTimings": [
+        [
+          138,
+          138.848
+        ],
+        [
+          138.848,
+          139.463
+        ],
+        [
+          139.463,
+          140.078
+        ],
+        [
+          140.258,
+          140.577
+        ],
+        [
+          140.577,
+          141.425
+        ],
+        [
+          141.425,
+          142.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s10",
+      "startSec": 143.38,
+      "endSec": 144.3,
+      "speaker": "Sintel",
+      "en": "A dragon.",
+      "tr": "Bir ejderhayı.",
+      "wordTimings": [
+        [
+          143.38,
+          143.649
+        ],
+        [
+          143.649,
+          144.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s11",
+      "startSec": 149.04,
+      "endSec": 151,
+      "speaker": "Shaman",
+      "en": "A dangerous quest for a lone hunter.",
+      "tr": "Yalnız bir avcı için tehlikeli bir arayış.",
+      "wordTimings": [
+        [
+          149.04,
+          149.188
+        ],
+        [
+          149.188,
+          149.644
+        ],
+        [
+          149.644,
+          149.966
+        ],
+        [
+          149.966,
+          150.21
+        ],
+        [
+          150.21,
+          150.358
+        ],
+        [
+          150.358,
+          150.642
+        ],
+        [
+          150.642,
+          151
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s12",
+      "startSec": 153.2,
+      "endSec": 155.36,
+      "speaker": "Sintel",
+      "en": "I've been alone for as long as I can remember.",
+      "tr": "Kendimi bildim bileli hep yalnızdım.",
+      "wordTimings": [
+        [
+          153.2,
+          153.403
+        ],
+        [
+          153.403,
+          153.64
+        ],
+        [
+          153.64,
+          153.908
+        ],
+        [
+          153.908,
+          154.111
+        ],
+        [
+          154.111,
+          154.277
+        ],
+        [
+          154.277,
+          154.514
+        ],
+        [
+          154.514,
+          154.68
+        ],
+        [
+          154.68,
+          154.803
+        ],
+        [
+          154.803,
+          155.006
+        ],
+        [
+          155.006,
+          155.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s13",
+      "startSec": 207.25,
+      "endSec": 210.5,
+      "speaker": "Sintel",
+      "en": "We're almost done. Shh...",
+      "tr": "Neredeyse bitti. Şşt...",
+      "wordTimings": [
+        [
+          207.25,
+          207.996
+        ],
+        [
+          207.996,
+          208.934
+        ],
+        [
+          208.934,
+          209.68
+        ],
+        [
+          209.86,
+          210.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s14",
+      "startSec": 210.62,
+      "endSec": 212.08,
+      "speaker": "Sintel",
+      "en": "Hey, sit still.",
+      "tr": "Hey, uslu dur.",
+      "wordTimings": [
+        [
+          210.62,
+          211.017
+        ],
+        [
+          211.157,
+          211.554
+        ],
+        [
+          211.554,
+          212.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s15",
+      "startSec": 228.25,
+      "endSec": 232.25,
+      "speaker": "Sintel",
+      "en": "Good night, Scales.",
+      "tr": "İyi geceler, Scales.",
+      "wordTimings": [
+        [
+          228.25,
+          229.388
+        ],
+        [
+          229.388,
+          230.677
+        ],
+        [
+          230.817,
+          232.25
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s16",
+      "startSec": 250.2,
+      "endSec": 252.4,
+      "speaker": "Sintel",
+      "en": "Get him, Scales! Come on!",
+      "tr": "Yakala onu Scales! Hadi, yakala!",
+      "wordTimings": [
+        [
+          250.2,
+          250.545
+        ],
+        [
+          250.545,
+          250.89
+        ],
+        [
+          251.03,
+          251.536
+        ],
+        [
+          251.716,
+          252.118
+        ],
+        [
+          252.118,
+          252.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s17",
+      "startSec": 265.9,
+      "endSec": 267.9,
+      "speaker": "Sintel",
+      "en": "Scales?",
+      "tr": "Scales?",
+      "wordTimings": [
+        [
+          265.9,
+          267.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s18",
+      "startSec": 304,
+      "endSec": 307.5,
+      "speaker": "Sintel",
+      "en": "Yeah! Come on!",
+      "tr": "Harika! Hadi!",
+      "wordTimings": [
+        [
+          304,
+          305.229
+        ],
+        [
+          305.409,
+          306.638
+        ],
+        [
+          306.638,
+          307.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s19",
+      "startSec": 339.65,
+      "endSec": 341.65,
+      "speaker": "Sintel",
+      "en": "Scales!",
+      "tr": "Scales!",
+      "wordTimings": [
+        [
+          339.65,
+          341.65
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s20",
+      "startSec": 445.82,
+      "endSec": 446.88,
+      "speaker": "Sintel",
+      "en": "I have failed.",
+      "tr": "Başarısız oldum.",
+      "wordTimings": [
+        [
+          445.82,
+          446.018
+        ],
+        [
+          446.018,
+          446.4
+        ],
+        [
+          446.4,
+          446.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s21",
+      "startSec": 452.64,
+      "endSec": 454.77,
+      "speaker": "Shaman",
+      "en": "You've only failed to see...",
+      "tr": "Sadece görmeyi başaramadın.",
+      "wordTimings": [
+        [
+          452.64,
+          453.127
+        ],
+        [
+          453.127,
+          453.557
+        ],
+        [
+          453.557,
+          454.098
+        ],
+        [
+          454.098,
+          454.4
+        ],
+        [
+          454.4,
+          454.77
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s22",
+      "startSec": 457.66,
+      "endSec": 459,
+      "speaker": "Shaman",
+      "en": "These are dragon lands, Sintel.",
+      "tr": "Burası ejderha toprakları, Sintel.",
+      "wordTimings": [
+        [
+          457.66,
+          457.901
+        ],
+        [
+          457.901,
+          458.083
+        ],
+        [
+          458.083,
+          458.351
+        ],
+        [
+          458.351,
+          458.592
+        ],
+        [
+          458.732,
+          459
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s23",
+      "startSec": 460.46,
+      "endSec": 461.88,
+      "speaker": "Shaman",
+      "en": "You are closer than you know.",
+      "tr": "Sandığından çok daha yakınsın.",
+      "wordTimings": [
+        [
+          460.46,
+          460.669
+        ],
+        [
+          460.669,
+          460.878
+        ],
+        [
+          460.878,
+          461.184
+        ],
+        [
+          461.184,
+          461.428
+        ],
+        [
+          461.428,
+          461.637
+        ],
+        [
+          461.637,
+          461.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s24",
+      "startSec": 557.6,
+      "endSec": 559.5,
+      "speaker": "Sintel",
+      "en": "Scales!",
+      "tr": "Scales!",
+      "wordTimings": [
+        [
+          557.6,
+          559.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s25",
+      "startSec": 621.6,
+      "endSec": 623.6,
+      "speaker": "Sintel",
+      "en": "Scales?",
+      "tr": "Scales?",
+      "wordTimings": [
+        [
+          621.6,
+          623.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-movie-sintel-s26",
+      "startSec": 627.45,
+      "endSec": 629.45,
+      "speaker": "Sintel",
+      "en": "Scales...",
+      "tr": "Scales...",
+      "wordTimings": [
+        [
+          627.45,
+          629.45
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-movie-sintel-c1",
+      "startSec": 12,
+      "endSec": 52,
+      "kind": "sfx",
+      "en": "[Snowstorm howling]",
+      "tr": "Kar fırtınası uğuldar"
+    },
+    {
+      "id": "rm-movie-sintel-c2",
+      "startSec": 54,
+      "endSec": 98,
+      "kind": "sfx",
+      "en": "[Sword fight]",
+      "tr": "Kılıç dövüşü"
+    },
+    {
+      "id": "rm-movie-sintel-c3",
+      "startSec": 215,
+      "endSec": 228.09,
+      "kind": "music",
+      "en": "[Dramatic score]",
+      "tr": "Dramatik müzik"
+    },
+    {
+      "id": "rm-movie-sintel-c4",
+      "startSec": 232.41,
+      "endSec": 250.04,
+      "kind": "music",
+      "en": "[Dramatic score]",
+      "tr": "Dramatik müzik"
+    },
+    {
+      "id": "rm-movie-sintel-c5",
+      "startSec": 252.56,
+      "endSec": 265.74,
+      "kind": "music",
+      "en": "[Dramatic score]",
+      "tr": "Dramatik müzik"
+    },
+    {
+      "id": "rm-movie-sintel-c6",
+      "startSec": 472,
+      "endSec": 545,
+      "kind": "sfx",
+      "en": "[Dragon roaring & battle]",
+      "tr": "Ejderha kükremesi ve çarpışma"
+    },
+    {
+      "id": "rm-movie-sintel-c7",
+      "startSec": 745,
+      "endSec": 878,
+      "kind": "music",
+      "en": "[End credits song]",
+      "tr": "Kapanış müziği"
+    }
+  ]
+}

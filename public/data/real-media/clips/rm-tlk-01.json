@@ -1,0 +1,2613 @@
+{
+  "id": "rm-tlk-01",
+  "segments": [
+    {
+      "id": "rm-tlk-01-s1",
+      "startSec": 0.36,
+      "endSec": 3.52,
+      "speaker": "Ellen",
+      "en": "All right, we're going to test your knowledge of some everyday items that you get at the supermarket.",
+      "tr": "Pekâlâ, süpermarketten alınan bazı günlük ürünlerle ilgili bilginizi test edeceğiz.",
+      "wordTimings": [
+        [
+          0.36,
+          0.497
+        ],
+        [
+          0.497,
+          0.679
+        ],
+        [
+          0.819,
+          0.979
+        ],
+        [
+          0.979,
+          1.161
+        ],
+        [
+          1.161,
+          1.273
+        ],
+        [
+          1.273,
+          1.433
+        ],
+        [
+          1.433,
+          1.593
+        ],
+        [
+          1.593,
+          1.85
+        ],
+        [
+          1.85,
+          1.962
+        ],
+        [
+          1.962,
+          2.122
+        ],
+        [
+          2.122,
+          2.361
+        ],
+        [
+          2.361,
+          2.543
+        ],
+        [
+          2.543,
+          2.703
+        ],
+        [
+          2.703,
+          2.84
+        ],
+        [
+          2.84,
+          2.977
+        ],
+        [
+          2.977,
+          3.089
+        ],
+        [
+          3.089,
+          3.226
+        ],
+        [
+          3.226,
+          3.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s2",
+      "startSec": 3.94,
+      "endSec": 6.82,
+      "speaker": "Ellen",
+      "en": "When's the last time that you have been at a supermarket?",
+      "tr": "En son ne zaman bir süpermarkete gittiniz?",
+      "wordTimings": [
+        [
+          3.94,
+          4.24
+        ],
+        [
+          4.24,
+          4.467
+        ],
+        [
+          4.467,
+          4.732
+        ],
+        [
+          4.732,
+          4.997
+        ],
+        [
+          4.997,
+          5.262
+        ],
+        [
+          5.262,
+          5.489
+        ],
+        [
+          5.489,
+          5.754
+        ],
+        [
+          5.754,
+          6.019
+        ],
+        [
+          6.019,
+          6.204
+        ],
+        [
+          6.204,
+          6.341
+        ],
+        [
+          6.341,
+          6.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s3",
+      "startSec": 7.1,
+      "endSec": 8.27,
+      "speaker": "Bill Gates",
+      "en": "Long time ago.",
+      "tr": "Çok uzun zaman önce.",
+      "wordTimings": [
+        [
+          7.1,
+          7.509
+        ],
+        [
+          7.509,
+          7.918
+        ],
+        [
+          7.918,
+          8.27
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s4",
+      "startSec": 8.31,
+      "endSec": 8.83,
+      "speaker": "Ellen",
+      "en": "Okay.",
+      "tr": "Tamam.",
+      "wordTimings": [
+        [
+          8.31,
+          8.83
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s5",
+      "startSec": 9.28,
+      "endSec": 11.36,
+      "speaker": "Ellen",
+      "en": "All right, this will be interesting.",
+      "tr": "Pekâlâ, bu ilginç olacak.",
+      "wordTimings": [
+        [
+          9.28,
+          9.536
+        ],
+        [
+          9.536,
+          9.874
+        ],
+        [
+          10.014,
+          10.312
+        ],
+        [
+          10.312,
+          10.61
+        ],
+        [
+          10.61,
+          10.819
+        ],
+        [
+          10.819,
+          11.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s6",
+      "startSec": 11.5,
+      "endSec": 19.25,
+      "speaker": "Ellen",
+      "en": "All right, if you can guess three out of the five products within a dollar of each one, the audience will get something.",
+      "tr": "Pekâlâ, beş üründen üçünü gerçek fiyatından en fazla bir dolar sapmayla tahmin edebilirseniz seyirciler bir ödül kazanacak.",
+      "wordTimings": [
+        [
+          11.5,
+          11.779
+        ],
+        [
+          11.779,
+          12.147
+        ],
+        [
+          12.287,
+          12.515
+        ],
+        [
+          12.515,
+          12.794
+        ],
+        [
+          12.794,
+          13.073
+        ],
+        [
+          13.073,
+          13.441
+        ],
+        [
+          13.441,
+          13.809
+        ],
+        [
+          13.809,
+          14.088
+        ],
+        [
+          14.088,
+          14.316
+        ],
+        [
+          14.316,
+          14.595
+        ],
+        [
+          14.595,
+          14.92
+        ],
+        [
+          14.92,
+          15.405
+        ],
+        [
+          15.405,
+          15.814
+        ],
+        [
+          15.814,
+          15.983
+        ],
+        [
+          15.983,
+          16.392
+        ],
+        [
+          16.392,
+          16.62
+        ],
+        [
+          16.62,
+          16.945
+        ],
+        [
+          16.945,
+          17.224
+        ],
+        [
+          17.364,
+          17.643
+        ],
+        [
+          17.643,
+          18.128
+        ],
+        [
+          18.128,
+          18.453
+        ],
+        [
+          18.453,
+          18.732
+        ],
+        [
+          18.732,
+          19.25
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s7",
+      "startSec": 19.6,
+      "endSec": 20.12,
+      "speaker": "Ellen",
+      "en": "OK?",
+      "tr": "Tamam mı?",
+      "wordTimings": [
+        [
+          19.6,
+          20.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s8",
+      "startSec": 25,
+      "endSec": 29.7,
+      "speaker": "Ellen",
+      "en": "If you get all of them, we'll pay off your children's student loans.",
+      "tr": "Hepsini bilirseniz çocuklarınızın öğrenci kredilerini ödeyeceğiz.",
+      "wordTimings": [
+        [
+          25,
+          25.25
+        ],
+        [
+          25.25,
+          25.555
+        ],
+        [
+          25.555,
+          25.86
+        ],
+        [
+          25.86,
+          26.165
+        ],
+        [
+          26.165,
+          26.415
+        ],
+        [
+          26.415,
+          26.771
+        ],
+        [
+          26.911,
+          27.267
+        ],
+        [
+          27.267,
+          27.572
+        ],
+        [
+          27.572,
+          27.877
+        ],
+        [
+          27.877,
+          28.233
+        ],
+        [
+          28.233,
+          28.804
+        ],
+        [
+          28.804,
+          29.295
+        ],
+        [
+          29.295,
+          29.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s9",
+      "startSec": 31.36,
+      "endSec": 33.565,
+      "speaker": "Bill Gates",
+      "en": "No danger there.",
+      "tr": "Orada pek tehlike yok.",
+      "wordTimings": [
+        [
+          31.36,
+          31.86
+        ],
+        [
+          31.86,
+          32.757
+        ],
+        [
+          32.757,
+          33.565
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s10",
+      "startSec": 33.605,
+      "endSec": 34.34,
+      "speaker": "Ellen",
+      "en": "Yeah.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          33.605,
+          34.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s11",
+      "startSec": 35.14,
+      "endSec": 37.56,
+      "speaker": "Ellen",
+      "en": "All right, tWitch is going to be our prize model.",
+      "tr": "Pekâlâ, tWitch ödül sunucumuz olacak.",
+      "wordTimings": [
+        [
+          35.14,
+          35.344
+        ],
+        [
+          35.344,
+          35.613
+        ],
+        [
+          35.753,
+          36.052
+        ],
+        [
+          36.052,
+          36.218
+        ],
+        [
+          36.218,
+          36.487
+        ],
+        [
+          36.487,
+          36.653
+        ],
+        [
+          36.653,
+          36.819
+        ],
+        [
+          36.819,
+          37.023
+        ],
+        [
+          37.023,
+          37.292
+        ],
+        [
+          37.292,
+          37.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s12",
+      "startSec": 37.68,
+      "endSec": 38.46,
+      "speaker": "Ellen",
+      "en": "And here we go.",
+      "tr": "Ve başlıyoruz.",
+      "wordTimings": [
+        [
+          37.68,
+          37.885
+        ],
+        [
+          37.885,
+          38.124
+        ],
+        [
+          38.124,
+          38.292
+        ],
+        [
+          38.292,
+          38.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s13",
+      "startSec": 38.78,
+      "endSec": 41.88,
+      "speaker": "Ellen",
+      "en": "There is Rice-A-Roni right there.",
+      "tr": "Karşınızda Rice-A-Roni var.",
+      "wordTimings": [
+        [
+          38.78,
+          39.396
+        ],
+        [
+          39.396,
+          39.777
+        ],
+        [
+          39.777,
+          40.649
+        ],
+        [
+          40.649,
+          41.265
+        ],
+        [
+          41.265,
+          41.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s14",
+      "startSec": 42.14,
+      "endSec": 44.42,
+      "speaker": "Ellen",
+      "en": "The San Francisco treat, of course.",
+      "tr": "Elbette San Francisco'nun meşhur lezzeti.",
+      "wordTimings": [
+        [
+          42.14,
+          42.426
+        ],
+        [
+          42.426,
+          42.712
+        ],
+        [
+          42.712,
+          43.247
+        ],
+        [
+          43.247,
+          43.625
+        ],
+        [
+          43.765,
+          43.999
+        ],
+        [
+          43.999,
+          44.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s15",
+      "startSec": 44.74,
+      "endSec": 47.56,
+      "speaker": "Ellen",
+      "en": "How much do you think Rice-A-Roni would be, within a dollar?",
+      "tr": "Rice-A-Roni'nin fiyatını bir dolar payla kaç tahmin edersiniz?",
+      "wordTimings": [
+        [
+          44.74,
+          44.949
+        ],
+        [
+          44.949,
+          45.192
+        ],
+        [
+          45.192,
+          45.362
+        ],
+        [
+          45.362,
+          45.571
+        ],
+        [
+          45.571,
+          45.846
+        ],
+        [
+          45.846,
+          46.236
+        ],
+        [
+          46.236,
+          46.511
+        ],
+        [
+          46.511,
+          46.681
+        ],
+        [
+          46.821,
+          47.127
+        ],
+        [
+          47.127,
+          47.253
+        ],
+        [
+          47.253,
+          47.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s16",
+      "startSec": 48.2,
+      "endSec": 49.16,
+      "speaker": "Bill Gates",
+      "en": "Mm, $5.",
+      "tr": "Mmm, 5 dolar.",
+      "wordTimings": [
+        [
+          48.2,
+          48.671
+        ],
+        [
+          48.811,
+          49.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s17",
+      "startSec": 50.24,
+      "endSec": 50.76,
+      "speaker": "Ellen",
+      "en": "Oh.",
+      "tr": "Ah.",
+      "wordTimings": [
+        [
+          50.24,
+          50.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s18",
+      "startSec": 51.56,
+      "endSec": 52.08,
+      "speaker": "Ellen",
+      "en": "Okay, let's...",
+      "tr": "Tamam, bakalım...",
+      "wordTimings": [
+        [
+          51.56,
+          51.758
+        ],
+        [
+          51.883,
+          52.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s19",
+      "startSec": 52.66,
+      "endSec": 53.29,
+      "speaker": "Bill Gates",
+      "en": "The audience doesn't like that.",
+      "tr": "Seyirciler bunu pek beğenmedi.",
+      "wordTimings": [
+        [
+          52.66,
+          52.756
+        ],
+        [
+          52.756,
+          52.924
+        ],
+        [
+          52.924,
+          53.065
+        ],
+        [
+          53.065,
+          53.177
+        ],
+        [
+          53.177,
+          53.29
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s20",
+      "startSec": 53.4,
+      "endSec": 54.56,
+      "speaker": "Ellen",
+      "en": "Let's see. Right?",
+      "tr": "Bakalım. Doğru mu?",
+      "wordTimings": [
+        [
+          53.4,
+          53.728
+        ],
+        [
+          53.728,
+          54.009
+        ],
+        [
+          54.189,
+          54.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s21",
+      "startSec": 55.56,
+      "endSec": 56.5,
+      "speaker": "Ellen",
+      "en": "Oh, it's a dollar.",
+      "tr": "Ah, sadece bir dolarmış.",
+      "wordTimings": [
+        [
+          55.56,
+          55.728
+        ],
+        [
+          55.868,
+          56.074
+        ],
+        [
+          56.074,
+          56.199
+        ],
+        [
+          56.199,
+          56.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s22",
+      "startSec": 57.12,
+      "endSec": 58,
+      "speaker": "Ellen",
+      "en": "Look, what a bargain.",
+      "tr": "Bakın ne kadar uygun fiyatlı.",
+      "wordTimings": [
+        [
+          57.12,
+          57.31
+        ],
+        [
+          57.45,
+          57.64
+        ],
+        [
+          57.64,
+          57.739
+        ],
+        [
+          57.739,
+          58
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s23",
+      "startSec": 58.46,
+      "endSec": 59.276,
+      "speaker": "Bill Gates",
+      "en": "I'll take five.",
+      "tr": "Beş tane alayım.",
+      "wordTimings": [
+        [
+          58.46,
+          58.705
+        ],
+        [
+          58.705,
+          58.991
+        ],
+        [
+          58.991,
+          59.276
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s24",
+      "startSec": 59.316,
+      "endSec": 59.86,
+      "speaker": "Ellen",
+      "en": "I know!",
+      "tr": "Biliyorum!",
+      "wordTimings": [
+        [
+          59.316,
+          59.502
+        ],
+        [
+          59.502,
+          59.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s25",
+      "startSec": 64.9,
+      "endSec": 65.42,
+      "speaker": "Ellen",
+      "en": "Ooh.",
+      "tr": "Ooh.",
+      "wordTimings": [
+        [
+          64.9,
+          65.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s26",
+      "startSec": 69.98,
+      "endSec": 70.86,
+      "speaker": "Ellen",
+      "en": "Okay, Tide Pods. You've been hearing a lot about those lately.",
+      "tr": "Tamam, Tide Pods deterjan kapsülleri. Son zamanlarda bunları çok duymuşsunuzdur.",
+      "wordTimings": [
+        [
+          69.98,
+          70.057
+        ],
+        [
+          70.057,
+          70.134
+        ],
+        [
+          70.134,
+          70.211
+        ],
+        [
+          70.211,
+          70.298
+        ],
+        [
+          70.298,
+          70.375
+        ],
+        [
+          70.375,
+          70.481
+        ],
+        [
+          70.481,
+          70.526
+        ],
+        [
+          70.526,
+          70.592
+        ],
+        [
+          70.592,
+          70.679
+        ],
+        [
+          70.679,
+          70.766
+        ],
+        [
+          70.766,
+          70.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s27",
+      "startSec": 70.87,
+      "endSec": 71.385,
+      "speaker": "Ellen",
+      "en": "What do you think?",
+      "tr": "Sizce ne kadardır?",
+      "wordTimings": [
+        [
+          70.87,
+          71.01
+        ],
+        [
+          71.01,
+          71.108
+        ],
+        [
+          71.108,
+          71.228
+        ],
+        [
+          71.228,
+          71.385
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s28",
+      "startSec": 71.72,
+      "endSec": 72.32,
+      "speaker": "Bill Gates",
+      "en": "Four dollars.",
+      "tr": "Dört dolar.",
+      "wordTimings": [
+        [
+          71.72,
+          71.972
+        ],
+        [
+          71.972,
+          72.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s29",
+      "startSec": 74.68,
+      "endSec": 75.2,
+      "speaker": "Bill Gates",
+      "en": "No, no.",
+      "tr": "Hayır, hayır.",
+      "wordTimings": [
+        [
+          74.68,
+          74.878
+        ],
+        [
+          75.003,
+          75.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s30",
+      "startSec": 75.66,
+      "endSec": 76.56,
+      "speaker": "Bill Gates",
+      "en": "They want me to go higher.",
+      "tr": "Daha yüksek söylememi istiyorlar.",
+      "wordTimings": [
+        [
+          75.66,
+          75.828
+        ],
+        [
+          75.828,
+          75.996
+        ],
+        [
+          75.996,
+          76.114
+        ],
+        [
+          76.114,
+          76.232
+        ],
+        [
+          76.232,
+          76.35
+        ],
+        [
+          76.35,
+          76.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s31",
+      "startSec": 76.72,
+      "endSec": 78.54,
+      "speaker": "Bill Gates",
+      "en": "Yeah. Let's go with 10.",
+      "tr": "Evet. 10 diyelim.",
+      "wordTimings": [
+        [
+          76.72,
+          77.093
+        ],
+        [
+          77.273,
+          77.646
+        ],
+        [
+          77.646,
+          77.907
+        ],
+        [
+          77.907,
+          78.28
+        ],
+        [
+          78.28,
+          78.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s32",
+      "startSec": 79.84,
+      "endSec": 80.6,
+      "speaker": "Ellen",
+      "en": "10 dollars.",
+      "tr": "10 dolar.",
+      "wordTimings": [
+        [
+          79.84,
+          80.096
+        ],
+        [
+          80.096,
+          80.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s33",
+      "startSec": 81,
+      "endSec": 82.54,
+      "speaker": "Ellen",
+      "en": "All right.",
+      "tr": "Pekâlâ.",
+      "wordTimings": [
+        [
+          81,
+          81.664
+        ],
+        [
+          81.664,
+          82.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s34",
+      "startSec": 83.2,
+      "endSec": 85.04,
+      "speaker": "Ellen",
+      "en": "$19.97.",
+      "tr": "19,97 dolar.",
+      "wordTimings": [
+        [
+          83.2,
+          84.03
+        ],
+        [
+          84.21,
+          85.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s35",
+      "startSec": 85.58,
+      "endSec": 87.36,
+      "speaker": "Bill Gates",
+      "en": "It's expensive to do laundry.",
+      "tr": "Çamaşır yıkamak pahalıymış.",
+      "wordTimings": [
+        [
+          85.58,
+          85.871
+        ],
+        [
+          85.871,
+          86.416
+        ],
+        [
+          86.416,
+          86.654
+        ],
+        [
+          86.654,
+          86.892
+        ],
+        [
+          86.892,
+          87.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s36",
+      "startSec": 88.02,
+      "endSec": 88.76,
+      "speaker": "Bill Gates",
+      "en": "I'll take a half.",
+      "tr": "Yarım paket alayım.",
+      "wordTimings": [
+        [
+          88.02,
+          88.208
+        ],
+        [
+          88.208,
+          88.427
+        ],
+        [
+          88.427,
+          88.541
+        ],
+        [
+          88.541,
+          88.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s37",
+      "startSec": 90.68,
+      "endSec": 91.24,
+      "speaker": "Bill Gates",
+      "en": "It's very costly.",
+      "tr": "Çok masraflı.",
+      "wordTimings": [
+        [
+          90.68,
+          90.834
+        ],
+        [
+          90.834,
+          91.014
+        ],
+        [
+          91.014,
+          91.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s38",
+      "startSec": 92,
+      "endSec": 93.34,
+      "speaker": "Ellen",
+      "en": "OK, now, very important.",
+      "tr": "Tamam, şimdi çok önemli bir ürün.",
+      "wordTimings": [
+        [
+          92,
+          92.178
+        ],
+        [
+          92.318,
+          92.536
+        ],
+        [
+          92.676,
+          92.931
+        ],
+        [
+          92.931,
+          93.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s39",
+      "startSec": 93.5,
+      "endSec": 94.56,
+      "speaker": "Bill Gates",
+      "en": "This is my best chance.",
+      "tr": "Bu en iyi şansım.",
+      "wordTimings": [
+        [
+          93.5,
+          93.727
+        ],
+        [
+          93.727,
+          93.886
+        ],
+        [
+          93.886,
+          94.045
+        ],
+        [
+          94.045,
+          94.272
+        ],
+        [
+          94.272,
+          94.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s40",
+      "startSec": 95.4,
+      "endSec": 95.92,
+      "speaker": "Ellen",
+      "en": "Really?",
+      "tr": "Gerçekten mi?",
+      "wordTimings": [
+        [
+          95.4,
+          95.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s41",
+      "startSec": 96.34,
+      "endSec": 97,
+      "speaker": "Ellen",
+      "en": "Because you floss?",
+      "tr": "Diş ipi kullandığınız için mi?",
+      "wordTimings": [
+        [
+          96.34,
+          96.61
+        ],
+        [
+          96.61,
+          96.778
+        ],
+        [
+          96.778,
+          97
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s42",
+      "startSec": 97.74,
+      "endSec": 98.66,
+      "speaker": "Bill Gates",
+      "en": "Absolutely. Yeah.",
+      "tr": "Kesinlikle. Evet.",
+      "wordTimings": [
+        [
+          97.74,
+          98.207
+        ],
+        [
+          98.387,
+          98.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s43",
+      "startSec": 99.72,
+      "endSec": 100.36,
+      "speaker": "Ellen",
+      "en": "I floss as well.",
+      "tr": "Ben de diş ipi kullanıyorum.",
+      "wordTimings": [
+        [
+          99.72,
+          99.819
+        ],
+        [
+          99.819,
+          100.035
+        ],
+        [
+          100.035,
+          100.169
+        ],
+        [
+          100.169,
+          100.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s44",
+      "startSec": 100.56,
+      "endSec": 102.44,
+      "speaker": "Ellen",
+      "en": "It's very important to keep your gums in good health.",
+      "tr": "Diş etlerinizi sağlıklı tutmak çok önemlidir.",
+      "wordTimings": [
+        [
+          100.56,
+          100.719
+        ],
+        [
+          100.719,
+          100.905
+        ],
+        [
+          100.905,
+          101.203
+        ],
+        [
+          101.203,
+          101.333
+        ],
+        [
+          101.333,
+          101.519
+        ],
+        [
+          101.519,
+          101.705
+        ],
+        [
+          101.705,
+          101.891
+        ],
+        [
+          101.891,
+          102.021
+        ],
+        [
+          102.021,
+          102.207
+        ],
+        [
+          102.207,
+          102.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s45",
+      "startSec": 102.78,
+      "endSec": 104.12,
+      "speaker": "Ellen",
+      "en": "All right, that's floss.",
+      "tr": "Pekâlâ, bu diş ipi.",
+      "wordTimings": [
+        [
+          102.78,
+          103.022
+        ],
+        [
+          103.022,
+          103.341
+        ],
+        [
+          103.481,
+          103.8
+        ],
+        [
+          103.8,
+          104.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s46",
+      "startSec": 107.78,
+      "endSec": 108.88,
+      "speaker": "Ellen",
+      "en": "How much would you say that floss is?",
+      "tr": "Bu diş ipinin fiyatı ne kadardır sizce?",
+      "wordTimings": [
+        [
+          107.78,
+          107.905
+        ],
+        [
+          107.905,
+          108.051
+        ],
+        [
+          108.051,
+          108.216
+        ],
+        [
+          108.216,
+          108.341
+        ],
+        [
+          108.341,
+          108.466
+        ],
+        [
+          108.466,
+          108.612
+        ],
+        [
+          108.612,
+          108.777
+        ],
+        [
+          108.777,
+          108.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s47",
+      "startSec": 109.3,
+      "endSec": 110.03,
+      "speaker": "Bill Gates",
+      "en": "I would say $4.",
+      "tr": "4 dolar derdim.",
+      "wordTimings": [
+        [
+          109.3,
+          109.425
+        ],
+        [
+          109.425,
+          109.698
+        ],
+        [
+          109.698,
+          109.905
+        ],
+        [
+          109.905,
+          110.03
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s48",
+      "startSec": 110.9,
+      "endSec": 111.9,
+      "speaker": "Ellen",
+      "en": "Look at you.",
+      "tr": "Şuna bakın hele.",
+      "wordTimings": [
+        [
+          110.9,
+          111.291
+        ],
+        [
+          111.291,
+          111.565
+        ],
+        [
+          111.565,
+          111.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s49",
+      "startSec": 112.86,
+      "endSec": 114.52,
+      "speaker": "Ellen",
+      "en": "$3.78 is the one.",
+      "tr": "3,78 dolar, tam isabet.",
+      "wordTimings": [
+        [
+          112.86,
+          113.071
+        ],
+        [
+          113.251,
+          113.536
+        ],
+        [
+          113.536,
+          113.821
+        ],
+        [
+          113.821,
+          114.17
+        ],
+        [
+          114.17,
+          114.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s50",
+      "startSec": 115.205,
+      "endSec": 115.705,
+      "speaker": "Bill Gates",
+      "en": "Thank you.",
+      "tr": "Teşekkürler.",
+      "wordTimings": [
+        [
+          115.205,
+          115.49
+        ],
+        [
+          115.49,
+          115.705
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s51",
+      "startSec": 115.715,
+      "endSec": 116.235,
+      "speaker": "Ellen",
+      "en": "All right!",
+      "tr": "Harika!",
+      "wordTimings": [
+        [
+          115.715,
+          115.939
+        ],
+        [
+          115.939,
+          116.235
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s52",
+      "startSec": 117.1,
+      "endSec": 119.13,
+      "speaker": "Ellen",
+      "en": "All right.",
+      "tr": "Harika.",
+      "wordTimings": [
+        [
+          117.1,
+          117.975
+        ],
+        [
+          117.975,
+          119.13
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s53",
+      "startSec": 123.54,
+      "endSec": 126.62,
+      "speaker": "Ellen",
+      "en": "You need to get both of these within a dollar so that they get something.",
+      "tr": "Ödül kazanmaları için kalan ikisini de bir dolar payla bilmeniz gerekiyor.",
+      "wordTimings": [
+        [
+          123.54,
+          123.723
+        ],
+        [
+          123.723,
+          123.936
+        ],
+        [
+          123.936,
+          124.085
+        ],
+        [
+          124.085,
+          124.268
+        ],
+        [
+          124.268,
+          124.481
+        ],
+        [
+          124.481,
+          124.63
+        ],
+        [
+          124.63,
+          124.871
+        ],
+        [
+          124.871,
+          125.139
+        ],
+        [
+          125.139,
+          125.25
+        ],
+        [
+          125.25,
+          125.518
+        ],
+        [
+          125.518,
+          125.667
+        ],
+        [
+          125.667,
+          125.88
+        ],
+        [
+          125.88,
+          126.093
+        ],
+        [
+          126.093,
+          126.276
+        ],
+        [
+          126.276,
+          126.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s54",
+      "startSec": 127.14,
+      "endSec": 128.82,
+      "speaker": "Ellen",
+      "en": "If not, you gotta run to your car.",
+      "tr": "Bilmezseniz arabanıza koşarak kaçmanız gerekir.",
+      "wordTimings": [
+        [
+          127.14,
+          127.295
+        ],
+        [
+          127.295,
+          127.485
+        ],
+        [
+          127.625,
+          127.815
+        ],
+        [
+          127.815,
+          128.065
+        ],
+        [
+          128.065,
+          128.255
+        ],
+        [
+          128.255,
+          128.41
+        ],
+        [
+          128.41,
+          128.631
+        ],
+        [
+          128.631,
+          128.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s55",
+      "startSec": 131.48,
+      "endSec": 132.82,
+      "speaker": "Ellen",
+      "en": "Totino's pizza rolls.",
+      "tr": "Totino's pizza ruloları.",
+      "wordTimings": [
+        [
+          131.48,
+          131.987
+        ],
+        [
+          131.987,
+          132.404
+        ],
+        [
+          132.404,
+          132.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s56",
+      "startSec": 133.26,
+      "endSec": 136.32,
+      "speaker": "Ellen",
+      "en": "One bag of Totino's pizza rolls.",
+      "tr": "Bir paket Totino's pizza rulosu.",
+      "wordTimings": [
+        [
+          133.26,
+          133.693
+        ],
+        [
+          133.693,
+          134.126
+        ],
+        [
+          134.126,
+          134.48
+        ],
+        [
+          134.48,
+          135.176
+        ],
+        [
+          135.176,
+          135.748
+        ],
+        [
+          135.748,
+          136.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s57",
+      "startSec": 136.76,
+      "endSec": 139.42,
+      "speaker": "Ellen",
+      "en": "Totino's have some tonight.",
+      "tr": "Bu akşam biraz Totino's yiyin.",
+      "wordTimings": [
+        [
+          136.76,
+          137.531
+        ],
+        [
+          137.531,
+          138.09
+        ],
+        [
+          138.09,
+          138.649
+        ],
+        [
+          138.649,
+          139.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s58",
+      "startSec": 140.66,
+      "endSec": 141.28,
+      "speaker": "Ellen",
+      "en": "Hot.",
+      "tr": "Sıcak.",
+      "wordTimings": [
+        [
+          140.66,
+          141.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s59",
+      "startSec": 142.52,
+      "endSec": 143.5,
+      "speaker": "Ellen",
+      "en": "From the oven.",
+      "tr": "Fırından yeni çıkmış.",
+      "wordTimings": [
+        [
+          142.52,
+          142.863
+        ],
+        [
+          142.863,
+          143.157
+        ],
+        [
+          143.157,
+          143.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s60",
+      "startSec": 144.74,
+      "endSec": 147.81,
+      "speaker": "Bill Gates",
+      "en": "I'll go with 22.",
+      "tr": "22 diyorum.",
+      "wordTimings": [
+        [
+          144.74,
+          145.548
+        ],
+        [
+          145.548,
+          146.208
+        ],
+        [
+          146.208,
+          147.15
+        ],
+        [
+          147.15,
+          147.81
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s61",
+      "startSec": 148.74,
+      "endSec": 150.24,
+      "speaker": "Bill Gates",
+      "en": "No, no, 15.",
+      "tr": "Hayır, hayır, 15.",
+      "wordTimings": [
+        [
+          148.74,
+          149.147
+        ],
+        [
+          149.287,
+          149.694
+        ],
+        [
+          149.834,
+          150.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s62",
+      "startSec": 152.18,
+      "endSec": 152.7,
+      "speaker": "Bill Gates",
+      "en": "Oh, wait.",
+      "tr": "Ah, bekle.",
+      "wordTimings": [
+        [
+          152.18,
+          152.343
+        ],
+        [
+          152.468,
+          152.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s63",
+      "startSec": 155.1,
+      "endSec": 155.62,
+      "speaker": "Bill Gates",
+      "en": "Lower.",
+      "tr": "Daha düşük.",
+      "wordTimings": [
+        [
+          155.1,
+          155.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s64",
+      "startSec": 155.923,
+      "endSec": 156.423,
+      "speaker": "Bill Gates",
+      "en": "Eight.",
+      "tr": "Sekiz.",
+      "wordTimings": [
+        [
+          155.923,
+          156.423
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s65",
+      "startSec": 156.463,
+      "endSec": 157.88,
+      "speaker": "Ellen",
+      "en": "All right, let's try it.",
+      "tr": "Tamam, deneyelim.",
+      "wordTimings": [
+        [
+          156.463,
+          156.704
+        ],
+        [
+          156.704,
+          157.022
+        ],
+        [
+          157.162,
+          157.443
+        ],
+        [
+          157.443,
+          157.684
+        ],
+        [
+          157.684,
+          157.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s66",
+      "startSec": 158.12,
+      "endSec": 159,
+      "speaker": "Ellen",
+      "en": "Eight dollars.",
+      "tr": "Sekiz dolar.",
+      "wordTimings": [
+        [
+          158.12,
+          158.517
+        ],
+        [
+          158.517,
+          159
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s67",
+      "startSec": 163.6,
+      "endSec": 164.48,
+      "speaker": "Ellen",
+      "en": "Let's do this.",
+      "tr": "Hadi yapalım şunu.",
+      "wordTimings": [
+        [
+          163.6,
+          163.926
+        ],
+        [
+          163.926,
+          164.154
+        ],
+        [
+          164.154,
+          164.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s68",
+      "startSec": 165.18,
+      "endSec": 166.02,
+      "speaker": "Ellen",
+      "en": "Let's do it all.",
+      "tr": "Hep birlikte yapalım.",
+      "wordTimings": [
+        [
+          165.18,
+          165.438
+        ],
+        [
+          165.438,
+          165.619
+        ],
+        [
+          165.619,
+          165.8
+        ],
+        [
+          165.8,
+          166.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s69",
+      "startSec": 167.16,
+      "endSec": 168.16,
+      "speaker": "Ellen",
+      "en": "All right.",
+      "tr": "Pekâlâ.",
+      "wordTimings": [
+        [
+          167.16,
+          167.591
+        ],
+        [
+          167.591,
+          168.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s70",
+      "startSec": 168.58,
+      "endSec": 169.78,
+      "speaker": "Ellen",
+      "en": "How do you feel about this?",
+      "tr": "Bu konuda ne hissediyorsunuz?",
+      "wordTimings": [
+        [
+          168.58,
+          168.765
+        ],
+        [
+          168.765,
+          168.917
+        ],
+        [
+          168.917,
+          169.102
+        ],
+        [
+          169.102,
+          169.318
+        ],
+        [
+          169.318,
+          169.563
+        ],
+        [
+          169.563,
+          169.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s71",
+      "startSec": 178.88,
+      "endSec": 182.78,
+      "speaker": "Ellen",
+      "en": "Eight ninety-nine!",
+      "tr": "Sekiz dolar doksan dokuz sent!",
+      "wordTimings": [
+        [
+          178.88,
+          180.73
+        ],
+        [
+          180.73,
+          182.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s72",
+      "startSec": 187.408,
+      "endSec": 188.5,
+      "speaker": "Bill Gates",
+      "en": "Yes, we think it is less.",
+      "tr": "Evet, daha ucuz olduğunu düşünüyoruz.",
+      "wordTimings": [
+        [
+          187.408,
+          187.568
+        ],
+        [
+          187.708,
+          187.839
+        ],
+        [
+          187.839,
+          188.051
+        ],
+        [
+          188.051,
+          188.182
+        ],
+        [
+          188.182,
+          188.313
+        ],
+        [
+          188.313,
+          188.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s73",
+      "startSec": 188.99,
+      "endSec": 189.89,
+      "speaker": "Bill Gates",
+      "en": "Like seven?",
+      "tr": "Yedi gibi mi?",
+      "wordTimings": [
+        [
+          188.99,
+          189.412
+        ],
+        [
+          189.412,
+          189.89
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s74",
+      "startSec": 189.93,
+      "endSec": 191.28,
+      "speaker": "Ellen",
+      "en": "Who said what?",
+      "tr": "Kim ne dedi?",
+      "wordTimings": [
+        [
+          189.93,
+          190.335
+        ],
+        [
+          190.335,
+          190.807
+        ],
+        [
+          190.807,
+          191.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s75",
+      "startSec": 191.74,
+      "endSec": 193.08,
+      "speaker": "Bill Gates",
+      "en": "He's saying five.",
+      "tr": "Beş diyor.",
+      "wordTimings": [
+        [
+          191.74,
+          192.109
+        ],
+        [
+          192.109,
+          192.65
+        ],
+        [
+          192.65,
+          193.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s76",
+      "startSec": 193.64,
+      "endSec": 195.46,
+      "speaker": "Bill Gates",
+      "en": "Somebody's five or six.",
+      "tr": "Birisi beş ya da altı dedi.",
+      "wordTimings": [
+        [
+          193.64,
+          194.341
+        ],
+        [
+          194.341,
+          194.778
+        ],
+        [
+          194.778,
+          195.084
+        ],
+        [
+          195.084,
+          195.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s77",
+      "startSec": 196.4,
+      "endSec": 200.14,
+      "speaker": "Bill Gates",
+      "en": "I would go with maybe lower than five.",
+      "tr": "Belki beşten daha düşük derdim.",
+      "wordTimings": [
+        [
+          196.4,
+          196.655
+        ],
+        [
+          196.655,
+          197.211
+        ],
+        [
+          197.211,
+          197.555
+        ],
+        [
+          197.555,
+          198.046
+        ],
+        [
+          198.046,
+          198.602
+        ],
+        [
+          198.602,
+          199.158
+        ],
+        [
+          199.158,
+          199.649
+        ],
+        [
+          199.649,
+          200.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s78",
+      "startSec": 200.58,
+      "endSec": 201.5,
+      "speaker": "Ellen",
+      "en": "Wow.",
+      "tr": "Vay.",
+      "wordTimings": [
+        [
+          200.58,
+          201.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s79",
+      "startSec": 202.26,
+      "endSec": 203.36,
+      "speaker": "Bill Gates",
+      "en": "Okay, we'll go with four.",
+      "tr": "Tamam, dört diyelim.",
+      "wordTimings": [
+        [
+          202.26,
+          202.464
+        ],
+        [
+          202.604,
+          202.808
+        ],
+        [
+          202.808,
+          202.951
+        ],
+        [
+          202.951,
+          203.155
+        ],
+        [
+          203.155,
+          203.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s80",
+      "startSec": 203.7,
+      "endSec": 204.48,
+      "speaker": "Ellen",
+      "en": "Yeah, go with four.",
+      "tr": "Evet, dört de.",
+      "wordTimings": [
+        [
+          203.7,
+          203.873
+        ],
+        [
+          204.013,
+          204.134
+        ],
+        [
+          204.134,
+          204.307
+        ],
+        [
+          204.307,
+          204.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s81",
+      "startSec": 204.9,
+      "endSec": 206.64,
+      "speaker": "Ellen",
+      "en": "Yeah. Yeah.",
+      "tr": "Evet. Evet.",
+      "wordTimings": [
+        [
+          204.9,
+          205.68
+        ],
+        [
+          205.86,
+          206.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s82",
+      "startSec": 213.22,
+      "endSec": 215.48,
+      "speaker": "Ellen",
+      "en": "All right. That was a good job.",
+      "tr": "Pekâlâ, harika bir iş çıkardınız.",
+      "wordTimings": [
+        [
+          213.22,
+          213.507
+        ],
+        [
+          213.507,
+          213.886
+        ],
+        [
+          214.066,
+          214.4
+        ],
+        [
+          214.4,
+          214.687
+        ],
+        [
+          214.687,
+          214.86
+        ],
+        [
+          214.86,
+          215.194
+        ],
+        [
+          215.194,
+          215.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s83",
+      "startSec": 217.08,
+      "endSec": 218.82,
+      "speaker": "Ellen",
+      "en": "There you go.",
+      "tr": "İşte budur.",
+      "wordTimings": [
+        [
+          217.08,
+          217.812
+        ],
+        [
+          217.812,
+          218.366
+        ],
+        [
+          218.366,
+          218.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s84",
+      "startSec": 220.22,
+      "endSec": 221.26,
+      "speaker": "Ellen",
+      "en": "I want to thank Bill.",
+      "tr": "Bill'e teşekkür etmek istiyorum.",
+      "wordTimings": [
+        [
+          220.22,
+          220.344
+        ],
+        [
+          220.344,
+          220.583
+        ],
+        [
+          220.583,
+          220.75
+        ],
+        [
+          220.75,
+          221.021
+        ],
+        [
+          221.021,
+          221.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s85",
+      "startSec": 223.72,
+      "endSec": 225.12,
+      "speaker": "Ellen",
+      "en": "Thank you so much for being here.",
+      "tr": "Burada olduğunuz için çok teşekkürler.",
+      "wordTimings": [
+        [
+          223.72,
+          223.957
+        ],
+        [
+          223.957,
+          224.137
+        ],
+        [
+          224.137,
+          224.284
+        ],
+        [
+          224.284,
+          224.494
+        ],
+        [
+          224.494,
+          224.674
+        ],
+        [
+          224.674,
+          224.911
+        ],
+        [
+          224.911,
+          225.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s86",
+      "startSec": 225.2,
+      "endSec": 226.74,
+      "speaker": "Ellen",
+      "en": "It has been a pleasure seeing you.",
+      "tr": "Sizi görmek büyük bir zevkti.",
+      "wordTimings": [
+        [
+          225.2,
+          225.361
+        ],
+        [
+          225.361,
+          225.559
+        ],
+        [
+          225.559,
+          225.789
+        ],
+        [
+          225.789,
+          225.909
+        ],
+        [
+          225.909,
+          226.253
+        ],
+        [
+          226.253,
+          226.543
+        ],
+        [
+          226.543,
+          226.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s87",
+      "startSec": 227.16,
+      "endSec": 229.1,
+      "speaker": "Ellen",
+      "en": "And you probably want to know what you won, right?",
+      "tr": "Ve muhtemelen ne kazandığınızı bilmek istiyorsunuz, değil mi?",
+      "wordTimings": [
+        [
+          227.16,
+          227.318
+        ],
+        [
+          227.318,
+          227.476
+        ],
+        [
+          227.476,
+          227.751
+        ],
+        [
+          227.751,
+          227.935
+        ],
+        [
+          227.935,
+          228.064
+        ],
+        [
+          228.064,
+          228.248
+        ],
+        [
+          228.248,
+          228.432
+        ],
+        [
+          228.432,
+          228.59
+        ],
+        [
+          228.59,
+          228.748
+        ],
+        [
+          228.888,
+          229.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s88",
+      "startSec": 229.9,
+      "endSec": 233.14,
+      "speaker": "Ellen",
+      "en": "All right. Well, you're all going to come back for one of my 12 days of giving.",
+      "tr": "Pekâlâ, hepiniz 12 Günlük Hediye Şölenimden birine yeniden konuk olacaksınız.",
+      "wordTimings": [
+        [
+          229.9,
+          230.061
+        ],
+        [
+          230.061,
+          230.273
+        ],
+        [
+          230.453,
+          230.64
+        ],
+        [
+          230.78,
+          230.992
+        ],
+        [
+          230.992,
+          231.153
+        ],
+        [
+          231.153,
+          231.365
+        ],
+        [
+          231.365,
+          231.496
+        ],
+        [
+          231.496,
+          231.683
+        ],
+        [
+          231.683,
+          231.87
+        ],
+        [
+          231.87,
+          232.031
+        ],
+        [
+          232.031,
+          232.192
+        ],
+        [
+          232.192,
+          232.323
+        ],
+        [
+          232.323,
+          232.454
+        ],
+        [
+          232.454,
+          232.585
+        ],
+        [
+          232.585,
+          232.772
+        ],
+        [
+          232.772,
+          232.903
+        ],
+        [
+          232.903,
+          233.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-tlk-01-s89",
+      "startSec": 233.34,
+      "endSec": 239.53,
+      "speaker": "Ellen",
+      "en": "It's the most wonderful time of the year.",
+      "tr": "Yılın en harika zamanı.",
+      "wordTimings": [
+        [
+          233.34,
+          234.014
+        ],
+        [
+          234.014,
+          234.688
+        ],
+        [
+          234.688,
+          235.474
+        ],
+        [
+          235.474,
+          236.734
+        ],
+        [
+          236.734,
+          237.52
+        ],
+        [
+          237.52,
+          238.071
+        ],
+        [
+          238.071,
+          238.745
+        ],
+        [
+          238.745,
+          239.53
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-tlk-01-c1",
+      "startSec": 152.86,
+      "endSec": 154.94,
+      "kind": "applause",
+      "en": "[Applause]",
+      "tr": "Alkışlar"
+    }
+  ]
+}

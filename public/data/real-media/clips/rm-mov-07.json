@@ -1,0 +1,2459 @@
+{
+  "id": "rm-mov-07",
+  "segments": [
+    {
+      "id": "rm-mov-07-s1",
+      "startSec": 0.96,
+      "endSec": 3.88,
+      "speaker": "Will",
+      "en": "So when did you know that she was the one for you?",
+      "tr": "Peki onun senin için doğru kişi olduğunu ne zaman anladın?",
+      "wordTimings": [
+        [
+          0.96,
+          1.154
+        ],
+        [
+          1.154,
+          1.43
+        ],
+        [
+          1.43,
+          1.667
+        ],
+        [
+          1.667,
+          1.904
+        ],
+        [
+          1.904,
+          2.18
+        ],
+        [
+          2.18,
+          2.456
+        ],
+        [
+          2.456,
+          2.693
+        ],
+        [
+          2.693,
+          2.93
+        ],
+        [
+          2.93,
+          3.167
+        ],
+        [
+          3.167,
+          3.404
+        ],
+        [
+          3.404,
+          3.641
+        ],
+        [
+          3.641,
+          3.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s2",
+      "startSec": 4.52,
+      "endSec": 5.97,
+      "speaker": "Sean",
+      "en": "October 21st, 1975.",
+      "tr": "21 Ekim 1975'te.",
+      "wordTimings": [
+        [
+          4.52,
+          5.054
+        ],
+        [
+          5.054,
+          5.442
+        ],
+        [
+          5.582,
+          5.97
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s3",
+      "startSec": 7.04,
+      "endSec": 8.64,
+      "speaker": "Will",
+      "en": "Jesus Christ, you know the fucking day?",
+      "tr": "Yok artık, tam gününü mü biliyorsun?",
+      "wordTimings": [
+        [
+          7.04,
+          7.265
+        ],
+        [
+          7.265,
+          7.515
+        ],
+        [
+          7.655,
+          7.826
+        ],
+        [
+          7.826,
+          8.025
+        ],
+        [
+          8.025,
+          8.196
+        ],
+        [
+          8.196,
+          8.47
+        ],
+        [
+          8.47,
+          8.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s4",
+      "startSec": 8.78,
+      "endSec": 9.3,
+      "speaker": "Sean",
+      "en": "Oh yeah.",
+      "tr": "Ah, evet.",
+      "wordTimings": [
+        [
+          8.78,
+          8.994
+        ],
+        [
+          8.994,
+          9.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s5",
+      "startSec": 10.34,
+      "endSec": 11.88,
+      "speaker": "Sean",
+      "en": "Because it was Game 6 of the World Series.",
+      "tr": "Çünkü Dünya Serisi'nin 6. maçıydı.",
+      "wordTimings": [
+        [
+          10.34,
+          10.592
+        ],
+        [
+          10.592,
+          10.72
+        ],
+        [
+          10.72,
+          10.877
+        ],
+        [
+          10.877,
+          11.06
+        ],
+        [
+          11.06,
+          11.155
+        ],
+        [
+          11.155,
+          11.283
+        ],
+        [
+          11.283,
+          11.44
+        ],
+        [
+          11.44,
+          11.648
+        ],
+        [
+          11.648,
+          11.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s6",
+      "startSec": 12.66,
+      "endSec": 13.89,
+      "speaker": "Will",
+      "en": "Biggest game in Red Sox history?",
+      "tr": "Red Sox tarihinin en büyük maçı mı?",
+      "wordTimings": [
+        [
+          12.66,
+          12.935
+        ],
+        [
+          12.935,
+          13.134
+        ],
+        [
+          13.134,
+          13.274
+        ],
+        [
+          13.274,
+          13.445
+        ],
+        [
+          13.445,
+          13.616
+        ],
+        [
+          13.616,
+          13.89
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s7",
+      "startSec": 14.14,
+      "endSec": 18.7,
+      "speaker": "Sean",
+      "en": "Yeah, sure. My friends and I slept out on a sidewalk all night to get tickets.",
+      "tr": "Evet, kesinlikle. Arkadaşlarım ve ben bilet almak için bütün gece kaldırımda uyuduk.",
+      "wordTimings": [
+        [
+          14.14,
+          14.421
+        ],
+        [
+          14.561,
+          14.842
+        ],
+        [
+          15.022,
+          15.219
+        ],
+        [
+          15.219,
+          15.606
+        ],
+        [
+          15.606,
+          15.847
+        ],
+        [
+          15.847,
+          15.993
+        ],
+        [
+          15.993,
+          16.311
+        ],
+        [
+          16.311,
+          16.552
+        ],
+        [
+          16.552,
+          16.749
+        ],
+        [
+          16.749,
+          16.895
+        ],
+        [
+          16.895,
+          17.315
+        ],
+        [
+          17.315,
+          17.556
+        ],
+        [
+          17.556,
+          17.874
+        ],
+        [
+          17.874,
+          18.071
+        ],
+        [
+          18.071,
+          18.312
+        ],
+        [
+          18.312,
+          18.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s8",
+      "startSec": 19.02,
+      "endSec": 19.54,
+      "speaker": "Will",
+      "en": "You got tickets?",
+      "tr": "Bilet bulabildin mi?",
+      "wordTimings": [
+        [
+          19.02,
+          19.164
+        ],
+        [
+          19.164,
+          19.308
+        ],
+        [
+          19.308,
+          19.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s9",
+      "startSec": 19.82,
+      "endSec": 20.34,
+      "speaker": "Sean",
+      "en": "Yeah.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          19.82,
+          20.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s10",
+      "startSec": 20.48,
+      "endSec": 21,
+      "speaker": "Sean",
+      "en": "Day of the game.",
+      "tr": "Maç günüydü.",
+      "wordTimings": [
+        [
+          20.48,
+          20.611
+        ],
+        [
+          20.611,
+          20.718
+        ],
+        [
+          20.718,
+          20.849
+        ],
+        [
+          20.849,
+          21
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s11",
+      "startSec": 21.41,
+      "endSec": 23.37,
+      "speaker": "Sean",
+      "en": "We're sitting in a bar, waiting for the game to start.",
+      "tr": "Bir barda oturmuş maçın başlamasını bekliyorduk.",
+      "wordTimings": [
+        [
+          21.41,
+          21.585
+        ],
+        [
+          21.585,
+          21.827
+        ],
+        [
+          21.827,
+          21.95
+        ],
+        [
+          21.95,
+          22.041
+        ],
+        [
+          22.041,
+          22.191
+        ],
+        [
+          22.331,
+          22.573
+        ],
+        [
+          22.573,
+          22.723
+        ],
+        [
+          22.723,
+          22.873
+        ],
+        [
+          22.873,
+          23.048
+        ],
+        [
+          23.048,
+          23.171
+        ],
+        [
+          23.171,
+          23.37
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s12",
+      "startSec": 24.34,
+      "endSec": 25.82,
+      "speaker": "Sean",
+      "en": "And in walks this girl.",
+      "tr": "Ve içeri bu kız girdi.",
+      "wordTimings": [
+        [
+          24.34,
+          24.611
+        ],
+        [
+          24.611,
+          24.832
+        ],
+        [
+          24.832,
+          25.189
+        ],
+        [
+          25.189,
+          25.504
+        ],
+        [
+          25.504,
+          25.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s13",
+      "startSec": 26.24,
+      "endSec": 27.22,
+      "speaker": "Sean",
+      "en": "It was an amazing game, though.",
+      "tr": "Ama inanılmaz bir maçtı.",
+      "wordTimings": [
+        [
+          26.24,
+          26.34
+        ],
+        [
+          26.34,
+          26.462
+        ],
+        [
+          26.462,
+          26.562
+        ],
+        [
+          26.562,
+          26.758
+        ],
+        [
+          26.758,
+          26.9
+        ],
+        [
+          27.04,
+          27.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s14",
+      "startSec": 27.44,
+      "endSec": 32.36,
+      "speaker": "Sean",
+      "en": "You know, bottom of the eighth, Carbo tied it up at 6-6. It went to 12. Bottom of the",
+      "tr": "Bilirsin, sekizinci devre sonunda Carbo skoru 6-6'ya eşitledi. Maç 12'ye uzadı. On ikincinin sonunda",
+      "wordTimings": [
+        [
+          27.44,
+          27.659
+        ],
+        [
+          27.659,
+          27.914
+        ],
+        [
+          28.054,
+          28.375
+        ],
+        [
+          28.375,
+          28.554
+        ],
+        [
+          28.554,
+          28.773
+        ],
+        [
+          28.773,
+          29.094
+        ],
+        [
+          29.234,
+          29.523
+        ],
+        [
+          29.523,
+          29.778
+        ],
+        [
+          29.778,
+          29.957
+        ],
+        [
+          29.957,
+          30.136
+        ],
+        [
+          30.136,
+          30.315
+        ],
+        [
+          30.315,
+          30.494
+        ],
+        [
+          30.674,
+          30.853
+        ],
+        [
+          30.853,
+          31.108
+        ],
+        [
+          31.108,
+          31.287
+        ],
+        [
+          31.287,
+          31.466
+        ],
+        [
+          31.646,
+          31.967
+        ],
+        [
+          31.967,
+          32.146
+        ],
+        [
+          32.146,
+          32.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s15",
+      "startSec": 32.36,
+      "endSec": 40.34,
+      "speaker": "Sean",
+      "en": "12th, in steps Carlton Fisk. Old Pudge steps up to the plate. He's got that weird stance. He clocks it,",
+      "tr": "Carlton Fisk sahaya çıktı. Yaşlı Pudge vuruş alanına geldi. O tuhaf duruşuyla topa bir vurdu,",
+      "wordTimings": [
+        [
+          32.36,
+          32.735
+        ],
+        [
+          32.875,
+          33.137
+        ],
+        [
+          33.137,
+          33.561
+        ],
+        [
+          33.561,
+          34.077
+        ],
+        [
+          34.077,
+          34.452
+        ],
+        [
+          34.632,
+          34.953
+        ],
+        [
+          34.953,
+          35.377
+        ],
+        [
+          35.377,
+          35.801
+        ],
+        [
+          35.801,
+          36.063
+        ],
+        [
+          36.063,
+          36.325
+        ],
+        [
+          36.325,
+          36.646
+        ],
+        [
+          36.646,
+          37.07
+        ],
+        [
+          37.25,
+          37.571
+        ],
+        [
+          37.571,
+          37.892
+        ],
+        [
+          37.892,
+          38.267
+        ],
+        [
+          38.267,
+          38.691
+        ],
+        [
+          38.691,
+          39.162
+        ],
+        [
+          39.342,
+          39.604
+        ],
+        [
+          39.604,
+          40.075
+        ],
+        [
+          40.075,
+          40.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s16",
+      "startSec": 40.36,
+      "endSec": 45.86,
+      "speaker": "Sean",
+      "en": "you know, down the left-field line. 35,000 people on their feet.",
+      "tr": "sol çizgi boyunca fırladı. 35.000 kişi ayağa kalktı.",
+      "wordTimings": [
+        [
+          40.36,
+          40.721
+        ],
+        [
+          40.721,
+          41.142
+        ],
+        [
+          41.282,
+          41.703
+        ],
+        [
+          41.703,
+          42.064
+        ],
+        [
+          42.064,
+          42.739
+        ],
+        [
+          42.739,
+          43.16
+        ],
+        [
+          43.34,
+          43.635
+        ],
+        [
+          43.775,
+          44.136
+        ],
+        [
+          44.136,
+          44.666
+        ],
+        [
+          44.666,
+          44.961
+        ],
+        [
+          44.961,
+          45.438
+        ],
+        [
+          45.438,
+          45.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s17",
+      "startSec": 46.54,
+      "endSec": 49.2,
+      "speaker": "Sean",
+      "en": "You don't know if it's gonna stay fair because Fisk, he's waving at the ball like a madman,",
+      "tr": "Saha içinde kalacak mı bilemiyorsun çünkü Fisk deli gibi topa el sallıyor,",
+      "wordTimings": [
+        [
+          46.54,
+          46.664
+        ],
+        [
+          46.664,
+          46.809
+        ],
+        [
+          46.809,
+          46.954
+        ],
+        [
+          46.954,
+          47.056
+        ],
+        [
+          47.056,
+          47.18
+        ],
+        [
+          47.18,
+          47.344
+        ],
+        [
+          47.344,
+          47.489
+        ],
+        [
+          47.489,
+          47.634
+        ],
+        [
+          47.634,
+          47.834
+        ],
+        [
+          47.834,
+          47.979
+        ],
+        [
+          48.119,
+          48.243
+        ],
+        [
+          48.243,
+          48.425
+        ],
+        [
+          48.425,
+          48.527
+        ],
+        [
+          48.527,
+          48.651
+        ],
+        [
+          48.651,
+          48.796
+        ],
+        [
+          48.796,
+          48.941
+        ],
+        [
+          48.941,
+          49.016
+        ],
+        [
+          49.016,
+          49.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s18",
+      "startSec": 49.4,
+      "endSec": 49.92,
+      "speaker": "Sean",
+      "en": "you know.",
+      "tr": "bilirsin işte.",
+      "wordTimings": [
+        [
+          49.4,
+          49.64
+        ],
+        [
+          49.64,
+          49.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s19",
+      "startSec": 50.08,
+      "endSec": 52,
+      "speaker": "Sean",
+      "en": "Get over, get over, get over.",
+      "tr": "İçeri gir, içeri gir, içeri gir!",
+      "wordTimings": [
+        [
+          50.08,
+          50.332
+        ],
+        [
+          50.332,
+          50.626
+        ],
+        [
+          50.766,
+          51.018
+        ],
+        [
+          51.018,
+          51.312
+        ],
+        [
+          51.452,
+          51.704
+        ],
+        [
+          51.704,
+          52
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s20",
+      "startSec": 52.6,
+      "endSec": 54,
+      "speaker": "Sean",
+      "en": "And then it hits the foul pole.",
+      "tr": "Ve sonra faul direğine çarptı.",
+      "wordTimings": [
+        [
+          52.6,
+          52.787
+        ],
+        [
+          52.787,
+          53.005
+        ],
+        [
+          53.005,
+          53.158
+        ],
+        [
+          53.158,
+          53.376
+        ],
+        [
+          53.376,
+          53.563
+        ],
+        [
+          53.563,
+          53.781
+        ],
+        [
+          53.781,
+          54
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s21",
+      "startSec": 54.76,
+      "endSec": 59.02,
+      "speaker": "Sean",
+      "en": "Well, he goes ape-shit, and 35,000 fans, you know, they charge the field, you know.",
+      "tr": "Adam çılgına dönüyor ve 35.000 taraftar sahaya akın ediyor, bilirsin.",
+      "wordTimings": [
+        [
+          54.76,
+          54.981
+        ],
+        [
+          55.121,
+          55.276
+        ],
+        [
+          55.276,
+          55.497
+        ],
+        [
+          55.497,
+          55.802
+        ],
+        [
+          55.942,
+          56.132
+        ],
+        [
+          56.132,
+          56.287
+        ],
+        [
+          56.427,
+          56.617
+        ],
+        [
+          56.617,
+          56.838
+        ],
+        [
+          56.978,
+          57.168
+        ],
+        [
+          57.168,
+          57.389
+        ],
+        [
+          57.529,
+          57.75
+        ],
+        [
+          57.75,
+          58.028
+        ],
+        [
+          58.028,
+          58.218
+        ],
+        [
+          58.218,
+          58.469
+        ],
+        [
+          58.609,
+          58.799
+        ],
+        [
+          58.799,
+          59.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s22",
+      "startSec": 59.44,
+      "endSec": 59.98,
+      "speaker": "Sean",
+      "en": "He's fucking floating.",
+      "tr": "Resmen havalarda uçuyor.",
+      "wordTimings": [
+        [
+          59.44,
+          59.564
+        ],
+        [
+          59.564,
+          59.764
+        ],
+        [
+          59.764,
+          59.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s23",
+      "startSec": 60.46,
+      "endSec": 61.58,
+      "speaker": "Sean",
+      "en": "He's like, 'Oh, get out of my way!'",
+      "tr": "Sanki 'Çekilin yolumdan!' der gibi.",
+      "wordTimings": [
+        [
+          60.46,
+          60.607
+        ],
+        [
+          60.607,
+          60.778
+        ],
+        [
+          60.778,
+          60.898
+        ],
+        [
+          60.898,
+          61.045
+        ],
+        [
+          61.045,
+          61.192
+        ],
+        [
+          61.192,
+          61.312
+        ],
+        [
+          61.312,
+          61.432
+        ],
+        [
+          61.432,
+          61.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s24",
+      "startSec": 62.08,
+      "endSec": 63.4,
+      "speaker": "Sean",
+      "en": "Get out of my way!",
+      "tr": "Çekilin yolumdan!",
+      "wordTimings": [
+        [
+          62.08,
+          62.365
+        ],
+        [
+          62.365,
+          62.65
+        ],
+        [
+          62.65,
+          62.883
+        ],
+        [
+          62.883,
+          63.116
+        ],
+        [
+          63.116,
+          63.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s25",
+      "startSec": 64.15,
+      "endSec": 66.33,
+      "speaker": "Will",
+      "en": "I can't fucking believe you had tickets to that fucking game!",
+      "tr": "O maça biletin olduğuna inanamıyorum!",
+      "wordTimings": [
+        [
+          64.15,
+          64.249
+        ],
+        [
+          64.249,
+          64.439
+        ],
+        [
+          64.439,
+          64.701
+        ],
+        [
+          64.701,
+          64.963
+        ],
+        [
+          64.963,
+          65.126
+        ],
+        [
+          65.126,
+          65.289
+        ],
+        [
+          65.289,
+          65.551
+        ],
+        [
+          65.551,
+          65.684
+        ],
+        [
+          65.684,
+          65.874
+        ],
+        [
+          65.874,
+          66.136
+        ],
+        [
+          66.136,
+          66.33
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s26",
+      "startSec": 66.61,
+      "endSec": 67.17,
+      "speaker": "Will",
+      "en": "Did you rush the field?",
+      "tr": "Sahaya koştun mu?",
+      "wordTimings": [
+        [
+          66.61,
+          66.712
+        ],
+        [
+          66.712,
+          66.814
+        ],
+        [
+          66.814,
+          66.933
+        ],
+        [
+          66.933,
+          67.035
+        ],
+        [
+          67.035,
+          67.17
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s27",
+      "startSec": 67.48,
+      "endSec": 68.84,
+      "speaker": "Sean",
+      "en": "No, I didn't rush the fucking field.",
+      "tr": "Hayır, sahaya falan koşmadım.",
+      "wordTimings": [
+        [
+          67.48,
+          67.607
+        ],
+        [
+          67.747,
+          67.841
+        ],
+        [
+          67.841,
+          68.047
+        ],
+        [
+          68.047,
+          68.229
+        ],
+        [
+          68.229,
+          68.385
+        ],
+        [
+          68.385,
+          68.635
+        ],
+        [
+          68.635,
+          68.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s28",
+      "startSec": 68.9,
+      "endSec": 69.6,
+      "speaker": "Sean",
+      "en": "I wasn't there.",
+      "tr": "Orada değildim.",
+      "wordTimings": [
+        [
+          68.9,
+          69.031
+        ],
+        [
+          69.031,
+          69.316
+        ],
+        [
+          69.316,
+          69.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s29",
+      "startSec": 70.66,
+      "endSec": 71.18,
+      "speaker": "Will",
+      "en": "What?",
+      "tr": "Ne?",
+      "wordTimings": [
+        [
+          70.66,
+          71.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s30",
+      "startSec": 71.3,
+      "endSec": 72.08,
+      "speaker": "Sean",
+      "en": "No, I was in a bar.",
+      "tr": "Hayır, bir bardaydım.",
+      "wordTimings": [
+        [
+          71.3,
+          71.432
+        ],
+        [
+          71.432,
+          71.529
+        ],
+        [
+          71.529,
+          71.69
+        ],
+        [
+          71.69,
+          71.822
+        ],
+        [
+          71.822,
+          71.919
+        ],
+        [
+          71.919,
+          72.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s31",
+      "startSec": 72.12,
+      "endSec": 73.4,
+      "speaker": "Sean",
+      "en": "Having a drink with my future wife.",
+      "tr": "Gelecekteki eşimle bir şeyler içiyordum.",
+      "wordTimings": [
+        [
+          72.12,
+          72.354
+        ],
+        [
+          72.354,
+          72.451
+        ],
+        [
+          72.451,
+          72.662
+        ],
+        [
+          72.662,
+          72.848
+        ],
+        [
+          72.848,
+          72.979
+        ],
+        [
+          72.979,
+          73.213
+        ],
+        [
+          73.213,
+          73.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s32",
+      "startSec": 73.68,
+      "endSec": 75.26,
+      "speaker": "Will",
+      "en": "You missed Pudge Fisk's home run.",
+      "tr": "Pudge Fisk'in sayı vuruşunu mu kaçırdın?",
+      "wordTimings": [
+        [
+          73.68,
+          73.897
+        ],
+        [
+          73.897,
+          74.216
+        ],
+        [
+          74.216,
+          74.503
+        ],
+        [
+          74.503,
+          74.79
+        ],
+        [
+          74.79,
+          75.043
+        ],
+        [
+          75.043,
+          75.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s33",
+      "startSec": 75.3,
+      "endSec": 75.763,
+      "speaker": "Sean",
+      "en": "Oh, yeah?",
+      "tr": "Öyle mi?",
+      "wordTimings": [
+        [
+          75.3,
+          75.445
+        ],
+        [
+          75.556,
+          75.763
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s34",
+      "startSec": 75.803,
+      "endSec": 77.52,
+      "speaker": "Will",
+      "en": "To have a drink with some lady you never met?",
+      "tr": "Hiç tanımadığın bir kadınla içki içmek için mi?",
+      "wordTimings": [
+        [
+          75.803,
+          75.934
+        ],
+        [
+          75.934,
+          76.121
+        ],
+        [
+          76.121,
+          76.218
+        ],
+        [
+          76.218,
+          76.429
+        ],
+        [
+          76.429,
+          76.616
+        ],
+        [
+          76.616,
+          76.803
+        ],
+        [
+          76.803,
+          76.99
+        ],
+        [
+          76.99,
+          77.15
+        ],
+        [
+          77.15,
+          77.361
+        ],
+        [
+          77.361,
+          77.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s35",
+      "startSec": 78.21,
+      "endSec": 79.45,
+      "speaker": "Sean",
+      "en": "Yeah, but you should have seen her.",
+      "tr": "Evet ama onu görmeliydin.",
+      "wordTimings": [
+        [
+          78.21,
+          78.371
+        ],
+        [
+          78.511,
+          78.649
+        ],
+        [
+          78.649,
+          78.787
+        ],
+        [
+          78.787,
+          78.99
+        ],
+        [
+          78.99,
+          79.151
+        ],
+        [
+          79.151,
+          79.312
+        ],
+        [
+          79.312,
+          79.45
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s36",
+      "startSec": 79.45,
+      "endSec": 80.51,
+      "speaker": "Sean",
+      "en": "She was a stunner.",
+      "tr": "Büyüleyici biriydi.",
+      "wordTimings": [
+        [
+          79.45,
+          79.702
+        ],
+        [
+          79.702,
+          79.954
+        ],
+        [
+          79.954,
+          80.106
+        ],
+        [
+          80.106,
+          80.51
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s37",
+      "startSec": 80.69,
+      "endSec": 81.435,
+      "speaker": "Will",
+      "en": "I don't care if the...",
+      "tr": "Umurumda değil...",
+      "wordTimings": [
+        [
+          80.69,
+          80.785
+        ],
+        [
+          80.785,
+          80.968
+        ],
+        [
+          80.968,
+          81.151
+        ],
+        [
+          81.151,
+          81.279
+        ],
+        [
+          81.279,
+          81.435
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s38",
+      "startSec": 81.47,
+      "endSec": 82.07,
+      "speaker": "Sean",
+      "en": "Oh, no, no.",
+      "tr": "Ah, hayır, hayır.",
+      "wordTimings": [
+        [
+          81.47,
+          81.622
+        ],
+        [
+          81.694,
+          81.846
+        ],
+        [
+          81.918,
+          82.07
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s39",
+      "startSec": 82.21,
+      "endSec": 82.99,
+      "speaker": "Sean",
+      "en": "She lit up the room.",
+      "tr": "Odayı aydınlatıyordu.",
+      "wordTimings": [
+        [
+          82.21,
+          82.367
+        ],
+        [
+          82.367,
+          82.524
+        ],
+        [
+          82.524,
+          82.652
+        ],
+        [
+          82.652,
+          82.809
+        ],
+        [
+          82.809,
+          82.99
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s40",
+      "startSec": 83.34,
+      "endSec": 84.43,
+      "speaker": "Will",
+      "en": "I don't even care if Helen of Troy",
+      "tr": "Truvalı Helen bile",
+      "wordTimings": [
+        [
+          83.34,
+          83.42
+        ],
+        [
+          83.42,
+          83.575
+        ],
+        [
+          83.575,
+          83.73
+        ],
+        [
+          83.73,
+          83.885
+        ],
+        [
+          83.885,
+          83.993
+        ],
+        [
+          83.993,
+          84.168
+        ],
+        [
+          84.168,
+          84.276
+        ],
+        [
+          84.276,
+          84.43
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s41",
+      "startSec": 84.68,
+      "endSec": 85.515,
+      "speaker": "Will",
+      "en": "walked into the room—that's Game 6!",
+      "tr": "odaya girse umurumda olmaz—o altıncı maçtı!",
+      "wordTimings": [
+        [
+          84.68,
+          84.835
+        ],
+        [
+          84.835,
+          84.958
+        ],
+        [
+          84.958,
+          85.064
+        ],
+        [
+          85.064,
+          85.187
+        ],
+        [
+          85.187,
+          85.327
+        ],
+        [
+          85.327,
+          85.45
+        ],
+        [
+          85.45,
+          85.515
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s42",
+      "startSec": 86.36,
+      "endSec": 88.22,
+      "speaker": "Will",
+      "en": "Oh, my God, and who are these fucking friends of yours?",
+      "tr": "Aman Tanrım, bu nasıl arkadaşların var senin?",
+      "wordTimings": [
+        [
+          86.36,
+          86.465
+        ],
+        [
+          86.605,
+          86.71
+        ],
+        [
+          86.71,
+          86.838
+        ],
+        [
+          86.978,
+          87.106
+        ],
+        [
+          87.106,
+          87.234
+        ],
+        [
+          87.234,
+          87.362
+        ],
+        [
+          87.362,
+          87.532
+        ],
+        [
+          87.532,
+          87.738
+        ],
+        [
+          87.738,
+          87.944
+        ],
+        [
+          87.944,
+          88.049
+        ],
+        [
+          88.049,
+          88.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s43",
+      "startSec": 88.34,
+      "endSec": 89.3,
+      "speaker": "Will",
+      "en": "They let you get away with that?",
+      "tr": "Buna nasıl izin verdiler?",
+      "wordTimings": [
+        [
+          88.34,
+          88.486
+        ],
+        [
+          88.486,
+          88.611
+        ],
+        [
+          88.611,
+          88.736
+        ],
+        [
+          88.736,
+          88.861
+        ],
+        [
+          88.861,
+          89.007
+        ],
+        [
+          89.007,
+          89.153
+        ],
+        [
+          89.153,
+          89.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s44",
+      "startSec": 89.74,
+      "endSec": 90.32,
+      "speaker": "Sean",
+      "en": "Oh, they had to.",
+      "tr": "Mecbur kaldılar.",
+      "wordTimings": [
+        [
+          89.74,
+          89.865
+        ],
+        [
+          89.865,
+          90.043
+        ],
+        [
+          90.043,
+          90.196
+        ],
+        [
+          90.196,
+          90.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s45",
+      "startSec": 91.3,
+      "endSec": 92.36,
+      "speaker": "Will",
+      "en": "What did you say to them?",
+      "tr": "Onlara ne dedin?",
+      "wordTimings": [
+        [
+          91.3,
+          91.501
+        ],
+        [
+          91.501,
+          91.673
+        ],
+        [
+          91.673,
+          91.845
+        ],
+        [
+          91.845,
+          92.017
+        ],
+        [
+          92.017,
+          92.158
+        ],
+        [
+          92.158,
+          92.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s46",
+      "startSec": 92.68,
+      "endSec": 96.76,
+      "speaker": "Sean",
+      "en": "I just slid my ticket across the table and I said, sorry, guys, I gotta see about a girl.",
+      "tr": "Biletimi masanın üzerinden kaydırıp dedim ki: \"Kusura bakmayın çocuklar, bir kızla görüşmem gerek.\"",
+      "wordTimings": [
+        [
+          92.68,
+          92.789
+        ],
+        [
+          92.789,
+          92.999
+        ],
+        [
+          92.999,
+          93.209
+        ],
+        [
+          93.209,
+          93.356
+        ],
+        [
+          93.356,
+          93.621
+        ],
+        [
+          93.621,
+          93.886
+        ],
+        [
+          93.886,
+          94.066
+        ],
+        [
+          94.066,
+          94.304
+        ],
+        [
+          94.304,
+          94.484
+        ],
+        [
+          94.484,
+          94.593
+        ],
+        [
+          94.593,
+          94.803
+        ],
+        [
+          94.943,
+          95.181
+        ],
+        [
+          95.321,
+          95.531
+        ],
+        [
+          95.671,
+          95.78
+        ],
+        [
+          95.78,
+          96.018
+        ],
+        [
+          96.018,
+          96.198
+        ],
+        [
+          96.198,
+          96.436
+        ],
+        [
+          96.436,
+          96.545
+        ],
+        [
+          96.545,
+          96.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s47",
+      "startSec": 98.15,
+      "endSec": 99.5,
+      "speaker": "Will",
+      "en": "I gotta go see about a girl.",
+      "tr": "Bir kızla görüşmem gerek.",
+      "wordTimings": [
+        [
+          98.15,
+          98.27
+        ],
+        [
+          98.27,
+          98.531
+        ],
+        [
+          98.531,
+          98.692
+        ],
+        [
+          98.692,
+          98.889
+        ],
+        [
+          98.889,
+          99.15
+        ],
+        [
+          99.15,
+          99.27
+        ],
+        [
+          99.27,
+          99.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s48",
+      "startSec": 99.66,
+      "endSec": 100.48,
+      "speaker": "Sean",
+      "en": "Yeah, that's what I said.",
+      "tr": "Evet, tam olarak öyle dedim.",
+      "wordTimings": [
+        [
+          99.66,
+          99.81
+        ],
+        [
+          99.93,
+          100.1
+        ],
+        [
+          100.1,
+          100.25
+        ],
+        [
+          100.25,
+          100.328
+        ],
+        [
+          100.328,
+          100.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s49",
+      "startSec": 100.99,
+      "endSec": 102.08,
+      "speaker": "Will",
+      "en": "And they let you get away with that?",
+      "tr": "Ve bununla paçayı kurtarmana izin verdiler mi?",
+      "wordTimings": [
+        [
+          100.99,
+          101.116
+        ],
+        [
+          101.116,
+          101.263
+        ],
+        [
+          101.263,
+          101.389
+        ],
+        [
+          101.389,
+          101.515
+        ],
+        [
+          101.515,
+          101.641
+        ],
+        [
+          101.641,
+          101.788
+        ],
+        [
+          101.788,
+          101.935
+        ],
+        [
+          101.935,
+          102.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s50",
+      "startSec": 102.27,
+      "endSec": 104.65,
+      "speaker": "Sean",
+      "en": "Oh yeah, they saw in my eyes that I meant it.",
+      "tr": "Evet, gözlerimden ciddi olduğumu anladılar.",
+      "wordTimings": [
+        [
+          102.27,
+          102.439
+        ],
+        [
+          102.439,
+          102.68
+        ],
+        [
+          102.82,
+          103.061
+        ],
+        [
+          103.061,
+          103.267
+        ],
+        [
+          103.267,
+          103.436
+        ],
+        [
+          103.436,
+          103.605
+        ],
+        [
+          103.605,
+          103.846
+        ],
+        [
+          103.846,
+          104.087
+        ],
+        [
+          104.087,
+          104.212
+        ],
+        [
+          104.212,
+          104.484
+        ],
+        [
+          104.484,
+          104.65
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s51",
+      "startSec": 104.97,
+      "endSec": 105.73,
+      "speaker": "Will",
+      "en": "You're kidding me.",
+      "tr": "Dalga geçiyorsun.",
+      "wordTimings": [
+        [
+          104.97,
+          105.238
+        ],
+        [
+          105.238,
+          105.564
+        ],
+        [
+          105.564,
+          105.73
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s52",
+      "startSec": 106.07,
+      "endSec": 106.79,
+      "speaker": "Sean",
+      "en": "No, I'm not kidding you.",
+      "tr": "Hayır, dalga geçmiyorum.",
+      "wordTimings": [
+        [
+          106.07,
+          106.182
+        ],
+        [
+          106.182,
+          106.294
+        ],
+        [
+          106.294,
+          106.431
+        ],
+        [
+          106.431,
+          106.652
+        ],
+        [
+          106.652,
+          106.79
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s53",
+      "startSec": 107.64,
+      "endSec": 111.92,
+      "speaker": "Sean",
+      "en": "That's why I'm not talking right now about some girl I saw at a bar 20 years ago and how I always regretted",
+      "tr": "Bu yüzden şu an 20 yıl önce bir barda gördüğüm bir kızdan ve yanına gidip konuşmadığım için",
+      "wordTimings": [
+        [
+          107.64,
+          107.868
+        ],
+        [
+          107.868,
+          108.04
+        ],
+        [
+          108.04,
+          108.181
+        ],
+        [
+          108.181,
+          108.353
+        ],
+        [
+          108.353,
+          108.63
+        ],
+        [
+          108.63,
+          108.858
+        ],
+        [
+          108.858,
+          109.03
+        ],
+        [
+          109.03,
+          109.258
+        ],
+        [
+          109.258,
+          109.459
+        ],
+        [
+          109.459,
+          109.66
+        ],
+        [
+          109.66,
+          109.764
+        ],
+        [
+          109.764,
+          109.936
+        ],
+        [
+          109.936,
+          110.077
+        ],
+        [
+          110.077,
+          110.181
+        ],
+        [
+          110.181,
+          110.353
+        ],
+        [
+          110.353,
+          110.494
+        ],
+        [
+          110.494,
+          110.722
+        ],
+        [
+          110.722,
+          110.894
+        ],
+        [
+          110.894,
+          111.066
+        ],
+        [
+          111.066,
+          111.238
+        ],
+        [
+          111.238,
+          111.342
+        ],
+        [
+          111.342,
+          111.595
+        ],
+        [
+          111.595,
+          111.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s54",
+      "startSec": 111.92,
+      "endSec": 113.32,
+      "speaker": "Sean",
+      "en": "not going over and talking to her.",
+      "tr": "nasıl hep pişman olduğumdan bahsetmiyorum.",
+      "wordTimings": [
+        [
+          111.92,
+          112.097
+        ],
+        [
+          112.097,
+          112.331
+        ],
+        [
+          112.331,
+          112.537
+        ],
+        [
+          112.537,
+          112.714
+        ],
+        [
+          112.714,
+          112.998
+        ],
+        [
+          112.998,
+          113.143
+        ],
+        [
+          113.143,
+          113.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s55",
+      "startSec": 113.98,
+      "endSec": 116,
+      "speaker": "Sean",
+      "en": "I don't regret the 18 years I was married to Nancy.",
+      "tr": "Nancy ile evli olduğum 18 yıldan pişman değilim.",
+      "wordTimings": [
+        [
+          113.98,
+          114.084
+        ],
+        [
+          114.084,
+          114.285
+        ],
+        [
+          114.285,
+          114.538
+        ],
+        [
+          114.538,
+          114.71
+        ],
+        [
+          114.71,
+          114.851
+        ],
+        [
+          114.851,
+          115.079
+        ],
+        [
+          115.079,
+          115.183
+        ],
+        [
+          115.183,
+          115.355
+        ],
+        [
+          115.355,
+          115.632
+        ],
+        [
+          115.632,
+          115.773
+        ],
+        [
+          115.773,
+          116
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s56",
+      "startSec": 116.48,
+      "endSec": 119.24,
+      "speaker": "Sean",
+      "en": "I don't regret the six years I had to give up counseling when she got sick.",
+      "tr": "Hastalandığında danışmanlığı bırakmak zorunda kaldığım altı yıldan pişman değilim.",
+      "wordTimings": [
+        [
+          116.48,
+          116.577
+        ],
+        [
+          116.577,
+          116.763
+        ],
+        [
+          116.763,
+          116.997
+        ],
+        [
+          116.997,
+          117.157
+        ],
+        [
+          117.157,
+          117.317
+        ],
+        [
+          117.317,
+          117.528
+        ],
+        [
+          117.528,
+          117.625
+        ],
+        [
+          117.625,
+          117.785
+        ],
+        [
+          117.785,
+          117.915
+        ],
+        [
+          117.915,
+          118.101
+        ],
+        [
+          118.101,
+          118.231
+        ],
+        [
+          118.231,
+          118.55
+        ],
+        [
+          118.55,
+          118.736
+        ],
+        [
+          118.736,
+          118.896
+        ],
+        [
+          118.896,
+          119.056
+        ],
+        [
+          119.056,
+          119.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s57",
+      "startSec": 119.62,
+      "endSec": 123.61,
+      "speaker": "Sean",
+      "en": "And I don't regret the last years when she got really sick.",
+      "tr": "Gerçekten ağırlaştığı o son yıllardan da pişman değilim.",
+      "wordTimings": [
+        [
+          119.62,
+          119.915
+        ],
+        [
+          119.915,
+          120.094
+        ],
+        [
+          120.094,
+          120.438
+        ],
+        [
+          120.438,
+          120.871
+        ],
+        [
+          120.871,
+          121.166
+        ],
+        [
+          121.166,
+          121.51
+        ],
+        [
+          121.51,
+          121.9
+        ],
+        [
+          121.9,
+          122.244
+        ],
+        [
+          122.244,
+          122.539
+        ],
+        [
+          122.539,
+          122.834
+        ],
+        [
+          122.834,
+          123.267
+        ],
+        [
+          123.267,
+          123.61
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s58",
+      "startSec": 124,
+      "endSec": 126.22,
+      "speaker": "Sean",
+      "en": "And I sure as hell don't regret missing the damn game.",
+      "tr": "Ve o lanet maçı kaçırdığıma kesinlikle pişman değilim.",
+      "wordTimings": [
+        [
+          124,
+          124.18
+        ],
+        [
+          124.18,
+          124.289
+        ],
+        [
+          124.289,
+          124.499
+        ],
+        [
+          124.499,
+          124.646
+        ],
+        [
+          124.646,
+          124.856
+        ],
+        [
+          124.856,
+          125.066
+        ],
+        [
+          125.066,
+          125.33
+        ],
+        [
+          125.33,
+          125.619
+        ],
+        [
+          125.619,
+          125.799
+        ],
+        [
+          125.799,
+          126.009
+        ],
+        [
+          126.009,
+          126.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-07-s59",
+      "startSec": 127.4,
+      "endSec": 128.14,
+      "speaker": "Sean",
+      "en": "That's regret.",
+      "tr": "İşte pişmanlık budur.",
+      "wordTimings": [
+        [
+          127.4,
+          127.751
+        ],
+        [
+          127.751,
+          128.14
+        ]
+      ]
+    }
+  ]
+}

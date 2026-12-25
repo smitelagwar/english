@@ -1,0 +1,1013 @@
+{
+  "id": "rm-mov-20",
+  "segments": [
+    {
+      "id": "rm-mov-20-s1",
+      "startSec": 5.56,
+      "endSec": 8.28,
+      "speaker": "Spider-Man",
+      "en": "Hey guys, the illegal weapons deal ferry was at 10:30, you missed it!",
+      "tr": "Selam millet, yasa dışı silah ticareti feribotu 10:30'daydı, kaçırdınız!",
+      "wordTimings": [
+        [
+          5.56,
+          5.707
+        ],
+        [
+          5.707,
+          5.878
+        ],
+        [
+          6.018,
+          6.165
+        ],
+        [
+          6.165,
+          6.401
+        ],
+        [
+          6.401,
+          6.637
+        ],
+        [
+          6.637,
+          6.808
+        ],
+        [
+          6.808,
+          7.002
+        ],
+        [
+          7.002,
+          7.149
+        ],
+        [
+          7.149,
+          7.269
+        ],
+        [
+          7.269,
+          7.389
+        ],
+        [
+          7.539,
+          7.659
+        ],
+        [
+          7.799,
+          7.946
+        ],
+        [
+          7.946,
+          8.161
+        ],
+        [
+          8.161,
+          8.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s2",
+      "startSec": 17.82,
+      "endSec": 18.535,
+      "speaker": "Mac Gargan",
+      "en": "Spider-Guy's here!",
+      "tr": "Örümcek Adam burada!",
+      "wordTimings": [
+        [
+          17.82,
+          18.271
+        ],
+        [
+          18.271,
+          18.535
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s3",
+      "startSec": 22,
+      "endSec": 24.48,
+      "speaker": "Spider-Man",
+      "en": "Whoa, whoa, whoa, not so fast!",
+      "tr": "Hop, hop, hop, o kadar hızlı değil!",
+      "wordTimings": [
+        [
+          22,
+          22.371
+        ],
+        [
+          22.511,
+          22.882
+        ],
+        [
+          23.022,
+          23.393
+        ],
+        [
+          23.533,
+          23.851
+        ],
+        [
+          23.851,
+          24.111
+        ],
+        [
+          24.111,
+          24.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s4",
+      "startSec": 25.46,
+      "endSec": 26.02,
+      "speaker": "Spider-Man",
+      "en": "Are you guys okay?",
+      "tr": "İyi misiniz millet?",
+      "wordTimings": [
+        [
+          25.46,
+          25.589
+        ],
+        [
+          25.589,
+          25.718
+        ],
+        [
+          25.718,
+          25.869
+        ],
+        [
+          25.869,
+          26.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s5",
+      "startSec": 26.51,
+      "endSec": 27.5,
+      "speaker": "Spider-Man",
+      "en": "My bad, that was a little hard.",
+      "tr": "Kusura bakmayın, biraz sert oldu.",
+      "wordTimings": [
+        [
+          26.51,
+          26.622
+        ],
+        [
+          26.622,
+          26.759
+        ],
+        [
+          26.759,
+          26.919
+        ],
+        [
+          26.919,
+          27.056
+        ],
+        [
+          27.056,
+          27.139
+        ],
+        [
+          27.139,
+          27.34
+        ],
+        [
+          27.34,
+          27.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s6",
+      "startSec": 29.28,
+      "endSec": 31.78,
+      "speaker": "Spider-Man",
+      "en": "I gotta say, the other guy was way better with that thing.",
+      "tr": "Diğer adam o silahla çok daha iyiydi.",
+      "wordTimings": [
+        [
+          29.28,
+          29.387
+        ],
+        [
+          29.387,
+          29.62
+        ],
+        [
+          29.62,
+          29.797
+        ],
+        [
+          29.937,
+          30.114
+        ],
+        [
+          30.114,
+          30.347
+        ],
+        [
+          30.347,
+          30.524
+        ],
+        [
+          30.524,
+          30.701
+        ],
+        [
+          30.701,
+          30.878
+        ],
+        [
+          30.878,
+          31.137
+        ],
+        [
+          31.137,
+          31.343
+        ],
+        [
+          31.343,
+          31.549
+        ],
+        [
+          31.549,
+          31.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s7",
+      "startSec": 39.53,
+      "endSec": 40.23,
+      "speaker": "Spider-Man",
+      "en": "Whoa!",
+      "tr": "Vay canına!",
+      "wordTimings": [
+        [
+          39.53,
+          40.23
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s8",
+      "startSec": 40.73,
+      "endSec": 41.25,
+      "speaker": "Mac Gargan",
+      "en": "Shocker!",
+      "tr": "Shocker!",
+      "wordTimings": [
+        [
+          40.73,
+          41.25
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s9",
+      "startSec": 48.38,
+      "endSec": 48.88,
+      "speaker": "FBI Agent",
+      "en": "Freeze!",
+      "tr": "Kımıldama!",
+      "wordTimings": [
+        [
+          48.38,
+          48.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s10",
+      "startSec": 48.92,
+      "endSec": 49.48,
+      "speaker": "FBI Agent",
+      "en": "FBI!",
+      "tr": "FBI!",
+      "wordTimings": [
+        [
+          48.92,
+          49.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s11",
+      "startSec": 50.6,
+      "endSec": 51.44,
+      "speaker": "FBI Agent",
+      "en": "Get on the ground!",
+      "tr": "Yere yatın!",
+      "wordTimings": [
+        [
+          50.6,
+          50.796
+        ],
+        [
+          50.796,
+          50.956
+        ],
+        [
+          50.956,
+          51.152
+        ],
+        [
+          51.152,
+          51.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s12",
+      "startSec": 51.48,
+      "endSec": 51.98,
+      "speaker": "FBI Agent",
+      "en": "FBI!",
+      "tr": "FBI!",
+      "wordTimings": [
+        [
+          51.48,
+          51.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s13",
+      "startSec": 52.02,
+      "endSec": 53.2,
+      "speaker": "Spider-Man",
+      "en": "Wait, what do you mean FBI?",
+      "tr": "Dur bir dakika, FBI derken?",
+      "wordTimings": [
+        [
+          52.02,
+          52.212
+        ],
+        [
+          52.352,
+          52.544
+        ],
+        [
+          52.544,
+          52.679
+        ],
+        [
+          52.679,
+          52.844
+        ],
+        [
+          52.844,
+          53.036
+        ],
+        [
+          53.036,
+          53.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s14",
+      "startSec": 53.34,
+      "endSec": 55.18,
+      "speaker": "Karen",
+      "en": "The FBI is the Federal Bureau of Investigation.",
+      "tr": "FBI, Federal Soruşturma Bürosu demek.",
+      "wordTimings": [
+        [
+          53.34,
+          53.523
+        ],
+        [
+          53.523,
+          53.706
+        ],
+        [
+          53.706,
+          53.855
+        ],
+        [
+          53.855,
+          54.038
+        ],
+        [
+          54.038,
+          54.332
+        ],
+        [
+          54.332,
+          54.6
+        ],
+        [
+          54.6,
+          54.749
+        ],
+        [
+          54.749,
+          55.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s15",
+      "startSec": 55.18,
+      "endSec": 57.2,
+      "speaker": "Spider-Man",
+      "en": "You know what the FBI means, but what are they doing here?",
+      "tr": "FBI'ın ne demek olduğunu biliyorsun ama burada ne işleri var?",
+      "wordTimings": [
+        [
+          55.18,
+          55.32
+        ],
+        [
+          55.32,
+          55.483
+        ],
+        [
+          55.483,
+          55.646
+        ],
+        [
+          55.646,
+          55.786
+        ],
+        [
+          55.786,
+          55.926
+        ],
+        [
+          55.926,
+          56.11
+        ],
+        [
+          56.25,
+          56.39
+        ],
+        [
+          56.39,
+          56.553
+        ],
+        [
+          56.553,
+          56.693
+        ],
+        [
+          56.693,
+          56.856
+        ],
+        [
+          56.856,
+          57.04
+        ],
+        [
+          57.04,
+          57.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s16",
+      "startSec": 65,
+      "endSec": 65.48,
+      "speaker": "Passengers",
+      "en": "Get out of the way!",
+      "tr": "Çekilin yoldan, çıkın!",
+      "wordTimings": [
+        [
+          65,
+          65.1
+        ],
+        [
+          65.1,
+          65.2
+        ],
+        [
+          65.2,
+          65.281
+        ],
+        [
+          65.281,
+          65.381
+        ],
+        [
+          65.381,
+          65.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s17",
+      "startSec": 68.56,
+      "endSec": 70,
+      "speaker": "Passengers",
+      "en": "Get out!",
+      "tr": "Çıkın dışarı!",
+      "wordTimings": [
+        [
+          68.56,
+          69.28
+        ],
+        [
+          69.28,
+          70
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s18",
+      "startSec": 71.28,
+      "endSec": 72.16,
+      "speaker": "Passengers",
+      "en": "Look out, look out, look out!",
+      "tr": "Dikkat et, dikkat et!",
+      "wordTimings": [
+        [
+          71.28,
+          71.438
+        ],
+        [
+          71.438,
+          71.573
+        ],
+        [
+          71.573,
+          71.731
+        ],
+        [
+          71.731,
+          71.866
+        ],
+        [
+          71.866,
+          72.024
+        ],
+        [
+          72.024,
+          72.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s19",
+      "startSec": 72.26,
+      "endSec": 72.78,
+      "speaker": "Passengers",
+      "en": "Move, move!",
+      "tr": "Çekilin, çekilin!",
+      "wordTimings": [
+        [
+          72.26,
+          72.458
+        ],
+        [
+          72.583,
+          72.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s20",
+      "startSec": 73.02,
+      "endSec": 73.6,
+      "speaker": "Passengers",
+      "en": "Move!",
+      "tr": "Çekilin!",
+      "wordTimings": [
+        [
+          73.02,
+          73.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s21",
+      "startSec": 79.88,
+      "endSec": 81.02,
+      "speaker": "Passengers",
+      "en": "Get to the top deck!",
+      "tr": "Üst güverteye çıkın!",
+      "wordTimings": [
+        [
+          79.88,
+          80.109
+        ],
+        [
+          80.109,
+          80.296
+        ],
+        [
+          80.296,
+          80.525
+        ],
+        [
+          80.525,
+          80.754
+        ],
+        [
+          80.754,
+          81.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s22",
+      "startSec": 81.14,
+      "endSec": 82.16,
+      "speaker": "Passengers",
+      "en": "We're getting out of here, get out of here!",
+      "tr": "Buradan çıkıyoruz, uzaklaşın!",
+      "wordTimings": [
+        [
+          81.14,
+          81.262
+        ],
+        [
+          81.262,
+          81.43
+        ],
+        [
+          81.43,
+          81.535
+        ],
+        [
+          81.535,
+          81.621
+        ],
+        [
+          81.621,
+          81.743
+        ],
+        [
+          81.743,
+          81.848
+        ],
+        [
+          81.848,
+          81.953
+        ],
+        [
+          81.953,
+          82.039
+        ],
+        [
+          82.039,
+          82.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s23",
+      "startSec": 121.8,
+      "endSec": 125,
+      "speaker": "Spider-Man",
+      "en": "Activate Taser Web!",
+      "tr": "Şok Ağını etkinleştir!",
+      "wordTimings": [
+        [
+          121.8,
+          123.171
+        ],
+        [
+          123.171,
+          124.212
+        ],
+        [
+          124.212,
+          125
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s24",
+      "startSec": 135.06,
+      "endSec": 136.86,
+      "speaker": "Vulture",
+      "en": "You're messing with things you don't...",
+      "tr": "Anlamadığın işlere...",
+      "wordTimings": [
+        [
+          135.06,
+          135.368
+        ],
+        [
+          135.368,
+          135.742
+        ],
+        [
+          135.742,
+          136.014
+        ],
+        [
+          136.014,
+          136.356
+        ],
+        [
+          136.356,
+          136.589
+        ],
+        [
+          136.589,
+          136.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s25",
+      "startSec": 149.21,
+      "endSec": 150,
+      "speaker": "Vulture",
+      "en": "...understand!",
+      "tr": "...burnunu sokuyorsun!",
+      "wordTimings": [
+        [
+          149.21,
+          150
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s26",
+      "startSec": 151.3,
+      "endSec": 152.2,
+      "speaker": "Spider-Man",
+      "en": "Oh, shit!",
+      "tr": "Eyvah, kahretsin!",
+      "wordTimings": [
+        [
+          151.3,
+          151.613
+        ],
+        [
+          151.753,
+          152.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s27",
+      "startSec": 185.76,
+      "endSec": 186.26,
+      "speaker": "Spider-Man",
+      "en": "That's what I need!",
+      "tr": "İşte aradığım bu!",
+      "wordTimings": [
+        [
+          185.76,
+          185.915
+        ],
+        [
+          185.915,
+          186.052
+        ],
+        [
+          186.052,
+          186.123
+        ],
+        [
+          186.123,
+          186.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s28",
+      "startSec": 186.3,
+      "endSec": 187.04,
+      "speaker": "Spider-Man",
+      "en": "Web grenade!",
+      "tr": "Ağ bombası!",
+      "wordTimings": [
+        [
+          186.3,
+          186.584
+        ],
+        [
+          186.584,
+          187.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s29",
+      "startSec": 189.92,
+      "endSec": 190.44,
+      "speaker": "Spider-Man",
+      "en": "Throw it!",
+      "tr": "Fırlat!",
+      "wordTimings": [
+        [
+          189.92,
+          190.241
+        ],
+        [
+          190.241,
+          190.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s30",
+      "startSec": 190.52,
+      "endSec": 191.04,
+      "speaker": "Spider-Man",
+      "en": "Go!",
+      "tr": "Hadi!",
+      "wordTimings": [
+        [
+          190.52,
+          191.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s31",
+      "startSec": 192.74,
+      "endSec": 193.36,
+      "speaker": "Spider-Man",
+      "en": "Run!",
+      "tr": "Kaçın!",
+      "wordTimings": [
+        [
+          192.74,
+          193.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s32",
+      "startSec": 204.12,
+      "endSec": 205.4,
+      "speaker": "Passengers",
+      "en": "Run!",
+      "tr": "Koşun!",
+      "wordTimings": [
+        [
+          204.12,
+          205.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s33",
+      "startSec": 219.93,
+      "endSec": 220.8,
+      "speaker": "Karen",
+      "en": "Great job, Peter.",
+      "tr": "Harika iş çıkardın, Peter.",
+      "wordTimings": [
+        [
+          219.93,
+          220.195
+        ],
+        [
+          220.195,
+          220.395
+        ],
+        [
+          220.535,
+          220.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s34",
+      "startSec": 220.9,
+      "endSec": 223.08,
+      "speaker": "Karen",
+      "en": "You're 98% successful.",
+      "tr": "Yüzde 98 başarılısın.",
+      "wordTimings": [
+        [
+          220.9,
+          221.597
+        ],
+        [
+          221.597,
+          222.028
+        ],
+        [
+          222.028,
+          223.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s35",
+      "startSec": 224.42,
+      "endSec": 225.34,
+      "speaker": "Spider-Man",
+      "en": "Ninety-eight percent?!",
+      "tr": "Yüzde doksan sekiz mi?!",
+      "wordTimings": [
+        [
+          224.42,
+          224.943
+        ],
+        [
+          224.943,
+          225.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s36",
+      "startSec": 250.12,
+      "endSec": 250.91,
+      "speaker": "Spider-Man",
+      "en": "No!",
+      "tr": "Hayır!",
+      "wordTimings": [
+        [
+          250.12,
+          250.91
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-20-s37",
+      "startSec": 264.24,
+      "endSec": 265.37,
+      "speaker": "Spider-Man",
+      "en": "What the hell?!",
+      "tr": "Neler oluyor?!",
+      "wordTimings": [
+        [
+          264.24,
+          264.635
+        ],
+        [
+          264.635,
+          264.974
+        ],
+        [
+          264.974,
+          265.37
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-mov-20-c1",
+      "startSec": 84,
+      "endSec": 120.5,
+      "kind": "sfx",
+      "en": "[Vulture swoops down; Spider-Man battles on the ferry deck]",
+      "tr": "Vulture pike yapar; Örümcek Adam feribot güvertesinde çarpışır"
+    },
+    {
+      "id": "rm-mov-20-c1b",
+      "startSec": 137.4,
+      "endSec": 148.6,
+      "kind": "sfx",
+      "en": "[Vulture charges the Chitauri weapon on the ferry deck]",
+      "tr": "Vulture feribot güvertesinde Chitauri silahını ateşlemeye hazırlanır"
+    },
+    {
+      "id": "rm-mov-20-c2",
+      "startSec": 153.5,
+      "endSec": 184.5,
+      "kind": "sfx",
+      "en": "[Chitauri laser misfires, slicing the ferry clean in half]",
+      "tr": "Chitauri lazeri kontrolden çıkıp feribotu ortadan ikiye yarar"
+    },
+    {
+      "id": "rm-mov-20-c3",
+      "startSec": 194.5,
+      "endSec": 203.96,
+      "kind": "sfx",
+      "en": "[Spider-Man swings furiously, webbing the splitting hull together]",
+      "tr": "Örümcek Adam yarılan gövdeyi ağlarla bir arada tutmaya çalışır"
+    },
+    {
+      "id": "rm-mov-20-c4",
+      "startSec": 205.56,
+      "endSec": 218.5,
+      "kind": "sfx",
+      "en": "[Spider-Man swings furiously, webbing the splitting hull together]",
+      "tr": "Örümcek Adam yarılan gövdeyi ağlarla bir arada tutmaya çalışır"
+    },
+    {
+      "id": "rm-mov-20-c5",
+      "startSec": 226.5,
+      "endSec": 249.96,
+      "kind": "sfx",
+      "en": "[Webs snap; Peter strains with all his strength until Iron Man arrives]",
+      "tr": "Ağlar kopar; Iron Man gelene dek Peter tüm gücüyle gemiyi tutar"
+    },
+    {
+      "id": "rm-mov-20-c6",
+      "startSec": 251.07,
+      "endSec": 263,
+      "kind": "sfx",
+      "en": "[Webs snap; Peter strains with all his strength until Iron Man arrives]",
+      "tr": "Ağlar kopar; Iron Man gelene dek Peter tüm gücüyle gemiyi tutar"
+    }
+  ]
+}

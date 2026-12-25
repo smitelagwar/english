@@ -1525,6 +1525,8 @@ export interface InteractiveSentenceProps {
   /** Karşılık gelen Türkçe çeviri cümlesi (serbest aralık seçiminde bağlamsal çeviri için) */
   turkishSentence?: string;
   targetWord?: string;
+  /** Birden fazla bilinmeyen hedef kelimeyi aynı cümlede eşzamanlı vurgulamak için */
+  targetWords?: readonly string[];
   contextItem?: LexiconItem;
   accent: "en-US" | "en-GB";
   rate: 0.75 | 1;
@@ -1537,7 +1539,15 @@ export interface InteractiveSentenceProps {
   wordIndexOffset?: number;
   /** Normal (amber) veya yavaş 0.68× (gök mavisi) canlı takip vurgusu */
   readingSpeedMode?: SpeakSpeedMode;
+  /**
+   * Sadece bilinmeyen hedef kelimeleri sıcak vurgulu renkte gösterir;
+   * diğer tüm kelimeleri sakin nötr mürekkep tonunda bırakır (gökkuşağı renk karmaşası olmadan).
+   */
+  onlyColorTargets?: boolean;
 }
+
+const TARGET_ONLY_HIGHLIGHT_CLASS =
+  "mx-[1px] rounded-[5px] bg-amber-500/[0.15] px-[5px] py-[1px] font-semibold text-amber-950 underline decoration-amber-600/55 decoration-[1.5px] underline-offset-[4px] dark:bg-amber-400/[0.17] dark:text-amber-200 dark:decoration-amber-400/65";
 
 /**
  * Cümleyi hedef ifade vurgusunu koruyarak hem tekil kelimelere hem de çok kelimeli
@@ -1551,6 +1561,7 @@ export const InteractiveSentence = memo(function InteractiveSentence({
   sentence,
   turkishSentence,
   targetWord,
+  targetWords,
   contextItem,
   accent,
   rate,
@@ -1559,22 +1570,26 @@ export const InteractiveSentence = memo(function InteractiveSentence({
   activeWordIndex = null,
   wordIndexOffset = 0,
   readingSpeedMode = "normal",
+  onlyColorTargets = false,
 }: InteractiveSentenceProps) {
   const lookup = useWordLookup();
   const selection = useWordLookupSelection();
   const [hoveredChunkId, setHoveredChunkId] = useState<string | null>(null);
 
+  const targetWordsKey = targetWords?.join("|") ?? "";
   const analyzed = useMemo(
     () =>
       analyzeSentenceChunks(sentence, lookup?.bundle ?? null, {
         targetWord,
+        targetWords,
         contextItem,
       }),
-    [sentence, lookup?.bundle, targetWord, contextItem]
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [sentence, lookup?.bundle, targetWord, targetWordsKey, contextItem]
   );
 
   const { tokens, chunks } = analyzed;
-  const showColorGuide = readingMode === "color-sync";
+  const showColorGuide = !onlyColorTargets && readingMode === "color-sync";
   const effectiveActiveWordIndex =
     readingMode === "off" ? null : activeWordIndex;
 
@@ -1778,6 +1793,9 @@ export const InteractiveSentence = memo(function InteractiveSentence({
   }, [activeRangeInfo, tokens, chunks]);
 
   const getWordToneClass = (wordIndex: number, isHighlighted: boolean): string => {
+    if (onlyColorTargets) {
+      return isHighlighted ? TARGET_ONLY_HIGHLIGHT_CLASS : "";
+    }
     if (!showColorGuide) {
       return isHighlighted ? "font-semibold text-foreground" : "";
     }
@@ -1797,6 +1815,9 @@ export const InteractiveSentence = memo(function InteractiveSentence({
     wordIndex: number,
     isHighlighted: boolean
   ): TurkishAlignmentTone => {
+    if (onlyColorTargets) {
+      return isHighlighted ? "target" : "default";
+    }
     if (!showColorGuide) return "default";
     const assigned = wordTones.get(wordIndex);
     if (isHighlighted || assigned?.role === "target") return "target";
@@ -1934,6 +1955,9 @@ export const InteractiveSentence = memo(function InteractiveSentence({
           return (
             <span
               key={`${scopeKey}-grp-${segIdx}-${chunk.id}`}
+              data-target-highlight={
+                onlyColorTargets && isTargetChunk ? "true" : undefined
+              }
               data-selection-tone={
                 isSelected ? String(chunkSelectionTone) : undefined
               }
@@ -1946,14 +1970,24 @@ export const InteractiveSentence = memo(function InteractiveSentence({
               className={cn(
                 "inline rounded-[6px] px-[3px] -mx-[3px] py-[0.5px] transition-colors duration-150 [box-decoration-break:clone]",
                 isTargetChunk
-                  ? showColorGuide
-                    ? "font-semibold text-amber-800 dark:text-amber-300 underline decoration-amber-500/65 decoration-[1.5px] underline-offset-[4px]"
-                    : "font-semibold text-foreground underline decoration-amber-500/55 decoration-[1.5px] underline-offset-[4px]"
-                  : cn(
-                      chunkColorClass,
-                      "underline decoration-dotted decoration-foreground/30 decoration-[1.25px] underline-offset-[4px]"
-                    ),
-                !isSelected && isChunkHovered && "bg-amber-500/14 text-foreground",
+                  ? onlyColorTargets
+                    ? TARGET_ONLY_HIGHLIGHT_CLASS
+                    : showColorGuide
+                      ? "font-semibold text-amber-800 dark:text-amber-300 underline decoration-amber-500/65 decoration-[1.5px] underline-offset-[4px]"
+                      : "font-semibold text-foreground underline decoration-amber-500/55 decoration-[1.5px] underline-offset-[4px]"
+                  : onlyColorTargets
+                    ? undefined
+                    : cn(
+                        chunkColorClass,
+                        "underline decoration-dotted decoration-foreground/30 decoration-[1.25px] underline-offset-[4px]"
+                      ),
+                !isSelected &&
+                  isChunkHovered &&
+                  (onlyColorTargets
+                    ? isTargetChunk
+                      ? "bg-amber-500/[0.24] dark:bg-amber-400/[0.26]"
+                      : "bg-foreground/[0.06] text-foreground"
+                    : "bg-amber-500/14 text-foreground"),
                 isSelected && SELECTION_TONE_CLASS[chunkSelectionTone]
               )}
             >
@@ -2082,8 +2116,8 @@ export const InteractiveSentence = memo(function InteractiveSentence({
               key={`${scopeKey}-t-${idx}`}
               className={cn(
                 "font-semibold transition-opacity duration-150",
-                showColorGuide
-                  ? "text-amber-800 dark:text-amber-300"
+                onlyColorTargets || showColorGuide
+                  ? "text-amber-900 dark:text-amber-200"
                   : "text-foreground",
                 isSpokenTrail && "opacity-48",
                 bridged &&
@@ -2152,6 +2186,9 @@ export const InteractiveSentence = memo(function InteractiveSentence({
                   : undefined
             }
             data-reading-state={readingState}
+            data-target-highlight={
+              onlyColorTargets && token.isHighlighted ? "true" : undefined
+            }
             data-word-role={toneInfo?.role}
             data-word-tone={
               showColorGuide && toneInfo?.tone !== undefined
@@ -2219,18 +2256,28 @@ export const InteractiveSentence = memo(function InteractiveSentence({
               "focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-ring",
               !isWordInRange && toneClass,
               !isWordInRange &&
-                (token.isHighlighted
-                  ? cn(
-                      "underline decoration-amber-500/60 decoration-[1.5px] underline-offset-[4px]",
-                      !isSelected && "hover:bg-amber-500/18 hover:decoration-amber-500"
-                    )
-                  : chunk
+                (onlyColorTargets
+                  ? token.isHighlighted
+                    ? !isSelected &&
+                      "hover:bg-amber-500/[0.24] dark:hover:bg-amber-400/[0.26]"
+                    : !isSelected && "hover:bg-foreground/[0.06] hover:text-foreground"
+                  : token.isHighlighted
                     ? cn(
-                        "underline decoration-dotted decoration-foreground/30 decoration-[1.25px] underline-offset-[4px]",
-                        !isSelected && "hover:bg-amber-500/14 hover:text-foreground"
+                        "underline decoration-amber-500/60 decoration-[1.5px] underline-offset-[4px]",
+                        !isSelected && "hover:bg-amber-500/18 hover:decoration-amber-500"
                       )
-                    : !isSelected && "hover:bg-amber-500/14 hover:text-foreground"),
-              !isSelected && !isWordInRange && isChunkHovered && "bg-amber-500/14 text-foreground",
+                    : chunk
+                      ? cn(
+                          "underline decoration-dotted decoration-foreground/30 decoration-[1.25px] underline-offset-[4px]",
+                          !isSelected && "hover:bg-amber-500/14 hover:text-foreground"
+                        )
+                      : !isSelected && "hover:bg-amber-500/14 hover:text-foreground"),
+              !isSelected &&
+                !isWordInRange &&
+                isChunkHovered &&
+                (onlyColorTargets
+                  ? "bg-foreground/[0.06] text-foreground"
+                  : "bg-amber-500/14 text-foreground"),
               !isSelected &&
                 !isWordInRange &&
                 readingState === "active" &&

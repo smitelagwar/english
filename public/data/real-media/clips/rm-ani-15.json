@@ -1,0 +1,709 @@
+{
+  "id": "rm-ani-15",
+  "segments": [
+    {
+      "id": "rm-ani-15-s1",
+      "startSec": 12.54,
+      "endSec": 13.06,
+      "speaker": "Roxanne",
+      "en": "Please don't",
+      "tr": "Lütfen bunu",
+      "wordTimings": [
+        [
+          12.54,
+          12.83
+        ],
+        [
+          12.83,
+          13.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s2",
+      "startSec": 16.02,
+      "endSec": 16.5,
+      "speaker": "Roxanne",
+      "en": "do this.",
+      "tr": "yapma.",
+      "wordTimings": [
+        [
+          16.02,
+          16.218
+        ],
+        [
+          16.218,
+          16.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s3",
+      "startSec": 17.06,
+      "endSec": 19.17,
+      "speaker": "Roxanne",
+      "en": "I know there's still good in you, Hal.",
+      "tr": "İçinde hâlâ iyilik olduğunu biliyorum Hal.",
+      "wordTimings": [
+        [
+          17.06,
+          17.2
+        ],
+        [
+          17.2,
+          17.469
+        ],
+        [
+          17.469,
+          17.807
+        ],
+        [
+          17.807,
+          18.112
+        ],
+        [
+          18.112,
+          18.381
+        ],
+        [
+          18.381,
+          18.569
+        ],
+        [
+          18.569,
+          18.8
+        ],
+        [
+          18.94,
+          19.17
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s4",
+      "startSec": 19.28,
+      "endSec": 20.86,
+      "speaker": "Tighten",
+      "en": "You're so naive, Roxy.",
+      "tr": "Çok safsın Roxy.",
+      "wordTimings": [
+        [
+          19.28,
+          19.691
+        ],
+        [
+          19.691,
+          19.945
+        ],
+        [
+          19.945,
+          20.356
+        ],
+        [
+          20.496,
+          20.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s5",
+      "startSec": 21.22,
+      "endSec": 24,
+      "speaker": "Tighten",
+      "en": "You see the good in everybody even when it's not there.",
+      "tr": "Herkesin içinde iyilik görüyorsun, orada hiç olmasa bile.",
+      "wordTimings": [
+        [
+          21.22,
+          21.442
+        ],
+        [
+          21.442,
+          21.664
+        ],
+        [
+          21.664,
+          21.886
+        ],
+        [
+          21.886,
+          22.145
+        ],
+        [
+          22.145,
+          22.327
+        ],
+        [
+          22.327,
+          22.743
+        ],
+        [
+          22.743,
+          23.002
+        ],
+        [
+          23.002,
+          23.261
+        ],
+        [
+          23.261,
+          23.483
+        ],
+        [
+          23.483,
+          23.705
+        ],
+        [
+          23.705,
+          24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s6",
+      "startSec": 24.66,
+      "endSec": 26,
+      "speaker": "Tighten",
+      "en": "You're living a fantasy.",
+      "tr": "Bir hayal dünyasında yaşıyorsun.",
+      "wordTimings": [
+        [
+          24.66,
+          25.014
+        ],
+        [
+          25.014,
+          25.407
+        ],
+        [
+          25.407,
+          25.569
+        ],
+        [
+          25.569,
+          26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s7",
+      "startSec": 26.8,
+      "endSec": 31.86,
+      "speaker": "Tighten",
+      "en": "There is no Easter Bunny, there is no Tooth Fairy, and there is no Queen of England!",
+      "tr": "Paskalya Tavşanı diye bir şey yok, Diş Perisi yok ve İngiltere Kraliçesi diye biri de yok!",
+      "wordTimings": [
+        [
+          26.8,
+          27.132
+        ],
+        [
+          27.132,
+          27.337
+        ],
+        [
+          27.337,
+          27.542
+        ],
+        [
+          27.542,
+          27.91
+        ],
+        [
+          27.91,
+          28.242
+        ],
+        [
+          28.382,
+          28.714
+        ],
+        [
+          28.714,
+          28.919
+        ],
+        [
+          28.919,
+          29.124
+        ],
+        [
+          29.124,
+          29.456
+        ],
+        [
+          29.456,
+          29.788
+        ],
+        [
+          29.928,
+          30.179
+        ],
+        [
+          30.179,
+          30.511
+        ],
+        [
+          30.511,
+          30.716
+        ],
+        [
+          30.716,
+          30.921
+        ],
+        [
+          30.921,
+          31.253
+        ],
+        [
+          31.253,
+          31.458
+        ],
+        [
+          31.458,
+          31.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s8",
+      "startSec": 32.8,
+      "endSec": 35.32,
+      "speaker": "Tighten",
+      "en": "This is the real world, and you need to wake up!",
+      "tr": "Burası gerçek dünya ve artık uyanman gerekiyor!",
+      "wordTimings": [
+        [
+          32.8,
+          33.043
+        ],
+        [
+          33.043,
+          33.213
+        ],
+        [
+          33.213,
+          33.421
+        ],
+        [
+          33.421,
+          33.664
+        ],
+        [
+          33.664,
+          33.939
+        ],
+        [
+          34.079,
+          34.287
+        ],
+        [
+          34.287,
+          34.495
+        ],
+        [
+          34.495,
+          34.738
+        ],
+        [
+          34.738,
+          34.908
+        ],
+        [
+          34.908,
+          35.151
+        ],
+        [
+          35.151,
+          35.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s9",
+      "startSec": 49.24,
+      "endSec": 50.64,
+      "speaker": "Tighten",
+      "en": "You dare challenge Megamind?!",
+      "tr": "Megamind'a meydan okumaya mı cüret ediyorsun?!",
+      "wordTimings": [
+        [
+          49.24,
+          49.482
+        ],
+        [
+          49.482,
+          49.765
+        ],
+        [
+          49.765,
+          50.218
+        ],
+        [
+          50.218,
+          50.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s10",
+      "startSec": 51.38,
+      "endSec": 53.74,
+      "speaker": "Tighten",
+      "en": "This town isn't big enough for two supervillains!",
+      "tr": "Bu şehir iki süper kötü için fazla küçük!",
+      "wordTimings": [
+        [
+          51.38,
+          51.647
+        ],
+        [
+          51.647,
+          51.914
+        ],
+        [
+          51.914,
+          52.181
+        ],
+        [
+          52.181,
+          52.41
+        ],
+        [
+          52.41,
+          52.746
+        ],
+        [
+          52.746,
+          52.975
+        ],
+        [
+          52.975,
+          53.204
+        ],
+        [
+          53.204,
+          53.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s11",
+      "startSec": 54.58,
+      "endSec": 57,
+      "speaker": "Megamind",
+      "en": "Oh, you're a villain, all right.",
+      "tr": "Ah, elbette bir kötüsün.",
+      "wordTimings": [
+        [
+          54.58,
+          54.842
+        ],
+        [
+          54.982,
+          55.406
+        ],
+        [
+          55.406,
+          55.6
+        ],
+        [
+          55.6,
+          56.115
+        ],
+        [
+          56.255,
+          56.576
+        ],
+        [
+          56.576,
+          57
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s12",
+      "startSec": 57.28,
+      "endSec": 59.08,
+      "speaker": "Megamind",
+      "en": "Just not a super one!",
+      "tr": "Sadece süper olanından değil!",
+      "wordTimings": [
+        [
+          57.28,
+          57.692
+        ],
+        [
+          57.692,
+          58.045
+        ],
+        [
+          58.045,
+          58.259
+        ],
+        [
+          58.259,
+          58.726
+        ],
+        [
+          58.726,
+          59.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s13",
+      "startSec": 59.52,
+      "endSec": 60.04,
+      "speaker": "Tighten",
+      "en": "Yeah?",
+      "tr": "Öyle mi?",
+      "wordTimings": [
+        [
+          59.52,
+          60.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s14",
+      "startSec": 60.14,
+      "endSec": 61.08,
+      "speaker": "Tighten",
+      "en": "What's the difference?",
+      "tr": "Aradaki fark neymiş?",
+      "wordTimings": [
+        [
+          60.14,
+          60.428
+        ],
+        [
+          60.428,
+          60.646
+        ],
+        [
+          60.646,
+          61.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s15",
+      "startSec": 65.48,
+      "endSec": 66,
+      "speaker": "Megamind",
+      "en": "Presentation!",
+      "tr": "Sunum!",
+      "wordTimings": [
+        [
+          65.48,
+          66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s16",
+      "startSec": 84.87,
+      "endSec": 87.33,
+      "speaker": "Roxanne",
+      "en": "I knew you'd come back.",
+      "tr": "Geri döneceğini biliyordum!",
+      "wordTimings": [
+        [
+          84.87,
+          85.153
+        ],
+        [
+          85.153,
+          85.697
+        ],
+        [
+          85.697,
+          86.241
+        ],
+        [
+          86.241,
+          86.785
+        ],
+        [
+          86.785,
+          87.33
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s17",
+      "startSec": 87.82,
+      "endSec": 90.44,
+      "speaker": "Megamind",
+      "en": "Well, that made one of us.",
+      "tr": "Eh, en azından birimiz biliyormuş!",
+      "wordTimings": [
+        [
+          87.82,
+          88.292
+        ],
+        [
+          88.432,
+          88.904
+        ],
+        [
+          88.904,
+          89.376
+        ],
+        [
+          89.376,
+          89.78
+        ],
+        [
+          89.78,
+          90.11
+        ],
+        [
+          90.11,
+          90.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s18",
+      "startSec": 116.64,
+      "endSec": 117.94,
+      "speaker": "Roxanne",
+      "en": "What's the plan?",
+      "tr": "Plan nedir?",
+      "wordTimings": [
+        [
+          116.64,
+          117.132
+        ],
+        [
+          117.132,
+          117.505
+        ],
+        [
+          117.505,
+          117.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s19",
+      "startSec": 117.94,
+      "endSec": 121.15,
+      "speaker": "Megamind",
+      "en": "Well, it mostly involves not dying!",
+      "tr": "Şey, çoğunlukla ölmemeyi içeriyor!",
+      "wordTimings": [
+        [
+          117.94,
+          118.417
+        ],
+        [
+          118.557,
+          118.891
+        ],
+        [
+          118.891,
+          119.491
+        ],
+        [
+          119.491,
+          120.202
+        ],
+        [
+          120.202,
+          120.611
+        ],
+        [
+          120.611,
+          121.15
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s20",
+      "startSec": 121.19,
+      "endSec": 123.33,
+      "speaker": "Roxanne",
+      "en": "I like that plan!",
+      "tr": "Bu planı sevdim!",
+      "wordTimings": [
+        [
+          121.19,
+          121.506
+        ],
+        [
+          121.506,
+          122.114
+        ],
+        [
+          122.114,
+          122.722
+        ],
+        [
+          122.722,
+          123.33
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-15-s21",
+      "startSec": 123.37,
+      "endSec": 124.44,
+      "speaker": "Tighten",
+      "en": "You're dead!",
+      "tr": "İşin bitti!",
+      "wordTimings": [
+        [
+          123.37,
+          123.938
+        ],
+        [
+          123.938,
+          124.44
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-ani-15-c1",
+      "startSec": 7.04,
+      "endSec": 12.04,
+      "kind": "music",
+      "en": "[Opening scene music]",
+      "tr": "Açılış sahnesi müziği"
+    },
+    {
+      "id": "rm-ani-15-c2",
+      "startSec": 36,
+      "endSec": 48.5,
+      "kind": "music",
+      "en": "[Giant clouds part as Megamind's colossal holographic head rises]",
+      "tr": "Bulutlar yarılır ve Megamind'ın dev hologram kafası yükselir"
+    },
+    {
+      "id": "rm-ani-15-c3",
+      "startSec": 67,
+      "endSec": 84,
+      "kind": "music",
+      "en": "[Rock music blasts as Brainbots light up the sky]",
+      "tr": "Beyin robotları gökyüzünü aydınlatırken rock müziği patlar"
+    },
+    {
+      "id": "rm-ani-15-c4",
+      "startSec": 91.5,
+      "endSec": 116,
+      "kind": "music",
+      "en": "['Welcome to the Jungle' roars as Megamind struts out to confront Tighten]",
+      "tr": "Megamind havalı yürüyüşle çıkarken 'Welcome to the Jungle' çalar"
+    },
+    {
+      "id": "rm-ani-15-c5",
+      "startSec": 125,
+      "endSec": 143,
+      "kind": "sfx",
+      "en": "[High-speed aerial battle erupts through the city skyline]",
+      "tr": "Şehir gökdelenleri arasında yüksek hızlı hava çarpışması başlar"
+    }
+  ]
+}

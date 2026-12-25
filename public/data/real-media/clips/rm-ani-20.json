@@ -1,0 +1,1483 @@
+{
+  "id": "rm-ani-20",
+  "segments": [
+    {
+      "id": "rm-ani-20-s1",
+      "startSec": 0.42,
+      "endSec": 2,
+      "speaker": "Shaggy",
+      "en": "Oh, hey, coming through!",
+      "tr": "Ah, hey, yol verin!",
+      "wordTimings": [
+        [
+          0.42,
+          0.637
+        ],
+        [
+          0.777,
+          1.043
+        ],
+        [
+          1.183,
+          1.573
+        ],
+        [
+          1.573,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s2",
+      "startSec": 2.22,
+      "endSec": 2.74,
+      "speaker": "Shaggy",
+      "en": "Whoa!",
+      "tr": "Hop!",
+      "wordTimings": [
+        [
+          2.22,
+          2.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s3",
+      "startSec": 4.74,
+      "endSec": 5.38,
+      "speaker": "Shaggy",
+      "en": "Oh!",
+      "tr": "Ah!",
+      "wordTimings": [
+        [
+          4.74,
+          5.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s4",
+      "startSec": 7.66,
+      "endSec": 8.18,
+      "speaker": "Shaggy",
+      "en": "Hey!",
+      "tr": "Hey!",
+      "wordTimings": [
+        [
+          7.66,
+          8.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s5",
+      "startSec": 8.6,
+      "endSec": 10,
+      "speaker": "Shaggy",
+      "en": "Huh?",
+      "tr": "Ha?",
+      "wordTimings": [
+        [
+          8.6,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s6",
+      "startSec": 13.58,
+      "endSec": 14.72,
+      "speaker": "Shaggy",
+      "en": "Make friends.",
+      "tr": "Arkadaş edin.",
+      "wordTimings": [
+        [
+          13.58,
+          14.059
+        ],
+        [
+          14.059,
+          14.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s7",
+      "startSec": 15.36,
+      "endSec": 15.94,
+      "speaker": "Shaggy",
+      "en": "Check.",
+      "tr": "Tamamdır.",
+      "wordTimings": [
+        [
+          15.36,
+          15.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s8",
+      "startSec": 19.66,
+      "endSec": 23.44,
+      "speaker": "Shaggy",
+      "en": "Nice to meet you, Shelley and Sandy.",
+      "tr": "Tanıştığımıza memnun oldum Shelley ve Sandy.",
+      "wordTimings": [
+        [
+          19.66,
+          20.186
+        ],
+        [
+          20.186,
+          20.554
+        ],
+        [
+          20.554,
+          21.08
+        ],
+        [
+          21.08,
+          21.531
+        ],
+        [
+          21.671,
+          22.395
+        ],
+        [
+          22.395,
+          22.846
+        ],
+        [
+          22.846,
+          23.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s9",
+      "startSec": 25.22,
+      "endSec": 26.38,
+      "speaker": "Shaggy",
+      "en": "How was your day?",
+      "tr": "Günün nasıl geçti?",
+      "wordTimings": [
+        [
+          25.22,
+          25.498
+        ],
+        [
+          25.498,
+          25.776
+        ],
+        [
+          25.776,
+          26.101
+        ],
+        [
+          26.101,
+          26.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s10",
+      "startSec": 26.78,
+      "endSec": 28.32,
+      "speaker": "Shaggy",
+      "en": "Oh, you want me to start?",
+      "tr": "Ah, önce benim başlamamı mı istiyorsun?",
+      "wordTimings": [
+        [
+          26.78,
+          26.973
+        ],
+        [
+          27.113,
+          27.349
+        ],
+        [
+          27.349,
+          27.624
+        ],
+        [
+          27.624,
+          27.817
+        ],
+        [
+          27.817,
+          28.01
+        ],
+        [
+          28.01,
+          28.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s11",
+      "startSec": 28.78,
+      "endSec": 29.92,
+      "speaker": "Shaggy",
+      "en": "How polite, Sandy.",
+      "tr": "Ne kadar kibarsın, Sandy.",
+      "wordTimings": [
+        [
+          28.78,
+          29.044
+        ],
+        [
+          29.044,
+          29.431
+        ],
+        [
+          29.571,
+          29.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s12",
+      "startSec": 31.2,
+      "endSec": 34.6,
+      "speaker": "Shaggy",
+      "en": "Well, I told my mom I was meeting my pals at the beach.",
+      "tr": "Şey, anneme sahilde arkadaşlarımla buluşacağımı söyledim.",
+      "wordTimings": [
+        [
+          31.2,
+          31.49
+        ],
+        [
+          31.63,
+          31.781
+        ],
+        [
+          31.781,
+          32.071
+        ],
+        [
+          32.071,
+          32.275
+        ],
+        [
+          32.275,
+          32.524
+        ],
+        [
+          32.524,
+          32.675
+        ],
+        [
+          32.675,
+          32.924
+        ],
+        [
+          32.924,
+          33.324
+        ],
+        [
+          33.324,
+          33.528
+        ],
+        [
+          33.528,
+          33.818
+        ],
+        [
+          33.818,
+          34.022
+        ],
+        [
+          34.022,
+          34.271
+        ],
+        [
+          34.271,
+          34.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s13",
+      "startSec": 34.88,
+      "endSec": 37.86,
+      "speaker": "Shaggy",
+      "en": "So if she asks, this technically counts as a play date.",
+      "tr": "Yani sorarsa bu teknik olarak bir oyun buluşması sayılır.",
+      "wordTimings": [
+        [
+          34.88,
+          35.069
+        ],
+        [
+          35.069,
+          35.258
+        ],
+        [
+          35.258,
+          35.489
+        ],
+        [
+          35.489,
+          35.758
+        ],
+        [
+          35.898,
+          36.167
+        ],
+        [
+          36.167,
+          36.656
+        ],
+        [
+          36.656,
+          36.995
+        ],
+        [
+          36.995,
+          37.184
+        ],
+        [
+          37.184,
+          37.324
+        ],
+        [
+          37.324,
+          37.593
+        ],
+        [
+          37.593,
+          37.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s14",
+      "startSec": 39.1,
+      "endSec": 39.86,
+      "speaker": "Shaggy",
+      "en": "But it's all good.",
+      "tr": "Ama sorun değil.",
+      "wordTimings": [
+        [
+          39.1,
+          39.282
+        ],
+        [
+          39.282,
+          39.464
+        ],
+        [
+          39.464,
+          39.646
+        ],
+        [
+          39.646,
+          39.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s15",
+      "startSec": 40.5,
+      "endSec": 42.3,
+      "speaker": "Shaggy",
+      "en": "I like eating lunch by myself.",
+      "tr": "Öğle yemeğini tek başıma yemeyi severim.",
+      "wordTimings": [
+        [
+          40.5,
+          40.659
+        ],
+        [
+          40.659,
+          40.966
+        ],
+        [
+          40.966,
+          41.352
+        ],
+        [
+          41.352,
+          41.699
+        ],
+        [
+          41.699,
+          41.914
+        ],
+        [
+          41.914,
+          42.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s16",
+      "startSec": 43.08,
+      "endSec": 44.86,
+      "speaker": "Shaggy",
+      "en": "And hanging out by myself.",
+      "tr": "Tek başıma takılmayı da.",
+      "wordTimings": [
+        [
+          43.08,
+          43.382
+        ],
+        [
+          43.382,
+          43.867
+        ],
+        [
+          43.867,
+          44.169
+        ],
+        [
+          44.169,
+          44.416
+        ],
+        [
+          44.416,
+          44.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s17",
+      "startSec": 47.33,
+      "endSec": 49.02,
+      "speaker": "Shaggy",
+      "en": "And playing ping-pong by myself.",
+      "tr": "Ve tek başıma masa tenisi oynamayı.",
+      "wordTimings": [
+        [
+          47.33,
+          47.585
+        ],
+        [
+          47.585,
+          47.994
+        ],
+        [
+          47.994,
+          48.438
+        ],
+        [
+          48.438,
+          48.646
+        ],
+        [
+          48.646,
+          49.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s18",
+      "startSec": 50.92,
+      "endSec": 52.86,
+      "speaker": "Shaggy",
+      "en": "I lose a lot of balls.",
+      "tr": "Bir sürü top kaybediyorum.",
+      "wordTimings": [
+        [
+          50.92,
+          51.133
+        ],
+        [
+          51.133,
+          51.543
+        ],
+        [
+          51.543,
+          51.756
+        ],
+        [
+          51.756,
+          52.108
+        ],
+        [
+          52.108,
+          52.395
+        ],
+        [
+          52.395,
+          52.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s19",
+      "startSec": 73.33,
+      "endSec": 77.4,
+      "speaker": "Shaggy",
+      "en": "I gotta warn you, it's got gummy worms, tater tots, and ketchup leather.",
+      "tr": "Seni uyarayım, içinde jelibon solucan, patates kroket ve kurutulmuş ketçap var.",
+      "wordTimings": [
+        [
+          73.33,
+          73.473
+        ],
+        [
+          73.473,
+          73.785
+        ],
+        [
+          73.785,
+          74.061
+        ],
+        [
+          74.061,
+          74.297
+        ],
+        [
+          74.437,
+          74.673
+        ],
+        [
+          74.673,
+          74.909
+        ],
+        [
+          74.909,
+          75.221
+        ],
+        [
+          75.221,
+          75.533
+        ],
+        [
+          75.673,
+          75.985
+        ],
+        [
+          75.985,
+          76.261
+        ],
+        [
+          76.401,
+          76.637
+        ],
+        [
+          76.637,
+          77.017
+        ],
+        [
+          77.017,
+          77.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s20",
+      "startSec": 79.22,
+      "endSec": 79.88,
+      "speaker": "Shaggy",
+      "en": "I know!",
+      "tr": "Biliyorum!",
+      "wordTimings": [
+        [
+          79.22,
+          79.446
+        ],
+        [
+          79.446,
+          79.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s21",
+      "startSec": 80.04,
+      "endSec": 80.7,
+      "speaker": "Shaggy",
+      "en": "No liverwurst!",
+      "tr": "Ciğer ezmesi koymamışım!",
+      "wordTimings": [
+        [
+          80.04,
+          80.232
+        ],
+        [
+          80.232,
+          80.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s22",
+      "startSec": 81.18,
+      "endSec": 82.8,
+      "speaker": "Shaggy",
+      "en": "It's not like me to forget the protein.",
+      "tr": "Proteini unutmak hiç bana göre değil.",
+      "wordTimings": [
+        [
+          81.18,
+          81.363
+        ],
+        [
+          81.363,
+          81.546
+        ],
+        [
+          81.546,
+          81.759
+        ],
+        [
+          81.759,
+          81.908
+        ],
+        [
+          81.908,
+          82.057
+        ],
+        [
+          82.057,
+          82.325
+        ],
+        [
+          82.325,
+          82.508
+        ],
+        [
+          82.508,
+          82.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s23",
+      "startSec": 85.9,
+      "endSec": 86.42,
+      "speaker": "Shaggy",
+      "en": "Yeah.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          85.9,
+          86.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s24",
+      "startSec": 86.56,
+      "endSec": 87.36,
+      "speaker": "Shaggy",
+      "en": "I get it.",
+      "tr": "Anlıyorum.",
+      "wordTimings": [
+        [
+          86.56,
+          86.76
+        ],
+        [
+          86.76,
+          87.09
+        ],
+        [
+          87.09,
+          87.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s25",
+      "startSec": 87.68,
+      "endSec": 89,
+      "speaker": "Shaggy",
+      "en": "Nobody likes my sandwiches.",
+      "tr": "Kimse benim sandviçlerimi sevmiyor.",
+      "wordTimings": [
+        [
+          87.68,
+          88.026
+        ],
+        [
+          88.026,
+          88.337
+        ],
+        [
+          88.337,
+          88.53
+        ],
+        [
+          88.53,
+          89
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s26",
+      "startSec": 92.9,
+      "endSec": 93.42,
+      "speaker": "Shaggy",
+      "en": "Whoa!",
+      "tr": "Vay!",
+      "wordTimings": [
+        [
+          92.9,
+          93.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s27",
+      "startSec": 105.68,
+      "endSec": 108.94,
+      "speaker": "Scooby-Doo",
+      "en": "Mmm, is that peppercorn?",
+      "tr": "Mmm, o tane karabiber mi?",
+      "wordTimings": [
+        [
+          105.68,
+          106.307
+        ],
+        [
+          106.447,
+          106.959
+        ],
+        [
+          106.959,
+          107.69
+        ],
+        [
+          107.69,
+          108.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s28",
+      "startSec": 109.18,
+      "endSec": 109.8,
+      "speaker": "Shaggy",
+      "en": "Sand!",
+      "tr": "Kum.",
+      "wordTimings": [
+        [
+          109.18,
+          109.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s29",
+      "startSec": 111.1,
+      "endSec": 111.98,
+      "speaker": "Officer",
+      "en": "There you are!",
+      "tr": "İşte buradasın!",
+      "wordTimings": [
+        [
+          111.1,
+          111.45
+        ],
+        [
+          111.45,
+          111.715
+        ],
+        [
+          111.715,
+          111.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s30",
+      "startSec": 112.9,
+      "endSec": 115.5,
+      "speaker": "Officer",
+      "en": "This mangy stray's done enough damage for today.",
+      "tr": "Bu uyuz sokak köpeği bugün yeterince zarar verdi.",
+      "wordTimings": [
+        [
+          112.9,
+          113.192
+        ],
+        [
+          113.192,
+          113.523
+        ],
+        [
+          113.523,
+          113.891
+        ],
+        [
+          113.891,
+          114.183
+        ],
+        [
+          114.183,
+          114.551
+        ],
+        [
+          114.551,
+          114.919
+        ],
+        [
+          114.919,
+          115.17
+        ],
+        [
+          115.17,
+          115.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s31",
+      "startSec": 115.6,
+      "endSec": 116.78,
+      "speaker": "Officer",
+      "en": "He's coming with me.",
+      "tr": "Benimle geliyor.",
+      "wordTimings": [
+        [
+          115.6,
+          115.865
+        ],
+        [
+          115.865,
+          116.254
+        ],
+        [
+          116.254,
+          116.563
+        ],
+        [
+          116.563,
+          116.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s32",
+      "startSec": 116.82,
+      "endSec": 118,
+      "speaker": "Shaggy",
+      "en": "He's not a stray!",
+      "tr": "O sokak köpeği değil!",
+      "wordTimings": [
+        [
+          116.82,
+          117.121
+        ],
+        [
+          117.121,
+          117.422
+        ],
+        [
+          117.422,
+          117.604
+        ],
+        [
+          117.604,
+          118
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s33",
+      "startSec": 118.24,
+      "endSec": 119.36,
+      "speaker": "Officer",
+      "en": "Is he your dog?",
+      "tr": "Senin köpeğin mi?",
+      "wordTimings": [
+        [
+          118.24,
+          118.481
+        ],
+        [
+          118.481,
+          118.722
+        ],
+        [
+          118.722,
+          119.066
+        ],
+        [
+          119.066,
+          119.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s34",
+      "startSec": 119.94,
+      "endSec": 122.58,
+      "speaker": "Shaggy",
+      "en": "He's like totally mine, if you want to be.",
+      "tr": "Tamamen benim köpeğim—yani sen de istersen.",
+      "wordTimings": [
+        [
+          119.94,
+          120.202
+        ],
+        [
+          120.202,
+          120.507
+        ],
+        [
+          120.507,
+          120.927
+        ],
+        [
+          120.927,
+          121.232
+        ],
+        [
+          121.372,
+          121.586
+        ],
+        [
+          121.586,
+          121.848
+        ],
+        [
+          121.848,
+          122.153
+        ],
+        [
+          122.153,
+          122.367
+        ],
+        [
+          122.367,
+          122.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s35",
+      "startSec": 122.82,
+      "endSec": 124.44,
+      "speaker": "Scooby-Doo",
+      "en": "I like that very much.",
+      "tr": "Bu çok hoşuma gitti.",
+      "wordTimings": [
+        [
+          122.82,
+          123.006
+        ],
+        [
+          123.006,
+          123.364
+        ],
+        [
+          123.364,
+          123.722
+        ],
+        [
+          123.722,
+          124.08
+        ],
+        [
+          124.08,
+          124.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s36",
+      "startSec": 124.88,
+      "endSec": 127.3,
+      "speaker": "Officer",
+      "en": "Okay then. What's his name?",
+      "tr": "Peki o zaman. Adı ne?",
+      "wordTimings": [
+        [
+          124.88,
+          125.329
+        ],
+        [
+          125.329,
+          125.778
+        ],
+        [
+          125.958,
+          126.466
+        ],
+        [
+          126.466,
+          126.851
+        ],
+        [
+          126.851,
+          127.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s37",
+      "startSec": 127.52,
+      "endSec": 128.94,
+      "speaker": "Scooby-Doo",
+      "en": "I don't have one.",
+      "tr": "Adım yok.",
+      "wordTimings": [
+        [
+          127.52,
+          127.738
+        ],
+        [
+          127.738,
+          128.159
+        ],
+        [
+          128.159,
+          128.58
+        ],
+        [
+          128.58,
+          128.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s38",
+      "startSec": 133,
+      "endSec": 133.8,
+      "speaker": "Shaggy",
+      "en": "Name's Snacks.",
+      "tr": "Adı Atıştırmalık.",
+      "wordTimings": [
+        [
+          133,
+          133.379
+        ],
+        [
+          133.379,
+          133.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s39",
+      "startSec": 134.14,
+      "endSec": 134.64,
+      "speaker": "Officer",
+      "en": "What?",
+      "tr": "Ne?",
+      "wordTimings": [
+        [
+          134.14,
+          134.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s40",
+      "startSec": 134.68,
+      "endSec": 135.4,
+      "speaker": "Shaggy",
+      "en": "Snacks?",
+      "tr": "Atıştırmalık mı?",
+      "wordTimings": [
+        [
+          134.68,
+          135.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s41",
+      "startSec": 135.9,
+      "endSec": 138.16,
+      "speaker": "Shaggy",
+      "en": "Uh, I mean Scooby.",
+      "tr": "Şey, yani Scooby.",
+      "wordTimings": [
+        [
+          135.9,
+          136.327
+        ],
+        [
+          136.467,
+          136.783
+        ],
+        [
+          136.783,
+          137.393
+        ],
+        [
+          137.393,
+          138.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s42",
+      "startSec": 138.74,
+      "endSec": 139.7,
+      "speaker": "Shaggy",
+      "en": "Middle name?",
+      "tr": "İkinci adı?",
+      "wordTimings": [
+        [
+          138.74,
+          139.275
+        ],
+        [
+          139.275,
+          139.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s43",
+      "startSec": 140.38,
+      "endSec": 141.1,
+      "speaker": "Shaggy",
+      "en": "Dooby?",
+      "tr": "Dooby?",
+      "wordTimings": [
+        [
+          140.38,
+          141.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s44",
+      "startSec": 141.6,
+      "endSec": 143.62,
+      "speaker": "Shaggy",
+      "en": "Last name.",
+      "tr": "Soyadı.",
+      "wordTimings": [
+        [
+          141.6,
+          142.61
+        ],
+        [
+          142.61,
+          143.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s45",
+      "startSec": 144.66,
+      "endSec": 145.26,
+      "speaker": "Shaggy",
+      "en": "Doo.",
+      "tr": "Doo.",
+      "wordTimings": [
+        [
+          144.66,
+          145.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s46",
+      "startSec": 146.36,
+      "endSec": 148.5,
+      "speaker": "Officer",
+      "en": "All right, if the dog has a middle name,",
+      "tr": "Pekâlâ, köpeğin göbek adı varsa,",
+      "wordTimings": [
+        [
+          146.36,
+          146.573
+        ],
+        [
+          146.573,
+          146.855
+        ],
+        [
+          146.995,
+          147.169
+        ],
+        [
+          147.169,
+          147.382
+        ],
+        [
+          147.382,
+          147.595
+        ],
+        [
+          147.595,
+          147.808
+        ],
+        [
+          147.808,
+          147.937
+        ],
+        [
+          147.937,
+          148.25
+        ],
+        [
+          148.25,
+          148.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s47",
+      "startSec": 149.12,
+      "endSec": 150.78,
+      "speaker": "Officer",
+      "en": "there's no punishment for damages or theft.",
+      "tr": "hasar ya da hırsızlık için ceza yok.",
+      "wordTimings": [
+        [
+          149.12,
+          149.39
+        ],
+        [
+          149.39,
+          149.54
+        ],
+        [
+          149.54,
+          149.907
+        ],
+        [
+          149.907,
+          150.091
+        ],
+        [
+          150.091,
+          150.387
+        ],
+        [
+          150.387,
+          150.537
+        ],
+        [
+          150.537,
+          150.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s48",
+      "startSec": 151.36,
+      "endSec": 157.32,
+      "speaker": "Officer",
+      "en": "I don't like it, but them's the laws. Well, have a good day, sir. Mr. Dooby-Doo.",
+      "tr": "Hoşuma gitmiyor ama kurallar böyle. İyi günler bayım. Bay Dooby-Doo.",
+      "wordTimings": [
+        [
+          151.36,
+          151.539
+        ],
+        [
+          151.539,
+          151.884
+        ],
+        [
+          151.884,
+          152.229
+        ],
+        [
+          152.229,
+          152.471
+        ],
+        [
+          152.611,
+          152.907
+        ],
+        [
+          152.907,
+          153.298
+        ],
+        [
+          153.298,
+          153.594
+        ],
+        [
+          153.594,
+          153.939
+        ],
+        [
+          154.119,
+          154.464
+        ],
+        [
+          154.604,
+          154.949
+        ],
+        [
+          154.949,
+          155.128
+        ],
+        [
+          155.128,
+          155.473
+        ],
+        [
+          155.473,
+          155.769
+        ],
+        [
+          155.909,
+          156.205
+        ],
+        [
+          156.385,
+          156.627
+        ],
+        [
+          156.807,
+          157.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s49",
+      "startSec": 162.04,
+      "endSec": 165.14,
+      "speaker": "Shaggy",
+      "en": "I'm Norville, but everyone calls me Shaggy.",
+      "tr": "Ben Norville, ama herkes bana Shaggy der.",
+      "wordTimings": [
+        [
+          162.04,
+          162.312
+        ],
+        [
+          162.312,
+          162.891
+        ],
+        [
+          163.031,
+          163.363
+        ],
+        [
+          163.363,
+          163.942
+        ],
+        [
+          163.942,
+          164.381
+        ],
+        [
+          164.381,
+          164.653
+        ],
+        [
+          164.653,
+          165.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s50",
+      "startSec": 165.14,
+      "endSec": 165.86,
+      "speaker": "Scooby-Doo",
+      "en": "Raggy?",
+      "tr": "Raggy mi?",
+      "wordTimings": [
+        [
+          165.14,
+          165.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s51",
+      "startSec": 167.08,
+      "endSec": 168.34,
+      "speaker": "Shaggy",
+      "en": "No, it's Shaggy!",
+      "tr": "Hayır, Shaggy!",
+      "wordTimings": [
+        [
+          167.08,
+          167.359
+        ],
+        [
+          167.499,
+          167.84
+        ],
+        [
+          167.84,
+          168.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s52",
+      "startSec": 168.85,
+      "endSec": 170.08,
+      "speaker": "Scooby-Doo",
+      "en": "That's what I said!",
+      "tr": "Ben de öyle dedim ya!",
+      "wordTimings": [
+        [
+          168.85,
+          169.232
+        ],
+        [
+          169.232,
+          169.569
+        ],
+        [
+          169.569,
+          169.744
+        ],
+        [
+          169.744,
+          170.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s53",
+      "startSec": 170.08,
+      "endSec": 170.87,
+      "speaker": "Scooby-Doo",
+      "en": "Raggy...",
+      "tr": "Raggy...",
+      "wordTimings": [
+        [
+          170.08,
+          170.87
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-20-s54",
+      "startSec": 171.34,
+      "endSec": 173.93,
+      "speaker": "Shaggy",
+      "en": "We'll work on it.",
+      "tr": "Üzerinde çalışacağız.",
+      "wordTimings": [
+        [
+          171.34,
+          172.101
+        ],
+        [
+          172.101,
+          172.862
+        ],
+        [
+          172.862,
+          173.396
+        ],
+        [
+          173.396,
+          173.93
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-ani-20-c1",
+      "startSec": 59.5,
+      "endSec": 72.5,
+      "kind": "reaction",
+      "en": "[Hungry puppy dashes in from the boardwalk; Shaggy offers a sandwich]",
+      "tr": "Aç yavru köpek sahilden koşup gelir; Shaggy sandviçini uzatır"
+    }
+  ]
+}

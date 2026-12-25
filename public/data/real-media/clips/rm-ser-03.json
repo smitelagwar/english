@@ -1,0 +1,4265 @@
+{
+  "id": "rm-ser-03",
+  "segments": [
+    {
+      "id": "rm-ser-03-s1",
+      "startSec": 0.6,
+      "endSec": 4.92,
+      "speaker": "Gloria",
+      "en": "I see you.",
+      "tr": "Seni görüyorum.",
+      "wordTimings": [
+        [
+          0.6,
+          1.604
+        ],
+        [
+          1.604,
+          3.262
+        ],
+        [
+          3.262,
+          4.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s2",
+      "startSec": 5,
+      "endSec": 5.52,
+      "speaker": "Jay",
+      "en": "What?",
+      "tr": "Ne?",
+      "wordTimings": [
+        [
+          5,
+          5.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s3",
+      "startSec": 5.76,
+      "endSec": 6.37,
+      "speaker": "Jay",
+      "en": "I'm scratching.",
+      "tr": "Kaşınıyorum.",
+      "wordTimings": [
+        [
+          5.76,
+          5.937
+        ],
+        [
+          5.937,
+          6.37
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s4",
+      "startSec": 7.46,
+      "endSec": 8.14,
+      "speaker": "Manny",
+      "en": "Hey, Mom.",
+      "tr": "Hey, anne.",
+      "wordTimings": [
+        [
+          7.46,
+          7.73
+        ],
+        [
+          7.87,
+          8.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s5",
+      "startSec": 9.32,
+      "endSec": 11.26,
+      "speaker": "Manny",
+      "en": "Is it okay if I have a friend come over tomorrow?",
+      "tr": "Yarın bir arkadaşımın bize gelmesi sorun olur mu?",
+      "wordTimings": [
+        [
+          9.32,
+          9.457
+        ],
+        [
+          9.457,
+          9.594
+        ],
+        [
+          9.594,
+          9.79
+        ],
+        [
+          9.79,
+          9.927
+        ],
+        [
+          9.927,
+          10.029
+        ],
+        [
+          10.029,
+          10.225
+        ],
+        [
+          10.225,
+          10.327
+        ],
+        [
+          10.327,
+          10.574
+        ],
+        [
+          10.574,
+          10.77
+        ],
+        [
+          10.77,
+          10.966
+        ],
+        [
+          10.966,
+          11.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s6",
+      "startSec": 11.62,
+      "endSec": 12.12,
+      "speaker": "Gloria",
+      "en": "Who?",
+      "tr": "Kim?",
+      "wordTimings": [
+        [
+          11.62,
+          12.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s7",
+      "startSec": 12.16,
+      "endSec": 15.12,
+      "speaker": "Gloria",
+      "en": "Ruben? Or the nervous one that gets the nosebleeds?",
+      "tr": "Ruben mi? Yoksa sürekli burnu kanayan şu gergin çocuk mu?",
+      "wordTimings": [
+        [
+          12.16,
+          12.492
+        ],
+        [
+          12.672,
+          12.877
+        ],
+        [
+          12.877,
+          13.128
+        ],
+        [
+          13.128,
+          13.531
+        ],
+        [
+          13.531,
+          13.782
+        ],
+        [
+          13.782,
+          14.075
+        ],
+        [
+          14.075,
+          14.368
+        ],
+        [
+          14.368,
+          14.619
+        ],
+        [
+          14.619,
+          15.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s8",
+      "startSec": 15.36,
+      "endSec": 16.3,
+      "speaker": "Manny",
+      "en": "It's Griffin Cooper.",
+      "tr": "Griffin Cooper.",
+      "wordTimings": [
+        [
+          15.36,
+          15.591
+        ],
+        [
+          15.591,
+          15.962
+        ],
+        [
+          15.962,
+          16.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s9",
+      "startSec": 16.76,
+      "endSec": 17.52,
+      "speaker": "Jay",
+      "en": "Griffin Cooper?",
+      "tr": "Griffin Cooper mı?",
+      "wordTimings": [
+        [
+          16.76,
+          17.157
+        ],
+        [
+          17.157,
+          17.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s10",
+      "startSec": 18.04,
+      "endSec": 21.1,
+      "speaker": "Jay",
+      "en": "Griffin Cooper is by far the coolest kid in Manny's grade.",
+      "tr": "Griffin Cooper açık ara Manny'nin sınıfındaki en havalı çocuk.",
+      "wordTimings": [
+        [
+          18.04,
+          18.421
+        ],
+        [
+          18.421,
+          18.768
+        ],
+        [
+          18.768,
+          18.962
+        ],
+        [
+          18.962,
+          19.156
+        ],
+        [
+          19.156,
+          19.393
+        ],
+        [
+          19.393,
+          19.63
+        ],
+        [
+          19.63,
+          20.011
+        ],
+        [
+          20.011,
+          20.248
+        ],
+        [
+          20.248,
+          20.442
+        ],
+        [
+          20.442,
+          20.789
+        ],
+        [
+          20.789,
+          21.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s11",
+      "startSec": 21.2,
+      "endSec": 23.16,
+      "speaker": "Jay",
+      "en": "Terrific athlete, he's confident.",
+      "tr": "Müthiş bir sporcu, özgüvenli.",
+      "wordTimings": [
+        [
+          21.2,
+          21.71
+        ],
+        [
+          21.71,
+          22.18
+        ],
+        [
+          22.32,
+          22.613
+        ],
+        [
+          22.613,
+          23.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s12",
+      "startSec": 23.84,
+      "endSec": 26.48,
+      "speaker": "Jay",
+      "en": "Manny's a great kid, sure, but he's not exactly cool.",
+      "tr": "Manny harika bir çocuk, evet ama tam olarak havalı sayılmaz.",
+      "wordTimings": [
+        [
+          23.84,
+          24.146
+        ],
+        [
+          24.146,
+          24.272
+        ],
+        [
+          24.272,
+          24.547
+        ],
+        [
+          24.547,
+          24.755
+        ],
+        [
+          24.895,
+          25.138
+        ],
+        [
+          25.278,
+          25.486
+        ],
+        [
+          25.486,
+          25.694
+        ],
+        [
+          25.694,
+          25.902
+        ],
+        [
+          25.902,
+          26.237
+        ],
+        [
+          26.237,
+          26.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s13",
+      "startSec": 26.84,
+      "endSec": 28.5,
+      "speaker": "Jay",
+      "en": "He can't even open a door cool.",
+      "tr": "Bir kapıyı bile havalı açamıyor.",
+      "wordTimings": [
+        [
+          26.84,
+          27.027
+        ],
+        [
+          27.027,
+          27.294
+        ],
+        [
+          27.294,
+          27.561
+        ],
+        [
+          27.561,
+          27.828
+        ],
+        [
+          27.828,
+          27.967
+        ],
+        [
+          27.967,
+          28.234
+        ],
+        [
+          28.234,
+          28.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s14",
+      "startSec": 29.66,
+      "endSec": 33.44,
+      "speaker": "Manny",
+      "en": "Salutations, Wyatt. I'm so glad you're joining me for an afternoon of mirth.",
+      "tr": "Selamlar Wyatt. Keyifli bir öğleden sonra için bana katılmana çok sevindim.",
+      "wordTimings": [
+        [
+          29.66,
+          30.123
+        ],
+        [
+          30.263,
+          30.552
+        ],
+        [
+          30.732,
+          30.911
+        ],
+        [
+          30.911,
+          31.09
+        ],
+        [
+          31.09,
+          31.345
+        ],
+        [
+          31.345,
+          31.634
+        ],
+        [
+          31.634,
+          31.986
+        ],
+        [
+          31.986,
+          32.165
+        ],
+        [
+          32.165,
+          32.384
+        ],
+        [
+          32.384,
+          32.563
+        ],
+        [
+          32.563,
+          32.972
+        ],
+        [
+          32.972,
+          33.151
+        ],
+        [
+          33.151,
+          33.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s15",
+      "startSec": 34.74,
+      "endSec": 35.88,
+      "speaker": "Manny",
+      "en": "Good evening, Ruben-san.",
+      "tr": "İyi akşamlar, Ruben-san.",
+      "wordTimings": [
+        [
+          34.74,
+          34.998
+        ],
+        [
+          34.998,
+          35.354
+        ],
+        [
+          35.494,
+          35.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s16",
+      "startSec": 36.24,
+      "endSec": 37.98,
+      "speaker": "Manny",
+      "en": "May I ask you to remove your shoes?",
+      "tr": "Ayakkabılarını çıkarmanı rica edebilir miyim?",
+      "wordTimings": [
+        [
+          36.24,
+          36.448
+        ],
+        [
+          36.448,
+          36.574
+        ],
+        [
+          36.574,
+          36.782
+        ],
+        [
+          36.782,
+          36.99
+        ],
+        [
+          36.99,
+          37.16
+        ],
+        [
+          37.16,
+          37.465
+        ],
+        [
+          37.465,
+          37.707
+        ],
+        [
+          37.707,
+          37.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s17",
+      "startSec": 38.22,
+      "endSec": 39.52,
+      "speaker": "Manny",
+      "en": "Tonight we are going Japanese.",
+      "tr": "Bu akşam Japon usulü takılıyoruz.",
+      "wordTimings": [
+        [
+          38.22,
+          38.542
+        ],
+        [
+          38.542,
+          38.706
+        ],
+        [
+          38.706,
+          38.906
+        ],
+        [
+          38.906,
+          39.171
+        ],
+        [
+          39.171,
+          39.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s18",
+      "startSec": 40.82,
+      "endSec": 43.74,
+      "speaker": "Manny",
+      "en": "Oh, he will love you!",
+      "tr": "Ah, seni çok sevecek!",
+      "wordTimings": [
+        [
+          40.82,
+          41.277
+        ],
+        [
+          41.417,
+          41.874
+        ],
+        [
+          41.874,
+          42.527
+        ],
+        [
+          42.527,
+          43.18
+        ],
+        [
+          43.18,
+          43.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s19",
+      "startSec": 44.42,
+      "endSec": 45.9,
+      "speaker": "Manny",
+      "en": "I invented a new language this morning.",
+      "tr": "Bu sabah yeni bir dil icat ettim.",
+      "wordTimings": [
+        [
+          44.42,
+          44.526
+        ],
+        [
+          44.526,
+          44.83
+        ],
+        [
+          44.83,
+          44.936
+        ],
+        [
+          44.936,
+          45.111
+        ],
+        [
+          45.111,
+          45.415
+        ],
+        [
+          45.415,
+          45.619
+        ],
+        [
+          45.619,
+          45.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s20",
+      "startSec": 46.56,
+      "endSec": 49.44,
+      "speaker": "Jay",
+      "en": "When did you guys become buddies with a football game in the yard?",
+      "tr": "Bahçede futbol maçı yapacak kadar ne zaman kanka oldunuz?",
+      "wordTimings": [
+        [
+          46.56,
+          46.783
+        ],
+        [
+          46.783,
+          46.974
+        ],
+        [
+          46.974,
+          47.165
+        ],
+        [
+          47.165,
+          47.388
+        ],
+        [
+          47.388,
+          47.668
+        ],
+        [
+          47.668,
+          47.975
+        ],
+        [
+          47.975,
+          48.198
+        ],
+        [
+          48.198,
+          48.314
+        ],
+        [
+          48.314,
+          48.647
+        ],
+        [
+          48.647,
+          48.87
+        ],
+        [
+          48.87,
+          49.026
+        ],
+        [
+          49.026,
+          49.217
+        ],
+        [
+          49.217,
+          49.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s21",
+      "startSec": 49.72,
+      "endSec": 50.54,
+      "speaker": "Jay",
+      "en": "You made a great catch?",
+      "tr": "Harika bir yakalama mı yaptın?",
+      "wordTimings": [
+        [
+          49.72,
+          49.871
+        ],
+        [
+          49.871,
+          50.048
+        ],
+        [
+          50.048,
+          50.14
+        ],
+        [
+          50.14,
+          50.34
+        ],
+        [
+          50.34,
+          50.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s22",
+      "startSec": 50.82,
+      "endSec": 54.48,
+      "speaker": "Manny",
+      "en": "No, that didn't happen, but the librarian told me one day I'll be a great catch.",
+      "tr": "Hayır, o olmadı ama kütüphaneci bir gün çok iyi bir kısmet olacağımı söyledi.",
+      "wordTimings": [
+        [
+          50.82,
+          50.976
+        ],
+        [
+          51.116,
+          51.339
+        ],
+        [
+          51.339,
+          51.591
+        ],
+        [
+          51.591,
+          51.871
+        ],
+        [
+          52.011,
+          52.202
+        ],
+        [
+          52.202,
+          52.393
+        ],
+        [
+          52.393,
+          52.75
+        ],
+        [
+          52.75,
+          52.973
+        ],
+        [
+          52.973,
+          53.129
+        ],
+        [
+          53.129,
+          53.32
+        ],
+        [
+          53.32,
+          53.511
+        ],
+        [
+          53.511,
+          53.702
+        ],
+        [
+          53.702,
+          53.858
+        ],
+        [
+          53.858,
+          53.974
+        ],
+        [
+          53.974,
+          54.226
+        ],
+        [
+          54.226,
+          54.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s23",
+      "startSec": 57.86,
+      "endSec": 59.36,
+      "speaker": "Jay",
+      "en": "I'm really not getting that relationship.",
+      "tr": "Bu arkadaşlığa pek aklım ermiyor.",
+      "wordTimings": [
+        [
+          57.86,
+          58.008
+        ],
+        [
+          58.008,
+          58.273
+        ],
+        [
+          58.273,
+          58.454
+        ],
+        [
+          58.454,
+          58.745
+        ],
+        [
+          58.745,
+          58.956
+        ],
+        [
+          58.956,
+          59.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s24",
+      "startSec": 59.94,
+      "endSec": 62.36,
+      "speaker": "Gloria",
+      "en": "Why can't you just be happy that Manny's making new friends?",
+      "tr": "Manny'nin yeni arkadaşlar edinmesine neden sadece sevinemiyorsun?",
+      "wordTimings": [
+        [
+          59.94,
+          60.124
+        ],
+        [
+          60.124,
+          60.338
+        ],
+        [
+          60.338,
+          60.522
+        ],
+        [
+          60.522,
+          60.736
+        ],
+        [
+          60.736,
+          60.886
+        ],
+        [
+          60.886,
+          61.129
+        ],
+        [
+          61.129,
+          61.343
+        ],
+        [
+          61.343,
+          61.612
+        ],
+        [
+          61.612,
+          61.881
+        ],
+        [
+          61.881,
+          62.065
+        ],
+        [
+          62.065,
+          62.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s25",
+      "startSec": 62.72,
+      "endSec": 63.76,
+      "speaker": "Jay",
+      "en": "Yeah, because it doesn't add up.",
+      "tr": "Çünkü taşlar yerine oturmuyor.",
+      "wordTimings": [
+        [
+          62.72,
+          62.873
+        ],
+        [
+          63.013,
+          63.223
+        ],
+        [
+          63.223,
+          63.33
+        ],
+        [
+          63.33,
+          63.522
+        ],
+        [
+          63.522,
+          63.653
+        ],
+        [
+          63.653,
+          63.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s26",
+      "startSec": 64.36,
+      "endSec": 65.74,
+      "speaker": "Jay",
+      "en": "Cool kids like Griffin Cooper.",
+      "tr": "Griffin Cooper gibi havalı çocuklar,",
+      "wordTimings": [
+        [
+          64.36,
+          64.605
+        ],
+        [
+          64.605,
+          64.85
+        ],
+        [
+          64.85,
+          65.095
+        ],
+        [
+          65.095,
+          65.432
+        ],
+        [
+          65.432,
+          65.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s27",
+      "startSec": 65.84,
+      "endSec": 67.28,
+      "speaker": "Jay",
+      "en": "They don't hang out with kids like Manny.",
+      "tr": "Manny gibi çocuklarla takılmaz.",
+      "wordTimings": [
+        [
+          65.84,
+          66.02
+        ],
+        [
+          66.02,
+          66.2
+        ],
+        [
+          66.2,
+          66.38
+        ],
+        [
+          66.38,
+          66.535
+        ],
+        [
+          66.535,
+          66.715
+        ],
+        [
+          66.715,
+          66.895
+        ],
+        [
+          66.895,
+          67.075
+        ],
+        [
+          67.075,
+          67.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s28",
+      "startSec": 67.7,
+      "endSec": 71.52,
+      "speaker": "Gloria",
+      "en": "Manny's very cool. Maybe those kids are finally catching up to him.",
+      "tr": "Manny çok havalı. Belki o çocuklar sonunda onun seviyesine yetişiyordur.",
+      "wordTimings": [
+        [
+          67.7,
+          68.066
+        ],
+        [
+          68.066,
+          68.357
+        ],
+        [
+          68.357,
+          68.648
+        ],
+        [
+          68.828,
+          69.158
+        ],
+        [
+          69.158,
+          69.488
+        ],
+        [
+          69.488,
+          69.779
+        ],
+        [
+          69.779,
+          70.028
+        ],
+        [
+          70.028,
+          70.429
+        ],
+        [
+          70.429,
+          70.863
+        ],
+        [
+          70.863,
+          71.067
+        ],
+        [
+          71.067,
+          71.271
+        ],
+        [
+          71.271,
+          71.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s29",
+      "startSec": 71.72,
+      "endSec": 72.24,
+      "speaker": "Jay",
+      "en": "I know.",
+      "tr": "Biliyorum.",
+      "wordTimings": [
+        [
+          71.72,
+          71.898
+        ],
+        [
+          71.898,
+          72.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s30",
+      "startSec": 72.58,
+      "endSec": 73.68,
+      "speaker": "Jay",
+      "en": "I get it.",
+      "tr": "Çözdüm işi.",
+      "wordTimings": [
+        [
+          72.58,
+          72.855
+        ],
+        [
+          72.855,
+          73.309
+        ],
+        [
+          73.309,
+          73.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s31",
+      "startSec": 74.6,
+      "endSec": 78,
+      "speaker": "Jay",
+      "en": "Couple of days last week, I took Manny to school on my motorcycle.",
+      "tr": "Geçen hafta birkaç gün Manny'yi okula motosikletimle bıraktım.",
+      "wordTimings": [
+        [
+          74.6,
+          74.923
+        ],
+        [
+          74.923,
+          75.103
+        ],
+        [
+          75.103,
+          75.36
+        ],
+        [
+          75.36,
+          75.617
+        ],
+        [
+          75.617,
+          75.874
+        ],
+        [
+          76.014,
+          76.147
+        ],
+        [
+          76.147,
+          76.404
+        ],
+        [
+          76.404,
+          76.695
+        ],
+        [
+          76.695,
+          76.875
+        ],
+        [
+          76.875,
+          77.198
+        ],
+        [
+          77.198,
+          77.378
+        ],
+        [
+          77.378,
+          77.558
+        ],
+        [
+          77.558,
+          78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s32",
+      "startSec": 78.88,
+      "endSec": 80.5,
+      "speaker": "Jay",
+      "en": "Griffin must think I'm pretty boss.",
+      "tr": "Griffin benim epey karizmatik olduğumu düşünüyor olmalı.",
+      "wordTimings": [
+        [
+          78.88,
+          79.225
+        ],
+        [
+          79.225,
+          79.475
+        ],
+        [
+          79.475,
+          79.759
+        ],
+        [
+          79.759,
+          79.934
+        ],
+        [
+          79.934,
+          80.249
+        ],
+        [
+          80.249,
+          80.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s33",
+      "startSec": 81.1,
+      "endSec": 81.9,
+      "speaker": "Gloria",
+      "en": "Yes, Dad.",
+      "tr": "Evet, baba.",
+      "wordTimings": [
+        [
+          81.1,
+          81.43
+        ],
+        [
+          81.57,
+          81.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s34",
+      "startSec": 82.4,
+      "endSec": 83.96,
+      "speaker": "Gloria",
+      "en": "It's all because of you.",
+      "tr": "Hepsi senin sayende.",
+      "wordTimings": [
+        [
+          82.4,
+          82.688
+        ],
+        [
+          82.688,
+          82.976
+        ],
+        [
+          82.976,
+          83.438
+        ],
+        [
+          83.438,
+          83.673
+        ],
+        [
+          83.673,
+          83.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s35",
+      "startSec": 84.5,
+      "endSec": 85.66,
+      "speaker": "Jay",
+      "en": "Kids are looking for role models.",
+      "tr": "Çocuklar kendilerine rol model arıyor.",
+      "wordTimings": [
+        [
+          84.5,
+          84.683
+        ],
+        [
+          84.683,
+          84.84
+        ],
+        [
+          84.84,
+          85.092
+        ],
+        [
+          85.092,
+          85.249
+        ],
+        [
+          85.249,
+          85.432
+        ],
+        [
+          85.432,
+          85.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s36",
+      "startSec": 86.18,
+      "endSec": 87.94,
+      "speaker": "Jay",
+      "en": "Why do you think Fonzie was so popular?",
+      "tr": "Sence Fonzie neden o kadar popülerdi?",
+      "wordTimings": [
+        [
+          86.18,
+          86.375
+        ],
+        [
+          86.375,
+          86.534
+        ],
+        [
+          86.534,
+          86.729
+        ],
+        [
+          86.729,
+          86.986
+        ],
+        [
+          86.986,
+          87.272
+        ],
+        [
+          87.272,
+          87.467
+        ],
+        [
+          87.467,
+          87.626
+        ],
+        [
+          87.626,
+          87.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s37",
+      "startSec": 88.52,
+      "endSec": 92.54,
+      "speaker": "Gloria",
+      "en": "He told people that they were rich, but really took their money with his scheme.",
+      "tr": "İnsanlara zengin olduklarını söyleyip aslında düzeniyle paralarını mı aldı?",
+      "wordTimings": [
+        [
+          88.52,
+          88.696
+        ],
+        [
+          88.696,
+          88.947
+        ],
+        [
+          88.947,
+          89.263
+        ],
+        [
+          89.263,
+          89.514
+        ],
+        [
+          89.514,
+          89.765
+        ],
+        [
+          89.765,
+          90.016
+        ],
+        [
+          90.016,
+          90.267
+        ],
+        [
+          90.407,
+          90.622
+        ],
+        [
+          90.622,
+          90.938
+        ],
+        [
+          90.938,
+          91.189
+        ],
+        [
+          91.189,
+          91.473
+        ],
+        [
+          91.473,
+          91.757
+        ],
+        [
+          91.757,
+          92.008
+        ],
+        [
+          92.008,
+          92.223
+        ],
+        [
+          92.223,
+          92.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s38",
+      "startSec": 92.82,
+      "endSec": 93.75,
+      "speaker": "Jay",
+      "en": "No, that's a...",
+      "tr": "Hayır, o...",
+      "wordTimings": [
+        [
+          92.82,
+          93.055
+        ],
+        [
+          93.195,
+          93.575
+        ],
+        [
+          93.575,
+          93.75
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s39",
+      "startSec": 94.94,
+      "endSec": 95.46,
+      "speaker": "Gloria",
+      "en": "Yes.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          94.94,
+          95.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s40",
+      "startSec": 96.02,
+      "endSec": 98.22,
+      "speaker": "Gloria",
+      "en": "Those people were victims of a Fonzie scheme.",
+      "tr": "O insanlar bir \"Fonzie\" dolandırıcılığının kurbanı oldu.",
+      "wordTimings": [
+        [
+          96.02,
+          96.313
+        ],
+        [
+          96.313,
+          96.638
+        ],
+        [
+          96.638,
+          96.897
+        ],
+        [
+          96.897,
+          97.253
+        ],
+        [
+          97.253,
+          97.434
+        ],
+        [
+          97.434,
+          97.568
+        ],
+        [
+          97.568,
+          97.893
+        ],
+        [
+          97.893,
+          98.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s41",
+      "startSec": 98.28,
+      "endSec": 98.8,
+      "speaker": "Gloria",
+      "en": "Eh?",
+      "tr": "Ha?",
+      "wordTimings": [
+        [
+          98.28,
+          98.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s42",
+      "startSec": 103.56,
+      "endSec": 105.94,
+      "speaker": "Jay",
+      "en": "I got it. Remember, pal, keep it simple.",
+      "tr": "Anladım. Unutma dostum, sade tut.",
+      "wordTimings": [
+        [
+          103.56,
+          103.695
+        ],
+        [
+          103.695,
+          103.918
+        ],
+        [
+          103.918,
+          104.1
+        ],
+        [
+          104.28,
+          104.668
+        ],
+        [
+          104.808,
+          105.031
+        ],
+        [
+          105.171,
+          105.431
+        ],
+        [
+          105.431,
+          105.613
+        ],
+        [
+          105.613,
+          105.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s43",
+      "startSec": 108.42,
+      "endSec": 113.7,
+      "speaker": "Manny",
+      "en": "Hey, Manny. Griffin, legendary creature of Greek mythology with the head of a lion and wings of an eagle.",
+      "tr": "Hey Manny. Griffin: Yunan mitolojisinde aslan başlı, kartal kanatlı efsanevi yaratık.",
+      "wordTimings": [
+        [
+          108.42,
+          108.632
+        ],
+        [
+          108.772,
+          109.052
+        ],
+        [
+          109.232,
+          109.572
+        ],
+        [
+          109.712,
+          110.108
+        ],
+        [
+          110.108,
+          110.477
+        ],
+        [
+          110.477,
+          110.65
+        ],
+        [
+          110.65,
+          110.93
+        ],
+        [
+          110.93,
+          111.326
+        ],
+        [
+          111.326,
+          111.573
+        ],
+        [
+          111.573,
+          111.785
+        ],
+        [
+          111.785,
+          112.032
+        ],
+        [
+          112.032,
+          112.205
+        ],
+        [
+          112.205,
+          112.333
+        ],
+        [
+          112.333,
+          112.58
+        ],
+        [
+          112.58,
+          112.792
+        ],
+        [
+          112.792,
+          113.072
+        ],
+        [
+          113.072,
+          113.245
+        ],
+        [
+          113.245,
+          113.418
+        ],
+        [
+          113.418,
+          113.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s44",
+      "startSec": 114.68,
+      "endSec": 115.3,
+      "speaker": "Manny",
+      "en": "What'd you say, Jay?",
+      "tr": "Ne dedin Jay?",
+      "wordTimings": [
+        [
+          114.68,
+          114.87
+        ],
+        [
+          114.87,
+          115.013
+        ],
+        [
+          115.013,
+          115.156
+        ],
+        [
+          115.156,
+          115.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s45",
+      "startSec": 115.78,
+      "endSec": 116.74,
+      "speaker": "Jay",
+      "en": "Never mind.",
+      "tr": "Boş ver.",
+      "wordTimings": [
+        [
+          115.78,
+          116.29
+        ],
+        [
+          116.29,
+          116.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s46",
+      "startSec": 120.5,
+      "endSec": 121.77,
+      "speaker": "Jay",
+      "en": "Jay Pritchett. Nice to meet you.",
+      "tr": "Jay Pritchett. Tanıştığımıza memnun oldum.",
+      "wordTimings": [
+        [
+          120.5,
+          120.655
+        ],
+        [
+          120.655,
+          120.945
+        ],
+        [
+          121.125,
+          121.306
+        ],
+        [
+          121.306,
+          121.433
+        ],
+        [
+          121.433,
+          121.614
+        ],
+        [
+          121.614,
+          121.77
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s47",
+      "startSec": 122,
+      "endSec": 122.84,
+      "speaker": "Griffin",
+      "en": "Nice to meet you too.",
+      "tr": "Ben de memnun oldum.",
+      "wordTimings": [
+        [
+          122,
+          122.19
+        ],
+        [
+          122.19,
+          122.323
+        ],
+        [
+          122.323,
+          122.513
+        ],
+        [
+          122.513,
+          122.676
+        ],
+        [
+          122.676,
+          122.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s48",
+      "startSec": 124.22,
+      "endSec": 128.46,
+      "speaker": "Jay",
+      "en": "You know, I saw a little basketball game here last week.",
+      "tr": "Biliyor musun, geçen hafta küçük bir basketbol maçını izledim.",
+      "wordTimings": [
+        [
+          124.22,
+          124.548
+        ],
+        [
+          124.548,
+          124.93
+        ],
+        [
+          125.07,
+          125.269
+        ],
+        [
+          125.269,
+          125.597
+        ],
+        [
+          125.597,
+          125.796
+        ],
+        [
+          125.796,
+          126.277
+        ],
+        [
+          126.277,
+          126.931
+        ],
+        [
+          126.931,
+          127.313
+        ],
+        [
+          127.313,
+          127.695
+        ],
+        [
+          127.695,
+          128.077
+        ],
+        [
+          128.077,
+          128.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s49",
+      "startSec": 129.12,
+      "endSec": 129.93,
+      "speaker": "Jay",
+      "en": "You were lighting it up.",
+      "tr": "Sahayı yakıp yıkıyordun.",
+      "wordTimings": [
+        [
+          129.12,
+          129.266
+        ],
+        [
+          129.266,
+          129.436
+        ],
+        [
+          129.436,
+          129.69
+        ],
+        [
+          129.69,
+          129.809
+        ],
+        [
+          129.809,
+          129.93
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s50",
+      "startSec": 130.87,
+      "endSec": 131.37,
+      "speaker": "Griffin",
+      "en": "Thanks.",
+      "tr": "Teşekkürler.",
+      "wordTimings": [
+        [
+          130.87,
+          131.37
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s51",
+      "startSec": 131.38,
+      "endSec": 132.72,
+      "speaker": "Manny",
+      "en": "I was lighting it up too, Jay.",
+      "tr": "Ben de ortalığı yakıp yıkıyordum, Jay.",
+      "wordTimings": [
+        [
+          131.38,
+          131.484
+        ],
+        [
+          131.484,
+          131.656
+        ],
+        [
+          131.656,
+          131.955
+        ],
+        [
+          131.955,
+          132.095
+        ],
+        [
+          132.095,
+          132.235
+        ],
+        [
+          132.235,
+          132.407
+        ],
+        [
+          132.547,
+          132.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s52",
+      "startSec": 133.36,
+      "endSec": 134.68,
+      "speaker": "Manny",
+      "en": "Who's hot? We're hot.",
+      "tr": "Kim ateş gibi? Biz ateş gibiyiz!",
+      "wordTimings": [
+        [
+          133.36,
+          133.667
+        ],
+        [
+          133.667,
+          133.93
+        ],
+        [
+          134.11,
+          134.417
+        ],
+        [
+          134.417,
+          134.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s53",
+      "startSec": 135.32,
+      "endSec": 136.46,
+      "speaker": "Manny",
+      "en": "Mustangs are hot.",
+      "tr": "Mustangs ateş gibi!",
+      "wordTimings": [
+        [
+          135.32,
+          135.851
+        ],
+        [
+          135.851,
+          136.156
+        ],
+        [
+          136.156,
+          136.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s54",
+      "startSec": 137.12,
+      "endSec": 137.84,
+      "speaker": "Manny",
+      "en": "Whoa!",
+      "tr": "Vay!",
+      "wordTimings": [
+        [
+          137.12,
+          137.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s55",
+      "startSec": 139.14,
+      "endSec": 139.66,
+      "speaker": "Gloria",
+      "en": "Hey!",
+      "tr": "Hey!",
+      "wordTimings": [
+        [
+          139.14,
+          139.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s56",
+      "startSec": 140.22,
+      "endSec": 141.87,
+      "speaker": "Gloria",
+      "en": "Hola, Griffin, how are you?",
+      "tr": "Merhaba Griffin, nasılsın?",
+      "wordTimings": [
+        [
+          140.22,
+          140.497
+        ],
+        [
+          140.637,
+          141.018
+        ],
+        [
+          141.158,
+          141.395
+        ],
+        [
+          141.395,
+          141.632
+        ],
+        [
+          141.632,
+          141.87
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s57",
+      "startSec": 144.66,
+      "endSec": 146.01,
+      "speaker": "Griffin",
+      "en": "Oh, 13.",
+      "tr": "Şey, on üç.",
+      "wordTimings": [
+        [
+          144.66,
+          145.265
+        ],
+        [
+          145.405,
+          146.01
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s58",
+      "startSec": 147.56,
+      "endSec": 148.08,
+      "speaker": "Griffin",
+      "en": "I'm fine.",
+      "tr": "İyiyim.",
+      "wordTimings": [
+        [
+          147.56,
+          147.774
+        ],
+        [
+          147.774,
+          148.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s59",
+      "startSec": 148.4,
+      "endSec": 150.06,
+      "speaker": "Gloria",
+      "en": "So what do you boys have planned for today?",
+      "tr": "Peki çocuklar, bugün için ne planladınız?",
+      "wordTimings": [
+        [
+          148.4,
+          148.535
+        ],
+        [
+          148.535,
+          148.727
+        ],
+        [
+          148.727,
+          148.862
+        ],
+        [
+          148.862,
+          149.027
+        ],
+        [
+          149.027,
+          149.219
+        ],
+        [
+          149.219,
+          149.411
+        ],
+        [
+          149.411,
+          149.676
+        ],
+        [
+          149.676,
+          149.841
+        ],
+        [
+          149.841,
+          150.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s60",
+      "startSec": 150.68,
+      "endSec": 152.56,
+      "speaker": "Manny",
+      "en": "Well, it's kind of a surprise for Griffin.",
+      "tr": "Aslında Griffin için küçük bir sürpriz.",
+      "wordTimings": [
+        [
+          150.68,
+          150.903
+        ],
+        [
+          151.043,
+          151.234
+        ],
+        [
+          151.234,
+          151.457
+        ],
+        [
+          151.457,
+          151.613
+        ],
+        [
+          151.613,
+          151.729
+        ],
+        [
+          151.729,
+          152.062
+        ],
+        [
+          152.062,
+          152.253
+        ],
+        [
+          152.253,
+          152.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s61",
+      "startSec": 152.7,
+      "endSec": 154.68,
+      "speaker": "Manny",
+      "en": "Well, let's just say it involves decoupage.",
+      "tr": "Eh, diyelim ki işin içinde dekupaj sanatı var.",
+      "wordTimings": [
+        [
+          152.7,
+          152.94
+        ],
+        [
+          153.08,
+          153.32
+        ],
+        [
+          153.32,
+          153.56
+        ],
+        [
+          153.56,
+          153.766
+        ],
+        [
+          153.766,
+          153.934
+        ],
+        [
+          153.934,
+          154.293
+        ],
+        [
+          154.293,
+          154.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s62",
+      "startSec": 154.78,
+      "endSec": 156.48,
+      "speaker": "Jay",
+      "en": "Oh, geez. Come on, let's go.",
+      "tr": "Aman Tanrım. Hadi gidelim.",
+      "wordTimings": [
+        [
+          154.78,
+          154.957
+        ],
+        [
+          155.081,
+          155.334
+        ],
+        [
+          155.494,
+          155.747
+        ],
+        [
+          155.747,
+          155.924
+        ],
+        [
+          156.048,
+          156.301
+        ],
+        [
+          156.301,
+          156.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s63",
+      "startSec": 157.88,
+      "endSec": 158.44,
+      "speaker": "Griffin",
+      "en": "Goodbye.",
+      "tr": "Hoşça kalın.",
+      "wordTimings": [
+        [
+          157.88,
+          158.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s64",
+      "startSec": 163.2,
+      "endSec": 164.06,
+      "speaker": "Gloria",
+      "en": "Oh, no.",
+      "tr": "Olamaz.",
+      "wordTimings": [
+        [
+          163.2,
+          163.56
+        ],
+        [
+          163.7,
+          164.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s65",
+      "startSec": 164.1,
+      "endSec": 164.53,
+      "speaker": "Jay",
+      "en": "What?",
+      "tr": "Ne oldu?",
+      "wordTimings": [
+        [
+          164.1,
+          164.53
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s66",
+      "startSec": 164.57,
+      "endSec": 165.86,
+      "speaker": "Gloria",
+      "en": "You were right.",
+      "tr": "Haklıymışsın.",
+      "wordTimings": [
+        [
+          164.57,
+          164.94
+        ],
+        [
+          164.94,
+          165.371
+        ],
+        [
+          165.371,
+          165.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s67",
+      "startSec": 166.22,
+      "endSec": 167.96,
+      "speaker": "Gloria",
+      "en": "This boy is not here to see Manny.",
+      "tr": "Bu çocuk buraya Manny'yi görmeye gelmemiş.",
+      "wordTimings": [
+        [
+          166.22,
+          166.465
+        ],
+        [
+          166.465,
+          166.675
+        ],
+        [
+          166.675,
+          166.847
+        ],
+        [
+          166.847,
+          167.057
+        ],
+        [
+          167.057,
+          167.302
+        ],
+        [
+          167.302,
+          167.474
+        ],
+        [
+          167.474,
+          167.684
+        ],
+        [
+          167.684,
+          167.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s68",
+      "startSec": 168.04,
+      "endSec": 170.06,
+      "speaker": "Jay",
+      "en": "I told you. You see the way he looks at me?",
+      "tr": "Sana demiştim. Bana nasıl baktığını gördün mü?",
+      "wordTimings": [
+        [
+          168.04,
+          168.146
+        ],
+        [
+          168.146,
+          168.349
+        ],
+        [
+          168.349,
+          168.524
+        ],
+        [
+          168.704,
+          168.879
+        ],
+        [
+          168.879,
+          169.054
+        ],
+        [
+          169.054,
+          169.229
+        ],
+        [
+          169.229,
+          169.404
+        ],
+        [
+          169.404,
+          169.547
+        ],
+        [
+          169.547,
+          169.777
+        ],
+        [
+          169.777,
+          169.92
+        ],
+        [
+          169.92,
+          170.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s69",
+      "startSec": 170.42,
+      "endSec": 173.2,
+      "speaker": "Gloria",
+      "en": "No, Fonzie! The way he looks at me.",
+      "tr": "Hayır Fonzie! Bana nasıl baktığını gördün mü?",
+      "wordTimings": [
+        [
+          170.42,
+          170.67
+        ],
+        [
+          170.81,
+          171.258
+        ],
+        [
+          171.438,
+          171.743
+        ],
+        [
+          171.743,
+          172.048
+        ],
+        [
+          172.048,
+          172.298
+        ],
+        [
+          172.298,
+          172.701
+        ],
+        [
+          172.701,
+          172.951
+        ],
+        [
+          172.951,
+          173.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s70",
+      "startSec": 173.56,
+      "endSec": 175.79,
+      "speaker": "Gloria",
+      "en": "He couldn't talk. He kept staring.",
+      "tr": "Konuşamadı bile. Gözlerini dikip bakakaldı.",
+      "wordTimings": [
+        [
+          173.56,
+          173.793
+        ],
+        [
+          173.793,
+          174.252
+        ],
+        [
+          174.252,
+          174.585
+        ],
+        [
+          174.765,
+          174.998
+        ],
+        [
+          174.998,
+          175.331
+        ],
+        [
+          175.331,
+          175.79
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s71",
+      "startSec": 176.24,
+      "endSec": 178.32,
+      "speaker": "Gloria",
+      "en": "He was just like my teachers back in school.",
+      "tr": "Tıpkı okuldaki öğretmenlerim gibiydi.",
+      "wordTimings": [
+        [
+          176.24,
+          176.407
+        ],
+        [
+          176.407,
+          176.612
+        ],
+        [
+          176.612,
+          176.851
+        ],
+        [
+          176.851,
+          177.09
+        ],
+        [
+          177.09,
+          177.257
+        ],
+        [
+          177.257,
+          177.613
+        ],
+        [
+          177.613,
+          177.852
+        ],
+        [
+          177.852,
+          178.019
+        ],
+        [
+          178.019,
+          178.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s72",
+      "startSec": 178.64,
+      "endSec": 180.44,
+      "speaker": "Jay",
+      "en": "Gloria, you're very pretty.",
+      "tr": "Gloria, çok güzelsin.",
+      "wordTimings": [
+        [
+          178.64,
+          179.089
+        ],
+        [
+          179.229,
+          179.633
+        ],
+        [
+          179.633,
+          179.99
+        ],
+        [
+          179.99,
+          180.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s73",
+      "startSec": 180.7,
+      "endSec": 182.32,
+      "speaker": "Jay",
+      "en": "But the kid idolizes me.",
+      "tr": "Ama çocuk bana hayran.",
+      "wordTimings": [
+        [
+          180.7,
+          180.991
+        ],
+        [
+          180.991,
+          181.282
+        ],
+        [
+          181.282,
+          181.573
+        ],
+        [
+          181.573,
+          182.08
+        ],
+        [
+          182.08,
+          182.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s74",
+      "startSec": 182.76,
+      "endSec": 183.46,
+      "speaker": "Gloria",
+      "en": "Really?",
+      "tr": "Gerçekten mi?",
+      "wordTimings": [
+        [
+          182.76,
+          183.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s75",
+      "startSec": 185.02,
+      "endSec": 186,
+      "speaker": "Gloria",
+      "en": "Griffin, Manny!",
+      "tr": "Griffin, Manny!",
+      "wordTimings": [
+        [
+          185.02,
+          185.481
+        ],
+        [
+          185.621,
+          186
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s76",
+      "startSec": 186.7,
+      "endSec": 192.42,
+      "speaker": "Gloria",
+      "en": "Do you want to go with Jay to ride his motorcycle, or do you want to go with me to the supermarket and buy a couple of onions?",
+      "tr": "Jay ile motosiklete binmeye mi gitmek istersin yoksa benimle süpermarkete gidip birkaç soğan almaya mı?",
+      "wordTimings": [
+        [
+          186.7,
+          186.855
+        ],
+        [
+          186.855,
+          187.044
+        ],
+        [
+          187.044,
+          187.265
+        ],
+        [
+          187.265,
+          187.42
+        ],
+        [
+          187.42,
+          187.575
+        ],
+        [
+          187.575,
+          187.796
+        ],
+        [
+          187.796,
+          187.985
+        ],
+        [
+          187.985,
+          188.14
+        ],
+        [
+          188.14,
+          188.361
+        ],
+        [
+          188.361,
+          188.55
+        ],
+        [
+          188.55,
+          188.928
+        ],
+        [
+          189.068,
+          189.223
+        ],
+        [
+          189.223,
+          189.378
+        ],
+        [
+          189.378,
+          189.567
+        ],
+        [
+          189.567,
+          189.788
+        ],
+        [
+          189.788,
+          189.943
+        ],
+        [
+          189.943,
+          190.098
+        ],
+        [
+          190.098,
+          190.319
+        ],
+        [
+          190.319,
+          190.474
+        ],
+        [
+          190.474,
+          190.629
+        ],
+        [
+          190.629,
+          190.818
+        ],
+        [
+          190.818,
+          191.219
+        ],
+        [
+          191.219,
+          191.408
+        ],
+        [
+          191.408,
+          191.597
+        ],
+        [
+          191.597,
+          191.712
+        ],
+        [
+          191.712,
+          191.99
+        ],
+        [
+          191.99,
+          192.145
+        ],
+        [
+          192.145,
+          192.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s77",
+      "startSec": 192.66,
+      "endSec": 193.18,
+      "speaker": "Manny",
+      "en": "Motorcycle rides.",
+      "tr": "Motosiklet turları.",
+      "wordTimings": [
+        [
+          192.66,
+          192.973
+        ],
+        [
+          192.973,
+          193.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s78",
+      "startSec": 193.7,
+      "endSec": 194.54,
+      "speaker": "Griffin",
+      "en": "Onions sound good.",
+      "tr": "Soğan kulağa harika geliyor.",
+      "wordTimings": [
+        [
+          193.7,
+          194.012
+        ],
+        [
+          194.012,
+          194.293
+        ],
+        [
+          194.293,
+          194.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s79",
+      "startSec": 196.58,
+      "endSec": 197.1,
+      "speaker": "Gloria",
+      "en": "Huh.",
+      "tr": "Hıh.",
+      "wordTimings": [
+        [
+          196.58,
+          197.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s80",
+      "startSec": 199.06,
+      "endSec": 200,
+      "speaker": "Jay",
+      "en": "Guess he has a thing for you too.",
+      "tr": "Galiba senden de hoşlanıyor.",
+      "wordTimings": [
+        [
+          199.06,
+          199.214
+        ],
+        [
+          199.214,
+          199.309
+        ],
+        [
+          199.309,
+          199.426
+        ],
+        [
+          199.426,
+          199.497
+        ],
+        [
+          199.497,
+          199.651
+        ],
+        [
+          199.651,
+          199.768
+        ],
+        [
+          199.768,
+          199.885
+        ],
+        [
+          199.885,
+          200
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s81",
+      "startSec": 203.76,
+      "endSec": 204.62,
+      "speaker": "Manny",
+      "en": "Ah, thank you.",
+      "tr": "Ah, teşekkür ederim.",
+      "wordTimings": [
+        [
+          203.76,
+          203.948
+        ],
+        [
+          204.088,
+          204.391
+        ],
+        [
+          204.391,
+          204.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s82",
+      "startSec": 205.24,
+      "endSec": 206.64,
+      "speaker": "Manny",
+      "en": "Hey, Mom, guess what?",
+      "tr": "Hey anne, bil bakalım ne oldu?",
+      "wordTimings": [
+        [
+          205.24,
+          205.49
+        ],
+        [
+          205.63,
+          205.88
+        ],
+        [
+          206.02,
+          206.35
+        ],
+        [
+          206.35,
+          206.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s83",
+      "startSec": 207.08,
+      "endSec": 210.662,
+      "speaker": "Manny",
+      "en": "Griffin invited us all over to his house for a pool party and barbecue tonight!",
+      "tr": "Griffin bu akşam hepimizi evine havuz partisi ve mangala davet etti!",
+      "wordTimings": [
+        [
+          207.08,
+          207.404
+        ],
+        [
+          207.404,
+          207.728
+        ],
+        [
+          207.728,
+          207.893
+        ],
+        [
+          207.893,
+          208.095
+        ],
+        [
+          208.095,
+          208.33
+        ],
+        [
+          208.33,
+          208.495
+        ],
+        [
+          208.495,
+          208.697
+        ],
+        [
+          208.697,
+          208.963
+        ],
+        [
+          208.963,
+          209.165
+        ],
+        [
+          209.165,
+          209.287
+        ],
+        [
+          209.287,
+          209.522
+        ],
+        [
+          209.522,
+          209.788
+        ],
+        [
+          209.788,
+          209.99
+        ],
+        [
+          209.99,
+          210.341
+        ],
+        [
+          210.341,
+          210.662
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s84",
+      "startSec": 210.702,
+      "endSec": 211.222,
+      "speaker": "Jay",
+      "en": "Pool party?",
+      "tr": "Havuz partisi mi?",
+      "wordTimings": [
+        [
+          210.702,
+          210.946
+        ],
+        [
+          210.946,
+          211.222
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s85",
+      "startSec": 211.74,
+      "endSec": 213.19,
+      "speaker": "Manny",
+      "en": "Yeah, and he said bring your swimsuits.",
+      "tr": "Evet, mayolarınızı da getirin dedi.",
+      "wordTimings": [
+        [
+          211.74,
+          211.92
+        ],
+        [
+          212.06,
+          212.214
+        ],
+        [
+          212.214,
+          212.34
+        ],
+        [
+          212.34,
+          212.52
+        ],
+        [
+          212.52,
+          212.723
+        ],
+        [
+          212.723,
+          212.903
+        ],
+        [
+          212.903,
+          213.19
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s86",
+      "startSec": 213.54,
+      "endSec": 214.62,
+      "speaker": "Manny",
+      "en": "He was pretty adamant about it.",
+      "tr": "Bu konuda epey ısrarcıydı.",
+      "wordTimings": [
+        [
+          213.54,
+          213.666
+        ],
+        [
+          213.666,
+          213.82
+        ],
+        [
+          213.82,
+          214.045
+        ],
+        [
+          214.045,
+          214.292
+        ],
+        [
+          214.292,
+          214.495
+        ],
+        [
+          214.495,
+          214.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s87",
+      "startSec": 214.68,
+      "endSec": 216.16,
+      "speaker": "Jay",
+      "en": "It's 50 degrees outside.",
+      "tr": "Dışarıda hava 10 derece!",
+      "wordTimings": [
+        [
+          214.68,
+          214.974
+        ],
+        [
+          214.974,
+          215.214
+        ],
+        [
+          215.214,
+          215.687
+        ],
+        [
+          215.687,
+          216.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s88",
+      "startSec": 216.46,
+      "endSec": 217.227,
+      "speaker": "Gloria",
+      "en": "Sounds fun!",
+      "tr": "Eğlenceli görünüyor!",
+      "wordTimings": [
+        [
+          216.46,
+          216.916
+        ],
+        [
+          216.916,
+          217.227
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s89",
+      "startSec": 217.267,
+      "endSec": 218.8,
+      "speaker": "Manny",
+      "en": "Great, I'll call him!",
+      "tr": "Harika, onu arayayım!",
+      "wordTimings": [
+        [
+          217.267,
+          217.677
+        ],
+        [
+          217.817,
+          218.127
+        ],
+        [
+          218.127,
+          218.489
+        ],
+        [
+          218.489,
+          218.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s90",
+      "startSec": 220.92,
+      "endSec": 223.691,
+      "speaker": "Jay",
+      "en": "You know, you're basically agreeing to a date with a 13-year-old boy.",
+      "tr": "Farkındasın değil mi, resmen 13 yaşında bir çocukla randevuya çıkmayı kabul ediyorsun.",
+      "wordTimings": [
+        [
+          220.92,
+          221.104
+        ],
+        [
+          221.104,
+          221.318
+        ],
+        [
+          221.458,
+          221.701
+        ],
+        [
+          221.701,
+          222.044
+        ],
+        [
+          222.044,
+          222.364
+        ],
+        [
+          222.364,
+          222.514
+        ],
+        [
+          222.514,
+          222.625
+        ],
+        [
+          222.625,
+          222.839
+        ],
+        [
+          222.839,
+          223.053
+        ],
+        [
+          223.053,
+          223.164
+        ],
+        [
+          223.164,
+          223.507
+        ],
+        [
+          223.507,
+          223.691
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s91",
+      "startSec": 223.731,
+      "endSec": 226.04,
+      "speaker": "Gloria",
+      "en": "We use this to get a table at a restaurant!",
+      "tr": "Bunu lokantada masa bulmak için kullanıyoruz!",
+      "wordTimings": [
+        [
+          223.731,
+          223.917
+        ],
+        [
+          223.917,
+          224.145
+        ],
+        [
+          224.145,
+          224.41
+        ],
+        [
+          224.41,
+          224.596
+        ],
+        [
+          224.596,
+          224.824
+        ],
+        [
+          224.824,
+          224.962
+        ],
+        [
+          224.962,
+          225.263
+        ],
+        [
+          225.263,
+          225.449
+        ],
+        [
+          225.449,
+          225.587
+        ],
+        [
+          225.587,
+          226.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s92",
+      "startSec": 226.68,
+      "endSec": 228.34,
+      "speaker": "Gloria",
+      "en": "Why can't we use this to get Manny a friend?",
+      "tr": "Neden Manny'ye bir arkadaş kazandırmak için kullanmayalım?",
+      "wordTimings": [
+        [
+          226.68,
+          226.84
+        ],
+        [
+          226.84,
+          227.027
+        ],
+        [
+          227.027,
+          227.158
+        ],
+        [
+          227.158,
+          227.318
+        ],
+        [
+          227.318,
+          227.505
+        ],
+        [
+          227.505,
+          227.636
+        ],
+        [
+          227.636,
+          227.796
+        ],
+        [
+          227.796,
+          228.008
+        ],
+        [
+          228.008,
+          228.105
+        ],
+        [
+          228.105,
+          228.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s93",
+      "startSec": 228.72,
+      "endSec": 229.82,
+      "speaker": "Jay",
+      "en": "Because he's not really getting a friend.",
+      "tr": "Çünkü gerçek bir arkadaş kazanmıyor.",
+      "wordTimings": [
+        [
+          228.72,
+          228.922
+        ],
+        [
+          228.922,
+          229.048
+        ],
+        [
+          229.048,
+          229.174
+        ],
+        [
+          229.174,
+          229.358
+        ],
+        [
+          229.358,
+          229.56
+        ],
+        [
+          229.56,
+          229.636
+        ],
+        [
+          229.636,
+          229.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s94",
+      "startSec": 230.06,
+      "endSec": 233.43,
+      "speaker": "Gloria",
+      "en": "Oh, but when you thought that he was trying to ride your motorcycle, he was okay.",
+      "tr": "Ah, ama motosikletine binmek istediğini sandığında her şey yolundaydı.",
+      "wordTimings": [
+        [
+          230.06,
+          230.199
+        ],
+        [
+          230.339,
+          230.509
+        ],
+        [
+          230.509,
+          230.707
+        ],
+        [
+          230.707,
+          230.877
+        ],
+        [
+          230.877,
+          231.15
+        ],
+        [
+          231.15,
+          231.348
+        ],
+        [
+          231.348,
+          231.487
+        ],
+        [
+          231.487,
+          231.657
+        ],
+        [
+          231.657,
+          231.907
+        ],
+        [
+          231.907,
+          232.046
+        ],
+        [
+          232.046,
+          232.244
+        ],
+        [
+          232.244,
+          232.442
+        ],
+        [
+          232.442,
+          232.781
+        ],
+        [
+          232.921,
+          233.06
+        ],
+        [
+          233.06,
+          233.23
+        ],
+        [
+          233.23,
+          233.43
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s95",
+      "startSec": 233.82,
+      "endSec": 235.64,
+      "speaker": "Jay",
+      "en": "Maybe now I don't like what he's trying to ride.",
+      "tr": "Şimdi neyin peşinde olduğu hoşuma gitmiyor.",
+      "wordTimings": [
+        [
+          233.82,
+          234.041
+        ],
+        [
+          234.041,
+          234.208
+        ],
+        [
+          234.208,
+          234.309
+        ],
+        [
+          234.309,
+          234.504
+        ],
+        [
+          234.504,
+          234.699
+        ],
+        [
+          234.699,
+          234.894
+        ],
+        [
+          234.894,
+          235.061
+        ],
+        [
+          235.061,
+          235.307
+        ],
+        [
+          235.307,
+          235.444
+        ],
+        [
+          235.444,
+          235.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s96",
+      "startSec": 236.48,
+      "endSec": 240.92,
+      "speaker": "Gloria",
+      "en": "Manny likes Griffin. Maybe someday they spend enough time together, Griffin will like Manny.",
+      "tr": "Manny, Griffin'den hoşlanıyor. Belki yeterince vakit geçirirlerse bir gün Griffin de Manny'yi sever.",
+      "wordTimings": [
+        [
+          236.48,
+          236.762
+        ],
+        [
+          236.762,
+          237.044
+        ],
+        [
+          237.044,
+          237.387
+        ],
+        [
+          237.567,
+          237.849
+        ],
+        [
+          237.849,
+          238.192
+        ],
+        [
+          238.192,
+          238.441
+        ],
+        [
+          238.441,
+          238.723
+        ],
+        [
+          238.723,
+          239.036
+        ],
+        [
+          239.036,
+          239.285
+        ],
+        [
+          239.285,
+          239.657
+        ],
+        [
+          239.797,
+          240.14
+        ],
+        [
+          240.14,
+          240.389
+        ],
+        [
+          240.389,
+          240.638
+        ],
+        [
+          240.638,
+          240.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s97",
+      "startSec": 241.14,
+      "endSec": 241.66,
+      "speaker": "Manny",
+      "en": "What?",
+      "tr": "Ne?",
+      "wordTimings": [
+        [
+          241.14,
+          241.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s98",
+      "startSec": 241.86,
+      "endSec": 242.86,
+      "speaker": "Manny",
+      "en": "Griffin doesn't like me?",
+      "tr": "Griffin beni sevmiyor mu?",
+      "wordTimings": [
+        [
+          241.86,
+          242.178
+        ],
+        [
+          242.178,
+          242.468
+        ],
+        [
+          242.468,
+          242.699
+        ],
+        [
+          242.699,
+          242.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s99",
+      "startSec": 244.7,
+      "endSec": 246.34,
+      "speaker": "Gloria",
+      "en": "No, no, no, Papi, he loves you.",
+      "tr": "Hayır, hayır canım, seni çok seviyor.",
+      "wordTimings": [
+        [
+          244.7,
+          244.851
+        ],
+        [
+          244.949,
+          245.1
+        ],
+        [
+          245.198,
+          245.349
+        ],
+        [
+          245.447,
+          245.662
+        ],
+        [
+          245.76,
+          245.911
+        ],
+        [
+          245.911,
+          246.155
+        ],
+        [
+          246.155,
+          246.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s100",
+      "startSec": 246.84,
+      "endSec": 248.74,
+      "speaker": "Manny",
+      "en": "But you just said someday Griffin would like me.",
+      "tr": "Ama az önce \"bir gün Griffin beni sever\" dedin.",
+      "wordTimings": [
+        [
+          246.84,
+          247.015
+        ],
+        [
+          247.015,
+          247.19
+        ],
+        [
+          247.19,
+          247.394
+        ],
+        [
+          247.394,
+          247.598
+        ],
+        [
+          247.598,
+          247.879
+        ],
+        [
+          247.879,
+          248.16
+        ],
+        [
+          248.16,
+          248.391
+        ],
+        [
+          248.391,
+          248.595
+        ],
+        [
+          248.595,
+          248.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s101",
+      "startSec": 248.96,
+      "endSec": 250.1,
+      "speaker": "Manny",
+      "en": "That means he doesn't like me now.",
+      "tr": "Bu, şimdi sevmediği anlamına gelir.",
+      "wordTimings": [
+        [
+          248.96,
+          249.131
+        ],
+        [
+          249.131,
+          249.325
+        ],
+        [
+          249.325,
+          249.445
+        ],
+        [
+          249.445,
+          249.661
+        ],
+        [
+          249.661,
+          249.832
+        ],
+        [
+          249.832,
+          249.952
+        ],
+        [
+          249.952,
+          250.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s102",
+      "startSec": 250.32,
+      "endSec": 251.78,
+      "speaker": "Jay",
+      "en": "You know what, kid?",
+      "tr": "Biliyor musun evlat?",
+      "wordTimings": [
+        [
+          250.32,
+          250.625
+        ],
+        [
+          250.625,
+          250.98
+        ],
+        [
+          250.98,
+          251.335
+        ],
+        [
+          251.475,
+          251.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s103",
+      "startSec": 252.82,
+      "endSec": 259.4,
+      "speaker": "Jay",
+      "en": "We think that Griffin might be hanging out with you because he's got a little crush on your mother and me.",
+      "tr": "Griffin'in seninle takılmasının sebebi annene —ve bana— biraz âşık olması olabilir diye düşünüyoruz.",
+      "wordTimings": [
+        [
+          252.82,
+          253.043
+        ],
+        [
+          253.043,
+          253.404
+        ],
+        [
+          253.404,
+          253.723
+        ],
+        [
+          253.723,
+          254.162
+        ],
+        [
+          254.162,
+          254.523
+        ],
+        [
+          254.523,
+          254.746
+        ],
+        [
+          254.746,
+          255.185
+        ],
+        [
+          255.185,
+          255.458
+        ],
+        [
+          255.458,
+          255.777
+        ],
+        [
+          255.777,
+          256.05
+        ],
+        [
+          256.05,
+          256.489
+        ],
+        [
+          256.489,
+          256.762
+        ],
+        [
+          256.762,
+          257.035
+        ],
+        [
+          257.035,
+          257.2
+        ],
+        [
+          257.2,
+          257.601
+        ],
+        [
+          257.601,
+          257.962
+        ],
+        [
+          257.962,
+          258.185
+        ],
+        [
+          258.185,
+          258.504
+        ],
+        [
+          258.504,
+          258.905
+        ],
+        [
+          258.905,
+          259.178
+        ],
+        [
+          259.178,
+          259.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s104",
+      "startSec": 259.86,
+      "endSec": 260.38,
+      "speaker": "Gloria",
+      "en": "And you?",
+      "tr": "Ve sana mı?",
+      "wordTimings": [
+        [
+          259.86,
+          260.12
+        ],
+        [
+          260.12,
+          260.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s105",
+      "startSec": 261.08,
+      "endSec": 261.6,
+      "speaker": "Manny",
+      "en": "Wow.",
+      "tr": "Vay canına.",
+      "wordTimings": [
+        [
+          261.08,
+          261.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s106",
+      "startSec": 261.75,
+      "endSec": 262.37,
+      "speaker": "Manny",
+      "en": "I can't believe it.",
+      "tr": "İnanamıyorum.",
+      "wordTimings": [
+        [
+          261.75,
+          261.839
+        ],
+        [
+          261.839,
+          262.011
+        ],
+        [
+          262.011,
+          262.248
+        ],
+        [
+          262.248,
+          262.37
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s107",
+      "startSec": 262.76,
+      "endSec": 264.58,
+      "speaker": "Jay",
+      "en": "Listen, it's fine. I know you're going to be hurt...",
+      "tr": "Dinle, sorun yok. Üzüleceğini biliyorum...",
+      "wordTimings": [
+        [
+          262.76,
+          262.963
+        ],
+        [
+          263.103,
+          263.241
+        ],
+        [
+          263.241,
+          263.402
+        ],
+        [
+          263.582,
+          263.666
+        ],
+        [
+          263.666,
+          263.827
+        ],
+        [
+          263.827,
+          264.01
+        ],
+        [
+          264.01,
+          264.193
+        ],
+        [
+          264.193,
+          264.306
+        ],
+        [
+          264.306,
+          264.419
+        ],
+        [
+          264.419,
+          264.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s108",
+      "startSec": 264.88,
+      "endSec": 266.74,
+      "speaker": "Manny",
+      "en": "Are you kidding? It's fantastic.",
+      "tr": "Şaka mı yapıyorsunuz? Bu şahane!",
+      "wordTimings": [
+        [
+          264.88,
+          265.139
+        ],
+        [
+          265.139,
+          265.398
+        ],
+        [
+          265.398,
+          265.815
+        ],
+        [
+          265.995,
+          266.254
+        ],
+        [
+          266.254,
+          266.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s109",
+      "startSec": 267.16,
+      "endSec": 267.91,
+      "speaker": "Jay",
+      "en": "How is it fantastic?",
+      "tr": "Nasıl şahane olabilir?",
+      "wordTimings": [
+        [
+          267.16,
+          267.326
+        ],
+        [
+          267.326,
+          267.462
+        ],
+        [
+          267.462,
+          267.598
+        ],
+        [
+          267.598,
+          267.91
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s110",
+      "startSec": 268.48,
+      "endSec": 271,
+      "speaker": "Manny",
+      "en": "I'm only hanging out with him because I have the hots for his sister, Chloe.",
+      "tr": "Ben de onunla sırf kız kardeşi Chloe'den hoşlandığım için takılıyorum!",
+      "wordTimings": [
+        [
+          268.48,
+          268.594
+        ],
+        [
+          268.594,
+          268.756
+        ],
+        [
+          268.756,
+          268.98
+        ],
+        [
+          268.98,
+          269.119
+        ],
+        [
+          269.119,
+          269.281
+        ],
+        [
+          269.281,
+          269.42
+        ],
+        [
+          269.42,
+          269.644
+        ],
+        [
+          269.644,
+          269.728
+        ],
+        [
+          269.728,
+          269.89
+        ],
+        [
+          269.89,
+          270.029
+        ],
+        [
+          270.029,
+          270.191
+        ],
+        [
+          270.191,
+          270.33
+        ],
+        [
+          270.33,
+          270.469
+        ],
+        [
+          270.469,
+          270.673
+        ],
+        [
+          270.813,
+          271
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s111",
+      "startSec": 271.82,
+      "endSec": 273.5,
+      "speaker": "Manny",
+      "en": "You've met Griffin. The kid's a doorknob.",
+      "tr": "Griffin'le tanıştın. Çocuk kapı kolu kadar sığ.",
+      "wordTimings": [
+        [
+          271.82,
+          272.055
+        ],
+        [
+          272.055,
+          272.233
+        ],
+        [
+          272.233,
+          272.519
+        ],
+        [
+          272.699,
+          272.877
+        ],
+        [
+          272.877,
+          273.084
+        ],
+        [
+          273.084,
+          273.192
+        ],
+        [
+          273.192,
+          273.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s112",
+      "startSec": 274.32,
+      "endSec": 275.96,
+      "speaker": "Gloria",
+      "en": "So, you're just using him?",
+      "tr": "Yani onu sadece kullanıyor musun?",
+      "wordTimings": [
+        [
+          274.32,
+          274.538
+        ],
+        [
+          274.678,
+          275.03
+        ],
+        [
+          275.03,
+          275.341
+        ],
+        [
+          275.341,
+          275.693
+        ],
+        [
+          275.693,
+          275.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s113",
+      "startSec": 276.6,
+      "endSec": 278.9,
+      "speaker": "Manny",
+      "en": "Yeah, and I felt really guilty about it until now.",
+      "tr": "Evet, ve şu ana kadar bu yüzden çok suçlu hissediyordum.",
+      "wordTimings": [
+        [
+          276.6,
+          276.822
+        ],
+        [
+          276.962,
+          277.153
+        ],
+        [
+          277.153,
+          277.268
+        ],
+        [
+          277.268,
+          277.49
+        ],
+        [
+          277.49,
+          277.77
+        ],
+        [
+          277.77,
+          278.05
+        ],
+        [
+          278.05,
+          278.302
+        ],
+        [
+          278.302,
+          278.458
+        ],
+        [
+          278.458,
+          278.71
+        ],
+        [
+          278.71,
+          278.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s114",
+      "startSec": 279.24,
+      "endSec": 279.95,
+      "speaker": "Manny",
+      "en": "Now it's a win-win.",
+      "tr": "Artık ikimiz de kârlıyız.",
+      "wordTimings": [
+        [
+          279.24,
+          279.414
+        ],
+        [
+          279.414,
+          279.588
+        ],
+        [
+          279.588,
+          279.694
+        ],
+        [
+          279.694,
+          279.95
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s115",
+      "startSec": 280.42,
+      "endSec": 281,
+      "speaker": "Gloria",
+      "en": "Not for me.",
+      "tr": "Benim için değil.",
+      "wordTimings": [
+        [
+          280.42,
+          280.626
+        ],
+        [
+          280.626,
+          280.832
+        ],
+        [
+          280.832,
+          281
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s116",
+      "startSec": 281.7,
+      "endSec": 282.57,
+      "speaker": "Manny",
+      "en": "Just suck it up, Mom.",
+      "tr": "Dişini sık biraz anne.",
+      "wordTimings": [
+        [
+          281.7,
+          281.871
+        ],
+        [
+          281.871,
+          282.042
+        ],
+        [
+          282.042,
+          282.162
+        ],
+        [
+          282.162,
+          282.282
+        ],
+        [
+          282.422,
+          282.57
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s117",
+      "startSec": 282.9,
+      "endSec": 284.32,
+      "speaker": "Manny",
+      "en": "I've done a lot for you over the years.",
+      "tr": "Yıllardır senin için çok şey yaptım.",
+      "wordTimings": [
+        [
+          282.9,
+          283.053
+        ],
+        [
+          283.053,
+          283.232
+        ],
+        [
+          283.232,
+          283.325
+        ],
+        [
+          283.325,
+          283.478
+        ],
+        [
+          283.478,
+          283.631
+        ],
+        [
+          283.631,
+          283.784
+        ],
+        [
+          283.784,
+          283.963
+        ],
+        [
+          283.963,
+          284.116
+        ],
+        [
+          284.116,
+          284.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s118",
+      "startSec": 284.74,
+      "endSec": 285.42,
+      "speaker": "Manny",
+      "en": "Jay, you too.",
+      "tr": "Jay, sen de öyle.",
+      "wordTimings": [
+        [
+          284.74,
+          284.92
+        ],
+        [
+          285.06,
+          285.24
+        ],
+        [
+          285.24,
+          285.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s119",
+      "startSec": 286,
+      "endSec": 288.8,
+      "speaker": "Manny",
+      "en": "This girl could be the one that I'm out of your hair forever.",
+      "tr": "Bu kız, sonsuza dek başınızdan gitmemi sağlayacak kişi olabilir.",
+      "wordTimings": [
+        [
+          286,
+          286.23
+        ],
+        [
+          286.23,
+          286.46
+        ],
+        [
+          286.46,
+          286.72
+        ],
+        [
+          286.72,
+          286.881
+        ],
+        [
+          286.881,
+          287.078
+        ],
+        [
+          287.078,
+          287.275
+        ],
+        [
+          287.275,
+          287.505
+        ],
+        [
+          287.505,
+          287.666
+        ],
+        [
+          287.666,
+          287.863
+        ],
+        [
+          287.863,
+          288.024
+        ],
+        [
+          288.024,
+          288.254
+        ],
+        [
+          288.254,
+          288.484
+        ],
+        [
+          288.484,
+          288.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-03-s120",
+      "startSec": 289.56,
+      "endSec": 291.16,
+      "speaker": "Manny",
+      "en": "Pool party, Mom. Dress accordingly.",
+      "tr": "Havuz partisi var anne. Ona göre giyin.",
+      "wordTimings": [
+        [
+          289.56,
+          289.776
+        ],
+        [
+          289.776,
+          290.02
+        ],
+        [
+          290.16,
+          290.345
+        ],
+        [
+          290.525,
+          290.769
+        ],
+        [
+          290.769,
+          291.16
+        ]
+      ]
+    }
+  ]
+}

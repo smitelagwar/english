@@ -1,0 +1,3335 @@
+{
+  "id": "rm-mov-09",
+  "segments": [
+    {
+      "id": "rm-mov-09-s1",
+      "startSec": 0.38,
+      "endSec": 2,
+      "speaker": "Erica",
+      "en": "Mark, I'm not speaking in code.",
+      "tr": "Mark, şifreli konuşmuyorum.",
+      "wordTimings": [
+        [
+          0.38,
+          0.637
+        ],
+        [
+          0.777,
+          0.957
+        ],
+        [
+          0.957,
+          1.178
+        ],
+        [
+          1.178,
+          1.562
+        ],
+        [
+          1.562,
+          1.742
+        ],
+        [
+          1.742,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s2",
+      "startSec": 2.26,
+      "endSec": 2.9,
+      "speaker": "Mark",
+      "en": "Erica.",
+      "tr": "Erica.",
+      "wordTimings": [
+        [
+          2.26,
+          2.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s3",
+      "startSec": 3.26,
+      "endSec": 4.97,
+      "speaker": "Erica",
+      "en": "You're obsessed with finals clubs.",
+      "tr": "Final kulüplerine kafayı takmışsın.",
+      "wordTimings": [
+        [
+          3.26,
+          3.582
+        ],
+        [
+          3.582,
+          4.006
+        ],
+        [
+          4.006,
+          4.29
+        ],
+        [
+          4.29,
+          4.648
+        ],
+        [
+          4.648,
+          4.97
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s4",
+      "startSec": 5.28,
+      "endSec": 7.52,
+      "speaker": "Erica",
+      "en": "You have final clubs OCD and you need to see someone about it.",
+      "tr": "Final kulüpleri takıntın var ve bunun için birine görünmen gerekiyor.",
+      "wordTimings": [
+        [
+          5.28,
+          5.434
+        ],
+        [
+          5.434,
+          5.614
+        ],
+        [
+          5.614,
+          5.818
+        ],
+        [
+          5.818,
+          6.022
+        ],
+        [
+          6.022,
+          6.176
+        ],
+        [
+          6.176,
+          6.33
+        ],
+        [
+          6.33,
+          6.484
+        ],
+        [
+          6.484,
+          6.664
+        ],
+        [
+          6.664,
+          6.79
+        ],
+        [
+          6.79,
+          6.944
+        ],
+        [
+          6.944,
+          7.192
+        ],
+        [
+          7.192,
+          7.396
+        ],
+        [
+          7.396,
+          7.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s5",
+      "startSec": 8.06,
+      "endSec": 9.5,
+      "speaker": "Erica",
+      "en": "They'll prescribe you some sort of medication.",
+      "tr": "Sana bir tür ilaç yazarlar.",
+      "wordTimings": [
+        [
+          8.06,
+          8.283
+        ],
+        [
+          8.283,
+          8.567
+        ],
+        [
+          8.567,
+          8.719
+        ],
+        [
+          8.719,
+          8.896
+        ],
+        [
+          8.896,
+          9.073
+        ],
+        [
+          9.073,
+          9.197
+        ],
+        [
+          9.197,
+          9.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s6",
+      "startSec": 9.52,
+      "endSec": 11.8,
+      "speaker": "Erica",
+      "en": "You don't care if the side effects may include blindness.",
+      "tr": "Yan etkileri arasında körlük olsa bile umursamazsın.",
+      "wordTimings": [
+        [
+          9.52,
+          9.704
+        ],
+        [
+          9.704,
+          9.918
+        ],
+        [
+          9.918,
+          10.132
+        ],
+        [
+          10.132,
+          10.282
+        ],
+        [
+          10.282,
+          10.466
+        ],
+        [
+          10.466,
+          10.68
+        ],
+        [
+          10.68,
+          10.975
+        ],
+        [
+          10.975,
+          11.159
+        ],
+        [
+          11.159,
+          11.454
+        ],
+        [
+          11.454,
+          11.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s7",
+      "startSec": 12.1,
+      "endSec": 12.74,
+      "speaker": "Mark",
+      "en": "Final clubs.",
+      "tr": "Final kulüpleri.",
+      "wordTimings": [
+        [
+          12.1,
+          12.42
+        ],
+        [
+          12.42,
+          12.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s8",
+      "startSec": 13.38,
+      "endSec": 14.9,
+      "speaker": "Mark",
+      "en": "Not finals clubs.",
+      "tr": "Finaller kulüpleri değil.",
+      "wordTimings": [
+        [
+          13.38,
+          13.781
+        ],
+        [
+          13.781,
+          14.37
+        ],
+        [
+          14.37,
+          14.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s9",
+      "startSec": 16.08,
+      "endSec": 18.5,
+      "speaker": "Mark",
+      "en": "And there's a difference between being obsessed and being motivated.",
+      "tr": "Ayrıca takıntılı olmakla motive olmak arasında fark vardır.",
+      "wordTimings": [
+        [
+          16.08,
+          16.254
+        ],
+        [
+          16.254,
+          16.509
+        ],
+        [
+          16.509,
+          16.614
+        ],
+        [
+          16.614,
+          16.961
+        ],
+        [
+          16.961,
+          17.24
+        ],
+        [
+          17.24,
+          17.47
+        ],
+        [
+          17.47,
+          17.772
+        ],
+        [
+          17.772,
+          17.946
+        ],
+        [
+          17.946,
+          18.176
+        ],
+        [
+          18.176,
+          18.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s10",
+      "startSec": 18.64,
+      "endSec": 19.16,
+      "speaker": "Erica",
+      "en": "Yes.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          18.64,
+          19.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s11",
+      "startSec": 20.536,
+      "endSec": 21.036,
+      "speaker": "Mark",
+      "en": "There is.",
+      "tr": "Var.",
+      "wordTimings": [
+        [
+          20.536,
+          20.845
+        ],
+        [
+          20.845,
+          21.036
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s12",
+      "startSec": 21.046,
+      "endSec": 21.58,
+      "speaker": "Erica",
+      "en": "Well, you do.",
+      "tr": "Eh, sen takıntılısın.",
+      "wordTimings": [
+        [
+          21.046,
+          21.21
+        ],
+        [
+          21.324,
+          21.465
+        ],
+        [
+          21.465,
+          21.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s13",
+      "startSec": 21.66,
+      "endSec": 22.18,
+      "speaker": "Mark",
+      "en": "That was cryptic.",
+      "tr": "Bu üstü kapalı bir laftı.",
+      "wordTimings": [
+        [
+          21.66,
+          21.821
+        ],
+        [
+          21.821,
+          21.959
+        ],
+        [
+          21.959,
+          22.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s14",
+      "startSec": 22.46,
+      "endSec": 23.4,
+      "speaker": "Mark",
+      "en": "So you do speak in code.",
+      "tr": "Demek gerçekten şifreli konuşuyorsun.",
+      "wordTimings": [
+        [
+          22.46,
+          22.589
+        ],
+        [
+          22.589,
+          22.747
+        ],
+        [
+          22.747,
+          22.876
+        ],
+        [
+          22.876,
+          23.085
+        ],
+        [
+          23.085,
+          23.214
+        ],
+        [
+          23.214,
+          23.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s15",
+      "startSec": 23.48,
+      "endSec": 24.36,
+      "speaker": "Erica",
+      "en": "I didn't mean to be cryptic.",
+      "tr": "Üstü kapalı konuşmak istemedim.",
+      "wordTimings": [
+        [
+          23.48,
+          23.564
+        ],
+        [
+          23.564,
+          23.748
+        ],
+        [
+          23.748,
+          23.91
+        ],
+        [
+          23.91,
+          24.024
+        ],
+        [
+          24.024,
+          24.138
+        ],
+        [
+          24.138,
+          24.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s16",
+      "startSec": 24.42,
+      "endSec": 28,
+      "speaker": "Mark",
+      "en": "You're just saying I need to do something substantial in order to get the attention of the clubs.",
+      "tr": "Sadece kulüplerin dikkatini çekmek için kayda değer bir şey yapmam gerektiğini söylüyorsun.",
+      "wordTimings": [
+        [
+          24.42,
+          24.642
+        ],
+        [
+          24.642,
+          24.838
+        ],
+        [
+          24.838,
+          25.084
+        ],
+        [
+          25.084,
+          25.186
+        ],
+        [
+          25.186,
+          25.382
+        ],
+        [
+          25.382,
+          25.519
+        ],
+        [
+          25.519,
+          25.656
+        ],
+        [
+          25.656,
+          25.97
+        ],
+        [
+          25.97,
+          26.326
+        ],
+        [
+          26.326,
+          26.463
+        ],
+        [
+          26.463,
+          26.685
+        ],
+        [
+          26.685,
+          26.822
+        ],
+        [
+          26.822,
+          26.99
+        ],
+        [
+          26.99,
+          27.158
+        ],
+        [
+          27.158,
+          27.472
+        ],
+        [
+          27.472,
+          27.609
+        ],
+        [
+          27.609,
+          27.777
+        ],
+        [
+          27.777,
+          28
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s17",
+      "startSec": 28.315,
+      "endSec": 28.815,
+      "speaker": "Erica",
+      "en": "Why?",
+      "tr": "Neden?",
+      "wordTimings": [
+        [
+          28.315,
+          28.815
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s18",
+      "startSec": 28.855,
+      "endSec": 29.98,
+      "speaker": "Mark",
+      "en": "Because they're exclusive.",
+      "tr": "Çünkü seçkinler.",
+      "wordTimings": [
+        [
+          28.855,
+          29.221
+        ],
+        [
+          29.221,
+          29.555
+        ],
+        [
+          29.555,
+          29.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s19",
+      "startSec": 30.84,
+      "endSec": 32.44,
+      "speaker": "Mark",
+      "en": "And fun. And they lead to a better life.",
+      "tr": "Eğlenceliler ve daha iyi bir hayata kapı açıyorlar.",
+      "wordTimings": [
+        [
+          30.84,
+          30.991
+        ],
+        [
+          30.991,
+          31.142
+        ],
+        [
+          31.322,
+          31.473
+        ],
+        [
+          31.473,
+          31.649
+        ],
+        [
+          31.649,
+          31.825
+        ],
+        [
+          31.825,
+          31.949
+        ],
+        [
+          31.949,
+          32.041
+        ],
+        [
+          32.041,
+          32.263
+        ],
+        [
+          32.263,
+          32.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s20",
+      "startSec": 32.78,
+      "endSec": 35.9,
+      "speaker": "Erica",
+      "en": "Teddy Roosevelt didn't get elected for President because he was a member of the Phoenix Club.",
+      "tr": "Teddy Roosevelt, Phoenix Kulübü üyesi olduğu için başkan seçilmedi.",
+      "wordTimings": [
+        [
+          32.78,
+          32.985
+        ],
+        [
+          32.985,
+          33.276
+        ],
+        [
+          33.276,
+          33.481
+        ],
+        [
+          33.481,
+          33.636
+        ],
+        [
+          33.636,
+          33.886
+        ],
+        [
+          33.886,
+          34.041
+        ],
+        [
+          34.041,
+          34.332
+        ],
+        [
+          34.332,
+          34.582
+        ],
+        [
+          34.582,
+          34.709
+        ],
+        [
+          34.709,
+          34.864
+        ],
+        [
+          34.864,
+          34.958
+        ],
+        [
+          34.958,
+          35.186
+        ],
+        [
+          35.186,
+          35.313
+        ],
+        [
+          35.313,
+          35.468
+        ],
+        [
+          35.468,
+          35.718
+        ],
+        [
+          35.718,
+          35.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s21",
+      "startSec": 35.9,
+      "endSec": 38,
+      "speaker": "Mark",
+      "en": "He was a member of the Porcellian, and yes, he did.",
+      "tr": "Porcellian üyesiydi ve evet, tam da o yüzden seçildi.",
+      "wordTimings": [
+        [
+          35.9,
+          36.029
+        ],
+        [
+          36.029,
+          36.187
+        ],
+        [
+          36.187,
+          36.283
+        ],
+        [
+          36.283,
+          36.515
+        ],
+        [
+          36.515,
+          36.644
+        ],
+        [
+          36.644,
+          36.802
+        ],
+        [
+          36.802,
+          37.117
+        ],
+        [
+          37.257,
+          37.415
+        ],
+        [
+          37.415,
+          37.573
+        ],
+        [
+          37.713,
+          37.842
+        ],
+        [
+          37.842,
+          38
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s22",
+      "startSec": 38.76,
+      "endSec": 42.54,
+      "speaker": "Erica",
+      "en": "Why don't you just concentrate on being the best you you can be?",
+      "tr": "Neden sadece olabileceğin en iyi halin olmaya odaklanmıyorsun?",
+      "wordTimings": [
+        [
+          38.76,
+          39.019
+        ],
+        [
+          39.019,
+          39.322
+        ],
+        [
+          39.322,
+          39.581
+        ],
+        [
+          39.581,
+          39.884
+        ],
+        [
+          39.884,
+          40.433
+        ],
+        [
+          40.433,
+          40.645
+        ],
+        [
+          40.645,
+          40.988
+        ],
+        [
+          40.988,
+          41.247
+        ],
+        [
+          41.247,
+          41.55
+        ],
+        [
+          41.55,
+          41.809
+        ],
+        [
+          41.809,
+          42.068
+        ],
+        [
+          42.068,
+          42.327
+        ],
+        [
+          42.327,
+          42.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s23",
+      "startSec": 42.72,
+      "endSec": 43.58,
+      "speaker": "Mark",
+      "en": "Did you really just say that?",
+      "tr": "Gerçekten bunu mu söyledin az önce?",
+      "wordTimings": [
+        [
+          42.72,
+          42.846
+        ],
+        [
+          42.846,
+          42.972
+        ],
+        [
+          42.972,
+          43.158
+        ],
+        [
+          43.158,
+          43.305
+        ],
+        [
+          43.305,
+          43.431
+        ],
+        [
+          43.431,
+          43.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s24",
+      "startSec": 43.7,
+      "endSec": 44.9,
+      "speaker": "Erica",
+      "en": "I was kidding.",
+      "tr": "Şaka yapıyordum.",
+      "wordTimings": [
+        [
+          43.7,
+          43.926
+        ],
+        [
+          43.926,
+          44.3
+        ],
+        [
+          44.3,
+          44.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s25",
+      "startSec": 45.44,
+      "endSec": 47.075,
+      "speaker": "Erica",
+      "en": "Although just because something's trite doesn't make it any less true.",
+      "tr": "Gerçi bir sözün klişe olması onun doğruluğunu azaltmaz.",
+      "wordTimings": [
+        [
+          45.44,
+          45.635
+        ],
+        [
+          45.635,
+          45.765
+        ],
+        [
+          45.765,
+          45.945
+        ],
+        [
+          45.945,
+          46.168
+        ],
+        [
+          46.168,
+          46.316
+        ],
+        [
+          46.316,
+          46.48
+        ],
+        [
+          46.48,
+          46.61
+        ],
+        [
+          46.61,
+          46.701
+        ],
+        [
+          46.701,
+          46.813
+        ],
+        [
+          46.813,
+          46.943
+        ],
+        [
+          46.943,
+          47.075
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s26",
+      "startSec": 47.2,
+      "endSec": 49.66,
+      "speaker": "Mark",
+      "en": "I want to try to be straightforward with you and tell you that I think you might want to be a little",
+      "tr": "Sana karşı açık olmak ve biraz daha",
+      "wordTimings": [
+        [
+          47.2,
+          47.264
+        ],
+        [
+          47.264,
+          47.386
+        ],
+        [
+          47.386,
+          47.472
+        ],
+        [
+          47.472,
+          47.577
+        ],
+        [
+          47.577,
+          47.663
+        ],
+        [
+          47.663,
+          47.749
+        ],
+        [
+          47.749,
+          48.02
+        ],
+        [
+          48.02,
+          48.142
+        ],
+        [
+          48.142,
+          48.247
+        ],
+        [
+          48.247,
+          48.352
+        ],
+        [
+          48.352,
+          48.474
+        ],
+        [
+          48.474,
+          48.579
+        ],
+        [
+          48.579,
+          48.701
+        ],
+        [
+          48.701,
+          48.765
+        ],
+        [
+          48.765,
+          48.904
+        ],
+        [
+          48.904,
+          49.009
+        ],
+        [
+          49.009,
+          49.148
+        ],
+        [
+          49.148,
+          49.27
+        ],
+        [
+          49.27,
+          49.356
+        ],
+        [
+          49.356,
+          49.442
+        ],
+        [
+          49.442,
+          49.506
+        ],
+        [
+          49.506,
+          49.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s27",
+      "startSec": 49.66,
+      "endSec": 54.84,
+      "speaker": "Mark",
+      "en": "more supportive. If I get in, I will be taking you to the events and the gatherings and you'll be meeting a",
+      "tr": "destekleyici olmanı istediğimi söylemek istiyorum. Kabul edilirsem seni etkinliklere ve davetlere götüreceğim; normalde",
+      "wordTimings": [
+        [
+          49.66,
+          49.895
+        ],
+        [
+          49.895,
+          50.298
+        ],
+        [
+          50.478,
+          50.643
+        ],
+        [
+          50.643,
+          50.765
+        ],
+        [
+          50.765,
+          50.967
+        ],
+        [
+          50.967,
+          51.132
+        ],
+        [
+          51.272,
+          51.394
+        ],
+        [
+          51.394,
+          51.629
+        ],
+        [
+          51.629,
+          51.794
+        ],
+        [
+          51.794,
+          52.09
+        ],
+        [
+          52.09,
+          52.292
+        ],
+        [
+          52.292,
+          52.457
+        ],
+        [
+          52.457,
+          52.659
+        ],
+        [
+          52.659,
+          52.955
+        ],
+        [
+          52.955,
+          53.157
+        ],
+        [
+          53.157,
+          53.359
+        ],
+        [
+          53.359,
+          53.762
+        ],
+        [
+          53.762,
+          53.964
+        ],
+        [
+          53.964,
+          54.231
+        ],
+        [
+          54.231,
+          54.396
+        ],
+        [
+          54.396,
+          54.72
+        ],
+        [
+          54.72,
+          54.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s28",
+      "startSec": 54.84,
+      "endSec": 56.44,
+      "speaker": "Mark",
+      "en": "lot of people you wouldn't normally get to meet.",
+      "tr": "tanışamayacağın bir sürü insanla tanışacaksın.",
+      "wordTimings": [
+        [
+          54.84,
+          54.991
+        ],
+        [
+          54.991,
+          55.114
+        ],
+        [
+          55.114,
+          55.335
+        ],
+        [
+          55.335,
+          55.486
+        ],
+        [
+          55.486,
+          55.728
+        ],
+        [
+          55.728,
+          55.99
+        ],
+        [
+          55.99,
+          56.141
+        ],
+        [
+          56.141,
+          56.264
+        ],
+        [
+          56.264,
+          56.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s29",
+      "startSec": 58.66,
+      "endSec": 60.1,
+      "speaker": "Erica",
+      "en": "You would do that for me?",
+      "tr": "Bunu benim için mi yapacaksın?",
+      "wordTimings": [
+        [
+          58.66,
+          58.895
+        ],
+        [
+          58.895,
+          59.206
+        ],
+        [
+          59.206,
+          59.398
+        ],
+        [
+          59.398,
+          59.672
+        ],
+        [
+          59.672,
+          59.907
+        ],
+        [
+          59.907,
+          60.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s30",
+      "startSec": 60.6,
+      "endSec": 61.12,
+      "speaker": "Mark",
+      "en": "We're dating.",
+      "tr": "Çıkıyoruz sonuçta.",
+      "wordTimings": [
+        [
+          60.6,
+          60.83
+        ],
+        [
+          60.83,
+          61.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s31",
+      "startSec": 62.7,
+      "endSec": 63.22,
+      "speaker": "Erica",
+      "en": "Okay.",
+      "tr": "Tamam.",
+      "wordTimings": [
+        [
+          62.7,
+          63.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s32",
+      "startSec": 65.3,
+      "endSec": 68.4,
+      "speaker": "Erica",
+      "en": "I want to try to be straightforward with you and let you know that we're not anymore.",
+      "tr": "Sana karşı açık olmak ve artık çıkmadığımızı bilmeni istiyorum.",
+      "wordTimings": [
+        [
+          65.3,
+          65.398
+        ],
+        [
+          65.398,
+          65.588
+        ],
+        [
+          65.588,
+          65.721
+        ],
+        [
+          65.721,
+          65.884
+        ],
+        [
+          65.884,
+          66.017
+        ],
+        [
+          66.017,
+          66.15
+        ],
+        [
+          66.15,
+          66.569
+        ],
+        [
+          66.569,
+          66.759
+        ],
+        [
+          66.759,
+          66.922
+        ],
+        [
+          66.922,
+          67.085
+        ],
+        [
+          67.085,
+          67.248
+        ],
+        [
+          67.248,
+          67.411
+        ],
+        [
+          67.411,
+          67.601
+        ],
+        [
+          67.601,
+          67.791
+        ],
+        [
+          67.791,
+          67.981
+        ],
+        [
+          67.981,
+          68.144
+        ],
+        [
+          68.144,
+          68.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s33",
+      "startSec": 68.86,
+      "endSec": 69.46,
+      "speaker": "Mark",
+      "en": "What do you mean?",
+      "tr": "Ne demek istiyorsun?",
+      "wordTimings": [
+        [
+          68.86,
+          69.029
+        ],
+        [
+          69.029,
+          69.147
+        ],
+        [
+          69.147,
+          69.292
+        ],
+        [
+          69.292,
+          69.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s34",
+      "startSec": 69.74,
+      "endSec": 70.46,
+      "speaker": "Erica",
+      "en": "We're not dating anymore.",
+      "tr": "Artık çıkmıyoruz.",
+      "wordTimings": [
+        [
+          69.74,
+          69.9
+        ],
+        [
+          69.9,
+          70.037
+        ],
+        [
+          70.037,
+          70.239
+        ],
+        [
+          70.239,
+          70.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s35",
+      "startSec": 70.78,
+      "endSec": 72.1,
+      "speaker": "Mark",
+      "en": "I'm sorry. Is this a joke?",
+      "tr": "Pardon, bu bir şaka mı?",
+      "wordTimings": [
+        [
+          70.78,
+          70.938
+        ],
+        [
+          70.938,
+          71.194
+        ],
+        [
+          71.374,
+          71.532
+        ],
+        [
+          71.532,
+          71.758
+        ],
+        [
+          71.758,
+          71.875
+        ],
+        [
+          71.875,
+          72.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s36",
+      "startSec": 72.42,
+      "endSec": 73.101,
+      "speaker": "Erica",
+      "en": "No, it's not.",
+      "tr": "Hayır, değil.",
+      "wordTimings": [
+        [
+          72.42,
+          72.577
+        ],
+        [
+          72.717,
+          72.909
+        ],
+        [
+          72.909,
+          73.101
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s37",
+      "startSec": 73.141,
+      "endSec": 74.275,
+      "speaker": "Mark",
+      "en": "You're breaking up with me?",
+      "tr": "Benden ayrılıyor musun?",
+      "wordTimings": [
+        [
+          73.141,
+          73.397
+        ],
+        [
+          73.397,
+          73.734
+        ],
+        [
+          73.734,
+          73.892
+        ],
+        [
+          73.892,
+          74.118
+        ],
+        [
+          74.118,
+          74.275
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s38",
+      "startSec": 74.38,
+      "endSec": 75.96,
+      "speaker": "Erica",
+      "en": "You are going to introduce me to people...",
+      "tr": "Beni insanlarla tanıştıracakmışsın...",
+      "wordTimings": [
+        [
+          74.38,
+          74.553
+        ],
+        [
+          74.553,
+          74.726
+        ],
+        [
+          74.726,
+          74.955
+        ],
+        [
+          74.955,
+          75.097
+        ],
+        [
+          75.097,
+          75.421
+        ],
+        [
+          75.421,
+          75.563
+        ],
+        [
+          75.563,
+          75.705
+        ],
+        [
+          75.705,
+          75.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s39",
+      "startSec": 76.02,
+      "endSec": 77.62,
+      "speaker": "Erica",
+      "en": "I wouldn't normally have the chance to meet.",
+      "tr": "normalde tanışma şansım olmayacak insanlarla.",
+      "wordTimings": [
+        [
+          76.02,
+          76.121
+        ],
+        [
+          76.121,
+          76.39
+        ],
+        [
+          76.39,
+          76.681
+        ],
+        [
+          76.681,
+          76.876
+        ],
+        [
+          76.876,
+          77.043
+        ],
+        [
+          77.043,
+          77.288
+        ],
+        [
+          77.288,
+          77.425
+        ],
+        [
+          77.425,
+          77.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s40",
+      "startSec": 77.8,
+      "endSec": 79.58,
+      "speaker": "Erica",
+      "en": "What the—what is that supposed to mean?",
+      "tr": "Bu da ne demek oluyor şimdi?",
+      "wordTimings": [
+        [
+          77.8,
+          78.01
+        ],
+        [
+          78.01,
+          78.19
+        ],
+        [
+          78.34,
+          78.55
+        ],
+        [
+          78.55,
+          78.697
+        ],
+        [
+          78.697,
+          78.907
+        ],
+        [
+          78.907,
+          79.221
+        ],
+        [
+          79.221,
+          79.368
+        ],
+        [
+          79.368,
+          79.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s41",
+      "startSec": 79.62,
+      "endSec": 80.12,
+      "speaker": "Mark",
+      "en": "Wait, settle down.",
+      "tr": "Dur, sakin ol.",
+      "wordTimings": [
+        [
+          79.62,
+          79.749
+        ],
+        [
+          79.829,
+          79.991
+        ],
+        [
+          79.991,
+          80.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s42",
+      "startSec": 80.16,
+      "endSec": 81,
+      "speaker": "Erica",
+      "en": "What is it supposed to mean?",
+      "tr": "Ne demek oluyor bu?",
+      "wordTimings": [
+        [
+          80.16,
+          80.31
+        ],
+        [
+          80.31,
+          80.415
+        ],
+        [
+          80.415,
+          80.52
+        ],
+        [
+          80.52,
+          80.744
+        ],
+        [
+          80.744,
+          80.849
+        ],
+        [
+          80.849,
+          81
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s43",
+      "startSec": 81.22,
+      "endSec": 84.26,
+      "speaker": "Mark",
+      "en": "Erica, the reason we're able to sit here and drink right now is because you used to sleep with the door guy.",
+      "tr": "Erica, şu an burada oturup içki içebilmemizin tek sebebi eskiden kapı görevlisiyle yatmış olman.",
+      "wordTimings": [
+        [
+          81.22,
+          81.382
+        ],
+        [
+          81.382,
+          81.505
+        ],
+        [
+          81.505,
+          81.685
+        ],
+        [
+          81.685,
+          81.828
+        ],
+        [
+          81.828,
+          81.971
+        ],
+        [
+          81.971,
+          82.071
+        ],
+        [
+          82.071,
+          82.194
+        ],
+        [
+          82.194,
+          82.337
+        ],
+        [
+          82.337,
+          82.46
+        ],
+        [
+          82.46,
+          82.622
+        ],
+        [
+          82.622,
+          82.784
+        ],
+        [
+          82.784,
+          82.907
+        ],
+        [
+          82.907,
+          83.007
+        ],
+        [
+          83.007,
+          83.204
+        ],
+        [
+          83.204,
+          83.327
+        ],
+        [
+          83.327,
+          83.47
+        ],
+        [
+          83.47,
+          83.57
+        ],
+        [
+          83.57,
+          83.732
+        ],
+        [
+          83.732,
+          83.875
+        ],
+        [
+          83.875,
+          83.998
+        ],
+        [
+          83.998,
+          84.141
+        ],
+        [
+          84.141,
+          84.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s44",
+      "startSec": 85.78,
+      "endSec": 87.74,
+      "speaker": "Erica",
+      "en": "The door guy, his name is Bobby.",
+      "tr": "Kapı görevlisinin adı Bobby.",
+      "wordTimings": [
+        [
+          85.78,
+          86.024
+        ],
+        [
+          86.024,
+          86.308
+        ],
+        [
+          86.308,
+          86.552
+        ],
+        [
+          86.692,
+          86.936
+        ],
+        [
+          86.936,
+          87.22
+        ],
+        [
+          87.22,
+          87.419
+        ],
+        [
+          87.419,
+          87.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s45",
+      "startSec": 87.78,
+      "endSec": 89.36,
+      "speaker": "Erica",
+      "en": "I have not slept with the door guy.",
+      "tr": "Kapı görevlisiyle falan yatmadım.",
+      "wordTimings": [
+        [
+          87.78,
+          87.894
+        ],
+        [
+          87.894,
+          88.113
+        ],
+        [
+          88.113,
+          88.301
+        ],
+        [
+          88.301,
+          88.549
+        ],
+        [
+          88.549,
+          88.768
+        ],
+        [
+          88.768,
+          88.956
+        ],
+        [
+          88.956,
+          89.175
+        ],
+        [
+          89.175,
+          89.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s46",
+      "startSec": 89.42,
+      "endSec": 90.98,
+      "speaker": "Erica",
+      "en": "The door guy is a friend of mine.",
+      "tr": "O benim arkadaşım.",
+      "wordTimings": [
+        [
+          89.42,
+          89.614
+        ],
+        [
+          89.614,
+          89.84
+        ],
+        [
+          89.84,
+          90.034
+        ],
+        [
+          90.034,
+          90.193
+        ],
+        [
+          90.193,
+          90.31
+        ],
+        [
+          90.31,
+          90.595
+        ],
+        [
+          90.595,
+          90.754
+        ],
+        [
+          90.754,
+          90.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s47",
+      "startSec": 91.14,
+      "endSec": 93,
+      "speaker": "Erica",
+      "en": "And he's a perfectly good class of people.",
+      "tr": "Ve gayet düzgün bir insan.",
+      "wordTimings": [
+        [
+          91.14,
+          91.341
+        ],
+        [
+          91.341,
+          91.542
+        ],
+        [
+          91.542,
+          91.664
+        ],
+        [
+          91.664,
+          92.04
+        ],
+        [
+          92.04,
+          92.275
+        ],
+        [
+          92.275,
+          92.541
+        ],
+        [
+          92.541,
+          92.705
+        ],
+        [
+          92.705,
+          93
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s48",
+      "startSec": 94.04,
+      "endSec": 95.88,
+      "speaker": "Mark",
+      "en": "And what part of Long Island are you from?",
+      "tr": "Ayrıca Long Island'ın neresindensin sen?",
+      "wordTimings": [
+        [
+          94.04,
+          94.225
+        ],
+        [
+          94.225,
+          94.441
+        ],
+        [
+          94.441,
+          94.657
+        ],
+        [
+          94.657,
+          94.808
+        ],
+        [
+          94.808,
+          95.024
+        ],
+        [
+          95.024,
+          95.295
+        ],
+        [
+          95.295,
+          95.48
+        ],
+        [
+          95.48,
+          95.665
+        ],
+        [
+          95.665,
+          95.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s49",
+      "startSec": 96.16,
+      "endSec": 97.02,
+      "speaker": "Erica",
+      "en": "Wait...",
+      "tr": "Bir dakika...",
+      "wordTimings": [
+        [
+          96.16,
+          97.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s50",
+      "startSec": 97.5,
+      "endSec": 98.035,
+      "speaker": "Erica",
+      "en": "I'm going back to my...",
+      "tr": "Yurduma dönüyorum...",
+      "wordTimings": [
+        [
+          97.5,
+          97.589
+        ],
+        [
+          97.589,
+          97.732
+        ],
+        [
+          97.732,
+          97.858
+        ],
+        [
+          97.858,
+          97.947
+        ],
+        [
+          97.947,
+          98.035
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s51",
+      "startSec": 98.12,
+      "endSec": 99.4,
+      "speaker": "Mark",
+      "en": "Wait, wait, wait. Is this real?",
+      "tr": "Dur, dur, dur. Bu gerçek mi?",
+      "wordTimings": [
+        [
+          98.12,
+          98.291
+        ],
+        [
+          98.384,
+          98.555
+        ],
+        [
+          98.648,
+          98.819
+        ],
+        [
+          98.939,
+          99.059
+        ],
+        [
+          99.059,
+          99.23
+        ],
+        [
+          99.23,
+          99.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s52",
+      "startSec": 99.44,
+      "endSec": 99.903,
+      "speaker": "Erica",
+      "en": "Yes.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          99.44,
+          99.903
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s53",
+      "startSec": 99.913,
+      "endSec": 100.58,
+      "speaker": "Mark",
+      "en": "Okay, then wait.",
+      "tr": "Tamam, o zaman bekle.",
+      "wordTimings": [
+        [
+          99.913,
+          100.089
+        ],
+        [
+          100.229,
+          100.405
+        ],
+        [
+          100.405,
+          100.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s54",
+      "startSec": 100.64,
+      "endSec": 101.203,
+      "speaker": "Mark",
+      "en": "I apologize, okay?",
+      "tr": "Özür dilerim, tamam mı?",
+      "wordTimings": [
+        [
+          100.64,
+          100.711
+        ],
+        [
+          100.711,
+          100.931
+        ],
+        [
+          101.066,
+          101.203
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s55",
+      "startSec": 101.243,
+      "endSec": 102.18,
+      "speaker": "Erica",
+      "en": "I have to go study.",
+      "tr": "Ders çalışmaya gitmem gerek.",
+      "wordTimings": [
+        [
+          101.243,
+          101.363
+        ],
+        [
+          101.363,
+          101.594
+        ],
+        [
+          101.594,
+          101.756
+        ],
+        [
+          101.756,
+          101.918
+        ],
+        [
+          101.918,
+          102.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s56",
+      "startSec": 102.32,
+      "endSec": 102.83,
+      "speaker": "Mark",
+      "en": "Erica?",
+      "tr": "Erica?",
+      "wordTimings": [
+        [
+          102.32,
+          102.83
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s57",
+      "startSec": 102.87,
+      "endSec": 103.38,
+      "speaker": "Erica",
+      "en": "Yes?",
+      "tr": "Efendim?",
+      "wordTimings": [
+        [
+          102.87,
+          103.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s58",
+      "startSec": 103.96,
+      "endSec": 104.76,
+      "speaker": "Mark",
+      "en": "I'm sorry, I mean it.",
+      "tr": "Özür dilerim, gerçekten.",
+      "wordTimings": [
+        [
+          103.96,
+          104.081
+        ],
+        [
+          104.081,
+          104.277
+        ],
+        [
+          104.377,
+          104.467
+        ],
+        [
+          104.467,
+          104.64
+        ],
+        [
+          104.64,
+          104.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s59",
+      "startSec": 104.82,
+      "endSec": 106.22,
+      "speaker": "Erica",
+      "en": "I appreciate that, but I have to go study.",
+      "tr": "Bunu takdir ediyorum ama ders çalışmam lazım.",
+      "wordTimings": [
+        [
+          104.82,
+          104.9
+        ],
+        [
+          104.9,
+          105.165
+        ],
+        [
+          105.165,
+          105.32
+        ],
+        [
+          105.46,
+          105.593
+        ],
+        [
+          105.593,
+          105.673
+        ],
+        [
+          105.673,
+          105.828
+        ],
+        [
+          105.828,
+          105.936
+        ],
+        [
+          105.936,
+          106.044
+        ],
+        [
+          106.044,
+          106.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s60",
+      "startSec": 106.34,
+      "endSec": 108.36,
+      "speaker": "Mark",
+      "en": "Come on, you don't have to study, you don't have to study, let's just talk.",
+      "tr": "Hadi ama, ders çalışmana gerek yok, sadece konuşalım.",
+      "wordTimings": [
+        [
+          106.34,
+          106.483
+        ],
+        [
+          106.483,
+          106.584
+        ],
+        [
+          106.584,
+          106.707
+        ],
+        [
+          106.707,
+          106.85
+        ],
+        [
+          106.85,
+          106.993
+        ],
+        [
+          106.993,
+          107.094
+        ],
+        [
+          107.094,
+          107.256
+        ],
+        [
+          107.256,
+          107.379
+        ],
+        [
+          107.379,
+          107.522
+        ],
+        [
+          107.522,
+          107.665
+        ],
+        [
+          107.665,
+          107.766
+        ],
+        [
+          107.766,
+          107.928
+        ],
+        [
+          107.928,
+          108.071
+        ],
+        [
+          108.071,
+          108.214
+        ],
+        [
+          108.214,
+          108.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s61",
+      "startSec": 108.46,
+      "endSec": 109.029,
+      "speaker": "Erica",
+      "en": "I can't.",
+      "tr": "Olmaz.",
+      "wordTimings": [
+        [
+          108.46,
+          108.654
+        ],
+        [
+          108.654,
+          109.029
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s62",
+      "startSec": 109.069,
+      "endSec": 109.353,
+      "speaker": "Mark",
+      "en": "Why?",
+      "tr": "Neden?",
+      "wordTimings": [
+        [
+          109.069,
+          109.353
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s63",
+      "startSec": 109.393,
+      "endSec": 112.52,
+      "speaker": "Erica",
+      "en": "Because it is exhausting—dating you is like dating a StairMaster.",
+      "tr": "Çünkü çok yorucu; seninle çıkmak kondisyon merdiveniyle çıkmak gibi.",
+      "wordTimings": [
+        [
+          109.393,
+          109.738
+        ],
+        [
+          109.738,
+          109.913
+        ],
+        [
+          109.913,
+          110.088
+        ],
+        [
+          110.088,
+          110.516
+        ],
+        [
+          110.666,
+          110.981
+        ],
+        [
+          110.981,
+          111.196
+        ],
+        [
+          111.196,
+          111.371
+        ],
+        [
+          111.371,
+          111.621
+        ],
+        [
+          111.621,
+          111.936
+        ],
+        [
+          111.936,
+          112.066
+        ],
+        [
+          112.066,
+          112.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s64",
+      "startSec": 112.56,
+      "endSec": 116.16,
+      "speaker": "Mark",
+      "en": "All I meant is that you're not likely to—currently, I wasn't making a comment on your...",
+      "tr": "Tek demek istediğim şu an pek olası olmadığıydı, senin hakkında bir yorum yapmıyordum...",
+      "wordTimings": [
+        [
+          112.56,
+          112.734
+        ],
+        [
+          112.734,
+          112.84
+        ],
+        [
+          112.84,
+          113.07
+        ],
+        [
+          113.07,
+          113.213
+        ],
+        [
+          113.213,
+          113.416
+        ],
+        [
+          113.416,
+          113.646
+        ],
+        [
+          113.646,
+          113.82
+        ],
+        [
+          113.82,
+          114.076
+        ],
+        [
+          114.076,
+          114.219
+        ],
+        [
+          114.369,
+          114.695
+        ],
+        [
+          114.835,
+          114.941
+        ],
+        [
+          114.941,
+          115.171
+        ],
+        [
+          115.171,
+          115.427
+        ],
+        [
+          115.427,
+          115.533
+        ],
+        [
+          115.533,
+          115.813
+        ],
+        [
+          115.813,
+          115.956
+        ],
+        [
+          115.956,
+          116.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s65",
+      "startSec": 116.51,
+      "endSec": 118.41,
+      "speaker": "Mark",
+      "en": "I was just saying that you go to BU, I was stating a fact, that's all.",
+      "tr": "Sadece Boston Üniversitesi'ne gittiğini söylüyordum, bir gerçeği belirttim, hepsi bu.",
+      "wordTimings": [
+        [
+          116.51,
+          116.581
+        ],
+        [
+          116.581,
+          116.699
+        ],
+        [
+          116.699,
+          116.836
+        ],
+        [
+          116.836,
+          117.008
+        ],
+        [
+          117.008,
+          117.145
+        ],
+        [
+          117.145,
+          117.263
+        ],
+        [
+          117.263,
+          117.359
+        ],
+        [
+          117.359,
+          117.455
+        ],
+        [
+          117.455,
+          117.551
+        ],
+        [
+          117.551,
+          117.622
+        ],
+        [
+          117.622,
+          117.74
+        ],
+        [
+          117.74,
+          117.929
+        ],
+        [
+          117.929,
+          118
+        ],
+        [
+          118,
+          118.137
+        ],
+        [
+          118.137,
+          118.292
+        ],
+        [
+          118.292,
+          118.41
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s66",
+      "startSec": 118.47,
+      "endSec": 119.79,
+      "speaker": "Mark",
+      "en": "And if it seemed rude, then of course I apologize.",
+      "tr": "Ve kaba göründüyse elbette özür dilerim.",
+      "wordTimings": [
+        [
+          118.47,
+          118.588
+        ],
+        [
+          118.588,
+          118.684
+        ],
+        [
+          118.684,
+          118.78
+        ],
+        [
+          118.78,
+          118.953
+        ],
+        [
+          118.953,
+          119.091
+        ],
+        [
+          119.091,
+          119.229
+        ],
+        [
+          119.229,
+          119.325
+        ],
+        [
+          119.325,
+          119.498
+        ],
+        [
+          119.498,
+          119.569
+        ],
+        [
+          119.569,
+          119.79
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s67",
+      "startSec": 119.79,
+      "endSec": 120.55,
+      "speaker": "Erica",
+      "en": "I have to go study.",
+      "tr": "Gidip ders çalışmam gerek.",
+      "wordTimings": [
+        [
+          119.79,
+          119.887
+        ],
+        [
+          119.887,
+          120.074
+        ],
+        [
+          120.074,
+          120.205
+        ],
+        [
+          120.205,
+          120.336
+        ],
+        [
+          120.336,
+          120.55
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s68",
+      "startSec": 120.57,
+      "endSec": 121.25,
+      "speaker": "Mark",
+      "en": "You don't have to study.",
+      "tr": "Ders çalışmana gerek yok.",
+      "wordTimings": [
+        [
+          120.57,
+          120.694
+        ],
+        [
+          120.694,
+          120.839
+        ],
+        [
+          120.839,
+          120.984
+        ],
+        [
+          120.984,
+          121.086
+        ],
+        [
+          121.086,
+          121.25
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s69",
+      "startSec": 121.39,
+      "endSec": 122.44,
+      "speaker": "Erica",
+      "en": "Why do you keep saying I don't have to study?",
+      "tr": "Neden sürekli ders çalışmama gerek olmadığını söylüyorsun?",
+      "wordTimings": [
+        [
+          121.39,
+          121.49
+        ],
+        [
+          121.49,
+          121.572
+        ],
+        [
+          121.572,
+          121.672
+        ],
+        [
+          121.672,
+          121.788
+        ],
+        [
+          121.788,
+          121.934
+        ],
+        [
+          121.934,
+          121.994
+        ],
+        [
+          121.994,
+          122.11
+        ],
+        [
+          122.11,
+          122.226
+        ],
+        [
+          122.226,
+          122.308
+        ],
+        [
+          122.308,
+          122.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s70",
+      "startSec": 122.58,
+      "endSec": 123.54,
+      "speaker": "Mark",
+      "en": "Because you go to BU.",
+      "tr": "Çünkü Boston Üniversitesi'ne gidiyorsun.",
+      "wordTimings": [
+        [
+          122.58,
+          122.885
+        ],
+        [
+          122.885,
+          123.075
+        ],
+        [
+          123.075,
+          123.23
+        ],
+        [
+          123.23,
+          123.385
+        ],
+        [
+          123.385,
+          123.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s71",
+      "startSec": 125.5,
+      "endSec": 127.02,
+      "speaker": "Mark",
+      "en": "Can I get some food?",
+      "tr": "Biraz yemek söyleyebilir miyiz?",
+      "wordTimings": [
+        [
+          125.5,
+          125.808
+        ],
+        [
+          125.808,
+          125.994
+        ],
+        [
+          125.994,
+          126.302
+        ],
+        [
+          126.302,
+          126.661
+        ],
+        [
+          126.661,
+          127.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s72",
+      "startSec": 128.72,
+      "endSec": 131.82,
+      "speaker": "Erica",
+      "en": "I am sorry you're not sufficiently impressed with my education.",
+      "tr": "Eğitimim seni yeterince etkilemediği için üzgünüm.",
+      "wordTimings": [
+        [
+          128.72,
+          128.864
+        ],
+        [
+          128.864,
+          129.059
+        ],
+        [
+          129.059,
+          129.373
+        ],
+        [
+          129.373,
+          129.687
+        ],
+        [
+          129.687,
+          129.925
+        ],
+        [
+          129.925,
+          130.457
+        ],
+        [
+          130.457,
+          130.902
+        ],
+        [
+          130.902,
+          131.18
+        ],
+        [
+          131.18,
+          131.375
+        ],
+        [
+          131.375,
+          131.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s73",
+      "startSec": 131.94,
+      "endSec": 133.72,
+      "speaker": "Erica",
+      "en": "I'm sorry I don't have a rowboat, so we're even.",
+      "tr": "Kürek takımında olmadığım için özür dilerim, ödeşmiş olduk.",
+      "wordTimings": [
+        [
+          131.94,
+          132.068
+        ],
+        [
+          132.068,
+          132.276
+        ],
+        [
+          132.276,
+          132.371
+        ],
+        [
+          132.371,
+          132.554
+        ],
+        [
+          132.554,
+          132.737
+        ],
+        [
+          132.737,
+          132.832
+        ],
+        [
+          132.832,
+          133.084
+        ],
+        [
+          133.224,
+          133.352
+        ],
+        [
+          133.352,
+          133.535
+        ],
+        [
+          133.535,
+          133.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s74",
+      "startSec": 133.82,
+      "endSec": 135,
+      "speaker": "Erica",
+      "en": "I think we should just be friends.",
+      "tr": "Bence sadece arkadaş kalmalıyız.",
+      "wordTimings": [
+        [
+          133.82,
+          133.912
+        ],
+        [
+          133.912,
+          134.112
+        ],
+        [
+          134.112,
+          134.236
+        ],
+        [
+          134.236,
+          134.458
+        ],
+        [
+          134.458,
+          134.634
+        ],
+        [
+          134.634,
+          134.758
+        ],
+        [
+          134.758,
+          135
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s75",
+      "startSec": 135.38,
+      "endSec": 136,
+      "speaker": "Mark",
+      "en": "I don't want friends.",
+      "tr": "Arkadaş istemiyorum.",
+      "wordTimings": [
+        [
+          135.38,
+          135.463
+        ],
+        [
+          135.463,
+          135.622
+        ],
+        [
+          135.622,
+          135.781
+        ],
+        [
+          135.781,
+          136
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s76",
+      "startSec": 136.66,
+      "endSec": 137.34,
+      "speaker": "Erica",
+      "en": "I was just being polite.",
+      "tr": "Sadece kibar davranıyordum.",
+      "wordTimings": [
+        [
+          136.66,
+          136.734
+        ],
+        [
+          136.734,
+          136.856
+        ],
+        [
+          136.856,
+          136.999
+        ],
+        [
+          136.999,
+          137.161
+        ],
+        [
+          137.161,
+          137.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s77",
+      "startSec": 137.54,
+      "endSec": 139.135,
+      "speaker": "Erica",
+      "en": "I have no intention of being friends with you.",
+      "tr": "Seninle arkadaş kalmaya hiç niyetim yok.",
+      "wordTimings": [
+        [
+          137.54,
+          137.633
+        ],
+        [
+          137.633,
+          137.812
+        ],
+        [
+          137.812,
+          137.938
+        ],
+        [
+          137.938,
+          138.226
+        ],
+        [
+          138.226,
+          138.352
+        ],
+        [
+          138.352,
+          138.555
+        ],
+        [
+          138.555,
+          138.802
+        ],
+        [
+          138.802,
+          138.981
+        ],
+        [
+          138.981,
+          139.135
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s78",
+      "startSec": 139.22,
+      "endSec": 141.98,
+      "speaker": "Mark",
+      "en": "Look, I'm under some pressure right now with my OS class, and if we could just order some food,",
+      "tr": "Bak, şu an İşletim Sistemleri dersim yüzünden biraz baskı altındayım, sadece yemek sipariş edebilsek,",
+      "wordTimings": [
+        [
+          139.22,
+          139.365
+        ],
+        [
+          139.415,
+          139.516
+        ],
+        [
+          139.516,
+          139.68
+        ],
+        [
+          139.68,
+          139.825
+        ],
+        [
+          139.825,
+          140.041
+        ],
+        [
+          140.041,
+          140.205
+        ],
+        [
+          140.205,
+          140.329
+        ],
+        [
+          140.329,
+          140.474
+        ],
+        [
+          140.474,
+          140.575
+        ],
+        [
+          140.575,
+          140.676
+        ],
+        [
+          140.676,
+          140.84
+        ],
+        [
+          140.89,
+          141.014
+        ],
+        [
+          141.014,
+          141.115
+        ],
+        [
+          141.115,
+          141.216
+        ],
+        [
+          141.216,
+          141.38
+        ],
+        [
+          141.38,
+          141.525
+        ],
+        [
+          141.525,
+          141.689
+        ],
+        [
+          141.689,
+          141.834
+        ],
+        [
+          141.834,
+          141.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s79",
+      "startSec": 142.02,
+      "endSec": 142.86,
+      "speaker": "Mark",
+      "en": "I think we should.",
+      "tr": "Bence iyi olur.",
+      "wordTimings": [
+        [
+          142.02,
+          142.141
+        ],
+        [
+          142.141,
+          142.405
+        ],
+        [
+          142.405,
+          142.568
+        ],
+        [
+          142.568,
+          142.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s80",
+      "startSec": 144.04,
+      "endSec": 148.28,
+      "speaker": "Erica",
+      "en": "You are probably going to be a very successful computer person.",
+      "tr": "Muhtemelen çok başarılı bir bilgisayarcı olacaksın.",
+      "wordTimings": [
+        [
+          144.04,
+          144.35
+        ],
+        [
+          144.35,
+          144.66
+        ],
+        [
+          144.66,
+          145.2
+        ],
+        [
+          145.2,
+          145.61
+        ],
+        [
+          145.61,
+          145.863
+        ],
+        [
+          145.863,
+          146.116
+        ],
+        [
+          146.116,
+          146.304
+        ],
+        [
+          146.304,
+          146.666
+        ],
+        [
+          146.666,
+          147.285
+        ],
+        [
+          147.285,
+          147.825
+        ],
+        [
+          147.825,
+          148.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s81",
+      "startSec": 149.1,
+      "endSec": 153.1,
+      "speaker": "Erica",
+      "en": "You're going to go through life thinking that girls don't like you because you're a nerd.",
+      "tr": "Hayatın boyunca kızların seni inek olduğun için sevmediğini düşünerek yaşayacaksın.",
+      "wordTimings": [
+        [
+          149.1,
+          149.374
+        ],
+        [
+          149.374,
+          149.648
+        ],
+        [
+          149.648,
+          149.817
+        ],
+        [
+          149.817,
+          149.986
+        ],
+        [
+          149.986,
+          150.319
+        ],
+        [
+          150.319,
+          150.561
+        ],
+        [
+          150.561,
+          150.922
+        ],
+        [
+          150.922,
+          151.164
+        ],
+        [
+          151.164,
+          151.438
+        ],
+        [
+          151.438,
+          151.68
+        ],
+        [
+          151.68,
+          151.922
+        ],
+        [
+          151.922,
+          152.129
+        ],
+        [
+          152.129,
+          152.462
+        ],
+        [
+          152.462,
+          152.736
+        ],
+        [
+          152.736,
+          152.861
+        ],
+        [
+          152.861,
+          153.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s82",
+      "startSec": 153.8,
+      "endSec": 157.5,
+      "speaker": "Erica",
+      "en": "And I want you to know from the bottom of my heart that that won't be true.",
+      "tr": "Ve tüm kalbimle bilmeni istiyorum ki bu doğru olmayacak.",
+      "wordTimings": [
+        [
+          153.8,
+          154.008
+        ],
+        [
+          154.008,
+          154.134
+        ],
+        [
+          154.134,
+          154.376
+        ],
+        [
+          154.376,
+          154.584
+        ],
+        [
+          154.584,
+          154.754
+        ],
+        [
+          154.754,
+          154.996
+        ],
+        [
+          154.996,
+          155.238
+        ],
+        [
+          155.238,
+          155.446
+        ],
+        [
+          155.446,
+          155.751
+        ],
+        [
+          155.751,
+          155.921
+        ],
+        [
+          155.921,
+          156.091
+        ],
+        [
+          156.091,
+          156.365
+        ],
+        [
+          156.365,
+          156.607
+        ],
+        [
+          156.607,
+          156.849
+        ],
+        [
+          156.849,
+          157.091
+        ],
+        [
+          157.091,
+          157.261
+        ],
+        [
+          157.261,
+          157.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-09-s83",
+      "startSec": 158.76,
+      "endSec": 161.28,
+      "speaker": "Erica",
+      "en": "It'll be because you're an asshole.",
+      "tr": "Bunun sebebi tam bir pislik olman olacak.",
+      "wordTimings": [
+        [
+          158.76,
+          159.161
+        ],
+        [
+          159.161,
+          159.442
+        ],
+        [
+          159.442,
+          159.994
+        ],
+        [
+          159.994,
+          160.448
+        ],
+        [
+          160.448,
+          160.729
+        ],
+        [
+          160.729,
+          161.28
+        ]
+      ]
+    }
+  ]
+}

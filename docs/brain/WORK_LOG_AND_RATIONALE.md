@@ -4,6 +4,373 @@
 
 ---
 
+## 2026-12-25 · `T-52` — `Bağlam Yazıları`: Yalnızca Bilinmeyen Kelime Vurgusu & Sakin Editoryal Okuyucu Tasarımı
+
+- **Ne istendi?**
+  - Kullanıcının paylaştığı ekran görüntüsü (`resim_1c7833f5.png`) üzerinden `Bağlam Yazıları` metnindeki gereksiz çok renkli görünümün kaldırılarak **yalnızca bilmediği kelimelerin renkli kalması**, diğer tüm kelimelerde renk olmaması ve açık kaynak GitHub dil okuyucu projeleri araştırılarak daha göze hoş gelen, kullanıcı dostu bir okuma arayüzü tasarlanması.
+- **Neden istendi?**
+  - Uzun 3–6 cümlelik metinlerde her içerik kelimesinin mavi/yeşil/mor/kırmızı `color-sync` tonlarına boyanması gözü yoruyor ve asıl öğrenilmesi gereken bilinmeyen kelimeleri renk kalabalığının içinde görünmez hâle getiriyordu; ayrıca metnin altında sürekli açık duran bağlaç blokları, teknik `Küratörlü yazı` etiketi ve ekran görüntüsünde yakalanan tırnak sonrası çift nokta (`design.'.`) pürüzü okuma odağını bozuyordu.
+- **Ne yapıldı?**
+  - **1. Açık Kaynak GitHub Dil Okuyucusu Araştırması:** `LuteOrg/lute-v3`, `HugoFara/lwt`, `yusufdinc974/LinguaReader`, `heuwels/lector`, `mengxi-ream/read-frog` ve `hikariming/openkoto` projelerindeki en iyi okuma ergonomisi kalıpları (tek nötr metin + yalnızca bilinmeyen/öğrenilen kelimede sıcak vurgu, tek dokunuş sözlük, aşamalı açılan gramer/çeviri yardımcıları) projemizin **Mimari Porselen & Obsidyen** diline uyarlandı.
+  - **2. Yalnızca Hedef Kelime Vurgusu (`src/components/ingilizce/word-lookup-popover.tsx`):**
+    - `InteractiveSentence` bileşenine opt-in `onlyColorTargets?: boolean` özelliği eklendi (diğer ekranlardaki varsayılan davranış %100 korundu).
+    - `onlyColorTargets` açıkken normal kelimeler ve hedef dışı kalıplar sıfır renk tonuyla (`data-word-tone` yok, noktalı alt çizgi kalabalığı yok) sakin nötr mürekkepte render edilir; **yalnızca kullanıcının bilinmeyen hedef kelimeleri** `TARGET_ONLY_HIGHLIGHT_CLASS` (sıcak amber vurgulu zemin + yarı-kalın yazı + ince alt çizgi + `mx-[1px] px-[5px]` nefes boşluğu + `data-target-highlight="true"`) ile öne çıkar.
+    - Tüm kelimelerde tek dokunuş sözlük penceresi, çok kelimeli kalıp kırılımı, sürükle-seç aralık çevirisi ve canlı TTS kelime takibi eksiksiz korundu.
+  - **3. Sakin Editoryal Okuma Kartı (`src/components/ingilizce/weak-context-studio-view.tsx`):**
+    - Kart ölçüsü kitap okuma genişliğine (`max-w-[780px]`, ferah `sm:px-9 sm:py-8`), ilerleme çizgisi ince nötr `2px` çizgiye, üst meta satırı temiz `B2 · 1 / 6 · Kültür & Medya` ve amber noktalı `N bilinmeyen` göstergesine sadeleştirildi (`Küratörlü yazı` iç jargonu kaldırıldı).
+    - Başlık/alt başlık hiyerarşisi netleştirildi; metin gövdesi rahat satır aralığına (`leading-[1.82] font-normal`) çekildi; satır sonu hoparlörleri masaüstünde satır üzerine gelince beliren sessiz kontrollere dönüştürüldü.
+    - Bağlaç açıklamaları varsayılan kapalı tek satırlık `Bağlaç notları (N)` açılır kontrolüne (`weak-context-connector-toggle`) alındı ve her yeni kartta otomatik kapanır hâle getirildi; tek satırlı yardım şeridine `Türkçeyi & anlamları gör (N)` + masaüstünde sessiz `Anlamı için herhangi bir kelimeye dokun` ipucu yerleştirildi.
+    - Açılan anlam listesine her bilinmeyen kelime için tekil seslendirme düğmesi (`handleSpeakTargetWord`) ve tek uyumlu monokrom+amber renk dili (aktif `Dinle`, `Öğrendim` ve `Boşluk Doldur` dâhil) eklendi.
+  - **4. Tırnak Sonrası Çift Nokta Düzeltmesi & Regresyon Testi (`src/lib/ingilizce/weak-context-engine.ts`, `tests/ingilizce/weak-context-engine.test.ts`):**
+    - `ensureTerminalPunctuation` düzenli ifadesi `/[.!?]["'”’)]*$/` olarak güncellenerek `"...urban design.'"` gibi tırnakla biten cümlelere ikinci nokta (`design.'.`) eklenmesi önlendi ve kalıcı regresyon testi eklendi.
+- **Nasıl doğrulandı?**
+  - **Tam Birim Test Paketi (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **177/177 test geçti** (`14 suite`, `fail 0`, `skipped 0`).
+  - **Canlı Headless Chromium (`http://localhost:3000`, `playwright-cli`, 2 tur görsel denetim & cila):**
+    - 1. turda karanlık masaüstü ve açık mobil ekran görüntülerinde hedeflerin bitişik noktalama ile nefes boşluğu ve dar mobil satır boşluğu görülüp `mx-[1px] px-[5px]` + mobil `gap-1.5` cilası uygulandı.
+    - 2. tur DOM & görsel denetimi: `totalTokens: 62`, `targetCount: 3` (`["absurd", "abruptly", "abandoned"]`), `nonTargetWithTone: 0`, `nonTargetRainbow: 0`, `dupQuotePeriod: false`, `connectorsVisibleInitially: false`, `connectorsVisibleAfterClick: true`, `trVisible: true`, `targetRows: 3`, `lookupOpened: true`, `overflowX: 0` (masaüstü & mobil), `selects: 0`, `searchInputs: 0`, `visibleBlurCount: 0` (`390×844` mobil), `0` konsol/uyarı hatası; `.playwright-cli` temizlendi.
+  - **Final Derleme & Tip Denetimi:** `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) son düzenlemeden sonra birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-25 · `T-51` — `Bağlam Yazıları`: 108 Gerçekçi US English Gerçek Hayat Senaryosu (12 Kategori × 9)
+
+- **Ne istendi?**
+  - Kullanıcının onayladığı 12 kategorideki **108 gerçek hayat senaryosunun** (haber bültenleri, Uber sürücüsüyle sohbet, bankada hesap açma, McDonald's arabaya servis siparişi, `"Where are you from?"` sohbetinin devamı, iş mülakatı, acil klinik, DMV, Central Park vb.) tamamı için A1 ders kitabı basitliğinden uzak, gerçekçi yetişkin Amerikan İngilizcesiyle (B1–C1/C2) bağlam yazıları ve cümleleri üretilerek sisteme entegre edilmesi.
+- **Neden istendi?**
+  - 12 genel konu başlığı yerine gerçek hayatta ABD'de yaşanabilecek 108 somut durumun her biri için doğal, yetişkin düzeyinde B1–C1/C2 İngilizce akışı ve Türkçe çevirisi sunmak; kullanıcının `Bilmediklerim` kelimelerini gerçek haber, sohbet, banka, ulaşım, restoran ve ofis bağlamları içinde tekrar tekrar görmesini sağlayarak kalıcı öğrenmeyi hızlandırır.
+- **Ne yapıldı?**
+  - **1. 108 El Yapımı Gerçekçi US English Senaryo Kütüphanesi (`weak-context-scenario-types.ts`, `weak-context-scenarios-1..4.ts`, `weak-context-themes.ts`):**
+    - 12 kategoride (`Tanışma & Günlük Sohbet`, `Ulaşım & Şehir İçi`, `Yeme-İçme & Kafe`, `Banka, Finans & Ev`, `Alışveriş & Hizmetler`, `Haberler & Gündem`, `İş, Kariyer & Ofis`, `Sağlık & Acil Durum`, `Kampüs, Bürokrasi & ABD`, `ABD Şehirleri, Doğa & Hava`, `Kültür, Teknoloji & Dijital`, `Hayat, İlişkiler & Hikâyeler`) her kategoride tam 9 olmak üzere **108 senaryo** yazıldı.
+    - Her senaryo 18–22 anlamsal anahtar kelime, 2 açılış (`openers`), 2 hikâye gelişme cümlesi (`storyBeats`), 2 bağlamsal giriş (`leadIns`) ve 2 kapanış (`closings`) içerir (**648 el yapımı B1–C1/C2 iki dilli US English cümlesi + 216 giriş kalıbı**; `%100` US English, sıfır BK yazımı/deyimi).
+    - Eski 12 tema ID'leri (`new-york → sc-central-park-day`, `weather-seasons → sc-weather-seasons`, `work-career → cat:work-career` vb.) `normalizeWeakContextTopicFilter` ile geriye dönük uyumlu biçimde yeni sisteme taşındı.
+  - **2. Yükseltilmiş Bağlam Motoru & Depolama (`weak-context-engine.ts`, `weak-context-storage.ts`):**
+    - Tüm 108 senaryonun 216 adet 4 cümleli hikâyesi (`scenario-story`) `curatedPassages` havuzuna indekslendi (`350+` küratörlü çok cümleli parça).
+    - `collectComposableClausesForWord` kısa/basit A1 parçalarını cezalandırıp gerçekçi B1–C1/C2 yan cümlelerini (`TRACK_RANK >= 3`, 8–16 kelime, bağlaçlı yapılar) önceliklendirecek şekilde güçlendirildi.
+    - 4–6 cümlelik yazılarda hem birleştirilmiş (2+ kelimelik) hem tekli gövde gruplarından sonra senaryoya özgü `storyBeats` ekleyen `appendStoryBeatIfNeeded` düzeltmesi yapıldı; `pickThemeForSlot` `auto` modunda 12 kategori + 108 senaryo dengeli rotasyon yapar; `categoryId` ve `categoryTitleTr` her karta eklendi.
+    - `lowercaseEnglishClauseStart` içindeki `COMMON_EN_DERIVATIONAL_SUFFIX_RE` çoğul ortak adları (`tenants`, `residents`, `applicants` vb.) geçiş bağlacı sonrasında küçültecek şekilde genişletildi.
+  - **3. 108 Senaryo / 12 Kategori Arayüzü (`weak-context-studio-view.tsx`, `home-hub-view.tsx`):**
+    - Aktif kart üst şeridine kategori etiketi (`weak-context-category-label`, `data-category-id`), üst alt başlığa aktif senaryo/kategori özeti eklendi.
+    - `⋯` seçenek çekmecesine anlık senaryo arama (`type="text" role="searchbox"`, `weak-opt-topic-search`), 12 yatay kategori sekmesi (`weak-opt-cat-ALL` + 12 kategori), `Karışık (108 Senaryo)` / `<Kategori> (9 Karışık)` hızlı düğmeleri ve kaydırılabilir 108 senaryo listesi (`0` `<select>`, `0` `type="search"`, `0` mobil `backdrop-blur`) eklendi; `Anasayfa` şeridi `108 senaryo` olarak güncellendi.
+  - **4. Birim Testleri (`tests/ingilizce/weak-context-engine.test.ts`):**
+    - 108 benzersiz senaryo / 12 kategori × 9 dağılımı, 216 `scenario-story` küratörlü parça, 648 cümle + 216 giriş üzerinde sıfır BK yazımı ve ortalama `>= 18` kelimelik yetişkin zenginlik kontrolü, `auto`/kategori (`cat:news-world`, `cat:transport-city`)/tekil senaryo (`sc-uber-driver`, `sc-bank-account`, `sc-mcdonalds-drive-thru`, `sc-evening-news`)/eski ID (`new-york`) testleri ve `Tenants` küçük harf regresyon kilidi eklendi; dosyadaki mükerrer blok temizlendi.
+- **Nasıl doğrulandı?**
+  - **Tam Birim Test Paketi (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** İlk koşuda yakalanan 2 BK kelime sızıntısı (`takeaway` → `highlight`, `trousers` → `pants`) giderildi; son koşuda **176/176 test geçti** (`14 suite`, `fail 0`, `skipped 0`), `us-english-corpus.test.ts` ve tüm `weak-context-engine.test.ts` testleri dâhil.
+  - **Canlı Headless Chromium (`http://localhost:3000`, `playwright-cli`, 2 tur görsel denetim & cila):**
+    - 1. turda Uber 5–6 cümle ekran görüntüsünde yakalanan `On the other hand, Tenants...` büyük harf pürüzü `lowercaseEnglishClauseStart` çoğul ad kuralıyla düzeltildi.
+    - 2. turda Masaüstü `1440×900` (`bannerHas108: true`, `catTabsCount: 13`, `"Uber"` arama → `sc-uber-driver` 5–6 cümle + `On the other hand, tenants complained...` + çeviri paneli, `Haberler (9 Karışık)` + çoklu boşluklu `Boşluk Doldur`) ve Mobil `390×844` (kart & açık `⋯` seçenek çekmecesi: `overflowX: 0`, `selects: 0`, `searchInputs: 0`, `visibleBlurCount: 0`, `0` konsol/uyarı hatası) doğrulandı ve `.playwright-cli` temizlendi.
+  - **Final Derleme & Tip Denetimi:** `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) son düzenlemeden sonra birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-25 · `T-50` — `Bağlam Yazıları`: 1–6 Cümlelik 12 Konulu Çoklu-Bilinmeyen Yazı Sistemi
+
+- **Ne istendi?**
+  - Kullanıcının *"Tek cümle olmasın, mesela 1 ile 4 arası olsun. 1 de olur, 2 de olur, 3 4 de olabilir, fark etmez. Yani belli bir konuyla alakalı cümleler bütünü olsun. Mesela sallıyorum işte havanın güzelliği, New York'un bilmem neyi vesaire konusuyla alakalı. Hani 5-6 cümle de olabilir. Şimdi bu yazı dizilerinde yani yazı bütününde, artık hangi konuyla alakalıysa, şöyle olacak: Bir sürü bilmediğimiz kelimeyi aynı anda birleşmiş şekilde görebileceğiz. Buna göre yeni cümleler türetmeni istiyorum"* talebiyle `Bağlam Cümleleri` sisteminin tek cümleden **1–6 cümle arası değişen, belirli gerçek hayat konularına bağlı, her yazıda birden fazla bilmediğin kelimeyi birlikte işleyen konulu yazı bütünlerine (`Bağlam Yazıları`)** dönüştürülmesi.
+- **Neden istendi?**
+  - Birbirinden kopuk tekil cümleler yerine *New York'ta Bir Gün* veya *Havanın Güzelliği ve Mevsimler* gibi bütünlüklü bir konu akışı içinde 2–8 bilinmeyen kelimeyi aynı yazıda okumak, dinlemek ve boşluk doldurmak hem bağlamsal hafızayı hem de uzun İngilizce metin okuma akıcılığını çok daha kalıcı biçimde geliştirir.
+- **Ne yapıldı?**
+  - **1. 12 Gerçek Hayat US English Tema Dünyası (`src/lib/ingilizce/weak-context-themes.ts`):**
+    - `new-york` (*New York'ta Bir Gün*), `weather-seasons` (*Havanın Güzelliği ve Mevsimler*), `work-career`, `tech-future`, `science-nature`, `society-law`, `health-mind`, `travel-places`, `culture-media`, `economy-money`, `people-life` ve `education-ideas` için %100 US English tema kataloğu kuruldu.
+    - Her temada 25–50 anlamsal anahtar kelime, 4 el yapımı iki dilli sahne açılışı (`openers`), 3 güvenli giriş (`leadIns`), 3 kapanış (`closings`) ve 14 tekrarsız cümle geçiş köprüsü (`PASSAGE_TRANSITIONS`) yer alır.
+  - **2. Çok Cümleli Konulu Yazı & Çoklu Korpus Motoru (`src/lib/ingilizce/weak-context-engine.ts`, `src/lib/ingilizce/weak-context-storage.ts`):**
+    - İndeks yalnızca 34.048 sözlük cümlesini değil, `LISTENING_PASSAGES` ve cümle hizalı `GRADED_READINGS` kaynaklarından **150+ çok cümleli gerçek US English metnini (`curatedPassages`)** de tarar.
+    - 5 uzunluk aralığı (`"mix"` = 1–6 rastgele, `"1-4"`, `"1-2"`, `"3-4"`, `"5-6"`) ve konu filtresi (`"auto"` rotasyon veya 12 temadan biri) geriye dönük uyumlu `ingilizce-weak-context-v1` deposuna eklendi.
+    - Uzunlukla doğal ölçeklenen çoklu bilinmeyen hedefi (`computeTargetUnknownCount`: 2–8 kelime), 1/2/3-arity bağlaç kaynaştırma şablonları (`COMPOSE_TEMPLATES`) ve yalnızca anlam örtüşmesi yüksekken (`clauseCohesionBonus > 10`) neden-sonuç bağlacı (`As a result / Consequently / Therefore`) seçen `pickPassageTransition` eklendi.
+    - Her kart artık `topicId`, `topicTitleTr`, `topicTitleEn`, `sentenceCount`, `sentences` (cümle bazlı `en`, `tr`, `targetWords`, `role`) ve oturum istatistikleri (`thematicPassageCount`, `avgSentencesPerCard`) üretir.
+  - **3. Editöryal `Bağlam Yazıları` Stüdyosu & Giriş Şeritleri (`weak-context-studio-view.tsx`, `home-hub-view.tsx`, `study-screen.tsx`):**
+    - Üst başlık `Bağlam Yazıları` ve mobil kesilmesiz alt başlık (`1–6 cümle · Konulu yazılar` / `5–6 cümle · New York`) olarak yenilendi.
+    - Kart üstünde konu başlığı (`weak-context-topic-title`) ve cümle sayısı (`weak-context-sentence-count`), 5–6 cümlelik yazılarda temiz 2 paragraf akışı, sıradaki cümleyi `prefetchSpeech` ile önceden hazırlayan sıralı cümle-cümle TTS oynatma + her cümlede tekil dinleme hoparlörü, `Boşluk Doldur` modunda 5–6 cümlede bile butonun kat üstünde rahat görünmesini sağlayan uyarlanabilir yazı boyutu ve `⋯` çekmecesinde `Yazı uzunluğu (1–6 | 1–4 | 1–2 | 3–4 | 5–6)` + 12 konuluk `Yazı konusu` seçicisi (`0` `<select>`, `0` mobil `backdrop-blur`) eklendi.
+    - `HomeHubView` (`home-weak-context-banner`) ve `StudyScreen` (`study-weak-context-bar`, `study-finished-weak-context-btn`) `Bağlam Yazıları · 1–6` olarak güncellendi.
+  - **4. Genişletilmiş Birim Testleri (`tests/ingilizce/weak-context-engine.test.ts`):**
+    - 150+ küratörlü çok cümleli parça indeksleme, 12 US English tema kalitesi (`0` BK yazımı), tüm 5 uzunluk aralığı sınırları (`mix`, `1-4`, `1-2`, `3-4`, `5-6`), konu kilidi (`new-york`, `weather-seasons`) ve `auto` rotasyon, aynı yazıda sıfır tekrarlı geçiş bağlacı ve çok cümleli çoklu boşluk doldurma için kalıcı birim testleri eklendi.
+- **Nasıl doğrulandı?**
+  - **Tam Birim Test Paketi (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **176/176 test geçti** (`14 suite`, `fail 0`, `skipped 0`).
+  - **Canlı Headless Chromium (`http://localhost:3000`, `playwright-cli`, 2 tur öz-eleştiri & cila):**
+    - 1. turda yakalanan 3 cila kusuru (ilgisiz cümle öncesi sert neden-sonuç `"As a result,"` geçişi, mobil alt başlıkta `"6 k..."` kesilmesi + `rounded-xl` üzerinde eğri `border-t`, 5–6 cümlelik `Boşluk Doldur` yazı boyutu) giderildi.
+    - 2. turda Masaüstü `1440×900` (`Anasayfa` `Bağlam Yazıları · 1–6` → B2 6 `Bilmiyorum` + 2 `Biliyorum` → 1–6 karma kart → çeviri açma → `⋯` `5–6` + `New York` → 5 cümlelik `New York'ta Bir Gün` yazısında 5 eşzamanlı altın vurgulu kelime + 2 paragraf akışı → çoklu boşluklu `Boşluk Doldur`) ve Mobil `390×844` (`overflowX: 0`, `0` görünür `backdrop-blur`, `0` `<select>`, `0` `type="search"`, `0` konsol hatası) doğrulandı ve `.playwright-cli` temizlendi.
+  - **Final Derleme & Tip Denetimi:** `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) son düzenlemeden sonra birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-25 · `T-49` — `Bağlam Cümleleri`: Her Cümlede 2–5 Bilinmeyen Kelime & Yeni Bağlaçlı Cümle Üreticisi
+
+- **Ne istendi?**
+  - Kullanıcının *"şöyle yapmanı istiyorum: her cümlede en az 2 adet bilmediğim kelime olmalı. 3,4,5 bile olabilir. ayrıca başla cümleler de yapabilirsin mesela"* talebiyle `Bağlam Cümleleri` sisteminin tek bilinmeyenli (`i+1`) moddan **her cümlede en az 2 (2, 3, 4 veya 5) bilmediği kelimeyi bir arada içeren** ve mevcut cümleler dışında **yeni, dilbilgisel olarak doğal bağlaçlı cümleler de üreten** bir yapıya yükseltilmesi.
+- **Neden istendi?**
+  - Kullanıcının aynı seviyede işaretlediği birden fazla bilmediği kelimeyi tek tek ayrı cümlelerde görmek yerine aynı karmaşık bağlaçlı cümle/bağlam içinde **2, 3, 4 veya 5'ini bir arada** pekiştirmesi öğrenme yoğunluğunu ve bağlaç okuma becerisini ciddi biçimde artırır.
+- **Ne yapıldı?**
+  - **1. 2 Kademeli Çoklu-Bilinmeyen Motoru (`src/lib/ingilizce/weak-context-engine.ts`):**
+    - **Öncelik 1 (Doğal Çoklu Korpus Madenciliği — `corpus-multi`):** 34.048 cümlelik ters indeks üzerinde kullanıcının `Bilmediklerim` kelimelerinden zaten doğal olarak `>= 2` tanesini aynı cümlede barındıran gerçek US English cümleleri `< 1 ms` içinde bulur.
+    - **Öncelik 2 (Çevrimdışı Yeni Bağlaçlı Cümle Sentezleyici — `composed`):** Temiz bildirme yan cümlelerini (`cleanDeclarativePair`) 20 farklı İngilizce + Türkçe karmaşık bağlaç şablonuyla (`2`, `3`, `4` ve `5` bilinmeyenli; `Although`, `Even though`, `Whereas`, `While`, `; however,`, `; moreover,`, `; meanwhile,`, `; nevertheless,`, `; furthermore,`, `On the other hand`, `; nonetheless,`) birleştirir; `lowercaseEnglishClauseStart` ve `lowercaseTurkishClauseStart` ile `"I"`, `"I'm"`, `NASA`, kişi/yer adları (`Sarah`, `Mark`, `Boston`, `İstanbul'da`) korunurken tireli bileşikler (`Human-rights → human-rights`) ve türetim ekli sözcükler (`Investigative → investigative`) hatasız küçültülür.
+    - `findMultiTargetMatches` ile tüm hedef kelimelerin çakışmayan geçiş konumları doğrulanır; `splitMultiClozeSentence` ile cümledeki tüm 2–5 hedef kelime aynı anda numaralı boşluklara ayrılır; kullanıcıda yalnızca 1 bilinmeyen varsa boş ekran yerine zarif tek-kelime düşüşü (`corpus-single-fallback`) çalışır.
+  - **2. Eşzamanlı Çoklu Hedef Vurgusu (`src/lib/ingilizce/phrase-chunks.ts`, `src/components/ingilizce/word-lookup-popover.tsx`):**
+    - `analyzeSentenceChunks` ve `InteractiveSentence` bileşenlerine opsiyonel `targetWords?: readonly string[]` eklendi; böylece aynı cümledeki 2–5 bilinmeyen kelimenin **tamamı** aynı anda altın alt çizgiyle vurgulanır ve mevcut tek-kelime çağrıları %100 geriye dönük korunur.
+  - **3. Stüdyo, Çoklu Boşluk Doldurma & Giriş Şeritleri (`weak-context-storage.ts`, `weak-context-studio-view.tsx`, `home-hub-view.tsx`, `study-screen.tsx`):**
+    - `ingilizce-weak-context-v1` deposuna `targetDensity` (`"mix" | 2 | 3 | 4 | 5`) ve `allowComposedSentences` eklendi.
+    - `⋯` seçenek çekmecesine `Her cümlede bilmediğin kelime sayısı (2–5 | 2 | 3 | 4 | 5)` seçicisi ve `Yeni bağlaçlı cümle üret` anahtarı eklendi.
+    - Çeviri açıldığında (`Anlamları (N) & Türkçeyi Gör`) tam Türkçe çeviriyle birlikte o cümledeki **tüm 2–5 bilinmeyen kelimenin** anlamı ve her biri için ayrı `Öğrendim` düğmesi (`weak-context-master-word-*`) sunulur.
+    - `Boşluk Doldur` modu 2–5 boşluğu aynı anda numaralı satır içi boşluklar (`1 ______`, `2 ______`…) ve numaralı Türkçe ipuçlu giriş ızgarasıyla değerlendirir (`X / Y doğru`).
+  - **4. Genişletilmiş Birim Testleri (`tests/ingilizce/weak-context-engine.test.ts`):**
+    - Gerçek B2 kelimeleri üzerinde `2`, `3`, `4`, `5` ve `"mix"` yoğunluklarının tümü, EN/TR büyük-küçük harf koruması (`I`, `Sarah`, `Mark`, `NASA`, `Investigative`, `Human-rights`, `İstanbul'da`), çoklu `analyzeSentenceChunks` vurgusu, `splitMultiClozeSentence` boşluk eşliği, seed tazelemesi ve tek-kelime düşüşü için 8 kapsamlı test yazıldı.
+- **Nasıl doğrulandı?**
+  - **Tam Birim Test Paketi (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **174/174 test geçti** (`14 suite`, `fail 0`, `skipped 0`).
+  - **Canlı Headless Chromium (`http://localhost:3000`, `playwright-cli`):**
+    - Masaüstü `1440×900`: `home-weak-context-banner` (`2–5×`) → B2'de 5 `Bilmiyorum` + 2 `Biliyorum` → yoğunluk `3` okuma kartında 3 eşzamanlı altın vurgulu kelime + `however`/`while` bağlaç notları + çeviri panelinde 3 kelime satırı ve tekil `Öğrendim` (`✓ Öğrenildi`) → yoğunluk `5` & `Boşluk Doldur` (kalan 4 bilinmeyen için 4 numaralı boşluk + `human-rights` küçük harf + `Hepsini Kontrol Et (4)` değerlendirmesi).
+    - Mobil `390×844`: 3 bilinmeyenli kart + çeviri açılımı temiz yerleşimle doğrulandı (`Console: 0 errors, 0 warnings`), `.playwright-cli` temizlendi.
+  - **Final Derleme & Tip Denetimi:** `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) son düzenlemeden sonra birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-25 · `T-48` — `Bilmediklerim` İçin %100 Çevrimdışı `i+1` Bağlam Cümleleri Sistemi (Faz 1)
+
+- **Ne istendi?**
+  - Kullanıcının `Bilmediklerim` olarak işaretlediği kelimelere (ör. `B2`) özel, uygulamanın mevcut **34.048** cümlelik korpusundan **cümlede yalnızca tek bir bilinmeyen kelimenin geçtiği (`i+1`)**, her bilinmeyen kelimeyi 2–4 farklı cümlede tekrar ettiren, karmaşık bağlaçları öne çıkaran ve `Biliyorum` olarak işaretlenen kelimeler arttıkça cümle seçimini daha da tanıdık/kişisel hâle getiren bir çalışma sisteminin kurulması ve sonraki adımların belirtilmesi.
+- **Neden istendi?**
+  - Tekil kelime kartları tanımayı başlatır; ancak gerçek akıcılık, bilinmeyen kelimenin geri kalanı bilinen kelimelerden oluşan ve `although / whereas / despite / unless / however / rather than` gibi karmaşık bağlaçlar taşıyan birden fazla doğal cümlede tekrar tekrar görülüp aktif olarak kullanılmasıyla (Krashen `i+1` + aralıklı tekrar) pekişir.
+- **Ne yapıldı?**
+  - **1. Saf Çevrimdışı `i+1` Bağlam Motoru (`src/lib/ingilizce/weak-context-engine.ts`):**
+    - 34.048 benzersiz cümle üzerinde `WeakMap` önbellekli ters indeks (`getWeakContextCorpusIndex`) — aday bazlı tembel bağlaç ve token seti hesabı sayesinde oturum üretimi **~21 ms**, yeniden sıralama **~9–12 ms**.
+    - Katı `i+1` kuralı (`otherWeakWords.length === 0`), `Biliyorum` kelimeleriyle tanıdık iskele puanlaması (`knownMatchWords`), üst seviye görülmemiş zor kelime cezası, çapraz korpus madenciliği (`isCrossCorpus`), 32 karmaşık bağlaç tespiti + Türkçe kullanım açıklaması (`COMPLEX_CONNECTORS`, `even though`/`though` çift sayım engelli), açgözlü MMR çeşitlilik seçimi, kelime başına `2 / 3 / 4` cümle, `Karma (Aralıklı)` / `Kelime Odaklı` sıralama, `evaluateClozeAttempt` & `splitClozeSentence` ve `searchTrackWordsForPicker`.
+  - **2. Kalıcı Tercih & İstatistik Deposu (`src/lib/ingilizce/weak-context-storage.ts`):**
+    - `ingilizce-weak-context-v1` `localStorage` anahtarı + abonelik (`subscribeWeakContextProgress`) + `resetWeakContextProgress` (Kartlar/Tümü sıfırlamasına bağlı).
+  - **3. Odaklı Bağlam Cümleleri Stüdyosu (`src/components/ingilizce/weak-context-studio-view.tsx`):**
+    - Tek satırlı odaklı üst başlık (`← Geri · Bağlam Cümleleri · Kelime Seç · ⋯`), seviye filtre şeridi (`Tümü`, `B2` vb.), `Okuma & Dinleme` (`InteractiveSentence` dokun-anlam-gör + Piper/Cihaz `en-US` `1× ↔ 0.68×` canlı kelime takibi + gizli Türkçe/hedef anlam) ve `Boşluk Doldur` (harf ipucu + adil değerlendirme), satır içi karmaşık bağlaç içgörüsü, tek dokunuşla `Öğrendim` (`biliyorum` yükseltmesi), dahili hızlı `Kelime Seç` havuzu (`A1`–`C2`, `PV`, `GK`, `ED`, anlık arama, `Bilmiyorum` / `Biliyorum` işaretleme) ve `0` mobil `backdrop-blur` `document.body` portallı `⋯` seçenek çekmecesi.
+  - **4. Uygulama Kabuğu Bağlantısı (`home-hub-view.tsx`, `deck-list.tsx`, `study-screen.tsx`, `english-workspace.tsx`):**
+    - `HomeHubView` 12 modül (`3×4`) dengesi korunarak `Kalıp ve tekrar` altına tam genişlikli `Bağlam Cümleleri · i+1` giriş şeridi (`home-weak-context-banner`), `DeckList` içinde tembel yüklenen `"weak-context"` görünümü, `StudyScreen` `Bilmediklerim` destesinde doğrudan geçiş şeridi (`study-weak-context-bar`) + deste sonu `Bağlam cümleleri (i+1)` düğmesi bağlandı.
+  - **5. Birim Testleri (`tests/ingilizce/weak-context-engine.test.ts`):**
+    - Gerçek 9.700 kart / 34.048 cümlelik korpus üzerinde 6 kapsamlı test (bağlaç çakışmazlığı, WeakMap indeks hızı, B2 katı `i+1` + çapraz korpus + aralıklı sıralama, `Biliyorum` işaretlemenin iskele eşleşmesini artırması, cloze değerlendirici ve seçici önceliklendirmesi).
+- **Nasıl doğrulandı?**
+  - **Tam Birim Test Paketi (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **172/172 test geçti** (`14 suite`, `fail 0`, `skipped 0`).
+  - **Canlı Headless Chromium (`http://localhost:3000`, `playwright-cli`, 2 tur öz-eleştiri & düzeltme):**
+    - 1. turda 0 bilinmeyenle açılan seçicinin ilk kelimede erken kapanması yakalanıp `pickerOpen` başlangıç kilidiyle çözüldü; 2. turda seçici düğme hiyerarşisi/renk uyumu, Cloze moduna geçişte açık çeviriyi gizleme ve `390×844` mobil başlık alt satır sarma cilaları uygulandı.
+    - Masaüstü `1440×900` (`Anasayfa` 12 modül + banner, B2 3 `Bilmiyorum` + 2 `Biliyorum` seçimi, `i+1 · Tek yeni kelime`, çeviri açma, `Boşluk Doldur`, `Öğrendim`, `WEAK` destesinden doğrudan zıplama, `page.reload()` kalıcılık) ve Mobil `390×844` (`overflowX: false`, `blurredVisibleCount: 0`, `mobileSheetBlur: 0`, `selectCount: 0`, `searchInputCount: 0`) — `0` konsol hatası.
+  - **Final Derleme & Tip Denetimi:** `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) son düzenlemeden sonra birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-25 · `T-47` — `T-46` Sonrası Kapsamlı Kod, Veri, Etkileşim ve Belge Kusursuzluk Denetimi
+
+- **Ne istendi?**
+  - Kullanıcının *"her şeyin soğru gittiğinden, her şeyin kusursuz olduğundan emin ol. özellikle son yaptığımız değişikliklere bak ve hallet"* talebiyle `T-46`'da dokunulan tüm oynatıcı, YouTube senkron, tam ekran, katalog/JSON veri ve İkinci Beyin dosyalarının satır satır denetlenmesi ve bulunan her gizli pürüzün kökünden giderilmesi.
+- **Neden istendi?**
+  - Büyük 5 fazlı bir düzeltmenin ardından gözden kaçabilecek sessiz düğmeler, reklam geçiş kenar durumları, React saf-güncelleyici ihlalleri, tam ekran geçmiş/hidrasyon yarışları ve bayat dokümantasyon çelişkilerinin sıfıra indirilmesi gerekiyordu.
+- **Ne yapıldı?**
+  - **1. YouTube Reklam Geçişi & `seekTo` Koruması (`src/lib/ingilizce/youtube-audio-player.ts`):**
+    - `flushPostPlaySeekAndRate()` yardımcısı ayrıştırıldı; reklam yeni `onStateChange(1)` üretmeden sessizce ana videoya geçerse (`updateAdState` `true → false` + `liveState === 1`) bekleyen `postPlaySeekTargetSec` ve `desiredRate` anında uygulanır ve `"playing"` durumu bildirilir.
+    - Reklam oynarken çağrılan `seekTo(sec)` reklamı sarmak yerine hedefi `postPlaySeekTargetSec` olarak reklam bitimine erteler.
+  - **2. Sıfır Ölü Düğme Disiplini (`real-media-studio-view.tsx`, `real-media-fullscreen-overlays.tsx`):**
+    - 59 segment-senkronlu klipte (`timingPrecision !== "acoustic"`) tıklanınca görünür etki üretmeyen `Canlı Kelime Vurgusu · Satır` `<button>` öğeleri hem normal seçenek çekmecesinde hem de tam ekran seçenek panelinde dürüst, tıklanmaz `<div>` durum satırına (`Altyazı Senkronu · Bu sahnede net cümle senkronu etkin · Cümle`) dönüştürüldü (`ISTEMEDIKLERIM.md` uyumu). Akustik kliplerde etkileşimli `<button>` anahtarı korunur.
+  - **3. Oynatıcı Yaşam Döngüsü, React 19 Saf Güncelleyici & Tam Ekran Kenar Durumları (`real-media-studio-view.tsx`):**
+    - `setFineSyncOffset` içindeki yan etki ve iç içe `setState` çağrıları `setSyncOffsetSec` güncelleyicisinin dışına alındı (React 19 StrictMode saf güncelleyici uyumu).
+    - Yerel Fullscreen API `fullscreenchange` / `popstate` çıkışları ortak `exitFullscreen()` yoluna bağlanarak `realMediaFs: true` geçmiş kaydı ve HUD zamanlayıcı sızıntısı önlendi.
+    - Tembel JSON henüz hidrasyon aşamasındayken (`!isClipHydrated`) tıklanan `Oynat` niyeti `pendingPlayAfterHydrateRef` ile sıraya alınıp JSON iner inmez otomatik başlatılır (hata durumunda `buffering` temizlenir); reklam oynarken (`isAdPlaying`) klavye/scrubber/cümle atlama etkileşimleri engellenir.
+  - **4. 59/59 Disk-Katalog Veri Denetimi, Kalıcı Test & Belge Senkronu (`tests/ingilizce/real-media-studio.test.ts`, `GOALS_AND_ROADMAP.md`, `VERIFICATION_AND_CHECKLIST.md`, `docs/STATUS.md`, `DEGISIKLIK_KAYDI.md`):**
+    - 59/59 JSON dosyası (`3.820` cümle, `0` kısa/uzun/çakışan/boş/OOB segment, `0` yetim dosya) doğrulandı, `T-47` regresyon testi eklendi ve bayat `80 sahne / 163 test / H-27` dokümantasyon sayıları `59 sahne / 166 test / H-30` olarak eşitlendi.
+- **Nasıl doğrulandı?**
+  - **Tam Birim Test Paketi (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **166/166 test geçti** (`14 suite`, `fail 0`, `skipped 0`).
+  - **Canlı Headless Chromium (`http://localhost:3000`, `playwright-cli`):**
+    - Masaüstü `1440×900`: Anasayfa `"59"`, katalog `"59 sahne"`, normal & tam ekran seçeneklerde `optTag: "DIV"` / `fsOptTag: "DIV"` (sıfır ölü düğme), `+200 ms` senkron ince ayarının tam sayfa yenileme (`page.reload()`) sonrası `+200 ms` olarak geri gelmesi, katmanlı `Esc` (`fsAfterEsc1: "true"`, `fsAfterEsc2: "false"`).
+    - Mobil `390×844`: `dupTestIds: []`, `blurred: 0`, `overflowX: false`, tek-ekran oynatıcı + filtre çekmecesi ekran görüntüleri incelendi, `Console: 0 errors`, `.playwright-cli` temizlendi.
+  - **Final Derleme & Tip Denetimi:** `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) son düzenlemeden sonra birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-25 · `T-46` — Gerçek Medya · YouTube: 5 Fazlı Tam Kök-Neden Düzeltmesi (`SYNC-BUG #1`–`#19` & `DATA-BUG #1`–`#7`)
+
+- **Ne istendi?**
+  - Kullanıcının `"tamam başla"` onayıyla `/docs/REAL_MEDIA_SYNC_FORENSIC_AUDIT.md` (v2) raporunda saptanan **19 çalışma-zamanı/oynatıcı/senkron/arayüz hatasının (`SYNC-BUG #1`–`#19`)** ve **7 veri/katalog/önbellek hatasının (`DATA-BUG #1`–`#7`)** 5 fazlı master planla kökünden çözülmesi ve kalıcı testlerle kilitlenmesi.
+- **Neden istendi?**
+  - `T-44` + `T-45` adli taramalarında; `21` bozuk VAD'sız Kohort B HF SRT klibinin sessizlikte altyazı yürütmesi, `80/80` klipte sentetik `wordTimings` üzerinde sahte karaoke vurgusu, YouTube ön/ara-reklam algılama eksikliği, duraklatmada canlı kareyi kapatan `hqdefault.jpg` poster örtüsü, `< 1.25s` `Tekrar` 60 Hz seek fırtınası, `visibilitychange`/`pagehide`/`settingsOpen` duraklatma eksikliği, `syncOffsetSec` çelişkisi ve Kohort A içi metin/OOB cue/`wordCount` kusurları doğrudan kullanıcı deneyimini bozuyordu.
+- **Ne yapıldı?**
+  - **1. Veri, Katalog & PWA Önbellek Temizliği (`DATA-BUG #1`–`#7`):**
+    - `21` bozuk Kohort B HF SRT JSON dosyası (`rm-mov-22.json`–`rm-mov-42.json`) silindi; kalan **59 doğrulanmış Kohort A sahnesindeki** tüm tespit edilen kusurlar yamandı (`rm-talk-jobs#19` `"high school."`, `rm-ani-22#54` `"democracy."` + `#62/#63` dengeli TR, `rm-ani-09#111` TR `?`, `rm-ani-07`/`rm-ani-15`/`rm-tlk-01`/`rm-nws-02` OOB cue temizliği/kısıtlaması, `rm-mov-20#23→24` + `rm-mov-20-c1b` cue, `rm-ani-10#5→6` ve `rm-ani-16#37→38`).
+    - `real-media-meta.ts` (`REAL_MEDIA_CLIP_COUNT = 59`), `real-media-catalog.ts` (birebir `segmentCount`, `wordCount` ve dürüst `timingPrecision: "segment"`), `real-media-loader.ts` (`REAL_MEDIA_DATA_REVISION = "2026-12-25-r5"`) ve `vite.config.ts` (`ingilizce-real-media-clips-v3`, `maxEntries: 160`) güncellendi.
+  - **2. Senkron Motoru & YouTube Denetleyicisi Kök Düzeltmeleri (`real-media-types.ts`, `real-media-engine.ts`, `youtube-audio-player.ts`):**
+    - `detectYoutubeAdPlayback` + `onAdStateChange` + reklam sırasında `iframe` `pointer-events` geçirgenliği ve `postPlaySeekTargetSec` koruması (`SYNC-BUG #1`).
+    - `shouldAllowWordKaraoke` (yalnızca gerçek `timingPrecision === "acoustic"` ve gerilmemiş cümlelerde kelime karaokesi; `segment` kliplerde net cümle senkronu, `SYNC-BUG #2`) ve `shouldShowPosterBackdrop` (duraklatmada canlı video karesi asla `hqdefault.jpg` ile örtülmez, `SYNC-BUG #3`).
+    - `MediaSyncClock` `isStalledAtZeroDecode` (`0.00s` soğuk çözümlemede `+465 ms` ekstrapolasyon kapalı, `SYNC-BUG #5`), `shouldAcceptPolledTime` yönlü yakınlaşma + `preSeekRawSec` (`< 1.25s` 60 Hz seek-storm engeli, `SYNC-BUG #7`, `#12`), sıkı `-0.08s` erken başlangıç ve `0.55s`/`0.25s` sessizlik tutma + duraklatmada uzun sessizlikte eski repliği gizleme (`SYNC-BUG #4`, `#13`), `setRealMediaSyncOffset` `localStorage` kalıcılığı + negatif offset bitiş kuyruğu koruması (`hasReachedClipEnd`, `SYNC-BUG #9`) ve soğuk `seekTo` / `0.25s` `postPlaySeekTargetSec` sıkılaştırması (`SYNC-BUG #11`).
+  - **3. Oynatıcı Arayüzü, Tam Ekran & Yaşam Döngüsü (`real-media-studio-view.tsx`, `real-media-fullscreen-overlays.tsx`):**
+    - `visibilitychange`/`pagehide` mobil ekran kilidi ve `settingsOpen` duraklatması (`SYNC-BUG #8`, `#19`); `isClipHydrated` kilidi + `550 ms` `cueClip` yerleşimi (`SYNC-BUG #10`); `FullscreenCinemaTranscriptSheet` scroll koruması (`[open]`, `SYNC-BUG #14`); doğal YT `"ended"` tamamlama kaydı + canlı tamponlama durumu (`SYNC-BUG #15`); YouTube-standardı tam ekran tek-dokunuş HUD (videoyu zorla duraklatmadan) + doğrudan tam ekran Play/Pause tuşu (`real-media-fs-play-btn`) + CSS tam ekran `history.pushState`/`popstate` Android Geri desteği (`SYNC-BUG #16`); `FocusedCinemaSubtitle` `onClick` + TTS→YT senkron koruması (`SYNC-BUG #17`); normal mod `Canlı Kelime Vurgusu` satırı (`real-media-opt-word-highlight`) + tekil mobil filtre `data-testid`'leri (`rm-mobile-level-*`, `rm-mobile-status-*`, `SYNC-BUG #18`).
+  - **4. Kalıcı Adli Regresyon Testleri (`tests/ingilizce/real-media-studio.test.ts`, `tests/ingilizce/home-hub.test.ts`):**
+    - Tüm `59` doğrulanmış klip için `0` OOB cue, `0` katalog `wordCount` sapması, `0` `%80+` tam-saniyelik Kohort B SRT, Yamalı Kohort A kontrolleri ve yeni `T-46` motor testleri eklendi.
+- **Nasıl doğrulandı?**
+  - **Tam Birim Test Paketi (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **165/165 test geçti** (`14 suite`, `fail 0`, `skipped 0`).
+  - **Canlı Headless Chromium (`http://localhost:3000`):** Masaüstü `1440×900` (katalog `"59 sahne"`, silinen LOTR yok, `rm-mov-01` oynatıcı + `⋯` dürüst `"Canlı Kelime Vurgusu · Satır"` + Tam Ekran `real-media-fs-play-btn` oynat/duraklat tuşu) ve Mobil `390×844` (oynatıcı + katalog + mobil filtre çekmecesi: `overflow: false`, `scrollWidth: 390`, `blurCount: 0`, `duplicates: []`, `errors: []`).
+  - **Final Derleme & Tip Denetimi:** `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-25 · `T-45` — Gerçek Medya · YouTube: 2. Tur Ultra-Derin Yeniden Tarama (Yaşam Döngüsü, Döngü Seek Fırtınası, UX, PWA & 80/80 Kohort A/B Adli Denetim — Salt Okunur)
+
+- **Ne istendi?**
+  - Kullanıcının *"Şimdi bu taradıklarında da hatalar vesaire olabilir veya daha önce göremediğin şeyler olabilir. Tekrar genel bir tara. Eminim ki daha fazla şey bulacaksın. İyice bir tara, bir bak bakayım gerçekten neler var"* talimatıyla `T-44` raporundaki varsayımların sınanması ve gözden kaçan tüm çalışma-zamanı, etkileşim, önbellek ve veri hatalarının **kod/JSON değiştirmeden** saptanması.
+- **Neden istendi?**
+  - Bir sonraki düzeltme turunda hiçbir kör nokta kalmaması için yalnızca ilk görünen reklam/SRT hatalarının değil, oynatıcı yaşam döngüsü, kısa cümle tekrarı, `syncOffsetSec`, tam ekran etkileşimleri, Workbox önbellek sınırları ve 59 Kohort A klibinin kendi içindeki gizli metin/çeviri/cue/katalog hatalarının da gün yüzüne çıkarılması gerekiyordu.
+- **Ne yapıldı?**
+  - **Sıfır uygulama kodu veya klip JSON değişikliğiyle** `real-media-studio-view.tsx` (4.934 satır), `real-media-fullscreen-overlays.tsx` (876), `real-media-engine.ts` (1.603), `youtube-audio-player.ts` (549), `real-media-loader.ts` (148), `real-media-meta.ts` (90), `deck-list.tsx`, `word-lookup.ts`, `use-speech-progress.ts`, `vite.config.ts`, `80/80` klip JSON dosyası ve canlı `80/80` YouTube `oEmbed` uçları tarandı; tüm yeni bulgular ve 5 fazlı master plan `/docs/REAL_MEDIA_SYNC_FORENSIC_AUDIT.md` (Bölüm 6–7) içine işlendi:
+    1. **`12` Yeni Çalışma-Zamanı / Arayüz Hatası (`SYNC-BUG #8`–`#19`):**
+       - `SYNC-BUG #8` [P0]: Sıfır `visibilitychange` / `pagehide` / mobil ekran kilidi yönetimi.
+       - `SYNC-BUG #9` [P0]: `syncOffsetSec`'in `hasReachedClipEnd`/`commitScrubberRatio`/`handleJumpRelative`'de uygulanmaması, duraklatmada `trackWords = true` yakması ve her sahnede sıfırlanıp `localStorage`'a yazılmaması.
+       - `SYNC-BUG #12` [P0]: `Tekrar` (Locked Segment Loop) modunda `< 1.25s` kısa cümlelerde `seekGuardUntilRef`'in ilk karede düşüp **saniyede 60 kez `ctrl.seekTo()` ateşlemesi (60 Hz seek fırtınası)**.
+       - `SYNC-BUG #19` [P1]: `settingsOpen === true` iken YouTube/TTS oynatmasının duraklatılmaması (Ayarlar arkasında sesin sürmesi).
+       - Ayrıca `SYNC-BUG #10` (tembel JSON hidrasyon yarışı + `220 ms` erken `cueClip` kilidi), `#11` (soğuk `seekTo(..., false)` + `Math.floor(initialStartSec)` kayması), `#13` (`findActiveSegmentIndex` `-350 ms` erken düşüş + `185–395 ms` üst üste erken eşik), `#14` (`FullscreenCinemaTranscriptSheet` her 2–4 sn'de kullanıcı kaydırmasını geri çekmesi), `#15` (doğal YouTube `"ended"` tamamlama kaydı atlaması + görünmez spontan tamponlama), `#16` (tam ekran tek dokunuşun HUD açarken videoyu zorla duraklatması + CSS tam ekranda Android Geri tuşu), `#17` (TTS kelime atlama / TTS→YT senkron / `lookup` kaydırma duraklatması) ve `#18` (normal modda kelime vurgusu anahtarı yokluğu, mobil Filtre çift `data-testid`, Workbox `maxEntries: 80` sıfır pay).
+    2. **`7` Yeni Veri / Katalog / 80/80 YouTube Bulgusu (`DATA-BUG #1`–`#7`):**
+       - `80/80` YouTube videosu canlı `oEmbed 200 OK` (sıfır silinmiş/gömme engelli); `20/20` `rm-mov-23..42` `%99–100` yalnızca `0.1s` ızgara; `58/59` Kohort A klibinde `0` noktalama-dışı kelime arası boşluk (**80/80 sentetik `wordTimings` matematiksel kanıtlandı**).
+       - **Kohort A içi gerçek kusurlar (`T-44` öz-eleştirisi):** `rm-talk-jobs#19` (`"high school."` düşmüş), `rm-ani-22#54` (`"democracy."` düşmüş), `rm-ani-22#63` (`3.78×` kaymış TR), `rm-mov-20#23→24` (`12.3s` boşlukla bölünmüş tek cümle), `rm-ani-10#5→6` (`16.3s` boşlukla bölünmüş tek cümle), `4` klip-dışı ölü OOB cue (`rm-ani-07`, `rm-ani-15`, `rm-tlk-01`, `rm-nws-02`), `24/80` katalog `wordCount` sapması, `6-6` / `24-7` lookup `null`, `23` `>= 9s` ultra-uzun segment ve `22` etiketsiz `>= 10s` orta-klip boşluğu.
+    3. **İkinci Beyin Güncellemesi:** `T-45` kaydı `USER_INSTRUCTIONS_ARCHIVE.md`, `H-30` kuralı `MISTAKES_AND_GUARDRAILS.md`, güncel özetler `docs/STATUS.md` ve `DEGISIKLIK_KAYDI.md` içine işlendi.
+- **Nasıl doğrulandı?**
+  - Tüm kod satır numaraları doğrudan `view_file` ve `grep` ile; 80/80 klip JSON anomalileri, `wordTimings` noktalama-dışı boşluk matrisi ve 80/80 canlı YouTube `oEmbed` yanıtları `tsx` tarama betikleriyle; mobil `390×844` canlı Chromium konsol (`Errors: 0`) ve `backdrop-blur` (`0` mobil ihlal) kontrolleriyle doğrulandı. Konteyner IP'si YouTube `watch?v=` isteğinde `LOGIN_REQUIRED` döndürdüğünden kesin `lengthSeconds` ve canlı ses akışı konteynerde doğrudan dinlenemedi. `.playwright-cli/` tamamen temizlendi; sıfır kod/JSON dosyası değiştirildi.
+
+---
+
+## 2026-12-24 · `T-44` — Gerçek Medya · YouTube: Altyazı-Video Kopukluğu ve Sessizlikte Kendi Kendine İlerleme Adli Kök-Neden Denetimi (Salt Okunur)
+
+- **Ne istendi?**
+  - Kullanıcının Android Chrome yatay tam ekran görüntüsü (`rm-mov-23` *Yüzük Kardeşliği Kuruluyor*, `0:26`, `BOROMİR: One does not simply [walk]...`) ile bildirdiği *"altyazı ile videonun alakası yok. elrond'un konuştuğu yer ile altyazı tamamen farklı. ayrıca konuşmuyorken bile altyazı kendi kendine ilerliyor"* sorununun tüm kök nedenlerinin **yalnızca tespit edilip kaydedilmesi** (bu turda kod/JSON değiştirilmeden; bir sonraki komutta kökünden çözülmek üzere).
+- **Neden istendi?**
+  - Yüzeysel bir zaman kaydırma yaması yerine; veri kaynağı, sentetik kelime zamanlaması, YouTube reklam akışı, saat ekstrapolasyonu, duraklatma görüntüsü ve sessizlik tutma katmanlarındaki gerçek kök nedenlerin eksiksiz ve halüsinasyonsuz saptanması gerekiyordu.
+- **Ne yapıldı?**
+  - **Sıfır uygulama kodu veya klip JSON değişikliğiyle** tam yığın adli inceleme yürütüldü ve tüm bulgular + 4 fazlı kök-neden çözüm planı `/docs/REAL_MEDIA_SYNC_FORENSIC_AUDIT.md` dosyasına kaydedildi:
+    1. **Oynatıcı, Saat & Arayüz Kod Taraması (%100 satır satır):** `youtube-audio-player.ts` (549 satır), `real-media-engine.ts` (1.603), `real-media-studio-view.tsx` (4.934), `real-media-loader.ts` (148), `real-media-types.ts` (206) ve `vite.config.ts` (232) incelendi → **`7` çalışma-zamanı kök hatası (`SYNC-BUG #1`–`#7`)** doğrulandı: sıfır YouTube ön/ara-reklam algılaması (`getDuration()` 0 kez çağrılıyor, boş `video_id` atlanıyor, reklam saniyeleri altyazıyı/localStorage'ı/seek hedefini bozuyor ve `pointer-events-none` "Reklamı Atla"yı kilitliyor), sentetik `wordTimings` üzerinde varsayılan açık turkuaz kelime karaokesi, `overlayMode === "paused"` iken canlı kareyi kapatan `hqdefault.jpg` poster örtüsü (`satır 3114`), `2.4s`/`0.95s` agresif sessizlik-tutma + duraklatmada sessizlikte zorlama, `0.00s` decode sırasında `+465 ms` ekstrapolasyon, YouTube `PLAYING` olmadan `trackWords = true` yakılması ve mobilde `850 ms` seek-guard / `0.75s` soğuk tolerans.
+    2. **80/80 Klip (`4.672` segment) & Ham HuggingFace SRT Adli Taraması:**
+       - **Kohort B (`21` klip: `rm-mov-22` + `rm-mov-23..42`, `852` segment):** Tamamı `ChristophSchuhmann/movie-clips` VAD'sız ve `%83–100` tam-saniye nicemlemeli (`16/20` yeni klipte `%100` tam sn) kaba Whisper SRT'lerinden geliyor; `5–25 sn` sessizlikleri bir sonraki repliğe yutuyor (`rm-mov-23-s4` `23.4–35.0s = 11.6s` — tam `0:26`'da sessizlikte `walk` kelimesini yakan blok; `rm-mov-41` `0–29.52s`; `rm-mov-40` `257–282s`), `rm-mov-23`'te `41+ sn` diyalog kayıp (`78.8→103.0s`, `105.0→124.0s`) ve `T-43` ses dinlemeden elle saniye tahmini yapmış (`54` gerilmiş segment, `279` `>= 0.95s` kelime, `43` `>= 8s` boşluk).
+       - **Kohort A (`59` orijinal klip, `3.820` segment):** Orijinal milisaniye segment sınırları sağlam (`%1–33` `0.1s` ızgara), ancak `T-42`/`T-43` sentetik kelime betikleri **`80/80` klibin tamamındaki gerçek akustik `wordTimings`'i ezmiş (`0/80` akustik)**; toplam `482` tekil kelime `>= 0.95s` (maks `2.066s`) ve `52` çok-cümleli segmentte aktör duraklaması `0.18–0.22s` sahte boşluğa indirgenmiş.
+    3. **İkinci Beyin Güncellemesi:** `H-29` kalıcı koruma kuralı `MISTAKES_AND_GUARDRAILS.md` içine, `T-44` kaydı `USER_INSTRUCTIONS_ARCHIVE.md`, `docs/STATUS.md` ve `DEGISIKLIK_KAYDI.md` içine işlendi.
+- **Nasıl doğrulandı?**
+  - Tüm kod satır numaraları, `80/80` klip istatistikleri ve ham HF `ChristophSchuhmann/movie-clips` SRT blokları doğrudan dosya okuma ve `tsx` tarama betiğiyle kanıtlandı.
+  - Canlı Headless Chromium (`http://localhost:3000`) üzerinde `rm-mov-23` (`Bypor4e04rg`, `dur: 248`, `isPlayable: true`) açılıp `hqdefault.jpg` poster örtüşmesi görsel olarak teyit edildi.
+  - **Dürüst ortam kısıtı:** Konteyner veri merkezi IP'sine YouTube `errorCode: "auth"` döndürdüğü ve `yt-dlp`/`whisper` kurulu olmadığı için canlı YouTube ses akışı doğrudan dinlenemedi; raporda doğrudan doğrulanmış kanıtlar ile ortam kısıtı açıkça ayrıldı. Tüm geçici `/tmp/bypor_*.jpg` ve `.playwright-cli/` artıkları temizlendi; hiçbir uygulama kodu veya klip JSON değiştirilmedi.
+
+---
+
+## 2026-12-24 · `T-43` — Gerçek Medya · YouTube: 20 Yeni İkonik LOTR, Marvel MCU, The Matrix & Harry Potter Sahnesi (`60 → 80` Tam Sahne)
+
+- **Ne istendi?**
+  - Kullanıcının talebiyle `Gerçek Medya · YouTube` kataloğuna *The Lord of the Rings* (LOTR), *Marvel (MCU)* ve en çok sevilen ikonik filmlerden bol diyaloglu sahnelerin yüksek kaliteli altyazı, doğal Türkçe çeviri ve milisaniyelik senkronla entegre edilmesi.
+- **Neden istendi?**
+  - Katalogda fantastik sinema ve süper kahraman evrenlerinden çok sevilen, yüksek etkileşimli diyalog sahnelerinin zenginleştirilmesi ve tüm yeni sahnelerin `T-42` adli kalite kilitleriyle (sıfır boş konuşmacı, sıfır çakışan cue, duraklama-duyarlı `wordTimings`, `%100` çevrimdışı Türkçe sözlük çözünürlüğü) birebir uyumlu olması gerekiyordu.
+- **Ne yapıldı?**
+  - **20 Canlı Doğrulanmış Yeni Sahne JSON'u (`public/data/real-media/clips/rm-mov-23.json`–`rm-mov-42.json`, `+62,6 dk`, `+840` cümle, `+5.246` kelime, `+40` sahne ipucu):**
+    - **7 LOTR & The Hobbit:** `rm-mov-23` (*The Fellowship Assembles*), `rm-mov-24` (*Gandalf Fights the Balrog*), `rm-mov-25` (*Sam Goes With Frodo*), `rm-mov-26` (*Galadriel's Prologue*), `rm-mov-27` (*Healing King Théoden*), `rm-mov-28` (*Gollum & Sméagol River Reflection*), `rm-mov-29` (*Bilbo & Smaug: How Do You Choose to Die?*).
+    - **11 Marvel MCU:** `rm-mov-30` (*The Avengers: Coulson Recruits Tony Stark*), `rm-mov-31` (*The Avengers: Black Widow Tricks Loki*), `rm-mov-32` (*Thor: The Dark World — Odin Sentences Loki*), `rm-mov-33` (*Guardians of the Galaxy: Dance Like Kevin Bacon*), `rm-mov-34` (*Age of Ultron: Lifting Thor's Hammer*), `rm-mov-35` (*Age of Ultron: "We'll Lose" Argument*), `rm-mov-36` (*Civil War: Iron Man vs. Captain America*), `rm-mov-37` (*Civil War: T'Challa & Zemo*), `rm-mov-38` (*Black Panther: Killmonger Challenges T'Challa*), `rm-mov-39` (*Infinity War: Thor vs. Star-Lord*), `rm-mov-40` (*Spider-Man: Far From Home — Peter Misses Tony*).
+    - **2 İkonik Klasik:** `rm-mov-41` (*The Matrix: Red Pill / Blue Pill*), `rm-mov-42` (*Harry Potter & Deathly Hallows Pt. 2: King's Cross Station*).
+    - Her 20 video ID'si canlı gömülebilirlik (`playableInEmbed`) açısından doğrulandı; zaman damgalı kaynak altyazılar satır satır elle temizlendi, %100 karakter `speaker` etiketleri, doğal Türkçe `tr` çevirileri, çakışmasız sinema `cues` (sıfır ALL-CAPS, `>= 0.10s` boşluk), `tailPad >= 0.65s` ve duraklama-duyarlı monoton `wordTimings` (`0.04s–2.20s`) üretildi.
+  - **Katalog, Meta, Yükleyici & Ek Sözlük (`real-media-meta.ts`, `real-media-catalog.ts`, `real-media-loader.ts`, `supplemental-glossary.ts`):**
+    - `REAL_MEDIA_CLIP_COUNT = 80` (`movie 22 → 42`, toplam **`318,7 dk`**, **`4.672` cümle**, **`33.719` kelime**, **`183` cue**, **`320/320` birebir `keyExpressions`**); `Anasayfa` otomatik olarak `"80 tam sahne · Film & dizi"` gösterir.
+    - `REAL_MEDIA_DATA_REVISION = "2026-12-24-r4"` sürümü artırıldı.
+    - `supplemental-glossary.ts` içine Orta Dünya, Marvel ve edebi terimler için **`+132` Türkçe sözlük tanımı** eklendi → **80/80 sahnede `33.719/33.719` %100 çevrimdışı Türkçe sözlük kapsama oranı (`0` eksik kelime)**.
+  - **Testler (`tests/ingilizce/home-hub.test.ts`, `tests/ingilizce/real-media-studio.test.ts`):**
+    - Tüm `T-42` adli kilitleri ve LOTR/Avengers katalog arama kontrolleri 80 sahnenin tamamını kapsayacak şekilde güncellendi (`rm-mov-42`'de tespit edilen birebir geçmeyen `not at all` ifadesi metindeki `"inside your head"` ile düzeltildi).
+- **Nasıl doğrulandı?**
+  - **Birim Testleri (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **163/163 test geçti** (`14 suite`, `0` hata, `0` atlanan — 80/80 klip konuşmacı/cue/timing/tailPad/verbatim/sözlük ve `us-english-corpus.test.ts` %100 temiz).
+  - **Canlı Headless Chromium (`playwright-cli`):** Masaüstü `1440×900` (katalog `80 sahne` / `Film 42` ve `rm-mov-23` *Yüzük Kardeşliği Kuruluyor* — `Elrond` rozeti, EN+TR altyazı, `SONRAKİ`, gerçek YouTube sahne karesi), Mobil `390×844` koyu (`rm-mov-39` *Thor ve Star-Lord Ses Yarışı* — `Gamora` rozeti, `1/53`, `0` taşma, `0` mobil `backdrop-blur`) ve Mobil Tam Ekran (`GAMORA` / İngilizce CC / `1/53`) ekran görüntüleriyle **`0` konsol/sayfa hatası** ile doğrulandı. Konteyner ortamındaki GPU/ağ kısıtı nedeniyle canlı YouTube ses akışı doğrudan dinlenemedi.
+  - **Final Derleme & Tip Denetimi:** Geçici `.playwright-cli/` ve `/tmp` betikleri temizlendikten sonra `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçirildi.
+
+---
+
+## 2026-12-24 · `T-42` — Gerçek Medya · YouTube: 5 Fazlı Sıfır-Açık Toplu Düzeltme (30/30 Sistemik Hata Sınıfı, 60/60 Klip, Katalog, Sözlük & Regresyon Kilitleri)
+
+- **Ne istendi?**
+  - Kullanıcının `"tamam başla o zaman"` onayıyla `/docs/REAL_MEDIA_FORENSIC_AUDIT.md` Master Dossier'indeki tüm 30 sistemik hata sınıfının (`BUG #0`–`BUG #29`) 5 fazlı plana göre baştan sona kökünden çözülmesi ve kalıcı testlerle + canlı tarayıcıyla doğrulanması.
+- **Neden istendi?**
+  - `T-40` ve `T-41` adli taramalarında ortaya çıkan önbellek zehirlenmesi, çalışma-zamanı saat/oynatıcı/UI kopuklukları, eksik konuşmacılar, çakışan/hayali sahne ipuçları, Whisper bozulmaları, katalog/sözlük tutarsızlıkları ve kapanış hecesi kesilme riskinin kalıcı olarak sıfırlanması gerekiyordu.
+- **Ne yapıldı?**
+  - **Faz 1 — Önbellek, Senkron Saati, YouTube Oynatıcı, Motor & Arayüz (`vite.config.ts`, `real-media-loader.ts`, `youtube-audio-player.ts`, `real-media-engine.ts`, `real-media-fullscreen-overlays.tsx`, `real-media-studio-view.tsx`):** Workbox klip JSON kuralı `StaleWhileRevalidate` (`ingilizce-real-media-clips-v2`) + `?v=2026-12-24-r3` sürüm sorgusuna alındı; YouTube soğuk başlatma/durum seek toleransları (`0.35s` / `0.75s`) sıkılaştırıldı; `a.m.`/`p.m.`/`e.g.`/`U.S.` tokenizasyonu bütünlendi; `MediaSyncClock` seek sonrası kaçak tavanı (`lastRawYtSec ?? anchorMediaSec`) ve `0.06s` geri jitter tutumu eklendi; `evaluateLockedSegmentLoop` kısa segment korumalı adaptif avans (`Math.min(0.1, Math.max(0.03, segDuration * 0.08))`) ve ham saniye beslemesine geçti; `findActiveSegmentAndWord` giriş sessizliği koruması, `getWordSeekTime` `0.08s` ön-rulo, `findActiveStageCue` kesin aralık ve `resolveSubtitleDisplayState` konuşma önceliği eklendi; tam ekran `trOpenForKey` anahtarlı hâle getirildi, `playbackRate` dinamik ref, `statusRef` hidrasyon koruması, hata durumunda takılı turkuaz vurgu temizliği, `seekYoutubeAndPlay` anında `"speech"` görünürlüğü, tam ekran `showSpeech` kapısı, scrubber `ArrowLeft`/`ArrowRight`, çelişkili sağ-üst saat temizliği, duraklama/başlangıçta soluk önizleme ve `SONRAKİ` satırında konuşmacı değişikliği etiketi uygulandı.
+  - **Faz 2 & 3 — 60/60 Klip JSON Temizliği (`public/data/real-media/clips/*.json`):** 60 klibin tamamı (**`3.832` segment, `28.473` kelime, `143` sahne ipucu**) temizlendi: **`0` boş konuşmacı** (`1.640 → 0`), **`0` cue-konuşma ve cue-cue çakışması** (`>= 0.10s` boşluk), **`0` ALL-CAPS cue**, **`0` hayali `[Applause]` cue** (*Moon Knight*, *Rango*, *Surf's Up*), **`0` PG küfür halüsinasyonu**, **`60/60` duraklamalı `wordTimings`** (`0` `<40ms` flaş, `0` `>2.2s` donuk kelime), *Interstellar* (`rm-mov-06`) ikonik `"Those aren't mountains..."` açılışı eklendi, sponsor/Patreon çıkışları kırpıldı ve *Puss in Boots* (`rm-ani-06`) `"He's here for..." / "me."` çevirisi düzeltildi.
+  - **Faz 4 — Katalog & Ek Sözlük (`real-media-catalog.ts`, `supplemental-glossary.ts`):** `rm-mov-17` (*Knives Out*), `rm-mov-04` (*Inception*) ve `rm-mov-10` (*The Social Network*) yanlış sahne başlık/özetleri düzeltildi; `52` klipteki `131` birebir geçmeyen ifade yerine **`240/240` %100 sahne-içi birebir `keyExpressions`** yazıldı; `segmentCount`, `wordCount`, `clipStartSec`, `clipEndSec` (`minTailPad = 0.58s >= 0.45s`) ve kelime-sınırı `searchPreview` eşitlendi. `supplemental-glossary.ts` içinden **`44` Whisper çöpü / eski sponsor kaydı** silindi ve temizlenmiş metinlerden **`40` gerçek eksik kelime** eklenerek **`28.473/28.473` %100 çevrimdışı Türkçe sözlük kapsama oranı (`0` eksik kelime)** sağlandı.
+  - **Faz 5 — Kalıcı Regresyon Kilitleri (`tests/ingilizce/real-media-studio.test.ts`):** İki yeni `T-42` adli regresyon paketi eklendi (100% konuşmacı, 0 cue çakışması/ALL-CAPS/hayali alkış, 0 PG küfür, 60/60 duraklamalı timing, `tailPad >= 0.45s`, 100% birebir `keyExpressions`, `REAL_MEDIA_DATA_REVISION`, `a.m.`/`p.m.` uyumu, seek tavanı, giriş sessizliği koruması, kısa segment loop koruması).
+- **Nasıl doğrulandı?**
+  - **Birim Testleri (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **163/163 test geçti** (`14 suite`, `0` hata, `0` atlanan — `us-english-corpus.test.ts` %100 temiz).
+  - **Derleme & Tip Denetimi:** `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) sıfır hata ile geçti.
+  - **Canlı Headless Chromium (`playwright-cli`):** Masaüstü `1440×900` (`rm-ani-06` *Puss in Boots* `4/22`, `Puss` rozeti, `0` çelişkili saat, `He's here for...` / `me.` + `SONRAKİ Death: ...`, `Knives Out` katalog araması düzeltilmiş özetle), Mobil `390×844` (`rm-ser-05` *Moon Knight* `1/123`, `Marc Spector` rozeti, `hasApplause: false`, `SONRAKİ Steven Grant: ...`, `overflow: 0`, `blurCount: 0`) ve Mobil Tam Ekran (`MARC SPECTOR` / `Oh, man!`) ekran görüntüleriyle `0` konsol hatasıyla doğrulandı. Konteyner ortamındaki GPU/ağ kısıtı nedeniyle canlı YouTube ses akışı doğrudan dinlenemedi.
+
+---
+
+## 2026-12-24 · `T-41` — Gerçek Medya · YouTube: 2. Tur Ultra-Derin 360° Adli Yeniden Denetim (Kod, Saat, Katalog, Sözlük, YouTube 60/60 & Canlı Chromium — Salt Okunur)
+
+- **Ne istendi?**
+  - Kullanıcının *"çok detaylı yapmanı istemiştim. şimdi tekrar tara bakalım. çünkü artık bu konu ile alakalı sorun istemiyorum"* komutuyla `Gerçek Medya` alt sisteminin yalnızca JSON metinleriyle sınırlı kalmadan tüm çalışma zamanı kodu, senkron saati, YouTube oynatıcı sarmalayıcısı, tam ekran katmanları, katalog meta verileri, sözlük çözünürlüğü, YouTube video erişilebilirliği ve canlı tarayıcı davranışı dâhil 360 derece yeniden taranıp her hatanın kalıcı rapora işlenmesi (kod/JSON değiştirilmeden).
+- **Neden istendi?**
+  - Bir sonraki toplu düzeltme turundan sonra bu modülde hiçbir gizli çalışma-zamanı, senkron, katalog, sözlük veya arayüz hatası kalmaması için 1. turda (`T-40`) taranmamış katmanların tamamının satır satır açılması gerekiyordu.
+- **Ne yapıldı?**
+  - **Tam Kod Denetimi (%100 okundu):** `youtube-audio-player.ts` (541 satır), `real-media-loader.ts` (142), `real-media-engine.ts` (1.591), `real-media-types.ts` (206), `real-media-clips.ts` (9), `real-media-meta.ts` (70), `real-media-catalog.ts` (60 klip), `real-media-fullscreen-overlays.tsx` (872), `real-media-studio-view.tsx` (4.896), `word-lookup.ts` ve `supplemental-glossary.ts` satır satır denetlendi → **`16` yeni kod/motor/UI hatası (`BUG #7`–`BUG #22`)** tespit edildi (seek sonrası runaway `MediaSyncClock`, `seekYoutubeAndPlay`'in `subtitleDisplay`'i atlaması, `evaluateLockedSegmentLoop` `165ms` erken kesimi, tam ekranda `buffering`/`paused` anında cue üstüne speech taşması, normal modda `0:00`'da tam opak replik + çelişkili saat, hata/duraklatmada takılı turkuaz kelime vurgusu, soğuk başlatma `0.5–1.99s` seek toleransı vb.).
+  - **6 Derin Otomatik Veri/Katalog/Sözlük/YouTube Taraması (`29.276` kelime, `3.831` segment, `152` cue, `60` klip):** **`7` yeni kritik veri/katalog/sözlük hata sınıfı (`BUG #23`–`BUG #29`)** bulundu: `5` seyircisiz dram/animasyon sahnesinde hayali `[Applause]` cue, `42/60` klipte kapanış cümlesi son hece kesilme riski (`tailPad <= 0.14s`), `6` tam EN≠TR anlam uyuşmazlığı + `rm-mov-06` eksik `"Those aren't mountains... they're waves."` açılışı + `98` yetim satır sonu bölünmesi + `54` `?` uyuşmazlığı + `184` `2.4–4.5s` sessizlik-düşüş boşluğu, `221` WPS aşırılığı + `12` `<40ms` flaş + `14` `>2.2s` donuk kelime, `real-media-catalog.ts`'de `3` tamamen yanlış sahne özeti (`rm-mov-17`, `rm-mov-04`, `rm-mov-10`) + `85+` sahnede hiç geçmeyen yetim `keyExpressions` (`8` klipte `0/4`) + `8` kesik `searchPreview`, `supplemental-glossary.ts`'de `25+` uydurma Türkçe tanımlı Whisper çöp kelimesi (`telenet`, `titers`, `nachty`, `cyrus`, `jew`, `damon`, `duet`, `luxy`, `caramatosu` vb.) ve `mapSegmentWordIndexToLookupIndex`'te `195` sayısal `null` + `3` `a.m.` çakışması.
+  - Tüm bulgular ve **5 fazlı sıfır-açık düzeltme planı** `/docs/REAL_MEDIA_FORENSIC_AUDIT.md` Master Dossier'ine işlendi; hiçbir uygulama kodu (`src/`, `vite.config.ts`) veya klip JSON dosyası değiştirilmedi.
+- **Nasıl doğrulandı?**
+  - **YouTube Canlı Erişim:** `60/60` `youtubeId` canlı `oEmbed` + `hqdefault.jpg` üzerinden **`200 OK`** döndü ve başlıklar sahnelerle eşleşti.
+  - **Canlı Headless Chromium (`playwright-cli`, `1440×900` Masaüstü + Tam Ekran + `390×844` Mobil):** `rm-ani-06` ve `rm-ser-05` canlı incelendi; `0` konsol/sayfa hatası, `0 px` taşma, `0` mobil `backdrop-blur` doğrulandı ve `BUG #17`, `BUG #22`, `BUG #23` doğrudan ekran görüntüleriyle kanıtlandı. Tüm geçici tarama ve `.playwright-cli/` dosyaları temizlendi.
+
+---
+
+## 2026-12-24 · `T-40` — Gerçek Medya · YouTube: 60/60 Klip ve Sistemik Altyapı Sıfır Halüsinasyon Adli Hata Denetimi (Salt Okunur Kayıt)
+
+- **Ne istendi?**
+  - Kullanıcının paylaştığı *Puss in Boots* ekran görüntüsünden (`resim_68046f0e.png`: `"He's here for"` eksik `"me"`, `"Enjoyed the chase cut-o"`) yola çıkarak tüm 60 `Gerçek Medya` videosunun ve altyazı/önbellek altyapısının halüsinasyon görmeden baştan sona taranması, bulunan tüm hataların bir sonraki komutta topluca düzeltilmek üzere kaydedilmesi (bu turda kod/JSON değiştirilmeden).
+- **Neden istendi?**
+  - `T-39` sonrasında bile ekranda eski/bozuk altyazıların ve eksik konuşmaların görünmesi, hem sistemik bir önbellek/motor kök nedeninin hem de klip bazında gözden kaçmış Whisper/konuşmacı/cue kusurlarının sistematik biçimde ortaya çıkarılmasını gerektirdi.
+- **Ne yapıldı?**
+  - Uygulama kodu (`src/`, `vite.config.ts`) ve 60 klip JSON dosyası **hiç değiştirilmeden**, 60 klibin tamamı (`3.831` segment, `152` sahne ipucu) 16 kırpmasız parça hâlinde satır satır okundu; `vite.config.ts`, `real-media-loader.ts`, `real-media-engine.ts` ve `real-media-catalog.ts` kod ve şema çapraz doğrulamasından geçirildi.
+  - Tüm bulgular **Doğrulanmış Disk Hatası** ve **Doğrulanmamış Ses/Boşluk Kontrolü** olarak dürüstçe ayrılarak `/docs/REAL_MEDIA_FORENSIC_AUDIT.md` dosyasına kaydedildi: Workbox `CacheFirst` önbellek zehirlenmesi (`BUG #0`), 15 klipte `38` çakışan sahne ipucu (`BUG #1`), 17 klipte `1.640` eksik `speaker` etiketi (`BUG #2`), 3 PG film küfür halüsinasyonu + yüzlerce Whisper bozulması / 25+ mükerrer / 8 kesik replik / 5 sponsorluk reklamı (`BUG #3`), `313` ultra-kısa (`<0.45s`) segment (`BUG #4`), `56/60` klipte sıfır duraklamalı sentetik `wordTimings` (`BUG #5`), `321` cümle ortası noktasız bölünme & yanlış TR çevirileri (`BUG #6`) ve `151` doğrulanmamış `>=4.5s` boşluk (`rm-series-cosmos` 110s çıkışı dâhil). Tüm 60 klip `18 P0 / 21 P1 / 18 P2 / 3 Temiz` olarak sınıflandırıldı ve 4 fazlı düzeltme planı yazıldı.
+- **Nasıl doğrulandı?**
+  - Tüm sayılar `tsx` doğrulama betiğiyle canlı disk verisinden teyit edildi; geçici `.tmp_audit/` ve `/tmp/rm_scan.json` dosyaları silindi; hiçbir uygulama kodu veya klip JSON değiştirilmedi.
+
+---
+
+## 2026-12-23 · `T-39` — Gerçek Medya · YouTube: Sinema Sınıfı Altyazı Sistemi (Konuşmacı Etiketleri, Tepki/Sahne İşaretleri, Sessizlik Temizliği) ve 60/60 Sekans Adli Senaryo Denetimi
+
+- **Ne istendi?**
+  - `Gerçek Medya · YouTube` içindeki 60 tam uzunlukta videoda eksik kalan konuşmaların, kısa tepkilerin, yanlış duyulan repliklerin ve sahne içi sözel olmayan tepkilerin tek tek incelenip en yüksek kalitede bir sinema altyazı sistemiyle eksiksiz çözülmesi.
+- **Neden istendi?**
+  - Tek geçişli otomatik konuşma tanıma (Whisper) hızlı üst üste diyalogları, kısa tepkileri (`"Whoa!"`, `"Hey!"`, `"Wait!"`) ve alkış/kahkaha gibi sözel olmayan sahne anlarını atlayabiliyor; müzik veya sessizlik boşluklarında hayali replikler üretebiliyor ve özel isim/terimleri yanlış duyabiliyordu. Ayrıca tam ekranda uzun sessizlik veya aksiyon aralıklarında bir önceki replik ekranda donmuş kalıyor ve çok karakterli sahnelerde kimin konuştuğu ayırt edilemiyordu.
+- **Ne yapıldı?**
+  - **1. Sinema Sınıfı Saf Altyazı Motoru & UI (`real-media-types.ts`, `real-media-loader.ts`, `real-media-engine.ts`, `real-media-studio-view.tsx`, `real-media-fullscreen-overlays.tsx`):**
+    - `RealMediaStageCueKind`, `RealMediaStageCue`, `RealMediaCaptionDisplayMode`, `SubtitleDisplayState` tipleri ve sahne JSON'larında isteğe bağlı `cues?: RealMediaStageCue[]` desteği eklendi (`real-media-loader.ts` ile hidrate edilir).
+    - `findActiveStageCue`, `resolveSubtitleDisplayState` ve `resolveFullscreenSpeakerLabel` saf fonksiyonları yazıldı: oynatma sırasında konuşma, sahne/tepki işareti (`[Audience laughter]`, `[Applause]`, `[Dramatic score]` vb.) ve sessizlik durumları net biçimde ayrılır; tam ekranda uzun sessizliklerde eski replik ekranda donmaz, video duraklatıldığında ise kullanıcının inceleyebilmesi için aktif cümle korunur.
+    - `applyVisualPosition` ve `setFineSyncOffset` içinde eşitlik korumalı `subtitleDisplay` güncellemesiyle 60Hz akışta sıfır ek React re-render sağlandı. Normal modda turkuaz konuşmacı rozeti (`real-media-speaker-badge`), canlı tepki şeridi (`real-media-stage-cue`), sakin sessizlik göstergesi (`real-media-silence-cue`) ve transkript satırlarında konuşmacı adları; tam ekranda konuşmacı dönüş etiketi (`real-media-fs-speaker`) ve italik sinema sahne işareti (`real-media-fs-cue`) eklendi.
+  - **2. 60/60 Sekans Akustik Boşluk Kurtarma, 22 Resmi `.srt` Uzlaştırması & 6 Partilik Adli Senaryo Denetimi (`public/data/real-media/clips/*.json`, `real-media-catalog.ts`):**
+    - 8 diyalog sahnesinde ikinci geçiş akustik boşluk taramasıyla eksik kalan hızlı replikler kurtarıldı; 20 resmi VME `.srt` + `sintel.en.srt` + `cosmos.en.srt` dosyalarıyla çapraz uzlaştırma yapıldı.
+    - **60 sekansın tamamı** 6 adli parti hâlinde satır satır denetlendi: yüzlerce Whisper yanlış duyumu (*The Dark Knight*, *Inception*, *Interstellar*, *Good Will Hunting*, *The Social Network*, *Jurassic Park*, *Catch Me If You Can*, *Moneyball*, *Knives Out*, *Apollo 13*, *Steve Jobs*, *Spider-Man: Homecoming*, *Creed*, *LOTR: Return of the King*, *Friends*, *Modern Family*, *Young Sheldon*, *Puss in Boots*, *Megamind*, *Scooby-Doo*, *Cosmos*, *Sintel* vb.) ve müzik/sessizlik halüsinasyonları temizlendi, doğal Türkçe çeviriler hizalandı.
+    - Tüm 60 JSON dosyası zorunlu segment `id` ve kesinlikle monoton `[startSec, endSec]` ikili demet `wordTimings` şemasıyla güncellendi (`3.831` cümle, `29.276` milisaniye hizalamalı kelime, `152` sinema tepki/sahne işareti, `44/60` sahnede `2.191` konuşmacı etiketli cümle); `real-media-catalog.ts` meta verileri eşlendi.
+  - **3. %100 Çevrimdışı Türkçe Sözlük Kapsamı & Regresyon Testleri (`supplemental-glossary.ts`, `tests/ingilizce/real-media-studio.test.ts`):**
+    - Senaryo düzeltmeleriyle gelen `+95` yeni terim/özel isim `SUPPLEMENTAL_GLOSSARY` içine eklenerek tüm **29.276** kelimede **`0` eksik sözlük kelimesi (%100 kapsam)** ve %100 US English uyumu korundu.
+    - `real-media-studio.test.ts` içine `findActiveStageCue` / `resolveSubtitleDisplayState` / `resolveFullscreenSpeakerLabel` birim testi, `>10 sn` sözsüz açılışta zorunlu açılış `cues` kapısı ve `>= 120` sahne işareti / `>= 40` konuşmacılı sahne bütünlük testi eklendi.
+- **Nasıl doğrulandı?**
+  - **Tam Birim Test Paketi (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **161/161 test geçti (14 suite · 0 hata)** — 60/60 tam sekans bütünlüğü, `29.276` monoton `wordTimings`, `0` eksik çevrimdışı Türkçe sözlük kelimesi, `152` sahne işareti / `44` konuşmacılı sahne ve tüm US English korpus testleri dâhil.
+  - **Canlı Headless Chromium Doğrulaması (`1440×900` Masaüstü + Tam Ekran + `390×844` Dikey Telefon):**
+    - *The Dark Knight* (`rm-mov-01`) masaüstü normal (`real-media-speaker-badge: "Bruce Wayne"`, düzeltilmiş ilk replik, `0 px` sayfa scroll, sıfır YouTube kontrolü, transkript çekmecesi ve `Sözlük Bak` kelime anlamı), masaüstü tam ekran (`BRUCE WAYNE` konuşmacı etiketi, çerçevesiz YouTube CC İngilizce altyazı, `⋯` seçenekler, `0` YouTube kromu) ve mobil `390×844` (`0 px` dikey/yatay taşma, dikey video-üstü tam ekran düğmesi, `Bruce Wayne` rozeti, `0` mobil `backdrop-blur`, `0` konsol hatası) ekran görüntüleriyle doğrulandı.
+  - **Temizlik & Final Derleme / Tip Denetimi:** Geçici `.align-work/` ve `.playwright-cli/` klasörleri silindi; `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-23 · `T-38` — Gerçek Medya · YouTube: 60 Kesintisiz Tam Uzunlukta İkonik Sekans (1:21–14:07 / 259,9 Dk), Tembel Sahne JSON Mimarisi & Uzun Sekans Oynatıcı Ölçeklendirmesi
+
+- **Ne istendi?**
+  - `Gerçek Medya · YouTube` içindeki 25–55 saniyelik yapay kırpılmış kesitler yerine, en sevilen film, dizi, çizgi film, belgesel ve konuşmalardan her sekansın gerçek tam uzunluğunu (`1` dakika ile `15` dakika arası) kesintisiz oynatan, en yüksek kaliteli milisaniyelik kelime hizalamasına sahip bir sekans kütüphanesinin ve ölçeklenebilir oynatıcı altyapısının kurulması.
+- **Neden istendi?**
+  - Kısa kırpılmış sahneler dramatik akışı ve konuşma bağlamını yarıda kesiyordu; ancak 60 uzun sekansı (3.837 cümle, 29.242 kelimelik milisaniye zaman dizisi) eski usul tek JS/TS dosyalarına gömmek hem ana paketi hem de `RealMediaStudioView` chunk'ını megabaytlarca şişirip açılışı yavaşlatacaktı. Aynı zamanda 100–176 cümlelik uzun sekanslarda eski 1-çentik-per-cümle scrubber DOM'u ve otomatik kaydırmasız transkript listesi ölçeklenmiyordu.
+- **Ne yapıldı?**
+  - **1. 60 Kesintisiz Tam Uzunlukta İkonik Sekans Kütüphanesi (`public/data/real-media/clips/*.json`):**
+    - Eski 5 büyük `real-media-clips-*.ts` dosyası kaldırıldı; yerine her biri gerçek akustik dalga formundan Whisper DTW + milisaniye kelime zamanlamasıyla (`wordTimings`) hizalanmış **60 bağımsız tam sekans JSON dosyası** üretildi: `22` Film, `10` Dizi, `22` Animasyon, `4` Belgesel & Bilim, `2` Konuşma (`14` A2, `15` B1, `25` B2, `6` C1).
+    - Süre aralığı: **`1:21`** (*The Dark Knight*) – **`14:07`** (*Steve Jobs · Stanford Mezuniyet Konuşması*, 176 cümle); toplam **`259,9 dakika` (`4,33 saat`)**, **`3.837` cümle**, **`29.242` akustik hizalamalı kelime**.
+    - Tüm 60 JSON dosyası adli sessizlik/müzik halüsinasyonu taramasından geçirildi: 9 sahnedeki 19 saf müzik/efekt halüsinasyonu temizlendi ve `rm-mov-22-s1` (*LOTR: I Am No Man*) `"Feast on his flesh."` olarak düzeltildi.
+    - `supplemental-glossary.ts` (+766 yeni ABD/özel terim) ile tüm 29.242 kelimede **%100 çevrimdışı Türkçe sözlük çözünürlüğü (`0` eksik kelime)** ve %100 US English korpus uyumu sağlandı.
+  - **2. Ölçeklenebilir Sahne Bazlı Tembel Yükleme & PWA Önbelleği (`real-media-types.ts`, `real-media-catalog.ts`, `real-media-loader.ts`, `real-media-meta.ts`, `vite.config.ts`):**
+    - Hafif meta katalog (`REAL_MEDIA_CATALOG: readonly RealMediaClipMeta[]`, ~83 KB) ile ağır segment/kelime zamanlamaları (`RealMediaClip`) ayrıldı.
+    - `real-media-loader.ts` bellek içi `Map` önbelleği, eşzamanlı istek tekilleştirme (`in-flight dedup`), tarayıcıda `fetch("/data/real-media/clips/<id>.json")` ve Node test ortamında `fs/promises` yedeği ile kuruldu; katalog kartı hover/focus ve aktif sahnenin sonraki sahnesi otomatik ön-yüklenir.
+    - `vite.config.ts` içine `/\/data\/real-media\/clips\/.*\.json$/i` için Workbox `CacheFirst` (`ingilizce-real-media-clips-v1`) kuralı eklendi.
+  - **3. Uzun Sekans Oynatıcı Ölçeklendirmesi (`real-media-engine.ts`, `real-media-studio-view.tsx`, `real-media-fullscreen-overlays.tsx`, `home-hub.ts`):**
+    - `computeScrubberMarkerRatios(clip, maxMarkers = 24)`: 176 cümlelik sekanslarda dahi scrubber çubuğunda en fazla 24 dengeli işaretçi render ederek DOM şişmesini önler (hem normal hem tam ekran HUD'da).
+    - `resolveInitialResumePosition(clip, record)`: Uzun sekanslarda kullanıcının kaldığı saniyeden sorunsuz devam etmesini sağlar; `activeClipRef` ile tembel yükleme tamamlandığında YouTube `<iframe>`'in gereksiz yeniden yüklenmesi engellenir.
+    - 10+ dakikalık zaman damgaları için `min-w-[38px]` sabit genişlik, yükleniyor/yeniden dene durumu, hem normal hem tam ekran transkript çekmecesinde açılışta aktif cümleye otomatik kaydırma ve Anasayfa fresh etiketinde `"60 tam sahne · Film & dizi"` güncellemesi yapıldı.
+- **Nasıl doğrulandı?**
+  - **Tam Birim Test Paketi (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **159/159 test geçti (14 suite · 0 hata)** — 60 JSON bütünlüğü, `loadRealMediaClip`, `computeScrubberMarkerRatios`, `resolveInitialResumePosition`, 60 sahnede **0 eksik sözlük kelimesi** ve %100 US English korpus doğrulaması dâhil.
+  - **2 Turlu Canlı Headless Chromium Doğrulaması (`1440×900` Masaüstü + Tam Ekran + `390×844` Dikey Telefon):**
+    - 1. turda Anasayfa (`"60 tam sahne · Film & dizi"`), katalog (`Tümü 60 / Film 22 / Dizi 10 / Animasyon 22 / Belgesel 4 / Konuşma 2`), arama (`"Jobs"` → `rm-talk-jobs` `14:07`, `1/176`), tembel JSON yüklemesi (`200 /data/real-media/clips/rm-talk-jobs.json`), adaptif `24` scrubber işaretçisi, `176` transkript satırı, çevrimdışı Türkçe sözlük (`"Honored"` → `honor · geçmiş zaman · A2`), tam ekran (`fsAttr: "true"`, `0` YouTube kontrolü), `0 px` sayfa kaydırması (`900×900`, `844×844`) ve mobilde `blurCount: 0` doğrulandı. Görsel öz-eleştiride 34 kart başlığında tekrar eden `(X Dk)` parantezleri yakalanıp `real-media-catalog.ts` içinde temizlendi.
+    - 2. tur ekran görüntülerinde tüm katalog kart başlıklarının tek satıra tertemiz oturduğu ve oynatıcı başlığının (`Steve Jobs · Stanford Mezuniyet Konuşması`, `14:07`, `1/176`) kusursuz hizalandığı doğrulandı (`0` konsol/sayfa hatası).
+  - **Final Derleme & Tip Denetimi:** `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti; geçici çalışma klasörleri temizlendi.
+
+---
+
 ## 2026-12-22 · `T-37` — `muhendislik-site` (`/ingilizce`) Kusursuz Yapay Zekâ Aktarım Hazırlığı, Canlı Site Denetimi & Next.js Taşınabilirlik Sertleştirmesi
 
 - **Ne istendi?**

@@ -1,0 +1,899 @@
+{
+  "id": "rm-ani-17",
+  "segments": [
+    {
+      "id": "rm-ani-17-s1",
+      "startSec": 6.34,
+      "endSec": 9.93,
+      "speaker": "SpongeBob & Patrick",
+      "en": "A formula is something like a recipe.",
+      "tr": "Bir formül biraz yemek tarifine benzer.",
+      "wordTimings": [
+        [
+          6.34,
+          6.607
+        ],
+        [
+          6.607,
+          7.316
+        ],
+        [
+          7.316,
+          7.677
+        ],
+        [
+          7.677,
+          8.502
+        ],
+        [
+          8.502,
+          9.016
+        ],
+        [
+          9.016,
+          9.283
+        ],
+        [
+          9.283,
+          9.93
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s2",
+      "startSec": 10.58,
+      "endSec": 13.04,
+      "speaker": "SpongeBob & Patrick",
+      "en": "A recipe is something like a plan.",
+      "tr": "Yemek tarifi de bir plana benzer.",
+      "wordTimings": [
+        [
+          10.58,
+          10.773
+        ],
+        [
+          10.773,
+          11.242
+        ],
+        [
+          11.242,
+          11.503
+        ],
+        [
+          11.503,
+          12.101
+        ],
+        [
+          12.101,
+          12.474
+        ],
+        [
+          12.474,
+          12.667
+        ],
+        [
+          12.667,
+          13.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s3",
+      "startSec": 13.9,
+      "endSec": 17.48,
+      "speaker": "SpongeBob & Patrick",
+      "en": "With elements and measurements all mixed together by a steady",
+      "tr": "Tüm bileşenler ve ölçüler dengeli bir el tarafından harmanlanır",
+      "wordTimings": [
+        [
+          13.9,
+          14.219
+        ],
+        [
+          14.219,
+          14.695
+        ],
+        [
+          14.695,
+          14.968
+        ],
+        [
+          14.968,
+          15.579
+        ],
+        [
+          15.579,
+          15.852
+        ],
+        [
+          15.852,
+          16.213
+        ],
+        [
+          16.213,
+          16.689
+        ],
+        [
+          16.689,
+          16.912
+        ],
+        [
+          16.912,
+          17.078
+        ],
+        [
+          17.078,
+          17.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s4",
+      "startSec": 18.5,
+      "endSec": 27.36,
+      "speaker": "SpongeBob & Patrick",
+      "en": "hand. But careful you must be, or else you'll see it's a muddle in the mix—it is no soup! So...",
+      "tr": "el tarafından. Ama dikkatli olmalısın, yoksa karışım karmakarışık olur—bu çorba değil! Peki...",
+      "wordTimings": [
+        [
+          18.5,
+          18.948
+        ],
+        [
+          19.128,
+          19.512
+        ],
+        [
+          19.512,
+          20.129
+        ],
+        [
+          20.129,
+          20.513
+        ],
+        [
+          20.513,
+          20.961
+        ],
+        [
+          20.961,
+          21.275
+        ],
+        [
+          21.415,
+          21.729
+        ],
+        [
+          21.729,
+          22.177
+        ],
+        [
+          22.177,
+          22.684
+        ],
+        [
+          22.684,
+          23.068
+        ],
+        [
+          23.068,
+          23.452
+        ],
+        [
+          23.452,
+          23.684
+        ],
+        [
+          23.684,
+          24.247
+        ],
+        [
+          24.247,
+          24.561
+        ],
+        [
+          24.561,
+          24.945
+        ],
+        [
+          24.945,
+          25.329
+        ],
+        [
+          25.479,
+          25.793
+        ],
+        [
+          25.793,
+          26.107
+        ],
+        [
+          26.107,
+          26.421
+        ],
+        [
+          26.421,
+          26.869
+        ],
+        [
+          27.049,
+          27.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s5",
+      "startSec": 27.36,
+      "endSec": 31.44,
+      "speaker": "SpongeBob & Patrick",
+      "en": "what's the one ingredient that turns this awesome sauce to liquid gold?",
+      "tr": "bu şahane sosu sıvı altına çeviren o tek malzeme nedir?",
+      "wordTimings": [
+        [
+          27.36,
+          27.711
+        ],
+        [
+          27.711,
+          27.977
+        ],
+        [
+          27.977,
+          28.243
+        ],
+        [
+          28.243,
+          28.774
+        ],
+        [
+          28.774,
+          29.084
+        ],
+        [
+          29.084,
+          29.435
+        ],
+        [
+          29.435,
+          29.745
+        ],
+        [
+          29.745,
+          30.172
+        ],
+        [
+          30.172,
+          30.523
+        ],
+        [
+          30.523,
+          30.74
+        ],
+        [
+          30.74,
+          31.13
+        ],
+        [
+          31.13,
+          31.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s6",
+      "startSec": 31.68,
+      "endSec": 32.84,
+      "speaker": "SpongeBob & Patrick",
+      "en": "I'll tell ya!",
+      "tr": "Sana söyleyeyim!",
+      "wordTimings": [
+        [
+          31.68,
+          32.069
+        ],
+        [
+          32.069,
+          32.522
+        ],
+        [
+          32.522,
+          32.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s7",
+      "startSec": 33.74,
+      "endSec": 38.44,
+      "speaker": "SpongeBob & Patrick",
+      "en": "The secret to the formula is you, you,",
+      "tr": "Formülün sırrı sensin, sen,",
+      "wordTimings": [
+        [
+          33.74,
+          34.264
+        ],
+        [
+          34.264,
+          35.032
+        ],
+        [
+          35.032,
+          35.46
+        ],
+        [
+          35.46,
+          35.984
+        ],
+        [
+          35.984,
+          36.825
+        ],
+        [
+          36.825,
+          37.253
+        ],
+        [
+          37.253,
+          37.777
+        ],
+        [
+          37.917,
+          38.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s8",
+      "startSec": 39.24,
+      "endSec": 45.06,
+      "speaker": "SpongeBob & Patrick",
+      "en": "you! The honey in my tea, you know it's you, you, you!",
+      "tr": "sen! Çayımdaki bal sensin, biliyorsun o sensin!",
+      "wordTimings": [
+        [
+          39.24,
+          39.671
+        ],
+        [
+          39.851,
+          40.282
+        ],
+        [
+          40.282,
+          40.851
+        ],
+        [
+          40.851,
+          41.203
+        ],
+        [
+          41.203,
+          41.555
+        ],
+        [
+          41.555,
+          41.986
+        ],
+        [
+          42.126,
+          42.557
+        ],
+        [
+          42.557,
+          43.059
+        ],
+        [
+          43.059,
+          43.49
+        ],
+        [
+          43.49,
+          43.921
+        ],
+        [
+          44.061,
+          44.492
+        ],
+        [
+          44.632,
+          45.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s9",
+      "startSec": 45.72,
+      "endSec": 49.6,
+      "speaker": "SpongeBob & Patrick",
+      "en": "The marbles in my bowl, the joy that's true,",
+      "tr": "Kâsemdeki misketler, gerçek neşe,",
+      "wordTimings": [
+        [
+          45.72,
+          46.098
+        ],
+        [
+          46.098,
+          46.705
+        ],
+        [
+          46.705,
+          47.014
+        ],
+        [
+          47.014,
+          47.323
+        ],
+        [
+          47.323,
+          47.764
+        ],
+        [
+          47.904,
+          48.282
+        ],
+        [
+          48.282,
+          48.66
+        ],
+        [
+          48.66,
+          49.159
+        ],
+        [
+          49.159,
+          49.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s10",
+      "startSec": 50.48,
+      "endSec": 56.22,
+      "speaker": "SpongeBob & Patrick",
+      "en": "the secret to the formula is you!",
+      "tr": "formülün sırrı sensin!",
+      "wordTimings": [
+        [
+          50.48,
+          51.225
+        ],
+        [
+          51.225,
+          52.318
+        ],
+        [
+          52.318,
+          52.927
+        ],
+        [
+          52.927,
+          53.672
+        ],
+        [
+          53.672,
+          54.868
+        ],
+        [
+          54.868,
+          55.477
+        ],
+        [
+          55.477,
+          56.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s11",
+      "startSec": 56.58,
+      "endSec": 58.18,
+      "speaker": "SpongeBob & Patrick",
+      "en": "Oh, yes, it's you!",
+      "tr": "Evet, o sensin!",
+      "wordTimings": [
+        [
+          56.58,
+          56.863
+        ],
+        [
+          57.003,
+          57.349
+        ],
+        [
+          57.489,
+          57.835
+        ],
+        [
+          57.835,
+          58.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s12",
+      "startSec": 60.7,
+      "endSec": 65.9,
+      "speaker": "SpongeBob & Patrick",
+      "en": "What in the wide watery world would it be like without you?",
+      "tr": "Bu engin sualtı dünyası sensiz neye benzerdi?",
+      "wordTimings": [
+        [
+          60.7,
+          61.144
+        ],
+        [
+          61.144,
+          61.455
+        ],
+        [
+          61.455,
+          61.836
+        ],
+        [
+          61.836,
+          62.28
+        ],
+        [
+          62.28,
+          62.838
+        ],
+        [
+          62.838,
+          63.341
+        ],
+        [
+          63.341,
+          63.844
+        ],
+        [
+          63.844,
+          64.155
+        ],
+        [
+          64.155,
+          64.466
+        ],
+        [
+          64.466,
+          64.91
+        ],
+        [
+          64.91,
+          65.521
+        ],
+        [
+          65.521,
+          65.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s13",
+      "startSec": 68.56,
+      "endSec": 73.44,
+      "speaker": "SpongeBob & Patrick",
+      "en": "The secret to the formula is you, you,",
+      "tr": "Formülün sırrı sensin, sen,",
+      "wordTimings": [
+        [
+          68.56,
+          69.104
+        ],
+        [
+          69.104,
+          69.903
+        ],
+        [
+          69.903,
+          70.348
+        ],
+        [
+          70.348,
+          70.892
+        ],
+        [
+          70.892,
+          71.767
+        ],
+        [
+          71.767,
+          72.212
+        ],
+        [
+          72.212,
+          72.756
+        ],
+        [
+          72.896,
+          73.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s14",
+      "startSec": 75.24,
+      "endSec": 83.88,
+      "speaker": "SpongeBob & Patrick",
+      "en": "you! The honey in my tea, you know it's you, you, you!",
+      "tr": "sen! Çayımdaki bal sensin, biliyorsun o sensin!",
+      "wordTimings": [
+        [
+          75.24,
+          75.903
+        ],
+        [
+          76.083,
+          76.746
+        ],
+        [
+          76.746,
+          77.622
+        ],
+        [
+          77.622,
+          78.164
+        ],
+        [
+          78.164,
+          78.706
+        ],
+        [
+          78.706,
+          79.369
+        ],
+        [
+          79.509,
+          80.172
+        ],
+        [
+          80.172,
+          80.945
+        ],
+        [
+          80.945,
+          81.608
+        ],
+        [
+          81.608,
+          82.271
+        ],
+        [
+          82.411,
+          83.074
+        ],
+        [
+          83.214,
+          83.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s15",
+      "startSec": 83.88,
+      "endSec": 87.72,
+      "speaker": "SpongeBob & Patrick",
+      "en": "The love that gives a boy the joy that's true,",
+      "tr": "Bir çocuğa gerçek sevinci veren sevgi,",
+      "wordTimings": [
+        [
+          83.88,
+          84.237
+        ],
+        [
+          84.237,
+          84.654
+        ],
+        [
+          84.654,
+          85.071
+        ],
+        [
+          85.071,
+          85.543
+        ],
+        [
+          85.543,
+          85.759
+        ],
+        [
+          85.759,
+          86.116
+        ],
+        [
+          86.116,
+          86.473
+        ],
+        [
+          86.473,
+          86.83
+        ],
+        [
+          86.83,
+          87.302
+        ],
+        [
+          87.302,
+          87.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s16",
+      "startSec": 88.44,
+      "endSec": 93.51,
+      "speaker": "SpongeBob & Patrick",
+      "en": "the secret to the formula is you, you,",
+      "tr": "formülün sırrı sensin, sen,",
+      "wordTimings": [
+        [
+          88.44,
+          89.006
+        ],
+        [
+          89.006,
+          89.837
+        ],
+        [
+          89.837,
+          90.3
+        ],
+        [
+          90.3,
+          90.866
+        ],
+        [
+          90.866,
+          91.776
+        ],
+        [
+          91.776,
+          92.239
+        ],
+        [
+          92.239,
+          92.805
+        ],
+        [
+          92.945,
+          93.51
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s17",
+      "startSec": 93.98,
+      "endSec": 99.3,
+      "speaker": "SpongeBob & Patrick",
+      "en": "you! The secret to the formula is you!",
+      "tr": "sen! Formülün sırrı sensin!",
+      "wordTimings": [
+        [
+          93.98,
+          94.57
+        ],
+        [
+          94.75,
+          95.34
+        ],
+        [
+          95.34,
+          96.206
+        ],
+        [
+          96.206,
+          96.688
+        ],
+        [
+          96.688,
+          97.278
+        ],
+        [
+          97.278,
+          98.226
+        ],
+        [
+          98.226,
+          98.708
+        ],
+        [
+          98.708,
+          99.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s18",
+      "startSec": 100.44,
+      "endSec": 107.76,
+      "speaker": "SpongeBob & Patrick",
+      "en": "It's you, you, you, you, you!",
+      "tr": "O sensin, sensin, sensin!",
+      "wordTimings": [
+        [
+          100.44,
+          101.567
+        ],
+        [
+          101.567,
+          102.694
+        ],
+        [
+          102.834,
+          103.961
+        ],
+        [
+          104.101,
+          105.228
+        ],
+        [
+          105.368,
+          106.495
+        ],
+        [
+          106.635,
+          107.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s19",
+      "startSec": 117.2,
+      "endSec": 118.76,
+      "speaker": "King Poseidon",
+      "en": "My snail!",
+      "tr": "Salyangozum!",
+      "wordTimings": [
+        [
+          117.2,
+          117.796
+        ],
+        [
+          117.796,
+          118.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s20",
+      "startSec": 123.78,
+      "endSec": 124.5,
+      "speaker": "King Poseidon",
+      "en": "It's a trick!",
+      "tr": "Bu bir tuzak!",
+      "wordTimings": [
+        [
+          123.78,
+          124.026
+        ],
+        [
+          124.026,
+          124.175
+        ],
+        [
+          124.175,
+          124.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-17-s21",
+      "startSec": 124.62,
+      "endSec": 125.295,
+      "speaker": "King Poseidon",
+      "en": "Seize him!",
+      "tr": "Yakalayın onu!",
+      "wordTimings": [
+        [
+          124.62,
+          125.004
+        ],
+        [
+          125.004,
+          125.295
+        ]
+      ]
+    }
+  ]
+}

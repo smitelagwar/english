@@ -1,0 +1,5701 @@
+{
+  "id": "rm-ser-01",
+  "segments": [
+    {
+      "id": "rm-ser-01-s1",
+      "startSec": 5.1,
+      "endSec": 8.3,
+      "speaker": "Howard",
+      "en": "That's it! There's the house I found—America's Next Top Model!",
+      "tr": "İşte bu! Bulduğum ev burası—America's Next Top Model evi!",
+      "wordTimings": [
+        [
+          5.1,
+          5.39
+        ],
+        [
+          5.39,
+          5.569
+        ],
+        [
+          5.749,
+          6.071
+        ],
+        [
+          6.071,
+          6.29
+        ],
+        [
+          6.29,
+          6.58
+        ],
+        [
+          6.58,
+          6.713
+        ],
+        [
+          6.713,
+          7.003
+        ],
+        [
+          7.153,
+          7.535
+        ],
+        [
+          7.535,
+          7.791
+        ],
+        [
+          7.791,
+          8.01
+        ],
+        [
+          8.01,
+          8.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s2",
+      "startSec": 9.24,
+      "endSec": 10.046,
+      "speaker": "Raj",
+      "en": "Are you sure?",
+      "tr": "Emin misin?",
+      "wordTimings": [
+        [
+          9.24,
+          9.495
+        ],
+        [
+          9.495,
+          9.75
+        ],
+        [
+          9.75,
+          10.046
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s3",
+      "startSec": 10.086,
+      "endSec": 11.16,
+      "speaker": "Howard",
+      "en": "Look on the roof.",
+      "tr": "Çatıya bir bak.",
+      "wordTimings": [
+        [
+          10.086,
+          10.388
+        ],
+        [
+          10.388,
+          10.6
+        ],
+        [
+          10.6,
+          10.859
+        ],
+        [
+          10.859,
+          11.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s4",
+      "startSec": 11.44,
+      "endSec": 13.44,
+      "speaker": "Howard",
+      "en": "See? Girls are sunbathing.",
+      "tr": "Gördün mü? Kızlar güneşleniyor.",
+      "wordTimings": [
+        [
+          11.44,
+          11.782
+        ],
+        [
+          11.962,
+          12.414
+        ],
+        [
+          12.414,
+          12.756
+        ],
+        [
+          12.756,
+          13.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s5",
+      "startSec": 14.88,
+      "endSec": 16.04,
+      "speaker": "Howard",
+      "en": "European style.",
+      "tr": "Hem de Avrupa usulü.",
+      "wordTimings": [
+        [
+          14.88,
+          15.54
+        ],
+        [
+          15.54,
+          16.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s6",
+      "startSec": 17.5,
+      "endSec": 19.28,
+      "speaker": "Leonard",
+      "en": "You can recognize people on Google Earth?",
+      "tr": "Google Earth'ten insanları tanıyabiliyor musun?",
+      "wordTimings": [
+        [
+          17.5,
+          17.699
+        ],
+        [
+          17.699,
+          17.898
+        ],
+        [
+          17.898,
+          18.27
+        ],
+        [
+          18.27,
+          18.562
+        ],
+        [
+          18.562,
+          18.725
+        ],
+        [
+          18.725,
+          19.017
+        ],
+        [
+          19.017,
+          19.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s7",
+      "startSec": 19.5,
+      "endSec": 23.54,
+      "speaker": "Howard",
+      "en": "Of course not. I got a buddy of mine at NORAD to have a spy drone fly over.",
+      "tr": "Tabii ki hayır. NORAD'daki bir arkadaşımdan oradan bir casus insansız hava aracı uçurmasını istedim.",
+      "wordTimings": [
+        [
+          19.5,
+          19.675
+        ],
+        [
+          19.675,
+          19.989
+        ],
+        [
+          19.989,
+          20.203
+        ],
+        [
+          20.383,
+          20.513
+        ],
+        [
+          20.513,
+          20.727
+        ],
+        [
+          20.727,
+          20.857
+        ],
+        [
+          20.857,
+          21.14
+        ],
+        [
+          21.14,
+          21.315
+        ],
+        [
+          21.315,
+          21.565
+        ],
+        [
+          21.565,
+          21.74
+        ],
+        [
+          21.74,
+          22.023
+        ],
+        [
+          22.023,
+          22.198
+        ],
+        [
+          22.198,
+          22.448
+        ],
+        [
+          22.448,
+          22.578
+        ],
+        [
+          22.578,
+          22.792
+        ],
+        [
+          22.792,
+          23.075
+        ],
+        [
+          23.075,
+          23.289
+        ],
+        [
+          23.289,
+          23.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s8",
+      "startSec": 25.28,
+      "endSec": 27.48,
+      "speaker": "Leonard",
+      "en": "NORAD, you're using military aircraft?",
+      "tr": "NORAD mı, askerî uçak mı kullanıyorsun?",
+      "wordTimings": [
+        [
+          25.28,
+          25.646
+        ],
+        [
+          25.786,
+          26.152
+        ],
+        [
+          26.152,
+          26.518
+        ],
+        [
+          26.518,
+          27
+        ],
+        [
+          27,
+          27.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s9",
+      "startSec": 27.76,
+      "endSec": 31.02,
+      "speaker": "Howard",
+      "en": "It was already targeted to poke around a nuclear reactor in Siberia.",
+      "tr": "Zaten Sibirya'daki bir nükleer reaktörü gözetlemek için yola çıkmıştı.",
+      "wordTimings": [
+        [
+          27.76,
+          27.939
+        ],
+        [
+          27.939,
+          28.158
+        ],
+        [
+          28.158,
+          28.511
+        ],
+        [
+          28.511,
+          28.893
+        ],
+        [
+          28.893,
+          29.072
+        ],
+        [
+          29.072,
+          29.328
+        ],
+        [
+          29.328,
+          29.65
+        ],
+        [
+          29.65,
+          29.783
+        ],
+        [
+          29.783,
+          30.136
+        ],
+        [
+          30.136,
+          30.489
+        ],
+        [
+          30.489,
+          30.668
+        ],
+        [
+          30.668,
+          31.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s10",
+      "startSec": 31.56,
+      "endSec": 33.82,
+      "speaker": "Howard",
+      "en": "I took it an hour out of its way tops.",
+      "tr": "Yolundan en fazla bir saat saptırdım.",
+      "wordTimings": [
+        [
+          31.56,
+          31.703
+        ],
+        [
+          31.703,
+          31.979
+        ],
+        [
+          31.979,
+          32.172
+        ],
+        [
+          32.172,
+          32.365
+        ],
+        [
+          32.365,
+          32.641
+        ],
+        [
+          32.641,
+          32.878
+        ],
+        [
+          32.878,
+          33.071
+        ],
+        [
+          33.071,
+          33.308
+        ],
+        [
+          33.308,
+          33.545
+        ],
+        [
+          33.545,
+          33.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s11",
+      "startSec": 36.16,
+      "endSec": 36.85,
+      "speaker": "Penny",
+      "en": "Okay, where is he?",
+      "tr": "Pekâlâ, nerede o?",
+      "wordTimings": [
+        [
+          36.16,
+          36.318
+        ],
+        [
+          36.448,
+          36.627
+        ],
+        [
+          36.627,
+          36.738
+        ],
+        [
+          36.738,
+          36.85
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s12",
+      "startSec": 37.34,
+      "endSec": 39.08,
+      "speaker": "Leonard",
+      "en": "Sheldon, I just dropped him off at the comic book store.",
+      "tr": "Sheldon mı, az önce çizgi roman dükkânına bıraktım.",
+      "wordTimings": [
+        [
+          37.34,
+          37.544
+        ],
+        [
+          37.684,
+          37.761
+        ],
+        [
+          37.761,
+          37.909
+        ],
+        [
+          37.909,
+          38.113
+        ],
+        [
+          38.113,
+          38.24
+        ],
+        [
+          38.24,
+          38.367
+        ],
+        [
+          38.367,
+          38.471
+        ],
+        [
+          38.471,
+          38.598
+        ],
+        [
+          38.598,
+          38.766
+        ],
+        [
+          38.766,
+          38.914
+        ],
+        [
+          38.914,
+          39.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s13",
+      "startSec": 39.32,
+      "endSec": 39.84,
+      "speaker": "Leonard",
+      "en": "Why?",
+      "tr": "Neden?",
+      "wordTimings": [
+        [
+          39.32,
+          39.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s14",
+      "startSec": 40.42,
+      "endSec": 41.78,
+      "speaker": "Penny",
+      "en": "Here, try and go online.",
+      "tr": "Al, internete girmeye çalış bakalım.",
+      "wordTimings": [
+        [
+          40.42,
+          40.681
+        ],
+        [
+          40.821,
+          41.045
+        ],
+        [
+          41.045,
+          41.269
+        ],
+        [
+          41.269,
+          41.452
+        ],
+        [
+          41.452,
+          41.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s15",
+      "startSec": 42.44,
+      "endSec": 43.36,
+      "speaker": "Leonard",
+      "en": "What happened to the Wi-Fi?",
+      "tr": "Wi-Fi'a ne oldu?",
+      "wordTimings": [
+        [
+          42.44,
+          42.622
+        ],
+        [
+          42.622,
+          42.894
+        ],
+        [
+          42.894,
+          43.022
+        ],
+        [
+          43.022,
+          43.178
+        ],
+        [
+          43.178,
+          43.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s16",
+      "startSec": 43.46,
+      "endSec": 44.48,
+      "speaker": "Penny",
+      "en": "Just try.",
+      "tr": "Sadece dene.",
+      "wordTimings": [
+        [
+          43.46,
+          44.009
+        ],
+        [
+          44.009,
+          44.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s17",
+      "startSec": 45.52,
+      "endSec": 47.5,
+      "speaker": "Sheldon",
+      "en": "Greetings, hamburger-toucher.",
+      "tr": "Selamlar, hamburger kurcalayıcısı.",
+      "wordTimings": [
+        [
+          45.52,
+          46.275
+        ],
+        [
+          46.415,
+          47.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s18",
+      "startSec": 49.02,
+      "endSec": 55.6,
+      "speaker": "Sheldon",
+      "en": "You are probably wondering why you cannot IM with your little friends about how much you heart various things.",
+      "tr": "Muhtemelen küçük arkadaşlarınla neyi ne kadar çok sevdiğin hakkında neden mesajlaşamadığını merak ediyorsun.",
+      "wordTimings": [
+        [
+          49.02,
+          49.292
+        ],
+        [
+          49.292,
+          49.564
+        ],
+        [
+          49.564,
+          50.038
+        ],
+        [
+          50.038,
+          50.547
+        ],
+        [
+          50.547,
+          50.819
+        ],
+        [
+          50.819,
+          51.091
+        ],
+        [
+          51.091,
+          51.49
+        ],
+        [
+          51.49,
+          51.712
+        ],
+        [
+          51.712,
+          52.029
+        ],
+        [
+          52.029,
+          52.346
+        ],
+        [
+          52.346,
+          52.745
+        ],
+        [
+          52.745,
+          53.182
+        ],
+        [
+          53.182,
+          53.541
+        ],
+        [
+          53.541,
+          53.813
+        ],
+        [
+          53.813,
+          54.13
+        ],
+        [
+          54.13,
+          54.402
+        ],
+        [
+          54.402,
+          54.761
+        ],
+        [
+          54.761,
+          55.198
+        ],
+        [
+          55.198,
+          55.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s19",
+      "startSec": 56.78,
+      "endSec": 63.62,
+      "speaker": "Sheldon",
+      "en": "Well, this recorded message is alerting you that I am putting an end to your parasitic piggybacking upon our Wi-Fi.",
+      "tr": "Bu ses kaydı, Wi-Fi ağımız üzerindeki asalak kullanımına son verdiğimi bildirmek içindir.",
+      "wordTimings": [
+        [
+          56.78,
+          57.097
+        ],
+        [
+          57.237,
+          57.554
+        ],
+        [
+          57.554,
+          58.027
+        ],
+        [
+          58.027,
+          58.463
+        ],
+        [
+          58.463,
+          58.685
+        ],
+        [
+          58.685,
+          59.158
+        ],
+        [
+          59.158,
+          59.43
+        ],
+        [
+          59.43,
+          59.747
+        ],
+        [
+          59.747,
+          59.911
+        ],
+        [
+          59.911,
+          60.133
+        ],
+        [
+          60.133,
+          60.569
+        ],
+        [
+          60.569,
+          60.791
+        ],
+        [
+          60.791,
+          61.063
+        ],
+        [
+          61.063,
+          61.285
+        ],
+        [
+          61.285,
+          61.602
+        ],
+        [
+          61.602,
+          62.11
+        ],
+        [
+          62.11,
+          62.717
+        ],
+        [
+          62.717,
+          63.034
+        ],
+        [
+          63.034,
+          63.306
+        ],
+        [
+          63.306,
+          63.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s20",
+      "startSec": 64.2,
+      "endSec": 69.98,
+      "speaker": "Sheldon",
+      "en": "If you want to remedy the situation, you can contact the phone company, set up your own Wi-Fi and pay for it,",
+      "tr": "Durumu düzeltmek istiyorsan telefon şirketini arayıp kendi Wi-Fi'ını kurabilir ve parasını ödeyebilirsin,",
+      "wordTimings": [
+        [
+          64.2,
+          64.382
+        ],
+        [
+          64.382,
+          64.605
+        ],
+        [
+          64.605,
+          64.865
+        ],
+        [
+          64.865,
+          65.047
+        ],
+        [
+          65.047,
+          65.375
+        ],
+        [
+          65.375,
+          65.598
+        ],
+        [
+          65.598,
+          66.015
+        ],
+        [
+          66.155,
+          66.378
+        ],
+        [
+          66.378,
+          66.601
+        ],
+        [
+          66.601,
+          66.96
+        ],
+        [
+          66.96,
+          67.183
+        ],
+        [
+          67.183,
+          67.478
+        ],
+        [
+          67.478,
+          67.837
+        ],
+        [
+          67.977,
+          68.2
+        ],
+        [
+          68.2,
+          68.382
+        ],
+        [
+          68.382,
+          68.642
+        ],
+        [
+          68.642,
+          68.865
+        ],
+        [
+          68.865,
+          69.125
+        ],
+        [
+          69.125,
+          69.348
+        ],
+        [
+          69.348,
+          69.571
+        ],
+        [
+          69.571,
+          69.794
+        ],
+        [
+          69.794,
+          69.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s21",
+      "startSec": 70.62,
+      "endSec": 72.5,
+      "speaker": "Sheldon",
+      "en": "Or you may apologize to me.",
+      "tr": "Ya da benden özür dileyebilirsin.",
+      "wordTimings": [
+        [
+          70.62,
+          70.863
+        ],
+        [
+          70.863,
+          71.16
+        ],
+        [
+          71.16,
+          71.457
+        ],
+        [
+          71.457,
+          72.013
+        ],
+        [
+          72.013,
+          72.256
+        ],
+        [
+          72.256,
+          72.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s22",
+      "startSec": 76.47,
+      "endSec": 78.75,
+      "speaker": "Sheldon",
+      "en": "Well, I reiterate: knuckle under.",
+      "tr": "Yineliyorum: boyun eğ.",
+      "wordTimings": [
+        [
+          76.47,
+          76.823
+        ],
+        [
+          76.963,
+          77.146
+        ],
+        [
+          77.146,
+          77.713
+        ],
+        [
+          77.863,
+          78.35
+        ],
+        [
+          78.35,
+          78.75
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s23",
+      "startSec": 79.94,
+      "endSec": 81.38,
+      "speaker": "Penny",
+      "en": "Oh, no, no, no, no, no, it is on.",
+      "tr": "Ah hayır, hayır, hayır, savaş başladı!",
+      "wordTimings": [
+        [
+          79.94,
+          80.1
+        ],
+        [
+          80.1,
+          80.26
+        ],
+        [
+          80.26,
+          80.42
+        ],
+        [
+          80.42,
+          80.58
+        ],
+        [
+          80.58,
+          80.74
+        ],
+        [
+          80.74,
+          80.9
+        ],
+        [
+          80.9,
+          81.06
+        ],
+        [
+          81.06,
+          81.22
+        ],
+        [
+          81.22,
+          81.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s24",
+      "startSec": 81.7,
+      "endSec": 83.89,
+      "speaker": "Penny",
+      "en": "I am going to introduce your friend to a world of hurt.",
+      "tr": "Arkadaşına acının ne demek olduğunu göstereceğim.",
+      "wordTimings": [
+        [
+          81.7,
+          81.804
+        ],
+        [
+          81.804,
+          81.944
+        ],
+        [
+          81.944,
+          82.17
+        ],
+        [
+          82.17,
+          82.31
+        ],
+        [
+          82.31,
+          82.63
+        ],
+        [
+          82.63,
+          82.83
+        ],
+        [
+          82.83,
+          83.081
+        ],
+        [
+          83.081,
+          83.221
+        ],
+        [
+          83.221,
+          83.325
+        ],
+        [
+          83.325,
+          83.551
+        ],
+        [
+          83.551,
+          83.691
+        ],
+        [
+          83.691,
+          83.89
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s25",
+      "startSec": 84.06,
+      "endSec": 89.54,
+      "speaker": "Leonard",
+      "en": "Oh, Penny, you don't want to get into it with Sheldon. The guy is one lab accident away from being a supervillain.",
+      "tr": "Ah Penny, Sheldon'la uğraşmak istemezsin; adam bir laboratuvar kazasıyla süper kötü olmaya hazır.",
+      "wordTimings": [
+        [
+          84.06,
+          84.223
+        ],
+        [
+          84.363,
+          84.627
+        ],
+        [
+          84.767,
+          84.967
+        ],
+        [
+          84.967,
+          85.2
+        ],
+        [
+          85.2,
+          85.433
+        ],
+        [
+          85.433,
+          85.596
+        ],
+        [
+          85.596,
+          85.796
+        ],
+        [
+          85.796,
+          86.029
+        ],
+        [
+          86.029,
+          86.192
+        ],
+        [
+          86.192,
+          86.425
+        ],
+        [
+          86.425,
+          86.746
+        ],
+        [
+          86.926,
+          87.126
+        ],
+        [
+          87.126,
+          87.326
+        ],
+        [
+          87.326,
+          87.489
+        ],
+        [
+          87.489,
+          87.689
+        ],
+        [
+          87.689,
+          87.889
+        ],
+        [
+          87.889,
+          88.237
+        ],
+        [
+          88.237,
+          88.47
+        ],
+        [
+          88.47,
+          88.703
+        ],
+        [
+          88.703,
+          88.967
+        ],
+        [
+          88.967,
+          89.088
+        ],
+        [
+          89.088,
+          89.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s26",
+      "startSec": 90.58,
+      "endSec": 93.14,
+      "speaker": "Penny",
+      "en": "I don't care. I was in junior rodeo.",
+      "tr": "Umurumda değil. Gençler rodeosunda yarıştım ben.",
+      "wordTimings": [
+        [
+          90.58,
+          90.757
+        ],
+        [
+          90.757,
+          91.098
+        ],
+        [
+          91.098,
+          91.439
+        ],
+        [
+          91.619,
+          91.796
+        ],
+        [
+          91.796,
+          92.088
+        ],
+        [
+          92.088,
+          92.327
+        ],
+        [
+          92.327,
+          92.756
+        ],
+        [
+          92.756,
+          93.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s27",
+      "startSec": 93.22,
+      "endSec": 95.55,
+      "speaker": "Penny",
+      "en": "I can hog-tie and castrate him in 60 seconds.",
+      "tr": "Onu 60 saniyede bağlayıp etkisiz hâle getiririm.",
+      "wordTimings": [
+        [
+          93.22,
+          93.36
+        ],
+        [
+          93.36,
+          93.592
+        ],
+        [
+          93.592,
+          93.932
+        ],
+        [
+          93.932,
+          94.164
+        ],
+        [
+          94.164,
+          94.567
+        ],
+        [
+          94.567,
+          94.799
+        ],
+        [
+          94.799,
+          94.988
+        ],
+        [
+          94.988,
+          95.177
+        ],
+        [
+          95.177,
+          95.55
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s28",
+      "startSec": 96.38,
+      "endSec": 99.38,
+      "speaker": "Howard",
+      "en": "No need to neuter the nerd.",
+      "tr": "İneğe zarar vermeye gerek yok.",
+      "wordTimings": [
+        [
+          96.38,
+          96.761
+        ],
+        [
+          96.761,
+          97.305
+        ],
+        [
+          97.305,
+          97.686
+        ],
+        [
+          97.686,
+          98.37
+        ],
+        [
+          98.37,
+          98.836
+        ],
+        [
+          98.836,
+          99.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s29",
+      "startSec": 99.74,
+      "endSec": 101.78,
+      "speaker": "Howard",
+      "en": "I can get you back online.",
+      "tr": "Seni tekrar internete bağlayabilirim.",
+      "wordTimings": [
+        [
+          99.74,
+          99.938
+        ],
+        [
+          99.938,
+          100.265
+        ],
+        [
+          100.265,
+          100.592
+        ],
+        [
+          100.592,
+          100.919
+        ],
+        [
+          100.919,
+          101.3
+        ],
+        [
+          101.3,
+          101.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s30",
+      "startSec": 102.16,
+      "endSec": 102.78,
+      "speaker": "Howard",
+      "en": "There, see?",
+      "tr": "İşte, gördün mü?",
+      "wordTimings": [
+        [
+          102.16,
+          102.433
+        ],
+        [
+          102.573,
+          102.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s31",
+      "startSec": 103.42,
+      "endSec": 104.48,
+      "speaker": "Howard",
+      "en": "Problem solved.",
+      "tr": "Sorun çözüldü.",
+      "wordTimings": [
+        [
+          103.42,
+          103.974
+        ],
+        [
+          103.974,
+          104.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s32",
+      "startSec": 106.46,
+      "endSec": 107.04,
+      "speaker": "Howard",
+      "en": "Voilà.",
+      "tr": "İşte bu kadar.",
+      "wordTimings": [
+        [
+          106.46,
+          107.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s33",
+      "startSec": 107.9,
+      "endSec": 109.29,
+      "speaker": "Sheldon",
+      "en": "Hello, puny insects.",
+      "tr": "Merhaba, zavallı böcekler.",
+      "wordTimings": [
+        [
+          107.9,
+          108.303
+        ],
+        [
+          108.443,
+          108.799
+        ],
+        [
+          108.799,
+          109.29
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s34",
+      "startSec": 110.88,
+      "endSec": 117.38,
+      "speaker": "Sheldon",
+      "en": "As a consequence of your efforts to circumvent my will, everyone is awarded one additional strike.",
+      "tr": "İrademi aşma çabalarınızın sonucu olarak herkes fazladan bir ceza puanı aldı.",
+      "wordTimings": [
+        [
+          110.88,
+          111.133
+        ],
+        [
+          111.133,
+          111.32
+        ],
+        [
+          111.32,
+          111.975
+        ],
+        [
+          111.975,
+          112.228
+        ],
+        [
+          112.228,
+          112.589
+        ],
+        [
+          112.589,
+          113.086
+        ],
+        [
+          113.086,
+          113.339
+        ],
+        [
+          113.339,
+          113.957
+        ],
+        [
+          113.957,
+          114.21
+        ],
+        [
+          114.21,
+          114.571
+        ],
+        [
+          114.711,
+          115.25
+        ],
+        [
+          115.25,
+          115.503
+        ],
+        [
+          115.503,
+          116
+        ],
+        [
+          116,
+          116.309
+        ],
+        [
+          116.309,
+          116.927
+        ],
+        [
+          116.927,
+          117.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s35",
+      "startSec": 120.28,
+      "endSec": 121.36,
+      "speaker": "Leonard",
+      "en": "Thanks a lot, Howard.",
+      "tr": "Çok sağ ol, Howard.",
+      "wordTimings": [
+        [
+          120.28,
+          120.584
+        ],
+        [
+          120.584,
+          120.709
+        ],
+        [
+          120.709,
+          120.916
+        ],
+        [
+          121.056,
+          121.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s36",
+      "startSec": 121.84,
+      "endSec": 122.88,
+      "speaker": "Howard",
+      "en": "What are you complaining about?",
+      "tr": "Sen neden şikâyet ediyorsun ki?",
+      "wordTimings": [
+        [
+          121.84,
+          122.024
+        ],
+        [
+          122.024,
+          122.181
+        ],
+        [
+          122.181,
+          122.338
+        ],
+        [
+          122.338,
+          122.671
+        ],
+        [
+          122.671,
+          122.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s37",
+      "startSec": 122.94,
+      "endSec": 124.76,
+      "speaker": "Howard",
+      "en": "I'm the one who has to take the class again.",
+      "tr": "Dersi baştan almak zorunda kalacak olan benim.",
+      "wordTimings": [
+        [
+          122.94,
+          123.082
+        ],
+        [
+          123.082,
+          123.256
+        ],
+        [
+          123.256,
+          123.43
+        ],
+        [
+          123.43,
+          123.604
+        ],
+        [
+          123.604,
+          123.778
+        ],
+        [
+          123.778,
+          123.92
+        ],
+        [
+          123.92,
+          124.123
+        ],
+        [
+          124.123,
+          124.297
+        ],
+        [
+          124.297,
+          124.527
+        ],
+        [
+          124.527,
+          124.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s38",
+      "startSec": 124.76,
+      "endSec": 125.28,
+      "speaker": "Howard",
+      "en": "I mean...",
+      "tr": "Yani...",
+      "wordTimings": [
+        [
+          124.76,
+          124.938
+        ],
+        [
+          124.938,
+          125.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s39",
+      "startSec": 127.46,
+      "endSec": 130.04,
+      "speaker": "Penny",
+      "en": "Hi. Did Sheldon change the Wi-Fi password again?",
+      "tr": "Selam. Sheldon Wi-Fi şifresini yine mi değiştirdi?",
+      "wordTimings": [
+        [
+          127.46,
+          127.654
+        ],
+        [
+          127.834,
+          128.071
+        ],
+        [
+          128.071,
+          128.452
+        ],
+        [
+          128.452,
+          128.8
+        ],
+        [
+          128.8,
+          129.037
+        ],
+        [
+          129.037,
+          129.314
+        ],
+        [
+          129.314,
+          129.727
+        ],
+        [
+          129.727,
+          130.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s40",
+      "startSec": 130.3,
+      "endSec": 132.6,
+      "speaker": "Leonard",
+      "en": "Uh, yeah. It's Penny already eats our food.",
+      "tr": "Şey, evet. \"Penny zaten yemeğimizi yiyor,",
+      "wordTimings": [
+        [
+          130.3,
+          130.475
+        ],
+        [
+          130.615,
+          130.865
+        ],
+        [
+          131.045,
+          131.259
+        ],
+        [
+          131.259,
+          131.542
+        ],
+        [
+          131.542,
+          131.886
+        ],
+        [
+          131.886,
+          132.136
+        ],
+        [
+          132.136,
+          132.35
+        ],
+        [
+          132.35,
+          132.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s41",
+      "startSec": 132.76,
+      "endSec": 134.06,
+      "speaker": "Leonard",
+      "en": "She can pay for Wi-Fi.",
+      "tr": "Wi-Fi parasını ödeyebilir.",
+      "wordTimings": [
+        [
+          132.76,
+          133.012
+        ],
+        [
+          133.012,
+          133.264
+        ],
+        [
+          133.264,
+          133.516
+        ],
+        [
+          133.516,
+          133.768
+        ],
+        [
+          133.768,
+          134.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s42",
+      "startSec": 136.24,
+      "endSec": 136.88,
+      "speaker": "Leonard",
+      "en": "No spaces.",
+      "tr": "Boşluk yok.",
+      "wordTimings": [
+        [
+          136.24,
+          136.469
+        ],
+        [
+          136.469,
+          136.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s43",
+      "startSec": 138.5,
+      "endSec": 142.43,
+      "speaker": "Penny",
+      "en": "Okay, if you can't get me to stop eating your food, what makes you think you can get me to stop using your Wi-Fi?",
+      "tr": "Tamam, yemeğinizi yememi bile durduramıyorsan Wi-Fi'ınızı kullanmamı durdurabileceğini nereden çıkardın?",
+      "wordTimings": [
+        [
+          138.5,
+          138.664
+        ],
+        [
+          138.804,
+          138.919
+        ],
+        [
+          138.919,
+          139.059
+        ],
+        [
+          139.059,
+          139.223
+        ],
+        [
+          139.223,
+          139.363
+        ],
+        [
+          139.363,
+          139.478
+        ],
+        [
+          139.478,
+          139.593
+        ],
+        [
+          139.593,
+          139.757
+        ],
+        [
+          139.757,
+          139.963
+        ],
+        [
+          139.963,
+          140.127
+        ],
+        [
+          140.127,
+          140.291
+        ],
+        [
+          140.431,
+          140.595
+        ],
+        [
+          140.595,
+          140.78
+        ],
+        [
+          140.78,
+          140.92
+        ],
+        [
+          140.92,
+          141.105
+        ],
+        [
+          141.105,
+          141.245
+        ],
+        [
+          141.245,
+          141.385
+        ],
+        [
+          141.385,
+          141.525
+        ],
+        [
+          141.525,
+          141.64
+        ],
+        [
+          141.64,
+          141.755
+        ],
+        [
+          141.755,
+          141.919
+        ],
+        [
+          141.919,
+          142.104
+        ],
+        [
+          142.104,
+          142.268
+        ],
+        [
+          142.268,
+          142.43
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s44",
+      "startSec": 142.82,
+      "endSec": 144.92,
+      "speaker": "Sheldon",
+      "en": "I believe that you're capable of great change.",
+      "tr": "Büyük bir değişim gösterebileceğine inanıyorum.",
+      "wordTimings": [
+        [
+          142.82,
+          142.948
+        ],
+        [
+          142.948,
+          143.288
+        ],
+        [
+          143.288,
+          143.535
+        ],
+        [
+          143.535,
+          143.815
+        ],
+        [
+          143.815,
+          144.155
+        ],
+        [
+          144.155,
+          144.328
+        ],
+        [
+          144.328,
+          144.608
+        ],
+        [
+          144.608,
+          144.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s45",
+      "startSec": 145.62,
+      "endSec": 148.4,
+      "speaker": "Sheldon",
+      "en": "Like, when I finally got you to stop saying Valentine's Day.",
+      "tr": "Tıpkı sonunda sana \"Sevgililer Günü\"nü doğru telaffuz ettirdiğim gibi.",
+      "wordTimings": [
+        [
+          145.62,
+          145.857
+        ],
+        [
+          145.997,
+          146.234
+        ],
+        [
+          146.234,
+          146.357
+        ],
+        [
+          146.357,
+          146.684
+        ],
+        [
+          146.684,
+          146.887
+        ],
+        [
+          146.887,
+          147.09
+        ],
+        [
+          147.09,
+          147.256
+        ],
+        [
+          147.256,
+          147.493
+        ],
+        [
+          147.493,
+          147.791
+        ],
+        [
+          147.791,
+          148.197
+        ],
+        [
+          148.197,
+          148.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s46",
+      "startSec": 150.66,
+      "endSec": 151.5,
+      "speaker": "Leonard",
+      "en": "Hey, wanna hear something weird?",
+      "tr": "Hey, garip bir şey duymak ister misin?",
+      "wordTimings": [
+        [
+          150.66,
+          150.765
+        ],
+        [
+          150.905,
+          151.043
+        ],
+        [
+          151.043,
+          151.165
+        ],
+        [
+          151.165,
+          151.361
+        ],
+        [
+          151.361,
+          151.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s47",
+      "startSec": 151.76,
+      "endSec": 152.28,
+      "speaker": "Penny",
+      "en": "Sure.",
+      "tr": "Olur.",
+      "wordTimings": [
+        [
+          151.76,
+          152.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s48",
+      "startSec": 152.4,
+      "endSec": 158,
+      "speaker": "Sheldon",
+      "en": "In the year 2000, Pope John Paul II was named an honorary Harlem Globetrotter.",
+      "tr": "2000 yılında Papa II. John Paul onursal Harlem Globetrotter seçildi.",
+      "wordTimings": [
+        [
+          152.4,
+          152.662
+        ],
+        [
+          152.662,
+          152.982
+        ],
+        [
+          152.982,
+          153.355
+        ],
+        [
+          153.355,
+          153.728
+        ],
+        [
+          153.868,
+          154.241
+        ],
+        [
+          154.241,
+          154.614
+        ],
+        [
+          154.614,
+          154.987
+        ],
+        [
+          154.987,
+          155.249
+        ],
+        [
+          155.249,
+          155.569
+        ],
+        [
+          155.569,
+          155.992
+        ],
+        [
+          155.992,
+          156.254
+        ],
+        [
+          156.254,
+          156.812
+        ],
+        [
+          156.812,
+          157.282
+        ],
+        [
+          157.282,
+          158
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s49",
+      "startSec": 161.44,
+      "endSec": 162.92,
+      "speaker": "Leonard",
+      "en": "What are you talking about?",
+      "tr": "Ne diyorsun sen?",
+      "wordTimings": [
+        [
+          161.44,
+          161.723
+        ],
+        [
+          161.723,
+          161.966
+        ],
+        [
+          161.966,
+          162.209
+        ],
+        [
+          162.209,
+          162.599
+        ],
+        [
+          162.599,
+          162.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s50",
+      "startSec": 163.84,
+      "endSec": 165.74,
+      "speaker": "Sheldon",
+      "en": "You asked Penny if she wanted to hear something weird.",
+      "tr": "Penny'ye garip bir şey duymak isteyip istemediğini sordun.",
+      "wordTimings": [
+        [
+          163.84,
+          163.997
+        ],
+        [
+          163.997,
+          164.204
+        ],
+        [
+          164.204,
+          164.411
+        ],
+        [
+          164.411,
+          164.539
+        ],
+        [
+          164.539,
+          164.696
+        ],
+        [
+          164.696,
+          164.926
+        ],
+        [
+          164.926,
+          165.054
+        ],
+        [
+          165.054,
+          165.237
+        ],
+        [
+          165.237,
+          165.531
+        ],
+        [
+          165.531,
+          165.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s51",
+      "startSec": 167.22,
+      "endSec": 169.16,
+      "speaker": "Leonard",
+      "en": "Like, yeah, because I have something weird to tell her.",
+      "tr": "Evet, çünkü ona anlatacak garip bir şeyim var.",
+      "wordTimings": [
+        [
+          167.22,
+          167.383
+        ],
+        [
+          167.523,
+          167.686
+        ],
+        [
+          167.826,
+          168.05
+        ],
+        [
+          168.05,
+          168.135
+        ],
+        [
+          168.135,
+          168.298
+        ],
+        [
+          168.298,
+          168.559
+        ],
+        [
+          168.559,
+          168.743
+        ],
+        [
+          168.743,
+          168.857
+        ],
+        [
+          168.857,
+          169.02
+        ],
+        [
+          169.02,
+          169.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s52",
+      "startSec": 169.7,
+      "endSec": 170.22,
+      "speaker": "Sheldon",
+      "en": "Oh.",
+      "tr": "Ah.",
+      "wordTimings": [
+        [
+          169.7,
+          170.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s53",
+      "startSec": 170.76,
+      "endSec": 171.76,
+      "speaker": "Sheldon",
+      "en": "I thought it was a game.",
+      "tr": "Ben oyun oynuyoruz sanmıştım.",
+      "wordTimings": [
+        [
+          170.76,
+          170.864
+        ],
+        [
+          170.864,
+          171.141
+        ],
+        [
+          171.141,
+          171.282
+        ],
+        [
+          171.282,
+          171.454
+        ],
+        [
+          171.454,
+          171.558
+        ],
+        [
+          171.558,
+          171.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s54",
+      "startSec": 173.98,
+      "endSec": 175.46,
+      "speaker": "Penny",
+      "en": "Is the Wi-Fi working for you?",
+      "tr": "Sende Wi-Fi çalışıyor mu?",
+      "wordTimings": [
+        [
+          173.98,
+          174.164
+        ],
+        [
+          174.164,
+          174.389
+        ],
+        [
+          174.389,
+          174.651
+        ],
+        [
+          174.651,
+          175.012
+        ],
+        [
+          175.012,
+          175.237
+        ],
+        [
+          175.237,
+          175.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s55",
+      "startSec": 176.02,
+      "endSec": 177.24,
+      "speaker": "Leonard",
+      "en": "Uh, hang on.",
+      "tr": "Bir saniye.",
+      "wordTimings": [
+        [
+          176.02,
+          176.335
+        ],
+        [
+          176.475,
+          176.925
+        ],
+        [
+          176.925,
+          177.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s56",
+      "startSec": 178.42,
+      "endSec": 179.2,
+      "speaker": "Leonard",
+      "en": "I don't think so.",
+      "tr": "Sanmıyorum.",
+      "wordTimings": [
+        [
+          178.42,
+          178.541
+        ],
+        [
+          178.541,
+          178.774
+        ],
+        [
+          178.774,
+          179.038
+        ],
+        [
+          179.038,
+          179.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s57",
+      "startSec": 179.28,
+      "endSec": 183.94,
+      "speaker": "Leonard",
+      "en": "I'm clicking on one weird trick for a flat belly, but I'm still seeing celebrities who look like their pets.",
+      "tr": "\"Düz bir karın için tek garip numara\"ya tıklıyorum ama hâlâ evcil hayvanına benzeyen ünlüleri görüyorum.",
+      "wordTimings": [
+        [
+          179.28,
+          179.436
+        ],
+        [
+          179.436,
+          179.769
+        ],
+        [
+          179.769,
+          179.925
+        ],
+        [
+          179.925,
+          180.116
+        ],
+        [
+          180.116,
+          180.368
+        ],
+        [
+          180.368,
+          180.62
+        ],
+        [
+          180.62,
+          180.811
+        ],
+        [
+          180.811,
+          180.927
+        ],
+        [
+          180.927,
+          181.15
+        ],
+        [
+          181.15,
+          181.402
+        ],
+        [
+          181.542,
+          181.733
+        ],
+        [
+          181.733,
+          181.889
+        ],
+        [
+          181.889,
+          182.141
+        ],
+        [
+          182.141,
+          182.421
+        ],
+        [
+          182.421,
+          182.826
+        ],
+        [
+          182.826,
+          183.017
+        ],
+        [
+          183.017,
+          183.24
+        ],
+        [
+          183.24,
+          183.463
+        ],
+        [
+          183.463,
+          183.715
+        ],
+        [
+          183.715,
+          183.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s58",
+      "startSec": 187.4,
+      "endSec": 188.78,
+      "speaker": "Penny",
+      "en": "I knew it! Sheldon changed the password.",
+      "tr": "Biliyordum! Sheldon şifreyi değiştirmiş.",
+      "wordTimings": [
+        [
+          187.4,
+          187.485
+        ],
+        [
+          187.485,
+          187.649
+        ],
+        [
+          187.649,
+          187.764
+        ],
+        [
+          187.944,
+          188.17
+        ],
+        [
+          188.17,
+          188.396
+        ],
+        [
+          188.396,
+          188.536
+        ],
+        [
+          188.536,
+          188.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s59",
+      "startSec": 189.44,
+      "endSec": 189.96,
+      "speaker": "Leonard",
+      "en": "Are you sure?",
+      "tr": "Emin misin?",
+      "wordTimings": [
+        [
+          189.44,
+          189.604
+        ],
+        [
+          189.604,
+          189.768
+        ],
+        [
+          189.768,
+          189.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s60",
+      "startSec": 190.26,
+      "endSec": 194.63,
+      "speaker": "Penny",
+      "en": "Well, the new network name is, ha ha ha, now I've got you, so...",
+      "tr": "Yeni ağın adı \"Ha ha ha, şimdi yakaladım seni\", o yüzden...",
+      "wordTimings": [
+        [
+          190.26,
+          190.577
+        ],
+        [
+          190.717,
+          190.989
+        ],
+        [
+          190.989,
+          191.261
+        ],
+        [
+          191.261,
+          191.697
+        ],
+        [
+          191.697,
+          192.014
+        ],
+        [
+          192.014,
+          192.236
+        ],
+        [
+          192.376,
+          192.598
+        ],
+        [
+          192.598,
+          192.82
+        ],
+        [
+          192.82,
+          193.042
+        ],
+        [
+          193.182,
+          193.454
+        ],
+        [
+          193.454,
+          193.726
+        ],
+        [
+          193.726,
+          193.998
+        ],
+        [
+          193.998,
+          194.27
+        ],
+        [
+          194.41,
+          194.63
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s61",
+      "startSec": 197.46,
+      "endSec": 199.88,
+      "speaker": "Penny",
+      "en": "It's either Sheldon or Gargamel from the Smurfs.",
+      "tr": "Ya Sheldon ya da Şirinler'deki Gargamel.",
+      "wordTimings": [
+        [
+          197.46,
+          197.696
+        ],
+        [
+          197.696,
+          198.042
+        ],
+        [
+          198.042,
+          198.421
+        ],
+        [
+          198.421,
+          198.614
+        ],
+        [
+          198.614,
+          199.024
+        ],
+        [
+          199.024,
+          199.299
+        ],
+        [
+          199.299,
+          199.535
+        ],
+        [
+          199.535,
+          199.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s62",
+      "startSec": 201.8,
+      "endSec": 203.16,
+      "speaker": "Leonard",
+      "en": "What a jerk. You're good at revenge.",
+      "tr": "Ne gıcık adam. Sen intikam işinde iyisindir.",
+      "wordTimings": [
+        [
+          201.8,
+          201.975
+        ],
+        [
+          201.975,
+          202.066
+        ],
+        [
+          202.066,
+          202.241
+        ],
+        [
+          202.421,
+          202.62
+        ],
+        [
+          202.62,
+          202.795
+        ],
+        [
+          202.795,
+          202.918
+        ],
+        [
+          202.918,
+          203.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s63",
+      "startSec": 203.8,
+      "endSec": 204.6,
+      "speaker": "Leonard",
+      "en": "How do we get him back?",
+      "tr": "Ondan nasıl öcümüzü alırız?",
+      "wordTimings": [
+        [
+          203.8,
+          203.938
+        ],
+        [
+          203.938,
+          204.051
+        ],
+        [
+          204.051,
+          204.164
+        ],
+        [
+          204.164,
+          204.302
+        ],
+        [
+          204.302,
+          204.44
+        ],
+        [
+          204.44,
+          204.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s64",
+      "startSec": 205.12,
+      "endSec": 210.4,
+      "speaker": "Penny",
+      "en": "Well, my go-to move is usually sleep with a person's boyfriend, but I kind of feel like I'm already doing that.",
+      "tr": "Benim klasik hamlem genelde kişinin sevgilisiyle olmaktır ama şu an zaten bunu yapıyormuşum gibi hissediyorum.",
+      "wordTimings": [
+        [
+          205.12,
+          205.362
+        ],
+        [
+          205.502,
+          205.671
+        ],
+        [
+          205.671,
+          205.913
+        ],
+        [
+          205.913,
+          206.155
+        ],
+        [
+          206.155,
+          206.324
+        ],
+        [
+          206.324,
+          206.657
+        ],
+        [
+          206.657,
+          206.931
+        ],
+        [
+          206.931,
+          207.173
+        ],
+        [
+          207.173,
+          207.298
+        ],
+        [
+          207.298,
+          207.631
+        ],
+        [
+          207.631,
+          208.018
+        ],
+        [
+          208.158,
+          208.365
+        ],
+        [
+          208.365,
+          208.49
+        ],
+        [
+          208.49,
+          208.732
+        ],
+        [
+          208.732,
+          208.901
+        ],
+        [
+          208.901,
+          209.143
+        ],
+        [
+          209.143,
+          209.385
+        ],
+        [
+          209.385,
+          209.554
+        ],
+        [
+          209.554,
+          209.887
+        ],
+        [
+          209.887,
+          210.161
+        ],
+        [
+          210.161,
+          210.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s65",
+      "startSec": 211.13,
+      "endSec": 211.65,
+      "speaker": "Leonard",
+      "en": "Yeah.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          211.13,
+          211.65
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s66",
+      "startSec": 218.58,
+      "endSec": 219.1,
+      "speaker": "Leonard",
+      "en": "Sheldon!",
+      "tr": "Sheldon!",
+      "wordTimings": [
+        [
+          218.58,
+          219.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s67",
+      "startSec": 219.14,
+      "endSec": 219.8,
+      "speaker": "Leonard",
+      "en": "I know what you did.",
+      "tr": "Ne yaptığını biliyorum.",
+      "wordTimings": [
+        [
+          219.14,
+          219.221
+        ],
+        [
+          219.221,
+          219.377
+        ],
+        [
+          219.377,
+          219.533
+        ],
+        [
+          219.533,
+          219.667
+        ],
+        [
+          219.667,
+          219.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s68",
+      "startSec": 219.9,
+      "endSec": 221.52,
+      "speaker": "Leonard",
+      "en": "Now change the password back.",
+      "tr": "Şimdi şifreyi eski hâline getir.",
+      "wordTimings": [
+        [
+          219.9,
+          220.154
+        ],
+        [
+          220.154,
+          220.527
+        ],
+        [
+          220.527,
+          220.781
+        ],
+        [
+          220.781,
+          221.223
+        ],
+        [
+          221.223,
+          221.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s69",
+      "startSec": 223.66,
+      "endSec": 227.84,
+      "speaker": "Sheldon",
+      "en": "Well, powder me in sugar and call me a donut if it isn't Leonard Hofstadter.",
+      "tr": "Vay canına, karşımda Leonard Hofstadter değil mi bu?",
+      "wordTimings": [
+        [
+          223.66,
+          223.939
+        ],
+        [
+          224.079,
+          224.43
+        ],
+        [
+          224.43,
+          224.625
+        ],
+        [
+          224.625,
+          224.82
+        ],
+        [
+          224.82,
+          225.136
+        ],
+        [
+          225.136,
+          225.375
+        ],
+        [
+          225.375,
+          225.654
+        ],
+        [
+          225.654,
+          225.849
+        ],
+        [
+          225.849,
+          225.994
+        ],
+        [
+          225.994,
+          226.31
+        ],
+        [
+          226.31,
+          226.505
+        ],
+        [
+          226.505,
+          226.7
+        ],
+        [
+          226.7,
+          226.979
+        ],
+        [
+          226.979,
+          227.363
+        ],
+        [
+          227.363,
+          227.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s70",
+      "startSec": 228.86,
+      "endSec": 232.6,
+      "speaker": "Leonard",
+      "en": "Sheldon, I'm warning you, I can play this game too.",
+      "tr": "Sheldon, seni uyarıyorum, bu oyunu ben de oynayabilirim.",
+      "wordTimings": [
+        [
+          228.86,
+          229.359
+        ],
+        [
+          229.499,
+          229.753
+        ],
+        [
+          229.753,
+          230.252
+        ],
+        [
+          230.252,
+          230.563
+        ],
+        [
+          230.703,
+          230.891
+        ],
+        [
+          230.891,
+          231.202
+        ],
+        [
+          231.202,
+          231.564
+        ],
+        [
+          231.564,
+          231.926
+        ],
+        [
+          231.926,
+          232.288
+        ],
+        [
+          232.288,
+          232.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s71",
+      "startSec": 232.96,
+      "endSec": 237.12,
+      "speaker": "Sheldon",
+      "en": "If it's like your 3D chess game, then you're out of your length, width, and depth.",
+      "tr": "Eğer üç boyutlu satrancın gibiyse, boyunu, enini ve derinliğini fena aşıyorsun demektir.",
+      "wordTimings": [
+        [
+          232.96,
+          233.129
+        ],
+        [
+          233.129,
+          233.336
+        ],
+        [
+          233.336,
+          233.578
+        ],
+        [
+          233.578,
+          233.82
+        ],
+        [
+          233.82,
+          233.989
+        ],
+        [
+          233.989,
+          234.263
+        ],
+        [
+          234.263,
+          234.505
+        ],
+        [
+          234.645,
+          234.887
+        ],
+        [
+          234.887,
+          235.161
+        ],
+        [
+          235.161,
+          235.368
+        ],
+        [
+          235.368,
+          235.537
+        ],
+        [
+          235.537,
+          235.779
+        ],
+        [
+          235.779,
+          236.083
+        ],
+        [
+          236.223,
+          236.497
+        ],
+        [
+          236.637,
+          236.844
+        ],
+        [
+          236.844,
+          237.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s72",
+      "startSec": 239.06,
+      "endSec": 243.33,
+      "speaker": "Sheldon",
+      "en": "Amy, get the Neosporin, somebody just got burned!",
+      "tr": "Amy, yanık kremini getir, biri fena laf yedi!",
+      "wordTimings": [
+        [
+          239.06,
+          239.449
+        ],
+        [
+          239.589,
+          239.978
+        ],
+        [
+          239.978,
+          240.367
+        ],
+        [
+          240.367,
+          241.095
+        ],
+        [
+          241.235,
+          241.913
+        ],
+        [
+          241.913,
+          242.367
+        ],
+        [
+          242.367,
+          242.756
+        ],
+        [
+          242.756,
+          243.33
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s73",
+      "startSec": 244.46,
+      "endSec": 245.06,
+      "speaker": "Leonard",
+      "en": "All right?",
+      "tr": "Tamam mı?",
+      "wordTimings": [
+        [
+          244.46,
+          244.719
+        ],
+        [
+          244.719,
+          245.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s74",
+      "startSec": 245.7,
+      "endSec": 246.22,
+      "speaker": "Leonard",
+      "en": "I tried.",
+      "tr": "Denedim.",
+      "wordTimings": [
+        [
+          245.7,
+          245.863
+        ],
+        [
+          245.863,
+          246.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s75",
+      "startSec": 247.14,
+      "endSec": 247.92,
+      "speaker": "Leonard",
+      "en": "All right, I tried.",
+      "tr": "Tamam, denedim.",
+      "wordTimings": [
+        [
+          247.14,
+          247.291
+        ],
+        [
+          247.291,
+          247.49
+        ],
+        [
+          247.63,
+          247.721
+        ],
+        [
+          247.721,
+          247.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s76",
+      "startSec": 248.74,
+      "endSec": 250.68,
+      "speaker": "Sheldon",
+      "en": "That should be the title of your autobiography.",
+      "tr": "Otobiyografinin başlığı bu olmalı.",
+      "wordTimings": [
+        [
+          248.74,
+          248.964
+        ],
+        [
+          248.964,
+          249.246
+        ],
+        [
+          249.246,
+          249.403
+        ],
+        [
+          249.403,
+          249.595
+        ],
+        [
+          249.595,
+          249.849
+        ],
+        [
+          249.849,
+          250.006
+        ],
+        [
+          250.006,
+          250.23
+        ],
+        [
+          250.23,
+          250.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s77",
+      "startSec": 252.4,
+      "endSec": 254.44,
+      "speaker": "Sheldon",
+      "en": "Ooh, a second-degree burn.",
+      "tr": "Ouu, ikinci derece yanık!",
+      "wordTimings": [
+        [
+          252.4,
+          252.779
+        ],
+        [
+          252.919,
+          253.149
+        ],
+        [
+          253.149,
+          253.998
+        ],
+        [
+          253.998,
+          254.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s78",
+      "startSec": 256.7,
+      "endSec": 257.58,
+      "speaker": "Amy",
+      "en": "I've got the new Neosporin.",
+      "tr": "Yanık kremini getirdim.",
+      "wordTimings": [
+        [
+          256.7,
+          256.85
+        ],
+        [
+          256.85,
+          257
+        ],
+        [
+          257,
+          257.15
+        ],
+        [
+          257.15,
+          257.3
+        ],
+        [
+          257.3,
+          257.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s79",
+      "startSec": 257.62,
+      "endSec": 258.14,
+      "speaker": "Amy",
+      "en": "Who got hurt?",
+      "tr": "Kimin canı yandı?",
+      "wordTimings": [
+        [
+          257.62,
+          257.784
+        ],
+        [
+          257.784,
+          257.948
+        ],
+        [
+          257.948,
+          258.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s80",
+      "startSec": 259.48,
+      "endSec": 260.74,
+      "speaker": "Sheldon",
+      "en": "It's a good thing you're cute.",
+      "tr": "Neyse ki sevimlisin.",
+      "wordTimings": [
+        [
+          259.48,
+          259.672
+        ],
+        [
+          259.672,
+          259.788
+        ],
+        [
+          259.788,
+          260.011
+        ],
+        [
+          260.011,
+          260.264
+        ],
+        [
+          260.264,
+          260.517
+        ],
+        [
+          260.517,
+          260.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s81",
+      "startSec": 266.38,
+      "endSec": 269.82,
+      "speaker": "Howard",
+      "en": "I found another tweet from a student at Sheldon's lecture.",
+      "tr": "Sheldon'ın dersindeki bir öğrenciden bir tweet daha buldum.",
+      "wordTimings": [
+        [
+          266.38,
+          266.548
+        ],
+        [
+          266.548,
+          266.915
+        ],
+        [
+          266.915,
+          267.361
+        ],
+        [
+          267.361,
+          267.728
+        ],
+        [
+          267.728,
+          268.052
+        ],
+        [
+          268.052,
+          268.22
+        ],
+        [
+          268.22,
+          268.666
+        ],
+        [
+          268.666,
+          268.893
+        ],
+        [
+          268.893,
+          269.376
+        ],
+        [
+          269.376,
+          269.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s82",
+      "startSec": 270.38,
+      "endSec": 274.86,
+      "speaker": "Howard",
+      "en": "Dr. Cooper has taken a relatively boring subject and managed to make it completely insufferable.",
+      "tr": "\"Dr. Cooper nispeten sıkıcı bir konuyu alıp tamamen katlanılmaz hâle getirmeyi başardı.",
+      "wordTimings": [
+        [
+          270.38,
+          270.556
+        ],
+        [
+          270.736,
+          271.053
+        ],
+        [
+          271.053,
+          271.269
+        ],
+        [
+          271.269,
+          271.554
+        ],
+        [
+          271.554,
+          271.685
+        ],
+        [
+          271.685,
+          272.116
+        ],
+        [
+          272.116,
+          272.433
+        ],
+        [
+          272.433,
+          272.78
+        ],
+        [
+          272.78,
+          272.996
+        ],
+        [
+          272.996,
+          273.343
+        ],
+        [
+          273.343,
+          273.519
+        ],
+        [
+          273.519,
+          273.771
+        ],
+        [
+          273.771,
+          273.947
+        ],
+        [
+          273.947,
+          274.378
+        ],
+        [
+          274.378,
+          274.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s83",
+      "startSec": 277.02,
+      "endSec": 278.82,
+      "speaker": "Howard",
+      "en": "Plus, he looks like a giant insect.",
+      "tr": "Üstelik dev bir böceğe benziyor.",
+      "wordTimings": [
+        [
+          277.02,
+          277.266
+        ],
+        [
+          277.406,
+          277.579
+        ],
+        [
+          277.579,
+          277.858
+        ],
+        [
+          277.858,
+          278.104
+        ],
+        [
+          278.104,
+          278.232
+        ],
+        [
+          278.232,
+          278.511
+        ],
+        [
+          278.511,
+          278.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s84",
+      "startSec": 280.82,
+      "endSec": 287.82,
+      "speaker": "Raj",
+      "en": "Listen to this one. Does Einstein's theory explain why time flies when you're having fun, but when you're listening to Dr. Cooper...",
+      "tr": "Şunu dinle: \"Einstein'ın teorisi eğlenirken zamanın neden uçup gittiğini, ama Dr. Cooper'ı dinlerken...\"",
+      "wordTimings": [
+        [
+          280.82,
+          281.167
+        ],
+        [
+          281.167,
+          281.36
+        ],
+        [
+          281.36,
+          281.636
+        ],
+        [
+          281.636,
+          281.873
+        ],
+        [
+          282.053,
+          282.329
+        ],
+        [
+          282.329,
+          282.772
+        ],
+        [
+          282.772,
+          283.119
+        ],
+        [
+          283.119,
+          283.499
+        ],
+        [
+          283.499,
+          283.736
+        ],
+        [
+          283.736,
+          284.012
+        ],
+        [
+          284.012,
+          284.325
+        ],
+        [
+          284.325,
+          284.601
+        ],
+        [
+          284.601,
+          284.914
+        ],
+        [
+          284.914,
+          285.261
+        ],
+        [
+          285.261,
+          285.498
+        ],
+        [
+          285.638,
+          285.875
+        ],
+        [
+          285.875,
+          286.151
+        ],
+        [
+          286.151,
+          286.464
+        ],
+        [
+          286.464,
+          286.907
+        ],
+        [
+          286.907,
+          287.1
+        ],
+        [
+          287.1,
+          287.293
+        ],
+        [
+          287.473,
+          287.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s85",
+      "startSec": 288.31,
+      "endSec": 289.5,
+      "speaker": "Raj",
+      "en": "It falls out of the sky dead?",
+      "tr": "Neden gökten ölü gibi düştüğünü açıklıyor mu?",
+      "wordTimings": [
+        [
+          288.31,
+          288.447
+        ],
+        [
+          288.447,
+          288.668
+        ],
+        [
+          288.668,
+          288.835
+        ],
+        [
+          288.835,
+          288.972
+        ],
+        [
+          288.972,
+          289.139
+        ],
+        [
+          289.139,
+          289.306
+        ],
+        [
+          289.306,
+          289.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s86",
+      "startSec": 290.86,
+      "endSec": 293.64,
+      "speaker": "Howard",
+      "en": "Whoa, somebody took pictures and uploaded them to their Flickr account.",
+      "tr": "Vay canına, biri fotoğraf çekip Flickr hesabına yüklemiş.",
+      "wordTimings": [
+        [
+          290.86,
+          291.066
+        ],
+        [
+          291.206,
+          291.514
+        ],
+        [
+          291.514,
+          291.72
+        ],
+        [
+          291.72,
+          292.028
+        ],
+        [
+          292.028,
+          292.205
+        ],
+        [
+          292.205,
+          292.513
+        ],
+        [
+          292.513,
+          292.719
+        ],
+        [
+          292.719,
+          292.863
+        ],
+        [
+          292.863,
+          293.097
+        ],
+        [
+          293.097,
+          293.356
+        ],
+        [
+          293.356,
+          293.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s87",
+      "startSec": 293.96,
+      "endSec": 294.48,
+      "speaker": "Leonard",
+      "en": "Oh.",
+      "tr": "Ah.",
+      "wordTimings": [
+        [
+          293.96,
+          294.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s88",
+      "startSec": 296.04,
+      "endSec": 300,
+      "speaker": "Raj",
+      "en": "Wow. How do you get an entire lecture hall to flip you off at the same time?",
+      "tr": "Vay be. Koca bir amfinin aynı anda sana orta parmak göstermesini nasıl başarırsın?",
+      "wordTimings": [
+        [
+          296.04,
+          296.25
+        ],
+        [
+          296.43,
+          296.64
+        ],
+        [
+          296.64,
+          296.812
+        ],
+        [
+          296.812,
+          297.022
+        ],
+        [
+          297.022,
+          297.232
+        ],
+        [
+          297.232,
+          297.404
+        ],
+        [
+          297.404,
+          297.712
+        ],
+        [
+          297.712,
+          298.049
+        ],
+        [
+          298.049,
+          298.294
+        ],
+        [
+          298.294,
+          298.466
+        ],
+        [
+          298.466,
+          298.711
+        ],
+        [
+          298.711,
+          298.921
+        ],
+        [
+          298.921,
+          299.131
+        ],
+        [
+          299.131,
+          299.303
+        ],
+        [
+          299.303,
+          299.513
+        ],
+        [
+          299.513,
+          299.758
+        ],
+        [
+          299.758,
+          300
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s89",
+      "startSec": 301.54,
+      "endSec": 303.65,
+      "speaker": "Howard",
+      "en": "Apparently, if you're Sheldon, all you need to do is turn your back.",
+      "tr": "Görünüşe göre Sheldon'san tek yapman gereken arkanı dönmek.",
+      "wordTimings": [
+        [
+          301.54,
+          301.786
+        ],
+        [
+          301.926,
+          302.027
+        ],
+        [
+          302.027,
+          302.19
+        ],
+        [
+          302.19,
+          302.388
+        ],
+        [
+          302.528,
+          302.651
+        ],
+        [
+          302.651,
+          302.774
+        ],
+        [
+          302.774,
+          302.918
+        ],
+        [
+          302.918,
+          303.019
+        ],
+        [
+          303.019,
+          303.12
+        ],
+        [
+          303.12,
+          303.221
+        ],
+        [
+          303.221,
+          303.365
+        ],
+        [
+          303.365,
+          303.509
+        ],
+        [
+          303.509,
+          303.65
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s90",
+      "startSec": 305.7,
+      "endSec": 307.41,
+      "speaker": "Penny",
+      "en": "Hey, Leonard, is your Wi-Fi down?",
+      "tr": "Hey Leonard, Wi-Fi'ınız mı kesildi?",
+      "wordTimings": [
+        [
+          305.7,
+          305.907
+        ],
+        [
+          306.047,
+          306.379
+        ],
+        [
+          306.519,
+          306.688
+        ],
+        [
+          306.688,
+          306.929
+        ],
+        [
+          306.929,
+          307.17
+        ],
+        [
+          307.17,
+          307.41
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s91",
+      "startSec": 307.5,
+      "endSec": 308.05,
+      "speaker": "Penny",
+      "en": "I can't get on.",
+      "tr": "Bağlanamıyorum.",
+      "wordTimings": [
+        [
+          307.5,
+          307.593
+        ],
+        [
+          307.593,
+          307.772
+        ],
+        [
+          307.772,
+          307.925
+        ],
+        [
+          307.925,
+          308.05
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s92",
+      "startSec": 308.42,
+      "endSec": 309.94,
+      "speaker": "Leonard",
+      "en": "Oh, Sheldon changed the password.",
+      "tr": "Ah, Sheldon şifreyi değiştirdi.",
+      "wordTimings": [
+        [
+          308.42,
+          308.587
+        ],
+        [
+          308.727,
+          309.054
+        ],
+        [
+          309.054,
+          309.381
+        ],
+        [
+          309.381,
+          309.585
+        ],
+        [
+          309.585,
+          309.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s93",
+      "startSec": 310.12,
+      "endSec": 311.4,
+      "speaker": "Leonard",
+      "en": "It's now Penny is a freeloader.",
+      "tr": "Artık \"Penny bir beleşçidir.\"",
+      "wordTimings": [
+        [
+          310.12,
+          310.31
+        ],
+        [
+          310.31,
+          310.5
+        ],
+        [
+          310.5,
+          310.751
+        ],
+        [
+          310.751,
+          310.906
+        ],
+        [
+          310.906,
+          311.021
+        ],
+        [
+          311.021,
+          311.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s94",
+      "startSec": 313.68,
+      "endSec": 314.2,
+      "speaker": "Leonard",
+      "en": "No spaces.",
+      "tr": "Boşluk yok.",
+      "wordTimings": [
+        [
+          313.68,
+          313.866
+        ],
+        [
+          313.866,
+          314.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s95",
+      "startSec": 314.9,
+      "endSec": 315.4,
+      "speaker": "Penny",
+      "en": "Thanks.",
+      "tr": "Sağ ol.",
+      "wordTimings": [
+        [
+          314.9,
+          315.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s96",
+      "startSec": 315.44,
+      "endSec": 316.44,
+      "speaker": "Penny",
+      "en": "What are you guys doing?",
+      "tr": "Siz ne yapıyorsunuz?",
+      "wordTimings": [
+        [
+          315.44,
+          315.646
+        ],
+        [
+          315.646,
+          315.823
+        ],
+        [
+          315.823,
+          316
+        ],
+        [
+          316,
+          316.206
+        ],
+        [
+          316.206,
+          316.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s97",
+      "startSec": 316.92,
+      "endSec": 318.48,
+      "speaker": "Leonard",
+      "en": "Sheldon gave a lecture at the university tonight.",
+      "tr": "Sheldon bu akşam üniversitede bir konferans verdi.",
+      "wordTimings": [
+        [
+          316.92,
+          317.161
+        ],
+        [
+          317.161,
+          317.336
+        ],
+        [
+          317.336,
+          317.427
+        ],
+        [
+          317.427,
+          317.668
+        ],
+        [
+          317.668,
+          317.791
+        ],
+        [
+          317.791,
+          317.941
+        ],
+        [
+          317.941,
+          318.24
+        ],
+        [
+          318.24,
+          318.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s98",
+      "startSec": 318.5,
+      "endSec": 319.36,
+      "speaker": "Leonard",
+      "en": "We're reading the reviews.",
+      "tr": "Yorumları okuyoruz.",
+      "wordTimings": [
+        [
+          318.5,
+          318.686
+        ],
+        [
+          318.686,
+          318.943
+        ],
+        [
+          318.943,
+          319.103
+        ],
+        [
+          319.103,
+          319.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s99",
+      "startSec": 319.8,
+      "endSec": 320.8,
+      "speaker": "Penny",
+      "en": "Oh, how did he do?",
+      "tr": "Ah, nasıl geçmiş?",
+      "wordTimings": [
+        [
+          319.8,
+          319.958
+        ],
+        [
+          320.098,
+          320.291
+        ],
+        [
+          320.291,
+          320.484
+        ],
+        [
+          320.484,
+          320.642
+        ],
+        [
+          320.642,
+          320.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s100",
+      "startSec": 321.2,
+      "endSec": 325.23,
+      "speaker": "Howard",
+      "en": "Picture the Hindenburg meets Chernobyl meets Three Mile Island meets Tron 2.",
+      "tr": "Hindenburg faciası, Çernobil, Three Mile Island ve Tron 2'nin birleşimini hayal et.",
+      "wordTimings": [
+        [
+          321.2,
+          321.601
+        ],
+        [
+          321.601,
+          321.85
+        ],
+        [
+          321.85,
+          322.348
+        ],
+        [
+          322.348,
+          322.677
+        ],
+        [
+          322.677,
+          323.143
+        ],
+        [
+          323.143,
+          323.472
+        ],
+        [
+          323.472,
+          323.801
+        ],
+        [
+          323.801,
+          324.092
+        ],
+        [
+          324.092,
+          324.458
+        ],
+        [
+          324.458,
+          324.787
+        ],
+        [
+          324.787,
+          325.078
+        ],
+        [
+          325.078,
+          325.23
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s101",
+      "startSec": 326.3,
+      "endSec": 327.36,
+      "speaker": "Penny",
+      "en": "I like it.",
+      "tr": "Bayıldım.",
+      "wordTimings": [
+        [
+          326.3,
+          326.548
+        ],
+        [
+          326.548,
+          327.025
+        ],
+        [
+          327.025,
+          327.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s102",
+      "startSec": 328.28,
+      "endSec": 329.16,
+      "speaker": "Raj",
+      "en": "Sheldon dinner!",
+      "tr": "Sheldon, yemek hazır!",
+      "wordTimings": [
+        [
+          328.28,
+          328.74
+        ],
+        [
+          328.74,
+          329.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s103",
+      "startSec": 337.22,
+      "endSec": 338.58,
+      "speaker": "Sheldon",
+      "en": "What is this?",
+      "tr": "Bu da ne?",
+      "wordTimings": [
+        [
+          337.22,
+          337.724
+        ],
+        [
+          337.724,
+          338.077
+        ],
+        [
+          338.077,
+          338.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s104",
+      "startSec": 339.4,
+      "endSec": 342.66,
+      "speaker": "Raj",
+      "en": "This is the difference between eating and dining.",
+      "tr": "Bu, karın doyurmakla akşam yemeği yemek arasındaki fark.",
+      "wordTimings": [
+        [
+          339.4,
+          339.761
+        ],
+        [
+          339.761,
+          340.014
+        ],
+        [
+          340.014,
+          340.324
+        ],
+        [
+          340.324,
+          340.942
+        ],
+        [
+          340.942,
+          341.44
+        ],
+        [
+          341.44,
+          341.895
+        ],
+        [
+          341.895,
+          342.205
+        ],
+        [
+          342.205,
+          342.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s105",
+      "startSec": 346.47,
+      "endSec": 347.91,
+      "speaker": "Sheldon",
+      "en": "Remarkable.",
+      "tr": "Olağanüstü.",
+      "wordTimings": [
+        [
+          346.47,
+          347.91
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s106",
+      "startSec": 348.38,
+      "endSec": 352.5,
+      "speaker": "Sheldon",
+      "en": "I'm just realizing how much Leonard's been skating by all these years.",
+      "tr": "Leonard'ın bunca yıldır işi ne kadar ucuza kapattığını yeni fark ediyorum.",
+      "wordTimings": [
+        [
+          348.38,
+          348.605
+        ],
+        [
+          348.605,
+          348.925
+        ],
+        [
+          348.925,
+          349.439
+        ],
+        [
+          349.439,
+          349.714
+        ],
+        [
+          349.714,
+          350.034
+        ],
+        [
+          350.034,
+          350.512
+        ],
+        [
+          350.512,
+          350.832
+        ],
+        [
+          350.832,
+          351.274
+        ],
+        [
+          351.274,
+          351.499
+        ],
+        [
+          351.499,
+          351.774
+        ],
+        [
+          351.774,
+          352.137
+        ],
+        [
+          352.137,
+          352.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s107",
+      "startSec": 354.41,
+      "endSec": 355.75,
+      "speaker": "Raj",
+      "en": "It's not a big thing.",
+      "tr": "Büyütülecek bir şey değil.",
+      "wordTimings": [
+        [
+          354.41,
+          354.682
+        ],
+        [
+          354.682,
+          354.954
+        ],
+        [
+          354.954,
+          355.119
+        ],
+        [
+          355.119,
+          355.391
+        ],
+        [
+          355.391,
+          355.75
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s108",
+      "startSec": 356.18,
+      "endSec": 357.88,
+      "speaker": "Raj",
+      "en": "Just think of me as a brown Martha Stewart.",
+      "tr": "Beni esmer bir Martha Stewart gibi düşün.",
+      "wordTimings": [
+        [
+          356.18,
+          356.379
+        ],
+        [
+          356.379,
+          356.605
+        ],
+        [
+          356.605,
+          356.745
+        ],
+        [
+          356.745,
+          356.885
+        ],
+        [
+          356.885,
+          357.025
+        ],
+        [
+          357.025,
+          357.129
+        ],
+        [
+          357.129,
+          357.355
+        ],
+        [
+          357.355,
+          357.606
+        ],
+        [
+          357.606,
+          357.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s109",
+      "startSec": 361.55,
+      "endSec": 364.13,
+      "speaker": "Penny",
+      "en": "Hey, Sheldon, did you change your Wi-Fi password again?",
+      "tr": "Hey Sheldon, Wi-Fi şifreni yine mi değiştirdin?",
+      "wordTimings": [
+        [
+          361.55,
+          361.751
+        ],
+        [
+          361.891,
+          362.213
+        ],
+        [
+          362.353,
+          362.554
+        ],
+        [
+          362.554,
+          362.755
+        ],
+        [
+          362.755,
+          363.049
+        ],
+        [
+          363.049,
+          363.283
+        ],
+        [
+          363.283,
+          363.517
+        ],
+        [
+          363.517,
+          363.866
+        ],
+        [
+          363.866,
+          364.13
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s110",
+      "startSec": 364.4,
+      "endSec": 366.7,
+      "speaker": "Sheldon",
+      "en": "Yes, it's 'Penny get your own Wi-Fi', no spaces.",
+      "tr": "Evet, şifre \"Penny kendi Wi-Fi'ını al\", boşluk yok.",
+      "wordTimings": [
+        [
+          364.4,
+          364.603
+        ],
+        [
+          364.743,
+          364.946
+        ],
+        [
+          364.946,
+          365.214
+        ],
+        [
+          365.214,
+          365.417
+        ],
+        [
+          365.417,
+          365.654
+        ],
+        [
+          365.654,
+          365.857
+        ],
+        [
+          365.857,
+          366.094
+        ],
+        [
+          366.234,
+          366.4
+        ],
+        [
+          366.4,
+          366.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s111",
+      "startSec": 368.9,
+      "endSec": 369.42,
+      "speaker": "Penny",
+      "en": "Thanks.",
+      "tr": "Teşekkürler.",
+      "wordTimings": [
+        [
+          368.9,
+          369.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s112",
+      "startSec": 369.82,
+      "endSec": 371.3,
+      "speaker": "Penny",
+      "en": "Wow. What's with the fancy spread?",
+      "tr": "Vay, bu ne şatafatlı sofra böyle?",
+      "wordTimings": [
+        [
+          369.82,
+          369.999
+        ],
+        [
+          370.179,
+          370.415
+        ],
+        [
+          370.415,
+          370.623
+        ],
+        [
+          370.623,
+          370.802
+        ],
+        [
+          370.802,
+          371.038
+        ],
+        [
+          371.038,
+          371.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s113",
+      "startSec": 372.08,
+      "endSec": 376.1,
+      "speaker": "Sheldon",
+      "en": "My new roommate is bending over backward to ingratiate himself to me.",
+      "tr": "Yeni ev arkadaşım gözüme girmek için elinden geleni yapıyor.",
+      "wordTimings": [
+        [
+          372.08,
+          372.3
+        ],
+        [
+          372.3,
+          372.569
+        ],
+        [
+          372.569,
+          373.037
+        ],
+        [
+          373.037,
+          373.257
+        ],
+        [
+          373.257,
+          373.689
+        ],
+        [
+          373.689,
+          374.003
+        ],
+        [
+          374.003,
+          374.471
+        ],
+        [
+          374.471,
+          374.691
+        ],
+        [
+          374.691,
+          375.228
+        ],
+        [
+          375.228,
+          375.66
+        ],
+        [
+          375.66,
+          375.88
+        ],
+        [
+          375.88,
+          376.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s114",
+      "startSec": 376.76,
+      "endSec": 378.1,
+      "speaker": "Sheldon",
+      "en": "A nice touch, by the way.",
+      "tr": "Bu arada çok hoş bir dokunuş.",
+      "wordTimings": [
+        [
+          376.76,
+          376.883
+        ],
+        [
+          376.883,
+          377.12
+        ],
+        [
+          377.12,
+          377.388
+        ],
+        [
+          377.528,
+          377.694
+        ],
+        [
+          377.694,
+          377.897
+        ],
+        [
+          377.897,
+          378.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s115",
+      "startSec": 380.68,
+      "endSec": 381.46,
+      "speaker": "Penny",
+      "en": "What do you mean, new roommate?",
+      "tr": "Ne demek \"yeni ev arkadaşım\"?",
+      "wordTimings": [
+        [
+          380.68,
+          380.812
+        ],
+        [
+          380.812,
+          380.905
+        ],
+        [
+          380.905,
+          381.018
+        ],
+        [
+          381.018,
+          381.15
+        ],
+        [
+          381.15,
+          381.263
+        ],
+        [
+          381.263,
+          381.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s116",
+      "startSec": 381.7,
+      "endSec": 382.38,
+      "speaker": "Penny",
+      "en": "What happened to Leonard?",
+      "tr": "Leonard'a ne oldu?",
+      "wordTimings": [
+        [
+          381.7,
+          381.849
+        ],
+        [
+          381.849,
+          382.071
+        ],
+        [
+          382.071,
+          382.175
+        ],
+        [
+          382.175,
+          382.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s117",
+      "startSec": 382.78,
+      "endSec": 384.66,
+      "speaker": "Sheldon",
+      "en": "Same thing that happened to Homo erectus.",
+      "tr": "Homo erectus'un başına gelenin aynısı.",
+      "wordTimings": [
+        [
+          382.78,
+          383.024
+        ],
+        [
+          383.024,
+          383.3
+        ],
+        [
+          383.3,
+          383.544
+        ],
+        [
+          383.544,
+          383.908
+        ],
+        [
+          383.908,
+          384.079
+        ],
+        [
+          384.079,
+          384.323
+        ],
+        [
+          384.323,
+          384.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s118",
+      "startSec": 384.74,
+      "endSec": 387.06,
+      "speaker": "Sheldon",
+      "en": "He was replaced by a superior species.",
+      "tr": "Yerini daha üstün bir tür aldı.",
+      "wordTimings": [
+        [
+          384.74,
+          384.968
+        ],
+        [
+          384.968,
+          385.247
+        ],
+        [
+          385.247,
+          385.732
+        ],
+        [
+          385.732,
+          385.96
+        ],
+        [
+          385.96,
+          386.129
+        ],
+        [
+          386.129,
+          386.614
+        ],
+        [
+          386.614,
+          387.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s119",
+      "startSec": 388.84,
+      "endSec": 390.48,
+      "speaker": "Raj",
+      "en": "I'm the new hominid in town.",
+      "tr": "Şehirdeki yeni üstün tür benim.",
+      "wordTimings": [
+        [
+          388.84,
+          389.049
+        ],
+        [
+          389.049,
+          389.305
+        ],
+        [
+          389.305,
+          389.561
+        ],
+        [
+          389.561,
+          389.972
+        ],
+        [
+          389.972,
+          390.181
+        ],
+        [
+          390.181,
+          390.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s120",
+      "startSec": 394.18,
+      "endSec": 397.76,
+      "speaker": "Amy",
+      "en": "So we put a little picture of me, and a little picture of Sheldon in it.",
+      "tr": "İçine benim küçük bir fotoğrafımı, bir de Sheldon'ın küçük bir fotoğrafını koyduk.",
+      "wordTimings": [
+        [
+          394.18,
+          394.348
+        ],
+        [
+          394.348,
+          394.516
+        ],
+        [
+          394.516,
+          394.722
+        ],
+        [
+          394.722,
+          394.847
+        ],
+        [
+          394.847,
+          395.149
+        ],
+        [
+          395.149,
+          395.48
+        ],
+        [
+          395.48,
+          395.648
+        ],
+        [
+          395.648,
+          395.816
+        ],
+        [
+          395.956,
+          396.162
+        ],
+        [
+          396.162,
+          396.287
+        ],
+        [
+          396.287,
+          396.589
+        ],
+        [
+          396.589,
+          396.92
+        ],
+        [
+          396.92,
+          397.088
+        ],
+        [
+          397.088,
+          397.419
+        ],
+        [
+          397.419,
+          397.587
+        ],
+        [
+          397.587,
+          397.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s121",
+      "startSec": 403.62,
+      "endSec": 404.98,
+      "speaker": "Penny",
+      "en": "In... in the locket.",
+      "tr": "Yani... madalyonun içine.",
+      "wordTimings": [
+        [
+          403.62,
+          403.855
+        ],
+        [
+          404.035,
+          404.27
+        ],
+        [
+          404.27,
+          404.558
+        ],
+        [
+          404.558,
+          404.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s122",
+      "startSec": 406.34,
+      "endSec": 406.84,
+      "speaker": "Amy",
+      "en": "Yes.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          406.34,
+          406.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s123",
+      "startSec": 408.14,
+      "endSec": 410.46,
+      "speaker": "Leonard",
+      "en": "That was in a lost and found box.",
+      "tr": "Kayıp eşya kutusundaki madalyonun.",
+      "wordTimings": [
+        [
+          408.14,
+          408.475
+        ],
+        [
+          408.475,
+          408.762
+        ],
+        [
+          408.762,
+          408.997
+        ],
+        [
+          408.997,
+          409.171
+        ],
+        [
+          409.171,
+          409.506
+        ],
+        [
+          409.506,
+          409.793
+        ],
+        [
+          409.793,
+          410.172
+        ],
+        [
+          410.172,
+          410.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s124",
+      "startSec": 412.06,
+      "endSec": 412.58,
+      "speaker": "Sheldon",
+      "en": "Exactly.",
+      "tr": "Aynen öyle.",
+      "wordTimings": [
+        [
+          412.06,
+          412.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s125",
+      "startSec": 413.86,
+      "endSec": 414.62,
+      "speaker": "Leonard",
+      "en": "Where we hid it.",
+      "tr": "Onu sakladığımız yere.",
+      "wordTimings": [
+        [
+          413.86,
+          414.114
+        ],
+        [
+          414.114,
+          414.271
+        ],
+        [
+          414.271,
+          414.463
+        ],
+        [
+          414.463,
+          414.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s126",
+      "startSec": 416.28,
+      "endSec": 418.31,
+      "speaker": "Sheldon",
+      "en": "Really, you gave us three amazing gifts.",
+      "tr": "Aslında bize üç harika hediye verdiniz.",
+      "wordTimings": [
+        [
+          416.28,
+          416.599
+        ],
+        [
+          416.739,
+          416.956
+        ],
+        [
+          416.956,
+          417.209
+        ],
+        [
+          417.209,
+          417.387
+        ],
+        [
+          417.387,
+          417.674
+        ],
+        [
+          417.674,
+          418.023
+        ],
+        [
+          418.023,
+          418.31
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s127",
+      "startSec": 418.38,
+      "endSec": 424.64,
+      "speaker": "Sheldon",
+      "en": "You gave the locket, the adventure, and the realization that Amy and I can do anything as long as we work together.",
+      "tr": "Madalyonu, macerayı ve Amy ile birlikte çalışırsak her şeyi başarabileceğimiz gerçeğini verdiniz.",
+      "wordTimings": [
+        [
+          418.38,
+          418.615
+        ],
+        [
+          418.615,
+          418.889
+        ],
+        [
+          418.889,
+          419.124
+        ],
+        [
+          419.124,
+          419.468
+        ],
+        [
+          419.608,
+          419.843
+        ],
+        [
+          419.843,
+          420.282
+        ],
+        [
+          420.422,
+          420.657
+        ],
+        [
+          420.657,
+          420.892
+        ],
+        [
+          420.892,
+          421.389
+        ],
+        [
+          421.389,
+          421.663
+        ],
+        [
+          421.663,
+          421.898
+        ],
+        [
+          421.898,
+          422.133
+        ],
+        [
+          422.133,
+          422.275
+        ],
+        [
+          422.275,
+          422.51
+        ],
+        [
+          422.51,
+          422.702
+        ],
+        [
+          422.702,
+          423.111
+        ],
+        [
+          423.111,
+          423.303
+        ],
+        [
+          423.303,
+          423.577
+        ],
+        [
+          423.577,
+          423.769
+        ],
+        [
+          423.769,
+          423.961
+        ],
+        [
+          423.961,
+          424.235
+        ],
+        [
+          424.235,
+          424.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s128",
+      "startSec": 426.26,
+      "endSec": 427.72,
+      "speaker": "Amy",
+      "en": "We wrote you a special thank you note.",
+      "tr": "Size özel bir teşekkür notu yazdık.",
+      "wordTimings": [
+        [
+          426.26,
+          426.395
+        ],
+        [
+          426.395,
+          426.613
+        ],
+        [
+          426.613,
+          426.778
+        ],
+        [
+          426.778,
+          426.878
+        ],
+        [
+          426.878,
+          427.143
+        ],
+        [
+          427.143,
+          427.361
+        ],
+        [
+          427.361,
+          427.526
+        ],
+        [
+          427.526,
+          427.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s129",
+      "startSec": 431.5,
+      "endSec": 432.52,
+      "speaker": "Penny",
+      "en": "Are those words?",
+      "tr": "Bunlar kelime mi?",
+      "wordTimings": [
+        [
+          431.5,
+          431.78
+        ],
+        [
+          431.78,
+          432.15
+        ],
+        [
+          432.15,
+          432.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s130",
+      "startSec": 434.76,
+      "endSec": 436.38,
+      "speaker": "Sheldon",
+      "en": "No.",
+      "tr": "Hayır.",
+      "wordTimings": [
+        [
+          434.76,
+          436.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s131",
+      "startSec": 437.86,
+      "endSec": 441.1,
+      "speaker": "Sheldon",
+      "en": "It's a secret code that you two get to figure out together.",
+      "tr": "İkinizin birlikte çözmesi gereken gizli bir şifre.",
+      "wordTimings": [
+        [
+          437.86,
+          438.101
+        ],
+        [
+          438.101,
+          438.247
+        ],
+        [
+          438.247,
+          438.601
+        ],
+        [
+          438.601,
+          438.882
+        ],
+        [
+          438.882,
+          439.163
+        ],
+        [
+          439.163,
+          439.404
+        ],
+        [
+          439.404,
+          439.645
+        ],
+        [
+          439.645,
+          439.886
+        ],
+        [
+          439.886,
+          440.083
+        ],
+        [
+          440.083,
+          440.437
+        ],
+        [
+          440.437,
+          440.678
+        ],
+        [
+          440.678,
+          441.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s132",
+      "startSec": 441.32,
+      "endSec": 442.54,
+      "speaker": "Penny",
+      "en": "No.",
+      "tr": "Hayır.",
+      "wordTimings": [
+        [
+          441.32,
+          442.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s133",
+      "startSec": 443.42,
+      "endSec": 448.48,
+      "speaker": "Sheldon",
+      "en": "Hint, it's based on Sanskrit, but not the Sanskrit you're thinking of.",
+      "tr": "İpucu: Sanskritçeye dayanıyor ama sandığınız Sanskritçe değil.",
+      "wordTimings": [
+        [
+          443.42,
+          443.8
+        ],
+        [
+          443.94,
+          444.266
+        ],
+        [
+          444.266,
+          444.697
+        ],
+        [
+          444.697,
+          444.963
+        ],
+        [
+          444.963,
+          445.53
+        ],
+        [
+          445.67,
+          445.996
+        ],
+        [
+          445.996,
+          446.322
+        ],
+        [
+          446.322,
+          446.648
+        ],
+        [
+          446.648,
+          447.215
+        ],
+        [
+          447.215,
+          447.646
+        ],
+        [
+          447.646,
+          448.213
+        ],
+        [
+          448.213,
+          448.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s134",
+      "startSec": 450.74,
+      "endSec": 453.92,
+      "speaker": "Amy",
+      "en": "And best of all, you can't use the Internet to cheat.",
+      "tr": "Ve en güzeli, kopya çekmek için interneti kullanamayacaksınız.",
+      "wordTimings": [
+        [
+          450.74,
+          450.993
+        ],
+        [
+          450.993,
+          451.288
+        ],
+        [
+          451.288,
+          451.495
+        ],
+        [
+          451.495,
+          451.748
+        ],
+        [
+          451.888,
+          452.141
+        ],
+        [
+          452.141,
+          452.436
+        ],
+        [
+          452.436,
+          452.689
+        ],
+        [
+          452.689,
+          452.942
+        ],
+        [
+          452.942,
+          453.382
+        ],
+        [
+          453.382,
+          453.589
+        ],
+        [
+          453.589,
+          453.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s135",
+      "startSec": 454.48,
+      "endSec": 458.14,
+      "speaker": "Amy",
+      "en": "Because we locked you out of your Wi-Fi, and the answer to this is your new password.",
+      "tr": "Çünkü sizi Wi-Fi'dan kilitledik ve bunun cevabı yeni şifreniz.",
+      "wordTimings": [
+        [
+          454.48,
+          454.774
+        ],
+        [
+          454.774,
+          454.924
+        ],
+        [
+          454.924,
+          455.193
+        ],
+        [
+          455.193,
+          455.376
+        ],
+        [
+          455.376,
+          455.559
+        ],
+        [
+          455.559,
+          455.709
+        ],
+        [
+          455.709,
+          455.923
+        ],
+        [
+          455.923,
+          456.137
+        ],
+        [
+          456.277,
+          456.46
+        ],
+        [
+          456.46,
+          456.643
+        ],
+        [
+          456.643,
+          456.912
+        ],
+        [
+          456.912,
+          457.062
+        ],
+        [
+          457.062,
+          457.276
+        ],
+        [
+          457.276,
+          457.426
+        ],
+        [
+          457.426,
+          457.64
+        ],
+        [
+          457.64,
+          457.823
+        ],
+        [
+          457.823,
+          458.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s136",
+      "startSec": 462.3,
+      "endSec": 465,
+      "speaker": "Penny",
+      "en": "I'm no longer happy.",
+      "tr": "Artık hiç mutlu değilim.",
+      "wordTimings": [
+        [
+          462.3,
+          462.799
+        ],
+        [
+          462.799,
+          463.298
+        ],
+        [
+          463.298,
+          464.194
+        ],
+        [
+          464.194,
+          465
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s137",
+      "startSec": 466.78,
+      "endSec": 469.2,
+      "speaker": "Leonard",
+      "en": "Sounds like you're going to need a cheaper place to live.",
+      "tr": "Görünüşe göre yaşamak için daha ucuz bir yere ihtiyacın olacak.",
+      "wordTimings": [
+        [
+          466.78,
+          467.058
+        ],
+        [
+          467.058,
+          467.279
+        ],
+        [
+          467.279,
+          467.529
+        ],
+        [
+          467.529,
+          467.779
+        ],
+        [
+          467.779,
+          467.934
+        ],
+        [
+          467.934,
+          468.155
+        ],
+        [
+          468.155,
+          468.27
+        ],
+        [
+          468.27,
+          468.574
+        ],
+        [
+          468.574,
+          468.824
+        ],
+        [
+          468.824,
+          468.979
+        ],
+        [
+          468.979,
+          469.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s138",
+      "startSec": 469.48,
+      "endSec": 470.8,
+      "speaker": "Howard",
+      "en": "You moved here. You didn't have a lot of money.",
+      "tr": "Buraya taşındığında çok paran yoktu.",
+      "wordTimings": [
+        [
+          469.48,
+          469.603
+        ],
+        [
+          469.603,
+          469.766
+        ],
+        [
+          469.766,
+          469.91
+        ],
+        [
+          469.91,
+          470.033
+        ],
+        [
+          470.033,
+          470.196
+        ],
+        [
+          470.196,
+          470.34
+        ],
+        [
+          470.34,
+          470.415
+        ],
+        [
+          470.415,
+          470.538
+        ],
+        [
+          470.538,
+          470.639
+        ],
+        [
+          470.639,
+          470.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s139",
+      "startSec": 471.1,
+      "endSec": 471.83,
+      "speaker": "Howard",
+      "en": "How'd you get by?",
+      "tr": "Nasıl geçindin?",
+      "wordTimings": [
+        [
+          471.1,
+          471.314
+        ],
+        [
+          471.314,
+          471.497
+        ],
+        [
+          471.497,
+          471.68
+        ],
+        [
+          471.68,
+          471.83
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s140",
+      "startSec": 472.4,
+      "endSec": 476.26,
+      "speaker": "Penny",
+      "en": "Well, sometimes you can get free food and Wi-Fi from the neighbors.",
+      "tr": "Eh, bazen komşulardan bedava yemek ve Wi-Fi koparabiliyorsun.",
+      "wordTimings": [
+        [
+          472.4,
+          472.698
+        ],
+        [
+          472.838,
+          473.315
+        ],
+        [
+          473.315,
+          473.57
+        ],
+        [
+          473.57,
+          473.825
+        ],
+        [
+          473.825,
+          474.08
+        ],
+        [
+          474.08,
+          474.378
+        ],
+        [
+          474.378,
+          474.676
+        ],
+        [
+          474.676,
+          474.931
+        ],
+        [
+          474.931,
+          475.229
+        ],
+        [
+          475.229,
+          475.527
+        ],
+        [
+          475.527,
+          475.782
+        ],
+        [
+          475.782,
+          476.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-01-s141",
+      "startSec": 478.24,
+      "endSec": 480.7,
+      "speaker": "Penny",
+      "en": "Just know you might have to marry one of them.",
+      "tr": "Sadece onlardan biriyle evlenmek zorunda kalabileceğini bil.",
+      "wordTimings": [
+        [
+          478.24,
+          478.502
+        ],
+        [
+          478.502,
+          478.764
+        ],
+        [
+          478.764,
+          478.989
+        ],
+        [
+          478.989,
+          479.286
+        ],
+        [
+          479.286,
+          479.548
+        ],
+        [
+          479.548,
+          479.732
+        ],
+        [
+          479.732,
+          480.029
+        ],
+        [
+          480.029,
+          480.254
+        ],
+        [
+          480.254,
+          480.438
+        ],
+        [
+          480.438,
+          480.7
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-ser-01-c1",
+      "startSec": 212,
+      "endSec": 218,
+      "kind": "reaction",
+      "en": "[Audience laughter]",
+      "tr": "Stüdyo kahkahaları"
+    },
+    {
+      "id": "rm-ser-01-c2",
+      "startSec": 264.29,
+      "endSec": 266.22,
+      "kind": "reaction",
+      "en": "[Laughter]",
+      "tr": "Kahkahalar"
+    },
+    {
+      "id": "rm-ser-01-c3",
+      "startSec": 331.5,
+      "endSec": 336.8,
+      "kind": "reaction",
+      "en": "[Audience laughter]",
+      "tr": "Stüdyo kahkahaları"
+    },
+    {
+      "id": "rm-ser-01-c4",
+      "startSec": 398.2,
+      "endSec": 403.2,
+      "kind": "reaction",
+      "en": "[Audience laughter]",
+      "tr": "Stüdyo kahkahaları"
+    }
+  ]
+}

@@ -40,6 +40,13 @@ export type RealMediaPlayerStatus =
 
 export type RealMediaTapMode = "seek" | "lookup";
 
+/**
+ * Altyazı zamanlama hassasiyeti:
+ * - `"acoustic"`: Gerçek insan sesi dalga formundan zorunlu hizalama (forced-alignment) ile üretilmiş kelime pencereleri.
+ * - `"segment"`: Milisaniye cümle başlangıç/bitiş sınırları doğrulanmış; kelime vurgusu yerine net sinema satır senkronu.
+ */
+export type RealMediaTimingPrecision = "acoustic" | "segment";
+
 export interface RealMediaSegment {
   id: string;
   /** Video içindeki başlangıç saniyesi (YouTube zaman çizelgesi) */
@@ -55,8 +62,9 @@ export interface RealMediaSegment {
   /** İsteğe bağlı gerçek hayat telaffuz / kullanım notu */
   noteTr?: string;
   /**
-   * Gerçek insan sesi dalga formundan milisaniye hassasiyetinde çıkarılmış
-   * kelime zaman pencereleri: [startSec, endSec] (tokenizeSegmentWords ile 1:1 sıralı)
+   * Kelime zaman pencereleri: [startSec, endSec] (tokenizeSegmentWords ile 1:1 sıralı).
+   * Yalnızca `timingPrecision === "acoustic"` kliplerde gerçek ses dalga formundan
+   * çıkarılmış akustik zamanlardır; `"segment"` kliplerde kelimeye atlama tahmini için tutulur.
    */
   wordTimings?: readonly (readonly [number, number])[];
 }
@@ -66,7 +74,7 @@ export interface RealMediaExpression {
   tr: string;
 }
 
-export interface RealMediaClip {
+export interface RealMediaClipMeta {
   id: string;
   /** Doğrulanmış 11 karakterlik YouTube video kimliği */
   youtubeId: string;
@@ -78,12 +86,55 @@ export interface RealMediaClip {
   year?: string;
   accentLabel: string;
   summaryTr: string;
-  /** Kesitin YouTube videosundaki başlangıç saniyesi */
+  /** Sekansın YouTube videosundaki başlangıç saniyesi */
   clipStartSec: number;
-  /** Kesitin YouTube videosundaki bitiş saniyesi */
+  /** Sekansın YouTube videosundaki bitiş saniyesi */
   clipEndSec: number;
-  segments: RealMediaSegment[];
+  /** Toplam cümle sayısı (katalog kartında gecikmesiz gösterim için) */
+  segmentCount: number;
+  /** Toplam kelime sayısı */
+  wordCount: number;
+  /** Zamanlama hassasiyeti ("acoustic" canlı kelime karaokesine izin verir, "segment" temiz satır senkronu sunar) */
+  timingPrecision?: RealMediaTimingPrecision;
   keyExpressions: RealMediaExpression[];
+  /** Katalog araması için hafif önizleme metni (tam altyazı JSON'ı yüklenmeden arama sağlar) */
+  searchPreview?: string;
+}
+
+export type RealMediaStageCueKind =
+  | "reaction"
+  | "action"
+  | "music"
+  | "sfx"
+  | "applause";
+
+export interface RealMediaStageCue {
+  id: string;
+  /** Video içindeki başlangıç saniyesi */
+  startSec: number;
+  /** Video içindeki bitiş saniyesi */
+  endSec: number;
+  kind: RealMediaStageCueKind;
+  /** İngilizce sinema/CC tepki etiketi (ör. "[Laughter]", "[Gasp]", "[Applause]") */
+  en: string;
+  /** Doğal Türkçe sahne/tepki açıklaması (ör. "Kahkahalar", "Şaşkınlıkla nefes kesilmesi") */
+  tr: string;
+}
+
+export type RealMediaCaptionDisplayMode = "speech" | "cue" | "silence";
+
+export interface SubtitleDisplayState {
+  mode: RealMediaCaptionDisplayMode;
+  segmentIndex: number;
+  showSpeechInFullscreen: boolean;
+  activeCue: RealMediaStageCue | null;
+  upcomingSegmentIndex: number | null;
+}
+
+export interface RealMediaClip extends RealMediaClipMeta {
+  segments: RealMediaSegment[];
+  /** Sözel olmayan tepki/efekt/müzik anları (kahkaha, alkış, iç çekme, şaşkınlık) */
+  cues?: RealMediaStageCue[];
 }
 
 export interface WordTimingWindow {
@@ -131,6 +182,8 @@ export interface RealMediaProgressSnapshot {
   records: Record<string, RealMediaClipProgress>;
   lastClipId: string | null;
   playbackRate: RealMediaPlaybackRate;
+  /** Kullanıcının Bluetooth/cihaz gecikmesi için kalıcı altyazı ince ayarı (sn, [-1.5, 1.5]) */
+  syncOffsetSec?: number;
 }
 
 export interface RealMediaStats {
@@ -141,7 +194,7 @@ export interface RealMediaStats {
 }
 
 export const REAL_MEDIA_CATEGORY_LABELS: Record<RealMediaCategory, string> = {
-  news: "Haber Bülteni",
+  news: "Belgesel & Bilim",
   movie: "Film Sahnesi",
   series: "Dizi Sahnesi",
   animation: "Animasyon",
@@ -152,7 +205,7 @@ export const REAL_MEDIA_CATEGORY_SHORT_LABELS: Record<
   RealMediaCategory,
   string
 > = {
-  news: "Haber",
+  news: "Belgesel",
   movie: "Film",
   series: "Dizi",
   animation: "Animasyon",

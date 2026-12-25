@@ -1,0 +1,2427 @@
+{
+  "id": "rm-ani-14",
+  "segments": [
+    {
+      "id": "rm-ani-14-s1",
+      "startSec": 2.64,
+      "endSec": 4.86,
+      "speaker": "Marty",
+      "en": "Grand Central Station.",
+      "tr": "Grand Central İstasyonu.",
+      "wordTimings": [
+        [
+          2.64,
+          3.287
+        ],
+        [
+          3.287,
+          4.074
+        ],
+        [
+          4.074,
+          4.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s2",
+      "startSec": 5.1,
+      "endSec": 12.7,
+      "speaker": "Marty",
+      "en": "It's grand and it's central!",
+      "tr": "Hem görkemli hem de merkezi!",
+      "wordTimings": [
+        [
+          5.1,
+          6.384
+        ],
+        [
+          6.384,
+          8.081
+        ],
+        [
+          8.081,
+          9.365
+        ],
+        [
+          9.365,
+          10.649
+        ],
+        [
+          10.649,
+          12.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s3",
+      "startSec": 28.74,
+      "endSec": 31.4,
+      "speaker": "Alex",
+      "en": "Hey, hey, just chill out.",
+      "tr": "Hey, hey, biraz sakin olun.",
+      "wordTimings": [
+        [
+          28.74,
+          29.174
+        ],
+        [
+          29.314,
+          29.748
+        ],
+        [
+          29.888,
+          30.394
+        ],
+        [
+          30.394,
+          30.967
+        ],
+        [
+          30.967,
+          31.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s4",
+      "startSec": 31.5,
+      "endSec": 33.06,
+      "speaker": "Alex",
+      "en": "It's not that big of an emergency.",
+      "tr": "O kadar da büyük bir acil durum değil.",
+      "wordTimings": [
+        [
+          31.5,
+          31.703
+        ],
+        [
+          31.703,
+          31.906
+        ],
+        [
+          31.906,
+          32.143
+        ],
+        [
+          32.143,
+          32.346
+        ],
+        [
+          32.346,
+          32.512
+        ],
+        [
+          32.512,
+          32.678
+        ],
+        [
+          32.678,
+          33.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s5",
+      "startSec": 33.1,
+      "endSec": 33.56,
+      "speaker": "Alex",
+      "en": "Hey, hey!",
+      "tr": "Hey, hey!",
+      "wordTimings": [
+        [
+          33.1,
+          33.275
+        ],
+        [
+          33.385,
+          33.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s6",
+      "startSec": 33.6,
+      "endSec": 34.66,
+      "speaker": "Alex",
+      "en": "I'm a lion!",
+      "tr": "Ben bir aslanım!",
+      "wordTimings": [
+        [
+          33.6,
+          33.935
+        ],
+        [
+          33.935,
+          34.183
+        ],
+        [
+          34.183,
+          34.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s7",
+      "startSec": 34.81,
+      "endSec": 36.82,
+      "speaker": "Alex",
+      "en": "Don't be like this!",
+      "tr": "Böyle yapmayın!",
+      "wordTimings": [
+        [
+          34.81,
+          35.353
+        ],
+        [
+          35.353,
+          35.734
+        ],
+        [
+          35.734,
+          36.277
+        ],
+        [
+          36.277,
+          36.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s8",
+      "startSec": 39.68,
+      "endSec": 41.385,
+      "speaker": "Alex",
+      "en": "Lady, what is wrong with you?!",
+      "tr": "Hanımefendi, sizin derdiniz ne?!",
+      "wordTimings": [
+        [
+          39.68,
+          39.955
+        ],
+        [
+          40.095,
+          40.37
+        ],
+        [
+          40.37,
+          40.563
+        ],
+        [
+          40.563,
+          40.874
+        ],
+        [
+          40.874,
+          41.149
+        ],
+        [
+          41.149,
+          41.385
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s9",
+      "startSec": 42.8,
+      "endSec": 43.3,
+      "speaker": "Alex",
+      "en": "Ow!",
+      "tr": "Ah!",
+      "wordTimings": [
+        [
+          42.8,
+          43.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s10",
+      "startSec": 43.34,
+      "endSec": 45,
+      "speaker": "Alex",
+      "en": "Get a grip on yourselves, people!",
+      "tr": "Kendinize gelin millet!",
+      "wordTimings": [
+        [
+          43.34,
+          43.556
+        ],
+        [
+          43.556,
+          43.687
+        ],
+        [
+          43.687,
+          43.938
+        ],
+        [
+          43.938,
+          44.114
+        ],
+        [
+          44.114,
+          44.544
+        ],
+        [
+          44.684,
+          45
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s11",
+      "startSec": 45.18,
+      "endSec": 47,
+      "speaker": "Old Lady",
+      "en": "Bad kitty!",
+      "tr": "Kötü kedi!",
+      "wordTimings": [
+        [
+          45.18,
+          45.964
+        ],
+        [
+          45.964,
+          47
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s12",
+      "startSec": 48.48,
+      "endSec": 49.58,
+      "speaker": "Marty",
+      "en": "Dang nabbit!",
+      "tr": "Tüh be!",
+      "wordTimings": [
+        [
+          48.48,
+          48.967
+        ],
+        [
+          48.967,
+          49.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s13",
+      "startSec": 49.7,
+      "endSec": 50.86,
+      "speaker": "Marty",
+      "en": "I missed the express.",
+      "tr": "Ekspres treni kaçırdım.",
+      "wordTimings": [
+        [
+          49.7,
+          49.85
+        ],
+        [
+          49.85,
+          50.214
+        ],
+        [
+          50.214,
+          50.462
+        ],
+        [
+          50.462,
+          50.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s14",
+      "startSec": 52.15,
+      "endSec": 54,
+      "speaker": "Marty",
+      "en": "Looks like I'm gonna have to take the Stamford local.",
+      "tr": "Görünüşe göre Stamford banliyösüne binmek zorunda kalacağım.",
+      "wordTimings": [
+        [
+          52.15,
+          52.356
+        ],
+        [
+          52.356,
+          52.538
+        ],
+        [
+          52.538,
+          52.666
+        ],
+        [
+          52.666,
+          52.872
+        ],
+        [
+          52.872,
+          53.054
+        ],
+        [
+          53.054,
+          53.182
+        ],
+        [
+          53.182,
+          53.364
+        ],
+        [
+          53.364,
+          53.52
+        ],
+        [
+          53.52,
+          53.792
+        ],
+        [
+          53.792,
+          54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s15",
+      "startSec": 54.32,
+      "endSec": 54.92,
+      "speaker": "Alex",
+      "en": "I got him!",
+      "tr": "Yakaladım onu!",
+      "wordTimings": [
+        [
+          54.32,
+          54.459
+        ],
+        [
+          54.459,
+          54.689
+        ],
+        [
+          54.689,
+          54.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s16",
+      "startSec": 56.28,
+      "endSec": 57,
+      "speaker": "Gloria & Melman",
+      "en": "He's got him!",
+      "tr": "Onu yakaladı!",
+      "wordTimings": [
+        [
+          56.28,
+          56.52
+        ],
+        [
+          56.52,
+          56.76
+        ],
+        [
+          56.76,
+          57
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s17",
+      "startSec": 59.46,
+      "endSec": 60.96,
+      "speaker": "Alex",
+      "en": "I got something for you!",
+      "tr": "Sana güzel bir sürprizim var!",
+      "wordTimings": [
+        [
+          59.46,
+          59.626
+        ],
+        [
+          59.626,
+          59.9
+        ],
+        [
+          59.9,
+          60.412
+        ],
+        [
+          60.412,
+          60.686
+        ],
+        [
+          60.686,
+          60.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s18",
+      "startSec": 61.58,
+      "endSec": 62.56,
+      "speaker": "Alex",
+      "en": "Whoa, whoa, whoa!",
+      "tr": "Dur, dur, sakin ol!",
+      "wordTimings": [
+        [
+          61.58,
+          61.828
+        ],
+        [
+          61.946,
+          62.194
+        ],
+        [
+          62.312,
+          62.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s19",
+      "startSec": 64.68,
+      "endSec": 66.76,
+      "speaker": "Marty",
+      "en": "I'm okay.",
+      "tr": "İyiyim.",
+      "wordTimings": [
+        [
+          64.68,
+          65.537
+        ],
+        [
+          65.537,
+          66.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s20",
+      "startSec": 66.78,
+      "endSec": 67.44,
+      "speaker": "Marty",
+      "en": "I'm okay!",
+      "tr": "İyiyim!",
+      "wordTimings": [
+        [
+          66.78,
+          67.052
+        ],
+        [
+          67.052,
+          67.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s21",
+      "startSec": 67.44,
+      "endSec": 68.94,
+      "speaker": "Marty",
+      "en": "What are you guys doing here?",
+      "tr": "Sizin burada ne işiniz var?",
+      "wordTimings": [
+        [
+          67.44,
+          67.697
+        ],
+        [
+          67.697,
+          67.917
+        ],
+        [
+          67.917,
+          68.137
+        ],
+        [
+          68.137,
+          68.394
+        ],
+        [
+          68.394,
+          68.685
+        ],
+        [
+          68.685,
+          68.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s22",
+      "startSec": 69.74,
+      "endSec": 71.38,
+      "speaker": "Gloria & Melman",
+      "en": "I am so glad we found you!",
+      "tr": "Seni bulduğumuza o kadar sevindim ki!",
+      "wordTimings": [
+        [
+          69.74,
+          69.892
+        ],
+        [
+          69.892,
+          70.097
+        ],
+        [
+          70.097,
+          70.302
+        ],
+        [
+          70.302,
+          70.594
+        ],
+        [
+          70.594,
+          70.799
+        ],
+        [
+          70.799,
+          71.13
+        ],
+        [
+          71.13,
+          71.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s23",
+      "startSec": 71.38,
+      "endSec": 72.62,
+      "speaker": "Gloria & Melman",
+      "en": "I was so worried about you!",
+      "tr": "Senin için çok endişelendim!",
+      "wordTimings": [
+        [
+          71.38,
+          71.498
+        ],
+        [
+          71.498,
+          71.693
+        ],
+        [
+          71.693,
+          71.853
+        ],
+        [
+          71.853,
+          72.167
+        ],
+        [
+          72.167,
+          72.425
+        ],
+        [
+          72.425,
+          72.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s24",
+      "startSec": 72.76,
+      "endSec": 74.08,
+      "speaker": "Marty",
+      "en": "Don't worry, I'm fine.",
+      "tr": "Merak etme, iyiyim.",
+      "wordTimings": [
+        [
+          72.76,
+          73.068
+        ],
+        [
+          73.068,
+          73.417
+        ],
+        [
+          73.557,
+          73.773
+        ],
+        [
+          73.773,
+          74.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s25",
+      "startSec": 74.08,
+      "endSec": 75.42,
+      "speaker": "Marty",
+      "en": "I'm fine. Look at me.",
+      "tr": "Bana bakın, gayet iyiyim.",
+      "wordTimings": [
+        [
+          74.08,
+          74.278
+        ],
+        [
+          74.278,
+          74.561
+        ],
+        [
+          74.741,
+          75.024
+        ],
+        [
+          75.024,
+          75.222
+        ],
+        [
+          75.222,
+          75.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s26",
+      "startSec": 75.49,
+      "endSec": 76.98,
+      "speaker": "Alex",
+      "en": "You're fine?",
+      "tr": "İyi misin?",
+      "wordTimings": [
+        [
+          75.49,
+          76.281
+        ],
+        [
+          76.281,
+          76.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s27",
+      "startSec": 77.16,
+      "endSec": 78,
+      "speaker": "Alex",
+      "en": "Oh, he's fine! Oh, great!",
+      "tr": "Aa, iyiymiş! Ne harika!",
+      "wordTimings": [
+        [
+          77.16,
+          77.285
+        ],
+        [
+          77.285,
+          77.438
+        ],
+        [
+          77.438,
+          77.617
+        ],
+        [
+          77.672,
+          77.797
+        ],
+        [
+          77.797,
+          78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s28",
+      "startSec": 79.18,
+      "endSec": 79.74,
+      "speaker": "Alex",
+      "en": "Hey, you hear that?",
+      "tr": "Hey, duydunuz mu?",
+      "wordTimings": [
+        [
+          79.18,
+          79.309
+        ],
+        [
+          79.309,
+          79.438
+        ],
+        [
+          79.438,
+          79.589
+        ],
+        [
+          79.589,
+          79.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s29",
+      "startSec": 79.78,
+      "endSec": 80.051,
+      "speaker": "Alex",
+      "en": "Marty's fine!",
+      "tr": "Marty iyiymiş!",
+      "wordTimings": [
+        [
+          79.78,
+          79.931
+        ],
+        [
+          79.931,
+          80.051
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s30",
+      "startSec": 80.061,
+      "endSec": 80.64,
+      "speaker": "Gloria",
+      "en": "Oh, that's good to know.",
+      "tr": "Ah, bunu öğrendiğim iyi oldu.",
+      "wordTimings": [
+        [
+          80.061,
+          80.15
+        ],
+        [
+          80.15,
+          80.295
+        ],
+        [
+          80.295,
+          80.423
+        ],
+        [
+          80.423,
+          80.512
+        ],
+        [
+          80.512,
+          80.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s31",
+      "startSec": 82.12,
+      "endSec": 83.69,
+      "speaker": "Alex",
+      "en": "Because I was just wondering, uh...",
+      "tr": "Çünkü tam da şunu merak ediyordum...",
+      "wordTimings": [
+        [
+          82.12,
+          82.445
+        ],
+        [
+          82.445,
+          82.568
+        ],
+        [
+          82.568,
+          82.77
+        ],
+        [
+          82.77,
+          83.006
+        ],
+        [
+          83.006,
+          83.385
+        ],
+        [
+          83.525,
+          83.69
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s32",
+      "startSec": 83.86,
+      "endSec": 85.37,
+      "speaker": "Alex",
+      "en": "How could you do this to us, Marty?",
+      "tr": "Bunu bize nasıl yaparsın, Marty?",
+      "wordTimings": [
+        [
+          83.86,
+          84.026
+        ],
+        [
+          84.026,
+          84.245
+        ],
+        [
+          84.245,
+          84.411
+        ],
+        [
+          84.411,
+          84.547
+        ],
+        [
+          84.547,
+          84.74
+        ],
+        [
+          84.74,
+          84.876
+        ],
+        [
+          84.876,
+          85.012
+        ],
+        [
+          85.152,
+          85.37
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s33",
+      "startSec": 85.72,
+      "endSec": 86.78,
+      "speaker": "Alex",
+      "en": "I thought we were your friends!",
+      "tr": "Arkadaşların olduğumuzu sanıyordum!",
+      "wordTimings": [
+        [
+          85.72,
+          85.812
+        ],
+        [
+          85.812,
+          86.056
+        ],
+        [
+          86.056,
+          86.18
+        ],
+        [
+          86.18,
+          86.357
+        ],
+        [
+          86.357,
+          86.534
+        ],
+        [
+          86.534,
+          86.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s34",
+      "startSec": 86.94,
+      "endSec": 87.86,
+      "speaker": "Marty",
+      "en": "It wasn't a big deal!",
+      "tr": "Büyütülecek bir şey değildi!",
+      "wordTimings": [
+        [
+          86.94,
+          87.093
+        ],
+        [
+          87.093,
+          87.341
+        ],
+        [
+          87.341,
+          87.454
+        ],
+        [
+          87.454,
+          87.641
+        ],
+        [
+          87.641,
+          87.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s35",
+      "startSec": 88.02,
+      "endSec": 89.1,
+      "speaker": "Marty",
+      "en": "I was coming back in the morning!",
+      "tr": "Sabah geri dönecektim!",
+      "wordTimings": [
+        [
+          88.02,
+          88.105
+        ],
+        [
+          88.105,
+          88.246
+        ],
+        [
+          88.246,
+          88.453
+        ],
+        [
+          88.453,
+          88.617
+        ],
+        [
+          88.617,
+          88.732
+        ],
+        [
+          88.732,
+          88.873
+        ],
+        [
+          88.873,
+          89.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s36",
+      "startSec": 89.275,
+      "endSec": 89.855,
+      "speaker": "Alex",
+      "en": "Don't you ever do this again!",
+      "tr": "Bir daha sakın böyle bir şey yapma!",
+      "wordTimings": [
+        [
+          89.275,
+          89.377
+        ],
+        [
+          89.377,
+          89.464
+        ],
+        [
+          89.464,
+          89.566
+        ],
+        [
+          89.566,
+          89.637
+        ],
+        [
+          89.637,
+          89.739
+        ],
+        [
+          89.739,
+          89.855
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s37",
+      "startSec": 90.54,
+      "endSec": 91.2,
+      "speaker": "Alex",
+      "en": "Do you hear me?",
+      "tr": "Beni duyuyor musun?",
+      "wordTimings": [
+        [
+          90.54,
+          90.682
+        ],
+        [
+          90.682,
+          90.856
+        ],
+        [
+          90.856,
+          91.059
+        ],
+        [
+          91.059,
+          91.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s38",
+      "startSec": 91.44,
+      "endSec": 92.36,
+      "speaker": "Gloria & Melman",
+      "en": "Do you hear him?",
+      "tr": "Onu duyuyor musun?",
+      "wordTimings": [
+        [
+          91.44,
+          91.629
+        ],
+        [
+          91.629,
+          91.86
+        ],
+        [
+          91.86,
+          92.129
+        ],
+        [
+          92.129,
+          92.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s39",
+      "startSec": 92.56,
+      "endSec": 93.92,
+      "speaker": "Marty",
+      "en": "Guys, we're running out of time!",
+      "tr": "Beyler, zamanımız tükeniyor!",
+      "wordTimings": [
+        [
+          92.56,
+          92.766
+        ],
+        [
+          92.906,
+          93.112
+        ],
+        [
+          93.112,
+          93.395
+        ],
+        [
+          93.395,
+          93.571
+        ],
+        [
+          93.571,
+          93.715
+        ],
+        [
+          93.715,
+          93.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s40",
+      "startSec": 94.26,
+      "endSec": 96.04,
+      "speaker": "Gloria & Melman",
+      "en": "Melman, you broke their clock!",
+      "tr": "Melman, saatlerini kırdın!",
+      "wordTimings": [
+        [
+          94.26,
+          94.634
+        ],
+        [
+          94.774,
+          95.029
+        ],
+        [
+          95.029,
+          95.366
+        ],
+        [
+          95.366,
+          95.703
+        ],
+        [
+          95.703,
+          96.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s41",
+      "startSec": 97.26,
+      "endSec": 99,
+      "speaker": "Alex",
+      "en": "Don't you ever, ever do this again.",
+      "tr": "Sakın bir daha asla böyle bir şey yapma.",
+      "wordTimings": [
+        [
+          97.26,
+          97.499
+        ],
+        [
+          97.499,
+          97.704
+        ],
+        [
+          97.704,
+          97.943
+        ],
+        [
+          98.083,
+          98.322
+        ],
+        [
+          98.322,
+          98.49
+        ],
+        [
+          98.49,
+          98.729
+        ],
+        [
+          98.729,
+          99
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s42",
+      "startSec": 99.38,
+      "endSec": 101.18,
+      "speaker": "Alex",
+      "en": "Come here!",
+      "tr": "Gel buraya!",
+      "wordTimings": [
+        [
+          99.38,
+          100.28
+        ],
+        [
+          100.28,
+          101.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s43",
+      "startSec": 107.38,
+      "endSec": 108.62,
+      "speaker": "Skipper",
+      "en": "You've been ratted out, boys.",
+      "tr": "İhbar edildiniz, çocuklar.",
+      "wordTimings": [
+        [
+          107.38,
+          107.617
+        ],
+        [
+          107.617,
+          107.827
+        ],
+        [
+          107.827,
+          108.091
+        ],
+        [
+          108.091,
+          108.271
+        ],
+        [
+          108.411,
+          108.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s44",
+      "startSec": 118.04,
+      "endSec": 119.42,
+      "speaker": "Skipper",
+      "en": "Cute and cuddly, boys.",
+      "tr": "Şirin ve sevimli olun çocuklar.",
+      "wordTimings": [
+        [
+          118.04,
+          118.341
+        ],
+        [
+          118.341,
+          118.599
+        ],
+        [
+          118.599,
+          118.978
+        ],
+        [
+          119.118,
+          119.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s45",
+      "startSec": 119.42,
+      "endSec": 121.72,
+      "speaker": "Skipper",
+      "en": "Cute and cuddly.",
+      "tr": "Şirin ve sevimli.",
+      "wordTimings": [
+        [
+          119.42,
+          120.158
+        ],
+        [
+          120.158,
+          120.791
+        ],
+        [
+          120.791,
+          121.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s46",
+      "startSec": 124.76,
+      "endSec": 126.86,
+      "speaker": "Mason",
+      "en": "If you have any poo, fling it now.",
+      "tr": "Atacak bir şeyiniz varsa şimdi fırlatın.",
+      "wordTimings": [
+        [
+          124.76,
+          124.957
+        ],
+        [
+          124.957,
+          125.198
+        ],
+        [
+          125.198,
+          125.479
+        ],
+        [
+          125.479,
+          125.72
+        ],
+        [
+          125.72,
+          125.961
+        ],
+        [
+          126.101,
+          126.42
+        ],
+        [
+          126.42,
+          126.617
+        ],
+        [
+          126.617,
+          126.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s47",
+      "startSec": 129.5,
+      "endSec": 130.86,
+      "speaker": "Mason",
+      "en": "It's the man.",
+      "tr": "Polisler geldi.",
+      "wordTimings": [
+        [
+          129.5,
+          129.953
+        ],
+        [
+          129.953,
+          130.406
+        ],
+        [
+          130.406,
+          130.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s48",
+      "startSec": 133.08,
+      "endSec": 134,
+      "speaker": "Alex",
+      "en": "Good evening, officers.",
+      "tr": "İyi akşamlar, memur beyler.",
+      "wordTimings": [
+        [
+          133.08,
+          133.282
+        ],
+        [
+          133.282,
+          133.56
+        ],
+        [
+          133.7,
+          134
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s49",
+      "startSec": 134.74,
+      "endSec": 135.74,
+      "speaker": "Alex",
+      "en": "Nope, nope, nope.",
+      "tr": "Hayır, hayır, hayır.",
+      "wordTimings": [
+        [
+          134.74,
+          134.993
+        ],
+        [
+          135.113,
+          135.366
+        ],
+        [
+          135.486,
+          135.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s50",
+      "startSec": 135.82,
+      "endSec": 136.78,
+      "speaker": "Alex",
+      "en": "You don't talk now, okay?",
+      "tr": "Şimdi sakın konuşma, tamam mı?",
+      "wordTimings": [
+        [
+          135.82,
+          135.969
+        ],
+        [
+          135.969,
+          136.143
+        ],
+        [
+          136.143,
+          136.317
+        ],
+        [
+          136.317,
+          136.466
+        ],
+        [
+          136.606,
+          136.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s51",
+      "startSec": 137.02,
+      "endSec": 139.96,
+      "speaker": "Alex",
+      "en": "You're not so good with putting the words together, and they're coming out all wrong.",
+      "tr": "Kelimeleri bir araya getirmekte pek iyi değilsin ve ağzından hep ters çıkıveriyorlar.",
+      "wordTimings": [
+        [
+          137.02,
+          137.221
+        ],
+        [
+          137.221,
+          137.373
+        ],
+        [
+          137.373,
+          137.497
+        ],
+        [
+          137.497,
+          137.675
+        ],
+        [
+          137.675,
+          137.853
+        ],
+        [
+          137.853,
+          138.098
+        ],
+        [
+          138.098,
+          138.25
+        ],
+        [
+          138.25,
+          138.451
+        ],
+        [
+          138.451,
+          138.716
+        ],
+        [
+          138.856,
+          139.008
+        ],
+        [
+          139.008,
+          139.231
+        ],
+        [
+          139.231,
+          139.454
+        ],
+        [
+          139.454,
+          139.606
+        ],
+        [
+          139.606,
+          139.758
+        ],
+        [
+          139.758,
+          139.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s52",
+      "startSec": 140.63,
+      "endSec": 141.86,
+      "speaker": "Alex",
+      "en": "You keep it shh!",
+      "tr": "Sen sadece sus.",
+      "wordTimings": [
+        [
+          140.63,
+          140.939
+        ],
+        [
+          140.939,
+          141.299
+        ],
+        [
+          141.299,
+          141.551
+        ],
+        [
+          141.551,
+          141.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s53",
+      "startSec": 142.64,
+      "endSec": 143.52,
+      "speaker": "Alex",
+      "en": "Hey, how you doing?",
+      "tr": "Hey, nasılsınız?",
+      "wordTimings": [
+        [
+          142.64,
+          142.811
+        ],
+        [
+          142.951,
+          143.122
+        ],
+        [
+          143.122,
+          143.293
+        ],
+        [
+          143.293,
+          143.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s54",
+      "startSec": 143.84,
+      "endSec": 144.64,
+      "speaker": "Alex",
+      "en": "Yeah, you know what?",
+      "tr": "Evet. Biliyor musunuz?",
+      "wordTimings": [
+        [
+          143.84,
+          144.011
+        ],
+        [
+          144.151,
+          144.298
+        ],
+        [
+          144.298,
+          144.469
+        ],
+        [
+          144.469,
+          144.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s55",
+      "startSec": 144.82,
+      "endSec": 148.1,
+      "speaker": "Alex",
+      "en": "Everything's cool. We just, uh, had a little situation here.",
+      "tr": "Her şey yolunda. Burada sadece küçük bir mesele yaşadık.",
+      "wordTimings": [
+        [
+          144.82,
+          145.31
+        ],
+        [
+          145.31,
+          145.58
+        ],
+        [
+          145.76,
+          145.949
+        ],
+        [
+          145.949,
+          146.219
+        ],
+        [
+          146.359,
+          146.548
+        ],
+        [
+          146.688,
+          146.919
+        ],
+        [
+          146.919,
+          147.059
+        ],
+        [
+          147.059,
+          147.398
+        ],
+        [
+          147.398,
+          147.831
+        ],
+        [
+          147.831,
+          148.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s56",
+      "startSec": 148.1,
+      "endSec": 149.52,
+      "speaker": "Alex",
+      "en": "A little internal situation.",
+      "tr": "Küçük bir iç mesele.",
+      "wordTimings": [
+        [
+          148.1,
+          148.251
+        ],
+        [
+          148.251,
+          148.618
+        ],
+        [
+          148.618,
+          149.053
+        ],
+        [
+          149.053,
+          149.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s57",
+      "startSec": 149.98,
+      "endSec": 151.22,
+      "speaker": "Alex",
+      "en": "Actually, my friend just went a little crazy.",
+      "tr": "Aslında arkadaşım biraz kafayı sıyırdı.",
+      "wordTimings": [
+        [
+          149.98,
+          150.18
+        ],
+        [
+          150.3,
+          150.394
+        ],
+        [
+          150.394,
+          150.563
+        ],
+        [
+          150.563,
+          150.697
+        ],
+        [
+          150.697,
+          150.831
+        ],
+        [
+          150.831,
+          150.901
+        ],
+        [
+          150.901,
+          151.07
+        ],
+        [
+          151.07,
+          151.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s58",
+      "startSec": 151.64,
+      "endSec": 152.4,
+      "speaker": "Alex",
+      "en": "Happens to everybody.",
+      "tr": "Herkesin başına gelir.",
+      "wordTimings": [
+        [
+          151.64,
+          151.924
+        ],
+        [
+          151.924,
+          152.069
+        ],
+        [
+          152.069,
+          152.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s59",
+      "startSec": 152.84,
+      "endSec": 154.14,
+      "speaker": "Alex",
+      "en": "The city gets to us all.",
+      "tr": "Şehir hepimizin sinirlerini bozuyor.",
+      "wordTimings": [
+        [
+          152.84,
+          153.058
+        ],
+        [
+          153.058,
+          153.312
+        ],
+        [
+          153.312,
+          153.566
+        ],
+        [
+          153.566,
+          153.744
+        ],
+        [
+          153.744,
+          153.922
+        ],
+        [
+          153.922,
+          154.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s60",
+      "startSec": 154.44,
+      "endSec": 155.59,
+      "speaker": "Alex",
+      "en": "Just went a little cuckoo in the head.",
+      "tr": "Kafayı biraz üşüttü sadece.",
+      "wordTimings": [
+        [
+          154.44,
+          154.591
+        ],
+        [
+          154.591,
+          154.742
+        ],
+        [
+          154.742,
+          154.821
+        ],
+        [
+          154.821,
+          155.012
+        ],
+        [
+          155.012,
+          155.203
+        ],
+        [
+          155.203,
+          155.309
+        ],
+        [
+          155.309,
+          155.439
+        ],
+        [
+          155.439,
+          155.59
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s61",
+      "startSec": 155.82,
+      "endSec": 157.76,
+      "speaker": "Marty",
+      "en": "Hey, don't be calling me cuckoo in the head!",
+      "tr": "Hey, bana kafayı üşütmüş deyip durma!",
+      "wordTimings": [
+        [
+          155.82,
+          156.003
+        ],
+        [
+          156.143,
+          156.356
+        ],
+        [
+          156.356,
+          156.505
+        ],
+        [
+          156.505,
+          156.798
+        ],
+        [
+          156.798,
+          156.947
+        ],
+        [
+          156.947,
+          157.215
+        ],
+        [
+          157.215,
+          157.364
+        ],
+        [
+          157.364,
+          157.547
+        ],
+        [
+          157.547,
+          157.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s62",
+      "startSec": 157.87,
+      "endSec": 159.13,
+      "speaker": "Alex",
+      "en": "Just shush!",
+      "tr": "Sus bir dakika!",
+      "wordTimings": [
+        [
+          157.87,
+          158.461
+        ],
+        [
+          158.461,
+          159.13
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s63",
+      "startSec": 159.62,
+      "endSec": 161.36,
+      "speaker": "Alex",
+      "en": "I will handle this.",
+      "tr": "Ben bunu hallederim.",
+      "wordTimings": [
+        [
+          159.62,
+          159.859
+        ],
+        [
+          159.859,
+          160.32
+        ],
+        [
+          160.32,
+          160.9
+        ],
+        [
+          160.9,
+          161.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s64",
+      "startSec": 162.22,
+      "endSec": 162.88,
+      "speaker": "Alex",
+      "en": "Oh, I got it!",
+      "tr": "Ah, anladım!",
+      "wordTimings": [
+        [
+          162.22,
+          162.361
+        ],
+        [
+          162.461,
+          162.566
+        ],
+        [
+          162.566,
+          162.739
+        ],
+        [
+          162.739,
+          162.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s65",
+      "startSec": 163.08,
+      "endSec": 163.68,
+      "speaker": "Alex",
+      "en": "Oh, oh, oh!",
+      "tr": "Ah, ah, ah!",
+      "wordTimings": [
+        [
+          163.08,
+          163.232
+        ],
+        [
+          163.304,
+          163.456
+        ],
+        [
+          163.528,
+          163.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s66",
+      "startSec": 163.94,
+      "endSec": 164.46,
+      "speaker": "Alex",
+      "en": "Oh!",
+      "tr": "Ah!",
+      "wordTimings": [
+        [
+          163.94,
+          164.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s67",
+      "startSec": 165.11,
+      "endSec": 166.37,
+      "speaker": "Alex",
+      "en": "Would you give a guy a break?",
+      "tr": "Biraz anlayış gösterir misiniz?",
+      "wordTimings": [
+        [
+          165.11,
+          165.347
+        ],
+        [
+          165.347,
+          165.527
+        ],
+        [
+          165.527,
+          165.736
+        ],
+        [
+          165.736,
+          165.845
+        ],
+        [
+          165.845,
+          166.025
+        ],
+        [
+          166.025,
+          166.134
+        ],
+        [
+          166.134,
+          166.37
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s68",
+      "startSec": 167.54,
+      "endSec": 168.26,
+      "speaker": "Alex",
+      "en": "Oh.",
+      "tr": "Ah.",
+      "wordTimings": [
+        [
+          167.54,
+          168.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s69",
+      "startSec": 168.86,
+      "endSec": 171.35,
+      "speaker": "Alex",
+      "en": "We're just gonna take my little friend here home and...",
+      "tr": "Küçük arkadaşımızı eve götüreceğiz ve...",
+      "wordTimings": [
+        [
+          168.86,
+          169.104
+        ],
+        [
+          169.104,
+          169.348
+        ],
+        [
+          169.348,
+          169.624
+        ],
+        [
+          169.624,
+          169.868
+        ],
+        [
+          169.868,
+          170.039
+        ],
+        [
+          170.039,
+          170.346
+        ],
+        [
+          170.346,
+          170.653
+        ],
+        [
+          170.653,
+          170.897
+        ],
+        [
+          170.897,
+          171.141
+        ],
+        [
+          171.141,
+          171.35
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s70",
+      "startSec": 171.48,
+      "endSec": 172.42,
+      "speaker": "Alex",
+      "en": "forget this ever happened.",
+      "tr": "bunlar hiç yaşanmamış gibi unutacağız.",
+      "wordTimings": [
+        [
+          171.48,
+          171.729
+        ],
+        [
+          171.729,
+          171.927
+        ],
+        [
+          171.927,
+          172.125
+        ],
+        [
+          172.125,
+          172.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s71",
+      "startSec": 172.64,
+      "endSec": 173.16,
+      "speaker": "Alex",
+      "en": "All right?",
+      "tr": "Tamam mı?",
+      "wordTimings": [
+        [
+          172.64,
+          172.864
+        ],
+        [
+          172.864,
+          173.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s72",
+      "startSec": 173.98,
+      "endSec": 175,
+      "speaker": "Alex",
+      "en": "No harm, no foul, right?",
+      "tr": "Zarar yok, ziyan yok, değil mi?",
+      "wordTimings": [
+        [
+          173.98,
+          174.1
+        ],
+        [
+          174.1,
+          174.271
+        ],
+        [
+          174.393,
+          174.513
+        ],
+        [
+          174.513,
+          174.684
+        ],
+        [
+          174.806,
+          175
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s73",
+      "startSec": 175.62,
+      "endSec": 176.76,
+      "speaker": "Alex",
+      "en": "Oh, no, no, hey!",
+      "tr": "Ah, hayır, hayır, hey!",
+      "wordTimings": [
+        [
+          175.62,
+          175.825
+        ],
+        [
+          175.916,
+          176.121
+        ],
+        [
+          176.212,
+          176.417
+        ],
+        [
+          176.508,
+          176.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s74",
+      "startSec": 176.76,
+      "endSec": 177.8,
+      "speaker": "Alex",
+      "en": "It's cool!",
+      "tr": "Sorun yok!",
+      "wordTimings": [
+        [
+          176.76,
+          177.24
+        ],
+        [
+          177.24,
+          177.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s75",
+      "startSec": 178.02,
+      "endSec": 178.54,
+      "speaker": "Alex",
+      "en": "Hey, Alex!",
+      "tr": "Hey, Alex!",
+      "wordTimings": [
+        [
+          178.02,
+          178.202
+        ],
+        [
+          178.327,
+          178.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s76",
+      "startSec": 178.82,
+      "endSec": 179.38,
+      "speaker": "Alex",
+      "en": "Lion!",
+      "tr": "Aslan!",
+      "wordTimings": [
+        [
+          178.82,
+          179.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s77",
+      "startSec": 179.66,
+      "endSec": 180.44,
+      "speaker": "Alex",
+      "en": "From the zoo!",
+      "tr": "Hayvanat bahçesinden!",
+      "wordTimings": [
+        [
+          179.66,
+          179.947
+        ],
+        [
+          179.947,
+          180.193
+        ],
+        [
+          180.193,
+          180.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s78",
+      "startSec": 185.68,
+      "endSec": 187.25,
+      "speaker": "Alex",
+      "en": "What's the matter with them?",
+      "tr": "Bunların derdi ne?",
+      "wordTimings": [
+        [
+          185.68,
+          186.019
+        ],
+        [
+          186.019,
+          186.276
+        ],
+        [
+          186.276,
+          186.652
+        ],
+        [
+          186.652,
+          186.951
+        ],
+        [
+          186.951,
+          187.25
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s79",
+      "startSec": 187.54,
+      "endSec": 188.06,
+      "speaker": "Alex",
+      "en": "Ow!",
+      "tr": "Ah!",
+      "wordTimings": [
+        [
+          187.54,
+          188.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s80",
+      "startSec": 189.36,
+      "endSec": 190,
+      "speaker": "Alex",
+      "en": "Ow!",
+      "tr": "Ah!",
+      "wordTimings": [
+        [
+          189.36,
+          190
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s81",
+      "startSec": 195.5,
+      "endSec": 196.02,
+      "speaker": "Marty",
+      "en": "Whoa!",
+      "tr": "Vay canına!",
+      "wordTimings": [
+        [
+          195.5,
+          196.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s82",
+      "startSec": 196.74,
+      "endSec": 200.18,
+      "speaker": "Marty",
+      "en": "I feel really, really weird.",
+      "tr": "Kendimi çok ama çok tuhaf hissediyorum.",
+      "wordTimings": [
+        [
+          196.74,
+          197.072
+        ],
+        [
+          197.072,
+          197.711
+        ],
+        [
+          197.711,
+          198.514
+        ],
+        [
+          198.654,
+          199.457
+        ],
+        [
+          199.457,
+          200.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s83",
+      "startSec": 200.76,
+      "endSec": 204.58,
+      "speaker": "Alex",
+      "en": "Hey, oh, I love you guys.",
+      "tr": "Hey, sizi çok seviyorum çocuklar.",
+      "wordTimings": [
+        [
+          200.76,
+          201.375
+        ],
+        [
+          201.515,
+          202.018
+        ],
+        [
+          202.158,
+          202.53
+        ],
+        [
+          202.53,
+          203.247
+        ],
+        [
+          203.247,
+          203.862
+        ],
+        [
+          203.862,
+          204.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s84",
+      "startSec": 205.1,
+      "endSec": 207.22,
+      "speaker": "Alex",
+      "en": "I love you so much.",
+      "tr": "Sizi o kadar çok seviyorum ki.",
+      "wordTimings": [
+        [
+          205.1,
+          205.37
+        ],
+        [
+          205.37,
+          205.89
+        ],
+        [
+          205.89,
+          206.336
+        ],
+        [
+          206.336,
+          206.7
+        ],
+        [
+          206.7,
+          207.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s85",
+      "startSec": 207.44,
+      "endSec": 209.56,
+      "speaker": "Alex",
+      "en": "Who can take a sunrise?",
+      "tr": "Güneşin doğuşunu kim yakalayabilir?",
+      "wordTimings": [
+        [
+          207.44,
+          207.834
+        ],
+        [
+          207.834,
+          208.228
+        ],
+        [
+          208.228,
+          208.688
+        ],
+        [
+          208.688,
+          208.927
+        ],
+        [
+          208.927,
+          209.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-14-s86",
+      "startSec": 221.14,
+      "endSec": 221.66,
+      "speaker": "Alex",
+      "en": "The Candy Man...",
+      "tr": "Şekerci adam...",
+      "wordTimings": [
+        [
+          221.14,
+          221.297
+        ],
+        [
+          221.297,
+          221.504
+        ],
+        [
+          221.504,
+          221.66
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-ani-14-c1",
+      "startSec": 13.5,
+      "endSec": 28,
+      "kind": "reaction",
+      "en": "[Commuters scream and scatter as Alex leaps into the station]",
+      "tr": "Alex istasyona atlayınca yolcular çığlık atarak kaçışır"
+    },
+    {
+      "id": "rm-ani-14-c2",
+      "startSec": 109,
+      "endSec": 117.5,
+      "kind": "sfx",
+      "en": "[Police swarm Grand Central Station with tranquilizer rifles]",
+      "tr": "Polisler sakinleştirici tüfeklerle istasyonu kuşatır"
+    }
+  ]
+}

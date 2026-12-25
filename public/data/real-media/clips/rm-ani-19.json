@@ -1,0 +1,3541 @@
+{
+  "id": "rm-ani-19",
+  "segments": [
+    {
+      "id": "rm-ani-19-s1",
+      "startSec": 0.46,
+      "endSec": 6.9,
+      "speaker": "Boss Baby",
+      "en": "Paci, nuk-nuk, boo-boo, ba-ba, chupi, hushy baby, dudsy.",
+      "tr": "Pasi, nuk-nuk, bu-bu, ba-ba, çupi, pışpış bebek, emzik.",
+      "wordTimings": [
+        [
+          0.46,
+          1.088
+        ],
+        [
+          1.228,
+          2.018
+        ],
+        [
+          2.158,
+          2.948
+        ],
+        [
+          3.088,
+          3.716
+        ],
+        [
+          3.856,
+          4.568
+        ],
+        [
+          4.708,
+          5.42
+        ],
+        [
+          5.42,
+          6.048
+        ],
+        [
+          6.188,
+          6.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s2",
+      "startSec": 7.2,
+      "endSec": 12,
+      "speaker": "Boss Baby",
+      "en": "It goes by many names, but through its power, you will know the truth.",
+      "tr": "Pek çok adı vardır ama onun gücü sayesinde gerçeği öğreneceksin.",
+      "wordTimings": [
+        [
+          7.2,
+          7.433
+        ],
+        [
+          7.433,
+          7.765
+        ],
+        [
+          7.765,
+          7.998
+        ],
+        [
+          7.998,
+          8.33
+        ],
+        [
+          8.33,
+          8.706
+        ],
+        [
+          8.846,
+          9.131
+        ],
+        [
+          9.131,
+          9.589
+        ],
+        [
+          9.589,
+          9.874
+        ],
+        [
+          9.874,
+          10.25
+        ],
+        [
+          10.39,
+          10.675
+        ],
+        [
+          10.675,
+          11.007
+        ],
+        [
+          11.007,
+          11.339
+        ],
+        [
+          11.339,
+          11.624
+        ],
+        [
+          11.624,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s3",
+      "startSec": 19.42,
+      "endSec": 20,
+      "speaker": "Tim",
+      "en": "Come on, faster!",
+      "tr": "Hadi, daha hızlı!",
+      "wordTimings": [
+        [
+          19.42,
+          19.569
+        ],
+        [
+          19.569,
+          19.673
+        ],
+        [
+          19.812,
+          20
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s4",
+      "startSec": 22.04,
+      "endSec": 22.795,
+      "speaker": "Tim",
+      "en": "Oh, wait! Oh...",
+      "tr": "Ah, bekle! Ah...",
+      "wordTimings": [
+        [
+          22.04,
+          22.207
+        ],
+        [
+          22.286,
+          22.525
+        ],
+        [
+          22.627,
+          22.795
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s5",
+      "startSec": 24.32,
+      "endSec": 25.7,
+      "speaker": "Tim",
+      "en": "Aaaahhh!",
+      "tr": "Aaaahhh!",
+      "wordTimings": [
+        [
+          24.32,
+          25.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s6",
+      "startSec": 27.83,
+      "endSec": 29.43,
+      "speaker": "Tim",
+      "en": "Help!",
+      "tr": "İmdat!",
+      "wordTimings": [
+        [
+          27.83,
+          29.43
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s7",
+      "startSec": 42.34,
+      "endSec": 43.42,
+      "speaker": "Tim",
+      "en": "Where are we?",
+      "tr": "Neredeyiz biz?",
+      "wordTimings": [
+        [
+          42.34,
+          42.795
+        ],
+        [
+          42.795,
+          43.139
+        ],
+        [
+          43.139,
+          43.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s8",
+      "startSec": 44.02,
+      "endSec": 45.74,
+      "speaker": "Boss Baby",
+      "en": "Welcome to Baby Corp.",
+      "tr": "Bebek Şirketi'ne hoş geldin.",
+      "wordTimings": [
+        [
+          44.02,
+          44.601
+        ],
+        [
+          44.601,
+          44.897
+        ],
+        [
+          44.897,
+          45.319
+        ],
+        [
+          45.319,
+          45.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s9",
+      "startSec": 48.9,
+      "endSec": 49.86,
+      "speaker": "Tim",
+      "en": "Whoa!",
+      "tr": "Vay!",
+      "wordTimings": [
+        [
+          48.9,
+          49.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s10",
+      "startSec": 52.26,
+      "endSec": 53.26,
+      "speaker": "Tim",
+      "en": "No way!",
+      "tr": "Olamaz!",
+      "wordTimings": [
+        [
+          52.26,
+          52.71
+        ],
+        [
+          52.71,
+          53.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s11",
+      "startSec": 55.82,
+      "endSec": 56.68,
+      "speaker": "Boss Baby",
+      "en": "Like it, of course?",
+      "tr": "Beğendin, elbette değil mi?",
+      "wordTimings": [
+        [
+          55.82,
+          56.017
+        ],
+        [
+          56.017,
+          56.155
+        ],
+        [
+          56.295,
+          56.433
+        ],
+        [
+          56.433,
+          56.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s12",
+      "startSec": 57.04,
+      "endSec": 57.56,
+      "speaker": "Tim",
+      "en": "Grab on!",
+      "tr": "Tutun!",
+      "wordTimings": [
+        [
+          57.04,
+          57.346
+        ],
+        [
+          57.346,
+          57.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s13",
+      "startSec": 58.36,
+      "endSec": 59,
+      "speaker": "Boss Baby",
+      "en": "Relax. Relax.",
+      "tr": "Rahat ol. Rahat ol.",
+      "wordTimings": [
+        [
+          58.36,
+          58.603
+        ],
+        [
+          58.757,
+          59
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s14",
+      "startSec": 59.52,
+      "endSec": 61.04,
+      "speaker": "Boss Baby",
+      "en": "They can't see us or hear us.",
+      "tr": "Bizi ne görebilirler ne de duyabilirler.",
+      "wordTimings": [
+        [
+          59.52,
+          59.775
+        ],
+        [
+          59.775,
+          60.03
+        ],
+        [
+          60.03,
+          60.249
+        ],
+        [
+          60.249,
+          60.428
+        ],
+        [
+          60.428,
+          60.607
+        ],
+        [
+          60.607,
+          60.862
+        ],
+        [
+          60.862,
+          61.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s15",
+      "startSec": 61.12,
+      "endSec": 62.66,
+      "speaker": "Tim",
+      "en": "We're like virtual and stuff?",
+      "tr": "Yani sanal falan mıyız?",
+      "wordTimings": [
+        [
+          61.12,
+          61.407
+        ],
+        [
+          61.407,
+          61.694
+        ],
+        [
+          61.694,
+          62.089
+        ],
+        [
+          62.089,
+          62.335
+        ],
+        [
+          62.335,
+          62.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s16",
+      "startSec": 62.7,
+      "endSec": 62.969,
+      "speaker": "Boss Baby",
+      "en": "Yep.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          62.7,
+          62.969
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s17",
+      "startSec": 63.009,
+      "endSec": 64.38,
+      "speaker": "Tim",
+      "en": "You mean they won't feel this?",
+      "tr": "Yani bunu hissetmeyecekler mi?",
+      "wordTimings": [
+        [
+          63.009,
+          63.21
+        ],
+        [
+          63.21,
+          63.444
+        ],
+        [
+          63.444,
+          63.678
+        ],
+        [
+          63.678,
+          63.912
+        ],
+        [
+          63.912,
+          64.146
+        ],
+        [
+          64.146,
+          64.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s18",
+      "startSec": 64.42,
+      "endSec": 64.82,
+      "speaker": "Boss Baby",
+      "en": "Nope.",
+      "tr": "Hayır.",
+      "wordTimings": [
+        [
+          64.42,
+          64.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s19",
+      "startSec": 64.86,
+      "endSec": 65.58,
+      "speaker": "Tim",
+      "en": "Or this?",
+      "tr": "Peki ya bunu?",
+      "wordTimings": [
+        [
+          64.86,
+          65.157
+        ],
+        [
+          65.157,
+          65.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s20",
+      "startSec": 65.96,
+      "endSec": 67.13,
+      "speaker": "Tim",
+      "en": "Not a... Karate!",
+      "tr": "Hiçbirini... Karate!",
+      "wordTimings": [
+        [
+          65.96,
+          66.282
+        ],
+        [
+          66.282,
+          66.477
+        ],
+        [
+          66.657,
+          67.13
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s21",
+      "startSec": 68.24,
+      "endSec": 70,
+      "speaker": "Boss Baby",
+      "en": "Don't embarrass yourself, Templeton.",
+      "tr": "Kendini rezil etme Templeton.",
+      "wordTimings": [
+        [
+          68.24,
+          68.524
+        ],
+        [
+          68.524,
+          68.98
+        ],
+        [
+          68.98,
+          69.404
+        ],
+        [
+          69.544,
+          70
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s22",
+      "startSec": 70.1,
+      "endSec": 70.98,
+      "speaker": "Boss Baby",
+      "en": "I can still see you.",
+      "tr": "Ben seni hâlâ görebiliyorum.",
+      "wordTimings": [
+        [
+          70.1,
+          70.208
+        ],
+        [
+          70.208,
+          70.387
+        ],
+        [
+          70.387,
+          70.623
+        ],
+        [
+          70.623,
+          70.802
+        ],
+        [
+          70.802,
+          70.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s23",
+      "startSec": 71.22,
+      "endSec": 72.99,
+      "speaker": "Tim",
+      "en": "Dude, this is where babies come from?",
+      "tr": "Dostum, bebekler buradan mı geliyor?",
+      "wordTimings": [
+        [
+          71.22,
+          71.45
+        ],
+        [
+          71.59,
+          71.82
+        ],
+        [
+          71.82,
+          71.981
+        ],
+        [
+          71.981,
+          72.241
+        ],
+        [
+          72.241,
+          72.53
+        ],
+        [
+          72.53,
+          72.76
+        ],
+        [
+          72.76,
+          72.99
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s24",
+      "startSec": 73.28,
+      "endSec": 74.86,
+      "speaker": "Boss Baby",
+      "en": "Where'd you think? The cabbage patch?",
+      "tr": "Nereden geliyor sanıyordun? Lahana tarlasından mı?",
+      "wordTimings": [
+        [
+          73.28,
+          73.546
+        ],
+        [
+          73.546,
+          73.727
+        ],
+        [
+          73.727,
+          73.967
+        ],
+        [
+          74.147,
+          74.328
+        ],
+        [
+          74.328,
+          74.62
+        ],
+        [
+          74.62,
+          74.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s25",
+      "startSec": 75.76,
+      "endSec": 76.425,
+      "speaker": "Boss Baby",
+      "en": "Magic fairies?",
+      "tr": "Sihirli periler mi?",
+      "wordTimings": [
+        [
+          75.76,
+          76.06
+        ],
+        [
+          76.06,
+          76.425
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s26",
+      "startSec": 76.465,
+      "endSec": 78.46,
+      "speaker": "Tim",
+      "en": "No, my parents told me that...",
+      "tr": "Hayır, annemle babam bana öyle söyledi...",
+      "wordTimings": [
+        [
+          76.465,
+          76.702
+        ],
+        [
+          76.842,
+          77.079
+        ],
+        [
+          77.079,
+          77.545
+        ],
+        [
+          77.545,
+          77.883
+        ],
+        [
+          77.883,
+          78.12
+        ],
+        [
+          78.12,
+          78.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s27",
+      "startSec": 79.78,
+      "endSec": 80.3,
+      "speaker": "Tim",
+      "en": "What?",
+      "tr": "Ne?",
+      "wordTimings": [
+        [
+          79.78,
+          80.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s28",
+      "startSec": 81.18,
+      "endSec": 83.32,
+      "speaker": "Tim",
+      "en": "Oh, no. It's disgusting.",
+      "tr": "Ah, hayır. Bu iğrenç.",
+      "wordTimings": [
+        [
+          81.18,
+          81.501
+        ],
+        [
+          81.641,
+          81.962
+        ],
+        [
+          82.142,
+          82.535
+        ],
+        [
+          82.535,
+          83.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s29",
+      "startSec": 83.48,
+      "endSec": 85.64,
+      "speaker": "Boss Baby",
+      "en": "Yeah, it didn't sound right to me either.",
+      "tr": "Evet, bana da pek mantıklı gelmemişti zaten.",
+      "wordTimings": [
+        [
+          83.48,
+          83.74
+        ],
+        [
+          83.88,
+          84.062
+        ],
+        [
+          84.062,
+          84.357
+        ],
+        [
+          84.357,
+          84.652
+        ],
+        [
+          84.652,
+          84.947
+        ],
+        [
+          84.947,
+          85.129
+        ],
+        [
+          85.129,
+          85.311
+        ],
+        [
+          85.311,
+          85.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s30",
+      "startSec": 86.48,
+      "endSec": 88.92,
+      "speaker": "Tim",
+      "en": "I can't believe my parents didn't tell me about this.",
+      "tr": "Annemle babamın bunu bana anlatmamasına inanamıyorum.",
+      "wordTimings": [
+        [
+          86.48,
+          86.607
+        ],
+        [
+          86.607,
+          86.852
+        ],
+        [
+          86.852,
+          87.19
+        ],
+        [
+          87.19,
+          87.362
+        ],
+        [
+          87.362,
+          87.7
+        ],
+        [
+          87.7,
+          87.978
+        ],
+        [
+          87.978,
+          88.223
+        ],
+        [
+          88.223,
+          88.395
+        ],
+        [
+          88.395,
+          88.673
+        ],
+        [
+          88.673,
+          88.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s31",
+      "startSec": 89.1,
+      "endSec": 92,
+      "speaker": "Boss Baby",
+      "en": "If people knew where babies really came from, they'd never have one.",
+      "tr": "İnsanlar bebeklerin gerçekten nereden geldiğini bilseydi asla çocuk yapmazlardı.",
+      "wordTimings": [
+        [
+          89.1,
+          89.252
+        ],
+        [
+          89.252,
+          89.525
+        ],
+        [
+          89.525,
+          89.742
+        ],
+        [
+          89.742,
+          89.988
+        ],
+        [
+          89.988,
+          90.261
+        ],
+        [
+          90.261,
+          90.534
+        ],
+        [
+          90.534,
+          90.751
+        ],
+        [
+          90.751,
+          90.968
+        ],
+        [
+          91.108,
+          91.354
+        ],
+        [
+          91.354,
+          91.6
+        ],
+        [
+          91.6,
+          91.817
+        ],
+        [
+          91.817,
+          92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s32",
+      "startSec": 92.64,
+      "endSec": 94,
+      "speaker": "Boss Baby",
+      "en": "Same thing with hot dogs, by the way.",
+      "tr": "Bu arada sosisliler için de aynı şey geçerli.",
+      "wordTimings": [
+        [
+          92.64,
+          92.805
+        ],
+        [
+          92.805,
+          92.992
+        ],
+        [
+          92.992,
+          93.157
+        ],
+        [
+          93.157,
+          93.298
+        ],
+        [
+          93.298,
+          93.463
+        ],
+        [
+          93.603,
+          93.718
+        ],
+        [
+          93.718,
+          93.859
+        ],
+        [
+          93.859,
+          94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s33",
+      "startSec": 94.48,
+      "endSec": 95,
+      "speaker": "Boss Baby",
+      "en": "Going up, please.",
+      "tr": "Yukarı çıkıyoruz, lütfen.",
+      "wordTimings": [
+        [
+          94.48,
+          94.634
+        ],
+        [
+          94.634,
+          94.729
+        ],
+        [
+          94.829,
+          95
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s34",
+      "startSec": 95.96,
+      "endSec": 98.88,
+      "speaker": "Tim",
+      "en": "So how come I don't remember this place?",
+      "tr": "Peki ben burayı neden hatırlamıyorum?",
+      "wordTimings": [
+        [
+          95.96,
+          96.226
+        ],
+        [
+          96.226,
+          96.551
+        ],
+        [
+          96.551,
+          96.93
+        ],
+        [
+          96.93,
+          97.127
+        ],
+        [
+          97.127,
+          97.506
+        ],
+        [
+          97.506,
+          98.072
+        ],
+        [
+          98.072,
+          98.451
+        ],
+        [
+          98.451,
+          98.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s35",
+      "startSec": 99,
+      "endSec": 99.64,
+      "speaker": "Boss Baby",
+      "en": "Oh, you did.",
+      "tr": "Ah, hatırlıyordun.",
+      "wordTimings": [
+        [
+          99,
+          99.145
+        ],
+        [
+          99.285,
+          99.462
+        ],
+        [
+          99.462,
+          99.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s36",
+      "startSec": 100.02,
+      "endSec": 104,
+      "speaker": "Boss Baby",
+      "en": "But after normal babies get their pacifiers taken away, you forget all about Baby Corp.",
+      "tr": "Ama normal bebeklerin emzikleri ellerinden alındıktan sonra Bebek Şirketi'ne dair her şeyi unutursun.",
+      "wordTimings": [
+        [
+          100.02,
+          100.222
+        ],
+        [
+          100.222,
+          100.488
+        ],
+        [
+          100.488,
+          100.784
+        ],
+        [
+          100.784,
+          101.08
+        ],
+        [
+          101.08,
+          101.282
+        ],
+        [
+          101.282,
+          101.548
+        ],
+        [
+          101.548,
+          101.925
+        ],
+        [
+          101.925,
+          102.191
+        ],
+        [
+          102.191,
+          102.426
+        ],
+        [
+          102.566,
+          102.768
+        ],
+        [
+          102.768,
+          103.064
+        ],
+        [
+          103.064,
+          103.266
+        ],
+        [
+          103.266,
+          103.532
+        ],
+        [
+          103.532,
+          103.767
+        ],
+        [
+          103.767,
+          104
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s37",
+      "startSec": 104.56,
+      "endSec": 105.7,
+      "speaker": "Tim",
+      "en": "How come you're not normal?",
+      "tr": "Sen neden normal değilsin peki?",
+      "wordTimings": [
+        [
+          104.56,
+          104.751
+        ],
+        [
+          104.751,
+          104.974
+        ],
+        [
+          104.974,
+          105.227
+        ],
+        [
+          105.227,
+          105.418
+        ],
+        [
+          105.418,
+          105.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s38",
+      "startSec": 105.98,
+      "endSec": 114.28,
+      "speaker": "Boss Baby",
+      "en": "Well, a few of us, the best of the best, are selected for the ultimate honor.",
+      "tr": "Şey, bazılarımız, en iyilerin en iyisi, en yüce onur için seçilir.",
+      "wordTimings": [
+        [
+          105.98,
+          106.509
+        ],
+        [
+          106.649,
+          106.924
+        ],
+        [
+          106.924,
+          107.378
+        ],
+        [
+          107.378,
+          107.749
+        ],
+        [
+          107.749,
+          108.12
+        ],
+        [
+          108.26,
+          108.714
+        ],
+        [
+          108.714,
+          109.243
+        ],
+        [
+          109.243,
+          109.614
+        ],
+        [
+          109.614,
+          110.068
+        ],
+        [
+          110.068,
+          110.597
+        ],
+        [
+          110.737,
+          111.191
+        ],
+        [
+          111.191,
+          111.981
+        ],
+        [
+          111.981,
+          112.435
+        ],
+        [
+          112.435,
+          112.889
+        ],
+        [
+          112.889,
+          113.679
+        ],
+        [
+          113.679,
+          114.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s39",
+      "startSec": 115.58,
+      "endSec": 116.9,
+      "speaker": "Boss Baby",
+      "en": "Upper management.",
+      "tr": "Üst yönetim.",
+      "wordTimings": [
+        [
+          115.58,
+          116.106
+        ],
+        [
+          116.106,
+          116.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s40",
+      "startSec": 117.38,
+      "endSec": 120.46,
+      "speaker": "Boss Baby",
+      "en": "This, Templeton, is where all the action is.",
+      "tr": "İşte Templeton, asıl olayın döndüğü yer burası.",
+      "wordTimings": [
+        [
+          117.38,
+          117.725
+        ],
+        [
+          117.865,
+          118.419
+        ],
+        [
+          118.559,
+          118.801
+        ],
+        [
+          118.801,
+          119.192
+        ],
+        [
+          119.192,
+          119.488
+        ],
+        [
+          119.488,
+          119.784
+        ],
+        [
+          119.784,
+          120.218
+        ],
+        [
+          120.218,
+          120.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s41",
+      "startSec": 121.02,
+      "endSec": 122.66,
+      "speaker": "Boss Baby",
+      "en": "Now, time to see the energy.",
+      "tr": "Şimdi asıl enerjiyi görme zamanı.",
+      "wordTimings": [
+        [
+          121.02,
+          121.253
+        ],
+        [
+          121.393,
+          121.664
+        ],
+        [
+          121.664,
+          121.854
+        ],
+        [
+          121.854,
+          122.087
+        ],
+        [
+          122.087,
+          122.32
+        ],
+        [
+          122.32,
+          122.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s42",
+      "startSec": 124.04,
+      "endSec": 125.78,
+      "speaker": "Tim",
+      "en": "So this whole place is run by babies?",
+      "tr": "Yani bu koca yeri bebekler mi yönetiyor?",
+      "wordTimings": [
+        [
+          124.04,
+          124.203
+        ],
+        [
+          124.203,
+          124.436
+        ],
+        [
+          124.436,
+          124.699
+        ],
+        [
+          124.699,
+          124.962
+        ],
+        [
+          124.962,
+          125.125
+        ],
+        [
+          125.125,
+          125.324
+        ],
+        [
+          125.324,
+          125.487
+        ],
+        [
+          125.487,
+          125.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s43",
+      "startSec": 126.08,
+      "endSec": 126.6,
+      "speaker": "Boss Baby",
+      "en": "Yep.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          126.08,
+          126.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s44",
+      "startSec": 126.76,
+      "endSec": 130.78,
+      "speaker": "Tim",
+      "en": "My dad says those who can do and those who can't supervise.",
+      "tr": "Babam yapabilenler işi yapar, yapamayanlar da yönetir der.",
+      "wordTimings": [
+        [
+          126.76,
+          127.004
+        ],
+        [
+          127.004,
+          127.302
+        ],
+        [
+          127.302,
+          127.65
+        ],
+        [
+          127.65,
+          128.044
+        ],
+        [
+          128.044,
+          128.342
+        ],
+        [
+          128.342,
+          128.64
+        ],
+        [
+          128.64,
+          128.884
+        ],
+        [
+          128.884,
+          129.182
+        ],
+        [
+          129.182,
+          129.576
+        ],
+        [
+          129.576,
+          129.874
+        ],
+        [
+          129.874,
+          130.222
+        ],
+        [
+          130.222,
+          130.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s45",
+      "startSec": 130.96,
+      "endSec": 132,
+      "speaker": "Boss Baby",
+      "en": "Your father is a hippie.",
+      "tr": "Baban tam bir hippi.",
+      "wordTimings": [
+        [
+          130.96,
+          131.18
+        ],
+        [
+          131.18,
+          131.456
+        ],
+        [
+          131.456,
+          131.61
+        ],
+        [
+          131.61,
+          131.724
+        ],
+        [
+          131.724,
+          132
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s46",
+      "startSec": 133.88,
+      "endSec": 135.22,
+      "speaker": "Tim",
+      "en": "What happens when you grow up?",
+      "tr": "Büyüdüğünüzde ne oluyor?",
+      "wordTimings": [
+        [
+          133.88,
+          134.106
+        ],
+        [
+          134.106,
+          134.417
+        ],
+        [
+          134.417,
+          134.643
+        ],
+        [
+          134.643,
+          134.837
+        ],
+        [
+          134.837,
+          135.063
+        ],
+        [
+          135.063,
+          135.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s47",
+      "startSec": 135.42,
+      "endSec": 139.74,
+      "speaker": "Boss Baby",
+      "en": "Well, we don't. We drink a super secret baby formula that keeps us babies forever.",
+      "tr": "Büyümüyoruz. Bizi sonsuza dek bebek tutan süper gizli bir bebek maması içiyoruz.",
+      "wordTimings": [
+        [
+          135.42,
+          135.682
+        ],
+        [
+          135.822,
+          136.005
+        ],
+        [
+          136.005,
+          136.267
+        ],
+        [
+          136.447,
+          136.63
+        ],
+        [
+          136.63,
+          136.926
+        ],
+        [
+          136.926,
+          137.062
+        ],
+        [
+          137.062,
+          137.358
+        ],
+        [
+          137.358,
+          137.687
+        ],
+        [
+          137.687,
+          137.949
+        ],
+        [
+          137.949,
+          138.309
+        ],
+        [
+          138.309,
+          138.571
+        ],
+        [
+          138.571,
+          138.867
+        ],
+        [
+          138.867,
+          139.05
+        ],
+        [
+          139.05,
+          139.379
+        ],
+        [
+          139.379,
+          139.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s48",
+      "startSec": 140.3,
+      "endSec": 140.82,
+      "speaker": "Boss Baby",
+      "en": "Ha ha!",
+      "tr": "Ha ha!",
+      "wordTimings": [
+        [
+          140.3,
+          140.56
+        ],
+        [
+          140.56,
+          140.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s49",
+      "startSec": 141.92,
+      "endSec": 142.5,
+      "speaker": "Big Boss Baby",
+      "en": "Back to work!",
+      "tr": "İş başına!",
+      "wordTimings": [
+        [
+          141.92,
+          142.135
+        ],
+        [
+          142.135,
+          142.286
+        ],
+        [
+          142.286,
+          142.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s50",
+      "startSec": 143.1,
+      "endSec": 144.18,
+      "speaker": "Big Boss Baby",
+      "en": "Formula break is over.",
+      "tr": "Mama molası bitti.",
+      "wordTimings": [
+        [
+          143.1,
+          143.453
+        ],
+        [
+          143.453,
+          143.743
+        ],
+        [
+          143.743,
+          143.923
+        ],
+        [
+          143.923,
+          144.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s51",
+      "startSec": 144.42,
+      "endSec": 145.5,
+      "speaker": "Big Boss Baby",
+      "en": "We're in a crisis here.",
+      "tr": "Burada bir krizin ortasındayız.",
+      "wordTimings": [
+        [
+          144.42,
+          144.661
+        ],
+        [
+          144.661,
+          144.83
+        ],
+        [
+          144.83,
+          144.955
+        ],
+        [
+          144.955,
+          145.258
+        ],
+        [
+          145.258,
+          145.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s52",
+      "startSec": 146.04,
+      "endSec": 147.12,
+      "speaker": "Big Boss Baby",
+      "en": "Everyone, we are in a crisis!",
+      "tr": "Herkes, bir krizin içindeyiz!",
+      "wordTimings": [
+        [
+          146.04,
+          146.294
+        ],
+        [
+          146.434,
+          146.553
+        ],
+        [
+          146.553,
+          146.699
+        ],
+        [
+          146.699,
+          146.818
+        ],
+        [
+          146.818,
+          146.906
+        ],
+        [
+          146.906,
+          147.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s53",
+      "startSec": 147.64,
+      "endSec": 148.383,
+      "speaker": "Tim",
+      "en": "Who's that?",
+      "tr": "O da kim?",
+      "wordTimings": [
+        [
+          147.64,
+          148.012
+        ],
+        [
+          148.012,
+          148.383
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s54",
+      "startSec": 148.423,
+      "endSec": 149.91,
+      "speaker": "Boss Baby",
+      "en": "That is my boss.",
+      "tr": "O benim patronum.",
+      "wordTimings": [
+        [
+          148.423,
+          148.86
+        ],
+        [
+          148.86,
+          149.166
+        ],
+        [
+          149.166,
+          149.472
+        ],
+        [
+          149.472,
+          149.91
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s55",
+      "startSec": 150.16,
+      "endSec": 151.5,
+      "speaker": "Boss Baby",
+      "en": "Big boss baby.",
+      "tr": "Büyük Patron Bebek.",
+      "wordTimings": [
+        [
+          150.16,
+          150.562
+        ],
+        [
+          150.562,
+          151.031
+        ],
+        [
+          151.031,
+          151.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s56",
+      "startSec": 152.1,
+      "endSec": 153.28,
+      "speaker": "Big Boss Baby",
+      "en": "What are you screaming about?",
+      "tr": "Neden bağırıyorsun?",
+      "wordTimings": [
+        [
+          152.1,
+          152.316
+        ],
+        [
+          152.316,
+          152.502
+        ],
+        [
+          152.502,
+          152.688
+        ],
+        [
+          152.688,
+          153.035
+        ],
+        [
+          153.035,
+          153.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s57",
+      "startSec": 153.52,
+      "endSec": 154.94,
+      "speaker": "Boss Baby",
+      "en": "Well, see this pie chart?",
+      "tr": "Şu pasta grafiğini görüyor musun?",
+      "wordTimings": [
+        [
+          153.52,
+          153.784
+        ],
+        [
+          153.924,
+          154.15
+        ],
+        [
+          154.15,
+          154.414
+        ],
+        [
+          154.414,
+          154.64
+        ],
+        [
+          154.64,
+          154.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s58",
+      "startSec": 155.48,
+      "endSec": 157.31,
+      "speaker": "Tim",
+      "en": "Wow. It looks like a giant pie.",
+      "tr": "Vay. Dev bir turtaya benziyor.",
+      "wordTimings": [
+        [
+          155.48,
+          155.708
+        ],
+        [
+          155.888,
+          156.074
+        ],
+        [
+          156.074,
+          156.375
+        ],
+        [
+          156.375,
+          156.641
+        ],
+        [
+          156.641,
+          156.779
+        ],
+        [
+          156.779,
+          157.08
+        ],
+        [
+          157.08,
+          157.31
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s59",
+      "startSec": 157.44,
+      "endSec": 159.98,
+      "speaker": "Boss Baby",
+      "en": "It represents all the love there is in the world.",
+      "tr": "Dünyadaki tüm sevgiyi temsil ediyor.",
+      "wordTimings": [
+        [
+          157.44,
+          157.624
+        ],
+        [
+          157.624,
+          158.074
+        ],
+        [
+          158.074,
+          158.3
+        ],
+        [
+          158.3,
+          158.526
+        ],
+        [
+          158.526,
+          158.789
+        ],
+        [
+          158.789,
+          159.087
+        ],
+        [
+          159.087,
+          159.271
+        ],
+        [
+          159.271,
+          159.455
+        ],
+        [
+          159.455,
+          159.681
+        ],
+        [
+          159.681,
+          159.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s60",
+      "startSec": 160.12,
+      "endSec": 160.966,
+      "speaker": "Tim",
+      "en": "I love pie.",
+      "tr": "Turtaya bayılırım.",
+      "wordTimings": [
+        [
+          160.12,
+          160.305
+        ],
+        [
+          160.305,
+          160.661
+        ],
+        [
+          160.661,
+          160.966
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s61",
+      "startSec": 161.006,
+      "endSec": 161.57,
+      "speaker": "Boss Baby",
+      "en": "Who doesn't?",
+      "tr": "Kim bayılmaz ki?",
+      "wordTimings": [
+        [
+          161.006,
+          161.235
+        ],
+        [
+          161.235,
+          161.57
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s62",
+      "startSec": 161.747,
+      "endSec": 162.247,
+      "speaker": "Tim",
+      "en": "Apple?",
+      "tr": "Elmalı?",
+      "wordTimings": [
+        [
+          161.747,
+          162.247
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s63",
+      "startSec": 162.287,
+      "endSec": 162.714,
+      "speaker": "Boss Baby",
+      "en": "Fine.",
+      "tr": "Güzel.",
+      "wordTimings": [
+        [
+          162.287,
+          162.714
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s64",
+      "startSec": 162.754,
+      "endSec": 163.274,
+      "speaker": "Tim",
+      "en": "Cherry?",
+      "tr": "Vişneli?",
+      "wordTimings": [
+        [
+          162.754,
+          163.274
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s65",
+      "startSec": 163.38,
+      "endSec": 164.28,
+      "speaker": "Boss Baby",
+      "en": "Perfect. Not pumpkin.",
+      "tr": "Harika. Balkabaklı olmaz.",
+      "wordTimings": [
+        [
+          163.38,
+          163.655
+        ],
+        [
+          163.835,
+          164.006
+        ],
+        [
+          164.006,
+          164.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s66",
+      "startSec": 164.32,
+      "endSec": 164.66,
+      "speaker": "Tim",
+      "en": "Okay.",
+      "tr": "Tamam.",
+      "wordTimings": [
+        [
+          164.32,
+          164.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s67",
+      "startSec": 164.7,
+      "endSec": 170.36,
+      "speaker": "Boss Baby",
+      "en": "That's a vegetable. Point is, the puppy slice is getting bigger and bigger.",
+      "tr": "O bir sebze zaten. Mesele şu ki yavru köpek dilimi gitgide büyüyor.",
+      "wordTimings": [
+        [
+          164.7,
+          165.143
+        ],
+        [
+          165.143,
+          165.346
+        ],
+        [
+          165.346,
+          165.973
+        ],
+        [
+          166.153,
+          166.596
+        ],
+        [
+          166.596,
+          166.87
+        ],
+        [
+          167.01,
+          167.345
+        ],
+        [
+          167.345,
+          167.788
+        ],
+        [
+          167.788,
+          168.231
+        ],
+        [
+          168.231,
+          168.505
+        ],
+        [
+          168.505,
+          169.043
+        ],
+        [
+          169.043,
+          169.535
+        ],
+        [
+          169.535,
+          169.87
+        ],
+        [
+          169.87,
+          170.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s68",
+      "startSec": 170.44,
+      "endSec": 171.81,
+      "speaker": "Boss Baby",
+      "en": "They're stealing all our love.",
+      "tr": "Bütün sevgimizi çalıyorlar.",
+      "wordTimings": [
+        [
+          170.44,
+          170.755
+        ],
+        [
+          170.755,
+          171.129
+        ],
+        [
+          171.129,
+          171.344
+        ],
+        [
+          171.344,
+          171.559
+        ],
+        [
+          171.559,
+          171.81
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s69",
+      "startSec": 172.28,
+      "endSec": 174.11,
+      "speaker": "Tim",
+      "en": "Oh, just like you did to me.",
+      "tr": "Tıpkı senin bana yaptığın gibi.",
+      "wordTimings": [
+        [
+          172.28,
+          172.484
+        ],
+        [
+          172.624,
+          172.914
+        ],
+        [
+          172.914,
+          173.204
+        ],
+        [
+          173.204,
+          173.453
+        ],
+        [
+          173.453,
+          173.702
+        ],
+        [
+          173.702,
+          173.906
+        ],
+        [
+          173.906,
+          174.11
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s70",
+      "startSec": 174.52,
+      "endSec": 180.24,
+      "speaker": "Boss Baby",
+      "en": "Exactly. And if this keeps up, there might not be enough pie left for babies.",
+      "tr": "Kesinlikle. Ve bu gidişle bebekler için turtadan hiç pay kalmayabilir.",
+      "wordTimings": [
+        [
+          174.52,
+          175.022
+        ],
+        [
+          175.202,
+          175.514
+        ],
+        [
+          175.514,
+          175.769
+        ],
+        [
+          175.769,
+          176.133
+        ],
+        [
+          176.133,
+          176.546
+        ],
+        [
+          176.546,
+          176.801
+        ],
+        [
+          176.941,
+          177.354
+        ],
+        [
+          177.354,
+          177.767
+        ],
+        [
+          177.767,
+          178.079
+        ],
+        [
+          178.079,
+          178.334
+        ],
+        [
+          178.334,
+          178.792
+        ],
+        [
+          178.792,
+          179.104
+        ],
+        [
+          179.104,
+          179.468
+        ],
+        [
+          179.468,
+          179.78
+        ],
+        [
+          179.78,
+          180.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s71",
+      "startSec": 180.5,
+      "endSec": 181.5,
+      "speaker": "Tim",
+      "en": "No pie?",
+      "tr": "Turta yok mu?",
+      "wordTimings": [
+        [
+          180.5,
+          180.95
+        ],
+        [
+          180.95,
+          181.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s72",
+      "startSec": 181.88,
+      "endSec": 183.71,
+      "speaker": "Boss Baby",
+      "en": "No pie.",
+      "tr": "Turta yok.",
+      "wordTimings": [
+        [
+          181.88,
+          182.703
+        ],
+        [
+          182.703,
+          183.71
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s73",
+      "startSec": 191.94,
+      "endSec": 196.34,
+      "speaker": "Boss Baby",
+      "en": "So my mission is to find out what this new puppy is.",
+      "tr": "Yani benim görevim bu yeni yavru köpeğin ne olduğunu bulmak.",
+      "wordTimings": [
+        [
+          191.94,
+          192.227
+        ],
+        [
+          192.227,
+          192.514
+        ],
+        [
+          192.514,
+          193.079
+        ],
+        [
+          193.079,
+          193.366
+        ],
+        [
+          193.366,
+          193.653
+        ],
+        [
+          193.653,
+          194.063
+        ],
+        [
+          194.063,
+          194.415
+        ],
+        [
+          194.415,
+          194.825
+        ],
+        [
+          194.825,
+          195.235
+        ],
+        [
+          195.235,
+          195.587
+        ],
+        [
+          195.587,
+          196.051
+        ],
+        [
+          196.051,
+          196.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s74",
+      "startSec": 196.38,
+      "endSec": 197.48,
+      "speaker": "Tim",
+      "en": "Your mission? Cool.",
+      "tr": "Senin görevin mi? Harika.",
+      "wordTimings": [
+        [
+          196.38,
+          196.652
+        ],
+        [
+          196.652,
+          197.027
+        ],
+        [
+          197.207,
+          197.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s75",
+      "startSec": 198.06,
+      "endSec": 206.78,
+      "speaker": "Boss Baby",
+      "en": "Yes, cool! And when I succeed, I'll become a Baby Corp legend, like Super Big Boss Baby, Mega Boss Baby... Seriously!",
+      "tr": "Evet, harika! Ve başardığımda Süper Büyük Patron Bebek, Mega Patron Bebek gibi bir Bebek Şirketi efsanesi olacağım, ciddiyim!",
+      "wordTimings": [
+        [
+          198.06,
+          198.377
+        ],
+        [
+          198.517,
+          198.887
+        ],
+        [
+          199.067,
+          199.384
+        ],
+        [
+          199.384,
+          199.754
+        ],
+        [
+          199.754,
+          199.946
+        ],
+        [
+          199.946,
+          200.455
+        ],
+        [
+          200.595,
+          200.912
+        ],
+        [
+          200.912,
+          201.377
+        ],
+        [
+          201.377,
+          201.569
+        ],
+        [
+          201.569,
+          201.939
+        ],
+        [
+          201.939,
+          202.309
+        ],
+        [
+          202.309,
+          202.774
+        ],
+        [
+          202.914,
+          203.284
+        ],
+        [
+          203.284,
+          203.703
+        ],
+        [
+          203.703,
+          204.02
+        ],
+        [
+          204.02,
+          204.39
+        ],
+        [
+          204.39,
+          204.76
+        ],
+        [
+          204.9,
+          205.27
+        ],
+        [
+          205.27,
+          205.64
+        ],
+        [
+          205.64,
+          206.01
+        ],
+        [
+          206.19,
+          206.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s76",
+      "startSec": 206.78,
+      "endSec": 207.28,
+      "speaker": "Boss Baby",
+      "en": "Big Boss Baby.",
+      "tr": "Büyük Patron Bebek.",
+      "wordTimings": [
+        [
+          206.78,
+          206.93
+        ],
+        [
+          206.93,
+          207.105
+        ],
+        [
+          207.105,
+          207.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s77",
+      "startSec": 209.01,
+      "endSec": 209.53,
+      "speaker": "Boss Baby",
+      "en": "I am.",
+      "tr": "Öyleyim.",
+      "wordTimings": [
+        [
+          209.01,
+          209.231
+        ],
+        [
+          209.231,
+          209.53
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s78",
+      "startSec": 210.44,
+      "endSec": 212.863,
+      "speaker": "Tim",
+      "en": "Whoa, now that's a big fat baby.",
+      "tr": "Vay, şu kocaman tombul bebeğe bak.",
+      "wordTimings": [
+        [
+          210.44,
+          210.807
+        ],
+        [
+          210.947,
+          211.262
+        ],
+        [
+          211.262,
+          211.677
+        ],
+        [
+          211.677,
+          211.867
+        ],
+        [
+          211.867,
+          212.182
+        ],
+        [
+          212.182,
+          212.497
+        ],
+        [
+          212.497,
+          212.863
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s79",
+      "startSec": 212.903,
+      "endSec": 214.98,
+      "speaker": "Boss Baby",
+      "en": "No, that's Big Fat Boss Baby.",
+      "tr": "Hayır, o Büyük Tombul Patron Bebek.",
+      "wordTimings": [
+        [
+          212.903,
+          213.148
+        ],
+        [
+          213.288,
+          213.683
+        ],
+        [
+          213.683,
+          213.982
+        ],
+        [
+          213.982,
+          214.281
+        ],
+        [
+          214.281,
+          214.63
+        ],
+        [
+          214.63,
+          214.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s80",
+      "startSec": 215.32,
+      "endSec": 222.12,
+      "speaker": "Boss Baby",
+      "en": "This is Super Colossal Big Fat Boss Baby. He was the youngest chief executive infant in the history of the company.",
+      "tr": "Bu ise Süper Devasa Büyük Tombul Patron Bebek. Şirket tarihinin en genç genel müdür bebeğiydi.",
+      "wordTimings": [
+        [
+          215.32,
+          215.623
+        ],
+        [
+          215.623,
+          215.836
+        ],
+        [
+          215.836,
+          216.18
+        ],
+        [
+          216.18,
+          216.633
+        ],
+        [
+          216.633,
+          216.893
+        ],
+        [
+          216.893,
+          217.153
+        ],
+        [
+          217.153,
+          217.456
+        ],
+        [
+          217.456,
+          217.759
+        ],
+        [
+          217.939,
+          218.152
+        ],
+        [
+          218.152,
+          218.412
+        ],
+        [
+          218.412,
+          218.672
+        ],
+        [
+          218.672,
+          219.125
+        ],
+        [
+          219.125,
+          219.469
+        ],
+        [
+          219.469,
+          219.956
+        ],
+        [
+          219.956,
+          220.338
+        ],
+        [
+          220.338,
+          220.551
+        ],
+        [
+          220.551,
+          220.811
+        ],
+        [
+          220.811,
+          221.229
+        ],
+        [
+          221.229,
+          221.442
+        ],
+        [
+          221.442,
+          221.702
+        ],
+        [
+          221.702,
+          222.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s81",
+      "startSec": 222.5,
+      "endSec": 223.02,
+      "speaker": "Tim",
+      "en": "What?",
+      "tr": "Ne?",
+      "wordTimings": [
+        [
+          222.5,
+          223.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s82",
+      "startSec": 223.42,
+      "endSec": 224.18,
+      "speaker": "Tim",
+      "en": "What happened to him?",
+      "tr": "Ona ne oldu?",
+      "wordTimings": [
+        [
+          223.42,
+          223.608
+        ],
+        [
+          223.608,
+          223.888
+        ],
+        [
+          223.888,
+          224.019
+        ],
+        [
+          224.019,
+          224.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s83",
+      "startSec": 224.4,
+      "endSec": 225.86,
+      "speaker": "Boss Baby",
+      "en": "Retired years ago.",
+      "tr": "Yıllar önce emekli oldu.",
+      "wordTimings": [
+        [
+          224.4,
+          224.997
+        ],
+        [
+          224.997,
+          225.488
+        ],
+        [
+          225.488,
+          225.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s84",
+      "startSec": 226.4,
+      "endSec": 228.47,
+      "speaker": "Boss Baby",
+      "en": "But I still try and live up to his legend.",
+      "tr": "Ama ben hâlâ onun efsanesine layık olmaya çalışıyorum.",
+      "wordTimings": [
+        [
+          226.4,
+          226.603
+        ],
+        [
+          226.603,
+          226.726
+        ],
+        [
+          226.726,
+          226.994
+        ],
+        [
+          226.994,
+          227.197
+        ],
+        [
+          227.197,
+          227.4
+        ],
+        [
+          227.4,
+          227.637
+        ],
+        [
+          227.637,
+          227.803
+        ],
+        [
+          227.803,
+          227.969
+        ],
+        [
+          227.969,
+          228.172
+        ],
+        [
+          228.172,
+          228.47
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s85",
+      "startSec": 228.74,
+      "endSec": 232,
+      "speaker": "Boss Baby",
+      "en": "In every situation, I ask myself: W.W.S.C.B.F.B.B.D.?",
+      "tr": "Her durumda kendime şunu sorarım: S.D.B.T.P.B.N.Y.?",
+      "wordTimings": [
+        [
+          228.74,
+          228.902
+        ],
+        [
+          228.902,
+          229.164
+        ],
+        [
+          229.164,
+          229.534
+        ],
+        [
+          229.597,
+          229.717
+        ],
+        [
+          229.717,
+          229.915
+        ],
+        [
+          229.915,
+          230.206
+        ],
+        [
+          230.274,
+          230.394
+        ],
+        [
+          230.475,
+          230.595
+        ],
+        [
+          230.676,
+          230.796
+        ],
+        [
+          230.877,
+          230.997
+        ],
+        [
+          231.078,
+          231.198
+        ],
+        [
+          231.279,
+          231.399
+        ],
+        [
+          231.48,
+          231.6
+        ],
+        [
+          231.681,
+          231.801
+        ],
+        [
+          231.882,
+          232
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s86",
+      "startSec": 233.24,
+      "endSec": 235.6,
+      "speaker": "Boss Baby",
+      "en": "What would Super Colossal Big Fat Boss Baby do?",
+      "tr": "Süper Devasa Büyük Tombul Patron Bebek ne yapardı?",
+      "wordTimings": [
+        [
+          233.24,
+          233.497
+        ],
+        [
+          233.497,
+          233.788
+        ],
+        [
+          233.788,
+          234.079
+        ],
+        [
+          234.079,
+          234.463
+        ],
+        [
+          234.463,
+          234.684
+        ],
+        [
+          234.684,
+          234.905
+        ],
+        [
+          234.905,
+          235.162
+        ],
+        [
+          235.162,
+          235.419
+        ],
+        [
+          235.419,
+          235.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s87",
+      "startSec": 236.38,
+      "endSec": 237.36,
+      "speaker": "Tim",
+      "en": "That's all you get?",
+      "tr": "Bütün alacağın bu mu?",
+      "wordTimings": [
+        [
+          236.38,
+          236.68
+        ],
+        [
+          236.68,
+          236.907
+        ],
+        [
+          236.907,
+          237.134
+        ],
+        [
+          237.134,
+          237.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s88",
+      "startSec": 237.66,
+      "endSec": 238.58,
+      "speaker": "Tim",
+      "en": "Your picture on the wall?",
+      "tr": "Duvarda bir fotoğrafın mı?",
+      "wordTimings": [
+        [
+          237.66,
+          237.846
+        ],
+        [
+          237.846,
+          238.103
+        ],
+        [
+          238.103,
+          238.234
+        ],
+        [
+          238.234,
+          238.394
+        ],
+        [
+          238.394,
+          238.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s89",
+      "startSec": 239.6,
+      "endSec": 240.4,
+      "speaker": "Boss Baby",
+      "en": "Come here.",
+      "tr": "Gel buraya.",
+      "wordTimings": [
+        [
+          239.6,
+          240
+        ],
+        [
+          240,
+          240.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s90",
+      "startSec": 241.56,
+      "endSec": 242.42,
+      "speaker": "Boss Baby",
+      "en": "I'll get a promotion.",
+      "tr": "Terfi alacağım.",
+      "wordTimings": [
+        [
+          241.56,
+          241.752
+        ],
+        [
+          241.752,
+          241.944
+        ],
+        [
+          241.944,
+          242.06
+        ],
+        [
+          242.06,
+          242.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s91",
+      "startSec": 242.8,
+      "endSec": 243.52,
+      "speaker": "Boss Baby",
+      "en": "The corner.",
+      "tr": "Köşe.",
+      "wordTimings": [
+        [
+          242.8,
+          243.092
+        ],
+        [
+          243.092,
+          243.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s92",
+      "startSec": 244.08,
+      "endSec": 244.6,
+      "speaker": "Boss Baby",
+      "en": "Office.",
+      "tr": "Ofis.",
+      "wordTimings": [
+        [
+          244.08,
+          244.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s93",
+      "startSec": 245.04,
+      "endSec": 246.62,
+      "speaker": "Boss Baby",
+      "en": "With my own private potty.",
+      "tr": "Kendime ait özel lazımlığımla.",
+      "wordTimings": [
+        [
+          245.04,
+          245.352
+        ],
+        [
+          245.352,
+          245.57
+        ],
+        [
+          245.57,
+          245.837
+        ],
+        [
+          245.837,
+          246.266
+        ],
+        [
+          246.266,
+          246.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s94",
+      "startSec": 247,
+      "endSec": 247.76,
+      "speaker": "Tim",
+      "en": "Wow.",
+      "tr": "Vay canına.",
+      "wordTimings": [
+        [
+          247,
+          247.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s95",
+      "startSec": 248.46,
+      "endSec": 250.58,
+      "speaker": "Tim",
+      "en": "So when you're done, you're coming back here?",
+      "tr": "Yani işin bitince buraya geri mi döneceksin?",
+      "wordTimings": [
+        [
+          248.46,
+          248.629
+        ],
+        [
+          248.629,
+          248.87
+        ],
+        [
+          248.87,
+          249.143
+        ],
+        [
+          249.143,
+          249.384
+        ],
+        [
+          249.524,
+          249.797
+        ],
+        [
+          249.797,
+          250.1
+        ],
+        [
+          250.1,
+          250.341
+        ],
+        [
+          250.341,
+          250.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s96",
+      "startSec": 251.36,
+      "endSec": 253.6,
+      "speaker": "Boss Baby",
+      "en": "ASAP. I am not a family man.",
+      "tr": "En kısa zamanda. Ben bir aile babası değilim.",
+      "wordTimings": [
+        [
+          251.36,
+          251.721
+        ],
+        [
+          251.901,
+          252.088
+        ],
+        [
+          252.088,
+          252.341
+        ],
+        [
+          252.341,
+          252.65
+        ],
+        [
+          252.65,
+          252.837
+        ],
+        [
+          252.837,
+          253.291
+        ],
+        [
+          253.291,
+          253.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s97",
+      "startSec": 253.88,
+      "endSec": 255,
+      "speaker": "Boss Baby",
+      "en": "I belong behind a desk.",
+      "tr": "Benim yerim bir masanın arkası.",
+      "wordTimings": [
+        [
+          253.88,
+          254.008
+        ],
+        [
+          254.008,
+          254.317
+        ],
+        [
+          254.317,
+          254.626
+        ],
+        [
+          254.626,
+          254.754
+        ],
+        [
+          254.754,
+          255
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s98",
+      "startSec": 255.12,
+      "endSec": 255.856,
+      "speaker": "Tim",
+      "en": "That's awesome!",
+      "tr": "Bu müthiş!",
+      "wordTimings": [
+        [
+          255.12,
+          255.452
+        ],
+        [
+          255.452,
+          255.856
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s99",
+      "startSec": 255.896,
+      "endSec": 257,
+      "speaker": "Boss Baby",
+      "en": "I know, right?",
+      "tr": "Değil mi?",
+      "wordTimings": [
+        [
+          255.896,
+          256.085
+        ],
+        [
+          256.085,
+          256.449
+        ],
+        [
+          256.589,
+          257
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s100",
+      "startSec": 257.42,
+      "endSec": 259.22,
+      "speaker": "Tim",
+      "en": "Yeah, what do you have to do?",
+      "tr": "Evet, peki ne yapman gerekiyor?",
+      "wordTimings": [
+        [
+          257.42,
+          257.699
+        ],
+        [
+          257.839,
+          258.118
+        ],
+        [
+          258.118,
+          258.313
+        ],
+        [
+          258.313,
+          258.552
+        ],
+        [
+          258.552,
+          258.831
+        ],
+        [
+          258.831,
+          259.026
+        ],
+        [
+          259.026,
+          259.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s101",
+      "startSec": 259.7,
+      "endSec": 261.7,
+      "speaker": "Big Boss Baby",
+      "en": "But, so help me, I will nail his diaper.",
+      "tr": "Ama yemin ederim, onun bezini çivileyeceğim.",
+      "wordTimings": [
+        [
+          259.7,
+          259.887
+        ],
+        [
+          260.027,
+          260.18
+        ],
+        [
+          260.18,
+          260.398
+        ],
+        [
+          260.398,
+          260.551
+        ],
+        [
+          260.691,
+          260.804
+        ],
+        [
+          260.804,
+          261.022
+        ],
+        [
+          261.022,
+          261.24
+        ],
+        [
+          261.24,
+          261.427
+        ],
+        [
+          261.427,
+          261.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s102",
+      "startSec": 262.16,
+      "endSec": 263,
+      "speaker": "Big Boss Baby",
+      "en": "Put them on!",
+      "tr": "Bağlayın şunu!",
+      "wordTimings": [
+        [
+          262.16,
+          262.442
+        ],
+        [
+          262.442,
+          262.77
+        ],
+        [
+          262.77,
+          263
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s103",
+      "startSec": 263.89,
+      "endSec": 267.68,
+      "speaker": "Big Boss Baby",
+      "en": "Have we heard anything from that little Boss Baby that we sent down to the Templetons?",
+      "tr": "Templeton'ların yanına gönderdiğimiz o küçük Patron Bebek'ten bir haber var mı?",
+      "wordTimings": [
+        [
+          263.89,
+          264.119
+        ],
+        [
+          264.119,
+          264.279
+        ],
+        [
+          264.279,
+          264.538
+        ],
+        [
+          264.538,
+          264.88
+        ],
+        [
+          264.88,
+          265.109
+        ],
+        [
+          265.109,
+          265.338
+        ],
+        [
+          265.338,
+          265.626
+        ],
+        [
+          265.626,
+          265.855
+        ],
+        [
+          265.855,
+          266.084
+        ],
+        [
+          266.084,
+          266.313
+        ],
+        [
+          266.313,
+          266.473
+        ],
+        [
+          266.473,
+          266.702
+        ],
+        [
+          266.702,
+          266.931
+        ],
+        [
+          266.931,
+          267.091
+        ],
+        [
+          267.091,
+          267.287
+        ],
+        [
+          267.287,
+          267.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s104",
+      "startSec": 267.86,
+      "endSec": 268.592,
+      "speaker": "Executive Baby",
+      "en": "I don't know!",
+      "tr": "Bilmiyorum!",
+      "wordTimings": [
+        [
+          267.86,
+          268.011
+        ],
+        [
+          268.011,
+          268.302
+        ],
+        [
+          268.302,
+          268.592
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s105",
+      "startSec": 268.632,
+      "endSec": 269.12,
+      "speaker": "Big Boss Baby",
+      "en": "You're fired!",
+      "tr": "Kovuldun!",
+      "wordTimings": [
+        [
+          268.632,
+          268.876
+        ],
+        [
+          268.876,
+          269.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s106",
+      "startSec": 269.58,
+      "endSec": 271.24,
+      "speaker": "Executive Baby",
+      "en": "Oh no! They're all fired!",
+      "tr": "Olamaz! Hepsi kovuldu!",
+      "wordTimings": [
+        [
+          269.58,
+          269.803
+        ],
+        [
+          269.803,
+          270.026
+        ],
+        [
+          270.206,
+          270.606
+        ],
+        [
+          270.606,
+          270.879
+        ],
+        [
+          270.879,
+          271.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s107",
+      "startSec": 271.86,
+      "endSec": 273.76,
+      "speaker": "Big Boss Baby",
+      "en": "The Pet Convention is in two days!",
+      "tr": "Evcil Hayvan Fuarı'na iki gün kaldı!",
+      "wordTimings": [
+        [
+          271.86,
+          272.104
+        ],
+        [
+          272.104,
+          272.348
+        ],
+        [
+          272.348,
+          272.834
+        ],
+        [
+          272.834,
+          273.033
+        ],
+        [
+          273.033,
+          273.232
+        ],
+        [
+          273.232,
+          273.476
+        ],
+        [
+          273.476,
+          273.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s108",
+      "startSec": 273.96,
+      "endSec": 276.4,
+      "speaker": "Big Boss Baby",
+      "en": "If he doesn't come up with answers, he's fired!",
+      "tr": "Eğer cevaplarla gelmezse kovulur!",
+      "wordTimings": [
+        [
+          273.96,
+          274.145
+        ],
+        [
+          274.145,
+          274.33
+        ],
+        [
+          274.33,
+          274.662
+        ],
+        [
+          274.662,
+          274.925
+        ],
+        [
+          274.925,
+          275.11
+        ],
+        [
+          275.11,
+          275.373
+        ],
+        [
+          275.373,
+          275.736
+        ],
+        [
+          275.876,
+          276.102
+        ],
+        [
+          276.102,
+          276.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s109",
+      "startSec": 276.64,
+      "endSec": 277.16,
+      "speaker": "Big Boss Baby",
+      "en": "Retired!",
+      "tr": "Emekli edilir!",
+      "wordTimings": [
+        [
+          276.64,
+          277.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s110",
+      "startSec": 277.23,
+      "endSec": 277.73,
+      "speaker": "Big Boss Baby",
+      "en": "Gone!",
+      "tr": "Biter!",
+      "wordTimings": [
+        [
+          277.23,
+          277.73
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s111",
+      "startSec": 277.77,
+      "endSec": 278.52,
+      "speaker": "Boss Baby",
+      "en": "Okay, let's go!",
+      "tr": "Tamam, gidiyoruz!",
+      "wordTimings": [
+        [
+          277.77,
+          277.996
+        ],
+        [
+          278.136,
+          278.362
+        ],
+        [
+          278.362,
+          278.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-19-s112",
+      "startSec": 279.3,
+      "endSec": 279.9,
+      "speaker": "Big Boss Baby",
+      "en": "Clap!",
+      "tr": "Alkış!",
+      "wordTimings": [
+        [
+          279.3,
+          279.9
+        ]
+      ]
+    }
+  ]
+}

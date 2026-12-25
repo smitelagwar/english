@@ -78,6 +78,20 @@ export default defineConfig(() => {
               },
             },
             {
+              urlPattern: /\/data\/real-media\/clips\/.*\.json(\?.*)?$/i,
+              handler: "StaleWhileRevalidate",
+              options: {
+                cacheName: "ingilizce-real-media-clips-v3",
+                expiration: {
+                  maxEntries: 160,
+                  maxAgeSeconds: 60 * 60 * 24 * 365,
+                },
+                cacheableResponse: {
+                  statuses: [0, 200],
+                },
+              },
+            },
+            {
               urlPattern: /\/voice-samples\/.*\.mp3$/i,
               handler: "CacheFirst",
               options: {

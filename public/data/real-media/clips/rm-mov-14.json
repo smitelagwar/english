@@ -1,0 +1,1713 @@
+{
+  "id": "rm-mov-14",
+  "segments": [
+    {
+      "id": "rm-mov-14-s1",
+      "startSec": 1.94,
+      "endSec": 2.54,
+      "speaker": "Frank",
+      "en": "Excuse me.",
+      "tr": "Affedersiniz.",
+      "wordTimings": [
+        [
+          1.94,
+          2.325
+        ],
+        [
+          2.325,
+          2.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s2",
+      "startSec": 2.58,
+      "endSec": 3.18,
+      "speaker": "Substitute Teacher",
+      "en": "Oh, yes?",
+      "tr": "Ah, buyurun?",
+      "wordTimings": [
+        [
+          2.58,
+          2.787
+        ],
+        [
+          2.927,
+          3.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s3",
+      "startSec": 3.58,
+      "endSec": 5.26,
+      "speaker": "Frank",
+      "en": "Would you know where Room 17, French, is?",
+      "tr": "17 numaralı Fransızca sınıfının nerede olduğunu biliyor musun?",
+      "wordTimings": [
+        [
+          3.58,
+          3.784
+        ],
+        [
+          3.784,
+          3.938
+        ],
+        [
+          3.938,
+          4.118
+        ],
+        [
+          4.118,
+          4.322
+        ],
+        [
+          4.322,
+          4.502
+        ],
+        [
+          4.502,
+          4.628
+        ],
+        [
+          4.768,
+          4.994
+        ],
+        [
+          5.134,
+          5.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s4",
+      "startSec": 5.42,
+      "endSec": 5.94,
+      "speaker": "Students",
+      "en": "Yes!",
+      "tr": "Evet!",
+      "wordTimings": [
+        [
+          5.42,
+          5.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s5",
+      "startSec": 14.18,
+      "endSec": 15.56,
+      "speaker": "Students",
+      "en": "Oh, I forgot the words.",
+      "tr": "Ah, sözleri unuttum.",
+      "wordTimings": [
+        [
+          14.18,
+          14.374
+        ],
+        [
+          14.514,
+          14.658
+        ],
+        [
+          14.658,
+          15.007
+        ],
+        [
+          15.007,
+          15.245
+        ],
+        [
+          15.245,
+          15.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s6",
+      "startSec": 16.02,
+      "endSec": 17.1,
+      "speaker": "Students",
+      "en": "Did you forget to comb it?",
+      "tr": "Saçını taramayı mı unuttun?",
+      "wordTimings": [
+        [
+          16.02,
+          16.192
+        ],
+        [
+          16.192,
+          16.364
+        ],
+        [
+          16.364,
+          16.617
+        ],
+        [
+          16.617,
+          16.758
+        ],
+        [
+          16.758,
+          16.959
+        ],
+        [
+          16.959,
+          17.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s7",
+      "startSec": 19.45,
+      "endSec": 21.11,
+      "speaker": "Students",
+      "en": "Don't be shy!",
+      "tr": "Utanma!",
+      "wordTimings": [
+        [
+          19.45,
+          20.099
+        ],
+        [
+          20.099,
+          20.554
+        ],
+        [
+          20.554,
+          21.11
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s8",
+      "startSec": 21.31,
+      "endSec": 23.11,
+      "speaker": "Students",
+      "en": "You sell encyclopedias?",
+      "tr": "Ansiklopedi mi satıyorsun?",
+      "wordTimings": [
+        [
+          21.31,
+          21.708
+        ],
+        [
+          21.708,
+          22.172
+        ],
+        [
+          22.172,
+          23.11
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s9",
+      "startSec": 23.31,
+      "endSec": 25.11,
+      "speaker": "Students",
+      "en": "It looks like he's supposed to teach you.",
+      "tr": "Sanki sana ders verecekmiş gibi duruyor.",
+      "wordTimings": [
+        [
+          23.31,
+          23.47
+        ],
+        [
+          23.47,
+          23.729
+        ],
+        [
+          23.729,
+          23.958
+        ],
+        [
+          23.958,
+          24.154
+        ],
+        [
+          24.154,
+          24.495
+        ],
+        [
+          24.495,
+          24.655
+        ],
+        [
+          24.655,
+          24.914
+        ],
+        [
+          24.914,
+          25.11
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s10",
+      "startSec": 26.01,
+      "endSec": 27.35,
+      "speaker": "Students",
+      "en": "That's really not cool.",
+      "tr": "Bu hiç hoş değil.",
+      "wordTimings": [
+        [
+          26.01,
+          26.367
+        ],
+        [
+          26.367,
+          26.764
+        ],
+        [
+          26.764,
+          27.034
+        ],
+        [
+          27.034,
+          27.35
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s11",
+      "startSec": 28.49,
+      "endSec": 29.01,
+      "speaker": "Students",
+      "en": "Take it easy.",
+      "tr": "Sakin ol.",
+      "wordTimings": [
+        [
+          28.49,
+          28.683
+        ],
+        [
+          28.683,
+          28.818
+        ],
+        [
+          28.818,
+          29.01
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s12",
+      "startSec": 32.13,
+      "endSec": 32.95,
+      "speaker": "Students",
+      "en": "Oh, come on!",
+      "tr": "Hadi ama!",
+      "wordTimings": [
+        [
+          32.13,
+          32.328
+        ],
+        [
+          32.468,
+          32.751
+        ],
+        [
+          32.751,
+          32.95
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s13",
+      "startSec": 33.71,
+      "endSec": 34.23,
+      "speaker": "Students",
+      "en": "Here you go.",
+      "tr": "İşte buyurun.",
+      "wordTimings": [
+        [
+          33.71,
+          33.913
+        ],
+        [
+          33.913,
+          34.087
+        ],
+        [
+          34.087,
+          34.23
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s14",
+      "startSec": 36.3,
+      "endSec": 38.29,
+      "speaker": "Students",
+      "en": "No, no, no.",
+      "tr": "Hayır, hayır, hayır.",
+      "wordTimings": [
+        [
+          36.3,
+          36.87
+        ],
+        [
+          37.01,
+          37.58
+        ],
+        [
+          37.72,
+          38.29
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s15",
+      "startSec": 39.02,
+      "endSec": 39.74,
+      "speaker": "Students",
+      "en": "Come on!",
+      "tr": "Hadi ama!",
+      "wordTimings": [
+        [
+          39.02,
+          39.443
+        ],
+        [
+          39.443,
+          39.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s16",
+      "startSec": 41.54,
+      "endSec": 42.71,
+      "speaker": "Frank",
+      "en": "Quiet down, people!",
+      "tr": "Sessiz olun, çocuklar!",
+      "wordTimings": [
+        [
+          41.54,
+          41.884
+        ],
+        [
+          41.884,
+          42.188
+        ],
+        [
+          42.328,
+          42.71
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s17",
+      "startSec": 43.6,
+      "endSec": 45,
+      "speaker": "Frank",
+      "en": "My name is Mr. Abagnale.",
+      "tr": "Benim adım Bay Abagnale.",
+      "wordTimings": [
+        [
+          43.6,
+          43.786
+        ],
+        [
+          43.786,
+          44.051
+        ],
+        [
+          44.051,
+          44.237
+        ],
+        [
+          44.237,
+          44.423
+        ],
+        [
+          44.603,
+          45
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s18",
+      "startSec": 46.05,
+      "endSec": 47,
+      "speaker": "Frank",
+      "en": "That's Abagnale.",
+      "tr": "Yani Abagnale.",
+      "wordTimings": [
+        [
+          46.05,
+          46.46
+        ],
+        [
+          46.46,
+          47
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s19",
+      "startSec": 47.88,
+      "endSec": 51.96,
+      "speaker": "Frank",
+      "en": "Not Abagnale, not Abagnale, but Abagnale.",
+      "tr": "Abagnale değil, Abagnale değil, Abagnale.",
+      "wordTimings": [
+        [
+          47.88,
+          48.342
+        ],
+        [
+          48.342,
+          49.147
+        ],
+        [
+          49.287,
+          49.749
+        ],
+        [
+          49.749,
+          50.554
+        ],
+        [
+          50.694,
+          51.156
+        ],
+        [
+          51.156,
+          51.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s20",
+      "startSec": 53.36,
+      "endSec": 56.22,
+      "speaker": "Frank",
+      "en": "Well, somebody please tell me where you left off in your textbooks.",
+      "tr": "Pekâlâ, biri lütfen ders kitaplarınızda nerede kaldığınızı söylesin.",
+      "wordTimings": [
+        [
+          53.36,
+          53.576
+        ],
+        [
+          53.716,
+          54.038
+        ],
+        [
+          54.038,
+          54.31
+        ],
+        [
+          54.31,
+          54.526
+        ],
+        [
+          54.526,
+          54.677
+        ],
+        [
+          54.677,
+          54.921
+        ],
+        [
+          54.921,
+          55.106
+        ],
+        [
+          55.106,
+          55.322
+        ],
+        [
+          55.322,
+          55.507
+        ],
+        [
+          55.507,
+          55.658
+        ],
+        [
+          55.658,
+          55.874
+        ],
+        [
+          55.874,
+          56.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s21",
+      "startSec": 58.44,
+      "endSec": 61.5,
+      "speaker": "Frank",
+      "en": "Excuse me, people, if I need to ask again, I'm going to write up the entire class.",
+      "tr": "Bakın çocuklar, bir daha sormam gerekirse bütün sınıfı disipline yazarım.",
+      "wordTimings": [
+        [
+          58.44,
+          58.651
+        ],
+        [
+          58.651,
+          58.769
+        ],
+        [
+          58.909,
+          59.12
+        ],
+        [
+          59.26,
+          59.378
+        ],
+        [
+          59.378,
+          59.465
+        ],
+        [
+          59.465,
+          59.633
+        ],
+        [
+          59.633,
+          59.751
+        ],
+        [
+          59.751,
+          59.895
+        ],
+        [
+          59.895,
+          60.085
+        ],
+        [
+          60.225,
+          60.343
+        ],
+        [
+          60.343,
+          60.533
+        ],
+        [
+          60.533,
+          60.651
+        ],
+        [
+          60.651,
+          60.841
+        ],
+        [
+          60.841,
+          60.959
+        ],
+        [
+          60.959,
+          61.103
+        ],
+        [
+          61.103,
+          61.314
+        ],
+        [
+          61.314,
+          61.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s22",
+      "startSec": 61.86,
+      "endSec": 63,
+      "speaker": "Frank",
+      "en": "Take your seats!",
+      "tr": "Yerlerinize oturun!",
+      "wordTimings": [
+        [
+          61.86,
+          62.224
+        ],
+        [
+          62.224,
+          62.588
+        ],
+        [
+          62.588,
+          63
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s23",
+      "startSec": 68.18,
+      "endSec": 69.4,
+      "speaker": "Students",
+      "en": "Chapter seven.",
+      "tr": "Yedinci bölüm.",
+      "wordTimings": [
+        [
+          68.18,
+          68.85
+        ],
+        [
+          68.85,
+          69.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s24",
+      "startSec": 69.76,
+      "endSec": 73.66,
+      "speaker": "Frank",
+      "en": "Please open your textbooks to chapter eight, and we'll get started.",
+      "tr": "Lütfen kitaplarınızın sekizinci bölümünü açın ve başlayalım.",
+      "wordTimings": [
+        [
+          69.76,
+          70.149
+        ],
+        [
+          70.149,
+          70.458
+        ],
+        [
+          70.458,
+          70.767
+        ],
+        [
+          70.767,
+          71.263
+        ],
+        [
+          71.263,
+          71.48
+        ],
+        [
+          71.48,
+          71.906
+        ],
+        [
+          71.906,
+          72.256
+        ],
+        [
+          72.396,
+          72.661
+        ],
+        [
+          72.661,
+          72.97
+        ],
+        [
+          72.97,
+          73.235
+        ],
+        [
+          73.235,
+          73.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s25",
+      "startSec": 75.32,
+      "endSec": 76.4,
+      "speaker": "Frank",
+      "en": "Excuse me. What's your name?",
+      "tr": "Affedersin. Adın ne?",
+      "wordTimings": [
+        [
+          75.32,
+          75.542
+        ],
+        [
+          75.542,
+          75.666
+        ],
+        [
+          75.846,
+          76.046
+        ],
+        [
+          76.046,
+          76.223
+        ],
+        [
+          76.223,
+          76.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s26",
+      "startSec": 76.8,
+      "endSec": 77.32,
+      "speaker": "Students",
+      "en": "Brad.",
+      "tr": "Brad.",
+      "wordTimings": [
+        [
+          76.8,
+          77.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s27",
+      "startSec": 77.42,
+      "endSec": 82.44,
+      "speaker": "Frank",
+      "en": "Brad, why don't you get up here in front of the class here and read conversation number five.",
+      "tr": "Brad, sınıfın önüne gelip beş numaralı diyaloğu okur musun?",
+      "wordTimings": [
+        [
+          77.42,
+          77.694
+        ],
+        [
+          77.834,
+          78.069
+        ],
+        [
+          78.069,
+          78.343
+        ],
+        [
+          78.343,
+          78.578
+        ],
+        [
+          78.578,
+          78.813
+        ],
+        [
+          78.813,
+          79.005
+        ],
+        [
+          79.005,
+          79.279
+        ],
+        [
+          79.279,
+          79.471
+        ],
+        [
+          79.471,
+          79.781
+        ],
+        [
+          79.781,
+          79.973
+        ],
+        [
+          79.973,
+          80.208
+        ],
+        [
+          80.208,
+          80.518
+        ],
+        [
+          80.518,
+          80.792
+        ],
+        [
+          80.792,
+          81.027
+        ],
+        [
+          81.027,
+          81.301
+        ],
+        [
+          81.301,
+          81.826
+        ],
+        [
+          81.826,
+          82.17
+        ],
+        [
+          82.17,
+          82.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s28",
+      "startSec": 88.16,
+      "endSec": 91,
+      "speaker": "Students",
+      "en": "Les Français généralement...",
+      "tr": "(Fransızca) Fransızlar genellikle...",
+      "wordTimings": [
+        [
+          88.16,
+          88.777
+        ],
+        [
+          88.777,
+          89.768
+        ],
+        [
+          89.768,
+          91
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s29",
+      "startSec": 91.58,
+      "endSec": 97.1,
+      "speaker": "Students",
+      "en": "Dans le pays que presque tout le monde...",
+      "tr": "(Fransızca) Neredeyse herkesin bulunduğu ülkede...",
+      "wordTimings": [
+        [
+          91.58,
+          92.29
+        ],
+        [
+          92.29,
+          92.788
+        ],
+        [
+          92.788,
+          93.498
+        ],
+        [
+          93.498,
+          94.107
+        ],
+        [
+          94.107,
+          95.086
+        ],
+        [
+          95.086,
+          95.796
+        ],
+        [
+          95.796,
+          96.294
+        ],
+        [
+          96.294,
+          97.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s30",
+      "startSec": 97.48,
+      "endSec": 98.92,
+      "speaker": "Substitute Teacher",
+      "en": "They sent for me.",
+      "tr": "Beni çağırdılar.",
+      "wordTimings": [
+        [
+          97.48,
+          97.885
+        ],
+        [
+          97.885,
+          98.29
+        ],
+        [
+          98.29,
+          98.637
+        ],
+        [
+          98.637,
+          98.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s31",
+      "startSec": 99.22,
+      "endSec": 101.94,
+      "speaker": "Substitute Teacher",
+      "en": "They said they needed a sub for Roberta.",
+      "tr": "Roberta'nın yerine vekil öğretmen lazım dediler.",
+      "wordTimings": [
+        [
+          99.22,
+          99.566
+        ],
+        [
+          99.566,
+          99.912
+        ],
+        [
+          99.912,
+          100.258
+        ],
+        [
+          100.258,
+          100.693
+        ],
+        [
+          100.693,
+          100.872
+        ],
+        [
+          100.872,
+          101.168
+        ],
+        [
+          101.168,
+          101.464
+        ],
+        [
+          101.464,
+          101.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s32",
+      "startSec": 102.28,
+      "endSec": 104.74,
+      "speaker": "Substitute Teacher",
+      "en": "I came all the way from Dixon.",
+      "tr": "Ta Dixon'dan geldim.",
+      "wordTimings": [
+        [
+          102.28,
+          102.485
+        ],
+        [
+          102.485,
+          102.88
+        ],
+        [
+          102.88,
+          103.219
+        ],
+        [
+          103.219,
+          103.558
+        ],
+        [
+          103.558,
+          103.897
+        ],
+        [
+          103.897,
+          104.292
+        ],
+        [
+          104.292,
+          104.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s33",
+      "startSec": 105.42,
+      "endSec": 107.28,
+      "speaker": "Substitute Teacher",
+      "en": "Well, I always sub for Roberta.",
+      "tr": "Eh, Roberta'nın dersine hep ben girerim.",
+      "wordTimings": [
+        [
+          105.42,
+          105.713
+        ],
+        [
+          105.853,
+          106.005
+        ],
+        [
+          106.005,
+          106.374
+        ],
+        [
+          106.374,
+          106.625
+        ],
+        [
+          106.625,
+          106.876
+        ],
+        [
+          106.876,
+          107.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s34",
+      "startSec": 108,
+      "endSec": 109.22,
+      "speaker": "Frank",
+      "en": "Excuse me, why aren't you reading?",
+      "tr": "Affedersin, neden okumuyorsun?",
+      "wordTimings": [
+        [
+          108,
+          108.22
+        ],
+        [
+          108.22,
+          108.342
+        ],
+        [
+          108.482,
+          108.632
+        ],
+        [
+          108.632,
+          108.83
+        ],
+        [
+          108.83,
+          108.98
+        ],
+        [
+          108.98,
+          109.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s35",
+      "startSec": 111.68,
+      "endSec": 114.93,
+      "speaker": "Substitute Teacher",
+      "en": "I'll never come back to Bellamy Jefferson again.",
+      "tr": "Bir daha asla bu okula gelmeyeceğim.",
+      "wordTimings": [
+        [
+          111.68,
+          111.997
+        ],
+        [
+          111.997,
+          112.415
+        ],
+        [
+          112.415,
+          112.784
+        ],
+        [
+          112.784,
+          113.153
+        ],
+        [
+          113.153,
+          113.412
+        ],
+        [
+          113.412,
+          113.921
+        ],
+        [
+          113.921,
+          114.513
+        ],
+        [
+          114.513,
+          114.93
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s36",
+      "startSec": 115.42,
+      "endSec": 117,
+      "speaker": "Substitute Teacher",
+      "en": "You tell them not to call me.",
+      "tr": "Onlara söyle beni bir daha aramasınlar.",
+      "wordTimings": [
+        [
+          115.42,
+          115.642
+        ],
+        [
+          115.642,
+          115.9
+        ],
+        [
+          115.9,
+          116.158
+        ],
+        [
+          116.158,
+          116.38
+        ],
+        [
+          116.38,
+          116.561
+        ],
+        [
+          116.561,
+          116.819
+        ],
+        [
+          116.819,
+          117
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s37",
+      "startSec": 117.32,
+      "endSec": 120.96,
+      "speaker": "Substitute Teacher",
+      "en": "What, do you think it's easy for a woman my age in all this traffic?",
+      "tr": "Benim yaşımdaki bir kadın için bunca trafikte gelmek kolay mı sanıyorsunuz?",
+      "wordTimings": [
+        [
+          117.32,
+          117.578
+        ],
+        [
+          117.718,
+          117.899
+        ],
+        [
+          117.899,
+          118.12
+        ],
+        [
+          118.12,
+          118.413
+        ],
+        [
+          118.413,
+          118.634
+        ],
+        [
+          118.634,
+          118.892
+        ],
+        [
+          118.892,
+          119.113
+        ],
+        [
+          119.113,
+          119.247
+        ],
+        [
+          119.247,
+          119.54
+        ],
+        [
+          119.54,
+          119.721
+        ],
+        [
+          119.721,
+          119.942
+        ],
+        [
+          119.942,
+          120.123
+        ],
+        [
+          120.123,
+          120.344
+        ],
+        [
+          120.344,
+          120.602
+        ],
+        [
+          120.602,
+          120.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s38",
+      "startSec": 121.6,
+      "endSec": 123.06,
+      "speaker": "Substitute Teacher",
+      "en": "I tell you, they don't give a damn.",
+      "tr": "Size söylüyorum, zerre umurlarında değil.",
+      "wordTimings": [
+        [
+          121.6,
+          121.699
+        ],
+        [
+          121.699,
+          121.89
+        ],
+        [
+          121.89,
+          122.054
+        ],
+        [
+          122.194,
+          122.385
+        ],
+        [
+          122.385,
+          122.576
+        ],
+        [
+          122.576,
+          122.767
+        ],
+        [
+          122.767,
+          122.866
+        ],
+        [
+          122.866,
+          123.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s39",
+      "startSec": 123.44,
+      "endSec": 127.76,
+      "speaker": "Principal",
+      "en": "Mr. and Mrs. Abagnale, this is not a question of your son's attendance.",
+      "tr": "Bay ve Bayan Abagnale, mesele oğlunuzun devamsızlığı değil.",
+      "wordTimings": [
+        [
+          123.44,
+          123.648
+        ],
+        [
+          123.828,
+          124.082
+        ],
+        [
+          124.082,
+          124.336
+        ],
+        [
+          124.516,
+          124.958
+        ],
+        [
+          125.098,
+          125.394
+        ],
+        [
+          125.394,
+          125.602
+        ],
+        [
+          125.602,
+          125.856
+        ],
+        [
+          125.856,
+          126.01
+        ],
+        [
+          126.01,
+          126.452
+        ],
+        [
+          126.452,
+          126.66
+        ],
+        [
+          126.66,
+          126.956
+        ],
+        [
+          126.956,
+          127.252
+        ],
+        [
+          127.252,
+          127.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s40",
+      "startSec": 128.02,
+      "endSec": 134.4,
+      "speaker": "Principal",
+      "en": "I regret to inform you that for the past week, Frank has been teaching Mrs. Glasser's French class.",
+      "tr": "Üzülerek bildiriyorum ki Frank son bir haftadır Bayan Glasser'ın Fransızca dersine giriyor.",
+      "wordTimings": [
+        [
+          128.02,
+          128.19
+        ],
+        [
+          128.19,
+          128.601
+        ],
+        [
+          128.601,
+          128.83
+        ],
+        [
+          128.83,
+          129.241
+        ],
+        [
+          129.241,
+          129.521
+        ],
+        [
+          129.521,
+          129.848
+        ],
+        [
+          129.848,
+          130.128
+        ],
+        [
+          130.128,
+          130.408
+        ],
+        [
+          130.408,
+          130.735
+        ],
+        [
+          130.735,
+          131.062
+        ],
+        [
+          131.202,
+          131.572
+        ],
+        [
+          131.572,
+          131.852
+        ],
+        [
+          131.852,
+          132.179
+        ],
+        [
+          132.179,
+          132.667
+        ],
+        [
+          132.667,
+          132.947
+        ],
+        [
+          133.127,
+          133.615
+        ],
+        [
+          133.615,
+          134.026
+        ],
+        [
+          134.026,
+          134.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s41",
+      "startSec": 136.5,
+      "endSec": 137.82,
+      "speaker": "Frank Sr.",
+      "en": "He what?",
+      "tr": "Ne yapıyor?!",
+      "wordTimings": [
+        [
+          136.5,
+          137.044
+        ],
+        [
+          137.044,
+          137.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s42",
+      "startSec": 138.3,
+      "endSec": 145.84,
+      "speaker": "Principal",
+      "en": "Your son has been pretending to be a substitute teacher, lecturing the students, giving out homework.",
+      "tr": "Oğlunuz vekil öğretmen kılığına girip öğrencilere ders anlatmış, ödev vermiş.",
+      "wordTimings": [
+        [
+          138.3,
+          138.703
+        ],
+        [
+          138.703,
+          139.049
+        ],
+        [
+          139.049,
+          139.395
+        ],
+        [
+          139.395,
+          139.798
+        ],
+        [
+          139.798,
+          140.488
+        ],
+        [
+          140.488,
+          140.771
+        ],
+        [
+          140.771,
+          141.054
+        ],
+        [
+          141.054,
+          141.263
+        ],
+        [
+          141.263,
+          141.953
+        ],
+        [
+          141.953,
+          142.509
+        ],
+        [
+          142.649,
+          143.296
+        ],
+        [
+          143.296,
+          143.642
+        ],
+        [
+          143.642,
+          144.244
+        ],
+        [
+          144.384,
+          144.891
+        ],
+        [
+          144.891,
+          145.237
+        ],
+        [
+          145.237,
+          145.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s43",
+      "startSec": 146.38,
+      "endSec": 151.42,
+      "speaker": "Principal",
+      "en": "Mrs. Glasser has been ill, and there was some confusion with the real sub.",
+      "tr": "Bayan Glasser hastaydı ve gerçek vekil öğretmenle bir karışıklık yaşanmış.",
+      "wordTimings": [
+        [
+          146.38,
+          146.667
+        ],
+        [
+          146.847,
+          147.308
+        ],
+        [
+          147.308,
+          147.595
+        ],
+        [
+          147.595,
+          147.929
+        ],
+        [
+          147.929,
+          148.216
+        ],
+        [
+          148.356,
+          148.643
+        ],
+        [
+          148.643,
+          149.022
+        ],
+        [
+          149.022,
+          149.309
+        ],
+        [
+          149.309,
+          149.643
+        ],
+        [
+          149.643,
+          150.179
+        ],
+        [
+          150.179,
+          150.513
+        ],
+        [
+          150.513,
+          150.8
+        ],
+        [
+          150.8,
+          151.134
+        ],
+        [
+          151.134,
+          151.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s44",
+      "startSec": 152.76,
+      "endSec": 161.3,
+      "speaker": "Principal",
+      "en": "Your son held a teacher-parent conference yesterday and was planning a class field trip to a French bread factory in Trenton.",
+      "tr": "Oğlunuz dün veli toplantısı düzenledi ve Trenton'daki bir Fransız ekmeği fabrikasına sınıf gezisi planlıyormuş.",
+      "wordTimings": [
+        [
+          152.76,
+          153.135
+        ],
+        [
+          153.135,
+          153.457
+        ],
+        [
+          153.457,
+          153.832
+        ],
+        [
+          153.832,
+          154.027
+        ],
+        [
+          154.027,
+          154.784
+        ],
+        [
+          154.784,
+          155.426
+        ],
+        [
+          155.426,
+          156.028
+        ],
+        [
+          156.028,
+          156.35
+        ],
+        [
+          156.35,
+          156.672
+        ],
+        [
+          156.672,
+          157.232
+        ],
+        [
+          157.232,
+          157.427
+        ],
+        [
+          157.427,
+          157.852
+        ],
+        [
+          157.852,
+          158.277
+        ],
+        [
+          158.277,
+          158.652
+        ],
+        [
+          158.652,
+          158.915
+        ],
+        [
+          158.915,
+          159.11
+        ],
+        [
+          159.11,
+          159.582
+        ],
+        [
+          159.582,
+          160.007
+        ],
+        [
+          160.007,
+          160.524
+        ],
+        [
+          160.524,
+          160.787
+        ],
+        [
+          160.787,
+          161.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-14-s45",
+      "startSec": 162.02,
+      "endSec": 164.6,
+      "speaker": "Principal",
+      "en": "Do you see the problem we have?",
+      "tr": "Nasıl bir sorunla karşı karşıya olduğumuzu anlıyor musunuz?",
+      "wordTimings": [
+        [
+          162.02,
+          162.305
+        ],
+        [
+          162.305,
+          162.653
+        ],
+        [
+          162.653,
+          163.001
+        ],
+        [
+          163.001,
+          163.349
+        ],
+        [
+          163.349,
+          163.909
+        ],
+        [
+          163.909,
+          164.194
+        ],
+        [
+          164.194,
+          164.6
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-mov-14-c1",
+      "startSec": 8,
+      "endSec": 13.8,
+      "kind": "reaction",
+      "en": "[Rowdy classroom chatter and laughter]",
+      "tr": "Sınıfta gürültülü uğultu ve kahkahalar"
+    }
+  ]
+}

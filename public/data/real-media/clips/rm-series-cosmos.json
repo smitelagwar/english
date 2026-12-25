@@ -1,0 +1,1769 @@
+{
+  "id": "rm-series-cosmos",
+  "segments": [
+    {
+      "id": "rm-series-cosmos-s1",
+      "startSec": 140.24,
+      "endSec": 141.28,
+      "speaker": "Victor",
+      "en": "Excuse me?",
+      "tr": "Affedersiniz.",
+      "wordTimings": [
+        [
+          140.24,
+          140.908
+        ],
+        [
+          140.908,
+          141.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s2",
+      "startSec": 142.16,
+      "endSec": 143.38,
+      "speaker": "Victor",
+      "en": "Excuse me, sir?",
+      "tr": "Affedersiniz bayım?",
+      "wordTimings": [
+        [
+          142.16,
+          142.642
+        ],
+        [
+          142.642,
+          142.911
+        ],
+        [
+          143.051,
+          143.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s3",
+      "startSec": 147.02,
+      "endSec": 148.62,
+      "speaker": "Franck",
+      "en": "Oh, come on.",
+      "tr": "Ah, hadi ama.",
+      "wordTimings": [
+        [
+          147.02,
+          147.446
+        ],
+        [
+          147.586,
+          148.194
+        ],
+        [
+          148.194,
+          148.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s4",
+      "startSec": 150.5,
+      "endSec": 151.38,
+      "speaker": "Victor",
+      "en": "Do you have a moment, sir?",
+      "tr": "Bir dakikanız var mı, efendim?",
+      "wordTimings": [
+        [
+          150.5,
+          150.619
+        ],
+        [
+          150.619,
+          150.764
+        ],
+        [
+          150.764,
+          150.933
+        ],
+        [
+          150.933,
+          151.021
+        ],
+        [
+          151.021,
+          151.234
+        ],
+        [
+          151.234,
+          151.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s5",
+      "startSec": 151.89,
+      "endSec": 154.99,
+      "speaker": "Franck",
+      "en": "I'm kind of in the middle of something here. Yes? Thank you.",
+      "tr": "Şu an tam bir işin ortasındayım. Evet? Teşekkürler.",
+      "wordTimings": [
+        [
+          151.89,
+          152.059
+        ],
+        [
+          152.059,
+          152.3
+        ],
+        [
+          152.3,
+          152.469
+        ],
+        [
+          152.469,
+          152.638
+        ],
+        [
+          152.638,
+          152.845
+        ],
+        [
+          152.845,
+          153.148
+        ],
+        [
+          153.148,
+          153.317
+        ],
+        [
+          153.317,
+          153.703
+        ],
+        [
+          153.703,
+          153.944
+        ],
+        [
+          154.124,
+          154.331
+        ],
+        [
+          154.511,
+          154.784
+        ],
+        [
+          154.784,
+          154.99
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s6",
+      "startSec": 156.92,
+      "endSec": 158,
+      "speaker": "Victor",
+      "en": "I've come a long way for you, Franck.",
+      "tr": "Senin için çok uzun bir yoldan geldim, Franck.",
+      "wordTimings": [
+        [
+          156.92,
+          157.048
+        ],
+        [
+          157.048,
+          157.198
+        ],
+        [
+          157.198,
+          157.276
+        ],
+        [
+          157.276,
+          157.426
+        ],
+        [
+          157.426,
+          157.554
+        ],
+        [
+          157.554,
+          157.682
+        ],
+        [
+          157.682,
+          157.81
+        ],
+        [
+          157.81,
+          158
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s7",
+      "startSec": 166.4,
+      "endSec": 170.38,
+      "speaker": "Victor",
+      "en": "My name is Victor.",
+      "tr": "Benim adım Victor.",
+      "wordTimings": [
+        [
+          166.4,
+          167.162
+        ],
+        [
+          167.162,
+          168.249
+        ],
+        [
+          168.249,
+          169.011
+        ],
+        [
+          169.011,
+          170.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s8",
+      "startSec": 172.72,
+      "endSec": 173.53,
+      "speaker": "Franck",
+      "en": "Hi.",
+      "tr": "Merhaba.",
+      "wordTimings": [
+        [
+          172.72,
+          173.53
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s9",
+      "startSec": 175.18,
+      "endSec": 175.89,
+      "speaker": "Victor",
+      "en": "And you are...",
+      "tr": "Ve siz de...",
+      "wordTimings": [
+        [
+          175.18,
+          175.417
+        ],
+        [
+          175.417,
+          175.654
+        ],
+        [
+          175.654,
+          175.89
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s10",
+      "startSec": 180.72,
+      "endSec": 183.9,
+      "speaker": "Victor",
+      "en": "You are so much more than just a sheep, aren't you?",
+      "tr": "Sıradan bir koyundan çok daha fazlasısın, değil mi?",
+      "wordTimings": [
+        [
+          180.72,
+          180.979
+        ],
+        [
+          180.979,
+          181.238
+        ],
+        [
+          181.238,
+          181.45
+        ],
+        [
+          181.45,
+          181.752
+        ],
+        [
+          181.752,
+          182.054
+        ],
+        [
+          182.054,
+          182.356
+        ],
+        [
+          182.356,
+          182.658
+        ],
+        [
+          182.658,
+          182.815
+        ],
+        [
+          182.815,
+          183.157
+        ],
+        [
+          183.297,
+          183.639
+        ],
+        [
+          183.639,
+          183.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s11",
+      "startSec": 186.98,
+      "endSec": 188.38,
+      "speaker": "Franck",
+      "en": "Oh yeah? How would you know?",
+      "tr": "Öyle mi? Sen nereden bileceksin?",
+      "wordTimings": [
+        [
+          186.98,
+          187.134
+        ],
+        [
+          187.134,
+          187.354
+        ],
+        [
+          187.534,
+          187.723
+        ],
+        [
+          187.723,
+          187.972
+        ],
+        [
+          187.972,
+          188.161
+        ],
+        [
+          188.161,
+          188.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s12",
+      "startSec": 190,
+      "endSec": 192.009,
+      "speaker": "Victor",
+      "en": "Look at you. You're an adventurer, Franck.",
+      "tr": "Kendine bir bak. Sen bir maceracısın, Franck.",
+      "wordTimings": [
+        [
+          190,
+          190.229
+        ],
+        [
+          190.229,
+          190.39
+        ],
+        [
+          190.39,
+          190.587
+        ],
+        [
+          190.767,
+          191.027
+        ],
+        [
+          191.027,
+          191.188
+        ],
+        [
+          191.188,
+          191.581
+        ],
+        [
+          191.721,
+          192.009
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s13",
+      "startSec": 194.08,
+      "endSec": 197.16,
+      "speaker": "Victor",
+      "en": "Just like me, you're... a lone wolf.",
+      "tr": "Tıpkı benim gibi, sen de yalnız bir kurtsun.",
+      "wordTimings": [
+        [
+          194.08,
+          194.514
+        ],
+        [
+          194.514,
+          194.948
+        ],
+        [
+          194.948,
+          195.252
+        ],
+        [
+          195.392,
+          195.884
+        ],
+        [
+          196.064,
+          196.29
+        ],
+        [
+          196.29,
+          196.724
+        ],
+        [
+          196.724,
+          197.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s14",
+      "startSec": 198.76,
+      "endSec": 201.86,
+      "speaker": "Victor",
+      "en": "Tell me, does one choose to be alone?",
+      "tr": "Söyle bana, insan yalnız olmayı kendi mi seçer?",
+      "wordTimings": [
+        [
+          198.76,
+          199.163
+        ],
+        [
+          199.163,
+          199.445
+        ],
+        [
+          199.585,
+          199.988
+        ],
+        [
+          199.988,
+          200.333
+        ],
+        [
+          200.333,
+          200.84
+        ],
+        [
+          200.84,
+          201.122
+        ],
+        [
+          201.122,
+          201.404
+        ],
+        [
+          201.404,
+          201.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s15",
+      "startSec": 203.12,
+      "endSec": 204.12,
+      "speaker": "Victor",
+      "en": "No, one doesn't.",
+      "tr": "Hayır, seçmez.",
+      "wordTimings": [
+        [
+          203.12,
+          203.334
+        ],
+        [
+          203.474,
+          203.736
+        ],
+        [
+          203.736,
+          204.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s16",
+      "startSec": 205.28,
+      "endSec": 207.26,
+      "speaker": "Victor",
+      "en": "One doesn't even choose to be a wolf.",
+      "tr": "İnsan kurt olmayı bile kendi seçmez.",
+      "wordTimings": [
+        [
+          205.28,
+          205.513
+        ],
+        [
+          205.513,
+          205.854
+        ],
+        [
+          205.854,
+          206.125
+        ],
+        [
+          206.125,
+          206.466
+        ],
+        [
+          206.466,
+          206.656
+        ],
+        [
+          206.656,
+          206.846
+        ],
+        [
+          206.846,
+          206.987
+        ],
+        [
+          206.987,
+          207.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s17",
+      "startSec": 210.08,
+      "endSec": 210.82,
+      "speaker": "Victor",
+      "en": "Or does one?",
+      "tr": "Yoksa seçer mi?",
+      "wordTimings": [
+        [
+          210.08,
+          210.283
+        ],
+        [
+          210.283,
+          210.572
+        ],
+        [
+          210.572,
+          210.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s18",
+      "startSec": 215,
+      "endSec": 218.008,
+      "speaker": "Franck",
+      "en": "Well, mister... uh... Hector.",
+      "tr": "Bakın, Bay... şey... Hector.",
+      "wordTimings": [
+        [
+          215,
+          215.595
+        ],
+        [
+          215.735,
+          216.483
+        ],
+        [
+          216.663,
+          217.08
+        ],
+        [
+          217.26,
+          218.008
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s19",
+      "startSec": 219.02,
+      "endSec": 219.68,
+      "speaker": "Victor",
+      "en": "Victor. Victor.",
+      "tr": "Victor. Victor.",
+      "wordTimings": [
+        [
+          219.02,
+          219.271
+        ],
+        [
+          219.429,
+          219.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s20",
+      "startSec": 220,
+      "endSec": 226,
+      "speaker": "Franck",
+      "en": "I don't know what you're on about, but I'm just a sheep minding its own business.",
+      "tr": "Ne saçmaladığını bilmiyorum ama ben sadece kendi işine bakan bir koyunum.",
+      "wordTimings": [
+        [
+          220,
+          220.199
+        ],
+        [
+          220.199,
+          220.582
+        ],
+        [
+          220.582,
+          220.965
+        ],
+        [
+          220.965,
+          221.348
+        ],
+        [
+          221.348,
+          221.782
+        ],
+        [
+          221.782,
+          222.051
+        ],
+        [
+          222.051,
+          222.485
+        ],
+        [
+          222.625,
+          222.954
+        ],
+        [
+          222.954,
+          223.223
+        ],
+        [
+          223.223,
+          223.606
+        ],
+        [
+          223.606,
+          223.805
+        ],
+        [
+          223.805,
+          224.239
+        ],
+        [
+          224.239,
+          224.767
+        ],
+        [
+          224.767,
+          225.096
+        ],
+        [
+          225.096,
+          225.425
+        ],
+        [
+          225.425,
+          226
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s21",
+      "startSec": 226.9,
+      "endSec": 228.94,
+      "speaker": "Franck",
+      "en": "And I suggest you do the same.",
+      "tr": "Sana da aynısını yapmanı öneririm.",
+      "wordTimings": [
+        [
+          226.9,
+          227.184
+        ],
+        [
+          227.184,
+          227.356
+        ],
+        [
+          227.356,
+          227.812
+        ],
+        [
+          227.812,
+          228.096
+        ],
+        [
+          228.096,
+          228.328
+        ],
+        [
+          228.328,
+          228.612
+        ],
+        [
+          228.612,
+          228.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s22",
+      "startSec": 228.96,
+      "endSec": 231.01,
+      "speaker": "Victor",
+      "en": "No, no, no, Franck. Wait, wait, wait.",
+      "tr": "Hayır, hayır, hayır Franck. Dur, bekle bir dakika.",
+      "wordTimings": [
+        [
+          228.96,
+          229.132
+        ],
+        [
+          229.21,
+          229.382
+        ],
+        [
+          229.46,
+          229.632
+        ],
+        [
+          229.71,
+          230.018
+        ],
+        [
+          230.119,
+          230.364
+        ],
+        [
+          230.442,
+          230.687
+        ],
+        [
+          230.765,
+          231.01
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s23",
+      "startSec": 231.02,
+      "endSec": 235.88,
+      "speaker": "Victor",
+      "en": "No. This is not... the way.",
+      "tr": "Hayır. Bu doğru yol değil.",
+      "wordTimings": [
+        [
+          231.02,
+          231.654
+        ],
+        [
+          231.834,
+          232.739
+        ],
+        [
+          232.739,
+          233.373
+        ],
+        [
+          233.373,
+          234.149
+        ],
+        [
+          234.329,
+          235.105
+        ],
+        [
+          235.105,
+          235.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s24",
+      "startSec": 235.89,
+      "endSec": 238.45,
+      "speaker": "Victor",
+      "en": "Just give me one minute of your precious time.",
+      "tr": "Bana o değerli zamanından sadece bir dakika ver.",
+      "wordTimings": [
+        [
+          235.89,
+          236.174
+        ],
+        [
+          236.174,
+          236.458
+        ],
+        [
+          236.458,
+          236.657
+        ],
+        [
+          236.657,
+          236.901
+        ],
+        [
+          236.901,
+          237.258
+        ],
+        [
+          237.258,
+          237.457
+        ],
+        [
+          237.457,
+          237.741
+        ],
+        [
+          237.741,
+          238.165
+        ],
+        [
+          238.165,
+          238.45
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s25",
+      "startSec": 238.72,
+      "endSec": 240.16,
+      "speaker": "Franck",
+      "en": "Precious time? Heh.",
+      "tr": "Değerli zamanım mı? Hah.",
+      "wordTimings": [
+        [
+          238.72,
+          239.281
+        ],
+        [
+          239.281,
+          239.657
+        ],
+        [
+          239.837,
+          240.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s26",
+      "startSec": 242.2,
+      "endSec": 243.6,
+      "speaker": "Victor",
+      "en": "Yeah, just give me one minute.",
+      "tr": "Evet, sadece bir dakika ver.",
+      "wordTimings": [
+        [
+          242.2,
+          242.417
+        ],
+        [
+          242.557,
+          242.774
+        ],
+        [
+          242.774,
+          242.991
+        ],
+        [
+          242.991,
+          243.143
+        ],
+        [
+          243.143,
+          243.329
+        ],
+        [
+          243.329,
+          243.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s27",
+      "startSec": 244.32,
+      "endSec": 246.2,
+      "speaker": "Victor",
+      "en": "You would have one more minute, wouldn't you?",
+      "tr": "Bir dakikan daha vardır herhalde, değil mi?",
+      "wordTimings": [
+        [
+          244.32,
+          244.499
+        ],
+        [
+          244.499,
+          244.735
+        ],
+        [
+          244.735,
+          244.944
+        ],
+        [
+          244.944,
+          245.123
+        ],
+        [
+          245.123,
+          245.332
+        ],
+        [
+          245.332,
+          245.594
+        ],
+        [
+          245.734,
+          246.021
+        ],
+        [
+          246.021,
+          246.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s28",
+      "startSec": 248,
+      "endSec": 251,
+      "speaker": "Franck",
+      "en": "Okay, half. Half a minute.",
+      "tr": "Tamam, yarım. Yarım dakika.",
+      "wordTimings": [
+        [
+          248,
+          248.561
+        ],
+        [
+          248.701,
+          249.262
+        ],
+        [
+          249.442,
+          250.003
+        ],
+        [
+          250.003,
+          250.294
+        ],
+        [
+          250.294,
+          251
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s29",
+      "startSec": 265.64,
+      "endSec": 267.02,
+      "speaker": "Victor",
+      "en": "I knew it. I knew it.",
+      "tr": "Biliyordum. Biliyordum!",
+      "wordTimings": [
+        [
+          265.64,
+          265.78
+        ],
+        [
+          265.78,
+          266.05
+        ],
+        [
+          266.05,
+          266.239
+        ],
+        [
+          266.419,
+          266.559
+        ],
+        [
+          266.559,
+          266.829
+        ],
+        [
+          266.829,
+          267.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s30",
+      "startSec": 270.52,
+      "endSec": 272.4,
+      "speaker": "Victor",
+      "en": "You will not regret this.",
+      "tr": "Ah, bundan asla pişman olmayacaksın.",
+      "wordTimings": [
+        [
+          270.52,
+          270.844
+        ],
+        [
+          270.844,
+          271.222
+        ],
+        [
+          271.222,
+          271.546
+        ],
+        [
+          271.546,
+          272.022
+        ],
+        [
+          272.022,
+          272.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s31",
+      "startSec": 272.84,
+      "endSec": 275.18,
+      "speaker": "Victor",
+      "en": "The adventures you will have.",
+      "tr": "Yaşayacağın o maceralar...",
+      "wordTimings": [
+        [
+          272.84,
+          273.21
+        ],
+        [
+          273.21,
+          273.948
+        ],
+        [
+          273.948,
+          274.318
+        ],
+        [
+          274.318,
+          274.749
+        ],
+        [
+          274.749,
+          275.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s32",
+      "startSec": 276.02,
+      "endSec": 278.52,
+      "speaker": "Victor",
+      "en": "All the lives you've ever wanted.",
+      "tr": "Şimdiye dek arzuladığın bütün hayatlar.",
+      "wordTimings": [
+        [
+          276.02,
+          276.364
+        ],
+        [
+          276.364,
+          276.708
+        ],
+        [
+          276.708,
+          277.162
+        ],
+        [
+          277.162,
+          277.616
+        ],
+        [
+          277.616,
+          278.017
+        ],
+        [
+          278.017,
+          278.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s33",
+      "startSec": 279.68,
+      "endSec": 281.28,
+      "speaker": "Victor",
+      "en": "All you've been missing.",
+      "tr": "Kaçırdığın her şey.",
+      "wordTimings": [
+        [
+          279.68,
+          279.994
+        ],
+        [
+          279.994,
+          280.409
+        ],
+        [
+          280.409,
+          280.775
+        ],
+        [
+          280.775,
+          281.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s34",
+      "startSec": 281.84,
+      "endSec": 286.12,
+      "speaker": "Victor",
+      "en": "Here. This is... the best product we have... in store.",
+      "tr": "İşte, mağazamızdaki en iyi ürün bu.",
+      "wordTimings": [
+        [
+          281.84,
+          282.235
+        ],
+        [
+          282.415,
+          282.81
+        ],
+        [
+          282.81,
+          283.087
+        ],
+        [
+          283.267,
+          283.606
+        ],
+        [
+          283.606,
+          284.001
+        ],
+        [
+          284.001,
+          284.545
+        ],
+        [
+          284.545,
+          284.822
+        ],
+        [
+          284.822,
+          285.217
+        ],
+        [
+          285.397,
+          285.674
+        ],
+        [
+          285.674,
+          286.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s35",
+      "startSec": 286.14,
+      "endSec": 290,
+      "speaker": "Victor",
+      "en": "Variable spin speed, excellent tumble performance...",
+      "tr": "Değişken sıkma hızı, üstün tambur performansı...",
+      "wordTimings": [
+        [
+          286.14,
+          286.809
+        ],
+        [
+          286.809,
+          287.257
+        ],
+        [
+          287.257,
+          287.764
+        ],
+        [
+          287.904,
+          288.623
+        ],
+        [
+          288.623,
+          289.187
+        ],
+        [
+          289.187,
+          290
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s36",
+      "startSec": 290,
+      "endSec": 294,
+      "speaker": "Victor",
+      "en": "...in one handy device. Squeaky clean.",
+      "tr": "...tek bir kullanışlı cihazda. Tertemiz, pırıl pırıl.",
+      "wordTimings": [
+        [
+          290,
+          290.414
+        ],
+        [
+          290.414,
+          290.921
+        ],
+        [
+          290.921,
+          291.591
+        ],
+        [
+          291.591,
+          292.335
+        ],
+        [
+          292.515,
+          293.33
+        ],
+        [
+          293.33,
+          294
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s37",
+      "startSec": 297.32,
+      "endSec": 300.15,
+      "speaker": "Franck",
+      "en": "Well this... this better be good.",
+      "tr": "İyi olsa bari.",
+      "wordTimings": [
+        [
+          297.32,
+          297.765
+        ],
+        [
+          297.765,
+          298.21
+        ],
+        [
+          298.39,
+          298.835
+        ],
+        [
+          298.835,
+          299.395
+        ],
+        [
+          299.395,
+          299.707
+        ],
+        [
+          299.707,
+          300.15
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s38",
+      "startSec": 301.76,
+      "endSec": 303.8,
+      "speaker": "Franck",
+      "en": "Took me ages to tie that rope.",
+      "tr": "O ipi bağlamak asırlarımı aldı,",
+      "wordTimings": [
+        [
+          301.76,
+          302.086
+        ],
+        [
+          302.086,
+          302.314
+        ],
+        [
+          302.314,
+          302.64
+        ],
+        [
+          302.64,
+          302.868
+        ],
+        [
+          302.868,
+          303.147
+        ],
+        [
+          303.147,
+          303.473
+        ],
+        [
+          303.473,
+          303.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s39",
+      "startSec": 305.14,
+      "endSec": 306.88,
+      "speaker": "Franck",
+      "en": "With my fucking hooves.",
+      "tr": "Şu lanet toynaklarımla.",
+      "wordTimings": [
+        [
+          305.14,
+          305.541
+        ],
+        [
+          305.541,
+          305.822
+        ],
+        [
+          305.822,
+          306.375
+        ],
+        [
+          306.375,
+          306.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s40",
+      "startSec": 307.48,
+      "endSec": 308.72,
+      "speaker": "Victor",
+      "en": "No more need for hooves.",
+      "tr": "Artık toynaklara gerek yok.",
+      "wordTimings": [
+        [
+          307.48,
+          307.66
+        ],
+        [
+          307.66,
+          307.917
+        ],
+        [
+          307.917,
+          308.174
+        ],
+        [
+          308.174,
+          308.395
+        ],
+        [
+          308.395,
+          308.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s41",
+      "startSec": 309.34,
+      "endSec": 310.76,
+      "speaker": "Victor",
+      "en": "No more sheepy business.",
+      "tr": "Artık koyun dertleri bitti.",
+      "wordTimings": [
+        [
+          309.34,
+          309.564
+        ],
+        [
+          309.564,
+          309.883
+        ],
+        [
+          309.883,
+          310.284
+        ],
+        [
+          310.284,
+          310.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s42",
+      "startSec": 313.88,
+      "endSec": 314.44,
+      "speaker": "Victor",
+      "en": "Oh! Time flies.",
+      "tr": "Aman! Zaman ne çabuk geçiyor.",
+      "wordTimings": [
+        [
+          313.88,
+          313.985
+        ],
+        [
+          314.119,
+          314.269
+        ],
+        [
+          314.269,
+          314.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s43",
+      "startSec": 317.06,
+      "endSec": 318.68,
+      "speaker": "Franck",
+      "en": "How does this thing work?",
+      "tr": "Bu şey nasıl çalışıyor?",
+      "wordTimings": [
+        [
+          317.06,
+          317.338
+        ],
+        [
+          317.338,
+          317.663
+        ],
+        [
+          317.663,
+          317.988
+        ],
+        [
+          317.988,
+          318.356
+        ],
+        [
+          318.356,
+          318.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s44",
+      "startSec": 318.96,
+      "endSec": 320.97,
+      "speaker": "Franck",
+      "en": "I mean, how do I make it work?",
+      "tr": "Yani onu nasıl çalıştıracağım?",
+      "wordTimings": [
+        [
+          318.96,
+          319.114
+        ],
+        [
+          319.114,
+          319.411
+        ],
+        [
+          319.551,
+          319.806
+        ],
+        [
+          319.806,
+          320.014
+        ],
+        [
+          320.014,
+          320.168
+        ],
+        [
+          320.168,
+          320.465
+        ],
+        [
+          320.465,
+          320.673
+        ],
+        [
+          320.673,
+          320.97
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s45",
+      "startSec": 321.24,
+      "endSec": 321.82,
+      "speaker": "Victor",
+      "en": "No, you don't.",
+      "tr": "Hayır, çalıştırmıyorsun.",
+      "wordTimings": [
+        [
+          321.24,
+          321.361
+        ],
+        [
+          321.5,
+          321.648
+        ],
+        [
+          321.648,
+          321.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s46",
+      "startSec": 322.74,
+      "endSec": 323.94,
+      "speaker": "Victor",
+      "en": "I just turned it on for you.",
+      "tr": "Senin için az önce açtım zaten.",
+      "wordTimings": [
+        [
+          322.74,
+          322.846
+        ],
+        [
+          322.846,
+          323.05
+        ],
+        [
+          323.05,
+          323.306
+        ],
+        [
+          323.306,
+          323.449
+        ],
+        [
+          323.449,
+          323.592
+        ],
+        [
+          323.592,
+          323.767
+        ],
+        [
+          323.767,
+          323.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s47",
+      "startSec": 326.36,
+      "endSec": 327.32,
+      "speaker": "Franck",
+      "en": "When can I go?",
+      "tr": "Ne zaman gidebilirim?",
+      "wordTimings": [
+        [
+          326.36,
+          326.672
+        ],
+        [
+          326.672,
+          326.939
+        ],
+        [
+          326.939,
+          327.101
+        ],
+        [
+          327.101,
+          327.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s48",
+      "startSec": 330,
+      "endSec": 333,
+      "speaker": "Victor",
+      "en": "We will pick you up. Don't worry, just stay here.",
+      "tr": "Seni gelip alacağız. Merak etme, sadece burada kal.",
+      "wordTimings": [
+        [
+          330,
+          330.2
+        ],
+        [
+          330.2,
+          330.485
+        ],
+        [
+          330.485,
+          330.77
+        ],
+        [
+          330.77,
+          331.015
+        ],
+        [
+          331.015,
+          331.215
+        ],
+        [
+          331.395,
+          331.68
+        ],
+        [
+          331.68,
+          332.003
+        ],
+        [
+          332.143,
+          332.428
+        ],
+        [
+          332.428,
+          332.713
+        ],
+        [
+          332.713,
+          333
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s49",
+      "startSec": 333,
+      "endSec": 335,
+      "speaker": "Victor",
+      "en": "In this exact place.",
+      "tr": "Tam olarak bu noktada.",
+      "wordTimings": [
+        [
+          333,
+          333.353
+        ],
+        [
+          333.353,
+          333.857
+        ],
+        [
+          333.857,
+          334.428
+        ],
+        [
+          334.428,
+          335
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s50",
+      "startSec": 335,
+      "endSec": 337,
+      "speaker": "Victor",
+      "en": "Don't move. Just wait.",
+      "tr": "Kımıldama. Sadece bekle.",
+      "wordTimings": [
+        [
+          335,
+          335.455
+        ],
+        [
+          335.455,
+          335.91
+        ],
+        [
+          336.09,
+          336.545
+        ],
+        [
+          336.545,
+          337
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s51",
+      "startSec": 338.6,
+      "endSec": 339.2,
+      "speaker": "Franck",
+      "en": "That's it?",
+      "tr": "Hepsi bu mu?",
+      "wordTimings": [
+        [
+          338.6,
+          338.971
+        ],
+        [
+          338.971,
+          339.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s52",
+      "startSec": 341.28,
+      "endSec": 341.84,
+      "speaker": "Franck",
+      "en": "Hey!",
+      "tr": "Hey!",
+      "wordTimings": [
+        [
+          341.28,
+          341.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s53",
+      "startSec": 344,
+      "endSec": 345.005,
+      "speaker": "Franck",
+      "en": "Wait, mister!",
+      "tr": "Bekle, bayım!",
+      "wordTimings": [
+        [
+          344,
+          344.383
+        ],
+        [
+          344.523,
+          345.005
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s54",
+      "startSec": 345.005,
+      "endSec": 348.009,
+      "speaker": "Franck",
+      "en": "Hey, Casper!",
+      "tr": "Hey, Casper!",
+      "wordTimings": [
+        [
+          345.005,
+          346.166
+        ],
+        [
+          346.306,
+          348.009
+        ]
+      ]
+    },
+    {
+      "id": "rm-series-cosmos-s55",
+      "startSec": 348.009,
+      "endSec": 350.01,
+      "speaker": "Franck",
+      "en": "Hector, whatever!",
+      "tr": "Hector, her neysen!",
+      "wordTimings": [
+        [
+          348.009,
+          348.86
+        ],
+        [
+          349,
+          350.01
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-series-cosmos-c1",
+      "startSec": 16,
+      "endSec": 65,
+      "kind": "sfx",
+      "en": "[Wind howling, sheep bleating]",
+      "tr": "Rüzgâr uğuldar, koyunlar meler"
+    },
+    {
+      "id": "rm-series-cosmos-c2",
+      "startSec": 70,
+      "endSec": 132,
+      "kind": "music",
+      "en": "[Quiet atmospheric score]",
+      "tr": "Sessiz atmosferik müzik"
+    }
+  ]
+}

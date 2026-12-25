@@ -1,0 +1,1215 @@
+{
+  "id": "rm-mov-02",
+  "segments": [
+    {
+      "id": "rm-mov-02-s1",
+      "startSec": 0.62,
+      "endSec": 2.72,
+      "speaker": "Joker",
+      "en": "I can't rely on anyone these days.",
+      "tr": "Bu devirde kimseye güvenilmiyor.",
+      "wordTimings": [
+        [
+          0.62,
+          0.785
+        ],
+        [
+          0.785,
+          1.103
+        ],
+        [
+          1.103,
+          1.421
+        ],
+        [
+          1.421,
+          1.644
+        ],
+        [
+          1.644,
+          2.044
+        ],
+        [
+          2.044,
+          2.404
+        ],
+        [
+          2.404,
+          2.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s2",
+      "startSec": 2.88,
+      "endSec": 5.9,
+      "speaker": "Joker",
+      "en": "You gotta do everything yourself, don't we?",
+      "tr": "Her şeyi kendin yapmak zorunda kalıyorsun, değil mi?",
+      "wordTimings": [
+        [
+          2.88,
+          3.205
+        ],
+        [
+          3.205,
+          3.634
+        ],
+        [
+          3.634,
+          3.9
+        ],
+        [
+          3.9,
+          4.549
+        ],
+        [
+          4.549,
+          5.115
+        ],
+        [
+          5.255,
+          5.634
+        ],
+        [
+          5.634,
+          5.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s3",
+      "startSec": 6.78,
+      "endSec": 8.72,
+      "speaker": "Joker",
+      "en": "That's okay. I came prepared.",
+      "tr": "Sorun değil. Hazırlıklı geldim.",
+      "wordTimings": [
+        [
+          6.78,
+          7.168
+        ],
+        [
+          7.168,
+          7.51
+        ],
+        [
+          7.69,
+          7.868
+        ],
+        [
+          7.868,
+          8.21
+        ],
+        [
+          8.21,
+          8.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s4",
+      "startSec": 9.92,
+      "endSec": 11.36,
+      "speaker": "Joker",
+      "en": "It's a funny world we live in.",
+      "tr": "Ne tuhaf bir dünyada yaşıyoruz.",
+      "wordTimings": [
+        [
+          9.92,
+          10.124
+        ],
+        [
+          10.124,
+          10.248
+        ],
+        [
+          10.248,
+          10.518
+        ],
+        [
+          10.518,
+          10.788
+        ],
+        [
+          10.788,
+          10.955
+        ],
+        [
+          10.955,
+          11.193
+        ],
+        [
+          11.193,
+          11.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s5",
+      "startSec": 12,
+      "endSec": 14.04,
+      "speaker": "Joker",
+      "en": "Speaking of which, you know how I got these scars?",
+      "tr": "Sözü geçmişken, bu yara izlerini nasıl edindiğimi biliyor musun?",
+      "wordTimings": [
+        [
+          12,
+          12.293
+        ],
+        [
+          12.293,
+          12.431
+        ],
+        [
+          12.431,
+          12.653
+        ],
+        [
+          12.793,
+          12.961
+        ],
+        [
+          12.961,
+          13.157
+        ],
+        [
+          13.157,
+          13.325
+        ],
+        [
+          13.325,
+          13.427
+        ],
+        [
+          13.427,
+          13.595
+        ],
+        [
+          13.595,
+          13.817
+        ],
+        [
+          13.817,
+          14.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s6",
+      "startSec": 14.48,
+      "endSec": 15,
+      "speaker": "Batman",
+      "en": "No.",
+      "tr": "Hayır.",
+      "wordTimings": [
+        [
+          14.48,
+          15
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s7",
+      "startSec": 15.6,
+      "endSec": 17.04,
+      "speaker": "Batman",
+      "en": "No, but I know how you got these.",
+      "tr": "Hayır, ama bunların nasıl olduğunu biliyorum.",
+      "wordTimings": [
+        [
+          15.6,
+          15.734
+        ],
+        [
+          15.874,
+          16.038
+        ],
+        [
+          16.038,
+          16.138
+        ],
+        [
+          16.138,
+          16.33
+        ],
+        [
+          16.33,
+          16.494
+        ],
+        [
+          16.494,
+          16.658
+        ],
+        [
+          16.658,
+          16.822
+        ],
+        [
+          16.822,
+          17.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s8",
+      "startSec": 38.52,
+      "endSec": 41.58,
+      "speaker": "Joker",
+      "en": "Just couldn't let me go, could you?",
+      "tr": "Beni bırakmaya gönlün el vermedi, değil mi?",
+      "wordTimings": [
+        [
+          38.52,
+          38.961
+        ],
+        [
+          38.961,
+          39.568
+        ],
+        [
+          39.568,
+          39.946
+        ],
+        [
+          39.946,
+          40.255
+        ],
+        [
+          40.255,
+          40.564
+        ],
+        [
+          40.704,
+          41.203
+        ],
+        [
+          41.203,
+          41.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s9",
+      "startSec": 42.24,
+      "endSec": 50.32,
+      "speaker": "Joker",
+      "en": "This is what happens when an unstoppable force meets an immovable object.",
+      "tr": "Durdurulamaz bir güç, sarsılmaz bir nesneyle karşılaşınca olan budur.",
+      "wordTimings": [
+        [
+          42.24,
+          42.842
+        ],
+        [
+          42.842,
+          43.264
+        ],
+        [
+          43.264,
+          43.866
+        ],
+        [
+          43.866,
+          44.695
+        ],
+        [
+          44.695,
+          45.297
+        ],
+        [
+          45.297,
+          45.719
+        ],
+        [
+          45.719,
+          46.812
+        ],
+        [
+          46.812,
+          47.494
+        ],
+        [
+          47.494,
+          48.176
+        ],
+        [
+          48.176,
+          48.598
+        ],
+        [
+          48.598,
+          49.563
+        ],
+        [
+          49.563,
+          50.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s10",
+      "startSec": 51.48,
+      "endSec": 56.98,
+      "speaker": "Joker",
+      "en": "You truly are incorruptible, aren't you?",
+      "tr": "Gerçekten de yozlaştırılamazsın, değil mi?",
+      "wordTimings": [
+        [
+          51.48,
+          52.15
+        ],
+        [
+          52.15,
+          53.036
+        ],
+        [
+          53.036,
+          53.706
+        ],
+        [
+          53.706,
+          55.283
+        ],
+        [
+          55.423,
+          56.309
+        ],
+        [
+          56.309,
+          56.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s11",
+      "startSec": 58.14,
+      "endSec": 65,
+      "speaker": "Joker",
+      "en": "You won't kill me out of some misplaced sense of self-righteousness.",
+      "tr": "Yersiz bir ahlakçılık duygusu yüzünden beni öldürmeyeceksin.",
+      "wordTimings": [
+        [
+          58.14,
+          58.632
+        ],
+        [
+          58.632,
+          59.206
+        ],
+        [
+          59.206,
+          59.78
+        ],
+        [
+          59.78,
+          60.182
+        ],
+        [
+          60.182,
+          60.674
+        ],
+        [
+          60.674,
+          61.076
+        ],
+        [
+          61.076,
+          61.65
+        ],
+        [
+          61.65,
+          62.571
+        ],
+        [
+          62.571,
+          63.221
+        ],
+        [
+          63.221,
+          63.623
+        ],
+        [
+          63.623,
+          65
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s12",
+      "startSec": 66.24,
+      "endSec": 72.34,
+      "speaker": "Joker",
+      "en": "And I won't kill you because you're just too much fun.",
+      "tr": "Ben de seni öldürmeyeceğim çünkü fazlasıyla eğlencelisin.",
+      "wordTimings": [
+        [
+          66.24,
+          66.74
+        ],
+        [
+          66.74,
+          67.043
+        ],
+        [
+          67.043,
+          67.626
+        ],
+        [
+          67.626,
+          68.209
+        ],
+        [
+          68.209,
+          68.709
+        ],
+        [
+          68.709,
+          69.513
+        ],
+        [
+          69.513,
+          70.174
+        ],
+        [
+          70.174,
+          70.757
+        ],
+        [
+          70.757,
+          71.257
+        ],
+        [
+          71.257,
+          71.84
+        ],
+        [
+          71.84,
+          72.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s13",
+      "startSec": 74.38,
+      "endSec": 78.64,
+      "speaker": "Joker",
+      "en": "I think you and I are destined to do this forever.",
+      "tr": "Bence seninle bunu sonsuza dek sürdürmek kaderimizde var.",
+      "wordTimings": [
+        [
+          74.38,
+          74.601
+        ],
+        [
+          74.601,
+          75.083
+        ],
+        [
+          75.083,
+          75.448
+        ],
+        [
+          75.448,
+          75.813
+        ],
+        [
+          75.813,
+          76.034
+        ],
+        [
+          76.034,
+          76.399
+        ],
+        [
+          76.399,
+          77.034
+        ],
+        [
+          77.034,
+          77.332
+        ],
+        [
+          77.332,
+          77.63
+        ],
+        [
+          77.63,
+          78.055
+        ],
+        [
+          78.055,
+          78.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s14",
+      "startSec": 78.84,
+      "endSec": 80.6,
+      "speaker": "Batman",
+      "en": "You'll be in a padded cell forever.",
+      "tr": "Sonsuza kadar süngerli bir hücrede kalacaksın.",
+      "wordTimings": [
+        [
+          78.84,
+          79.138
+        ],
+        [
+          79.138,
+          79.322
+        ],
+        [
+          79.322,
+          79.506
+        ],
+        [
+          79.506,
+          79.643
+        ],
+        [
+          79.643,
+          79.974
+        ],
+        [
+          79.974,
+          80.237
+        ],
+        [
+          80.237,
+          80.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s15",
+      "startSec": 80.92,
+      "endSec": 82.58,
+      "speaker": "Joker",
+      "en": "Maybe we could share one.",
+      "tr": "Belki bir tanesini paylaşabiliriz.",
+      "wordTimings": [
+        [
+          80.92,
+          81.299
+        ],
+        [
+          81.299,
+          81.534
+        ],
+        [
+          81.534,
+          81.913
+        ],
+        [
+          81.913,
+          82.292
+        ],
+        [
+          82.292,
+          82.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s16",
+      "startSec": 82.84,
+      "endSec": 86.92,
+      "speaker": "Joker",
+      "en": "You know, they'll be doubling up, the rate this city's inhabitants are losing their minds.",
+      "tr": "Biliyorsun, bu şehrin sakinleri akıllarını bu hızla kaybettikçe hücreleri ikişer kişi paylaşacaklar.",
+      "wordTimings": [
+        [
+          82.84,
+          83.041
+        ],
+        [
+          83.041,
+          83.276
+        ],
+        [
+          83.416,
+          83.711
+        ],
+        [
+          83.711,
+          83.875
+        ],
+        [
+          83.875,
+          84.225
+        ],
+        [
+          84.225,
+          84.389
+        ],
+        [
+          84.529,
+          84.73
+        ],
+        [
+          84.73,
+          84.965
+        ],
+        [
+          84.965,
+          85.2
+        ],
+        [
+          85.2,
+          85.466
+        ],
+        [
+          85.466,
+          85.892
+        ],
+        [
+          85.892,
+          86.093
+        ],
+        [
+          86.093,
+          86.388
+        ],
+        [
+          86.388,
+          86.654
+        ],
+        [
+          86.654,
+          86.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s17",
+      "startSec": 87.24,
+      "endSec": 94.56,
+      "speaker": "Batman",
+      "en": "This city just showed you that it's full of people ready to believe in good.",
+      "tr": "Bu şehir az önce sana iyiliğe inanmaya hazır insanlarla dolu olduğunu gösterdi.",
+      "wordTimings": [
+        [
+          87.24,
+          87.733
+        ],
+        [
+          87.733,
+          88.226
+        ],
+        [
+          88.226,
+          88.719
+        ],
+        [
+          88.719,
+          89.339
+        ],
+        [
+          89.339,
+          89.762
+        ],
+        [
+          89.762,
+          90.255
+        ],
+        [
+          90.255,
+          90.678
+        ],
+        [
+          90.678,
+          91.171
+        ],
+        [
+          91.171,
+          91.517
+        ],
+        [
+          91.517,
+          92.137
+        ],
+        [
+          92.137,
+          92.696
+        ],
+        [
+          92.696,
+          93.042
+        ],
+        [
+          93.042,
+          93.721
+        ],
+        [
+          93.721,
+          94.067
+        ],
+        [
+          94.067,
+          94.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s18",
+      "startSec": 95.12,
+      "endSec": 98,
+      "speaker": "Joker",
+      "en": "Until their spirit breaks completely.",
+      "tr": "Ruhları tamamen kırılana kadar.",
+      "wordTimings": [
+        [
+          95.12,
+          95.622
+        ],
+        [
+          95.622,
+          96.124
+        ],
+        [
+          96.124,
+          96.682
+        ],
+        [
+          96.682,
+          97.24
+        ],
+        [
+          97.24,
+          98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s19",
+      "startSec": 98.94,
+      "endSec": 102.53,
+      "speaker": "Joker",
+      "en": "Until they get a good look at the real Harvey Dent.",
+      "tr": "Gerçek Harvey Dent'i yakından görene kadar.",
+      "wordTimings": [
+        [
+          98.94,
+          99.334
+        ],
+        [
+          99.334,
+          99.682
+        ],
+        [
+          99.682,
+          99.98
+        ],
+        [
+          99.98,
+          100.161
+        ],
+        [
+          100.161,
+          100.509
+        ],
+        [
+          100.509,
+          100.857
+        ],
+        [
+          100.857,
+          101.101
+        ],
+        [
+          101.101,
+          101.399
+        ],
+        [
+          101.399,
+          101.747
+        ],
+        [
+          101.747,
+          102.184
+        ],
+        [
+          102.184,
+          102.53
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s20",
+      "startSec": 103.82,
+      "endSec": 106.48,
+      "speaker": "Joker",
+      "en": "And all the heroic things he's done.",
+      "tr": "Ve yaptığı tüm o kahramanca şeyleri.",
+      "wordTimings": [
+        [
+          103.82,
+          104.148
+        ],
+        [
+          104.148,
+          104.476
+        ],
+        [
+          104.476,
+          104.804
+        ],
+        [
+          104.804,
+          105.286
+        ],
+        [
+          105.286,
+          105.768
+        ],
+        [
+          105.768,
+          106.096
+        ],
+        [
+          106.096,
+          106.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s21",
+      "startSec": 108.24,
+      "endSec": 116.05,
+      "speaker": "Joker",
+      "en": "You didn't think I'd risk losing the battle for Gotham's soul in a fistfight with you?",
+      "tr": "Gotham'ın ruhu için verilen savaşı seninle yumruk kavgasında riske atacağımı sanmadın herhalde?",
+      "wordTimings": [
+        [
+          108.24,
+          108.656
+        ],
+        [
+          108.656,
+          109.205
+        ],
+        [
+          109.205,
+          109.754
+        ],
+        [
+          109.754,
+          110.094
+        ],
+        [
+          110.094,
+          110.579
+        ],
+        [
+          110.579,
+          111.189
+        ],
+        [
+          111.189,
+          111.605
+        ],
+        [
+          111.605,
+          112.215
+        ],
+        [
+          112.215,
+          112.631
+        ],
+        [
+          112.631,
+          113.299
+        ],
+        [
+          113.299,
+          113.784
+        ],
+        [
+          113.784,
+          114.124
+        ],
+        [
+          114.124,
+          114.376
+        ],
+        [
+          114.376,
+          115.153
+        ],
+        [
+          115.153,
+          115.638
+        ],
+        [
+          115.638,
+          116.05
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s22",
+      "startSec": 118.7,
+      "endSec": 121.86,
+      "speaker": "Joker",
+      "en": "You need an ace in the hole.",
+      "tr": "Kolunda gizli bir kozun olmalı.",
+      "wordTimings": [
+        [
+          118.7,
+          119.154
+        ],
+        [
+          119.154,
+          119.683
+        ],
+        [
+          119.683,
+          120.054
+        ],
+        [
+          120.054,
+          120.508
+        ],
+        [
+          120.508,
+          120.879
+        ],
+        [
+          120.879,
+          121.333
+        ],
+        [
+          121.333,
+          121.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s23",
+      "startSec": 122.4,
+      "endSec": 123.82,
+      "speaker": "Joker",
+      "en": "Mine's Harvey.",
+      "tr": "Benim kozum Harvey.",
+      "wordTimings": [
+        [
+          122.4,
+          123.073
+        ],
+        [
+          123.073,
+          123.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s24",
+      "startSec": 124.32,
+      "endSec": 125.66,
+      "speaker": "Batman",
+      "en": "What did you do?",
+      "tr": "Ne yaptın?",
+      "wordTimings": [
+        [
+          124.32,
+          124.712
+        ],
+        [
+          124.712,
+          125.048
+        ],
+        [
+          125.048,
+          125.384
+        ],
+        [
+          125.384,
+          125.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s25",
+      "startSec": 126.18,
+      "endSec": 132.9,
+      "speaker": "Joker",
+      "en": "I took Gotham's white knight and I brought him down to our level.",
+      "tr": "Gotham'ın beyaz şövalyesini aldım ve bizim seviyemize indirdim.",
+      "wordTimings": [
+        [
+          126.18,
+          126.457
+        ],
+        [
+          126.457,
+          126.991
+        ],
+        [
+          126.991,
+          127.726
+        ],
+        [
+          127.726,
+          128.331
+        ],
+        [
+          128.331,
+          129.002
+        ],
+        [
+          129.002,
+          129.46
+        ],
+        [
+          129.46,
+          129.737
+        ],
+        [
+          129.737,
+          130.472
+        ],
+        [
+          130.472,
+          130.93
+        ],
+        [
+          130.93,
+          131.464
+        ],
+        [
+          131.464,
+          131.838
+        ],
+        [
+          131.838,
+          132.296
+        ],
+        [
+          132.296,
+          132.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s26",
+      "startSec": 133.3,
+      "endSec": 134.24,
+      "speaker": "Joker",
+      "en": "It wasn't hard.",
+      "tr": "Zor olmadı.",
+      "wordTimings": [
+        [
+          133.3,
+          133.532
+        ],
+        [
+          133.532,
+          133.908
+        ],
+        [
+          133.908,
+          134.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s27",
+      "startSec": 134.6,
+      "endSec": 139.1,
+      "speaker": "Joker",
+      "en": "See, madness, as you know, is like gravity.",
+      "tr": "Bak, delilik de bildiğin gibi yerçekimi gibidir.",
+      "wordTimings": [
+        [
+          134.6,
+          135.044
+        ],
+        [
+          135.184,
+          135.898
+        ],
+        [
+          136.038,
+          136.401
+        ],
+        [
+          136.401,
+          136.845
+        ],
+        [
+          136.845,
+          137.363
+        ],
+        [
+          137.503,
+          137.866
+        ],
+        [
+          137.866,
+          138.384
+        ],
+        [
+          138.384,
+          139.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-02-s28",
+      "startSec": 139.72,
+      "endSec": 142.08,
+      "speaker": "Joker",
+      "en": "All it takes is a little push.",
+      "tr": "Tek gereken küçük bir itme.",
+      "wordTimings": [
+        [
+          139.72,
+          140.048
+        ],
+        [
+          140.048,
+          140.316
+        ],
+        [
+          140.316,
+          140.749
+        ],
+        [
+          140.749,
+          141.017
+        ],
+        [
+          141.017,
+          141.216
+        ],
+        [
+          141.216,
+          141.697
+        ],
+        [
+          141.697,
+          142.08
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-mov-02-c1",
+      "startSec": 17.5,
+      "endSec": 27,
+      "kind": "sfx",
+      "en": "[Batman knocks Joker off the ledge]",
+      "tr": "Batman Joker'i çıkıntıdan aşağı savurur"
+    },
+    {
+      "id": "rm-mov-02-c2",
+      "startSec": 27.5,
+      "endSec": 37.5,
+      "kind": "reaction",
+      "en": "[Joker laughs wildly; grapple snaps tight]",
+      "tr": "Joker çılgınca güler; kanca halatı gerilir"
+    }
+  ]
+}

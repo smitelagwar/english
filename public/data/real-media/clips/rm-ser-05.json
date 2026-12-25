@@ -1,0 +1,4437 @@
+{
+  "id": "rm-ser-05",
+  "segments": [
+    {
+      "id": "rm-ser-05-s1",
+      "startSec": 5.62,
+      "endSec": 6.14,
+      "speaker": "Marc Spector",
+      "en": "Oh, man!",
+      "tr": "Vay canına!",
+      "wordTimings": [
+        [
+          5.62,
+          5.798
+        ],
+        [
+          5.923,
+          6.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s2",
+      "startSec": 7.1,
+      "endSec": 8.52,
+      "speaker": "Steven Grant",
+      "en": "Wow, these meds are really amazing!",
+      "tr": "Vay, bu ilaçlar gerçekten harikaymış!",
+      "wordTimings": [
+        [
+          7.1,
+          7.269
+        ],
+        [
+          7.409,
+          7.633
+        ],
+        [
+          7.633,
+          7.83
+        ],
+        [
+          7.83,
+          7.999
+        ],
+        [
+          7.999,
+          8.247
+        ],
+        [
+          8.247,
+          8.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s3",
+      "startSec": 9.56,
+      "endSec": 11.52,
+      "speaker": "Taweret",
+      "en": "Is he always so... intense?",
+      "tr": "O hep bu kadar... gergin midir?",
+      "wordTimings": [
+        [
+          9.56,
+          9.823
+        ],
+        [
+          9.823,
+          10.086
+        ],
+        [
+          10.086,
+          10.559
+        ],
+        [
+          10.559,
+          10.822
+        ],
+        [
+          11.002,
+          11.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s4",
+      "startSec": 12.16,
+      "endSec": 12.68,
+      "speaker": "Steven Grant",
+      "en": "Who, him?",
+      "tr": "Kim, o mu?",
+      "wordTimings": [
+        [
+          12.16,
+          12.358
+        ],
+        [
+          12.483,
+          12.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s5",
+      "startSec": 12.98,
+      "endSec": 13.55,
+      "speaker": "Steven Grant",
+      "en": "Yeah, pretty much.",
+      "tr": "Evet, neredeyse hep öyle.",
+      "wordTimings": [
+        [
+          12.98,
+          13.113
+        ],
+        [
+          13.25,
+          13.417
+        ],
+        [
+          13.417,
+          13.55
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s6",
+      "startSec": 14.94,
+      "endSec": 16.6,
+      "speaker": "Taweret",
+      "en": "So are you two like twins?",
+      "tr": "Yani ikiniz ikiz gibi bir şey misiniz?",
+      "wordTimings": [
+        [
+          14.94,
+          15.155
+        ],
+        [
+          15.155,
+          15.418
+        ],
+        [
+          15.418,
+          15.681
+        ],
+        [
+          15.681,
+          15.944
+        ],
+        [
+          15.944,
+          16.251
+        ],
+        [
+          16.251,
+          16.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s7",
+      "startSec": 17.08,
+      "endSec": 18.49,
+      "speaker": "Marc Spector",
+      "en": "No, we're not—",
+      "tr": "Hayır, değiliz—",
+      "wordTimings": [
+        [
+          17.08,
+          17.428
+        ],
+        [
+          17.568,
+          18.064
+        ],
+        [
+          18.064,
+          18.49
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s8",
+      "startSec": 18.8,
+      "endSec": 19.32,
+      "speaker": "Steven Grant",
+      "en": "Hey!",
+      "tr": "Hey!",
+      "wordTimings": [
+        [
+          18.8,
+          19.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s9",
+      "startSec": 20.3,
+      "endSec": 22.1,
+      "speaker": "Marc Spector",
+      "en": "Really cleared this whole situation up for me.",
+      "tr": "Bütün bu durumu benim için tamamen netleştirdi!",
+      "wordTimings": [
+        [
+          20.3,
+          20.562
+        ],
+        [
+          20.562,
+          20.849
+        ],
+        [
+          20.849,
+          21.058
+        ],
+        [
+          21.058,
+          21.294
+        ],
+        [
+          21.294,
+          21.628
+        ],
+        [
+          21.628,
+          21.774
+        ],
+        [
+          21.774,
+          21.953
+        ],
+        [
+          21.953,
+          22.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s10",
+      "startSec": 22.52,
+      "endSec": 25.52,
+      "speaker": "Marc Spector",
+      "en": "Well, that makes two of us, because just a second ago I thought that I'd been shot to death.",
+      "tr": "İkimiz için de geçerli, çünkü bir saniye önce vurulup öldüğümü sanıyordum.",
+      "wordTimings": [
+        [
+          22.52,
+          22.673
+        ],
+        [
+          22.813,
+          22.966
+        ],
+        [
+          22.966,
+          23.139
+        ],
+        [
+          23.139,
+          23.27
+        ],
+        [
+          23.27,
+          23.377
+        ],
+        [
+          23.377,
+          23.484
+        ],
+        [
+          23.624,
+          23.834
+        ],
+        [
+          23.834,
+          23.987
+        ],
+        [
+          23.987,
+          24.066
+        ],
+        [
+          24.066,
+          24.258
+        ],
+        [
+          24.258,
+          24.389
+        ],
+        [
+          24.389,
+          24.468
+        ],
+        [
+          24.468,
+          24.678
+        ],
+        [
+          24.678,
+          24.831
+        ],
+        [
+          24.831,
+          24.938
+        ],
+        [
+          24.938,
+          25.091
+        ],
+        [
+          25.091,
+          25.244
+        ],
+        [
+          25.244,
+          25.351
+        ],
+        [
+          25.351,
+          25.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s11",
+      "startSec": 26.12,
+      "endSec": 27.06,
+      "speaker": "Taweret",
+      "en": "Oh, gosh!",
+      "tr": "Aman Tanrım!",
+      "wordTimings": [
+        [
+          26.12,
+          26.45
+        ],
+        [
+          26.59,
+          27.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s12",
+      "startSec": 27.52,
+      "endSec": 31,
+      "speaker": "Taweret",
+      "en": "This will really bake your noodle, but I think you were just taking a little time out.",
+      "tr": "Bu kafanı iyice karıştıracak ama sanırım sadece kısa bir mola veriyordunuz;",
+      "wordTimings": [
+        [
+          27.52,
+          27.719
+        ],
+        [
+          27.719,
+          27.918
+        ],
+        [
+          27.918,
+          28.168
+        ],
+        [
+          28.168,
+          28.367
+        ],
+        [
+          28.367,
+          28.566
+        ],
+        [
+          28.566,
+          28.816
+        ],
+        [
+          28.956,
+          29.127
+        ],
+        [
+          29.127,
+          29.23
+        ],
+        [
+          29.23,
+          29.456
+        ],
+        [
+          29.456,
+          29.627
+        ],
+        [
+          29.627,
+          29.826
+        ],
+        [
+          29.826,
+          30.025
+        ],
+        [
+          30.025,
+          30.275
+        ],
+        [
+          30.275,
+          30.378
+        ],
+        [
+          30.378,
+          30.628
+        ],
+        [
+          30.628,
+          30.827
+        ],
+        [
+          30.827,
+          31
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s13",
+      "startSec": 31.82,
+      "endSec": 33.72,
+      "speaker": "Taweret",
+      "en": "I'm afraid you are actually quite dead.",
+      "tr": "Korkarım aslında epeyce ölmüş durumdasınız.",
+      "wordTimings": [
+        [
+          31.82,
+          32.002
+        ],
+        [
+          32.002,
+          32.329
+        ],
+        [
+          32.329,
+          32.552
+        ],
+        [
+          32.552,
+          32.775
+        ],
+        [
+          32.775,
+          33.164
+        ],
+        [
+          33.164,
+          33.459
+        ],
+        [
+          33.459,
+          33.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s14",
+      "startSec": 34.5,
+      "endSec": 35.19,
+      "speaker": "Taweret",
+      "en": "Actually, I have...",
+      "tr": "Aslında bende...",
+      "wordTimings": [
+        [
+          34.5,
+          34.773
+        ],
+        [
+          34.913,
+          35.008
+        ],
+        [
+          35.008,
+          35.19
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s15",
+      "startSec": 35.76,
+      "endSec": 36.42,
+      "speaker": "Taweret",
+      "en": "Hold on a sec.",
+      "tr": "Bir saniye bekle.",
+      "wordTimings": [
+        [
+          35.76,
+          35.974
+        ],
+        [
+          35.974,
+          36.124
+        ],
+        [
+          36.124,
+          36.235
+        ],
+        [
+          36.235,
+          36.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s16",
+      "startSec": 37.34,
+      "endSec": 39.76,
+      "speaker": "Taweret",
+      "en": "It's been a minute since we've had a soul pass through here.",
+      "tr": "Buradan bir ruh geçmeyeli epey zaman oldu.",
+      "wordTimings": [
+        [
+          37.34,
+          37.52
+        ],
+        [
+          37.52,
+          37.73
+        ],
+        [
+          37.73,
+          37.839
+        ],
+        [
+          37.839,
+          38.103
+        ],
+        [
+          38.103,
+          38.341
+        ],
+        [
+          38.341,
+          38.551
+        ],
+        [
+          38.551,
+          38.731
+        ],
+        [
+          38.731,
+          38.84
+        ],
+        [
+          38.84,
+          39.05
+        ],
+        [
+          39.05,
+          39.26
+        ],
+        [
+          39.26,
+          39.549
+        ],
+        [
+          39.549,
+          39.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s17",
+      "startSec": 40.1,
+      "endSec": 40.62,
+      "speaker": "Taweret",
+      "en": "Just like this.",
+      "tr": "İşte böyle.",
+      "wordTimings": [
+        [
+          40.1,
+          40.273
+        ],
+        [
+          40.273,
+          40.446
+        ],
+        [
+          40.446,
+          40.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s18",
+      "startSec": 41.24,
+      "endSec": 42.15,
+      "speaker": "Taweret",
+      "en": "Erm...",
+      "tr": "Şey...",
+      "wordTimings": [
+        [
+          41.24,
+          42.15
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s19",
+      "startSec": 43,
+      "endSec": 43.54,
+      "speaker": "Taweret",
+      "en": "Excuse me.",
+      "tr": "Affedersiniz.",
+      "wordTimings": [
+        [
+          43,
+          43.347
+        ],
+        [
+          43.347,
+          43.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s20",
+      "startSec": 45.36,
+      "endSec": 45.87,
+      "speaker": "Taweret",
+      "en": "Aha!",
+      "tr": "Aha!",
+      "wordTimings": [
+        [
+          45.36,
+          45.87
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s21",
+      "startSec": 46.22,
+      "endSec": 46.74,
+      "speaker": "Taweret",
+      "en": "Okay.",
+      "tr": "Tamam.",
+      "wordTimings": [
+        [
+          46.22,
+          46.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s22",
+      "startSec": 47.34,
+      "endSec": 47.88,
+      "speaker": "Taweret",
+      "en": "Here we go.",
+      "tr": "Başlıyoruz.",
+      "wordTimings": [
+        [
+          47.34,
+          47.565
+        ],
+        [
+          47.565,
+          47.723
+        ],
+        [
+          47.723,
+          47.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s23",
+      "startSec": 54.68,
+      "endSec": 55.54,
+      "speaker": "Taweret",
+      "en": "Welcome.",
+      "tr": "Hoş geldiniz,",
+      "wordTimings": [
+        [
+          54.68,
+          55.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s24",
+      "startSec": 55.94,
+      "endSec": 56.65,
+      "speaker": "Taweret",
+      "en": "Gentle travel...",
+      "tr": "Nazik yolcular...",
+      "wordTimings": [
+        [
+          55.94,
+          56.295
+        ],
+        [
+          56.295,
+          56.65
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s25",
+      "startSec": 57.36,
+      "endSec": 60.66,
+      "speaker": "Taweret",
+      "en": "Travelers to the realm of the Duat.",
+      "tr": "Duat diyarına hoş geldiniz.",
+      "wordTimings": [
+        [
+          57.36,
+          58.132
+        ],
+        [
+          58.132,
+          58.469
+        ],
+        [
+          58.469,
+          58.882
+        ],
+        [
+          58.882,
+          59.427
+        ],
+        [
+          59.427,
+          59.764
+        ],
+        [
+          59.764,
+          60.177
+        ],
+        [
+          60.177,
+          60.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s26",
+      "startSec": 60.78,
+      "endSec": 61.36,
+      "speaker": "Steven Grant",
+      "en": "That's Taweret!",
+      "tr": "Bu Taweret!",
+      "wordTimings": [
+        [
+          60.78,
+          61.042
+        ],
+        [
+          61.042,
+          61.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s27",
+      "startSec": 62.26,
+      "endSec": 64.22,
+      "speaker": "Steven Grant",
+      "en": "Goddess of women and children.",
+      "tr": "Kadınların ve çocukların tanrıçası.",
+      "wordTimings": [
+        [
+          62.26,
+          62.746
+        ],
+        [
+          62.746,
+          62.993
+        ],
+        [
+          62.993,
+          63.392
+        ],
+        [
+          63.392,
+          63.694
+        ],
+        [
+          63.694,
+          64.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s28",
+      "startSec": 64.62,
+      "endSec": 67.42,
+      "speaker": "Steven Grant",
+      "en": "And she's guiding us through our journey to the afterlife.",
+      "tr": "Ve öbür dünyaya yolculuğumuzda bize rehberlik ediyor.",
+      "wordTimings": [
+        [
+          64.62,
+          64.844
+        ],
+        [
+          64.844,
+          65.105
+        ],
+        [
+          65.105,
+          65.465
+        ],
+        [
+          65.465,
+          65.648
+        ],
+        [
+          65.648,
+          66.008
+        ],
+        [
+          66.008,
+          66.232
+        ],
+        [
+          66.232,
+          66.592
+        ],
+        [
+          66.592,
+          66.775
+        ],
+        [
+          66.775,
+          66.999
+        ],
+        [
+          66.999,
+          67.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s29",
+      "startSec": 69.52,
+      "endSec": 70,
+      "speaker": "Marc Spector",
+      "en": "Okay.",
+      "tr": "Tamam.",
+      "wordTimings": [
+        [
+          69.52,
+          70
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s30",
+      "startSec": 71.4,
+      "endSec": 71.92,
+      "speaker": "Marc Spector",
+      "en": "Right.",
+      "tr": "Pekâlâ.",
+      "wordTimings": [
+        [
+          71.4,
+          71.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s31",
+      "startSec": 72.74,
+      "endSec": 73.43,
+      "speaker": "Marc Spector",
+      "en": "So this...",
+      "tr": "Yani burası...",
+      "wordTimings": [
+        [
+          72.74,
+          73.024
+        ],
+        [
+          73.024,
+          73.43
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s32",
+      "startSec": 75.12,
+      "endSec": 77.72,
+      "speaker": "Marc Spector",
+      "en": "This is the afterlife? The afterlife?",
+      "tr": "Burası öbür dünya, yani ahiret mi?",
+      "wordTimings": [
+        [
+          75.12,
+          75.485
+        ],
+        [
+          75.485,
+          75.741
+        ],
+        [
+          75.741,
+          76.054
+        ],
+        [
+          76.054,
+          76.64
+        ],
+        [
+          76.82,
+          77.133
+        ],
+        [
+          77.133,
+          77.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s33",
+      "startSec": 78.02,
+      "endSec": 80.81,
+      "speaker": "Taweret",
+      "en": "An afterlife, not the afterlife.",
+      "tr": "Öbür dünyalardan biri, tek öbür dünya değil.",
+      "wordTimings": [
+        [
+          78.02,
+          78.35
+        ],
+        [
+          78.35,
+          79.106
+        ],
+        [
+          79.246,
+          79.65
+        ],
+        [
+          79.65,
+          80.054
+        ],
+        [
+          80.054,
+          80.81
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s34",
+      "startSec": 81.3,
+      "endSec": 85.3,
+      "speaker": "Taweret",
+      "en": "You'd be surprised how many intersectional planes of untethered consciousness exist.",
+      "tr": "Bağımsız bilincin kesişen ne kadar çok düzlemi olduğuna şaşırırsınız.",
+      "wordTimings": [
+        [
+          81.3,
+          81.584
+        ],
+        [
+          81.584,
+          81.783
+        ],
+        [
+          81.783,
+          82.238
+        ],
+        [
+          82.238,
+          82.481
+        ],
+        [
+          82.481,
+          82.765
+        ],
+        [
+          82.765,
+          83.365
+        ],
+        [
+          83.365,
+          83.722
+        ],
+        [
+          83.722,
+          83.921
+        ],
+        [
+          83.921,
+          84.407
+        ],
+        [
+          84.407,
+          84.979
+        ],
+        [
+          84.979,
+          85.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s35",
+      "startSec": 85.58,
+      "endSec": 86.1,
+      "speaker": "Steven Grant",
+      "en": "Yeah.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          85.58,
+          86.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s36",
+      "startSec": 86.5,
+      "endSec": 89.65,
+      "speaker": "Taweret",
+      "en": "Like the Ancestral Plane—oh, just gorgeous...",
+      "tr": "Atalar Düzlemi gibi—ah, gerçekten muhteşemdir...",
+      "wordTimings": [
+        [
+          86.5,
+          86.867
+        ],
+        [
+          86.867,
+          87.182
+        ],
+        [
+          87.182,
+          87.771
+        ],
+        [
+          87.771,
+          88.187
+        ],
+        [
+          88.337,
+          88.594
+        ],
+        [
+          88.734,
+          89.101
+        ],
+        [
+          89.101,
+          89.65
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s37",
+      "startSec": 90.56,
+      "endSec": 94.27,
+      "speaker": "Taweret",
+      "en": "Anyway, I do actually have cards for all this if you just wait.",
+      "tr": "Neyse, aslında bütün bunlar için bilgi kartlarım var, bir saniye beklerseniz.",
+      "wordTimings": [
+        [
+          90.56,
+          90.923
+        ],
+        [
+          91.063,
+          91.213
+        ],
+        [
+          91.213,
+          91.415
+        ],
+        [
+          91.415,
+          91.846
+        ],
+        [
+          91.846,
+          92.134
+        ],
+        [
+          92.134,
+          92.461
+        ],
+        [
+          92.461,
+          92.708
+        ],
+        [
+          92.708,
+          92.955
+        ],
+        [
+          92.955,
+          93.243
+        ],
+        [
+          93.243,
+          93.445
+        ],
+        [
+          93.445,
+          93.692
+        ],
+        [
+          93.692,
+          93.98
+        ],
+        [
+          93.98,
+          94.27
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s38",
+      "startSec": 94.65,
+      "endSec": 95.17,
+      "speaker": "Taweret",
+      "en": "And...",
+      "tr": "Ve...",
+      "wordTimings": [
+        [
+          94.65,
+          95.17
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s39",
+      "startSec": 96.22,
+      "endSec": 96.74,
+      "speaker": "Taweret",
+      "en": "Sorry.",
+      "tr": "Üzgünüm.",
+      "wordTimings": [
+        [
+          96.22,
+          96.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s40",
+      "startSec": 97.24,
+      "endSec": 97.73,
+      "speaker": "Taweret",
+      "en": "Wait, er...",
+      "tr": "Bekle, şey...",
+      "wordTimings": [
+        [
+          97.24,
+          97.459
+        ],
+        [
+          97.577,
+          97.73
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s41",
+      "startSec": 99.26,
+      "endSec": 100.37,
+      "speaker": "Taweret",
+      "en": "Okay, so...",
+      "tr": "Tamam, öyleyse...",
+      "wordTimings": [
+        [
+          99.26,
+          99.83
+        ],
+        [
+          99.97,
+          100.37
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s42",
+      "startSec": 101.52,
+      "endSec": 106.42,
+      "speaker": "Taweret",
+      "en": "And because the Duat's true nature is impossible for the human mind to comprehend,",
+      "tr": "Ve Duat'ın gerçek doğası insan zihninin kavrayamayacağı kadar karmaşık olduğu için,",
+      "wordTimings": [
+        [
+          101.52,
+          101.797
+        ],
+        [
+          101.797,
+          102.242
+        ],
+        [
+          102.242,
+          102.519
+        ],
+        [
+          102.519,
+          102.885
+        ],
+        [
+          102.885,
+          103.208
+        ],
+        [
+          103.208,
+          103.615
+        ],
+        [
+          103.615,
+          103.842
+        ],
+        [
+          103.842,
+          104.395
+        ],
+        [
+          104.395,
+          104.672
+        ],
+        [
+          104.672,
+          104.949
+        ],
+        [
+          104.949,
+          105.315
+        ],
+        [
+          105.315,
+          105.638
+        ],
+        [
+          105.638,
+          105.865
+        ],
+        [
+          105.865,
+          106.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s43",
+      "startSec": 107.2,
+      "endSec": 112.56,
+      "speaker": "Taweret",
+      "en": "You may perceive this realm as something more easily recognizable to you.",
+      "tr": "Bu diyarı sizin için daha kolay tanınabilir bir yer olarak algılayabilirsiniz.",
+      "wordTimings": [
+        [
+          107.2,
+          107.544
+        ],
+        [
+          107.544,
+          107.888
+        ],
+        [
+          107.888,
+          108.486
+        ],
+        [
+          108.486,
+          108.887
+        ],
+        [
+          108.887,
+          109.341
+        ],
+        [
+          109.341,
+          109.622
+        ],
+        [
+          109.622,
+          110.264
+        ],
+        [
+          110.264,
+          110.665
+        ],
+        [
+          110.665,
+          111.169
+        ],
+        [
+          111.169,
+          111.937
+        ],
+        [
+          111.937,
+          112.218
+        ],
+        [
+          112.218,
+          112.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s44",
+      "startSec": 113.14,
+      "endSec": 118.54,
+      "speaker": "Taweret",
+      "en": "A psych ward's a first for me, but hey we can roll with it right?",
+      "tr": "Psikiyatri koğuşu benim için bir ilk ama neyse, buna da uyarız değil mi?",
+      "wordTimings": [
+        [
+          113.14,
+          113.348
+        ],
+        [
+          113.348,
+          113.803
+        ],
+        [
+          113.803,
+          114.258
+        ],
+        [
+          114.258,
+          114.466
+        ],
+        [
+          114.466,
+          114.921
+        ],
+        [
+          114.921,
+          115.265
+        ],
+        [
+          115.265,
+          115.546
+        ],
+        [
+          115.686,
+          116.03
+        ],
+        [
+          116.03,
+          116.374
+        ],
+        [
+          116.374,
+          116.655
+        ],
+        [
+          116.655,
+          116.999
+        ],
+        [
+          116.999,
+          117.4
+        ],
+        [
+          117.4,
+          117.801
+        ],
+        [
+          117.801,
+          118.082
+        ],
+        [
+          118.082,
+          118.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s45",
+      "startSec": 120.44,
+      "endSec": 124.04,
+      "speaker": "Marc Spector",
+      "en": "Sorry, oh man, Dr. Harrow is right.",
+      "tr": "Pardon, olamaz, Dr. Harrow haklıymış.",
+      "wordTimings": [
+        [
+          120.44,
+          120.989
+        ],
+        [
+          121.129,
+          121.468
+        ],
+        [
+          121.468,
+          121.883
+        ],
+        [
+          122.023,
+          122.362
+        ],
+        [
+          122.542,
+          123.151
+        ],
+        [
+          123.151,
+          123.49
+        ],
+        [
+          123.49,
+          124.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s46",
+      "startSec": 124.64,
+      "endSec": 125.5,
+      "speaker": "Marc Spector",
+      "en": "Dr. Harrow.",
+      "tr": "Dr. Harrow.",
+      "wordTimings": [
+        [
+          124.64,
+          124.883
+        ],
+        [
+          125.063,
+          125.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s47",
+      "startSec": 126.5,
+      "endSec": 128.22,
+      "speaker": "Marc Spector",
+      "en": "This is an organizing principle.",
+      "tr": "Bu bir düzenleyici ilke.",
+      "wordTimings": [
+        [
+          126.5,
+          126.801
+        ],
+        [
+          126.801,
+          127.012
+        ],
+        [
+          127.012,
+          127.223
+        ],
+        [
+          127.223,
+          127.738
+        ],
+        [
+          127.738,
+          128.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s48",
+      "startSec": 129.12,
+      "endSec": 130.24,
+      "speaker": "Marc Spector",
+      "en": "See, everything here is in your mind.",
+      "tr": "Bak, burada her şey zihninin kurgusu.",
+      "wordTimings": [
+        [
+          129.12,
+          129.241
+        ],
+        [
+          129.381,
+          129.622
+        ],
+        [
+          129.622,
+          129.763
+        ],
+        [
+          129.763,
+          129.862
+        ],
+        [
+          129.862,
+          129.961
+        ],
+        [
+          129.961,
+          130.102
+        ],
+        [
+          130.102,
+          130.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s49",
+      "startSec": 130.44,
+      "endSec": 134.2,
+      "speaker": "Marc Spector",
+      "en": "So, like, right through these doors, for example, we go through here.",
+      "tr": "Mesela şu kapılardan geçsek, buradan içeri girsek,",
+      "wordTimings": [
+        [
+          130.44,
+          130.62
+        ],
+        [
+          130.76,
+          131.016
+        ],
+        [
+          131.156,
+          131.446
+        ],
+        [
+          131.446,
+          131.799
+        ],
+        [
+          131.799,
+          132.089
+        ],
+        [
+          132.089,
+          132.379
+        ],
+        [
+          132.519,
+          132.739
+        ],
+        [
+          132.739,
+          133.092
+        ],
+        [
+          133.232,
+          133.412
+        ],
+        [
+          133.412,
+          133.592
+        ],
+        [
+          133.592,
+          133.945
+        ],
+        [
+          133.945,
+          134.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s50",
+      "startSec": 134.22,
+      "endSec": 138.06,
+      "speaker": "Marc Spector",
+      "en": "There's going to be a bunch of patients, and there's probably someone about to yell, 'Bingo!'",
+      "tr": "Bir sürü hasta göreceğiz ve muhtemelen birileri 'Tombala!' diye bağırmak üzeredir.",
+      "wordTimings": [
+        [
+          134.22,
+          134.49
+        ],
+        [
+          134.49,
+          134.733
+        ],
+        [
+          134.733,
+          134.883
+        ],
+        [
+          134.883,
+          135.033
+        ],
+        [
+          135.033,
+          135.144
+        ],
+        [
+          135.144,
+          135.387
+        ],
+        [
+          135.387,
+          135.537
+        ],
+        [
+          135.537,
+          135.857
+        ],
+        [
+          135.997,
+          136.181
+        ],
+        [
+          136.181,
+          136.451
+        ],
+        [
+          136.451,
+          136.771
+        ],
+        [
+          136.771,
+          137.067
+        ],
+        [
+          137.067,
+          137.31
+        ],
+        [
+          137.31,
+          137.46
+        ],
+        [
+          137.46,
+          137.675
+        ],
+        [
+          137.815,
+          138.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s51",
+      "startSec": 139.46,
+      "endSec": 140.22,
+      "speaker": "Marc Spector",
+      "en": "Oh, my God!",
+      "tr": "Aman Tanrım!",
+      "wordTimings": [
+        [
+          139.46,
+          139.652
+        ],
+        [
+          139.792,
+          139.984
+        ],
+        [
+          139.984,
+          140.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s52",
+      "startSec": 141.02,
+      "endSec": 141.68,
+      "speaker": "Marc Spector",
+      "en": "Where did you say we're going?",
+      "tr": "Nereye gittiğimizi söyledin?",
+      "wordTimings": [
+        [
+          141.02,
+          141.148
+        ],
+        [
+          141.148,
+          141.245
+        ],
+        [
+          141.245,
+          141.342
+        ],
+        [
+          141.342,
+          141.439
+        ],
+        [
+          141.439,
+          141.552
+        ],
+        [
+          141.552,
+          141.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s53",
+      "startSec": 142.28,
+      "endSec": 146.02,
+      "speaker": "Steven Grant",
+      "en": "We're sailing the Duat to the Field of Reeds, right, Taweret?",
+      "tr": "Duat'ta Sazlıklar Tarlası'na doğru yelken açıyoruz, değil mi Taweret?",
+      "wordTimings": [
+        [
+          142.28,
+          142.587
+        ],
+        [
+          142.587,
+          143.01
+        ],
+        [
+          143.01,
+          143.273
+        ],
+        [
+          143.273,
+          143.58
+        ],
+        [
+          143.58,
+          143.795
+        ],
+        [
+          143.795,
+          144.058
+        ],
+        [
+          144.058,
+          144.406
+        ],
+        [
+          144.406,
+          144.621
+        ],
+        [
+          144.621,
+          144.969
+        ],
+        [
+          145.109,
+          145.457
+        ],
+        [
+          145.597,
+          146.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s54",
+      "startSec": 146.6,
+      "endSec": 148.5,
+      "speaker": "Taweret",
+      "en": "So he's the smart one, hey?",
+      "tr": "Demek zeki olan bu, ha?",
+      "wordTimings": [
+        [
+          146.6,
+          146.834
+        ],
+        [
+          146.834,
+          147.121
+        ],
+        [
+          147.121,
+          147.408
+        ],
+        [
+          147.408,
+          147.787
+        ],
+        [
+          147.787,
+          148.074
+        ],
+        [
+          148.214,
+          148.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s55",
+      "startSec": 148.78,
+      "endSec": 153.48,
+      "speaker": "Taweret",
+      "en": "Well, if your heart's balanced in life, then you will spend eternity in paradise.",
+      "tr": "Eh, hayattayken kalbiniz dengedeyse sonsuzluğu cennette geçirirsiniz.",
+      "wordTimings": [
+        [
+          148.78,
+          149.078
+        ],
+        [
+          149.218,
+          149.427
+        ],
+        [
+          149.427,
+          149.725
+        ],
+        [
+          149.725,
+          150.1
+        ],
+        [
+          150.1,
+          150.545
+        ],
+        [
+          150.545,
+          150.754
+        ],
+        [
+          150.754,
+          151.052
+        ],
+        [
+          151.192,
+          151.49
+        ],
+        [
+          151.49,
+          151.746
+        ],
+        [
+          151.746,
+          152.044
+        ],
+        [
+          152.044,
+          152.382
+        ],
+        [
+          152.382,
+          152.827
+        ],
+        [
+          152.827,
+          153.036
+        ],
+        [
+          153.036,
+          153.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s56",
+      "startSec": 154,
+      "endSec": 155.4,
+      "speaker": "Taweret",
+      "en": "The Field of Reeds.",
+      "tr": "Sazlıklar Tarlası'nda.",
+      "wordTimings": [
+        [
+          154,
+          154.314
+        ],
+        [
+          154.314,
+          154.729
+        ],
+        [
+          154.729,
+          154.986
+        ],
+        [
+          154.986,
+          155.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s57",
+      "startSec": 155.92,
+      "endSec": 160.15,
+      "speaker": "Taweret",
+      "en": "But before we get there, I've just got to do a quick little...",
+      "tr": "Ama oraya varmadan önce, çabucak küçük bir şey yapmam gerek...",
+      "wordTimings": [
+        [
+          155.92,
+          156.216
+        ],
+        [
+          156.216,
+          156.651
+        ],
+        [
+          156.651,
+          156.893
+        ],
+        [
+          156.893,
+          157.189
+        ],
+        [
+          157.189,
+          157.58
+        ],
+        [
+          157.72,
+          158.016
+        ],
+        [
+          158.016,
+          158.362
+        ],
+        [
+          158.362,
+          158.658
+        ],
+        [
+          158.658,
+          158.9
+        ],
+        [
+          158.9,
+          159.142
+        ],
+        [
+          159.142,
+          159.321
+        ],
+        [
+          159.321,
+          159.712
+        ],
+        [
+          159.712,
+          160.15
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s58",
+      "startSec": 161.04,
+      "endSec": 161.56,
+      "speaker": "Marc Spector",
+      "en": "Oh...",
+      "tr": "Ah...",
+      "wordTimings": [
+        [
+          161.04,
+          161.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s59",
+      "startSec": 162.71,
+      "endSec": 163.93,
+      "speaker": "Steven Grant",
+      "en": "Oh, man.",
+      "tr": "Hay aksi.",
+      "wordTimings": [
+        [
+          162.71,
+          163.196
+        ],
+        [
+          163.336,
+          163.93
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s60",
+      "startSec": 165.46,
+      "endSec": 165.98,
+      "speaker": "Marc Spector",
+      "en": "Oh... Oh...",
+      "tr": "Ah... Ah...",
+      "wordTimings": [
+        [
+          165.46,
+          165.658
+        ],
+        [
+          165.783,
+          165.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s61",
+      "startSec": 168.06,
+      "endSec": 168.66,
+      "speaker": "Taweret",
+      "en": "Oh, goody!",
+      "tr": "Oh, ne güzel!",
+      "wordTimings": [
+        [
+          168.06,
+          168.236
+        ],
+        [
+          168.376,
+          168.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s62",
+      "startSec": 169.32,
+      "endSec": 169.915,
+      "speaker": "Taweret",
+      "en": "It worked! Oh!",
+      "tr": "İşe yaradı! Ah!",
+      "wordTimings": [
+        [
+          169.32,
+          169.439
+        ],
+        [
+          169.439,
+          169.653
+        ],
+        [
+          169.796,
+          169.915
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s63",
+      "startSec": 169.915,
+      "endSec": 170.155,
+      "speaker": "Steven Grant",
+      "en": "Oh, God, he...",
+      "tr": "Aman Tanrım...",
+      "wordTimings": [
+        [
+          169.915,
+          169.989
+        ],
+        [
+          169.989,
+          170.08
+        ],
+        [
+          170.08,
+          170.155
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s64",
+      "startSec": 170.165,
+      "endSec": 170.785,
+      "speaker": "Taweret",
+      "en": "It worked! Look at that!",
+      "tr": "İşe yaradı! Şuna bakın!",
+      "wordTimings": [
+        [
+          170.165,
+          170.258
+        ],
+        [
+          170.258,
+          170.425
+        ],
+        [
+          170.425,
+          170.558
+        ],
+        [
+          170.558,
+          170.651
+        ],
+        [
+          170.651,
+          170.785
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s65",
+      "startSec": 171.04,
+      "endSec": 173.98,
+      "speaker": "Taweret",
+      "en": "Here was little old me worried I blew your chests wide open.",
+      "tr": "Ben de göğsünüzü patlatırım diye endişeleniyordum.",
+      "wordTimings": [
+        [
+          171.04,
+          171.289
+        ],
+        [
+          171.289,
+          171.502
+        ],
+        [
+          171.502,
+          171.815
+        ],
+        [
+          171.815,
+          172.028
+        ],
+        [
+          172.028,
+          172.202
+        ],
+        [
+          172.202,
+          172.544
+        ],
+        [
+          172.544,
+          172.673
+        ],
+        [
+          172.673,
+          172.922
+        ],
+        [
+          172.922,
+          173.171
+        ],
+        [
+          173.171,
+          173.484
+        ],
+        [
+          173.484,
+          173.733
+        ],
+        [
+          173.733,
+          173.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s66",
+      "startSec": 174.1,
+      "endSec": 175.84,
+      "speaker": "Marc Spector",
+      "en": "Oh, sorry, what?",
+      "tr": "Ah, pardon, ne?",
+      "wordTimings": [
+        [
+          174.1,
+          174.461
+        ],
+        [
+          174.601,
+          175.185
+        ],
+        [
+          175.325,
+          175.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s67",
+      "startSec": 176.68,
+      "endSec": 177.4,
+      "speaker": "Marc Spector",
+      "en": "What'd she do?",
+      "tr": "Ne yaptı o?",
+      "wordTimings": [
+        [
+          176.68,
+          176.983
+        ],
+        [
+          176.983,
+          177.212
+        ],
+        [
+          177.212,
+          177.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s68",
+      "startSec": 178.02,
+      "endSec": 182.54,
+      "speaker": "Steven Grant",
+      "en": "Oh, she's weighing our hearts on the Scales of Justice against the Feather of Truth.",
+      "tr": "Ah, kalplerimizi Adalet Terazisi'nde Hakikat Tüyü ile tartıyor.",
+      "wordTimings": [
+        [
+          178.02,
+          178.216
+        ],
+        [
+          178.356,
+          178.636
+        ],
+        [
+          178.636,
+          179.054
+        ],
+        [
+          179.054,
+          179.294
+        ],
+        [
+          179.294,
+          179.646
+        ],
+        [
+          179.646,
+          179.842
+        ],
+        [
+          179.842,
+          180.082
+        ],
+        [
+          180.082,
+          180.434
+        ],
+        [
+          180.434,
+          180.63
+        ],
+        [
+          180.63,
+          181.016
+        ],
+        [
+          181.016,
+          181.402
+        ],
+        [
+          181.402,
+          181.642
+        ],
+        [
+          181.642,
+          182.028
+        ],
+        [
+          182.028,
+          182.224
+        ],
+        [
+          182.224,
+          182.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s69",
+      "startSec": 182.76,
+      "endSec": 188.02,
+      "speaker": "Steven Grant",
+      "en": "See, the ancient Egyptians believed that the heart was the measure of who you really were in life.",
+      "tr": "Bak, antik Mısırlılar kalbin hayatta gerçekten kim olduğunun ölçüsü olduğuna inanırdı.",
+      "wordTimings": [
+        [
+          182.76,
+          182.995
+        ],
+        [
+          183.135,
+          183.37
+        ],
+        [
+          183.37,
+          183.748
+        ],
+        [
+          183.748,
+          184.188
+        ],
+        [
+          184.188,
+          184.598
+        ],
+        [
+          184.598,
+          184.873
+        ],
+        [
+          184.873,
+          185.108
+        ],
+        [
+          185.108,
+          185.419
+        ],
+        [
+          185.419,
+          185.654
+        ],
+        [
+          185.654,
+          185.889
+        ],
+        [
+          185.889,
+          186.267
+        ],
+        [
+          186.267,
+          186.459
+        ],
+        [
+          186.459,
+          186.694
+        ],
+        [
+          186.694,
+          186.929
+        ],
+        [
+          186.929,
+          187.274
+        ],
+        [
+          187.274,
+          187.549
+        ],
+        [
+          187.549,
+          187.741
+        ],
+        [
+          187.741,
+          188.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s70",
+      "startSec": 188.68,
+      "endSec": 193.72,
+      "speaker": "Steven Grant",
+      "en": "If the scales balance by the time you end the journey, then a soul is permitted to pass into the Field of Reeds.",
+      "tr": "Yolculuğun sonuna kadar terazi dengelenirse ruhun Sazlıklar Tarlası'na geçmesine izin verilir.",
+      "wordTimings": [
+        [
+          188.68,
+          188.836
+        ],
+        [
+          188.836,
+          189.027
+        ],
+        [
+          189.027,
+          189.307
+        ],
+        [
+          189.307,
+          189.613
+        ],
+        [
+          189.613,
+          189.769
+        ],
+        [
+          189.769,
+          189.96
+        ],
+        [
+          189.96,
+          190.182
+        ],
+        [
+          190.182,
+          190.373
+        ],
+        [
+          190.373,
+          190.564
+        ],
+        [
+          190.564,
+          190.755
+        ],
+        [
+          190.755,
+          191.061
+        ],
+        [
+          191.201,
+          191.423
+        ],
+        [
+          191.423,
+          191.538
+        ],
+        [
+          191.538,
+          191.76
+        ],
+        [
+          191.76,
+          191.916
+        ],
+        [
+          191.916,
+          192.272
+        ],
+        [
+          192.272,
+          192.428
+        ],
+        [
+          192.428,
+          192.65
+        ],
+        [
+          192.65,
+          192.872
+        ],
+        [
+          192.872,
+          193.063
+        ],
+        [
+          193.063,
+          193.315
+        ],
+        [
+          193.315,
+          193.471
+        ],
+        [
+          193.471,
+          193.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s71",
+      "startSec": 193.72,
+      "endSec": 195.74,
+      "speaker": "Marc Spector",
+      "en": "What if they don't balance?",
+      "tr": "Peki ya dengelenmezse?",
+      "wordTimings": [
+        [
+          193.72,
+          194.118
+        ],
+        [
+          194.118,
+          194.397
+        ],
+        [
+          194.397,
+          194.795
+        ],
+        [
+          194.795,
+          195.193
+        ],
+        [
+          195.193,
+          195.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s72",
+      "startSec": 196.04,
+      "endSec": 197.3,
+      "speaker": "Taweret",
+      "en": "You get thrown overboard.",
+      "tr": "Gemiden aşağı atılırsınız!",
+      "wordTimings": [
+        [
+          196.04,
+          196.276
+        ],
+        [
+          196.276,
+          196.512
+        ],
+        [
+          196.512,
+          196.858
+        ],
+        [
+          196.858,
+          197.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s73",
+      "startSec": 197.56,
+      "endSec": 198.14,
+      "speaker": "Taweret",
+      "en": "Weeee!",
+      "tr": "Viuuu!",
+      "wordTimings": [
+        [
+          197.56,
+          198.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s74",
+      "startSec": 198.98,
+      "endSec": 203.88,
+      "speaker": "Taweret",
+      "en": "The dead pull you down into the Duat, where you will remain forever, frozen in sand.",
+      "tr": "Ölüler sizi Duat'ın derinliklerine çeker ve orada sonsuza dek kumda donmuş hâlde kalırsınız.",
+      "wordTimings": [
+        [
+          198.98,
+          199.225
+        ],
+        [
+          199.225,
+          199.511
+        ],
+        [
+          199.511,
+          199.797
+        ],
+        [
+          199.797,
+          200.042
+        ],
+        [
+          200.042,
+          200.328
+        ],
+        [
+          200.328,
+          200.614
+        ],
+        [
+          200.614,
+          200.859
+        ],
+        [
+          200.859,
+          201.145
+        ],
+        [
+          201.285,
+          201.609
+        ],
+        [
+          201.609,
+          201.854
+        ],
+        [
+          201.854,
+          202.14
+        ],
+        [
+          202.14,
+          202.5
+        ],
+        [
+          202.5,
+          202.894
+        ],
+        [
+          203.034,
+          203.394
+        ],
+        [
+          203.394,
+          203.594
+        ],
+        [
+          203.594,
+          203.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s75",
+      "startSec": 205.08,
+      "endSec": 206.9,
+      "speaker": "Taweret",
+      "en": "No unbalanced souls on my boat.",
+      "tr": "Gemimde dengesiz ruhlara yer yok.",
+      "wordTimings": [
+        [
+          205.08,
+          205.294
+        ],
+        [
+          205.294,
+          205.818
+        ],
+        [
+          205.818,
+          206.165
+        ],
+        [
+          206.165,
+          206.379
+        ],
+        [
+          206.379,
+          206.593
+        ],
+        [
+          206.593,
+          206.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s76",
+      "startSec": 207.34,
+      "endSec": 208.3,
+      "speaker": "Taweret",
+      "en": "Them's the rules.",
+      "tr": "Kurallar böyle.",
+      "wordTimings": [
+        [
+          207.34,
+          207.688
+        ],
+        [
+          207.688,
+          207.952
+        ],
+        [
+          207.952,
+          208.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s77",
+      "startSec": 208.8,
+      "endSec": 210.16,
+      "speaker": "Taweret",
+      "en": "Fingers crossed for you guys, hey?",
+      "tr": "Sizin için şans diliyorum çocuklar, tamam mı?",
+      "wordTimings": [
+        [
+          208.8,
+          209.066
+        ],
+        [
+          209.066,
+          209.332
+        ],
+        [
+          209.332,
+          209.497
+        ],
+        [
+          209.497,
+          209.662
+        ],
+        [
+          209.662,
+          209.855
+        ],
+        [
+          209.995,
+          210.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s78",
+      "startSec": 212.09,
+      "endSec": 212.61,
+      "speaker": "Steven Grant",
+      "en": "I didn't...",
+      "tr": "Ben yapmadım...",
+      "wordTimings": [
+        [
+          212.09,
+          212.253
+        ],
+        [
+          212.253,
+          212.61
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s79",
+      "startSec": 212.9,
+      "endSec": 213.47,
+      "speaker": "Taweret",
+      "en": "Mm, fellas.",
+      "tr": "Hım, beyler.",
+      "wordTimings": [
+        [
+          212.9,
+          213.055
+        ],
+        [
+          213.192,
+          213.47
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s80",
+      "startSec": 218.6,
+      "endSec": 219.98,
+      "speaker": "Marc Spector",
+      "en": "What's it doing, man?",
+      "tr": "Ne yapıyor bu, dostum?",
+      "wordTimings": [
+        [
+          218.6,
+          218.967
+        ],
+        [
+          218.967,
+          219.194
+        ],
+        [
+          219.194,
+          219.561
+        ],
+        [
+          219.701,
+          219.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s81",
+      "startSec": 220.2,
+      "endSec": 220.7,
+      "speaker": "Marc Spector",
+      "en": "Why is it moving?",
+      "tr": "Neden hareket ediyor?",
+      "wordTimings": [
+        [
+          220.2,
+          220.322
+        ],
+        [
+          220.322,
+          220.422
+        ],
+        [
+          220.422,
+          220.522
+        ],
+        [
+          220.522,
+          220.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s82",
+      "startSec": 220.94,
+      "endSec": 222.46,
+      "speaker": "Taweret",
+      "en": "I don't know.",
+      "tr": "Bilmiyorum.",
+      "wordTimings": [
+        [
+          220.94,
+          221.253
+        ],
+        [
+          221.253,
+          221.856
+        ],
+        [
+          221.856,
+          222.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s83",
+      "startSec": 223.54,
+      "endSec": 225,
+      "speaker": "Taweret",
+      "en": "I do not have a card for this.",
+      "tr": "Bunun için bir bilgi kartım yok.",
+      "wordTimings": [
+        [
+          223.54,
+          223.657
+        ],
+        [
+          223.657,
+          223.816
+        ],
+        [
+          223.816,
+          224.01
+        ],
+        [
+          224.01,
+          224.236
+        ],
+        [
+          224.236,
+          224.353
+        ],
+        [
+          224.353,
+          224.579
+        ],
+        [
+          224.579,
+          224.773
+        ],
+        [
+          224.773,
+          225
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s84",
+      "startSec": 230.66,
+      "endSec": 231.78,
+      "speaker": "Taweret",
+      "en": "It's the heart.",
+      "tr": "Sorun kalplerde.",
+      "wordTimings": [
+        [
+          230.66,
+          230.997
+        ],
+        [
+          230.997,
+          231.334
+        ],
+        [
+          231.334,
+          231.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s85",
+      "startSec": 232.74,
+      "endSec": 234.42,
+      "speaker": "Taweret",
+      "en": "They aren't full.",
+      "tr": "Tam değiller.",
+      "wordTimings": [
+        [
+          232.74,
+          233.276
+        ],
+        [
+          233.276,
+          233.883
+        ],
+        [
+          233.883,
+          234.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s86",
+      "startSec": 234.86,
+      "endSec": 237.69,
+      "speaker": "Taweret",
+      "en": "Trust me, I'm a goblet half full kind of gal, but...",
+      "tr": "İnanın ben bardağın dolu tarafını gören biriyimdir ama...",
+      "wordTimings": [
+        [
+          234.86,
+          235.157
+        ],
+        [
+          235.157,
+          235.341
+        ],
+        [
+          235.481,
+          235.665
+        ],
+        [
+          235.665,
+          235.801
+        ],
+        [
+          235.801,
+          236.131
+        ],
+        [
+          236.131,
+          236.393
+        ],
+        [
+          236.393,
+          236.655
+        ],
+        [
+          236.655,
+          236.917
+        ],
+        [
+          236.917,
+          237.101
+        ],
+        [
+          237.101,
+          237.326
+        ],
+        [
+          237.466,
+          237.69
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s87",
+      "startSec": 238.3,
+      "endSec": 239.98,
+      "speaker": "Taweret",
+      "en": "It's like they each feel incomplete.",
+      "tr": "Sanki ikisi de yarım kalmış gibi.",
+      "wordTimings": [
+        [
+          238.3,
+          238.519
+        ],
+        [
+          238.519,
+          238.775
+        ],
+        [
+          238.775,
+          239.031
+        ],
+        [
+          239.031,
+          239.287
+        ],
+        [
+          239.287,
+          239.543
+        ],
+        [
+          239.543,
+          239.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s88",
+      "startSec": 240.16,
+      "endSec": 240.94,
+      "speaker": "Steven Grant",
+      "en": "What does that mean?",
+      "tr": "Bu ne anlama geliyor?",
+      "wordTimings": [
+        [
+          240.16,
+          240.355
+        ],
+        [
+          240.355,
+          240.55
+        ],
+        [
+          240.55,
+          240.745
+        ],
+        [
+          240.745,
+          240.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s89",
+      "startSec": 241.64,
+      "endSec": 245.04,
+      "speaker": "Taweret",
+      "en": "Without balanced scales, the Duat will eventually claim your soul.",
+      "tr": "Dengelenmemiş teraziyle Duat eninde sonunda ruhunuzu ele geçirir.",
+      "wordTimings": [
+        [
+          241.64,
+          242.02
+        ],
+        [
+          242.02,
+          242.431
+        ],
+        [
+          242.431,
+          242.778
+        ],
+        [
+          242.918,
+          243.154
+        ],
+        [
+          243.154,
+          243.43
+        ],
+        [
+          243.43,
+          243.706
+        ],
+        [
+          243.706,
+          244.178
+        ],
+        [
+          244.178,
+          244.49
+        ],
+        [
+          244.49,
+          244.766
+        ],
+        [
+          244.766,
+          245.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s90",
+      "startSec": 246.74,
+      "endSec": 248.24,
+      "speaker": "Marc Spector",
+      "en": "Do you have any other suggestions?",
+      "tr": "Başka bir öneriniz var mı?",
+      "wordTimings": [
+        [
+          246.74,
+          246.905
+        ],
+        [
+          246.905,
+          247.107
+        ],
+        [
+          247.107,
+          247.343
+        ],
+        [
+          247.343,
+          247.545
+        ],
+        [
+          247.545,
+          247.812
+        ],
+        [
+          247.812,
+          248.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s91",
+      "startSec": 249.92,
+      "endSec": 252.08,
+      "speaker": "Taweret",
+      "en": "This boat contains all of your life's memories.",
+      "tr": "Bu gemi hayatınızın tüm anılarını barındırıyor.",
+      "wordTimings": [
+        [
+          249.92,
+          250.169
+        ],
+        [
+          250.169,
+          250.418
+        ],
+        [
+          250.418,
+          250.79
+        ],
+        [
+          250.79,
+          251.003
+        ],
+        [
+          251.003,
+          251.177
+        ],
+        [
+          251.177,
+          251.426
+        ],
+        [
+          251.426,
+          251.708
+        ],
+        [
+          251.708,
+          252.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s92",
+      "startSec": 252.42,
+      "endSec": 255.64,
+      "speaker": "Taweret",
+      "en": "Now I don't know what you two guys have been hiding, but my advice.",
+      "tr": "İkiniz birbirinizden ne saklıyorsunuz bilmiyorum ama tavsiyem şu:",
+      "wordTimings": [
+        [
+          252.42,
+          252.621
+        ],
+        [
+          252.621,
+          252.742
+        ],
+        [
+          252.742,
+          252.976
+        ],
+        [
+          252.976,
+          253.21
+        ],
+        [
+          253.21,
+          253.444
+        ],
+        [
+          253.444,
+          253.645
+        ],
+        [
+          253.645,
+          253.846
+        ],
+        [
+          253.846,
+          254.08
+        ],
+        [
+          254.08,
+          254.314
+        ],
+        [
+          254.314,
+          254.548
+        ],
+        [
+          254.548,
+          254.842
+        ],
+        [
+          254.982,
+          255.183
+        ],
+        [
+          255.183,
+          255.347
+        ],
+        [
+          255.347,
+          255.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s93",
+      "startSec": 256.22,
+      "endSec": 258.56,
+      "speaker": "Taweret",
+      "en": "Get in there and show each other the truth.",
+      "tr": "İçeri girin ve birbirinize tüm gerçeği gösterin.",
+      "wordTimings": [
+        [
+          256.22,
+          256.451
+        ],
+        [
+          256.451,
+          256.64
+        ],
+        [
+          256.64,
+          256.946
+        ],
+        [
+          256.946,
+          257.177
+        ],
+        [
+          257.177,
+          257.447
+        ],
+        [
+          257.447,
+          257.717
+        ],
+        [
+          257.717,
+          258.023
+        ],
+        [
+          258.023,
+          258.254
+        ],
+        [
+          258.254,
+          258.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s94",
+      "startSec": 259.02,
+      "endSec": 263.76,
+      "speaker": "Taweret",
+      "en": "Balance your scales before we arrive at the field of reeds, or your souls will be destroyed.",
+      "tr": "Sazlıklar Tarlası'na varmadan teraziyi dengeleyin, yoksa ruhlarınız yok olacak.",
+      "wordTimings": [
+        [
+          259.02,
+          259.382
+        ],
+        [
+          259.382,
+          259.645
+        ],
+        [
+          259.645,
+          259.975
+        ],
+        [
+          259.975,
+          260.305
+        ],
+        [
+          260.305,
+          260.489
+        ],
+        [
+          260.489,
+          260.819
+        ],
+        [
+          260.819,
+          261.003
+        ],
+        [
+          261.003,
+          261.228
+        ],
+        [
+          261.228,
+          261.525
+        ],
+        [
+          261.525,
+          261.709
+        ],
+        [
+          261.709,
+          262.006
+        ],
+        [
+          262.146,
+          262.33
+        ],
+        [
+          262.33,
+          262.593
+        ],
+        [
+          262.593,
+          262.89
+        ],
+        [
+          262.89,
+          263.153
+        ],
+        [
+          263.153,
+          263.337
+        ],
+        [
+          263.337,
+          263.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s95",
+      "startSec": 266.9,
+      "endSec": 267.86,
+      "speaker": "Steven Grant",
+      "en": "Taweret, what's going on?",
+      "tr": "Taweret, yukarıda neler oluyor?",
+      "wordTimings": [
+        [
+          266.9,
+          267.16
+        ],
+        [
+          267.3,
+          267.514
+        ],
+        [
+          267.514,
+          267.728
+        ],
+        [
+          267.728,
+          267.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s96",
+      "startSec": 268.14,
+      "endSec": 269.8,
+      "speaker": "Taweret",
+      "en": "Fear is spreading in the upper world.",
+      "tr": "Üst dünyada korku yayılıyor.",
+      "wordTimings": [
+        [
+          268.14,
+          268.373
+        ],
+        [
+          268.373,
+          268.536
+        ],
+        [
+          268.536,
+          268.909
+        ],
+        [
+          268.909,
+          269.072
+        ],
+        [
+          269.072,
+          269.272
+        ],
+        [
+          269.272,
+          269.536
+        ],
+        [
+          269.536,
+          269.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s97",
+      "startSec": 270,
+      "endSec": 273.38,
+      "speaker": "Taweret",
+      "en": "Unbalanced souls are being judged and condemned to the sands before their time.",
+      "tr": "Dengesiz ruhlar zamanları gelmeden yargılanıp kumlara mahkûm ediliyor.",
+      "wordTimings": [
+        [
+          270,
+          270.395
+        ],
+        [
+          270.395,
+          270.657
+        ],
+        [
+          270.657,
+          270.855
+        ],
+        [
+          270.855,
+          271.117
+        ],
+        [
+          271.117,
+          271.408
+        ],
+        [
+          271.408,
+          271.606
+        ],
+        [
+          271.606,
+          271.976
+        ],
+        [
+          271.976,
+          272.138
+        ],
+        [
+          272.138,
+          272.336
+        ],
+        [
+          272.336,
+          272.598
+        ],
+        [
+          272.598,
+          272.889
+        ],
+        [
+          272.889,
+          273.151
+        ],
+        [
+          273.151,
+          273.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s98",
+      "startSec": 273.74,
+      "endSec": 274.94,
+      "speaker": "Steven Grant",
+      "en": "Oh, this is bad.",
+      "tr": "Ah, bu kötü.",
+      "wordTimings": [
+        [
+          273.74,
+          273.968
+        ],
+        [
+          274.108,
+          274.433
+        ],
+        [
+          274.433,
+          274.661
+        ],
+        [
+          274.661,
+          274.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s99",
+      "startSec": 275.34,
+      "endSec": 276,
+      "speaker": "Taweret",
+      "en": "This is evil.",
+      "tr": "Bu korkunç bir kötülük.",
+      "wordTimings": [
+        [
+          275.34,
+          275.584
+        ],
+        [
+          275.584,
+          275.755
+        ],
+        [
+          275.755,
+          276
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s100",
+      "startSec": 276.52,
+      "endSec": 278.66,
+      "speaker": "Marc Spector",
+      "en": "Harrow! You see why we have to go back.",
+      "tr": "Harrow! Neden geri dönmemiz gerektiğini görüyorsun.",
+      "wordTimings": [
+        [
+          276.52,
+          276.831
+        ],
+        [
+          277.011,
+          277.223
+        ],
+        [
+          277.223,
+          277.435
+        ],
+        [
+          277.435,
+          277.647
+        ],
+        [
+          277.647,
+          277.82
+        ],
+        [
+          277.82,
+          278.067
+        ],
+        [
+          278.067,
+          278.24
+        ],
+        [
+          278.24,
+          278.413
+        ],
+        [
+          278.413,
+          278.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s101",
+      "startSec": 280.3,
+      "endSec": 284.32,
+      "speaker": "Taweret",
+      "en": "Even if I could send you back up there, you'd just be returning to a body with a bullet in it.",
+      "tr": "Sizi yukarı gönderebilsem bile içinde kurşun olan bir bedene döneceksiniz.",
+      "wordTimings": [
+        [
+          280.3,
+          280.507
+        ],
+        [
+          280.507,
+          280.652
+        ],
+        [
+          280.652,
+          280.759
+        ],
+        [
+          280.759,
+          280.993
+        ],
+        [
+          280.993,
+          281.2
+        ],
+        [
+          281.2,
+          281.377
+        ],
+        [
+          281.377,
+          281.584
+        ],
+        [
+          281.584,
+          281.729
+        ],
+        [
+          281.729,
+          281.963
+        ],
+        [
+          282.103,
+          282.31
+        ],
+        [
+          282.31,
+          282.517
+        ],
+        [
+          282.517,
+          282.662
+        ],
+        [
+          282.662,
+          282.994
+        ],
+        [
+          282.994,
+          283.139
+        ],
+        [
+          283.139,
+          283.246
+        ],
+        [
+          283.246,
+          283.453
+        ],
+        [
+          283.453,
+          283.66
+        ],
+        [
+          283.66,
+          283.767
+        ],
+        [
+          283.767,
+          284.027
+        ],
+        [
+          284.027,
+          284.172
+        ],
+        [
+          284.172,
+          284.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s102",
+      "startSec": 284.68,
+      "endSec": 285.98,
+      "speaker": "Taweret",
+      "en": "You wouldn't be able to heal.",
+      "tr": "İyileşemezsiniz.",
+      "wordTimings": [
+        [
+          284.68,
+          284.878
+        ],
+        [
+          284.878,
+          285.196
+        ],
+        [
+          285.196,
+          285.358
+        ],
+        [
+          285.358,
+          285.589
+        ],
+        [
+          285.589,
+          285.751
+        ],
+        [
+          285.751,
+          285.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s103",
+      "startSec": 286.34,
+      "endSec": 287.44,
+      "speaker": "Marc Spector",
+      "en": "Can you send word to Layla?",
+      "tr": "Layla'ya haber gönderebilir misin?",
+      "wordTimings": [
+        [
+          286.34,
+          286.51
+        ],
+        [
+          286.51,
+          286.68
+        ],
+        [
+          286.68,
+          286.878
+        ],
+        [
+          286.878,
+          287.076
+        ],
+        [
+          287.076,
+          287.215
+        ],
+        [
+          287.215,
+          287.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s104",
+      "startSec": 287.74,
+      "endSec": 288.84,
+      "speaker": "Marc Spector",
+      "en": "Please, help us free Khonshu.",
+      "tr": "Lütfen, Khonshu'yu kurtarmamıza yardım et.",
+      "wordTimings": [
+        [
+          287.74,
+          287.966
+        ],
+        [
+          288.106,
+          288.286
+        ],
+        [
+          288.286,
+          288.412
+        ],
+        [
+          288.412,
+          288.592
+        ],
+        [
+          288.592,
+          288.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s105",
+      "startSec": 289.04,
+      "endSec": 291.1,
+      "speaker": "Steven Grant",
+      "en": "Are you sure? You want to be with Khonshu again?",
+      "tr": "Emin misin? Yeniden Khonshu ile olmak istiyor musun?",
+      "wordTimings": [
+        [
+          289.04,
+          289.21
+        ],
+        [
+          289.21,
+          289.38
+        ],
+        [
+          289.38,
+          289.578
+        ],
+        [
+          289.758,
+          289.928
+        ],
+        [
+          289.928,
+          290.126
+        ],
+        [
+          290.126,
+          290.265
+        ],
+        [
+          290.265,
+          290.404
+        ],
+        [
+          290.404,
+          290.602
+        ],
+        [
+          290.602,
+          290.875
+        ],
+        [
+          290.875,
+          291.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s106",
+      "startSec": 291.62,
+      "endSec": 293.32,
+      "speaker": "Steven Grant",
+      "en": "Seems like you really want to get away from him.",
+      "tr": "Ondan kurtulmayı çok istiyormuşsun gibi görünüyordu.",
+      "wordTimings": [
+        [
+          291.62,
+          291.819
+        ],
+        [
+          291.819,
+          291.995
+        ],
+        [
+          291.995,
+          292.146
+        ],
+        [
+          292.146,
+          292.367
+        ],
+        [
+          292.367,
+          292.543
+        ],
+        [
+          292.543,
+          292.666
+        ],
+        [
+          292.666,
+          292.817
+        ],
+        [
+          292.817,
+          292.993
+        ],
+        [
+          292.993,
+          293.169
+        ],
+        [
+          293.169,
+          293.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s107",
+      "startSec": 293.68,
+      "endSec": 295.24,
+      "speaker": "Marc Spector",
+      "en": "I did. But this is our only shot.",
+      "tr": "İstiyordum. Ama tek şansımız bu.",
+      "wordTimings": [
+        [
+          293.68,
+          293.785
+        ],
+        [
+          293.785,
+          293.959
+        ],
+        [
+          294.139,
+          294.313
+        ],
+        [
+          294.313,
+          294.516
+        ],
+        [
+          294.516,
+          294.658
+        ],
+        [
+          294.658,
+          294.832
+        ],
+        [
+          294.832,
+          295.035
+        ],
+        [
+          295.035,
+          295.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s108",
+      "startSec": 295.88,
+      "endSec": 296.7,
+      "speaker": "Marc Spector",
+      "en": "It's what it's got to be.",
+      "tr": "Yapılması gereken bu.",
+      "wordTimings": [
+        [
+          295.88,
+          296.021
+        ],
+        [
+          296.021,
+          296.186
+        ],
+        [
+          296.186,
+          296.327
+        ],
+        [
+          296.327,
+          296.468
+        ],
+        [
+          296.468,
+          296.584
+        ],
+        [
+          296.584,
+          296.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s109",
+      "startSec": 297.1,
+      "endSec": 298.52,
+      "speaker": "Marc Spector",
+      "en": "Please, Taweret, you have to help us.",
+      "tr": "Lütfen Taweret, bize yardım etmek zorundasın.",
+      "wordTimings": [
+        [
+          297.1,
+          297.308
+        ],
+        [
+          297.448,
+          297.676
+        ],
+        [
+          297.816,
+          297.958
+        ],
+        [
+          297.958,
+          298.123
+        ],
+        [
+          298.123,
+          298.239
+        ],
+        [
+          298.239,
+          298.404
+        ],
+        [
+          298.404,
+          298.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s110",
+      "startSec": 299.28,
+      "endSec": 299.8,
+      "speaker": "Steven Grant",
+      "en": "Please.",
+      "tr": "Lütfen.",
+      "wordTimings": [
+        [
+          299.28,
+          299.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s111",
+      "startSec": 302.1,
+      "endSec": 308,
+      "speaker": "Taweret",
+      "en": "What the heck? Osiris is not going to like this, but his gate is the only path back.",
+      "tr": "Aman neyse! Osiris bundan hiç hoşlanmayacak ama onun kapısı geri dönmenin tek yolu.",
+      "wordTimings": [
+        [
+          302.1,
+          302.433
+        ],
+        [
+          302.433,
+          302.718
+        ],
+        [
+          302.718,
+          303.051
+        ],
+        [
+          303.231,
+          303.649
+        ],
+        [
+          303.649,
+          303.882
+        ],
+        [
+          303.882,
+          304.167
+        ],
+        [
+          304.167,
+          304.544
+        ],
+        [
+          304.544,
+          304.777
+        ],
+        [
+          304.777,
+          305.11
+        ],
+        [
+          305.11,
+          305.443
+        ],
+        [
+          305.583,
+          305.868
+        ],
+        [
+          305.868,
+          306.153
+        ],
+        [
+          306.153,
+          306.486
+        ],
+        [
+          306.486,
+          306.719
+        ],
+        [
+          306.719,
+          307.004
+        ],
+        [
+          307.004,
+          307.337
+        ],
+        [
+          307.337,
+          307.67
+        ],
+        [
+          307.67,
+          308
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s112",
+      "startSec": 309.03,
+      "endSec": 309.55,
+      "speaker": "Taweret",
+      "en": "Whoa!",
+      "tr": "Dikkat!",
+      "wordTimings": [
+        [
+          309.03,
+          309.55
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s113",
+      "startSec": 316.78,
+      "endSec": 317.86,
+      "speaker": "Taweret",
+      "en": "Get back inside!",
+      "tr": "Çabuk içeri dönün!",
+      "wordTimings": [
+        [
+          316.78,
+          317.077
+        ],
+        [
+          317.077,
+          317.424
+        ],
+        [
+          317.424,
+          317.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s114",
+      "startSec": 318.8,
+      "endSec": 319.94,
+      "speaker": "Taweret",
+      "en": "You don't have long!",
+      "tr": "Fazla zamanınız yok!",
+      "wordTimings": [
+        [
+          318.8,
+          319.053
+        ],
+        [
+          319.053,
+          319.349
+        ],
+        [
+          319.349,
+          319.645
+        ],
+        [
+          319.645,
+          319.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s115",
+      "startSec": 320.26,
+      "endSec": 322.64,
+      "speaker": "Taweret",
+      "en": "Get those scales balanced!",
+      "tr": "Şu teraziyi dengeleyin!",
+      "wordTimings": [
+        [
+          320.26,
+          320.69
+        ],
+        [
+          320.69,
+          321.259
+        ],
+        [
+          321.259,
+          321.891
+        ],
+        [
+          321.891,
+          322.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s116",
+      "startSec": 329.22,
+      "endSec": 330.8,
+      "speaker": "Marc Spector",
+      "en": "Taweret, what's happening?",
+      "tr": "Taweret, ne oluyor?",
+      "wordTimings": [
+        [
+          329.22,
+          329.702
+        ],
+        [
+          329.842,
+          330.238
+        ],
+        [
+          330.238,
+          330.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s117",
+      "startSec": 331.16,
+      "endSec": 333.8,
+      "speaker": "Taweret",
+      "en": "I've never seen the gate to the world above so close.",
+      "tr": "Üst dünyaya açılan kapıyı hiç bu kadar yakından görmemiştim.",
+      "wordTimings": [
+        [
+          331.16,
+          331.376
+        ],
+        [
+          331.376,
+          331.661
+        ],
+        [
+          331.661,
+          331.912
+        ],
+        [
+          331.912,
+          332.128
+        ],
+        [
+          332.128,
+          332.379
+        ],
+        [
+          332.379,
+          332.555
+        ],
+        [
+          332.555,
+          332.771
+        ],
+        [
+          332.771,
+          333.056
+        ],
+        [
+          333.056,
+          333.341
+        ],
+        [
+          333.341,
+          333.517
+        ],
+        [
+          333.517,
+          333.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s118",
+      "startSec": 334.18,
+      "endSec": 334.82,
+      "speaker": "Marc Spector",
+      "en": "How do I open it?",
+      "tr": "Onu nasıl açacağım?",
+      "wordTimings": [
+        [
+          334.18,
+          334.325
+        ],
+        [
+          334.325,
+          334.444
+        ],
+        [
+          334.444,
+          334.532
+        ],
+        [
+          334.532,
+          334.701
+        ],
+        [
+          334.701,
+          334.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s119",
+      "startSec": 334.94,
+      "endSec": 337.42,
+      "speaker": "Taweret",
+      "en": "I'm so sorry, your scales never balanced.",
+      "tr": "Çok üzgünüm, teraziniz hiç dengelenmedi.",
+      "wordTimings": [
+        [
+          334.94,
+          335.161
+        ],
+        [
+          335.161,
+          335.382
+        ],
+        [
+          335.382,
+          335.739
+        ],
+        [
+          335.879,
+          336.194
+        ],
+        [
+          336.194,
+          336.591
+        ],
+        [
+          336.591,
+          336.948
+        ],
+        [
+          336.948,
+          337.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s120",
+      "startSec": 337.68,
+      "endSec": 339,
+      "speaker": "Taweret",
+      "en": "Our journey's come to an end.",
+      "tr": "Yolculuğumuzun sonuna geldik.",
+      "wordTimings": [
+        [
+          337.68,
+          337.882
+        ],
+        [
+          337.882,
+          338.233
+        ],
+        [
+          338.233,
+          338.468
+        ],
+        [
+          338.468,
+          338.633
+        ],
+        [
+          338.633,
+          338.798
+        ],
+        [
+          338.798,
+          339
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s121",
+      "startSec": 339.22,
+      "endSec": 341.1,
+      "speaker": "Taweret",
+      "en": "I cannot stop the inevitable.",
+      "tr": "Kaçınılmaz olanı durduramam.",
+      "wordTimings": [
+        [
+          339.22,
+          339.403
+        ],
+        [
+          339.403,
+          339.845
+        ],
+        [
+          339.845,
+          340.197
+        ],
+        [
+          340.197,
+          340.499
+        ],
+        [
+          340.499,
+          341.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s122",
+      "startSec": 341.32,
+      "endSec": 346.34,
+      "speaker": "Taweret",
+      "en": "I was really rooting for you guys, but the unbalanced souls of the Duat now must claim you...",
+      "tr": "Sizin kazanmanızı gerçekten çok istiyordum ama artık Duat'ın dengesiz ruhları sizi almak zorunda...",
+      "wordTimings": [
+        [
+          341.32,
+          341.463
+        ],
+        [
+          341.463,
+          341.7
+        ],
+        [
+          341.7,
+          342.047
+        ],
+        [
+          342.047,
+          342.427
+        ],
+        [
+          342.427,
+          342.664
+        ],
+        [
+          342.664,
+          342.901
+        ],
+        [
+          342.901,
+          343.177
+        ],
+        [
+          343.317,
+          343.554
+        ],
+        [
+          343.554,
+          343.791
+        ],
+        [
+          343.791,
+          344.263
+        ],
+        [
+          344.263,
+          344.575
+        ],
+        [
+          344.575,
+          344.768
+        ],
+        [
+          344.768,
+          345.005
+        ],
+        [
+          345.005,
+          345.281
+        ],
+        [
+          345.281,
+          345.518
+        ],
+        [
+          345.518,
+          345.794
+        ],
+        [
+          345.794,
+          346.106
+        ],
+        [
+          346.106,
+          346.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-05-s123",
+      "startSec": 350.14,
+      "endSec": 351.6,
+      "speaker": "Taweret",
+      "en": "The scales are balanced.",
+      "tr": "Terazi dengelendi!",
+      "wordTimings": [
+        [
+          350.14,
+          350.42
+        ],
+        [
+          350.42,
+          350.831
+        ],
+        [
+          350.831,
+          351.111
+        ],
+        [
+          351.111,
+          351.6
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-ser-05-c1",
+      "startSec": 310,
+      "endSec": 316.62,
+      "kind": "sfx",
+      "en": "[Ship rocks violently; lost souls rise from the sands of the Duat]",
+      "tr": "Gemi şiddetle sarsılır; Duat'ın kumlarından kayıp ruhlar yükselir"
+    },
+    {
+      "id": "rm-ser-05-c2",
+      "startSec": 322.8,
+      "endSec": 328.5,
+      "kind": "sfx",
+      "en": "[Ship rocks violently; lost souls rise from the sands of the Duat]",
+      "tr": "Gemi şiddetle sarsılır; Duat'ın kumlarından kayıp ruhlar yükselir"
+    },
+    {
+      "id": "rm-ser-05-c3",
+      "startSec": 352.45,
+      "endSec": 355.36,
+      "kind": "music",
+      "en": "[Music]",
+      "tr": "Müzik"
+    }
+  ]
+}

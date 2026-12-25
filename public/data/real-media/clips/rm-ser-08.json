@@ -1,0 +1,1405 @@
+{
+  "id": "rm-ser-08",
+  "segments": [
+    {
+      "id": "rm-ser-08-s1",
+      "startSec": 0.9,
+      "endSec": 2,
+      "speaker": "Sherlock",
+      "en": "Press go.",
+      "tr": "Başlat.",
+      "wordTimings": [
+        [
+          0.9,
+          1.58
+        ],
+        [
+          1.58,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s2",
+      "startSec": 19.18,
+      "endSec": 23.56,
+      "speaker": "Sherlock",
+      "en": "There's a margin for error, but I'm pretty sure there's a 747 leaving Heathrow tomorrow at 6:30 in the evening for Baltimore.",
+      "tr": "Bir hata payı var ama yarın akşam 18:30'da Heathrow'dan Baltimore'a kalkan bir 747 olduğundan oldukça eminim.",
+      "wordTimings": [
+        [
+          19.18,
+          19.402
+        ],
+        [
+          19.402,
+          19.494
+        ],
+        [
+          19.494,
+          19.716
+        ],
+        [
+          19.716,
+          19.867
+        ],
+        [
+          19.867,
+          20.067
+        ],
+        [
+          20.207,
+          20.358
+        ],
+        [
+          20.358,
+          20.482
+        ],
+        [
+          20.482,
+          20.704
+        ],
+        [
+          20.704,
+          20.881
+        ],
+        [
+          20.881,
+          21.103
+        ],
+        [
+          21.103,
+          21.195
+        ],
+        [
+          21.195,
+          21.346
+        ],
+        [
+          21.346,
+          21.589
+        ],
+        [
+          21.589,
+          21.853
+        ],
+        [
+          21.853,
+          22.117
+        ],
+        [
+          22.117,
+          22.241
+        ],
+        [
+          22.241,
+          22.333
+        ],
+        [
+          22.483,
+          22.607
+        ],
+        [
+          22.607,
+          22.731
+        ],
+        [
+          22.731,
+          22.882
+        ],
+        [
+          22.882,
+          23.125
+        ],
+        [
+          23.125,
+          23.276
+        ],
+        [
+          23.276,
+          23.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s3",
+      "startSec": 24.04,
+      "endSec": 24.94,
+      "speaker": "Sherlock",
+      "en": "Apparently, it's going to save the world.",
+      "tr": "Görünüşe göre bu, dünyayı kurtaracakmış.",
+      "wordTimings": [
+        [
+          24.04,
+          24.248
+        ],
+        [
+          24.248,
+          24.352
+        ],
+        [
+          24.352,
+          24.49
+        ],
+        [
+          24.49,
+          24.575
+        ],
+        [
+          24.575,
+          24.697
+        ],
+        [
+          24.697,
+          24.801
+        ],
+        [
+          24.801,
+          24.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s4",
+      "startSec": 25,
+      "endSec": 26.32,
+      "speaker": "Sherlock",
+      "en": "Not sure how that could be true, but give me a moment.",
+      "tr": "Bunun nasıl doğru olabileceğinden emin değilim ama bana bir saniye ver.",
+      "wordTimings": [
+        [
+          25,
+          25.104
+        ],
+        [
+          25.104,
+          25.225
+        ],
+        [
+          25.225,
+          25.329
+        ],
+        [
+          25.329,
+          25.45
+        ],
+        [
+          25.45,
+          25.587
+        ],
+        [
+          25.587,
+          25.672
+        ],
+        [
+          25.672,
+          25.793
+        ],
+        [
+          25.793,
+          25.897
+        ],
+        [
+          25.897,
+          26.018
+        ],
+        [
+          26.018,
+          26.103
+        ],
+        [
+          26.103,
+          26.166
+        ],
+        [
+          26.166,
+          26.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s5",
+      "startSec": 26.48,
+      "endSec": 27.76,
+      "speaker": "Sherlock",
+      "en": "I've only been in the case for eight seconds.",
+      "tr": "Davanın üzerinde henüz sekiz saniyedir çalışıyorum.",
+      "wordTimings": [
+        [
+          26.48,
+          26.605
+        ],
+        [
+          26.605,
+          26.751
+        ],
+        [
+          26.751,
+          26.897
+        ],
+        [
+          26.897,
+          26.999
+        ],
+        [
+          26.999,
+          27.124
+        ],
+        [
+          27.124,
+          27.27
+        ],
+        [
+          27.27,
+          27.395
+        ],
+        [
+          27.395,
+          27.56
+        ],
+        [
+          27.56,
+          27.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s6",
+      "startSec": 31.76,
+      "endSec": 32.52,
+      "speaker": "Sherlock",
+      "en": "Oh, come on, it's not code.",
+      "tr": "Ah, hadi ama, bu bir şifre değil.",
+      "wordTimings": [
+        [
+          31.76,
+          31.864
+        ],
+        [
+          31.864,
+          32.013
+        ],
+        [
+          32.013,
+          32.117
+        ],
+        [
+          32.117,
+          32.244
+        ],
+        [
+          32.244,
+          32.371
+        ],
+        [
+          32.371,
+          32.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s7",
+      "startSec": 32.64,
+      "endSec": 34.28,
+      "speaker": "Sherlock",
+      "en": "These are seat allocations on a passenger jet.",
+      "tr": "Bunlar bir yolcu uçağındaki koltuk numaraları.",
+      "wordTimings": [
+        [
+          32.64,
+          32.859
+        ],
+        [
+          32.859,
+          33.025
+        ],
+        [
+          33.025,
+          33.218
+        ],
+        [
+          33.218,
+          33.569
+        ],
+        [
+          33.569,
+          33.704
+        ],
+        [
+          33.704,
+          33.804
+        ],
+        [
+          33.804,
+          34.114
+        ],
+        [
+          34.114,
+          34.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s8",
+      "startSec": 34.42,
+      "endSec": 36.85,
+      "speaker": "Sherlock",
+      "en": "Look, there's no letter I because it can be mistaken for a one.",
+      "tr": "Bak, I harfi yok çünkü 1 rakamıyla karıştırılabilir.",
+      "wordTimings": [
+        [
+          34.42,
+          34.609
+        ],
+        [
+          34.749,
+          34.987
+        ],
+        [
+          34.987,
+          35.12
+        ],
+        [
+          35.12,
+          35.358
+        ],
+        [
+          35.358,
+          35.456
+        ],
+        [
+          35.456,
+          35.717
+        ],
+        [
+          35.717,
+          35.85
+        ],
+        [
+          35.85,
+          36.012
+        ],
+        [
+          36.012,
+          36.145
+        ],
+        [
+          36.145,
+          36.428
+        ],
+        [
+          36.428,
+          36.59
+        ],
+        [
+          36.59,
+          36.688
+        ],
+        [
+          36.688,
+          36.85
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s9",
+      "startSec": 37.06,
+      "endSec": 39.32,
+      "speaker": "Sherlock",
+      "en": "No letters past K—width of the plane is the limit.",
+      "tr": "K'dan sonra harf yok; uçağın genişliği sınırı belirliyor.",
+      "wordTimings": [
+        [
+          37.06,
+          37.206
+        ],
+        [
+          37.206,
+          37.493
+        ],
+        [
+          37.493,
+          37.702
+        ],
+        [
+          37.702,
+          37.81
+        ],
+        [
+          37.96,
+          38.196
+        ],
+        [
+          38.196,
+          38.342
+        ],
+        [
+          38.342,
+          38.521
+        ],
+        [
+          38.521,
+          38.757
+        ],
+        [
+          38.757,
+          38.903
+        ],
+        [
+          38.903,
+          39.082
+        ],
+        [
+          39.082,
+          39.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s10",
+      "startSec": 39.46,
+      "endSec": 40.56,
+      "speaker": "Sherlock",
+      "en": "The numbers always appear randomly",
+      "tr": "Sayılar hep rastgele gibi görünür",
+      "wordTimings": [
+        [
+          39.46,
+          39.611
+        ],
+        [
+          39.611,
+          39.854
+        ],
+        [
+          39.854,
+          40.076
+        ],
+        [
+          40.076,
+          40.298
+        ],
+        [
+          40.298,
+          40.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s11",
+      "startSec": 41.61,
+      "endSec": 43.81,
+      "speaker": "Sherlock",
+      "en": "but the letters have little runs of sequence all over the place.",
+      "tr": "ama harfler her yerde küçük ardışık diziler oluşturuyor.",
+      "wordTimings": [
+        [
+          41.61,
+          41.762
+        ],
+        [
+          41.762,
+          41.914
+        ],
+        [
+          41.914,
+          42.159
+        ],
+        [
+          42.159,
+          42.337
+        ],
+        [
+          42.337,
+          42.56
+        ],
+        [
+          42.56,
+          42.738
+        ],
+        [
+          42.738,
+          42.862
+        ],
+        [
+          42.862,
+          43.127
+        ],
+        [
+          43.127,
+          43.279
+        ],
+        [
+          43.279,
+          43.457
+        ],
+        [
+          43.457,
+          43.609
+        ],
+        [
+          43.609,
+          43.81
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s12",
+      "startSec": 44.28,
+      "endSec": 45.3,
+      "speaker": "Sherlock",
+      "en": "And couples sitting together.",
+      "tr": "Ve yan yana oturan çiftler hâlindedir.",
+      "wordTimings": [
+        [
+          44.28,
+          44.451
+        ],
+        [
+          44.451,
+          44.726
+        ],
+        [
+          44.726,
+          45.001
+        ],
+        [
+          45.001,
+          45.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s13",
+      "startSec": 45.88,
+      "endSec": 49.68,
+      "speaker": "Sherlock",
+      "en": "Only a jumbo is wide enough to need the letter K, or rows past 55, which is why there's always an upstairs.",
+      "tr": "Sadece dev bir jumbo jet K harfine ya da 55'ten sonraki sıralara ihtiyaç duyacak kadar geniştir, bu yüzden her zaman üst katı vardır.",
+      "wordTimings": [
+        [
+          45.88,
+          46.05
+        ],
+        [
+          46.05,
+          46.138
+        ],
+        [
+          46.138,
+          46.33
+        ],
+        [
+          46.33,
+          46.449
+        ],
+        [
+          46.449,
+          46.619
+        ],
+        [
+          46.619,
+          46.832
+        ],
+        [
+          46.832,
+          46.951
+        ],
+        [
+          46.951,
+          47.121
+        ],
+        [
+          47.121,
+          47.266
+        ],
+        [
+          47.266,
+          47.479
+        ],
+        [
+          47.479,
+          47.567
+        ],
+        [
+          47.707,
+          47.826
+        ],
+        [
+          47.826,
+          47.996
+        ],
+        [
+          47.996,
+          48.166
+        ],
+        [
+          48.166,
+          48.285
+        ],
+        [
+          48.425,
+          48.617
+        ],
+        [
+          48.617,
+          48.736
+        ],
+        [
+          48.736,
+          48.881
+        ],
+        [
+          48.881,
+          49.094
+        ],
+        [
+          49.094,
+          49.307
+        ],
+        [
+          49.307,
+          49.426
+        ],
+        [
+          49.426,
+          49.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s14",
+      "startSec": 50.16,
+      "endSec": 52.62,
+      "speaker": "Sherlock",
+      "en": "There's a row 13, which eliminates the more superstitious airlines.",
+      "tr": "13. sıra da var, bu da daha batıl inançlı havayollarını eliyor.",
+      "wordTimings": [
+        [
+          50.16,
+          50.413
+        ],
+        [
+          50.413,
+          50.517
+        ],
+        [
+          50.517,
+          50.689
+        ],
+        [
+          50.689,
+          50.83
+        ],
+        [
+          50.97,
+          51.198
+        ],
+        [
+          51.198,
+          51.542
+        ],
+        [
+          51.542,
+          51.714
+        ],
+        [
+          51.714,
+          51.915
+        ],
+        [
+          51.915,
+          52.32
+        ],
+        [
+          52.32,
+          52.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s15",
+      "startSec": 52.96,
+      "endSec": 55.84,
+      "speaker": "Sherlock",
+      "en": "Then there's the style of the flight number—007—that eliminates a few more.",
+      "tr": "Sonra uçuş numarasının biçimi var—007—bu da birkaçını daha eliyor.",
+      "wordTimings": [
+        [
+          52.96,
+          53.141
+        ],
+        [
+          53.141,
+          53.368
+        ],
+        [
+          53.368,
+          53.523
+        ],
+        [
+          53.523,
+          53.728
+        ],
+        [
+          53.728,
+          53.855
+        ],
+        [
+          53.855,
+          54.01
+        ],
+        [
+          54.01,
+          54.237
+        ],
+        [
+          54.237,
+          54.464
+        ],
+        [
+          54.614,
+          54.769
+        ],
+        [
+          54.919,
+          55.1
+        ],
+        [
+          55.1,
+          55.409
+        ],
+        [
+          55.409,
+          55.503
+        ],
+        [
+          55.503,
+          55.658
+        ],
+        [
+          55.658,
+          55.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s16",
+      "startSec": 56.08,
+      "endSec": 59.4,
+      "speaker": "Sherlock",
+      "en": "And assuming a British point of origin, which would be logical, considering the original source of the information,",
+      "tr": "Bilginin asıl kaynağına bakarak kalkış noktasının İngiltere olduğunu varsayarsak,",
+      "wordTimings": [
+        [
+          56.08,
+          56.207
+        ],
+        [
+          56.207,
+          56.429
+        ],
+        [
+          56.429,
+          56.506
+        ],
+        [
+          56.506,
+          56.711
+        ],
+        [
+          56.711,
+          56.879
+        ],
+        [
+          56.879,
+          56.983
+        ],
+        [
+          56.983,
+          57.17
+        ],
+        [
+          57.31,
+          57.478
+        ],
+        [
+          57.478,
+          57.646
+        ],
+        [
+          57.646,
+          57.75
+        ],
+        [
+          57.75,
+          57.955
+        ],
+        [
+          58.095,
+          58.365
+        ],
+        [
+          58.365,
+          58.492
+        ],
+        [
+          58.492,
+          58.714
+        ],
+        [
+          58.714,
+          58.901
+        ],
+        [
+          58.901,
+          59.005
+        ],
+        [
+          59.005,
+          59.132
+        ],
+        [
+          59.132,
+          59.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s17",
+      "startSec": 59.62,
+      "endSec": 62.44,
+      "speaker": "Sherlock",
+      "en": "and assuming from the increased pressure on you, they think that the crisis is imminent,",
+      "tr": "ve senin üzerindeki baskının artmasından krizin an meselesi olduğunu çıkarsarsak,",
+      "wordTimings": [
+        [
+          59.62,
+          59.761
+        ],
+        [
+          59.761,
+          60.006
+        ],
+        [
+          60.006,
+          60.17
+        ],
+        [
+          60.17,
+          60.311
+        ],
+        [
+          60.311,
+          60.575
+        ],
+        [
+          60.575,
+          60.82
+        ],
+        [
+          60.82,
+          60.935
+        ],
+        [
+          60.935,
+          61.076
+        ],
+        [
+          61.216,
+          61.38
+        ],
+        [
+          61.38,
+          61.566
+        ],
+        [
+          61.566,
+          61.73
+        ],
+        [
+          61.73,
+          61.871
+        ],
+        [
+          61.871,
+          62.078
+        ],
+        [
+          62.078,
+          62.193
+        ],
+        [
+          62.193,
+          62.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s18",
+      "startSec": 62.6,
+      "endSec": 66.02,
+      "speaker": "Sherlock",
+      "en": "the only flight that matches all the criteria and departs within the week is the 6:30 to Baltimore,",
+      "tr": "tüm ölçütlere uyan ve bu hafta içinde kalkan tek uçuş 18:30 Baltimore uçağı,",
+      "wordTimings": [
+        [
+          62.6,
+          62.747
+        ],
+        [
+          62.747,
+          62.918
+        ],
+        [
+          62.918,
+          63.133
+        ],
+        [
+          63.133,
+          63.304
+        ],
+        [
+          63.304,
+          63.539
+        ],
+        [
+          63.539,
+          63.686
+        ],
+        [
+          63.686,
+          63.833
+        ],
+        [
+          63.833,
+          64.088
+        ],
+        [
+          64.088,
+          64.235
+        ],
+        [
+          64.235,
+          64.47
+        ],
+        [
+          64.47,
+          64.685
+        ],
+        [
+          64.685,
+          64.832
+        ],
+        [
+          64.832,
+          65.003
+        ],
+        [
+          65.003,
+          65.123
+        ],
+        [
+          65.123,
+          65.27
+        ],
+        [
+          65.27,
+          65.359
+        ],
+        [
+          65.509,
+          65.629
+        ],
+        [
+          65.629,
+          65.749
+        ],
+        [
+          65.749,
+          66.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s19",
+      "startSec": 66.58,
+      "endSec": 67.96,
+      "speaker": "Sherlock",
+      "en": "leaving from Heathrow Airport.",
+      "tr": "Heathrow Havalimanı'ndan kalkıyor.",
+      "wordTimings": [
+        [
+          66.58,
+          66.942
+        ],
+        [
+          66.942,
+          67.205
+        ],
+        [
+          67.205,
+          67.598
+        ],
+        [
+          67.598,
+          67.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s20",
+      "startSec": 70.06,
+      "endSec": 71.76,
+      "speaker": "Sherlock",
+      "en": "Please, don't feel obliged to tell me that was remarkable or amazing.",
+      "tr": "Lütfen bunun olağanüstü ya da inanılmaz olduğunu söylemek zorunda hissetmeyin.",
+      "wordTimings": [
+        [
+          70.06,
+          70.229
+        ],
+        [
+          70.229,
+          70.363
+        ],
+        [
+          70.363,
+          70.497
+        ],
+        [
+          70.497,
+          70.682
+        ],
+        [
+          70.682,
+          70.776
+        ],
+        [
+          70.776,
+          70.91
+        ],
+        [
+          70.91,
+          71.004
+        ],
+        [
+          71.004,
+          71.138
+        ],
+        [
+          71.138,
+          71.253
+        ],
+        [
+          71.253,
+          71.482
+        ],
+        [
+          71.482,
+          71.576
+        ],
+        [
+          71.576,
+          71.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s21",
+      "startSec": 72.04,
+      "endSec": 74.84,
+      "speaker": "Sherlock",
+      "en": "John's expressed that thought in every possible variant of the English language.",
+      "tr": "John bu düşünceyi İngilizcenin mümkün olan her varyasyonunda defalarca dile getirdi.",
+      "wordTimings": [
+        [
+          72.04,
+          72.263
+        ],
+        [
+          72.263,
+          72.578
+        ],
+        [
+          72.578,
+          72.775
+        ],
+        [
+          72.775,
+          73.046
+        ],
+        [
+          73.046,
+          73.184
+        ],
+        [
+          73.184,
+          73.407
+        ],
+        [
+          73.407,
+          73.7
+        ],
+        [
+          73.7,
+          73.971
+        ],
+        [
+          73.971,
+          74.109
+        ],
+        [
+          74.109,
+          74.278
+        ],
+        [
+          74.278,
+          74.549
+        ],
+        [
+          74.549,
+          74.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s22",
+      "startSec": 76.48,
+      "endSec": 80.62,
+      "speaker": "Irene Adler",
+      "en": "I would have you right here on this desk until you begged for mercy twice.",
+      "tr": "Seni tam burada, bu masanın üzerinde iki kez merhamet dileyene kadar kıvrandırırdım.",
+      "wordTimings": [
+        [
+          76.48,
+          76.626
+        ],
+        [
+          76.626,
+          76.945
+        ],
+        [
+          76.945,
+          77.226
+        ],
+        [
+          77.226,
+          77.467
+        ],
+        [
+          77.467,
+          77.786
+        ],
+        [
+          77.786,
+          78.067
+        ],
+        [
+          78.067,
+          78.264
+        ],
+        [
+          78.264,
+          78.545
+        ],
+        [
+          78.545,
+          78.826
+        ],
+        [
+          78.826,
+          79.145
+        ],
+        [
+          79.145,
+          79.386
+        ],
+        [
+          79.386,
+          79.74
+        ],
+        [
+          79.74,
+          79.981
+        ],
+        [
+          79.981,
+          80.3
+        ],
+        [
+          80.3,
+          80.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s23",
+      "startSec": 85.84,
+      "endSec": 87,
+      "speaker": "Sherlock",
+      "en": "John, please, can you check those flight schedules?",
+      "tr": "John, lütfen şu uçuş tarifelerini kontrol eder misin?",
+      "wordTimings": [
+        [
+          85.84,
+          85.967
+        ],
+        [
+          85.967,
+          86.127
+        ],
+        [
+          86.127,
+          86.236
+        ],
+        [
+          86.236,
+          86.345
+        ],
+        [
+          86.345,
+          86.489
+        ],
+        [
+          86.489,
+          86.633
+        ],
+        [
+          86.633,
+          86.793
+        ],
+        [
+          86.793,
+          87
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s24",
+      "startSec": 87.2,
+      "endSec": 87.72,
+      "speaker": "Sherlock",
+      "en": "We'll see if I'm",
+      "tr": "Bakalım haklı...",
+      "wordTimings": [
+        [
+          87.2,
+          87.36
+        ],
+        [
+          87.36,
+          87.497
+        ],
+        [
+          87.497,
+          87.609
+        ],
+        [
+          87.609,
+          87.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s25",
+      "startSec": 90.6,
+      "endSec": 92.32,
+      "speaker": "Sherlock",
+      "en": "Right. Yeah.",
+      "tr": "mıyım? Evet.",
+      "wordTimings": [
+        [
+          90.6,
+          91.418
+        ],
+        [
+          91.598,
+          92.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s26",
+      "startSec": 92.92,
+      "endSec": 94.04,
+      "speaker": "Mycroft",
+      "en": "I've never begged for mercy in my life.",
+      "tr": "Hayatımda hiç merhamet dilenmedim.",
+      "wordTimings": [
+        [
+          92.92,
+          93.046
+        ],
+        [
+          93.046,
+          93.212
+        ],
+        [
+          93.212,
+          93.396
+        ],
+        [
+          93.396,
+          93.522
+        ],
+        [
+          93.522,
+          93.688
+        ],
+        [
+          93.688,
+          93.791
+        ],
+        [
+          93.791,
+          93.894
+        ],
+        [
+          93.894,
+          94.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-08-s27",
+      "startSec": 94.38,
+      "endSec": 95.765,
+      "speaker": "Sherlock",
+      "en": "Twice. I'm right, I'm right.",
+      "tr": "İki kez. Haklıyım, haklıyım.",
+      "wordTimings": [
+        [
+          94.38,
+          94.631
+        ],
+        [
+          94.811,
+          94.967
+        ],
+        [
+          94.967,
+          95.218
+        ],
+        [
+          95.358,
+          95.514
+        ],
+        [
+          95.514,
+          95.765
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-ser-08-c1",
+      "startSec": 2.5,
+      "endSec": 18.5,
+      "kind": "reaction",
+      "en": "[Sherlock studies the coded phone text in rapid silence]",
+      "tr": "Sherlock telefondaki şifreli metni hızla zihninde çözer"
+    }
+  ]
+}

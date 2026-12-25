@@ -1,0 +1,2381 @@
+{
+  "id": "rm-ani-02",
+  "segments": [
+    {
+      "id": "rm-ani-02-s1",
+      "startSec": 0.48,
+      "endSec": 1.18,
+      "speaker": "Miles Morales",
+      "en": "Oh, hey!",
+      "tr": "Ah, selam!",
+      "wordTimings": [
+        [
+          0.48,
+          0.732
+        ],
+        [
+          0.872,
+          1.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s2",
+      "startSec": 1.96,
+      "endSec": 3.2,
+      "speaker": "The Spot",
+      "en": "Spider-Man! Oh, a super-villain!",
+      "tr": "Örümcek-Adam! Vay, süper kötü!",
+      "wordTimings": [
+        [
+          1.96,
+          2.279
+        ],
+        [
+          2.446,
+          2.585
+        ],
+        [
+          2.715,
+          2.818
+        ],
+        [
+          2.818,
+          3.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s3",
+      "startSec": 3.64,
+      "endSec": 5.66,
+      "speaker": "Miles Morales",
+      "en": "I mean, oh, a super-villain.",
+      "tr": "Yani, vay, bir süper kötü.",
+      "wordTimings": [
+        [
+          3.64,
+          3.834
+        ],
+        [
+          3.834,
+          4.208
+        ],
+        [
+          4.348,
+          4.61
+        ],
+        [
+          4.75,
+          4.944
+        ],
+        [
+          4.944,
+          5.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s4",
+      "startSec": 5.76,
+      "endSec": 6.74,
+      "speaker": "The Spot",
+      "en": "This is not what it looks like.",
+      "tr": "Göründüğü gibi değil.",
+      "wordTimings": [
+        [
+          5.76,
+          5.913
+        ],
+        [
+          5.913,
+          6.02
+        ],
+        [
+          6.02,
+          6.151
+        ],
+        [
+          6.151,
+          6.304
+        ],
+        [
+          6.304,
+          6.411
+        ],
+        [
+          6.411,
+          6.585
+        ],
+        [
+          6.585,
+          6.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s5",
+      "startSec": 7.68,
+      "endSec": 8.82,
+      "speaker": "Miles Morales",
+      "en": "Hey! Hey!",
+      "tr": "Hey! Hey!",
+      "wordTimings": [
+        [
+          7.68,
+          8.16
+        ],
+        [
+          8.34,
+          8.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s6",
+      "startSec": 9.2,
+      "endSec": 10.86,
+      "speaker": "Store Owner",
+      "en": "My kid goes here, man!",
+      "tr": "Benim çocuğum bu okula gidiyor dostum!",
+      "wordTimings": [
+        [
+          9.2,
+          9.441
+        ],
+        [
+          9.441,
+          9.736
+        ],
+        [
+          9.736,
+          10.08
+        ],
+        [
+          10.08,
+          10.424
+        ],
+        [
+          10.564,
+          10.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s7",
+      "startSec": 11.4,
+      "endSec": 11.975,
+      "speaker": "Store Owner",
+      "en": "This is a disaster!",
+      "tr": "Burası tam bir felaket!",
+      "wordTimings": [
+        [
+          11.4,
+          11.555
+        ],
+        [
+          11.555,
+          11.664
+        ],
+        [
+          11.664,
+          11.744
+        ],
+        [
+          11.744,
+          11.975
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s8",
+      "startSec": 12.64,
+      "endSec": 13.16,
+      "speaker": "Store Owner",
+      "en": "I'm on the PTA!",
+      "tr": "Okul aile birliğindeyim ben!",
+      "wordTimings": [
+        [
+          12.64,
+          12.757
+        ],
+        [
+          12.757,
+          12.874
+        ],
+        [
+          12.874,
+          13.017
+        ],
+        [
+          13.017,
+          13.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s9",
+      "startSec": 13.66,
+      "endSec": 15.5,
+      "speaker": "Store Owner",
+      "en": "You know how many lemon bars I gotta make for that?",
+      "tr": "Bunun için kaç tepsi limonlu bar yapmam gerekiyor biliyor musun?",
+      "wordTimings": [
+        [
+          13.66,
+          13.812
+        ],
+        [
+          13.812,
+          13.99
+        ],
+        [
+          13.99,
+          14.142
+        ],
+        [
+          14.142,
+          14.32
+        ],
+        [
+          14.32,
+          14.521
+        ],
+        [
+          14.521,
+          14.699
+        ],
+        [
+          14.699,
+          14.791
+        ],
+        [
+          14.791,
+          14.992
+        ],
+        [
+          14.992,
+          15.17
+        ],
+        [
+          15.17,
+          15.322
+        ],
+        [
+          15.322,
+          15.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s10",
+      "startSec": 15.78,
+      "endSec": 17.9,
+      "speaker": "The Spot",
+      "en": "You left in the middle of a fight, you know.",
+      "tr": "Dövüşün ortasında çekip gittin, biliyorsun.",
+      "wordTimings": [
+        [
+          15.78,
+          15.971
+        ],
+        [
+          15.971,
+          16.194
+        ],
+        [
+          16.194,
+          16.35
+        ],
+        [
+          16.35,
+          16.541
+        ],
+        [
+          16.541,
+          16.821
+        ],
+        [
+          16.821,
+          16.977
+        ],
+        [
+          16.977,
+          17.093
+        ],
+        [
+          17.093,
+          17.345
+        ],
+        [
+          17.485,
+          17.676
+        ],
+        [
+          17.676,
+          17.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s11",
+      "startSec": 18.24,
+      "endSec": 21.72,
+      "speaker": "The Spot",
+      "en": "Are you serious? You wouldn't even consider me a super-villain? Just a little bug?",
+      "tr": "Ciddi misin? Beni bir süper kötü bile saymaz mısın? Sadece küçük bir böcek mi?",
+      "wordTimings": [
+        [
+          18.24,
+          18.423
+        ],
+        [
+          18.423,
+          18.606
+        ],
+        [
+          18.606,
+          18.901
+        ],
+        [
+          19.081,
+          19.264
+        ],
+        [
+          19.264,
+          19.559
+        ],
+        [
+          19.559,
+          19.773
+        ],
+        [
+          19.773,
+          20.092
+        ],
+        [
+          20.092,
+          20.242
+        ],
+        [
+          20.242,
+          20.353
+        ],
+        [
+          20.353,
+          20.763
+        ],
+        [
+          20.943,
+          21.157
+        ],
+        [
+          21.157,
+          21.268
+        ],
+        [
+          21.268,
+          21.537
+        ],
+        [
+          21.537,
+          21.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s12",
+      "startSec": 22.28,
+      "endSec": 24,
+      "speaker": "The Spot",
+      "en": "Yeah, you got me real good back there.",
+      "tr": "Evet, az önce beni fena yakaladın.",
+      "wordTimings": [
+        [
+          22.28,
+          22.489
+        ],
+        [
+          22.629,
+          22.808
+        ],
+        [
+          22.808,
+          22.987
+        ],
+        [
+          22.987,
+          23.134
+        ],
+        [
+          23.134,
+          23.343
+        ],
+        [
+          23.343,
+          23.552
+        ],
+        [
+          23.552,
+          23.761
+        ],
+        [
+          23.761,
+          24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s13",
+      "startSec": 24.24,
+      "endSec": 30.6,
+      "speaker": "The Spot",
+      "en": "I know, barely a villain of the week, right? Soon you'll realize I'm your greatest foe.",
+      "tr": "Biliyorum, haftanın kötüsü bile sayılmaz, değil mi? Yakında en büyük düşmanın olduğumu anlayacaksın.",
+      "wordTimings": [
+        [
+          24.24,
+          24.432
+        ],
+        [
+          24.432,
+          24.802
+        ],
+        [
+          24.942,
+          25.408
+        ],
+        [
+          25.408,
+          25.6
+        ],
+        [
+          25.6,
+          26.11
+        ],
+        [
+          26.11,
+          26.37
+        ],
+        [
+          26.37,
+          26.688
+        ],
+        [
+          26.688,
+          27.058
+        ],
+        [
+          27.198,
+          27.618
+        ],
+        [
+          27.798,
+          28.168
+        ],
+        [
+          28.168,
+          28.588
+        ],
+        [
+          28.588,
+          29.098
+        ],
+        [
+          29.098,
+          29.358
+        ],
+        [
+          29.358,
+          29.728
+        ],
+        [
+          29.728,
+          30.281
+        ],
+        [
+          30.281,
+          30.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s14",
+      "startSec": 31.09,
+      "endSec": 32.9,
+      "speaker": "Miles Morales",
+      "en": "He's under control!",
+      "tr": "Kontrol altında!",
+      "wordTimings": [
+        [
+          31.09,
+          31.551
+        ],
+        [
+          31.551,
+          32.16
+        ],
+        [
+          32.16,
+          32.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s15",
+      "startSec": 38.23,
+      "endSec": 39.85,
+      "speaker": "The Spot",
+      "en": "I'm very cold.",
+      "tr": "Çok üşüyorum.",
+      "wordTimings": [
+        [
+          38.23,
+          38.65
+        ],
+        [
+          38.65,
+          39.25
+        ],
+        [
+          39.25,
+          39.85
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s16",
+      "startSec": 40,
+      "endSec": 41.66,
+      "speaker": "The Spot",
+      "en": "Of course we end up back here.",
+      "tr": "Elbette yine buraya döndük.",
+      "wordTimings": [
+        [
+          40,
+          40.187
+        ],
+        [
+          40.187,
+          40.523
+        ],
+        [
+          40.523,
+          40.71
+        ],
+        [
+          40.71,
+          40.939
+        ],
+        [
+          40.939,
+          41.126
+        ],
+        [
+          41.126,
+          41.393
+        ],
+        [
+          41.393,
+          41.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s17",
+      "startSec": 42.09,
+      "endSec": 42.99,
+      "speaker": "The Spot",
+      "en": "Just like my son!",
+      "tr": "Tıpkı oğlum gibi!",
+      "wordTimings": [
+        [
+          42.09,
+          42.343
+        ],
+        [
+          42.343,
+          42.596
+        ],
+        [
+          42.596,
+          42.773
+        ],
+        [
+          42.773,
+          42.99
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s18",
+      "startSec": 43.21,
+      "endSec": 43.73,
+      "speaker": "Miles Morales",
+      "en": "I am?",
+      "tr": "Öyle miyim?",
+      "wordTimings": [
+        [
+          43.21,
+          43.431
+        ],
+        [
+          43.431,
+          43.73
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s19",
+      "startSec": 44.64,
+      "endSec": 46.07,
+      "speaker": "The Spot",
+      "en": "That's so silly, I would...",
+      "tr": "Bu çok saçma, ben...",
+      "wordTimings": [
+        [
+          44.64,
+          44.956
+        ],
+        [
+          44.956,
+          45.152
+        ],
+        [
+          45.152,
+          45.468
+        ],
+        [
+          45.608,
+          45.753
+        ],
+        [
+          45.753,
+          46.07
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s20",
+      "startSec": 46.88,
+      "endSec": 48.86,
+      "speaker": "The Spot",
+      "en": "Imagine that. Back where it all started!",
+      "tr": "Düşünsene. Her şeyin başladığı yere geri döndük!",
+      "wordTimings": [
+        [
+          46.88,
+          47.213
+        ],
+        [
+          47.213,
+          47.455
+        ],
+        [
+          47.635,
+          47.877
+        ],
+        [
+          47.877,
+          48.151
+        ],
+        [
+          48.151,
+          48.32
+        ],
+        [
+          48.32,
+          48.527
+        ],
+        [
+          48.527,
+          48.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s21",
+      "startSec": 49.22,
+      "endSec": 49.74,
+      "speaker": "Miles Morales",
+      "en": "No!",
+      "tr": "Hayır!",
+      "wordTimings": [
+        [
+          49.22,
+          49.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s22",
+      "startSec": 49.9,
+      "endSec": 50.42,
+      "speaker": "Miles Morales",
+      "en": "No!",
+      "tr": "Hayır!",
+      "wordTimings": [
+        [
+          49.9,
+          50.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s23",
+      "startSec": 52.44,
+      "endSec": 54.22,
+      "speaker": "The Spot",
+      "en": "The crucible of our connection!",
+      "tr": "Bağlantımızın doğduğu potadayız!",
+      "wordTimings": [
+        [
+          52.44,
+          52.712
+        ],
+        [
+          52.712,
+          53.185
+        ],
+        [
+          53.185,
+          53.407
+        ],
+        [
+          53.407,
+          53.679
+        ],
+        [
+          53.679,
+          54.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s24",
+      "startSec": 55.62,
+      "endSec": 56.84,
+      "speaker": "Miles Morales",
+      "en": "Hey, don't try to wow me.",
+      "tr": "Hey, beni etkilemeye çalışma.",
+      "wordTimings": [
+        [
+          55.62,
+          55.806
+        ],
+        [
+          55.946,
+          56.163
+        ],
+        [
+          56.163,
+          56.349
+        ],
+        [
+          56.349,
+          56.501
+        ],
+        [
+          56.501,
+          56.687
+        ],
+        [
+          56.687,
+          56.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s25",
+      "startSec": 65.74,
+      "endSec": 67.08,
+      "speaker": "The Spot",
+      "en": "Is it all coming back to you?",
+      "tr": "Her şey yavaş yavaş aklına geliyor mu?",
+      "wordTimings": [
+        [
+          65.74,
+          65.895
+        ],
+        [
+          65.895,
+          66.05
+        ],
+        [
+          66.05,
+          66.239
+        ],
+        [
+          66.239,
+          66.516
+        ],
+        [
+          66.516,
+          66.737
+        ],
+        [
+          66.737,
+          66.892
+        ],
+        [
+          66.892,
+          67.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s26",
+      "startSec": 67.4,
+      "endSec": 69.32,
+      "speaker": "The Spot",
+      "en": "Talking about its creation event.",
+      "tr": "Doğuş anından bahsediyorum.",
+      "wordTimings": [
+        [
+          67.4,
+          67.841
+        ],
+        [
+          67.841,
+          68.204
+        ],
+        [
+          68.204,
+          68.479
+        ],
+        [
+          68.479,
+          68.957
+        ],
+        [
+          68.957,
+          69.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s27",
+      "startSec": 70.46,
+      "endSec": 71,
+      "speaker": "Miles Morales",
+      "en": "What?",
+      "tr": "Ne?",
+      "wordTimings": [
+        [
+          70.46,
+          71
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s28",
+      "startSec": 73.12,
+      "endSec": 73.64,
+      "speaker": "The Spot",
+      "en": "Huh?",
+      "tr": "Hı?",
+      "wordTimings": [
+        [
+          73.12,
+          73.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s29",
+      "startSec": 74.58,
+      "endSec": 76.04,
+      "speaker": "Miles Morales",
+      "en": "Yeah. Okay, we got cut off.",
+      "tr": "Evet. Tamam, bağlantımız koptu.",
+      "wordTimings": [
+        [
+          74.58,
+          74.796
+        ],
+        [
+          74.976,
+          75.192
+        ],
+        [
+          75.332,
+          75.484
+        ],
+        [
+          75.484,
+          75.669
+        ],
+        [
+          75.669,
+          75.854
+        ],
+        [
+          75.854,
+          76.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s30",
+      "startSec": 76.18,
+      "endSec": 76.7,
+      "speaker": "Miles Morales",
+      "en": "You see something?",
+      "tr": "Bir şey mi görüyorsun?",
+      "wordTimings": [
+        [
+          76.18,
+          76.314
+        ],
+        [
+          76.314,
+          76.448
+        ],
+        [
+          76.448,
+          76.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s31",
+      "startSec": 78.04,
+      "endSec": 80.12,
+      "speaker": "Miles Morales",
+      "en": "Nothing, it's just a spot on the map.",
+      "tr": "Hiçbir şey, sadece haritada bir nokta.",
+      "wordTimings": [
+        [
+          78.04,
+          78.413
+        ],
+        [
+          78.553,
+          78.785
+        ],
+        [
+          78.785,
+          79.056
+        ],
+        [
+          79.056,
+          79.196
+        ],
+        [
+          79.196,
+          79.467
+        ],
+        [
+          79.467,
+          79.657
+        ],
+        [
+          79.657,
+          79.889
+        ],
+        [
+          79.889,
+          80.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s32",
+      "startSec": 82.24,
+      "endSec": 82.8,
+      "speaker": "Miles Morales",
+      "en": "Oh!",
+      "tr": "Ah!",
+      "wordTimings": [
+        [
+          82.24,
+          82.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s33",
+      "startSec": 84.36,
+      "endSec": 85.9,
+      "speaker": "Miles Morales",
+      "en": "Yeah, I'm coming in the middle of something.",
+      "tr": "Evet, tam bir şeyin ortasına daldım.",
+      "wordTimings": [
+        [
+          84.36,
+          84.533
+        ],
+        [
+          84.673,
+          84.794
+        ],
+        [
+          84.794,
+          85.012
+        ],
+        [
+          85.012,
+          85.133
+        ],
+        [
+          85.133,
+          85.282
+        ],
+        [
+          85.282,
+          85.5
+        ],
+        [
+          85.5,
+          85.621
+        ],
+        [
+          85.621,
+          85.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s34",
+      "startSec": 87.46,
+      "endSec": 88.68,
+      "speaker": "The Spot",
+      "en": "Destiny brought us here.",
+      "tr": "Kader bizi buraya getirdi.",
+      "wordTimings": [
+        [
+          87.46,
+          87.837
+        ],
+        [
+          87.837,
+          88.214
+        ],
+        [
+          88.214,
+          88.406
+        ],
+        [
+          88.406,
+          88.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s35",
+      "startSec": 89.28,
+      "endSec": 90.54,
+      "speaker": "The Spot",
+      "en": "You see now, don't you?",
+      "tr": "Artık anlıyorsun, değil mi?",
+      "wordTimings": [
+        [
+          89.28,
+          89.497
+        ],
+        [
+          89.497,
+          89.714
+        ],
+        [
+          89.714,
+          89.931
+        ],
+        [
+          90.071,
+          90.324
+        ],
+        [
+          90.324,
+          90.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s36",
+      "startSec": 90.96,
+      "endSec": 92.194,
+      "speaker": "Miles Morales",
+      "en": "I really don't.",
+      "tr": "Gerçekten anlamıyorum.",
+      "wordTimings": [
+        [
+          90.96,
+          91.191
+        ],
+        [
+          91.191,
+          91.75
+        ],
+        [
+          91.75,
+          92.194
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s37",
+      "startSec": 92.234,
+      "endSec": 93.88,
+      "speaker": "The Spot",
+      "en": "I am your nemesis.",
+      "tr": "Ben senin baş düşmanınım.",
+      "wordTimings": [
+        [
+          92.234,
+          92.472
+        ],
+        [
+          92.472,
+          92.793
+        ],
+        [
+          92.793,
+          93.25
+        ],
+        [
+          93.25,
+          93.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s38",
+      "startSec": 94.06,
+      "endSec": 96,
+      "speaker": "The Spot",
+      "en": "You are not human.",
+      "tr": "Sen insan bile değilsin.",
+      "wordTimings": [
+        [
+          94.06,
+          94.509
+        ],
+        [
+          94.509,
+          94.958
+        ],
+        [
+          94.958,
+          95.407
+        ],
+        [
+          95.407,
+          96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s39",
+      "startSec": 96.56,
+      "endSec": 97.66,
+      "speaker": "The Spot",
+      "en": "You can't contain the Spot.",
+      "tr": "Spot'u durduramazsın.",
+      "wordTimings": [
+        [
+          96.56,
+          96.745
+        ],
+        [
+          96.745,
+          96.961
+        ],
+        [
+          96.961,
+          97.259
+        ],
+        [
+          97.259,
+          97.444
+        ],
+        [
+          97.444,
+          97.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s40",
+      "startSec": 99.26,
+      "endSec": 101.4,
+      "speaker": "The Spot",
+      "en": "You really don't remember what you did to me?",
+      "tr": "Bana yaptıklarını gerçekten hatırlamıyor musun?",
+      "wordTimings": [
+        [
+          99.26,
+          99.47
+        ],
+        [
+          99.47,
+          99.779
+        ],
+        [
+          99.779,
+          100.024
+        ],
+        [
+          100.024,
+          100.39
+        ],
+        [
+          100.39,
+          100.635
+        ],
+        [
+          100.635,
+          100.845
+        ],
+        [
+          100.845,
+          101.055
+        ],
+        [
+          101.055,
+          101.227
+        ],
+        [
+          101.227,
+          101.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s41",
+      "startSec": 102.02,
+      "endSec": 102.88,
+      "speaker": "The Spot",
+      "en": "What I did for you?",
+      "tr": "Benim senin için yaptıklarımı?",
+      "wordTimings": [
+        [
+          102.02,
+          102.23
+        ],
+        [
+          102.23,
+          102.339
+        ],
+        [
+          102.339,
+          102.519
+        ],
+        [
+          102.519,
+          102.699
+        ],
+        [
+          102.699,
+          102.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s42",
+      "startSec": 103.14,
+      "endSec": 104.047,
+      "speaker": "Miles Morales",
+      "en": "Uh... no.",
+      "tr": "Iı... hayır.",
+      "wordTimings": [
+        [
+          103.14,
+          103.504
+        ],
+        [
+          103.684,
+          104.047
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s43",
+      "startSec": 104.087,
+      "endSec": 105.9,
+      "speaker": "The Spot",
+      "en": "I worked at Alchemax.",
+      "tr": "Alchemax'te çalışıyordum.",
+      "wordTimings": [
+        [
+          104.087,
+          104.324
+        ],
+        [
+          104.324,
+          104.898
+        ],
+        [
+          104.898,
+          105.218
+        ],
+        [
+          105.218,
+          105.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s44",
+      "startSec": 106.2,
+      "endSec": 111.14,
+      "speaker": "The Spot",
+      "en": "I ran a test on this collider that brought a spider here from another dimension.",
+      "tr": "Başka bir boyuttan bir örümcek getiren bu çarpıştırıcıda bir deney yaptım.",
+      "wordTimings": [
+        [
+          106.2,
+          106.368
+        ],
+        [
+          106.368,
+          106.646
+        ],
+        [
+          106.646,
+          106.814
+        ],
+        [
+          106.814,
+          107.138
+        ],
+        [
+          107.138,
+          107.365
+        ],
+        [
+          107.365,
+          107.689
+        ],
+        [
+          107.689,
+          108.173
+        ],
+        [
+          108.173,
+          108.497
+        ],
+        [
+          108.497,
+          108.944
+        ],
+        [
+          108.944,
+          109.112
+        ],
+        [
+          109.112,
+          109.52
+        ],
+        [
+          109.52,
+          109.844
+        ],
+        [
+          109.844,
+          110.168
+        ],
+        [
+          110.168,
+          110.615
+        ],
+        [
+          110.615,
+          111.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s45",
+      "startSec": 111.98,
+      "endSec": 113.76,
+      "speaker": "The Spot",
+      "en": "42. Its home dimension.",
+      "tr": "42. Kendi evreni.",
+      "wordTimings": [
+        [
+          111.98,
+          112.249
+        ],
+        [
+          112.429,
+          112.759
+        ],
+        [
+          112.759,
+          113.143
+        ],
+        [
+          113.143,
+          113.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s46",
+      "startSec": 114.12,
+      "endSec": 117.3,
+      "speaker": "The Spot",
+      "en": "It escaped, and it bit you.",
+      "tr": "Kaçtı ve seni ısırdı.",
+      "wordTimings": [
+        [
+          114.12,
+          114.518
+        ],
+        [
+          114.518,
+          115.301
+        ],
+        [
+          115.441,
+          115.928
+        ],
+        [
+          115.928,
+          116.326
+        ],
+        [
+          116.326,
+          116.813
+        ],
+        [
+          116.813,
+          117.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s47",
+      "startSec": 118.14,
+      "endSec": 120.96,
+      "speaker": "The Spot",
+      "en": "My spider made you Spider-Man.",
+      "tr": "Benim örümceğim seni Örümcek-Adam yaptı.",
+      "wordTimings": [
+        [
+          118.14,
+          118.505
+        ],
+        [
+          118.505,
+          119.16
+        ],
+        [
+          119.16,
+          119.68
+        ],
+        [
+          119.68,
+          120.126
+        ],
+        [
+          120.126,
+          120.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s48",
+      "startSec": 121.587,
+      "endSec": 122.087,
+      "speaker": "Miles Morales",
+      "en": "What?",
+      "tr": "Ne?",
+      "wordTimings": [
+        [
+          121.587,
+          122.087
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s49",
+      "startSec": 122.127,
+      "endSec": 124.26,
+      "speaker": "The Spot",
+      "en": "You ran through the cafeteria.",
+      "tr": "Kafeteryanın içinden koştun.",
+      "wordTimings": [
+        [
+          122.127,
+          122.456
+        ],
+        [
+          122.456,
+          122.785
+        ],
+        [
+          122.785,
+          123.314
+        ],
+        [
+          123.314,
+          123.643
+        ],
+        [
+          123.643,
+          124.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s50",
+      "startSec": 124.46,
+      "endSec": 125.88,
+      "speaker": "The Spot",
+      "en": "You hit me with a bagel!",
+      "tr": "Bana bir simit fırlattın!",
+      "wordTimings": [
+        [
+          124.46,
+          124.7
+        ],
+        [
+          124.7,
+          124.94
+        ],
+        [
+          124.94,
+          125.136
+        ],
+        [
+          125.136,
+          125.416
+        ],
+        [
+          125.416,
+          125.561
+        ],
+        [
+          125.561,
+          125.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s51",
+      "startSec": 126.58,
+      "endSec": 127.1,
+      "speaker": "Miles Morales",
+      "en": "Ah!",
+      "tr": "Ah!",
+      "wordTimings": [
+        [
+          126.58,
+          127.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s52",
+      "startSec": 127.36,
+      "endSec": 130.04,
+      "speaker": "Miles Morales",
+      "en": "I hit a lot of different villains with a lot of different foods.",
+      "tr": "Pek çok farklı kötüye pek çok farklı yiyecek fırlattım.",
+      "wordTimings": [
+        [
+          127.36,
+          127.473
+        ],
+        [
+          127.473,
+          127.659
+        ],
+        [
+          127.659,
+          127.772
+        ],
+        [
+          127.772,
+          127.958
+        ],
+        [
+          127.958,
+          128.11
+        ],
+        [
+          128.11,
+          128.458
+        ],
+        [
+          128.458,
+          128.782
+        ],
+        [
+          128.782,
+          128.999
+        ],
+        [
+          128.999,
+          129.112
+        ],
+        [
+          129.112,
+          129.298
+        ],
+        [
+          129.298,
+          129.45
+        ],
+        [
+          129.45,
+          129.798
+        ],
+        [
+          129.798,
+          130.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s53",
+      "startSec": 130.28,
+      "endSec": 133.28,
+      "speaker": "The Spot",
+      "en": "Make your flippy, little sassy jokes.",
+      "tr": "Yap bakalım o havalı, küstah şakalarını.",
+      "wordTimings": [
+        [
+          130.28,
+          130.702
+        ],
+        [
+          130.702,
+          131.124
+        ],
+        [
+          131.124,
+          131.655
+        ],
+        [
+          131.795,
+          132.326
+        ],
+        [
+          132.326,
+          132.804
+        ],
+        [
+          132.804,
+          133.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s54",
+      "startSec": 133.72,
+      "endSec": 134.76,
+      "speaker": "The Spot",
+      "en": "Everyone loves them.",
+      "tr": "Herkes bayılıyor onlara.",
+      "wordTimings": [
+        [
+          133.72,
+          134.148
+        ],
+        [
+          134.148,
+          134.473
+        ],
+        [
+          134.473,
+          134.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s55",
+      "startSec": 135.18,
+      "endSec": 139.36,
+      "speaker": "The Spot",
+      "en": "But no one knows what it feels like to be on the other side of them.",
+      "tr": "Ama kimse onların hedefinde olmanın nasıl bir his olduğunu bilmiyor.",
+      "wordTimings": [
+        [
+          135.18,
+          135.433
+        ],
+        [
+          135.433,
+          135.64
+        ],
+        [
+          135.64,
+          135.893
+        ],
+        [
+          135.893,
+          136.227
+        ],
+        [
+          136.227,
+          136.522
+        ],
+        [
+          136.522,
+          136.729
+        ],
+        [
+          136.729,
+          137.063
+        ],
+        [
+          137.063,
+          137.358
+        ],
+        [
+          137.358,
+          137.565
+        ],
+        [
+          137.565,
+          137.772
+        ],
+        [
+          137.772,
+          137.979
+        ],
+        [
+          137.979,
+          138.232
+        ],
+        [
+          138.232,
+          138.566
+        ],
+        [
+          138.566,
+          138.861
+        ],
+        [
+          138.861,
+          139.068
+        ],
+        [
+          139.068,
+          139.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s56",
+      "startSec": 139.74,
+      "endSec": 141.08,
+      "speaker": "Miles Morales",
+      "en": "I'm just trying to lighten the mood.",
+      "tr": "Sadece ortamı biraz yumuşatmaya çalışıyorum.",
+      "wordTimings": [
+        [
+          139.74,
+          139.876
+        ],
+        [
+          139.876,
+          140.07
+        ],
+        [
+          140.07,
+          140.315
+        ],
+        [
+          140.315,
+          140.451
+        ],
+        [
+          140.451,
+          140.719
+        ],
+        [
+          140.719,
+          140.886
+        ],
+        [
+          140.886,
+          141.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s57",
+      "startSec": 141.24,
+      "endSec": 142.38,
+      "speaker": "The Spot",
+      "en": "I created you.",
+      "tr": "Seni ben yarattım.",
+      "wordTimings": [
+        [
+          141.24,
+          141.455
+        ],
+        [
+          141.455,
+          142.025
+        ],
+        [
+          142.025,
+          142.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s58",
+      "startSec": 143.22,
+      "endSec": 144.56,
+      "speaker": "Miles Morales",
+      "en": "You created me.",
+      "tr": "Beni de sen yarattın.",
+      "wordTimings": [
+        [
+          143.22,
+          143.611
+        ],
+        [
+          143.611,
+          144.24
+        ],
+        [
+          144.24,
+          144.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s59",
+      "startSec": 145.06,
+      "endSec": 146.22,
+      "speaker": "Bystander",
+      "en": "Spider-Man? What did you do to that guy?",
+      "tr": "Örümcek-Adam? O adama ne yaptın?",
+      "wordTimings": [
+        [
+          145.06,
+          145.305
+        ],
+        [
+          145.305,
+          145.458
+        ],
+        [
+          145.458,
+          145.589
+        ],
+        [
+          145.589,
+          145.72
+        ],
+        [
+          145.72,
+          145.827
+        ],
+        [
+          145.827,
+          145.934
+        ],
+        [
+          145.934,
+          146.087
+        ],
+        [
+          146.087,
+          146.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s60",
+      "startSec": 146.34,
+      "endSec": 148,
+      "speaker": "Miles Morales",
+      "en": "I didn't. He's talking crazy.",
+      "tr": "Hayır. Saçmalıyor.",
+      "wordTimings": [
+        [
+          146.34,
+          146.493
+        ],
+        [
+          146.493,
+          146.827
+        ],
+        [
+          147.007,
+          147.26
+        ],
+        [
+          147.26,
+          147.666
+        ],
+        [
+          147.666,
+          148
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s61",
+      "startSec": 148.24,
+      "endSec": 150.88,
+      "speaker": "The Spot",
+      "en": "I was in that collider room when you blew it up!",
+      "tr": "Sen orayı havaya uçurduğunda ben o çarpıştırıcı odasındaydım!",
+      "wordTimings": [
+        [
+          148.24,
+          148.379
+        ],
+        [
+          148.379,
+          148.609
+        ],
+        [
+          148.609,
+          148.797
+        ],
+        [
+          148.797,
+          149.066
+        ],
+        [
+          149.066,
+          149.467
+        ],
+        [
+          149.467,
+          149.736
+        ],
+        [
+          149.736,
+          150.005
+        ],
+        [
+          150.005,
+          150.235
+        ],
+        [
+          150.235,
+          150.504
+        ],
+        [
+          150.504,
+          150.692
+        ],
+        [
+          150.692,
+          150.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s62",
+      "startSec": 159.96,
+      "endSec": 160.72,
+      "speaker": "The Spot",
+      "en": "Because of you,",
+      "tr": "Senin yüzünden,",
+      "wordTimings": [
+        [
+          159.96,
+          160.317
+        ],
+        [
+          160.317,
+          160.498
+        ],
+        [
+          160.498,
+          160.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s63",
+      "startSec": 161.88,
+      "endSec": 168.56,
+      "speaker": "The Spot",
+      "en": "I lost my job, my life, my face, my family won't even look at me.",
+      "tr": "İşimi, hayatımı, yüzümü kaybettim; ailem yüzüme bile bakamıyor.",
+      "wordTimings": [
+        [
+          161.88,
+          162.133
+        ],
+        [
+          162.133,
+          162.621
+        ],
+        [
+          162.621,
+          162.963
+        ],
+        [
+          162.963,
+          163.381
+        ],
+        [
+          163.521,
+          163.863
+        ],
+        [
+          163.863,
+          164.351
+        ],
+        [
+          164.491,
+          164.833
+        ],
+        [
+          164.833,
+          165.321
+        ],
+        [
+          165.461,
+          165.803
+        ],
+        [
+          165.803,
+          166.416
+        ],
+        [
+          166.416,
+          166.904
+        ],
+        [
+          166.904,
+          167.392
+        ],
+        [
+          167.392,
+          167.88
+        ],
+        [
+          167.88,
+          168.222
+        ],
+        [
+          168.222,
+          168.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s64",
+      "startSec": 168.98,
+      "endSec": 170.58,
+      "speaker": "The Spot",
+      "en": "I made you into a hero.",
+      "tr": "Ben seni kahraman yaptım.",
+      "wordTimings": [
+        [
+          168.98,
+          169.15
+        ],
+        [
+          169.15,
+          169.477
+        ],
+        [
+          169.477,
+          169.757
+        ],
+        [
+          169.757,
+          170.084
+        ],
+        [
+          170.084,
+          170.254
+        ],
+        [
+          170.254,
+          170.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s65",
+      "startSec": 170.92,
+      "endSec": 172.06,
+      "speaker": "The Spot",
+      "en": "You made me into this.",
+      "tr": "Sen beni buna dönüştürdün.",
+      "wordTimings": [
+        [
+          170.92,
+          171.134
+        ],
+        [
+          171.134,
+          171.384
+        ],
+        [
+          171.384,
+          171.559
+        ],
+        [
+          171.559,
+          171.809
+        ],
+        [
+          171.809,
+          172.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s66",
+      "startSec": 172.74,
+      "endSec": 173.46,
+      "speaker": "The Spot",
+      "en": "Look at me.",
+      "tr": "Bana bak.",
+      "wordTimings": [
+        [
+          172.74,
+          173.04
+        ],
+        [
+          173.04,
+          173.25
+        ],
+        [
+          173.25,
+          173.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s67",
+      "startSec": 174.02,
+      "endSec": 175.64,
+      "speaker": "The Spot",
+      "en": "You did this to me.",
+      "tr": "Bunu bana sen yaptın.",
+      "wordTimings": [
+        [
+          174.02,
+          174.357
+        ],
+        [
+          174.357,
+          174.694
+        ],
+        [
+          174.694,
+          175.088
+        ],
+        [
+          175.088,
+          175.364
+        ],
+        [
+          175.364,
+          175.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s68",
+      "startSec": 176.2,
+      "endSec": 177,
+      "speaker": "The Spot",
+      "en": "Look at me.",
+      "tr": "Bana bak.",
+      "wordTimings": [
+        [
+          176.2,
+          176.533
+        ],
+        [
+          176.533,
+          176.766
+        ],
+        [
+          176.766,
+          177
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s69",
+      "startSec": 177.48,
+      "endSec": 178.98,
+      "speaker": "The Spot",
+      "en": "How could you do this to me?",
+      "tr": "Bunu bana nasıl yapabildin?",
+      "wordTimings": [
+        [
+          177.48,
+          177.696
+        ],
+        [
+          177.696,
+          177.982
+        ],
+        [
+          177.982,
+          178.198
+        ],
+        [
+          178.198,
+          178.375
+        ],
+        [
+          178.375,
+          178.627
+        ],
+        [
+          178.627,
+          178.804
+        ],
+        [
+          178.804,
+          178.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s70",
+      "startSec": 179.86,
+      "endSec": 180.52,
+      "speaker": "Miles Morales",
+      "en": "Ow.",
+      "tr": "Ah.",
+      "wordTimings": [
+        [
+          179.86,
+          180.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s71",
+      "startSec": 181.24,
+      "endSec": 181.76,
+      "speaker": "Miles Morales",
+      "en": "Ow.",
+      "tr": "Ah.",
+      "wordTimings": [
+        [
+          181.24,
+          181.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s72",
+      "startSec": 182.86,
+      "endSec": 184.34,
+      "speaker": "The Spot",
+      "en": "I am your nemesis!",
+      "tr": "Ben senin baş düşmanınım!",
+      "wordTimings": [
+        [
+          182.86,
+          183.074
+        ],
+        [
+          183.074,
+          183.362
+        ],
+        [
+          183.362,
+          183.773
+        ],
+        [
+          183.773,
+          184.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s73",
+      "startSec": 189.48,
+      "endSec": 190,
+      "speaker": "Miles Morales",
+      "en": "What were...",
+      "tr": "Ne oldu...",
+      "wordTimings": [
+        [
+          189.48,
+          189.74
+        ],
+        [
+          189.74,
+          190
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s74",
+      "startSec": 190.38,
+      "endSec": 190.9,
+      "speaker": "Miles Morales",
+      "en": "Where'd he go?",
+      "tr": "Nereye gitti?",
+      "wordTimings": [
+        [
+          190.38,
+          190.626
+        ],
+        [
+          190.626,
+          190.763
+        ],
+        [
+          190.763,
+          190.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-02-s75",
+      "startSec": 191.18,
+      "endSec": 193.325,
+      "speaker": "Miles Morales",
+      "en": "He... kicked his own butt.",
+      "tr": "O... kendi kıçını tekmeledi.",
+      "wordTimings": [
+        [
+          191.18,
+          191.475
+        ],
+        [
+          191.655,
+          192.184
+        ],
+        [
+          192.184,
+          192.545
+        ],
+        [
+          192.545,
+          192.906
+        ],
+        [
+          192.906,
+          193.325
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-ani-02-c1",
+      "startSec": 57.5,
+      "endSec": 65,
+      "kind": "sfx",
+      "en": "[Portals snap open around the convenience store]",
+      "tr": "Marketin dört bir yanında boyut geçitleri açılır"
+    },
+    {
+      "id": "rm-ani-02-c2",
+      "startSec": 151.5,
+      "endSec": 159.5,
+      "kind": "music",
+      "en": "[Flashback to the collider explosion]",
+      "tr": "Çarpıştırıcı patlamasına geri dönüş"
+    }
+  ]
+}

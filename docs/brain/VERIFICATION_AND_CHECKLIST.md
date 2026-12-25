@@ -9,7 +9,7 @@
 - [ ] `/MASTER.md`, `/ISTEMEDIKLERIM.md` ve `/docs/brain/` altındaki 6 çekirdek dosya okundu.
 - [ ] `MASTER.md` Bölüm 2'deki 5 iç netleştirme sorusu yanıtlandı.
 - [ ] Değişiklik `ISTEMEDIKLERIM.md` içindeki hiçbir kırmızı çizgiyi tetiklemiyor.
-- [ ] Değişiklik `MISTAKES_AND_GUARDRAILS.md` içindeki geçmiş bir hatayı (`H-01`–`H-26`) geri getirme riski taşımıyor.
+- [ ] Değişiklik `MISTAKES_AND_GUARDRAILS.md` içindeki geçmiş bir hatayı (`H-01`–`H-30`) geri getirme riski taşımıyor.
 - [ ] Saf iş mantığı (`src/lib/ingilizce/`) ile UI katmanı (`src/components/ingilizce/`) ayrımı korundu.
 
 ---
@@ -21,7 +21,7 @@
 - [ ] **`server.ts` & `vite.config.ts`:** `/piper-wasm/*` ve `/voice-samples/*` yolları açık MIME başlığı + düz 404 + Workbox `navigateFallbackDenylist` korumasında; `worker: { format: "es" }` bozulmadı.
 - [ ] **Web Worker Sınırı:** 7,9 MB sözlük `JSON.parse`, NFD arama dizini ve `WordNetworkCoreIndex` ana iş parçacığına geri sızmadı (`lexicon.worker.ts` aktif).
 - [ ] **Kullanıcı İlerleme Verisi:** Mevcut `localStorage` / IndexedDB anahtarları ve şemaları geriye dönük uyumlu; ilerleme silinmiyor.
-- [ ] **Amerikan İngilizcesi (US English) Korpus, Bağlam, A–Z & Fonetik Kapısı (`T-11`–`T-25`):** Yeni/güncellenen tüm sözlük (`9.528` kart / `33.079` cümle, `LEXICON_DATA_REV = "2026-12-19-us-english-v4"`), cümle, gramer, atölye, laboratuvar, `Dinle ve Anla` (`138` parça / `414` cümle), `Diyalog & Rol Yapma` (`30` diyalog / `12` Sürpriz B Planı), `Hızlı Konuşma Çözücü` (`24`), `Minimal Çiftler Labı` (`24`), `Ne Dersin? · Refleks` (`24`) ve `ABD Okuma Parçaları` (`12`) içerikleri %100 Amerikan İngilizcesi standardındadır; bağlamsal BK çok-anlamlıları barındırmaz, A1–C2 `item.s` harfleri başlıkla eşleşir, Türkçe notlarda Genel Amerikan IPA kullanılır ve `us-english-corpus.test.ts` + `grammar-interactive-labs.test.ts` + `dialogue-studio.test.ts` + `fluency-studio-modules.test.ts` sıfır ihlal ile geçer.
+- [ ] **Amerikan İngilizcesi (US English) Korpus, Bağlam, A–Z & Fonetik Kapısı (`T-11`–`T-27`):** Yeni/güncellenen tüm sözlük (`9.700` kart / `34.048` cümle, `LEXICON_DATA_REV = "2026-12-20-us-english-v6"`), cümle, gramer, atölye, laboratuvar, `Dinle ve Anla` (`162` parça / `486` cümle), `Diyalog & Rol Yapma` (`30` diyalog / `30` Sürpriz B Planı), `Hızlı Konuşma Çözücü` (`48`), `Minimal Çiftler Labı` (`12` grup / `48` çift), `Ne Dersin? · Refleks` (`50`) ve `ABD Okuma Parçaları` (`24` parça / `48` soru) içerikleri %100 Amerikan İngilizcesi standardındadır; bağlamsal BK çok-anlamlıları barındırmaz, A1–C2 `item.s` harfleri başlıkla eşleşir, Türkçe notlarda Genel Amerikan IPA kullanılır ve `us-english-corpus.test.ts` + `grammar-interactive-labs.test.ts` + `dialogue-studio.test.ts` + `fluency-studio-modules.test.ts` sıfır ihlal ile geçer.
 
 ---
 
@@ -40,11 +40,11 @@
 
 Aşağıdaki komutların tamamı **son kod değişikliğinden sonra** sıfır hata ile geçmelidir:
 
-1. **Tam Birim Test Paketi (15 dosya · 14 suite · 159 test):**
+1. **Tam Birim Test Paketi (16 dosya · 14 suite · 176 test):**
    ```bash
    npx --yes tsx --test tests/ingilizce/*.test.ts
    ```
-   *(Hedef: `%100 pass`, `fail 0` — 9.700 kartlık `engine.test.ts` & `us-english-corpus.test.ts`, 108 sahne / 9.948 akustik kelime / 0 eksik sözlük kelimesi / tam ekran sinema kuralları `real-media-studio.test.ts`, 30 diyalog / 30 B Planı `dialogue-studio.test.ts` ve 48 Hızlı Konuşma / 48 Minimal Çift / 50 Anlık Tepki / 24 Okuma `fluency-studio-modules.test.ts` kapıları dâhil.)*
+   *(Hedef: `%100 pass`, `fail 0` — 9.700 kartlık `engine.test.ts` & `us-english-corpus.test.ts`, 1–6 cümlelik **108 senaryo / 12 kategorili** çoklu-bilinmeyen `Bağlam Yazıları` motoru `weak-context-engine.test.ts`, 59 doğrulanmış Kohort A tam uzunlukta sekans / 3.820 cümle / 28.413 kelime / 0 OOB cue / 0 `wordCount` sapması / 0 eksik sözlük kelimesi / 59-dosya birebir disk-katalog eşliği / `T-42`, `T-46` & `T-47` adli kilitleri `real-media-studio.test.ts`, 30 diyalog / 30 B Planı `dialogue-studio.test.ts` ve 48 Hızlı Konuşma / 48 Minimal Çift / 50 Anlık Tepki / 24 Okuma `fluency-studio-modules.test.ts` kapıları dâhil.)*
 2. **TypeScript Tip ve Sözdizimi Denetimi (`lint_applet`):**
    ```bash
    npm run lint

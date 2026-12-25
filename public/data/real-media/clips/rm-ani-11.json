@@ -1,0 +1,491 @@
+{
+  "id": "rm-ani-11",
+  "segments": [
+    {
+      "id": "rm-ani-11-s1",
+      "startSec": 29.14,
+      "endSec": 31.82,
+      "speaker": "Tigress",
+      "en": "How do you know you're not looking at her?",
+      "tr": "Şu an ona bakmadığını nereden biliyorsun?",
+      "wordTimings": [
+        [
+          29.14,
+          29.415
+        ],
+        [
+          29.415,
+          29.64
+        ],
+        [
+          29.64,
+          29.915
+        ],
+        [
+          29.915,
+          30.236
+        ],
+        [
+          30.236,
+          30.6
+        ],
+        [
+          30.6,
+          30.875
+        ],
+        [
+          30.875,
+          31.318
+        ],
+        [
+          31.318,
+          31.543
+        ],
+        [
+          31.543,
+          31.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-11-s2",
+      "startSec": 32.38,
+      "endSec": 34.33,
+      "speaker": "Tai Lung",
+      "en": "You think I'm a fool?",
+      "tr": "Beni aptal mı sanıyorsun?",
+      "wordTimings": [
+        [
+          32.38,
+          32.777
+        ],
+        [
+          32.777,
+          33.302
+        ],
+        [
+          33.302,
+          33.627
+        ],
+        [
+          33.627,
+          33.867
+        ],
+        [
+          33.867,
+          34.33
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-11-s3",
+      "startSec": 34.64,
+      "endSec": 36.82,
+      "speaker": "Tai Lung",
+      "en": "I know you're not the Dragon Warrior.",
+      "tr": "Ejderha Savaşçısı olmadığını biliyorum.",
+      "wordTimings": [
+        [
+          34.64,
+          34.802
+        ],
+        [
+          34.802,
+          35.113
+        ],
+        [
+          35.113,
+          35.466
+        ],
+        [
+          35.466,
+          35.733
+        ],
+        [
+          35.733,
+          36
+        ],
+        [
+          36,
+          36.392
+        ],
+        [
+          36.392,
+          36.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-11-s4",
+      "startSec": 36.96,
+      "endSec": 38.08,
+      "speaker": "Tai Lung",
+      "en": "None of you!",
+      "tr": "Hiçbiriniz değilsiniz!",
+      "wordTimings": [
+        [
+          36.96,
+          37.398
+        ],
+        [
+          37.398,
+          37.705
+        ],
+        [
+          37.705,
+          38.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-11-s5",
+      "startSec": 38.32,
+      "endSec": 44.74,
+      "speaker": "Tai Lung",
+      "en": "I heard how he fell out of the sky on a ball of fire, that he's a warrior unlike anything",
+      "tr": "Gökyüzünden bir ateş topu içinde düştüğünü, eşi benzeri görülmemiş bir savaşçı olduğunu duydum,",
+      "wordTimings": [
+        [
+          38.32,
+          38.502
+        ],
+        [
+          38.502,
+          38.899
+        ],
+        [
+          38.899,
+          39.2
+        ],
+        [
+          39.2,
+          39.446
+        ],
+        [
+          39.446,
+          39.797
+        ],
+        [
+          39.797,
+          40.098
+        ],
+        [
+          40.098,
+          40.344
+        ],
+        [
+          40.344,
+          40.645
+        ],
+        [
+          40.645,
+          40.946
+        ],
+        [
+          40.946,
+          41.192
+        ],
+        [
+          41.192,
+          41.374
+        ],
+        [
+          41.374,
+          41.725
+        ],
+        [
+          41.725,
+          41.971
+        ],
+        [
+          41.971,
+          42.322
+        ],
+        [
+          42.462,
+          42.813
+        ],
+        [
+          42.813,
+          43.114
+        ],
+        [
+          43.114,
+          43.296
+        ],
+        [
+          43.296,
+          43.779
+        ],
+        [
+          43.779,
+          44.22
+        ],
+        [
+          44.22,
+          44.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-11-s6",
+      "startSec": 44.74,
+      "endSec": 49.02,
+      "speaker": "Tai Lung",
+      "en": "the world has ever seen. Po... so that is his name.",
+      "tr": "dünyanın daha önce hiç görmediği biriymiş. Po... demek adı bu.",
+      "wordTimings": [
+        [
+          44.74,
+          45.083
+        ],
+        [
+          45.083,
+          45.536
+        ],
+        [
+          45.536,
+          45.879
+        ],
+        [
+          45.879,
+          46.279
+        ],
+        [
+          46.279,
+          46.679
+        ],
+        [
+          46.859,
+          47.139
+        ],
+        [
+          47.319,
+          47.599
+        ],
+        [
+          47.599,
+          47.999
+        ],
+        [
+          47.999,
+          48.279
+        ],
+        [
+          48.279,
+          48.622
+        ],
+        [
+          48.622,
+          49.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-11-s7",
+      "startSec": 50.38,
+      "endSec": 54.72,
+      "speaker": "Tai Lung",
+      "en": "Oh, finally, a worthy opponent.",
+      "tr": "Oh, nihayet dişime göre bir rakip.",
+      "wordTimings": [
+        [
+          50.38,
+          50.912
+        ],
+        [
+          51.052,
+          52.098
+        ],
+        [
+          52.238,
+          52.632
+        ],
+        [
+          52.632,
+          53.587
+        ],
+        [
+          53.587,
+          54.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-11-s8",
+      "startSec": 55.23,
+      "endSec": 57.02,
+      "speaker": "Tai Lung",
+      "en": "Our battle will be",
+      "tr": "Savaşımız...",
+      "wordTimings": [
+        [
+          55.23,
+          55.632
+        ],
+        [
+          55.632,
+          56.222
+        ],
+        [
+          56.222,
+          56.691
+        ],
+        [
+          56.691,
+          57.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-11-s9",
+      "startSec": 57.68,
+      "endSec": 58.17,
+      "speaker": "Tai Lung",
+      "en": "legendary!",
+      "tr": "efsanevi olacak!",
+      "wordTimings": [
+        [
+          57.68,
+          58.17
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-11-s10",
+      "startSec": 77.56,
+      "endSec": 78.4,
+      "speaker": "Viper",
+      "en": "We got this!",
+      "tr": "Bu iş bizde!",
+      "wordTimings": [
+        [
+          77.56,
+          77.79
+        ],
+        [
+          77.79,
+          78.072
+        ],
+        [
+          78.072,
+          78.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-11-s11",
+      "startSec": 78.4,
+      "endSec": 79,
+      "speaker": "Viper",
+      "en": "Help her!",
+      "tr": "Ona yardım edin!",
+      "wordTimings": [
+        [
+          78.4,
+          78.723
+        ],
+        [
+          78.723,
+          79
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-11-s12",
+      "startSec": 118.84,
+      "endSec": 119.64,
+      "speaker": "Tigress",
+      "en": "Mantis!",
+      "tr": "Mantis!",
+      "wordTimings": [
+        [
+          118.84,
+          119.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-11-s13",
+      "startSec": 124.76,
+      "endSec": 125.28,
+      "speaker": "Tigress",
+      "en": "Now!",
+      "tr": "Şimdi!",
+      "wordTimings": [
+        [
+          124.76,
+          125.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-11-s14",
+      "startSec": 177.26,
+      "endSec": 179.15,
+      "speaker": "Tai Lung",
+      "en": "But he didn't teach you everything.",
+      "tr": "Ama sana her şeyi öğretmemiş.",
+      "wordTimings": [
+        [
+          177.26,
+          177.514
+        ],
+        [
+          177.514,
+          177.721
+        ],
+        [
+          177.721,
+          178.056
+        ],
+        [
+          178.056,
+          178.391
+        ],
+        [
+          178.391,
+          178.645
+        ],
+        [
+          178.645,
+          179.15
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-ani-11-c1",
+      "startSec": 1,
+      "endSec": 28,
+      "kind": "music",
+      "en": "[Tense wind howls across the rope bridge as Tai Lung approaches]",
+      "tr": "Tai Lung yaklaşırken asma köprüde sert rüzgâr uğuldar"
+    },
+    {
+      "id": "rm-ani-11-c2",
+      "startSec": 60,
+      "endSec": 77,
+      "kind": "sfx",
+      "en": "[Tai Lung and Tigress clash fiercely above the misty chasm]",
+      "tr": "Tai Lung ile Kaplan sisli uçurumun üzerinde kıyasıya çarpışır"
+    },
+    {
+      "id": "rm-ani-11-c3",
+      "startSec": 80.5,
+      "endSec": 118,
+      "kind": "sfx",
+      "en": "[Furious Five launch a coordinated assault on the swinging cables]",
+      "tr": "Öfkeli Beşli sallanan halatlar üzerinde eşgüdümlü saldırıya geçer"
+    },
+    {
+      "id": "rm-ani-11-c4",
+      "startSec": 126,
+      "endSec": 176,
+      "kind": "sfx",
+      "en": "[Bridge collapses; Tai Lung leaps up the falling planks with nerve strikes]",
+      "tr": "Köprü çöker; Tai Lung düşen tahtalardan sıçrayıp sinir vuruşları yapar"
+    }
+  ]
+}

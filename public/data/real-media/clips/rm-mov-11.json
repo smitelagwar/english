@@ -1,0 +1,525 @@
+{
+  "id": "rm-mov-11",
+  "segments": [
+    {
+      "id": "rm-mov-11-s1",
+      "startSec": 3.2,
+      "endSec": 4.72,
+      "speaker": "Bully",
+      "en": "Hey dummy!",
+      "tr": "Hey, sersem!",
+      "wordTimings": [
+        [
+          3.2,
+          3.855
+        ],
+        [
+          3.855,
+          4.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s2",
+      "startSec": 5.58,
+      "endSec": 7.68,
+      "speaker": "Bully",
+      "en": "Are you just plain stupid or something?",
+      "tr": "Gerçekten aptal mısın yoksa numara mı yapıyorsun?",
+      "wordTimings": [
+        [
+          5.58,
+          5.823
+        ],
+        [
+          5.823,
+          6.066
+        ],
+        [
+          6.066,
+          6.349
+        ],
+        [
+          6.349,
+          6.67
+        ],
+        [
+          6.67,
+          7.027
+        ],
+        [
+          7.027,
+          7.226
+        ],
+        [
+          7.226,
+          7.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s3",
+      "startSec": 7.9,
+      "endSec": 9,
+      "speaker": "Forrest",
+      "en": "No, I'm Forrest.",
+      "tr": "Hayır, ben Forrest.",
+      "wordTimings": [
+        [
+          7.9,
+          8.142
+        ],
+        [
+          8.282,
+          8.524
+        ],
+        [
+          8.524,
+          9
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s4",
+      "startSec": 9.76,
+      "endSec": 12.24,
+      "speaker": "Jenny",
+      "en": "Just run away, Forrest!",
+      "tr": "Sadece koşarak kaç, Forrest!",
+      "wordTimings": [
+        [
+          9.76,
+          10.312
+        ],
+        [
+          10.312,
+          10.786
+        ],
+        [
+          10.786,
+          11.338
+        ],
+        [
+          11.478,
+          12.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s5",
+      "startSec": 12.68,
+      "endSec": 13.72,
+      "speaker": "Jenny",
+      "en": "Run, Forrest!",
+      "tr": "Koş, Forrest!",
+      "wordTimings": [
+        [
+          12.68,
+          13.025
+        ],
+        [
+          13.165,
+          13.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s6",
+      "startSec": 13.86,
+      "endSec": 14.76,
+      "speaker": "Jenny",
+      "en": "Run away!",
+      "tr": "Kaç oradan!",
+      "wordTimings": [
+        [
+          13.86,
+          14.275
+        ],
+        [
+          14.275,
+          14.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s7",
+      "startSec": 15.86,
+      "endSec": 16.88,
+      "speaker": "Bully",
+      "en": "Get the bikes!",
+      "tr": "Bisikletleri alın!",
+      "wordTimings": [
+        [
+          15.86,
+          16.167
+        ],
+        [
+          16.167,
+          16.474
+        ],
+        [
+          16.474,
+          16.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s8",
+      "startSec": 17.04,
+      "endSec": 17.56,
+      "speaker": "Bully",
+      "en": "Hurry up!",
+      "tr": "Çabuk olun!",
+      "wordTimings": [
+        [
+          17.04,
+          17.361
+        ],
+        [
+          17.361,
+          17.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s9",
+      "startSec": 17.72,
+      "endSec": 18.47,
+      "speaker": "Bully",
+      "en": "Let's get him!",
+      "tr": "Yakalayalım onu!",
+      "wordTimings": [
+        [
+          17.72,
+          17.996
+        ],
+        [
+          17.996,
+          18.233
+        ],
+        [
+          18.233,
+          18.47
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s10",
+      "startSec": 19.42,
+      "endSec": 20.48,
+      "speaker": "Forrest",
+      "en": "Oh, look out, Jenny!",
+      "tr": "Dikkat et, Jenny!",
+      "wordTimings": [
+        [
+          19.42,
+          19.573
+        ],
+        [
+          19.7,
+          19.918
+        ],
+        [
+          19.918,
+          20.105
+        ],
+        [
+          20.232,
+          20.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s11",
+      "startSec": 20.56,
+      "endSec": 21.5,
+      "speaker": "Bully",
+      "en": "Here we go!",
+      "tr": "İşte gidiyoruz.",
+      "wordTimings": [
+        [
+          20.56,
+          20.951
+        ],
+        [
+          20.951,
+          21.225
+        ],
+        [
+          21.225,
+          21.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s12",
+      "startSec": 22.26,
+      "endSec": 23.12,
+      "speaker": "Bully",
+      "en": "We're gonna get you!",
+      "tr": "Seni yakalayacağız!",
+      "wordTimings": [
+        [
+          22.26,
+          22.484
+        ],
+        [
+          22.484,
+          22.737
+        ],
+        [
+          22.737,
+          22.929
+        ],
+        [
+          22.929,
+          23.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s13",
+      "startSec": 24.74,
+      "endSec": 26.5,
+      "speaker": "Jenny",
+      "en": "Run, Forrest, run!",
+      "tr": "Koş, Forrest, koş!",
+      "wordTimings": [
+        [
+          24.74,
+          25.15
+        ],
+        [
+          25.29,
+          25.949
+        ],
+        [
+          26.089,
+          26.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s14",
+      "startSec": 27.06,
+      "endSec": 28,
+      "speaker": "Jenny",
+      "en": "Run, Forrest!",
+      "tr": "Koş, Forrest!",
+      "wordTimings": [
+        [
+          27.06,
+          27.367
+        ],
+        [
+          27.507,
+          28
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s15",
+      "startSec": 30.28,
+      "endSec": 30.84,
+      "speaker": "Bully",
+      "en": "Get back here!",
+      "tr": "Buraya gel!",
+      "wordTimings": [
+        [
+          30.28,
+          30.448
+        ],
+        [
+          30.448,
+          30.644
+        ],
+        [
+          30.644,
+          30.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s16",
+      "startSec": 46.11,
+      "endSec": 47.11,
+      "speaker": "Jenny",
+      "en": "Come on, go!",
+      "tr": "Hadi, koş!",
+      "wordTimings": [
+        [
+          46.11,
+          46.468
+        ],
+        [
+          46.468,
+          46.719
+        ],
+        [
+          46.859,
+          47.11
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s17",
+      "startSec": 47.62,
+      "endSec": 48.18,
+      "speaker": "Jenny",
+      "en": "Forrest!",
+      "tr": "Forrest!",
+      "wordTimings": [
+        [
+          47.62,
+          48.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s18",
+      "startSec": 59.69,
+      "endSec": 61.13,
+      "speaker": "Jenny",
+      "en": "Run!",
+      "tr": "Koş!",
+      "wordTimings": [
+        [
+          59.69,
+          61.13
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s19",
+      "startSec": 84.72,
+      "endSec": 86.67,
+      "speaker": "Forrest",
+      "en": "I could run like the wind blows.",
+      "tr": "Rüzgârın esişi gibi koşabiliyordum.",
+      "wordTimings": [
+        [
+          84.72,
+          84.876
+        ],
+        [
+          84.876,
+          85.216
+        ],
+        [
+          85.216,
+          85.473
+        ],
+        [
+          85.473,
+          85.773
+        ],
+        [
+          85.773,
+          86.03
+        ],
+        [
+          86.03,
+          86.33
+        ],
+        [
+          86.33,
+          86.67
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s20",
+      "startSec": 90.69,
+      "endSec": 95.44,
+      "speaker": "Forrest",
+      "en": "From that day on, if I was going somewhere, I was",
+      "tr": "O günden sonra bir yere gidiyorsam,",
+      "wordTimings": [
+        [
+          90.69,
+          91.149
+        ],
+        [
+          91.149,
+          91.608
+        ],
+        [
+          91.608,
+          92.001
+        ],
+        [
+          92.001,
+          92.322
+        ],
+        [
+          92.462,
+          92.783
+        ],
+        [
+          92.783,
+          93.021
+        ],
+        [
+          93.021,
+          93.414
+        ],
+        [
+          93.414,
+          93.933
+        ],
+        [
+          93.933,
+          94.668
+        ],
+        [
+          94.808,
+          95.046
+        ],
+        [
+          95.046,
+          95.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-11-s21",
+      "startSec": 98.66,
+      "endSec": 100.22,
+      "speaker": "Forrest",
+      "en": "running!",
+      "tr": "koşarak gidiyordum!",
+      "wordTimings": [
+        [
+          98.66,
+          100.22
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-mov-11-c1",
+      "startSec": 32,
+      "endSec": 45.5,
+      "kind": "sfx",
+      "en": "[Leg braces shatter as Forrest sprints faster]",
+      "tr": "Forrest hızlandıkça bacak demirleri parçalanır"
+    },
+    {
+      "id": "rm-mov-11-c2",
+      "startSec": 62,
+      "endSec": 83.5,
+      "kind": "music",
+      "en": "[Uplifting orchestral score as Forrest outruns the bikes]",
+      "tr": "Forrest bisikletlileri geride bırakırken coşkulu müzik yükselir"
+    },
+    {
+      "id": "rm-mov-11-c3",
+      "startSec": 101.5,
+      "endSec": 135,
+      "kind": "music",
+      "en": "[Forrest races freely down the country road]",
+      "tr": "Forrest köy yolunda özgürce koşar"
+    }
+  ]
+}

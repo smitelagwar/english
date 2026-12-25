@@ -38,6 +38,7 @@ import {
   SkipBack,
   SkipForward,
   SlidersHorizontal,
+  Sparkles,
   Sun,
   Type,
   Volume2,
@@ -46,7 +47,12 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 import { triggerHaptic } from "@/lib/ingilizce/haptics";
-import { REAL_MEDIA_CLIPS } from "@/lib/ingilizce/real-media-clips";
+import {
+  REAL_MEDIA_CATALOG,
+  getCachedRealMediaClip,
+  loadRealMediaClip,
+  prefetchRealMediaClip,
+} from "@/lib/ingilizce/real-media-clips";
 import {
   buildDiscoveryCatalogOrder,
   clampClipTime,
@@ -54,6 +60,7 @@ import {
   computeClipProgressRatio,
   computeFullscreenVideoScale,
   computeRealMediaStats,
+  computeScrubberMarkerRatios,
   countRealMediaByCategory,
   countRealMediaByLevel,
   createMediaSyncClock,
@@ -76,17 +83,23 @@ import {
   recordRealMediaPlayback,
   resolveFullscreenEscapeAction,
   resolveFullscreenHudVisible,
+  resolveFullscreenSpeakerLabel,
+  resolveInitialResumePosition,
   resolveNextPlayerStatusAfterSeek,
+  resolveSubtitleDisplayState,
   resolveSubtitleWordVisualState,
   resolveTtsJumpSegmentIndex,
   resolveVideoOverlayMode,
   sampleMediaSyncClock,
   seekMediaSyncClock,
   setRealMediaPlaybackRate,
+  setRealMediaSyncOffset,
   shouldAcceptPolledTime,
+  shouldAllowWordKaraoke,
   shouldSeekYoutubeOnResume,
   shouldShowFullscreenCaption,
   shouldShowPortraitVideoFullscreenButton,
+  shouldShowPosterBackdrop,
   subscribeRealMediaProgress,
   toggleRealMediaBookmark,
   tokenizeSegmentWords,
@@ -99,13 +112,16 @@ import {
   type MediaSyncClockState,
   type RealMediaAudioSource,
   type RealMediaClip,
+  type RealMediaClipMeta,
   type RealMediaFilter,
   type RealMediaLevelFilter,
   type RealMediaPlaybackRate,
   type RealMediaPlayerStatus,
   type RealMediaSegment,
+  type RealMediaStageCue,
   type RealMediaStatusFilter,
   type RealMediaTapMode,
+  type SubtitleDisplayState,
 } from "@/lib/ingilizce/real-media-types";
 import { YoutubeAudioController } from "@/lib/ingilizce/youtube-audio-player";
 import { lookupEnglishWord } from "@/lib/ingilizce/word-lookup";
@@ -139,7 +155,7 @@ export interface RealMediaStudioViewProps {
 }
 
 const CATALOG_PAGE_SIZE = 24;
-const DISCOVERY_CLIPS = buildDiscoveryCatalogOrder(REAL_MEDIA_CLIPS);
+const DISCOVERY_CLIPS = buildDiscoveryCatalogOrder(REAL_MEDIA_CATALOG);
 
 const FILTER_OPTIONS: readonly { id: RealMediaFilter; label: string }[] = [
   { id: "ALL", label: "Tümü" },
@@ -170,7 +186,7 @@ const STATUS_FILTER_OPTIONS: readonly {
   { id: "bookmarked", label: "Kayıtlılar" },
 ];
 
-const CATEGORY_FALLBACK_TONE: Record<RealMediaClip["category"], string> = {
+const CATEGORY_FALLBACK_TONE: Record<RealMediaClipMeta["category"], string> = {
   movie: "from-zinc-900 via-stone-800 to-zinc-950",
   series: "from-slate-900 via-zinc-800 to-slate-950",
   animation: "from-teal-950 via-slate-900 to-zinc-950",
@@ -179,7 +195,7 @@ const CATEGORY_FALLBACK_TONE: Record<RealMediaClip["category"], string> = {
 };
 
 interface RealMediaThumbProps {
-  clip: RealMediaClip;
+  clip: RealMediaClipMeta;
   durationSec: number;
   className?: string;
   showPlayOverlay?: boolean;
@@ -297,9 +313,11 @@ interface FocusedCinemaSubtitleProps {
   index: number;
   activeWordIndex: number;
   passedUntilWordIndex: number;
+  wordHighlightAllowed: boolean;
   tapMode: RealMediaTapMode;
   showTranslation: boolean;
   largeFont: boolean;
+  playbackRate: RealMediaPlaybackRate;
   ttsSpeakingThisRow: boolean;
   onSeekToWord: (segmentIndex: number, wordIndex: number) => void;
   onPauseForLookup: () => void;
@@ -314,9 +332,11 @@ const FocusedCinemaSubtitle = memo(function FocusedCinemaSubtitle({
   index,
   activeWordIndex,
   passedUntilWordIndex,
+  wordHighlightAllowed,
   tapMode,
   showTranslation,
   largeFont,
+  playbackRate,
   ttsSpeakingThisRow,
   onSeekToWord,
   onPauseForLookup,
@@ -331,13 +351,13 @@ const FocusedCinemaSubtitle = memo(function FocusedCinemaSubtitle({
 
   const effectiveWordIndex = ttsSpeakingThisRow
     ? ttsProgress.activeWordIndex
-    : activeWordIndex >= 0
+    : wordHighlightAllowed && activeWordIndex >= 0
       ? activeWordIndex
       : null;
 
   const lookupWordIndex = ttsSpeakingThisRow
     ? ttsProgress.activeWordIndex
-    : activeWordIndex >= 0
+    : wordHighlightAllowed && activeWordIndex >= 0
       ? mapSegmentWordIndexToLookupIndex(segment.en, activeWordIndex)
       : null;
 
@@ -356,16 +376,16 @@ const FocusedCinemaSubtitle = memo(function FocusedCinemaSubtitle({
         )}
       >
         {tapMode === "lookup" ? (
-          <div onPointerDownCapture={onPauseForLookup}>
+          <div onClick={onPauseForLookup}>
             <InteractiveSentence
               sentence={segment.en}
               turkishSentence={segment.tr}
               accent="en-US"
-              rate={1}
+              rate={playbackRate < 1 ? 0.75 : 1}
               scopeKey={`rm-${segment.id}`}
               readingMode="color-sync"
               activeWordIndex={lookupWordIndex}
-              readingSpeedMode="normal"
+              readingSpeedMode={playbackRate < 1 ? "slow" : "normal"}
             />
           </div>
         ) : (
@@ -380,7 +400,8 @@ const FocusedCinemaSubtitle = memo(function FocusedCinemaSubtitle({
               const isPassed =
                 effectiveWordIndex !== null
                   ? tok.wordIndex < effectiveWordIndex
-                  : passedUntilWordIndex >= 0 &&
+                  : wordHighlightAllowed &&
+                    passedUntilWordIndex >= 0 &&
                     tok.wordIndex <= passedUntilWordIndex;
               return (
                 <button
@@ -431,8 +452,11 @@ const FocusedCinemaSubtitle = memo(function FocusedCinemaSubtitle({
 });
 
 interface FullscreenCinemaCaptionProps {
-  segment: RealMediaSegment;
+  segment: RealMediaSegment | null;
   index: number;
+  speakerLabel?: string | null;
+  activeCue?: RealMediaStageCue | null;
+  showSpeech: boolean;
   activeWordIndex: number;
   passedUntilWordIndex: number;
   largeFont: boolean;
@@ -446,14 +470,12 @@ interface FullscreenCinemaCaptionProps {
   onLookupWord: (segIdx: number, wordIdx: number, rawWord: string) => void;
 }
 
-/**
- * Tam ekran modunda YouTube altyazı estetiğinde YALNIZCA İngilizce altyazı gösterir;
- * YouTube'dan farkı, 60 FPS faz kilitli saatle o an okunan kelimeyi 0 ms gecikmeyle
- * milisaniye hassasiyetinde vurgulaması ve kelimeye tıklayıp atlama / sözlük bakma sunmasıdır.
- */
 const FullscreenCinemaCaption = memo(function FullscreenCinemaCaption({
   segment,
   index,
+  speakerLabel,
+  activeCue,
+  showSpeech,
   activeWordIndex,
   passedUntilWordIndex,
   largeFont,
@@ -467,11 +489,18 @@ const FullscreenCinemaCaption = memo(function FullscreenCinemaCaption({
   onLookupWord,
 }: FullscreenCinemaCaptionProps) {
   const ttsProgress = useSentenceSpeechProgress({
-    trackingId: `real-media-tts-${segment.id}`,
-    text: segment.en,
-    enabled: ttsSpeakingThisRow,
+    trackingId: `real-media-tts-${segment?.id ?? "none"}`,
+    text: segment?.en ?? "",
+    enabled: Boolean(segment && ttsSpeakingThisRow),
   });
-  const tokens = useMemo(() => tokenizeSegmentWords(segment.en), [segment.en]);
+  const tokens = useMemo(
+    () => (segment ? tokenizeSegmentWords(segment.en) : []),
+    [segment]
+  );
+
+  const shouldRenderSpeech = showSpeech && Boolean(segment);
+  const shouldRenderCue = !shouldRenderSpeech && Boolean(activeCue);
+  if (!shouldRenderSpeech && !shouldRenderCue) return null;
 
   let effectiveActiveWordIdx = activeWordIndex;
   let effectivePassedUntilIdx = passedUntilWordIndex;
@@ -489,10 +518,11 @@ const FullscreenCinemaCaption = memo(function FullscreenCinemaCaption({
     <div
       data-testid="real-media-fs-subtitle"
       data-segment-index={index}
+      data-caption-mode={shouldRenderSpeech ? "speech" : "cue"}
       data-word-highlight={wordHighlightEnabled ? "on" : "off"}
       aria-live="off"
       className={cn(
-        "pointer-events-none absolute inset-x-3 z-30 flex justify-center sm:inset-x-6",
+        "pointer-events-none absolute inset-x-3 z-30 flex flex-col items-center gap-1 sm:inset-x-6",
         isPortraitFs
           ? "top-[calc(50%+min(50dvh,50vw*9/16)+14px)]"
           : cn(
@@ -507,53 +537,77 @@ const FullscreenCinemaCaption = memo(function FullscreenCinemaCaption({
             )
       )}
     >
-      <p
-        className={cn(
-          "pointer-events-auto max-w-[min(92vw,800px)] rounded-lg bg-black/82 px-3.5 py-1.5 text-center font-sans font-medium tracking-[-0.01em] text-white shadow-[0_6px_24px_rgba(0,0,0,0.45)] [text-shadow:0_1px_2px_rgba(0,0,0,0.92)] sm:px-5 sm:py-2",
-          largeFont
-            ? "text-[clamp(16.5px,3vw,30px)] leading-[1.36]"
-            : "text-[clamp(14.5px,2.45vw,25px)] leading-[1.36]"
-        )}
-      >
-        {tokens.map((tok, tIdx) => {
-          if (!tok.isWord) {
-            return <span key={`fs-p-${tIdx}`}>{tok.raw}</span>;
-          }
-          const wordState = resolveSubtitleWordVisualState(
-            tok.wordIndex,
-            effectiveActiveWordIdx,
-            effectivePassedUntilIdx
-          );
-          return (
-            <button
-              key={`fs-w-${tok.wordIndex}`}
-              type="button"
-              data-testid={`real-media-fs-word-${tok.wordIndex}`}
-              data-word-state={wordHighlightEnabled ? wordState : "plain"}
-              onClick={(e) => {
-                e.stopPropagation();
-                if (tapMode === "lookup") {
-                  onLookupWord(index, tok.wordIndex, tok.raw);
-                } else {
-                  onSeekToWord(index, tok.wordIndex);
-                }
-              }}
-              className={cn(
-                "inline cursor-pointer transition-none focus-visible:outline-2 focus-visible:outline-teal-300 touch-manipulation",
-                !wordHighlightEnabled
-                  ? "text-white hover:text-teal-200"
-                  : wordState === "active"
-                    ? "rounded-[5px] bg-teal-400 px-[4px] -mx-[2px] font-semibold text-zinc-950 [text-shadow:none]"
-                    : wordState === "passed"
-                      ? "text-white/58 hover:text-white"
-                      : "text-white hover:text-teal-200"
-              )}
+      {shouldRenderSpeech && segment ? (
+        <>
+          {speakerLabel ? (
+            <span
+              data-testid="real-media-fs-speaker"
+              className="rounded-md bg-black/78 px-2 py-0.5 font-mono text-[10.5px] font-semibold uppercase tracking-[0.08em] text-teal-300 shadow-sm sm:text-[11px]"
             >
-              {tok.raw}
-            </button>
-          );
-        })}
-      </p>
+              {speakerLabel}
+            </span>
+          ) : null}
+          <p
+            className={cn(
+              "pointer-events-auto max-w-[min(92vw,800px)] rounded-lg bg-black/82 px-3.5 py-1.5 text-center font-sans font-medium tracking-[-0.01em] text-white shadow-[0_6px_24px_rgba(0,0,0,0.45)] [text-shadow:0_1px_2px_rgba(0,0,0,0.92)] sm:px-5 sm:py-2",
+              largeFont
+                ? "text-[clamp(16.5px,3vw,30px)] leading-[1.36]"
+                : "text-[clamp(14.5px,2.45vw,25px)] leading-[1.36]"
+            )}
+          >
+            {tokens.map((tok, tIdx) => {
+              if (!tok.isWord) {
+                return <span key={`fs-p-${tIdx}`}>{tok.raw}</span>;
+              }
+              const wordState = resolveSubtitleWordVisualState(
+                tok.wordIndex,
+                effectiveActiveWordIdx,
+                effectivePassedUntilIdx
+              );
+              return (
+                <button
+                  key={`fs-w-${tok.wordIndex}`}
+                  type="button"
+                  data-testid={`real-media-fs-word-${tok.wordIndex}`}
+                  data-word-state={wordHighlightEnabled ? wordState : "plain"}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    if (tapMode === "lookup") {
+                      onLookupWord(index, tok.wordIndex, tok.raw);
+                    } else {
+                      onSeekToWord(index, tok.wordIndex);
+                    }
+                  }}
+                  className={cn(
+                    "inline cursor-pointer transition-none focus-visible:outline-2 focus-visible:outline-teal-300 touch-manipulation",
+                    !wordHighlightEnabled
+                      ? "text-white hover:text-teal-200"
+                      : wordState === "active"
+                        ? "rounded-[5px] bg-teal-400 px-[4px] -mx-[2px] font-semibold text-zinc-950 [text-shadow:none]"
+                        : wordState === "passed"
+                          ? "text-white/58 hover:text-white"
+                          : "text-white hover:text-teal-200"
+                  )}
+                >
+                  {tok.raw}
+                </button>
+              );
+            })}
+          </p>
+        </>
+      ) : activeCue ? (
+        <p
+          data-testid="real-media-fs-cue"
+          className={cn(
+            "rounded-lg bg-black/78 px-3.5 py-1.5 text-center font-sans italic tracking-[-0.005em] text-white/88 shadow-[0_4px_18px_rgba(0,0,0,0.4)] sm:px-4",
+            largeFont
+              ? "text-[clamp(14.5px,2.4vw,24px)]"
+              : "text-[clamp(13px,2vw,20px)]"
+          )}
+        >
+          {activeCue.en}
+        </p>
+      ) : null}
     </div>
   );
 });
@@ -578,9 +632,16 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
   const [visibleCount, setVisibleCount] = useState(CATALOG_PAGE_SIZE);
   const [activeClipId, setActiveClipId] = useState<string>(() => {
     const saved = loadRealMediaProgress().lastClipId;
-    if (saved && REAL_MEDIA_CLIPS.some((c) => c.id === saved)) return saved;
-    return REAL_MEDIA_CLIPS[0].id;
+    if (saved && REAL_MEDIA_CATALOG.some((c) => c.id === saved)) return saved;
+    return REAL_MEDIA_CATALOG[0].id;
   });
+  const [loadedClip, setLoadedClip] = useState<RealMediaClip | null>(() =>
+    getCachedRealMediaClip(
+      loadRealMediaProgress().lastClipId ?? REAL_MEDIA_CATALOG[0].id
+    )
+  );
+  const [clipLoadError, setClipLoadError] = useState<string | null>(null);
+  const [clipLoadNonce, setClipLoadNonce] = useState(0);
   const [progress, setProgress] = useState(() => loadRealMediaProgress());
   const [playbackRate, setPlaybackRate] = useState<RealMediaPlaybackRate>(
     () => loadRealMediaProgress().playbackRate
@@ -601,7 +662,17 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     wordIndex: -1,
     passedUntilWordIndex: -1,
   });
-  const [syncOffsetSec, setSyncOffsetSec] = useState<number>(0);
+  const [subtitleDisplay, setSubtitleDisplay] = useState<SubtitleDisplayState>({
+    mode: "speech",
+    segmentIndex: 0,
+    showSpeechInFullscreen: true,
+    activeCue: null,
+    upcomingSegmentIndex: null,
+  });
+  const [syncOffsetSec, setSyncOffsetSec] = useState<number>(
+    () => loadRealMediaProgress().syncOffsetSec ?? 0
+  );
+  const [isAdPlaying, setIsAdPlaying] = useState(false);
   const [loopSegment, setLoopSegment] = useState(false);
   const [tapMode, setTapMode] = useState<RealMediaTapMode>("seek");
   const [showTranslation, setShowTranslation] = useState(true);
@@ -650,20 +721,34 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
   const playbackRateRef = useRef<RealMediaPlaybackRate>(playbackRate);
   const loopSegmentRef = useRef<boolean>(loopSegment);
   const syncOffsetSecRef = useRef<number>(syncOffsetSec);
-  const currentSecRef = useRef<number>(REAL_MEDIA_CLIPS[0].clipStartSec);
+  const currentSecRef = useRef<number>(REAL_MEDIA_CATALOG[0].clipStartSec);
   const clockRef = useRef<MediaSyncClockState>(
-    createMediaSyncClock(REAL_MEDIA_CLIPS[0].clipStartSec, 0)
+    createMediaSyncClock(REAL_MEDIA_CATALOG[0].clipStartSec, 0)
   );
   const lockedLoopSegIdxRef = useRef<number>(0);
   const ttsRunRef = useRef(0);
   const clipCompletedRef = useRef(false);
   const lastRecordedSecRef = useRef(0);
-  const lastAcceptedSecRef = useRef(REAL_MEDIA_CLIPS[0].clipStartSec);
+  const lastAcceptedSecRef = useRef(REAL_MEDIA_CATALOG[0].clipStartSec);
   const isTransitioningRef = useRef(false);
   const seekGuardUntilRef = useRef(0);
+  const seekGuardStartedAtRef = useRef(0);
   const seekTargetRef = useRef<number | null>(null);
+  const preSeekRawSecRef = useRef<number | null>(null);
+  const forceYoutubeSeekOnResumeRef = useRef(false);
+  const fsHistoryPushedRef = useRef(false);
   const isDraggingScrubberRef = useRef(false);
   const preClipRescueCountRef = useRef(0);
+  const pendingPlayAfterHydrateRef = useRef(false);
+  const transcriptActiveRowRef = useRef<HTMLButtonElement | null>(null);
+
+  const armSeekGuard = useCallback((targetSec: number, durationMs = 1800) => {
+    const now = Date.now();
+    preSeekRawSecRef.current = lastAcceptedSecRef.current;
+    seekTargetRef.current = targetSec;
+    seekGuardStartedAtRef.current = now;
+    seekGuardUntilRef.current = now + durationMs;
+  }, []);
 
   useEffect(() => {
     playbackRateRef.current = playbackRate;
@@ -673,12 +758,62 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     loopSegmentRef.current = loopSegment;
   }, [loopSegment]);
 
-  const activeClip: RealMediaClip = useMemo(
+  const activeClipMeta: RealMediaClipMeta = useMemo(
     () =>
-      REAL_MEDIA_CLIPS.find((c) => c.id === activeClipId) ??
-      REAL_MEDIA_CLIPS[0],
+      REAL_MEDIA_CATALOG.find((c) => c.id === activeClipId) ??
+      REAL_MEDIA_CATALOG[0],
     [activeClipId]
   );
+
+  const activeClip: RealMediaClip = useMemo(
+    () =>
+      loadedClip && loadedClip.id === activeClipMeta.id
+        ? loadedClip
+        : { ...activeClipMeta, segments: [] },
+    [activeClipMeta, loadedClip]
+  );
+
+  const activeClipRef = useRef<RealMediaClip>(activeClip);
+  activeClipRef.current = activeClip;
+  const isClipHydrated = activeClip.segments.length > 0;
+  const totalSegmentsCount = isClipHydrated
+    ? activeClip.segments.length
+    : activeClipMeta.segmentCount;
+
+  // Lazily hydrate per-clip transcript JSON whenever player view opens a scene
+  useEffect(() => {
+    if (viewMode !== "player") return;
+    const cached = getCachedRealMediaClip(activeClipMeta.id);
+    if (cached) {
+      setLoadedClip(cached);
+      setClipLoadError(null);
+      return;
+    }
+
+    let cancelled = false;
+    setClipLoadError(null);
+    void loadRealMediaClip(activeClipMeta)
+      .then((hydrated) => {
+        if (cancelled || !mountedRef.current) return;
+        setLoadedClip(hydrated);
+        setClipLoadError(null);
+      })
+      .catch((err: unknown) => {
+        if (cancelled || !mountedRef.current) return;
+        if (pendingPlayAfterHydrateRef.current) {
+          pendingPlayAfterHydrateRef.current = false;
+          setStatus((prev) => (prev === "buffering" ? "ready" : prev));
+        }
+        setClipLoadError(
+          err instanceof Error
+            ? err.message
+            : "Sahne altyazıları yüklenemedi."
+        );
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [activeClipMeta, clipLoadNonce, viewMode]);
 
   const filteredClips = useMemo(
     () =>
@@ -715,17 +850,17 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
   }, []);
 
   const categoryCounts = useMemo(
-    () => countRealMediaByCategory(REAL_MEDIA_CLIPS),
+    () => countRealMediaByCategory(REAL_MEDIA_CATALOG),
     []
   );
 
   const levelCounts = useMemo(
-    () => countRealMediaByLevel(REAL_MEDIA_CLIPS),
+    () => countRealMediaByLevel(REAL_MEDIA_CATALOG),
     []
   );
 
   const stats = useMemo(
-    () => computeRealMediaStats(progress, REAL_MEDIA_CLIPS),
+    () => computeRealMediaStats(progress, REAL_MEDIA_CATALOG),
     [progress]
   );
 
@@ -733,13 +868,18 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     const lastId = progress.lastClipId;
     if (!lastId) return null;
     const rec = progress.records[lastId];
-    if (!rec || (rec.playCount === 0 && !rec.completed && rec.bookmarkedSegmentIds.length === 0)) {
+    if (
+      !rec ||
+      (rec.playCount === 0 &&
+        !rec.completed &&
+        rec.bookmarkedSegmentIds.length === 0)
+    ) {
       return null;
     }
-    return REAL_MEDIA_CLIPS.find((c) => c.id === lastId) ?? null;
+    return REAL_MEDIA_CATALOG.find((c) => c.id === lastId) ?? null;
   }, [progress.lastClipId, progress.records]);
 
-  const activeClipRecord = progress.records[activeClip.id];
+  const activeClipRecord = progress.records[activeClipMeta.id];
   const bookmarkedSet = useMemo(
     () => new Set(activeClipRecord?.bookmarkedSegmentIds ?? []),
     [activeClipRecord?.bookmarkedSegmentIds]
@@ -777,17 +917,19 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
 
   const applyVisualPosition = useCallback(
     (sec: number, trackWords: boolean, forceText = false) => {
+      const clip = activeClipRef.current;
       currentSecRef.current = sec;
       if (!isDraggingScrubberRef.current) {
         updateScrubberDom(
-          computeClipProgressRatio(activeClip, sec),
-          Math.max(0, sec - activeClip.clipStartSec),
+          computeClipProgressRatio(clip, sec),
+          Math.max(0, sec - clip.clipStartSec),
           forceText
         );
       }
+      const effectiveSec = sec + syncOffsetSecRef.current;
       const next = findActiveSegmentAndWord(
-        activeClip.segments,
-        sec + syncOffsetSecRef.current,
+        clip.segments,
+        effectiveSec,
         trackWords
       );
       setSyncCursor((prev) =>
@@ -797,38 +939,131 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
           ? prev
           : next
       );
+      const nextDisplay = resolveSubtitleDisplayState(
+        clip.segments,
+        clip.cues,
+        effectiveSec,
+        trackWords
+      );
+      setSubtitleDisplay((prev) =>
+        prev.mode === nextDisplay.mode &&
+        prev.segmentIndex === nextDisplay.segmentIndex &&
+        prev.showSpeechInFullscreen === nextDisplay.showSpeechInFullscreen &&
+        prev.activeCue?.id === nextDisplay.activeCue?.id &&
+        prev.upcomingSegmentIndex === nextDisplay.upcomingSegmentIndex
+          ? prev
+          : nextDisplay
+      );
     },
-    [activeClip, updateScrubberDom]
+    [updateScrubberDom]
   );
+
+  // Sync active subtitle row immediately once lazy clip segments finish hydrating
+  const statusRef = useRef<RealMediaPlayerStatus>(status);
+  useEffect(() => {
+    statusRef.current = status;
+  }, [status]);
+
+  useEffect(() => {
+    if (viewMode !== "player" || !isClipHydrated) return;
+    const sec = currentSecRef.current;
+    const isActivelyPlaying = statusRef.current === "playing";
+    applyVisualPosition(sec, isActivelyPlaying, true);
+    const idx = findActiveSegmentIndex(
+      activeClip.segments,
+      sec + syncOffsetSecRef.current
+    );
+    lockedLoopSegIdxRef.current = idx >= 0 ? idx : 0;
+
+    if (pendingPlayAfterHydrateRef.current) {
+      pendingPlayAfterHydrateRef.current = false;
+      const ctrl = controllerRef.current;
+      if (ctrl && audioSource === "youtube" && statusRef.current !== "error") {
+        setHasStartedPlayback(true);
+        setTtsEnded(false);
+        setStallNotice(null);
+        const startTarget =
+          sec >= activeClip.clipEndSec - 0.3 || sec < activeClip.clipStartSec
+            ? activeClip.clipStartSec
+            : sec;
+        clockRef.current = seekMediaSyncClock(
+          clockRef.current,
+          startTarget,
+          performance.now(),
+          false,
+          playbackRateRef.current
+        );
+        applyVisualPosition(startTarget, false, true);
+        armSeekGuard(startTarget, 1800);
+        lastAcceptedSecRef.current = startTarget;
+        setStatus("buffering");
+        const needsSeek =
+          forceYoutubeSeekOnResumeRef.current ||
+          shouldSeekYoutubeOnResume(ctrl.getCurrentTime(), startTarget);
+        forceYoutubeSeekOnResumeRef.current = false;
+        if (needsSeek) {
+          ctrl.seekTo(startTarget, true);
+        } else {
+          ctrl.play(startTarget);
+        }
+        recordRealMediaPlayback(activeClip.id, startTarget, {
+          incrementPlay: true,
+        });
+      }
+    }
+  }, [
+    activeClip.clipEndSec,
+    activeClip.clipStartSec,
+    activeClip.id,
+    activeClip.segments,
+    applyVisualPosition,
+    armSeekGuard,
+    audioSource,
+    isClipHydrated,
+    viewMode,
+  ]);
 
   const setFineSyncOffset = useCallback(
     (updater: number | ((prev: number) => number)) => {
-      setSyncOffsetSec((prev) => {
-        const nextRaw = typeof updater === "function" ? updater(prev) : updater;
-        const next = Number(Math.max(-5, Math.min(5, nextRaw)).toFixed(2));
-        syncOffsetSecRef.current = next;
-        if (audioSource === "youtube") {
-          const trackWords =
-            status === "playing" ||
-            status === "paused" ||
-            status === "buffering";
-          const cursor = findActiveSegmentAndWord(
-            activeClip.segments,
-            currentSecRef.current + next,
-            trackWords
-          );
-          setSyncCursor((curr) =>
-            curr.segmentIndex === cursor.segmentIndex &&
-            curr.wordIndex === cursor.wordIndex &&
-            curr.passedUntilWordIndex === cursor.passedUntilWordIndex
-              ? curr
-              : cursor
-          );
-        }
-        return next;
-      });
+      const prev = syncOffsetSecRef.current;
+      const nextRaw = typeof updater === "function" ? updater(prev) : updater;
+      const next = Number(Math.max(-1.5, Math.min(1.5, nextRaw)).toFixed(2));
+      syncOffsetSecRef.current = next;
+      setSyncOffsetSec(next);
+      setRealMediaSyncOffset(next);
+      if (audioSource === "youtube") {
+        const trackWords = statusRef.current === "playing";
+        const effectiveSec = currentSecRef.current + next;
+        const cursor = findActiveSegmentAndWord(
+          activeClip.segments,
+          effectiveSec,
+          trackWords
+        );
+        setSyncCursor((curr) =>
+          curr.segmentIndex === cursor.segmentIndex &&
+          curr.wordIndex === cursor.wordIndex &&
+          curr.passedUntilWordIndex === cursor.passedUntilWordIndex
+            ? curr
+            : cursor
+        );
+        const nextDisplay = resolveSubtitleDisplayState(
+          activeClip.segments,
+          activeClip.cues,
+          effectiveSec,
+          trackWords
+        );
+        setSubtitleDisplay((curr) =>
+          curr.mode === nextDisplay.mode &&
+          curr.segmentIndex === nextDisplay.segmentIndex &&
+          curr.showSpeechInFullscreen === nextDisplay.showSpeechInFullscreen &&
+          curr.activeCue?.id === nextDisplay.activeCue?.id &&
+          curr.upcomingSegmentIndex === nextDisplay.upcomingSegmentIndex
+            ? curr
+            : nextDisplay
+        );
+      }
     },
-    [activeClip.segments, audioSource, status]
+    [activeClip.cues, activeClip.segments, audioSource]
   );
 
   // Synchronize scrubber DOM immediately before paint when entering player view, toggling fullscreen, or switching clip
@@ -859,6 +1094,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
 
   const startTtsFromSegment = useCallback(
     (startIndex: number) => {
+      if (activeClip.segments.length === 0) return;
       unlockAudioPlayback();
       controllerRef.current?.pause();
       clockRef.current = pauseMediaSyncClock(
@@ -892,7 +1128,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
           if (!mountedRef.current || ttsRunRef.current !== runId) return;
           const seg = activeClip.segments[i];
           setTtsSpeakingIdx(i);
-          applyVisualPosition(seg.startSec, false);
+          applyVisualPosition(seg.startSec, false, true);
           lastAcceptedSecRef.current = seg.startSec;
 
           const ttsRate =
@@ -1055,6 +1291,20 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
         }
       }
     }
+    if (fsHistoryPushedRef.current && typeof window !== "undefined") {
+      fsHistoryPushedRef.current = false;
+      try {
+        if (
+          window.history.state &&
+          typeof window.history.state === "object" &&
+          (window.history.state as { realMediaFs?: boolean }).realMediaFs
+        ) {
+          window.history.back();
+        }
+      } catch {
+        // ignore history error
+      }
+    }
     try {
       const orientation = screen.orientation as ScreenOrientation & {
         unlock?: () => void;
@@ -1071,6 +1321,18 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     setTranscriptSheetOpen(false);
     setIsFullscreen(true);
     revealFsHud(2800);
+
+    if (typeof window !== "undefined" && !fsHistoryPushedRef.current) {
+      try {
+        window.history.pushState(
+          { ...(window.history.state ?? {}), realMediaFs: true },
+          ""
+        );
+        fsHistoryPushedRef.current = true;
+      } catch {
+        // ignore sandboxed history restrictions
+      }
+    }
 
     const host = cinemaStageRef.current as
       | (HTMLDivElement & {
@@ -1126,19 +1388,24 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
         enteredNative = true;
       } else if (enteredNative) {
         enteredNative = false;
-        setIsFullscreen(false);
-        setFsOptionsOpen(false);
-        setFsTranscriptOpen(false);
-        setFsWordLookup(null);
+        exitFullscreen();
+      }
+    };
+    const onPopState = () => {
+      if (fsHistoryPushedRef.current) {
+        fsHistoryPushedRef.current = false;
+        exitFullscreen();
       }
     };
     document.addEventListener("fullscreenchange", onFsChange);
     document.addEventListener("webkitfullscreenchange", onFsChange);
+    window.addEventListener("popstate", onPopState);
     return () => {
       document.removeEventListener("fullscreenchange", onFsChange);
       document.removeEventListener("webkitfullscreenchange", onFsChange);
+      window.removeEventListener("popstate", onPopState);
     };
-  }, []);
+  }, [exitFullscreen]);
 
   // Automatically exit fullscreen if leaving player view, switching tabs, or opening settings
   useEffect(() => {
@@ -1181,10 +1448,10 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     return () => window.removeEventListener("keydown", onKey);
   }, [isTabActive, optionsOpen, transcriptSheetOpen]);
 
-  // KeepAlive sekmesi arka plana geçtiğinde (başka sekmeye veya Çalışma ekranına geçişte)
-  // arka planda çalan YouTube akışını ve TTS okumasını anında duraklat.
+  // KeepAlive sekmesi arka plana geçtiğinde veya Ayarlar modalı açıldığında
+  // çalan YouTube akışını ve TTS okumasını anında duraklat (SYNC-BUG #19).
   useEffect(() => {
-    if (isTabActive) return;
+    if (isTabActive && !settingsOpen) return;
     stopTtsReader();
     const ctrl = controllerRef.current;
     if (ctrl && ctrl.isReady()) {
@@ -1194,7 +1461,41 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     setStatus((prev) =>
       prev === "playing" || prev === "buffering" ? "paused" : prev
     );
-  }, [isTabActive, stopTtsReader]);
+  }, [isTabActive, settingsOpen, stopTtsReader]);
+
+  // Mobil ekran kilidi, başka uygulamaya geçiş veya arka plan sekmesinde saat kaymasını
+  // önlemek için YouTube/TTS oynatmasını ve MediaSyncClock'u güvenle dondur (SYNC-BUG #8).
+  useEffect(() => {
+    if (typeof document === "undefined" || viewMode !== "player") return;
+    const freezeForBackground = () => {
+      stopTtsReader();
+      const ctrl = controllerRef.current;
+      if (ctrl && ctrl.isReady()) {
+        const liveState = ctrl.getLivePlayerState();
+        if (liveState === 1 || liveState === 3 || statusRef.current === "playing" || statusRef.current === "buffering") {
+          ctrl.pause();
+        }
+      }
+      clockRef.current = pauseMediaSyncClock(
+        clockRef.current,
+        performance.now()
+      );
+      setStatus((prev) =>
+        prev === "playing" || prev === "buffering" ? "paused" : prev
+      );
+    };
+    const onVisibilityChange = () => {
+      if (document.hidden) {
+        freezeForBackground();
+      }
+    };
+    document.addEventListener("visibilitychange", onVisibilityChange);
+    window.addEventListener("pagehide", freezeForBackground);
+    return () => {
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+      window.removeEventListener("pagehide", freezeForBackground);
+    };
+  }, [stopTtsReader, viewMode]);
 
   // Mount or cue YouTube audio controller whenever entering player mode, switching clip, or retrying.
   // NOTA: playbackRate bu bağımlılık listesinde BİLİNÇLİ OLARAK YOKTUR — hız değiştirmek sesi asla kesmez!
@@ -1206,28 +1507,36 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
       return;
     }
 
+    const resumeSec = resolveInitialResumePosition(
+      activeClipMeta,
+      loadRealMediaProgress().records[activeClipMeta.id]
+    );
+
     isTransitioningRef.current = true;
     clipCompletedRef.current = false;
     seekGuardUntilRef.current = 0;
+    seekGuardStartedAtRef.current = 0;
     seekTargetRef.current = null;
+    preSeekRawSecRef.current = null;
     preClipRescueCountRef.current = 0;
     lockedLoopSegIdxRef.current = 0;
+    setIsAdPlaying(false);
     setErrorMsg(null);
     setStallNotice(null);
     clockRef.current = createMediaSyncClock(
-      activeClip.clipStartSec,
+      resumeSec,
       performance.now(),
       { rate: playbackRateRef.current, isPlaying: false }
     );
-    applyVisualPosition(activeClip.clipStartSec, false, true);
-    lastRecordedSecRef.current = activeClip.clipStartSec;
-    lastAcceptedSecRef.current = activeClip.clipStartSec;
+    applyVisualPosition(resumeSec, false, true);
+    lastRecordedSecRef.current = resumeSec;
+    lastAcceptedSecRef.current = resumeSec;
 
     if (typeof navigator !== "undefined" && navigator.onLine === false) {
       isTransitioningRef.current = false;
       setStatus("error");
       setErrorMsg(
-        "İnternet bağlantısı yok. Çevrimdışı Ses moduna geçerek kesiti anında dinleyebilirsin."
+        "İnternet bağlantısı yok. Çevrimdışı Ses moduna geçerek sahneyi anında dinleyebilirsin."
       );
       return;
     }
@@ -1238,11 +1547,15 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     const existing = controllerRef.current;
     if (existing && existing.isReady() && ytMountNonce === 0) {
       existing.setPlaybackRate(playbackRateRef.current);
-      existing.cueClip(activeClip.youtubeId, activeClip.clipStartSec);
+      existing.cueClip(
+        activeClipMeta.youtubeId,
+        resumeSec,
+        activeClipMeta.clipEndSec
+      );
       setStatus("ready");
       const settleTimer = window.setTimeout(() => {
         isTransitioningRef.current = false;
-      }, 220);
+      }, 550);
       return () => window.clearTimeout(settleTimer);
     }
 
@@ -1253,62 +1566,100 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     setStatus("loading");
 
     void ctrl
-      .mount(hostEl, activeClip.youtubeId, activeClip.clipStartSec, {
-        onStatusChange: (nextStatus) => {
-          if (!mountedRef.current || controllerRef.current !== ctrl) return;
-          setStatus(nextStatus);
-          if (nextStatus === "playing") {
-            stopTtsReader();
-            setHasStartedPlayback(true);
-            setHasRenderedVideoFrame(true);
-            setTtsEnded(false);
-            setErrorMsg(null);
-            setStallNotice(null);
-            setAudioSource("youtube");
-            isTransitioningRef.current = false;
-            // Kullanıcı oynatmayı kesit bittikten sonra başlattıysa baştan başlat
-            const liveSec = ctrl.getCurrentTime();
-            if (liveSec !== null && liveSec >= activeClip.clipEndSec - 0.3) {
-              seekTargetRef.current = activeClip.clipStartSec;
-              seekGuardUntilRef.current = Date.now() + 850;
-              ctrl.seekTo(activeClip.clipStartSec, true);
-              clockRef.current = seekMediaSyncClock(
+      .mount(
+        hostEl,
+        activeClipMeta.youtubeId,
+        resumeSec,
+        {
+          onAdStateChange: (adActive) => {
+            if (!mountedRef.current || controllerRef.current !== ctrl) return;
+            setIsAdPlaying(adActive);
+            if (adActive) {
+              clockRef.current = pauseMediaSyncClock(
                 clockRef.current,
-                activeClip.clipStartSec,
-                performance.now(),
-                false,
-                playbackRateRef.current
+                performance.now()
               );
-              applyVisualPosition(activeClip.clipStartSec, true);
-              lastAcceptedSecRef.current = activeClip.clipStartSec;
+              setSyncCursor((prev) =>
+                prev.wordIndex >= 0 ? { ...prev, wordIndex: -1 } : prev
+              );
             }
-          } else if (nextStatus === "paused" || nextStatus === "ended") {
-            clockRef.current = pauseMediaSyncClock(
-              clockRef.current,
-              performance.now()
-            );
-          } else if (nextStatus === "ready") {
+          },
+          onStatusChange: (nextStatus) => {
+            if (!mountedRef.current || controllerRef.current !== ctrl) return;
+            setStatus(nextStatus);
+            if (nextStatus === "playing") {
+              stopTtsReader();
+              setIsAdPlaying(false);
+              setHasStartedPlayback(true);
+              setHasRenderedVideoFrame(true);
+              setTtsEnded(false);
+              setErrorMsg(null);
+              setStallNotice(null);
+              setAudioSource("youtube");
+              isTransitioningRef.current = false;
+              // Kullanıcı oynatmayı kesit bittikten sonra başlattıysa baştan başlat
+              const currentClip = activeClipRef.current;
+              const liveSec = ctrl.getCurrentTime();
+              if (liveSec !== null && liveSec >= currentClip.clipEndSec - 0.3) {
+                armSeekGuard(currentClip.clipStartSec, 1800);
+                ctrl.seekTo(currentClip.clipStartSec, true);
+                clockRef.current = seekMediaSyncClock(
+                  clockRef.current,
+                  currentClip.clipStartSec,
+                  performance.now(),
+                  false,
+                  playbackRateRef.current
+                );
+                applyVisualPosition(currentClip.clipStartSec, false, true);
+                lastAcceptedSecRef.current = currentClip.clipStartSec;
+              }
+            } else if (nextStatus === "paused") {
+              clockRef.current = pauseMediaSyncClock(
+                clockRef.current,
+                performance.now()
+              );
+            } else if (nextStatus === "ended") {
+              const currentClip = activeClipRef.current;
+              clockRef.current = pauseMediaSyncClock(
+                clockRef.current,
+                performance.now(),
+                currentClip.clipEndSec
+              );
+              if (!clipCompletedRef.current) {
+                clipCompletedRef.current = true;
+                recordRealMediaPlayback(currentClip.id, currentClip.clipEndSec, {
+                  completed: true,
+                });
+              }
+            } else if (nextStatus === "ready") {
+              isTransitioningRef.current = false;
+              clockRef.current = pauseMediaSyncClock(
+                clockRef.current,
+                performance.now()
+              );
+            }
+          },
+          onError: (_code, msg) => {
+            if (!mountedRef.current || controllerRef.current !== ctrl) return;
             isTransitioningRef.current = false;
-            clockRef.current = pauseMediaSyncClock(
-              clockRef.current,
-              performance.now()
+            setIsAdPlaying(false);
+            setHasRenderedVideoFrame(false);
+            setStallNotice(null);
+            setErrorMsg(msg);
+            setStatus("error");
+            // Oynatma hatasında takılı kalan parlak kelime vurgusunu temizle (BUG #22)
+            setSyncCursor((prev) =>
+              prev.wordIndex >= 0 ? { ...prev, wordIndex: -1 } : prev
             );
-          }
+          },
+          onReady: () => {
+            if (!mountedRef.current || controllerRef.current !== ctrl) return;
+            isTransitioningRef.current = false;
+            ctrl.setPlaybackRate(playbackRateRef.current);
+          },
         },
-        onError: (_code, msg) => {
-          if (!mountedRef.current || controllerRef.current !== ctrl) return;
-          isTransitioningRef.current = false;
-          setHasRenderedVideoFrame(false);
-          setStallNotice(null);
-          setErrorMsg(msg);
-          setStatus("error");
-        },
-        onReady: () => {
-          if (!mountedRef.current || controllerRef.current !== ctrl) return;
-          isTransitioningRef.current = false;
-          ctrl.setPlaybackRate(playbackRateRef.current);
-        },
-      })
+        activeClipMeta.clipEndSec
+      )
       .catch((err: unknown) => {
         if (!mountedRef.current || controllerRef.current !== ctrl) return;
         isTransitioningRef.current = false;
@@ -1320,11 +1671,9 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
         );
       });
   }, [
-    activeClip.clipEndSec,
-    activeClip.clipStartSec,
-    activeClip.id,
-    activeClip.youtubeId,
+    activeClipMeta,
     applyVisualPosition,
+    armSeekGuard,
     stopTtsReader,
     viewMode,
     ytMountNonce,
@@ -1381,12 +1730,24 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
         const nowPerf = performance.now();
         const nowMs = Date.now();
 
+        // Reklam oynarken saat, altyazı, döngü ve localStorage kaydını tamamen dondur (SYNC-BUG #1)
+        if (ctrl.isAdPlaying()) {
+          clockRef.current = pauseMediaSyncClock(clockRef.current, nowPerf);
+          rafId = window.requestAnimationFrame(tick);
+          return;
+        }
+
         // YouTube önbellekli bir aramada onStateChange tetiklemese bile canlı durumu yakala
         const liveState = ctrl.getLivePlayerState();
         if (liveState === 1 && status === "buffering") {
           setHasRenderedVideoFrame(true);
           setStallNotice(null);
           setStatus("playing");
+        } else if (liveState === 3 && status === "playing") {
+          clockRef.current = pauseMediaSyncClock(clockRef.current, nowPerf);
+          setStatus("buffering");
+          rafId = window.requestAnimationFrame(tick);
+          return;
         } else if (liveState === 2 && status === "playing") {
           clockRef.current = pauseMediaSyncClock(clockRef.current, nowPerf);
           setStatus("paused");
@@ -1406,8 +1767,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
             preClipRescueCountRef.current < 2
           ) {
             preClipRescueCountRef.current += 1;
-            seekTargetRef.current = activeClip.clipStartSec;
-            seekGuardUntilRef.current = nowMs + 900;
+            armSeekGuard(activeClip.clipStartSec, 1800);
             ctrl.seekTo(activeClip.clipStartSec, true);
             clockRef.current = seekMediaSyncClock(
               clockRef.current,
@@ -1416,7 +1776,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
               false,
               playbackRateRef.current
             );
-            applyVisualPosition(activeClip.clipStartSec, true);
+            applyVisualPosition(activeClip.clipStartSec, false, true);
             lastAcceptedSecRef.current = activeClip.clipStartSec;
             rafId = window.requestAnimationFrame(tick);
             return;
@@ -1430,16 +1790,16 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
             seekGuardUntilMs: seekGuardUntilRef.current,
             seekTargetSec: seekTargetRef.current,
             isTransitioning: isTransitioningRef.current,
+            seekGuardStartedAtMs: seekGuardStartedAtRef.current,
+            preSeekRawSec: preSeekRawSecRef.current,
           });
 
           if (accepted) {
-            // Hedefe ulaşıldığında atlama korumasını temizle
-            if (
-              seekTargetRef.current !== null &&
-              Math.abs(rawSec - seekTargetRef.current) <= 1.25
-            ) {
+            // Hedefe gerçek anlamda ulaşıldığında atlama korumasını temizle (SYNC-BUG #12)
+            if (seekTargetRef.current !== null) {
               seekGuardUntilRef.current = 0;
               seekTargetRef.current = null;
+              preSeekRawSecRef.current = null;
             }
 
             lastAcceptedSecRef.current = rawSec;
@@ -1463,17 +1823,16 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
 
             const liveSec = sampleMediaSyncClock(clockRef.current, nowPerf);
 
-            // Kilitli cümle tekrarı kontrolü
+            // Kilitli cümle tekrarı kontrolü (gerçek rawSec ile: son hece erken kesilmesin)
             if (loopSegmentRef.current) {
               const loopTarget = evaluateLockedSegmentLoop({
                 segments: activeClip.segments,
                 lockedSegmentIdx: lockedLoopSegIdxRef.current,
-                adjustedSec: liveSec + syncOffsetSecRef.current,
+                adjustedSec: rawSec + syncOffsetSecRef.current,
                 syncOffsetSec: syncOffsetSecRef.current,
               });
               if (loopTarget !== null) {
-                seekTargetRef.current = loopTarget;
-                seekGuardUntilRef.current = nowMs + 750;
+                armSeekGuard(loopTarget, 1500);
                 ctrl.seekTo(loopTarget, true);
                 clockRef.current = seekMediaSyncClock(
                   clockRef.current,
@@ -1482,19 +1841,20 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                   false,
                   playbackRateRef.current
                 );
-                applyVisualPosition(loopTarget, true);
+                applyVisualPosition(loopTarget, false);
                 rafId = window.requestAnimationFrame(tick);
                 return;
               }
             }
 
-            // Kesit sonu sınırı kontrolü (gerçek rawSec ile: son heceyi erken kesme)
+            // Kesit sonu sınırı kontrolü (gerçek rawSec + negatif syncOffset koruması)
             if (
               hasReachedClipEnd({
                 rawSec,
                 clipStartSec: activeClip.clipStartSec,
                 clipEndSec: activeClip.clipEndSec,
                 lastAcceptedSec: lastAcceptedSecRef.current,
+                syncOffsetSec: syncOffsetSecRef.current,
               })
             ) {
               ctrl.pause();
@@ -1539,6 +1899,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     activeClip.id,
     activeClip.segments,
     applyVisualPosition,
+    armSeekGuard,
     audioSource,
     isTabActive,
     status,
@@ -1546,23 +1907,27 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
   ]);
 
   const handleOpenClip = useCallback(
-    (clip: RealMediaClip) => {
+    (clip: RealMediaClipMeta) => {
       stopTtsReader();
       triggerHaptic("tap", settings.haptics);
-      currentSecRef.current = clip.clipStartSec;
-      clockRef.current = createMediaSyncClock(
-        clip.clipStartSec,
-        performance.now(),
-        { rate: playbackRateRef.current, isPlaying: false }
+      const resumeSec = resolveInitialResumePosition(
+        clip,
+        loadRealMediaProgress().records[clip.id]
       );
+      currentSecRef.current = resumeSec;
+      clockRef.current = createMediaSyncClock(resumeSec, performance.now(), {
+        rate: playbackRateRef.current,
+        isPlaying: false,
+      });
+      setLoadedClip(getCachedRealMediaClip(clip.id));
+      setClipLoadError(null);
       setActiveClipId(clip.id);
       setAudioSource("youtube");
+      setIsAdPlaying(false);
       setHasStartedPlayback(false);
       setHasRenderedVideoFrame(false);
       setTtsEnded(false);
       setFailedPosterYoutubeId(null);
-      setSyncOffsetSec(0);
-      syncOffsetSecRef.current = 0;
       setLoopSegment(false);
       setTranscriptSheetOpen(false);
       setOptionsOpen(false);
@@ -1571,6 +1936,8 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
       setFsWordLookup(null);
       setStallNotice(null);
       isDraggingScrubberRef.current = false;
+      forceYoutubeSeekOnResumeRef.current = false;
+      pendingPlayAfterHydrateRef.current = false;
       setYtMountNonce(0);
       setViewMode("player");
     },
@@ -1578,6 +1945,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
   );
 
   const handleBackToCatalog = useCallback(() => {
+    pendingPlayAfterHydrateRef.current = false;
     controllerRef.current?.destroy();
     controllerRef.current = null;
     stopTtsReader();
@@ -1611,6 +1979,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
         setStallNotice(null);
       } else {
         stopTtsReader();
+        forceYoutubeSeekOnResumeRef.current = true;
         setAudioSource("youtube");
         if (status === "error") {
           setYtMountNonce((n) => n + 1);
@@ -1631,6 +2000,8 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
         false,
         playbackRateRef.current
       );
+      const ctrl = controllerRef.current;
+      const canPlayYoutube = Boolean(ctrl && status !== "error");
       if (explicitSegIdx !== undefined && explicitWordIdx !== undefined) {
         currentSecRef.current = clamped;
         updateScrubberDom(
@@ -1640,15 +2011,25 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
         );
         setSyncCursor({
           segmentIndex: explicitSegIdx,
-          wordIndex: explicitWordIdx,
-          passedUntilWordIndex: explicitWordIdx - 1,
+          wordIndex: canPlayYoutube ? explicitWordIdx : -1,
+          passedUntilWordIndex: canPlayYoutube ? explicitWordIdx - 1 : -1,
+        });
+        // BUG #8: cümleye/kelimeye tıklanınca cue/silence ekranından anında speech moduna geç
+        setSubtitleDisplay({
+          mode: "speech",
+          segmentIndex: explicitSegIdx,
+          showSpeechInFullscreen: true,
+          activeCue: null,
+          upcomingSegmentIndex:
+            explicitSegIdx + 1 < activeClip.segments.length
+              ? explicitSegIdx + 1
+              : null,
         });
       } else {
-        applyVisualPosition(clamped, true, true);
+        applyVisualPosition(clamped, false, true);
       }
+      armSeekGuard(clamped, 1800);
       lastAcceptedSecRef.current = clamped;
-      seekTargetRef.current = clamped;
-      seekGuardUntilRef.current = Date.now() + 850;
       setStallNotice(null);
 
       if (explicitSegIdx !== undefined) {
@@ -1661,8 +2042,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
         lockedLoopSegIdxRef.current = idx >= 0 ? idx : 0;
       }
 
-      const ctrl = controllerRef.current;
-      if (ctrl && status !== "error") {
+      if (canPlayYoutube && ctrl) {
         setHasStartedPlayback(true);
         setTtsEnded(false);
         // Oynatıcı zaten PLAYING (1) durumundaysa önbellekli seek yeni onStateChange tetiklemeyebilir;
@@ -1672,7 +2052,14 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
       }
       recordRealMediaPlayback(activeClip.id, clamped);
     },
-    [activeClip, applyVisualPosition, status, stopTtsReader, updateScrubberDom]
+    [
+      activeClip,
+      applyVisualPosition,
+      armSeekGuard,
+      status,
+      stopTtsReader,
+      updateScrubberDom,
+    ]
   );
 
   const handlePauseForLookup = useCallback(() => {
@@ -1716,10 +2103,9 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
       false,
       playbackRateRef.current
     );
-    applyVisualPosition(startTarget, true, true);
+    applyVisualPosition(startTarget, false, true);
+    armSeekGuard(startTarget, 1800);
     lastAcceptedSecRef.current = startTarget;
-    seekTargetRef.current = startTarget;
-    seekGuardUntilRef.current = Date.now() + 850;
     setStatus("buffering");
     ctrl.seekTo(startTarget, true);
     recordRealMediaPlayback(activeClip.id, startTarget, {
@@ -1729,6 +2115,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     activeClip.clipStartSec,
     activeClip.id,
     applyVisualPosition,
+    armSeekGuard,
     audioSource,
     settings.haptics,
     startTtsFromSegment,
@@ -1758,6 +2145,22 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
       return;
     }
 
+    // Reklam oynarken Space / Oynat tıklaması reklamı kesmez
+    if (isAdPlaying) {
+      return;
+    }
+
+    // Tembel altyazı JSON'ı henüz yüklenmediyse oynatma niyetini sıraya al (SYNC-BUG #10)
+    if (!isClipHydrated) {
+      if (!clipLoadError) {
+        pendingPlayAfterHydrateRef.current = true;
+        setHasStartedPlayback(true);
+        setStatus("buffering");
+      }
+      return;
+    }
+
+    pendingPlayAfterHydrateRef.current = false;
     stopTtsReader();
     const ctrl = controllerRef.current;
     if (!ctrl) return;
@@ -1797,10 +2200,10 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
       false,
       playbackRateRef.current
     );
-    applyVisualPosition(startTarget, true, true);
+    // YouTube gerçekten PLAYING olmadan kelime vurgusunu erken yakma (SYNC-BUG #6)
+    applyVisualPosition(startTarget, false, true);
+    armSeekGuard(startTarget, 1800);
     lastAcceptedSecRef.current = startTarget;
-    seekTargetRef.current = startTarget;
-    seekGuardUntilRef.current = Date.now() + 850;
     lockedLoopSegIdxRef.current = Math.max(
       0,
       findActiveSegmentIndex(
@@ -1812,7 +2215,9 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
 
     const needsSeek =
       shouldRestart ||
+      forceYoutubeSeekOnResumeRef.current ||
       shouldSeekYoutubeOnResume(ctrl.getCurrentTime(), startTarget);
+    forceYoutubeSeekOnResumeRef.current = false;
     if (needsSeek) {
       ctrl.seekTo(startTarget, true);
     } else {
@@ -1829,7 +2234,11 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     activeClip.segments,
     activeSegmentIdx,
     applyVisualPosition,
+    armSeekGuard,
     audioSource,
+    clipLoadError,
+    isAdPlaying,
+    isClipHydrated,
     settings.haptics,
     startTtsFromSegment,
     status,
@@ -1849,6 +2258,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
         startTtsFromSegment(segIdx);
         return;
       }
+      if (isAdPlaying) return;
 
       const target = clampClipTime(
         activeClip,
@@ -1862,6 +2272,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     [
       activeClip,
       audioSource,
+      isAdPlaying,
       seekYoutubeAndPlay,
       settings.haptics,
       startTtsFromSegment,
@@ -1880,6 +2291,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
         startTtsFromSegment(segIdx);
         return;
       }
+      if (isAdPlaying) return;
 
       const wordSec = getWordSeekTime(seg, wordIdx);
       const target = clampClipTime(
@@ -1894,6 +2306,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     [
       activeClip,
       audioSource,
+      isAdPlaying,
       seekYoutubeAndPlay,
       settings.haptics,
       startTtsFromSegment,
@@ -1917,6 +2330,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
         startTtsFromSegment(segIdx);
         return;
       }
+      if (isAdPlaying) return;
       const target = clampClipTime(activeClip, liveCur + deltaSec);
       seekYoutubeAndPlay(target);
     },
@@ -1924,6 +2338,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
       activeClip,
       activeSegmentIdx,
       audioSource,
+      isAdPlaying,
       seekYoutubeAndPlay,
       settings.haptics,
       startTtsFromSegment,
@@ -1965,11 +2380,17 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
         startTtsFromSegment(segIdx);
         return;
       }
-      seekYoutubeAndPlay(target);
+      if (isAdPlaying) return;
+      const adjustedTarget = clampClipTime(
+        activeClip,
+        target - syncOffsetSecRef.current
+      );
+      seekYoutubeAndPlay(adjustedTarget);
     },
     [
       activeClip,
       audioSource,
+      isAdPlaying,
       seekYoutubeAndPlay,
       startTtsFromSegment,
       status,
@@ -2216,16 +2637,39 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
 
   const { prevClip, nextClip } = useMemo(() => {
     const list =
-      filteredClips.some((c) => c.id === activeClip.id)
+      filteredClips.some((c) => c.id === activeClipMeta.id)
         ? filteredClips
         : DISCOVERY_CLIPS;
-    const idx = list.findIndex((c) => c.id === activeClip.id);
+    const idx = list.findIndex((c) => c.id === activeClipMeta.id);
     if (idx < 0) return { prevClip: null, nextClip: null };
     return {
       prevClip: idx > 0 ? list[idx - 1] : null,
       nextClip: idx < list.length - 1 ? list[idx + 1] : null,
     };
-  }, [activeClip.id, filteredClips]);
+  }, [activeClipMeta.id, filteredClips]);
+
+  // Silently prefetch next scene JSON in player mode so switching scenes is instant
+  useEffect(() => {
+    if (viewMode !== "player" || !nextClip) return;
+    prefetchRealMediaClip(nextClip);
+  }, [nextClip, viewMode]);
+
+  // Auto-scroll active sentence into center when opening the full transcript sheet
+  useEffect(() => {
+    if (!transcriptSheetOpen) return;
+    const rafId = window.requestAnimationFrame(() => {
+      transcriptActiveRowRef.current?.scrollIntoView({
+        block: "center",
+        behavior: "instant" as ScrollBehavior,
+      });
+    });
+    return () => window.cancelAnimationFrame(rafId);
+  }, [transcriptSheetOpen]);
+
+  const scrubberMarkerRatios = useMemo(
+    () => computeScrubberMarkerRatios(activeClip, 24),
+    [activeClip]
+  );
 
   // =========================================================================
   // VIEW 1: Gerçek Medya Katalogu — Editöryal Sinema & Sesli Kitap Kütüphanesi
@@ -2269,7 +2713,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                 className="font-mono text-[11.5px] text-muted-foreground tabular-nums"
               >
                 {hasActiveCatalogFilters
-                  ? `${filteredClips.length} / ${REAL_MEDIA_CLIPS.length} sahne`
+                  ? `${filteredClips.length} / ${REAL_MEDIA_CATALOG.length} sahne`
                   : stats.completedCount > 0
                     ? `${stats.completedCount}/${stats.totalClips} dinlendi`
                     : `${stats.totalClips} sahne`}
@@ -2294,6 +2738,8 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
             type="button"
             data-testid="real-media-resume-card"
             onClick={() => handleOpenClip(resumeClip)}
+            onMouseEnter={() => prefetchRealMediaClip(resumeClip)}
+            onFocus={() => prefetchRealMediaClip(resumeClip)}
             className="group flex w-full items-center gap-3 rounded-2xl border border-border/85 bg-card p-2 pr-3 text-left transition-colors hover:border-foreground/20 active:scale-[0.99] touch-manipulation"
           >
             <RealMediaThumb
@@ -2389,7 +2835,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
               const active = categoryFilter === opt.id;
               const count =
                 opt.id === "ALL"
-                  ? REAL_MEDIA_CLIPS.length
+                  ? REAL_MEDIA_CATALOG.length
                   : categoryCounts[opt.id];
               return (
                 <button
@@ -2525,7 +2971,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
               Bu filtreyle eşleşen sahne bulunamadı
             </p>
             <p className="max-w-xs text-[13px] text-muted-foreground">
-              Arama terimini değiştirebilir veya tüm {REAL_MEDIA_CLIPS.length}{" "}
+              Arama terimini değiştirebilir veya tüm {REAL_MEDIA_CATALOG.length}{" "}
               gerçek sahneye geri dönebilirsin.
             </p>
             <button
@@ -2539,7 +2985,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
         ) : (
           <>
             <section
-              aria-label="Gerçek YouTube kesitleri"
+              aria-label="Gerçek YouTube sahneleri"
               className="divide-y divide-border/65 sm:grid sm:grid-cols-2 sm:gap-4 sm:divide-y-0 lg:grid-cols-3"
             >
               {visibleClips.map((clip) => {
@@ -2553,6 +2999,8 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                     type="button"
                     data-testid={`real-media-card-${clip.id}`}
                     onClick={() => handleOpenClip(clip)}
+                    onMouseEnter={() => prefetchRealMediaClip(clip)}
+                    onFocus={() => prefetchRealMediaClip(clip)}
                     className="group flex w-full items-center gap-3.5 py-3 text-left transition-colors active:opacity-80 touch-manipulation sm:flex-col sm:items-stretch sm:gap-0 sm:overflow-hidden sm:rounded-2xl sm:border sm:border-border/80 sm:bg-card sm:p-0 sm:shadow-2xs sm:transition-[transform,border-color,box-shadow] sm:duration-150 sm:hover:border-foreground/20 sm:hover:shadow-sm sm:active:scale-[0.99]"
                   >
                     <RealMediaThumb
@@ -2578,7 +3026,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                               {REAL_MEDIA_CATEGORY_SHORT_LABELS[clip.category]}
                             </span>
                             <span aria-hidden="true"> · </span>
-                            <span>{clip.segments.length} cümle</span>
+                            <span>{clip.segmentCount} cümle</span>
                           </span>
                           {(rec?.completed || bookmarkCount > 0) ? (
                             <span className="flex shrink-0 items-center gap-1 sm:hidden">
@@ -2681,14 +3129,14 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                           const active = levelFilter === opt.id;
                           const count =
                             opt.id === "ALL"
-                              ? REAL_MEDIA_CLIPS.length
+                              ? REAL_MEDIA_CATALOG.length
                               : levelCounts[opt.id];
                           return (
                             <button
                               key={opt.id}
                               type="button"
                               aria-pressed={active}
-                              data-testid={`rm-level-${opt.id}`}
+                              data-testid={`rm-mobile-level-${opt.id}`}
                               onClick={() => {
                                 setLevelFilter(opt.id);
                                 setVisibleCount(CATALOG_PAGE_SIZE);
@@ -2728,7 +3176,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                               key={opt.id}
                               type="button"
                               aria-pressed={active}
-                              data-testid={`rm-status-${opt.id}`}
+                              data-testid={`rm-mobile-status-${opt.id}`}
                               onClick={() => {
                                 setStatusFilter(opt.id);
                                 setVisibleCount(CATALOG_PAGE_SIZE);
@@ -2860,16 +3308,22 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     (status === "buffering" || (status === "loading" && hasStartedPlayback));
   const cleanActiveTitle = formatRealMediaCardTitle(activeClip);
 
-  const safeActiveIdx = Math.min(
-    activeClip.segments.length - 1,
-    Math.max(0, activeSegmentIdx)
-  );
-  const activeSegment = activeClip.segments[safeActiveIdx] ?? activeClip.segments[0];
-  const prevSegment = safeActiveIdx > 0 ? activeClip.segments[safeActiveIdx - 1] : null;
+  const safeActiveIdx =
+    activeClip.segments.length > 0
+      ? Math.min(activeClip.segments.length - 1, Math.max(0, activeSegmentIdx))
+      : 0;
+  const activeSegment: RealMediaSegment | undefined =
+    activeClip.segments[safeActiveIdx] ?? activeClip.segments[0];
+  const prevSegment =
+    safeActiveIdx > 0 ? activeClip.segments[safeActiveIdx - 1] : null;
   const nextSegment =
     safeActiveIdx < activeClip.segments.length - 1
       ? activeClip.segments[safeActiveIdx + 1]
       : null;
+  const activeSegmentId = activeSegment?.id ?? null;
+  const isActiveSegmentBookmarked = activeSegmentId
+    ? bookmarkedSet.has(activeSegmentId)
+    : false;
 
   const overlayMode = resolveVideoOverlayMode({
     audioSource,
@@ -2880,11 +3334,17 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
   });
   const isEnded = overlayMode === "ended";
   const showPosterBackdrop =
-    audioSource === "tts" ||
-    overlayMode === "poster-play" ||
-    overlayMode === "paused" ||
-    overlayMode === "ended" ||
-    !hasRenderedVideoFrame;
+    !isAdPlaying &&
+    shouldShowPosterBackdrop({
+      overlayMode,
+      hasRenderedVideoFrame,
+      audioSource,
+    });
+  const wordHighlightAllowed = shouldAllowWordKaraoke({
+    clipTimingPrecision: activeClip.timingPrecision,
+    userEnabled: fsWordHighlightEnabled,
+    segment: activeSegment,
+  });
 
   const posterUrl = getYoutubePosterUrl(activeClip.youtubeId);
   const fsHudVisible = resolveFullscreenHudVisible({
@@ -2893,12 +3353,14 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     hudRevealed: fsHudRevealed,
     anyOverlayPanelOpen: anyFsOverlayPanelOpen,
   });
-  const showFsCaption = shouldShowFullscreenCaption({
-    isFullscreen,
-    overlayMode,
-    hasText: Boolean(activeSegment?.en),
-    captionsEnabled: fsCaptionsEnabled,
-  });
+  const showFsCaption =
+    !isAdPlaying &&
+    shouldShowFullscreenCaption({
+      isFullscreen,
+      overlayMode,
+      hasText: Boolean(activeSegment?.en),
+      captionsEnabled: fsCaptionsEnabled,
+    });
   const showPortraitVideoFsBtn = shouldShowPortraitVideoFullscreenButton({
     isFullscreen,
     isPortrait,
@@ -2913,14 +3375,21 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
     : 1;
 
   const handleVideoSurfaceTap = () => {
-    if (isFullscreen) {
-      revealFsHud(2400);
-    }
+    if (isAdPlaying) return;
     if (isEnded) {
+      if (isFullscreen) revealFsHud(2800);
       handleReplayClip();
-    } else {
-      handleTogglePlayPause();
+      return;
     }
+    if (isFullscreen) {
+      // YouTube standardı: HUD gizliyken tek dokunuş videoyu zorla duraklatmaz, yalnızca HUD'ı açar (SYNC-BUG #16)
+      if (!fsHudVisible && isPlaying) {
+        revealFsHud(3500);
+        return;
+      }
+      revealFsHud(2800);
+    }
+    handleTogglePlayPause();
   };
 
   // Unified compact control dock (used under video on desktop and pinned cleanly at bottom on phone/tablet)
@@ -2938,7 +3407,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
         <span
           ref={elapsedTextRef}
           data-testid="real-media-elapsed"
-          className="w-[34px] shrink-0 font-mono text-[11px] text-muted-foreground tabular-nums"
+          className="min-w-[38px] shrink-0 font-mono text-[11px] text-muted-foreground tabular-nums"
         />
         <div
           ref={scrubberSliderRef}
@@ -2971,17 +3440,14 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
               ref={scrubFillRef}
               className="h-full w-full origin-left rounded-full bg-teal-600 dark:bg-teal-400"
             />
-            {activeClip.segments.slice(1).map((seg) => {
-              const pos = computeClipProgressRatio(activeClip, seg.startSec);
-              return (
-                <span
-                  key={seg.id}
-                  aria-hidden="true"
-                  style={{ left: `${pos * 100}%` }}
-                  className="pointer-events-none absolute top-0 bottom-0 w-[1.5px] bg-card/85"
-                />
-              );
-            })}
+            {scrubberMarkerRatios.map((pos, idx) => (
+              <span
+                key={idx}
+                aria-hidden="true"
+                style={{ left: `${pos * 100}%` }}
+                className="pointer-events-none absolute top-0 bottom-0 w-[1.5px] bg-card/85"
+              />
+            ))}
           </div>
           <span
             ref={scrubThumbRef}
@@ -2989,7 +3455,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
             className="pointer-events-none absolute top-1/2 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-card bg-teal-600 shadow-xs dark:bg-teal-400"
           />
         </div>
-        <span className="w-[34px] shrink-0 text-right font-mono text-[11px] text-muted-foreground tabular-nums">
+        <span className="min-w-[38px] shrink-0 text-right font-mono text-[11px] text-muted-foreground tabular-nums">
           {formatMediaTimestamp(clipDuration)}
         </span>
       </div>
@@ -3318,7 +3784,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                 aria-hidden="true"
               />
               <span data-testid="real-media-seg-counter">
-                {safeActiveIdx + 1}/{activeClip.segments.length}
+                {safeActiveIdx + 1}/{totalSegmentsCount}
               </span>
             </button>
 
@@ -3405,14 +3871,15 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
               <div
                 ref={playerHostRef}
                 className={cn(
-                  "pointer-events-none absolute inset-x-0 w-full",
+                  "absolute inset-x-0 w-full",
+                  isAdPlaying ? "pointer-events-auto" : "pointer-events-none",
                   isFullscreen
                     ? "-top-[clamp(64px,14%,130px)] -bottom-[clamp(64px,14%,130px)] h-[calc(100%+clamp(128px,28%,260px))]"
                     : "-top-[64px] -bottom-[64px] h-[calc(100%+128px)]"
                 )}
               />
 
-              {/* Clean Poster Backdrop — conceals YouTube idle UI, paused related-videos wall, & end screen */}
+              {/* Clean Poster Backdrop — NEVER covers a live rendered YouTube video frame when paused (SYNC-BUG #3) */}
               {showPosterBackdrop ? (
                 <div
                   aria-hidden="true"
@@ -3454,7 +3921,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
               ) : null}
             </div>
 
-            {/* Pure Single-Tap Interactive Cinema Surface — ZERO play/pause/YouTube buttons on video; Replay appears ONLY when ended */}
+            {/* Pure Single-Tap Interactive Cinema Surface — passes pointer events through during YouTube ads so "Skip Ad" works (SYNC-BUG #1) */}
             <button
               type="button"
               data-testid="real-media-video-tap-overlay"
@@ -3467,9 +3934,12 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                     ? "Videoyu duraklat"
                     : "Videoyu oynat"
               }
-              className="group absolute inset-0 z-10 flex cursor-pointer items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-ring touch-manipulation"
+              className={cn(
+                "group absolute inset-0 z-10 flex cursor-pointer items-center justify-center focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-ring touch-manipulation",
+                isAdPlaying && "pointer-events-none"
+              )}
             >
-              {overlayMode === "buffering" ? (
+              {overlayMode === "buffering" && !isAdPlaying ? (
                 <span className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-black/55 text-white">
                   <Loader2
                     className="h-5 w-5 animate-spin"
@@ -3487,8 +3957,19 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
               ) : null}
             </button>
 
+            {/* Non-blocking YouTube Ad Notice — keeps YouTube "Skip Ad" button fully clickable underneath */}
+            {isAdPlaying ? (
+              <div
+                role="status"
+                data-testid="real-media-ad-notice"
+                className="pointer-events-none absolute top-3 left-1/2 z-20 -translate-x-1/2 rounded-full bg-zinc-950/88 px-3.5 py-1.5 text-[11.5px] font-medium whitespace-nowrap text-amber-200 ring-1 ring-amber-400/35"
+              >
+                YouTube reklamı · Altyazı reklam bitince devam eder
+              </div>
+            ) : null}
+
             {/* Portrait-Only Discreet Bottom-Right Fullscreen Button on Video (YouTube-style one-tap entry) */}
-            {showPortraitVideoFsBtn ? (
+            {showPortraitVideoFsBtn && !isAdPlaying ? (
               <button
                 type="button"
                 data-testid="real-media-video-fs-btn"
@@ -3504,15 +3985,32 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
               </button>
             ) : null}
 
-            {/* Fullscreen YouTube-Style English-Only Millisecond Word-Sync Subtitle Caption */}
+            {/* Fullscreen YouTube-Style English-Only Subtitle Caption */}
             {showFsCaption && !anyFsOverlayPanelOpen ? (
               <FullscreenCinemaCaption
-                segment={activeSegment}
+                segment={activeSegment ?? null}
                 index={safeActiveIdx}
-                activeWordIndex={activeWordIdx}
-                passedUntilWordIndex={passedUntilWordIdx}
+                speakerLabel={
+                  audioSource === "tts"
+                    ? activeSegment?.speaker ?? null
+                    : resolveFullscreenSpeakerLabel(
+                        activeClip.segments,
+                        safeActiveIdx
+                      )
+                }
+                activeCue={
+                  audioSource === "tts" ? null : subtitleDisplay.activeCue
+                }
+                showSpeech={
+                  audioSource === "tts" ||
+                  subtitleDisplay.showSpeechInFullscreen
+                }
+                activeWordIndex={wordHighlightAllowed ? activeWordIdx : -1}
+                passedUntilWordIndex={
+                  wordHighlightAllowed ? passedUntilWordIdx : -1
+                }
                 largeFont={largeFont}
-                wordHighlightEnabled={fsWordHighlightEnabled}
+                wordHighlightEnabled={wordHighlightAllowed}
                 tapMode={tapMode}
                 ttsSpeakingThisRow={
                   audioSource === "tts" && ttsSpeakingIdx === safeActiveIdx
@@ -3560,7 +4058,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                         <span className="truncate">{activeClip.sourceName}</span>
                         <span aria-hidden="true">·</span>
                         <span className="tabular-nums">
-                          {safeActiveIdx + 1}/{activeClip.segments.length}
+                          {safeActiveIdx + 1}/{totalSegmentsCount}
                         </span>
                       </div>
                       <div className="truncate text-[14px] font-semibold text-white sm:text-[15.5px]">
@@ -3582,20 +4080,21 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                     <button
                       type="button"
                       data-testid="real-media-fs-bookmark-btn"
-                      aria-pressed={bookmarkedSet.has(activeSegment.id)}
+                      disabled={!activeSegmentId}
+                      aria-pressed={isActiveSegmentBookmarked}
                       onClick={() => {
                         revealFsHud(2600);
-                        handleToggleBookmark(activeSegment.id);
+                        if (activeSegmentId) handleToggleBookmark(activeSegmentId);
                       }}
                       aria-label={
-                        bookmarkedSet.has(activeSegment.id)
+                        isActiveSegmentBookmarked
                           ? "Cümle yer imini kaldır"
                           : "Bu cümleyi işaretle"
                       }
                       title="Cümleyi işaretle"
                       className={cn(
-                        "inline-flex h-9 w-9 items-center justify-center rounded-full bg-black/62 ring-1 ring-white/18 transition-colors hover:bg-black/85 active:scale-95 touch-manipulation",
-                        bookmarkedSet.has(activeSegment.id)
+                        "inline-flex h-9 w-9 items-center justify-center rounded-full bg-black/62 ring-1 ring-white/18 transition-colors hover:bg-black/85 active:scale-95 disabled:opacity-45 touch-manipulation",
+                        isActiveSegmentBookmarked
                           ? "text-amber-400"
                           : "text-white/90"
                       )}
@@ -3603,7 +4102,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                       <Bookmark
                         className={cn(
                           "h-4 w-4",
-                          bookmarkedSet.has(activeSegment.id) && "fill-current"
+                          isActiveSegmentBookmarked && "fill-current"
                         )}
                         aria-hidden="true"
                       />
@@ -3672,7 +4171,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                       <span
                         ref={elapsedTextRef}
                         data-testid="real-media-elapsed"
-                        className="w-[34px] shrink-0 font-mono text-[11px] text-white/80 tabular-nums"
+                        className="min-w-[38px] shrink-0 font-mono text-[11px] text-white/80 tabular-nums"
                       />
                       <div
                         ref={scrubberSliderRef}
@@ -3690,6 +4189,19 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                         onPointerMove={handleScrubberPointerMove}
                         onPointerUp={handleScrubberPointerUp}
                         onPointerCancel={handleScrubberPointerCancel}
+                        onKeyDown={(e) => {
+                          if (e.key === "ArrowLeft") {
+                            e.preventDefault();
+                            e.stopPropagation();
+                            revealFsHud(2800);
+                            handleJumpRelative(-3);
+                          } else if (e.key === "ArrowRight") {
+                            e.preventDefault();
+                            e.stopPropagation();
+                            revealFsHud(2800);
+                            handleJumpRelative(3);
+                          }
+                        }}
                         className="relative flex h-5 flex-1 cursor-pointer select-none items-center touch-none"
                       >
                         <div className="relative h-[5px] w-full overflow-hidden rounded-full bg-white/25">
@@ -3697,20 +4209,14 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                             ref={scrubFillRef}
                             className="h-full w-full origin-left rounded-full bg-teal-400"
                           />
-                          {activeClip.segments.slice(1).map((seg) => {
-                            const pos = computeClipProgressRatio(
-                              activeClip,
-                              seg.startSec
-                            );
-                            return (
-                              <span
-                                key={seg.id}
-                                aria-hidden="true"
-                                style={{ left: `${pos * 100}%` }}
-                                className="pointer-events-none absolute top-0 bottom-0 w-[1.5px] bg-black/75"
-                              />
-                            );
-                          })}
+                          {scrubberMarkerRatios.map((pos, idx) => (
+                            <span
+                              key={idx}
+                              aria-hidden="true"
+                              style={{ left: `${pos * 100}%` }}
+                              className="pointer-events-none absolute top-0 bottom-0 w-[1.5px] bg-black/75"
+                            />
+                          ))}
                         </div>
                         <span
                           ref={scrubThumbRef}
@@ -3718,12 +4224,12 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                           className="pointer-events-none absolute top-1/2 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-zinc-950 bg-teal-400 shadow-xs"
                         />
                       </div>
-                      <span className="w-[34px] shrink-0 text-right font-mono text-[11px] text-white/80 tabular-nums">
+                      <span className="min-w-[38px] shrink-0 text-right font-mono text-[11px] text-white/80 tabular-nums">
                         {formatMediaTimestamp(clipDuration)}
                       </span>
                     </div>
 
-                    {/* Minimal Cinema Controls (NO play/pause clutter — video single tap controls play/pause!) */}
+                    {/* Minimal Cinema Controls with direct Play/Pause */}
                     <div className="flex items-center justify-between gap-2 text-white">
                       <div className="flex items-center gap-0.5 sm:gap-1">
                         <button
@@ -3748,6 +4254,37 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                         >
                           <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
                           <span>5</span>
+                        </button>
+                        <button
+                          type="button"
+                          data-testid="real-media-fs-play-btn"
+                          onClick={() => {
+                            revealFsHud(2600);
+                            if (isEnded) handleReplayClip();
+                            else handleTogglePlayPause();
+                          }}
+                          aria-label={
+                            isEnded
+                              ? "Tekrar izle"
+                              : isPlaying
+                                ? "Duraklat"
+                                : "Oynat"
+                          }
+                          className="mx-0.5 inline-flex h-8 w-8 items-center justify-center rounded-full bg-white text-zinc-950 transition-transform hover:opacity-92 active:scale-95 touch-manipulation"
+                        >
+                          {isEnded ? (
+                            <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
+                          ) : isPlaying ? (
+                            <Pause
+                              className="h-3.5 w-3.5 fill-current"
+                              aria-hidden="true"
+                            />
+                          ) : (
+                            <Play
+                              className="ml-0.5 h-3.5 w-3.5 fill-current"
+                              aria-hidden="true"
+                            />
+                          )}
                         </button>
                         <button
                           type="button"
@@ -3786,7 +4323,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                         >
                           <List className="h-3.5 w-3.5" aria-hidden="true" />
                           <span>
-                            {safeActiveIdx + 1}/{activeClip.segments.length}
+                            {safeActiveIdx + 1}/{totalSegmentsCount}
                           </span>
                         </button>
                       </div>
@@ -3889,6 +4426,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                     setFsCaptionsEnabled((v) => !v);
                   }}
                   wordHighlightEnabled={fsWordHighlightEnabled}
+                  timingPrecision={activeClip.timingPrecision}
                   onToggleWordHighlight={() => {
                     triggerHaptic("tap", settings.haptics);
                     setFsWordHighlightEnabled((v) => !v);
@@ -3918,7 +4456,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                   audioSource={audioSource}
                   onSwitchAudioSource={handleSwitchAudioSource}
                   activeSegmentNumber={safeActiveIdx + 1}
-                  totalSegments={activeClip.segments.length}
+                  totalSegments={totalSegmentsCount}
                   onOpenTranscript={() => {
                     setFsOptionsOpen(false);
                     setFsTranscriptOpen(true);
@@ -4101,17 +4639,14 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
             </div>
 
             <div className="flex min-w-0 items-center gap-1.5">
-              {activeSegment.speaker ? (
-                <span className="truncate text-[11.5px] font-medium text-muted-foreground">
+              {activeSegment?.speaker ? (
+                <span
+                  data-testid="real-media-speaker-badge"
+                  className="max-w-[140px] truncate rounded-md bg-teal-600/12 px-2 py-0.5 text-[11px] font-semibold tracking-[0.01em] text-teal-800 dark:bg-teal-400/15 dark:text-teal-200"
+                >
                   {activeSegment.speaker}
                 </span>
-              ) : (
-                <span className="font-mono text-[11px] text-muted-foreground tabular-nums">
-                  {formatMediaTimestamp(
-                    Math.max(0, activeSegment.startSec - activeClip.clipStartSec)
-                  )}
-                </span>
-              )}
+              ) : null}
               {syncOffsetMs !== 0 ? (
                 <span className="hidden font-mono text-[10.5px] text-teal-700 tabular-nums sm:inline dark:text-teal-300">
                   {syncOffsetMs > 0 ? "+" : ""}
@@ -4121,16 +4656,19 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
               <button
                 type="button"
                 data-testid={`real-media-bookmark-${safeActiveIdx}`}
-                onClick={() => handleToggleBookmark(activeSegment.id)}
-                aria-pressed={bookmarkedSet.has(activeSegment.id)}
+                disabled={!activeSegmentId}
+                onClick={() => {
+                  if (activeSegmentId) handleToggleBookmark(activeSegmentId);
+                }}
+                aria-pressed={isActiveSegmentBookmarked}
                 aria-label={
-                  bookmarkedSet.has(activeSegment.id)
+                  isActiveSegmentBookmarked
                     ? "Cümle yer imini kaldır"
                     : "Bu cümleyi işaretle"
                 }
                 className={cn(
-                  "inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full transition-colors touch-manipulation",
-                  bookmarkedSet.has(activeSegment.id)
+                  "inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full transition-colors disabled:opacity-40 touch-manipulation",
+                  isActiveSegmentBookmarked
                     ? "bg-amber-500/12 text-amber-700 dark:bg-amber-400/15 dark:text-amber-300"
                     : "text-muted-foreground/55 hover:bg-secondary hover:text-foreground"
                 )}
@@ -4138,7 +4676,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                 <Bookmark
                   className={cn(
                     "h-3.5 w-3.5",
-                    bookmarkedSet.has(activeSegment.id) && "fill-current"
+                    isActiveSegmentBookmarked && "fill-current"
                   )}
                   aria-hidden="true"
                 />
@@ -4148,36 +4686,118 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
 
           {/* Center Focused Live Subtitle Area (updates in place for every sentence 1..N) */}
           <div className="flex min-h-0 flex-1 flex-col justify-center overflow-y-auto py-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-            {/* Subtle Previous Sentence Preview (tablet & desktop) */}
-            {prevSegment ? (
-              <button
-                type="button"
-                onClick={() => handleSeekToSegment(safeActiveIdx - 1)}
-                className="mb-3 hidden w-full truncate text-left text-[13px] text-muted-foreground/45 transition-colors hover:text-muted-foreground sm:block"
+            {!isClipHydrated || !activeSegment ? (
+              <div
+                data-testid="real-media-subtitle-loading"
+                className="flex flex-col items-center justify-center gap-2.5 py-6 text-center"
               >
-                {prevSegment.en}
-              </button>
-            ) : null}
+                {clipLoadError ? (
+                  <>
+                    <p className="text-[13px] font-medium text-foreground">
+                      {clipLoadError}
+                    </p>
+                    <button
+                      type="button"
+                      data-testid="real-media-subtitle-retry-btn"
+                      onClick={() => setClipLoadNonce((n) => n + 1)}
+                      className="inline-flex min-h-[34px] items-center gap-1.5 rounded-xl bg-primary px-3.5 text-[12px] font-semibold text-primary-foreground"
+                    >
+                      <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>Tekrar Dene</span>
+                    </button>
+                  </>
+                ) : (
+                  <>
+                    <Loader2
+                      className="h-5 w-5 animate-spin text-teal-600 dark:text-teal-400"
+                      aria-hidden="true"
+                    />
+                    <span className="text-[12.5px] text-muted-foreground">
+                      Sahne altyazıları yükleniyor...
+                    </span>
+                  </>
+                )}
+              </div>
+            ) : (
+              <>
+                {/* Subtle Previous Sentence Preview (tablet & desktop) */}
+                {prevSegment ? (
+                  <button
+                    type="button"
+                    onClick={() => handleSeekToSegment(safeActiveIdx - 1)}
+                    className="mb-3 hidden w-full truncate text-left text-[13px] text-muted-foreground/45 transition-colors hover:text-muted-foreground sm:block"
+                  >
+                    {prevSegment.speaker ? `${prevSegment.speaker}: ` : ""}
+                    {prevSegment.en}
+                  </button>
+                ) : null}
 
-            <FocusedCinemaSubtitle
-              segment={activeSegment}
-              index={safeActiveIdx}
-              activeWordIndex={activeWordIdx}
-              passedUntilWordIndex={passedUntilWordIdx}
-              tapMode={tapMode}
-              showTranslation={showTranslation}
-              largeFont={largeFont}
-              ttsSpeakingThisRow={
-                audioSource === "tts" && ttsSpeakingIdx === safeActiveIdx
-              }
-              onSeekToWord={handleSeekToWord}
-              onPauseForLookup={handlePauseForLookup}
-            />
+                {/* Live Non-Verbal Reaction / Stage Cue Strip (e.g. Laughter, Applause, Sighs) */}
+                {audioSource === "youtube" &&
+                subtitleDisplay.mode === "cue" &&
+                subtitleDisplay.activeCue ? (
+                  <div
+                    data-testid="real-media-stage-cue"
+                    className="mb-2.5 flex flex-wrap items-center gap-x-2 gap-y-0.5 rounded-xl border border-teal-600/20 bg-teal-500/[0.08] px-3 py-1.5 text-[12.5px] dark:border-teal-400/25 dark:bg-teal-400/[0.1]"
+                  >
+                    <span className="font-medium italic text-teal-900 dark:text-teal-100">
+                      {subtitleDisplay.activeCue.en}
+                    </span>
+                    {showTranslation ? (
+                      <span className="text-muted-foreground">
+                        · {subtitleDisplay.activeCue.tr}
+                      </span>
+                    ) : null}
+                  </div>
+                ) : audioSource === "youtube" &&
+                  status === "playing" &&
+                  subtitleDisplay.mode === "silence" ? (
+                  <div
+                    data-testid="real-media-silence-cue"
+                    className="mb-2 text-[11.5px] font-medium text-muted-foreground/75"
+                  >
+                    Sahne akışı · Sonraki replik hazırlanıyor
+                  </div>
+                ) : null}
+
+                <div
+                  className={cn(
+                    "transition-opacity duration-200",
+                    audioSource === "youtube" &&
+                      subtitleDisplay.mode !== "speech" &&
+                      "opacity-50"
+                  )}
+                >
+                  <FocusedCinemaSubtitle
+                    segment={activeSegment}
+                    index={safeActiveIdx}
+                    activeWordIndex={wordHighlightAllowed ? activeWordIdx : -1}
+                    passedUntilWordIndex={
+                      wordHighlightAllowed ? passedUntilWordIdx : -1
+                    }
+                    wordHighlightAllowed={wordHighlightAllowed}
+                    tapMode={tapMode}
+                    showTranslation={showTranslation}
+                    largeFont={largeFont}
+                    playbackRate={playbackRate}
+                    ttsSpeakingThisRow={
+                      audioSource === "tts" && ttsSpeakingIdx === safeActiveIdx
+                    }
+                    onSeekToWord={handleSeekToWord}
+                    onPauseForLookup={handlePauseForLookup}
+                  />
+                </div>
+              </>
+            )}
           </div>
 
           {/* Quiet Next Sentence Preview Footer (tappable to jump ahead — never scrolls page) */}
           <div className="flex shrink-0 items-center justify-between gap-2 border-t border-border/55 pt-2">
-            {nextSegment ? (
+            {!isClipHydrated ? (
+              <span className="font-mono text-[11px] text-muted-foreground/70">
+                {totalSegmentsCount} cümle hazırlanıyor...
+              </span>
+            ) : nextSegment ? (
               <button
                 type="button"
                 data-testid="real-media-next-preview-btn"
@@ -4187,7 +4807,13 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                 <span className="shrink-0 font-mono text-[10.5px] uppercase tracking-[0.04em] text-muted-foreground/60">
                   Sonraki
                 </span>
-                <span className="truncate">{nextSegment.en}</span>
+                <span className="truncate">
+                  {nextSegment.speaker &&
+                  nextSegment.speaker !== activeSegment?.speaker
+                    ? `${nextSegment.speaker}: `
+                    : ""}
+                  {nextSegment.en}
+                </span>
               </button>
             ) : (
               <button
@@ -4275,7 +4901,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                       {cleanActiveTitle}
                     </h3>
                     <p className="font-mono text-[11px] text-muted-foreground">
-                      {activeClip.segments.length} cümle · {activeClip.accentLabel}
+                      {totalSegmentsCount} cümle · {activeClip.accentLabel}
                     </p>
                   </div>
                   <button
@@ -4297,6 +4923,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                       return (
                         <button
                           key={seg.id}
+                          ref={isCurrent ? transcriptActiveRowRef : undefined}
                           type="button"
                           data-testid={`real-media-sheet-seg-${idx}`}
                           onClick={() => {
@@ -4319,6 +4946,11 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                             {formatMediaTimestamp(relSec)}
                           </span>
                           <div className="min-w-0 flex-1 space-y-0.5">
+                            {seg.speaker ? (
+                              <span className="block font-mono text-[10px] font-semibold uppercase tracking-[0.06em] text-teal-700 dark:text-teal-300">
+                                {seg.speaker}
+                              </span>
+                            ) : null}
                             <p className="text-[13.5px] font-medium leading-snug text-foreground">
                               {seg.en}
                             </p>
@@ -4335,7 +4967,7 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                   {activeClip.keyExpressions.length > 0 ? (
                     <div className="rounded-2xl border border-border/75 bg-background/50 p-3.5">
                       <h4 className="text-[12px] font-semibold text-foreground">
-                        Kesitteki Doğal Konuşma İfadeleri
+                        Sahnedeki Doğal Konuşma İfadeleri
                       </h4>
                       <div className="mt-2 space-y-1.5">
                         {activeClip.keyExpressions.map((expr) => (
@@ -4458,6 +5090,54 @@ export const RealMediaStudioView = memo(function RealMediaStudioView({
                       </button>
                     </div>
                   </div>
+
+                  {activeClip.timingPrecision === "acoustic" ? (
+                    <button
+                      type="button"
+                      data-testid="real-media-opt-word-highlight"
+                      aria-pressed={fsWordHighlightEnabled}
+                      onClick={() => {
+                        triggerHaptic("tap", settings.haptics);
+                        setFsWordHighlightEnabled((v) => !v);
+                      }}
+                      className="flex min-h-[50px] w-full items-center justify-between gap-2 rounded-xl px-3.5 text-left hover:bg-secondary/70"
+                    >
+                      <span className="flex min-w-0 items-center gap-2">
+                        <Sparkles className="h-4 w-4 shrink-0 text-muted-foreground" />
+                        <span className="min-w-0">
+                          <span className="block truncate text-[14px] font-medium text-foreground">
+                            Canlı Kelime Vurgusu
+                          </span>
+                          <span className="block truncate text-[11px] text-muted-foreground">
+                            Okunan kelimeyi milisaniyesinde vurgula
+                          </span>
+                        </span>
+                      </span>
+                      <span className="shrink-0 font-mono text-[12px] text-teal-700 dark:text-teal-300">
+                        {fsWordHighlightEnabled ? "Açık" : "Kapalı"}
+                      </span>
+                    </button>
+                  ) : (
+                    <div
+                      data-testid="real-media-opt-word-highlight"
+                      className="flex min-h-[50px] w-full items-center justify-between gap-2 px-3.5 text-left"
+                    >
+                      <span className="flex min-w-0 items-center gap-2">
+                        <Sparkles className="h-4 w-4 shrink-0 text-muted-foreground" />
+                        <span className="min-w-0">
+                          <span className="block truncate text-[14px] font-medium text-foreground">
+                            Altyazı Senkronu
+                          </span>
+                          <span className="block truncate text-[11px] text-muted-foreground">
+                            Bu sahnede net cümle senkronu etkin
+                          </span>
+                        </span>
+                      </span>
+                      <span className="shrink-0 font-mono text-[12px] font-medium text-teal-700 dark:text-teal-300">
+                        Cümle
+                      </span>
+                    </div>
+                  )}
 
                   <button
                     type="button"

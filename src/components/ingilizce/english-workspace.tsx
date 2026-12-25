@@ -65,6 +65,8 @@ import { resetListeningProgress } from "@/lib/ingilizce/listening-comprehension"
 import { resetMinimalPairsProgress } from "@/lib/ingilizce/minimal-pairs";
 import { resetQuickResponseProgress } from "@/lib/ingilizce/quick-response";
 import { resetRealMediaProgress } from "@/lib/ingilizce/real-media-engine";
+import type { WeakContextScope } from "@/lib/ingilizce/weak-context-engine";
+import { resetWeakContextProgress } from "@/lib/ingilizce/weak-context-storage";
 import type {
   CardDirection,
   DeckId,
@@ -220,6 +222,10 @@ export function EnglishWorkspace({
 
   const [audioSubTab, setAudioSubTab] =
     useState<AudioQuizWorkspaceTab>("words");
+  const [weakContextRequest, setWeakContextRequest] = useState<{
+    scope: WeakContextScope | null;
+    nonce: number;
+  }>({ scope: null, nonce: 0 });
   const [realMediaFullscreen, setRealMediaFullscreen] = useState(false);
   const [grammarWorkspace, setGrammarWorkspace] =
     useState<GrammarWorkspaceTab>("roadmap");
@@ -1035,6 +1041,7 @@ export function EnglishWorkspace({
 
   const handleResetCards = useCallback(() => {
     resetAllProgress();
+    resetWeakContextProgress();
     setSessionVersion((v) => v + 1);
     toast.success("Kart ilerlemesi sıfırlandı.");
   }, [resetAllProgress]);
@@ -1060,6 +1067,7 @@ export function EnglishWorkspace({
 
   const handleResetAll = useCallback(() => {
     resetAllProgress();
+    resetWeakContextProgress();
     resetAllGrammar();
     resetAllGrammarLab();
     resetInteractiveLabsProgress();
@@ -1087,6 +1095,24 @@ export function EnglishWorkspace({
       setStatus(id, status, undefined, { recordUndo: false });
     },
     [setStatus]
+  );
+
+  const handleMarkContextWordStatus = useCallback(
+    (id: string, status: MasteryStatus) => {
+      setStatus(id, status, undefined, { recordUndo: false });
+    },
+    [setStatus]
+  );
+
+  const handleOpenWeakContext = useCallback(
+    (scope?: WeakContextScope) => {
+      setWeakContextRequest((prev) => ({
+        scope: scope ?? null,
+        nonce: prev.nonce + 1,
+      }));
+      navigateToPrimaryTab("audio", { audioTab: "weak-context" });
+    },
+    [navigateToPrimaryTab]
   );
 
   const handleOpenSettings = useCallback(() => {
@@ -1146,6 +1172,7 @@ export function EnglishWorkspace({
         onOpenList={handleOpenList}
         onOpenGrammar={handleOpenGrammar}
         onOpenSettings={handleOpenSettings}
+        onOpenWeakContext={handleOpenWeakContext}
       />
     );
   }, [
@@ -1162,6 +1189,7 @@ export function EnglishWorkspace({
     handleOpenHomeFeature,
     handleOpenList,
     handleOpenSettings,
+    handleOpenWeakContext,
     handleQuickToggleTheme,
     handleResumeDeck,
     handleStartAudioQuizQuick,
@@ -1262,6 +1290,10 @@ export function EnglishWorkspace({
         onOpenList={handleOpenList}
         onOpenGrammar={handleOpenGrammar}
         onOpenSettings={handleOpenSettings}
+        weakContextInitialScope={weakContextRequest.scope}
+        weakContextSyncKey={weakContextRequest.nonce}
+        onOpenWeakContext={handleOpenWeakContext}
+        onMarkWordStatus={handleMarkContextWordStatus}
         onRealMediaFullscreenChange={setRealMediaFullscreen}
       />
     );
@@ -1278,11 +1310,13 @@ export function EnglishWorkspace({
     handleChangeDirection,
     handleChangeHomeMode,
     handleChangeOrder,
+    handleMarkContextWordStatus,
     handleOpenAudioQuizDeck,
     handleOpenGrammar,
     handleOpenHomeFeature,
     handleOpenList,
     handleOpenSettings,
+    handleOpenWeakContext,
     handleQuickToggleTheme,
     handleResumeDeck,
     handleStartAudioQuizQuick,
@@ -1294,6 +1328,8 @@ export function EnglishWorkspace({
     settings,
     sharedDeckData,
     updateSettings,
+    weakContextRequest.nonce,
+    weakContextRequest.scope,
   ]);
 
   const listTabElement = useMemo(() => {
@@ -1357,6 +1393,7 @@ export function EnglishWorkspace({
             onBackToDecks={handleBackToDecks}
             onOpenSettings={handleOpenSettings}
             onOpenWeakDeck={handleOpenWeakDeck}
+            onOpenWeakContext={handleOpenWeakContext}
             onRestartDeck={handleRestartDeck}
             onToggleDirection={handleToggleDirection}
             onToggleOrder={handleToggleOrder}
@@ -1422,6 +1459,7 @@ export function EnglishWorkspace({
     handleMarkListItem,
     handleMarkNetworkStatus,
     handleOpenSettings,
+    handleOpenWeakContext,
     handleOpenWeakDeck,
     handleReshuffle,
     handleRestartAudioQuiz,

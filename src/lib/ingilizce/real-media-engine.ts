@@ -2,17 +2,23 @@ import { analyzeSentenceChunks } from "./phrase-chunks";
 import type {
   ActiveSyncCursor,
   MediaSyncClockState,
+  RealMediaAudioSource,
   RealMediaCatalogFilterState,
   RealMediaCategory,
   RealMediaClip,
+  RealMediaClipMeta,
+  RealMediaClipProgress,
   RealMediaFilter,
   RealMediaLevel,
   RealMediaPlaybackRate,
   RealMediaPlayerStatus,
   RealMediaProgressSnapshot,
   RealMediaSegment,
+  RealMediaStageCue,
   RealMediaStats,
+  RealMediaTimingPrecision,
   SegmentToken,
+  SubtitleDisplayState,
   WordTimingWindow,
 } from "./real-media-types";
 
@@ -20,8 +26,10 @@ const STORAGE_KEY = "ingilizce:real-media:v1";
 const listeners = new Set<() => void>();
 
 const YOUTUBE_ID_RE = /^[A-Za-z0-9_-]{11}$/;
-const WORD_TOKEN_SPLIT_RE = /([\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*)/u;
-const IS_WORD_RE = /^[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*$/u;
+const WORD_TOKEN_SPLIT_RE =
+  /((?:[Aa]\.[Mm]\.|[Pp]\.[Mm]\.|[Ee]\.[Gg]\.|[Ii]\.[Ee]\.|[Uu]\.[Ss]\.|[Uu]\.[Kk]\.)|[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*)/u;
+const IS_WORD_RE =
+  /^(?:(?:[Aa]\.[Mm]\.|[Pp]\.[Mm]\.|[Ee]\.[Gg]\.|[Ii]\.[Ee]\.|[Uu]\.[Ss]\.|[Uu]\.[Kk]\.)|[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*)$/u;
 
 /** YouTube IFrame postMessage + boyama hattı gecikmesini dengeleyen varsayılan ön-avans (45 ms) */
 export const DEFAULT_YT_LEAD_COMP_SEC = 0.045;
@@ -138,7 +146,7 @@ export function clampClipTime(
 }
 
 export function computeClipProgressRatio(
-  clip: Pick<RealMediaClip, "clipStartSec" | "clipEndSec">,
+  clip: Pick<RealMediaClipMeta, "clipStartSec" | "clipEndSec">,
   currentSec: number
 ): number {
   const dur = computeClipDuration(clip);
@@ -148,8 +156,161 @@ export function computeClipProgressRatio(
 }
 
 /**
+ * Uzun sekanslarda (40–180+ cümle) zaman çizelgesinde birbirine yapışan dikey çizgi
+ * duvarı oluşmasını önlemek için en fazla `maxMarkers` adet dengeli bölüm/cümle işareti üretir.
+ * Kısa sahnelerde her cümlenin tam başlangıç noktasını korur.
+ */
+export function computeScrubberMarkerRatios(
+  clip: Pick<RealMediaClip, "clipStartSec" | "clipEndSec" | "segments">,
+  maxMarkers = 24
+): number[] {
+  const dur = computeClipDuration(clip);
+  if (dur <= 0 || clip.segments.length <= 1 || maxMarkers <= 0) return [];
+
+  const allRatios: number[] = [];
+  for (let i = 1; i < clip.segments.length; i += 1) {
+    const ratio = computeClipProgressRatio(clip, clip.segments[i].startSec);
+    if (ratio > 0.015 && ratio < 0.985) {
+      allRatios.push(Number(ratio.toFixed(4)));
+    }
+  }
+
+  if (allRatios.length <= maxMarkers) {
+    return allRatios;
+  }
+
+  const sampled: number[] = [];
+  const step = allRatios.length / maxMarkers;
+  for (let i = 0; i < maxMarkers; i += 1) {
+    const idx = Math.min(allRatios.length - 1, Math.floor((i + 0.5) * step));
+    const val = allRatios[idx];
+    if (sampled.length === 0 || val - sampled[sampled.length - 1] >= 0.02) {
+      sampled.push(val);
+    }
+  }
+  return sampled;
+}
+
+/**
+ * Çok dakikalık sahnelerde kullanıcının kaldığı saniyeden sorunsuz devam etmesini sağlar.
+ * Sahne tamamlandıysa, başlangıcın ilk 3 saniyesindeyse veya bitişe 4 saniyeden az kaldıysa
+ * temiz biçimde baştan başlatır.
+ */
+export function resolveInitialResumePosition(
+  clip: Pick<RealMediaClipMeta, "clipStartSec" | "clipEndSec">,
+  record?: RealMediaClipProgress | null
+): number {
+  if (!record || record.completed) return clip.clipStartSec;
+  const pos = record.lastPositionSec;
+  if (!Number.isFinite(pos)) return clip.clipStartSec;
+  if (pos > clip.clipStartSec + 3 && pos < clip.clipEndSec - 4) {
+    return Number(pos.toFixed(2));
+  }
+  return clip.clipStartSec;
+}
+
+/**
+ * YouTube ön-reklam (pre-roll) veya ara-reklam (mid-roll) oynatıldığını saf ve deterministik
+ * olarak tespit eder: reklam sırasında farklı/boş video_id veya hedeften dramatik olarak kısa
+ * bir `getDuration()` (ör. 15s / 30s) döner.
+ */
+export function detectYoutubeAdPlayback(params: {
+  expectedVideoId: string | null;
+  loadedVideoId: string | null | undefined;
+  livePlayerState: number | null;
+  reportedDurationSec: number | null | undefined;
+  expectedMinDurationSec: number;
+}): boolean {
+  const {
+    expectedVideoId,
+    loadedVideoId,
+    livePlayerState,
+    reportedDurationSec,
+    expectedMinDurationSec,
+  } = params;
+
+  // Yalnızca aktif oynatma (1) veya tamponlama (3) anında reklam değerlendirilir
+  if (livePlayerState !== 1 && livePlayerState !== 3) {
+    return false;
+  }
+
+  // 1) Farklı bir video kimliği yüklüyse (reklam videosu veya başka kesit)
+  if (
+    typeof loadedVideoId === "string" &&
+    loadedVideoId.trim().length > 0 &&
+    expectedVideoId &&
+    loadedVideoId.trim() !== expectedVideoId.trim()
+  ) {
+    return true;
+  }
+
+  const hasValidDur =
+    typeof reportedDurationSec === "number" &&
+    Number.isFinite(reportedDurationSec) &&
+    reportedDurationSec > 0;
+
+  // 2) YouTube reklamda video_id alanını boş string ("") döndürebilir
+  if (
+    livePlayerState === 1 &&
+    loadedVideoId === "" &&
+    hasValidDur &&
+    reportedDurationSec < Math.max(45, expectedMinDurationSec * 0.65)
+  ) {
+    return true;
+  }
+
+  // 3) Reklam süresi, beklenen asgari klip bitiş süresinden belirgin biçimde kısadır
+  if (
+    livePlayerState === 1 &&
+    hasValidDur &&
+    expectedMinDurationSec >= 40 &&
+    reportedDurationSec < expectedMinDurationSec - 12 &&
+    reportedDurationSec < expectedMinDurationSec * 0.65
+  ) {
+    return true;
+  }
+
+  return false;
+}
+
+/**
+ * Canlı kelime-kelime (karaoke) vurgusuna izin verilip verilmeyeceğini belirler:
+ * Yalnızca gerçek akustik zorunlu hizalamaya (`timingPrecision === "acoustic"`) sahip,
+ * kullanıcı tercihi açık ve sessizlik-yutan/gerilmiş olmayan cümlelerde etkinleşir.
+ */
+export function shouldAllowWordKaraoke(params: {
+  clipTimingPrecision?: RealMediaTimingPrecision;
+  userEnabled: boolean;
+  segment?: Pick<RealMediaSegment, "en" | "startSec" | "endSec" | "wordTimings"> | null;
+}): boolean {
+  if (!params.userEnabled) return false;
+  if (params.clipTimingPrecision !== "acoustic") return false;
+
+  const seg = params.segment;
+  if (seg) {
+    const wordCount = tokenizeSegmentWords(seg.en).filter((t) => t.isWord).length;
+    const duration = Math.max(0.1, seg.endSec - seg.startSec);
+    if (wordCount >= 3 && wordCount / duration < 1.25) {
+      return false;
+    }
+    if (seg.wordTimings && seg.wordTimings.length > 0) {
+      for (let i = 0; i < seg.wordTimings.length; i += 1) {
+        const [ws, we] = seg.wordTimings[i];
+        if (we - ws > 0.9) {
+          return false;
+        }
+      }
+    }
+  }
+
+  return true;
+}
+
+/**
  * YouTube zaman okuyucusunun (poller) atlama sonrası bayat (snap-back) veya
  * açılışta 0.0 sn dönen geçiş değerlerini elemek için saf koruma kuralı.
+ * Kısa cümle döngülerinde (< 1.25s) eski bitiş saniyesini hedefe "yeterince yakın"
+ * sanarak korumanın erken düşmesini ve 60 Hz seek fırtınasını önler.
  */
 export function shouldAcceptPolledTime(params: {
   rawSec: number;
@@ -159,6 +320,8 @@ export function shouldAcceptPolledTime(params: {
   seekGuardUntilMs: number;
   seekTargetSec: number | null;
   isTransitioning: boolean;
+  seekGuardStartedAtMs?: number;
+  preSeekRawSec?: number | null;
 }): boolean {
   const {
     rawSec,
@@ -167,6 +330,8 @@ export function shouldAcceptPolledTime(params: {
     seekGuardUntilMs,
     seekTargetSec,
     isTransitioning,
+    seekGuardStartedAtMs,
+    preSeekRawSec,
   } = params;
 
   if (isTransitioning || !Number.isFinite(rawSec) || rawSec < 0) {
@@ -178,9 +343,54 @@ export function shouldAcceptPolledTime(params: {
     return false;
   }
 
-  // Kullanıcı yakın zamanda atlama yaptıysa hedefe yaklaşana dek eski zamanı yoksay.
+  // Kullanıcı yakın zamanda atlama yaptıysa hedefe gerçek anlamda ulaşana dek eski zamanı yoksay.
   if (nowMs < seekGuardUntilMs) {
     if (seekTargetSec === null) return false;
+
+    if (
+      preSeekRawSec !== undefined &&
+      preSeekRawSec !== null &&
+      Number.isFinite(preSeekRawSec)
+    ) {
+      const seekDist = Math.abs(preSeekRawSec - seekTargetSec);
+      const elapsedMs =
+        seekGuardStartedAtMs !== undefined
+          ? Math.max(0, nowMs - seekGuardStartedAtMs)
+          : null;
+
+      if (seekDist <= 1.5) {
+        const isBackward = seekTargetSec < preSeekRawSec - 0.1;
+        const isForward = seekTargetSec > preSeekRawSec + 0.1;
+        if (isBackward) {
+          // Geri atlama / kısa cümle tekrarı: YouTube gerçekten geri sıçramadan kabul etme
+          const tightTol = Math.min(0.28, Math.max(0.14, seekDist * 0.45));
+          return (
+            rawSec <= seekTargetSec + tightTol &&
+            rawSec < preSeekRawSec - 0.08
+          );
+        }
+        if (isForward) {
+          const tightTol = Math.min(0.28, Math.max(0.14, seekDist * 0.45));
+          return (
+            rawSec >= seekTargetSec - tightTol &&
+            rawSec > preSeekRawSec + 0.08
+          );
+        }
+        // Yerinde / çok mikro atlama: kısa bir settling süresi bekle
+        if (elapsedMs !== null && elapsedMs < 180) return false;
+        return Math.abs(rawSec - seekTargetSec) <= 0.35;
+      }
+
+      // Uzun atlamada dahi ilk 180 ms içinde hedefe gerçekten yaklaşmadan bayat örneği alma
+      if (
+        elapsedMs !== null &&
+        elapsedMs < 180 &&
+        Math.abs(rawSec - preSeekRawSec) < Math.abs(rawSec - seekTargetSec)
+      ) {
+        return false;
+      }
+    }
+
     return Math.abs(rawSec - seekTargetSec) <= 1.25;
   }
 
@@ -207,27 +417,38 @@ export function evaluateLockedSegmentLoop(params: {
   }
   const seg = segments[lockedSegmentIdx];
   if (!seg) return null;
-  if (adjustedSec >= seg.endSec - 0.12) {
+  const segDuration = Math.max(0.1, seg.endSec - seg.startSec);
+  const loopLeadSec = Math.min(0.1, Math.max(0.03, segDuration * 0.08));
+  if (adjustedSec >= seg.endSec - loopLeadSec) {
     return Math.max(0, Number((seg.startSec - syncOffsetSec).toFixed(2)));
   }
   return null;
 }
 
 /**
- * Kesitin sonuna ulaşılıp ulaşılmadığını çapraz kesit yarışlarına karşı güvenli biçimde denetler.
+ * Kesitin sonuna ulaşılıp ulaşılmadığını çapraz kesit yarışlarına ve negatif
+ * senkron ince ayarına karşı güvenli biçimde denetler.
  */
 export function hasReachedClipEnd(params: {
   rawSec: number;
   clipStartSec: number;
   clipEndSec: number;
   lastAcceptedSec: number;
+  syncOffsetSec?: number;
 }): boolean {
-  const { rawSec, clipStartSec, clipEndSec, lastAcceptedSec } = params;
+  const { rawSec, clipStartSec, clipEndSec, lastAcceptedSec, syncOffsetSec } =
+    params;
   if (!Number.isFinite(rawSec) || !Number.isFinite(lastAcceptedSec)) {
     return false;
   }
   if (lastAcceptedSec < clipStartSec - 0.5) return false;
-  return rawSec >= clipEndSec - 0.05;
+  const extraTail =
+    typeof syncOffsetSec === "number" &&
+    Number.isFinite(syncOffsetSec) &&
+    syncOffsetSec < 0
+      ? Math.min(1.5, -syncOffsetSec)
+      : 0;
+  return rawSec >= clipEndSec + extraTail - 0.05;
 }
 
 /**
@@ -305,7 +526,7 @@ export function findActiveSegmentIndex(
   currentSec: number
 ): number {
   if (segments.length === 0 || !Number.isFinite(currentSec)) return -1;
-  if (currentSec < segments[0].startSec - 0.35) return -1;
+  if (currentSec < segments[0].startSec - 0.08) return -1;
 
   for (let i = 0; i < segments.length; i += 1) {
     const seg = segments[i];
@@ -376,18 +597,28 @@ export function createMediaSyncClock(
   };
 }
 
+function isStalledAtZeroDecode(state: MediaSyncClockState): boolean {
+  return (
+    state.anchorMediaSec <= 0.02 &&
+    (state.lastRawYtSec === null || state.lastRawYtSec <= 0.02)
+  );
+}
+
 function sampleRawMediaSec(state: MediaSyncClockState, nowMs: number): number {
   if (!state.isPlaying) {
+    return state.anchorMediaSec;
+  }
+  // İlk kare henüz çözümlenmeden YouTube 0.00s bildirirken ileri ekstrapolasyon yapma (SYNC-BUG #5)
+  if (isStalledAtZeroDecode(state)) {
     return state.anchorMediaSec;
   }
   const elapsedSec = Math.max(0, (nowMs - state.anchorPerfMs) / 1000);
   const extrapolated = state.anchorMediaSec + elapsedSec * state.rate;
 
-  if (state.lastRawYtSec !== null) {
-    const ceiling = state.lastRawYtSec + MAX_STALL_EXTRAPOLATION_SEC * state.rate;
-    return Math.min(extrapolated, ceiling);
-  }
-  return extrapolated;
+  // Seek sonrasında lastRawYtSec null olsa bile anchorMediaSec tabanlı tavanı koru (runaway clock engeli)
+  const ceilingBase = state.lastRawYtSec ?? state.anchorMediaSec;
+  const ceiling = ceilingBase + MAX_STALL_EXTRAPOLATION_SEC * state.rate;
+  return Math.min(extrapolated, ceiling);
 }
 
 export function sampleMediaSyncClock(
@@ -395,7 +626,7 @@ export function sampleMediaSyncClock(
   nowMs: number
 ): number {
   const raw = sampleRawMediaSec(state, nowMs);
-  if (!state.isPlaying) return raw;
+  if (!state.isPlaying || isStalledAtZeroDecode(state)) return raw;
   return Math.max(0, raw + state.leadCompSec);
 }
 
@@ -432,8 +663,8 @@ export function ingestYoutubeClockSample(
   if (!state.isPlaying || prevRaw === null || Math.abs(drift) > 0.22) {
     // İlk örnek, atlama (seek) veya belirgin kayma: anında kilitlen
     nextAnchor = rawSec;
-  } else if (drift < 0 && Math.abs(drift) <= 0.09) {
-    // 90 ms altı negatif ağ titreşiminde kelimeyi geriye zıplatma; mevcut konumda bekle
+  } else if (drift < 0 && Math.abs(drift) <= 0.06) {
+    // 60 ms altı negatif ağ titreşiminde kelimeyi geriye zıplatma; mevcut konumda bekle
     nextAnchor = predicted;
   } else {
     // Yumuşak faz kilidi (micro-jitter sönümleme)
@@ -652,7 +883,11 @@ export function findActiveSegmentAndWord(
     return { segmentIndex: 0, wordIndex: -1, passedUntilWordIndex: -1 };
   }
   const foundIdx = findActiveSegmentIndex(segments, currentSec);
-  const segmentIndex = foundIdx >= 0 ? foundIdx : 0;
+  if (foundIdx < 0) {
+    // Giriş sessizliğinde ilk cümle henüz başlamadı: kelime vurgusunu erken yakma
+    return { segmentIndex: 0, wordIndex: -1, passedUntilWordIndex: -1 };
+  }
+  const segmentIndex = foundIdx;
   if (!isTrackingActive) {
     return { segmentIndex, wordIndex: -1, passedUntilWordIndex: -1 };
   }
@@ -738,11 +973,11 @@ export function getWordSeekTime(
   const windows = computeWordTimings(segment);
   const hit = windows.find((w) => w.wordIndex === wordIndex);
   if (!hit) return segment.startSec;
-  const preRoll = segment.wordTimings ? 0.03 : 0.12;
+  const preRoll = segment.wordTimings ? 0.08 : 0.14;
   return Number(Math.max(segment.startSec, hit.startSec - preRoll).toFixed(3));
 }
 
-const clipSearchBlobCache = new WeakMap<RealMediaClip, string>();
+const clipSearchBlobCache = new WeakMap<RealMediaClipMeta, string>();
 
 export function normalizeRealMediaSearchText(input: string): string {
   return input
@@ -757,9 +992,13 @@ export function normalizeRealMediaSearchText(input: string): string {
     .trim();
 }
 
-function getClipSearchBlob(clip: RealMediaClip): string {
+function getClipSearchBlob(clip: RealMediaClipMeta | RealMediaClip): string {
   const cached = clipSearchBlobCache.get(clip);
   if (cached !== undefined) return cached;
+  const segmentParts =
+    "segments" in clip && Array.isArray(clip.segments)
+      ? clip.segments.flatMap((s) => [s.speaker ?? "", s.en])
+      : [];
   const parts = [
     clip.titleTr,
     clip.titleEn,
@@ -768,27 +1007,28 @@ function getClipSearchBlob(clip: RealMediaClip): string {
     clip.accentLabel,
     clip.summaryTr,
     clip.level,
+    clip.searchPreview ?? "",
     ...clip.keyExpressions.flatMap((e) => [e.en, e.tr]),
-    ...clip.segments.flatMap((s) => [s.speaker ?? "", s.en]),
+    ...segmentParts,
   ];
   const blob = normalizeRealMediaSearchText(parts.join(" "));
   clipSearchBlobCache.set(clip, blob);
   return blob;
 }
 
-export function filterRealMediaClips(
-  clips: readonly RealMediaClip[],
+export function filterRealMediaClips<T extends RealMediaClipMeta>(
+  clips: readonly T[],
   filter: RealMediaFilter
-): RealMediaClip[] {
+): T[] {
   if (filter === "ALL") return [...clips];
   return clips.filter((clip) => clip.category === filter);
 }
 
-export function filterRealMediaCatalog(
-  clips: readonly RealMediaClip[],
+export function filterRealMediaCatalog<T extends RealMediaClipMeta>(
+  clips: readonly T[],
   state: RealMediaCatalogFilterState,
   progress?: RealMediaProgressSnapshot
-): RealMediaClip[] {
+): T[] {
   const category = state.category ?? "ALL";
   const level = state.level ?? "ALL";
   const status = state.status ?? "ALL";
@@ -820,7 +1060,7 @@ export function filterRealMediaCatalog(
 }
 
 export function countRealMediaByCategory(
-  clips: readonly RealMediaClip[]
+  clips: readonly Pick<RealMediaClipMeta, "category">[]
 ): Record<RealMediaCategory, number> {
   const counts: Record<RealMediaCategory, number> = {
     news: 0,
@@ -836,7 +1076,7 @@ export function countRealMediaByCategory(
 }
 
 export function countRealMediaByLevel(
-  clips: readonly RealMediaClip[]
+  clips: readonly Pick<RealMediaClipMeta, "level">[]
 ): Record<RealMediaLevel, number> {
   const counts: Record<RealMediaLevel, number> = {
     A1: 0,
@@ -858,12 +1098,18 @@ export function createEmptyRealMediaProgress(): RealMediaProgressSnapshot {
     records: {},
     lastClipId: null,
     playbackRate: 1,
+    syncOffsetSec: 0,
   };
 }
 
 function sanitizeRate(value: unknown): RealMediaPlaybackRate {
   if (value === 0.75 || value === 1 || value === 1.25) return value;
   return 1;
+}
+
+function sanitizeSyncOffsetSec(value: unknown): number {
+  if (typeof value !== "number" || !Number.isFinite(value)) return 0;
+  return Number(Math.max(-1.5, Math.min(1.5, value)).toFixed(2));
 }
 
 export function loadRealMediaProgress(): RealMediaProgressSnapshot {
@@ -909,6 +1155,7 @@ export function loadRealMediaProgress(): RealMediaProgressSnapshot {
       lastClipId:
         typeof parsed.lastClipId === "string" ? parsed.lastClipId : null,
       playbackRate: sanitizeRate(parsed.playbackRate),
+      syncOffsetSec: sanitizeSyncOffsetSec(parsed.syncOffsetSec),
     };
   } catch {
     return createEmptyRealMediaProgress();
@@ -995,6 +1242,18 @@ export function setRealMediaPlaybackRate(
   return next;
 }
 
+export function setRealMediaSyncOffset(
+  offsetSec: number
+): RealMediaProgressSnapshot {
+  const prev = loadRealMediaProgress();
+  const next: RealMediaProgressSnapshot = {
+    ...prev,
+    syncOffsetSec: sanitizeSyncOffsetSec(offsetSec),
+  };
+  saveRealMediaProgress(next);
+  return next;
+}
+
 export function resetRealMediaProgress(): void {
   if (typeof window !== "undefined") {
     try {
@@ -1038,9 +1297,9 @@ export function computeRealMediaStats(
  * - "Tümü" görünümünde Film, Dizi ve Animasyon sahneleri dönüşümlü olarak sergilenir;
  *   aralarına Haber ve Konuşma sahneleri serpiştirilir. Hiçbir sahne elenmez.
  */
-export function buildDiscoveryCatalogOrder(
-  clips: readonly RealMediaClip[]
-): RealMediaClip[] {
+export function buildDiscoveryCatalogOrder<T extends RealMediaClipMeta>(
+  clips: readonly T[]
+): T[] {
   const isFeaturedPrefix = (id: string): boolean =>
     id.startsWith("rm-mov-") ||
     id.startsWith("rm-ser-") ||
@@ -1048,14 +1307,14 @@ export function buildDiscoveryCatalogOrder(
     id.startsWith("rm-nws-") ||
     id.startsWith("rm-tlk-");
 
-  const prioritizeCategory = (cat: RealMediaCategory): RealMediaClip[] => {
+  const prioritizeCategory = (cat: RealMediaCategory): T[] => {
     const inCat = clips.filter((c) => c.category === cat);
     const featured = inCat.filter((c) => isFeaturedPrefix(c.id));
     const core = inCat.filter((c) => !isFeaturedPrefix(c.id));
     return [...featured, ...core];
   };
 
-  const queues: Record<RealMediaCategory, RealMediaClip[]> = {
+  const queues: Record<RealMediaCategory, T[]> = {
     movie: prioritizeCategory("movie"),
     series: prioritizeCategory("series"),
     animation: prioritizeCategory("animation"),
@@ -1077,7 +1336,7 @@ export function buildDiscoveryCatalogOrder(
     "talk",
   ];
 
-  const ordered: RealMediaClip[] = [];
+  const ordered: T[] = [];
   const seen = new Set<string>();
   let progressMade = true;
 
@@ -1154,6 +1413,30 @@ export function resolveVideoOverlayMode(params: {
     return "buffering";
   }
   return "poster-play";
+}
+
+/**
+ * Statik YouTube kapak görselinin (hqdefault.jpg) canlı video karesi üzerine
+ * ne zaman örtüleceğini saf olarak belirler:
+ * - YouTube modunda en az bir gerçek video karesi çizildikten sonra duraklatıldığında
+ *   (`paused`) canlı kare ASLA kapak resmiyle örtülmez (SYNC-BUG #3).
+ */
+export function shouldShowPosterBackdrop(params: {
+  overlayMode: RealMediaVideoOverlayMode;
+  hasRenderedVideoFrame: boolean;
+  audioSource: RealMediaAudioSource;
+}): boolean {
+  if (params.audioSource === "tts") return true;
+  if (params.overlayMode === "poster-play" || params.overlayMode === "ended") {
+    return true;
+  }
+  if (
+    params.overlayMode === "buffering" ||
+    params.overlayMode === "paused"
+  ) {
+    return !params.hasRenderedVideoFrame;
+  }
+  return false;
 }
 
 /**
@@ -1337,5 +1620,212 @@ export function resolveSubtitleWordVisualState(
   if (passedUntilWordIndex >= wordIndex) return "passed";
   return "upcoming";
 }
+
+/**
+ * Verilen zaman damgasında aktif bir sözel olmayan tepki/sahne işareti
+ * (ör. [Laughter], [Applause], [Sighs], [Music]) varsa döndürür.
+ */
+export function findActiveStageCue(
+  cues: readonly RealMediaStageCue[] | undefined,
+  currentSec: number
+): RealMediaStageCue | null {
+  if (!cues || cues.length === 0 || !Number.isFinite(currentSec)) return null;
+  for (let i = 0; i < cues.length; i += 1) {
+    const cue = cues[i];
+    if (currentSec >= cue.startSec && currentSec <= cue.endSec) {
+      return cue;
+    }
+  }
+  return null;
+}
+
+const SHORT_INTER_SEGMENT_HOLD_SEC = 0.55;
+const FULLSCREEN_SPEECH_TAIL_HOLD_SEC = 0.25;
+
+/**
+ * Oynatma anındaki gerçek sinema altyazı görünürlük durumunu çözer:
+ * - Konuşma penceresinde (veya 0.55 sn'den kısa doğal soluklanmalarda) aktif cümleyi gösterir.
+ * - Sessizlik/aksiyon/müzik boşluklarında eğer sahne tepkisi (kahkaha, alkış, iç çekme)
+ *   varsa onu gösterir; yoksa tam ekranda eski cümleyi ekranda donmuş bırakmaz.
+ * - Video duraklatıldığında yalnızca gerçekten bir konuşma cümlesinin üstünde veya hemen
+ *   bitişiğindeyse cümleyi korur; uzun sessizlik ortasında ilgisiz eski repliği zorlamaz.
+ */
+export function resolveSubtitleDisplayState(
+  segments: readonly Pick<RealMediaSegment, "startSec" | "endSec">[],
+  cues: readonly RealMediaStageCue[] | undefined,
+  currentSec: number,
+  isPlaying: boolean
+): SubtitleDisplayState {
+  if (segments.length === 0 || !Number.isFinite(currentSec)) {
+    return {
+      mode: "silence",
+      segmentIndex: 0,
+      showSpeechInFullscreen: false,
+      activeCue: null,
+      upcomingSegmentIndex: null,
+    };
+  }
+
+  const rawIdx = findActiveSegmentIndex(segments, currentSec);
+  const safeIdx =
+    rawIdx >= 0 ? Math.min(segments.length - 1, rawIdx) : 0;
+  const activeCue = findActiveStageCue(cues, currentSec);
+
+  if (!isPlaying) {
+    const seg = segments[safeIdx];
+    const farFromSpeech =
+      currentSec < seg.startSec - 0.45 || currentSec > seg.endSec + 0.65;
+    if (activeCue && farFromSpeech) {
+      const upcoming =
+        currentSec < segments[0].startSec
+          ? 0
+          : safeIdx + 1 < segments.length
+            ? safeIdx + 1
+            : null;
+      return {
+        mode: "cue",
+        segmentIndex: safeIdx,
+        showSpeechInFullscreen: false,
+        activeCue,
+        upcomingSegmentIndex: upcoming,
+      };
+    }
+    if (farFromSpeech) {
+      const upcoming =
+        currentSec < segments[0].startSec
+          ? 0
+          : safeIdx + 1 < segments.length
+            ? safeIdx + 1
+            : null;
+      return {
+        mode: "silence",
+        segmentIndex: safeIdx,
+        showSpeechInFullscreen: false,
+        activeCue: null,
+        upcomingSegmentIndex: upcoming,
+      };
+    }
+    return {
+      mode: "speech",
+      segmentIndex: safeIdx,
+      showSpeechInFullscreen: true,
+      activeCue: null,
+      upcomingSegmentIndex: safeIdx + 1 < segments.length ? safeIdx + 1 : null,
+    };
+  }
+
+  if (currentSec < segments[0].startSec - 0.08) {
+    if (activeCue) {
+      return {
+        mode: "cue",
+        segmentIndex: 0,
+        showSpeechInFullscreen: false,
+        activeCue,
+        upcomingSegmentIndex: 0,
+      };
+    }
+    return {
+      mode: "silence",
+      segmentIndex: 0,
+      showSpeechInFullscreen: false,
+      activeCue: null,
+      upcomingSegmentIndex: 0,
+    };
+  }
+
+  const seg = segments[safeIdx];
+  const nextSeg =
+    safeIdx + 1 < segments.length ? segments[safeIdx + 1] : null;
+  const gapAfterSeg = nextSeg ? nextSeg.startSec - seg.endSec : Infinity;
+  // Ultra-kısa ünlemlerde (< 0.55s) YouTube 200ms poller titreşimini önleyen minimum okunabilir pencere
+  const readableEndSec = Math.min(
+    nextSeg ? nextSeg.startSec - 0.02 : Infinity,
+    Math.max(seg.endSec, seg.startSec + 0.55)
+  );
+
+  if (currentSec >= seg.startSec - 0.06 && currentSec <= readableEndSec) {
+    return {
+      mode: "speech",
+      segmentIndex: safeIdx,
+      showSpeechInFullscreen: true,
+      activeCue: null,
+      upcomingSegmentIndex: nextSeg ? safeIdx + 1 : null,
+    };
+  }
+
+  if (
+    currentSec > readableEndSec &&
+    nextSeg &&
+    gapAfterSeg <= SHORT_INTER_SEGMENT_HOLD_SEC &&
+    !activeCue
+  ) {
+    return {
+      mode: "speech",
+      segmentIndex: safeIdx,
+      showSpeechInFullscreen: true,
+      activeCue: null,
+      upcomingSegmentIndex: safeIdx + 1,
+    };
+  }
+
+  if (
+    currentSec > readableEndSec &&
+    currentSec <= readableEndSec + FULLSCREEN_SPEECH_TAIL_HOLD_SEC &&
+    !activeCue
+  ) {
+    return {
+      mode: "speech",
+      segmentIndex: safeIdx,
+      showSpeechInFullscreen: true,
+      activeCue: null,
+      upcomingSegmentIndex: nextSeg ? safeIdx + 1 : null,
+    };
+  }
+
+  if (activeCue) {
+    return {
+      mode: "cue",
+      segmentIndex: safeIdx,
+      showSpeechInFullscreen: false,
+      activeCue,
+      upcomingSegmentIndex: nextSeg ? safeIdx + 1 : null,
+    };
+  }
+
+  return {
+    mode: "silence",
+    segmentIndex: safeIdx,
+    showSpeechInFullscreen: false,
+    activeCue: null,
+    upcomingSegmentIndex: nextSeg ? safeIdx + 1 : null,
+  };
+}
+
+/**
+ * Çoklu karakterli sahnelerde tam ekran YouTube-CC altyazısında konuşmacı
+ * değiştiğinde (veya ilk replikte) karakter adını döndürür; tek konuşmacılı
+ * monologlarda ekranı kalabalıklaştırmamak için `null` döner.
+ */
+export function resolveFullscreenSpeakerLabel(
+  segments: readonly Pick<RealMediaSegment, "speaker">[],
+  index: number
+): string | null {
+  if (index < 0 || index >= segments.length) return null;
+  const current = segments[index]?.speaker?.trim();
+  if (!current) return null;
+
+  const distinctSpeakers = new Set<string>();
+  for (let i = 0; i < segments.length; i += 1) {
+    const sp = segments[i]?.speaker?.trim();
+    if (sp) distinctSpeakers.add(sp);
+    if (distinctSpeakers.size >= 2) break;
+  }
+  if (distinctSpeakers.size < 2) return null;
+
+  if (index === 0) return current;
+  const prev = segments[index - 1]?.speaker?.trim();
+  return prev !== current ? current : null;
+}
+
 
 

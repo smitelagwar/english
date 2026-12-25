@@ -1410,14 +1410,18 @@ export function analyzeSentenceChunks(
   bundle: LexiconBundle | null,
   options?: {
     targetWord?: string;
+    targetWords?: readonly string[];
     contextItem?: LexiconItem;
   }
 ): AnalyzedSentence {
   const targetWord = options?.targetWord;
+  const targetWords = options?.targetWords;
   const contextItem = options?.contextItem;
+  const hasMultiTargets = Boolean(targetWords && targetWords.length > 0);
+  const multiKey = hasMultiTargets ? targetWords!.join("|") : "";
 
   const cache = getSentenceChunkCache(bundle);
-  const cacheKey = `${sentence}\u0000${targetWord ?? ""}\u0000${contextItem?.id ?? ""}\u0000${contextItem?.w ?? ""}`;
+  const cacheKey = `${sentence}\u0000${targetWord ?? ""}\u0000${multiKey}\u0000${contextItem?.id ?? ""}\u0000${contextItem?.w ?? ""}`;
   const cached = cache.get(cacheKey);
   if (cached) {
     // LRU tazeleme
@@ -1426,16 +1430,57 @@ export function analyzeSentenceChunks(
     return cached;
   }
 
-  const highlighted = targetWord
-    ? splitHighlightedExample(sentence, targetWord)
-    : null;
-  const rawTokens = !highlighted
-    ? tokenizeTextChunk(sentence, false)
-    : [
-        ...tokenizeTextChunk(highlighted.before, false),
-        ...tokenizeTextChunk(highlighted.match, true),
-        ...tokenizeTextChunk(highlighted.after, false),
-      ];
+  let rawTokens: ReturnType<typeof tokenizeTextChunk>;
+  if (hasMultiTargets) {
+    const spans: Array<{ start: number; end: number }> = [];
+    for (const tw of targetWords!) {
+      if (!tw) continue;
+      const hit = splitHighlightedExample(sentence, tw);
+      if (!hit) continue;
+      spans.push({
+        start: hit.before.length,
+        end: hit.before.length + hit.match.length,
+      });
+    }
+    spans.sort((a, b) => a.start - b.start || b.end - a.end);
+
+    const merged: Array<{ start: number; end: number }> = [];
+    let cursor = 0;
+    for (const sp of spans) {
+      if (sp.start >= cursor) {
+        merged.push(sp);
+        cursor = sp.end;
+      }
+    }
+
+    if (merged.length === 0) {
+      rawTokens = tokenizeTextChunk(sentence, false);
+    } else {
+      rawTokens = [];
+      let pos = 0;
+      for (const sp of merged) {
+        if (sp.start > pos) {
+          rawTokens.push(...tokenizeTextChunk(sentence.slice(pos, sp.start), false));
+        }
+        rawTokens.push(...tokenizeTextChunk(sentence.slice(sp.start, sp.end), true));
+        pos = sp.end;
+      }
+      if (pos < sentence.length) {
+        rawTokens.push(...tokenizeTextChunk(sentence.slice(pos), false));
+      }
+    }
+  } else {
+    const highlighted = targetWord
+      ? splitHighlightedExample(sentence, targetWord)
+      : null;
+    rawTokens = !highlighted
+      ? tokenizeTextChunk(sentence, false)
+      : [
+          ...tokenizeTextChunk(highlighted.before, false),
+          ...tokenizeTextChunk(highlighted.match, true),
+          ...tokenizeTextChunk(highlighted.after, false),
+        ];
+  }
 
   let wordCursor = 0;
   const tokens: IndexedSentenceToken[] = rawTokens.map((token) => ({
@@ -1475,8 +1520,8 @@ export function analyzeSentenceChunks(
     }
   };
 
-  // --- ÖNCELİK 1: Kartın kendi çok kelimeli hedef ifadesi ---
-  if (contextItem && contextItem.w.includes(" ")) {
+  // --- ÖNCELİK 1: Kartın kendi çok kelimeli hedef ifadesi (çoklu hedef modunda atlanır) ---
+  if (!hasMultiTargets && contextItem && contextItem.w.includes(" ")) {
     const highlightedWords = wordTokens.filter((w) => w.isHighlighted);
     if (highlightedWords.length >= 2) {
       const cleanCanonical = contextItem.w.replace(/[?!]+$/g, "").trim();

@@ -1,0 +1,2405 @@
+{
+  "id": "rm-ani-18",
+  "segments": [
+    {
+      "id": "rm-ani-18-s1",
+      "startSec": 4.56,
+      "endSec": 6.16,
+      "speaker": "Dracula",
+      "en": "Welcome!",
+      "tr": "Hoş geldiniz!",
+      "wordTimings": [
+        [
+          4.56,
+          6.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s2",
+      "startSec": 7.22,
+      "endSec": 9.38,
+      "speaker": "Dracula",
+      "en": "To Hotel Transylvania!",
+      "tr": "Otel Transilvanya'ya hoş geldiniz!",
+      "wordTimings": [
+        [
+          7.22,
+          7.624
+        ],
+        [
+          7.624,
+          8.276
+        ],
+        [
+          8.276,
+          9.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s3",
+      "startSec": 12.12,
+      "endSec": 14.22,
+      "speaker": "Dracula",
+      "en": "Human-free since 1898.",
+      "tr": "1898'den beri insansız.",
+      "wordTimings": [
+        [
+          12.12,
+          13.021
+        ],
+        [
+          13.021,
+          13.658
+        ],
+        [
+          13.658,
+          14.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s4",
+      "startSec": 14.4,
+      "endSec": 16.94,
+      "speaker": "Dracula",
+      "en": "Your safest destination. Take an itinerary.",
+      "tr": "En güvenli durağınız. Programınızı alın.",
+      "wordTimings": [
+        [
+          14.4,
+          14.72
+        ],
+        [
+          14.72,
+          15.122
+        ],
+        [
+          15.122,
+          15.703
+        ],
+        [
+          15.883,
+          16.203
+        ],
+        [
+          16.203,
+          16.427
+        ],
+        [
+          16.427,
+          16.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s5",
+      "startSec": 17.16,
+      "endSec": 20,
+      "speaker": "Dracula",
+      "en": "I have personally designed the spectacular schedule of events.",
+      "tr": "Bu muhteşem etkinlik takvimini bizzat ben tasarladım.",
+      "wordTimings": [
+        [
+          17.16,
+          17.296
+        ],
+        [
+          17.296,
+          17.558
+        ],
+        [
+          17.558,
+          18.006
+        ],
+        [
+          18.006,
+          18.397
+        ],
+        [
+          18.397,
+          18.621
+        ],
+        [
+          18.621,
+          19.096
+        ],
+        [
+          19.096,
+          19.487
+        ],
+        [
+          19.487,
+          19.67
+        ],
+        [
+          19.67,
+          20
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s6",
+      "startSec": 20.64,
+      "endSec": 22.26,
+      "speaker": "Dracula",
+      "en": "All leading up to my daughter's birthday extravaganza.",
+      "tr": "Hepsi kızımın büyük doğum günü kutlamasına gidiyor.",
+      "wordTimings": [
+        [
+          20.64,
+          20.789
+        ],
+        [
+          20.789,
+          21.028
+        ],
+        [
+          21.028,
+          21.149
+        ],
+        [
+          21.149,
+          21.27
+        ],
+        [
+          21.27,
+          21.391
+        ],
+        [
+          21.391,
+          21.669
+        ],
+        [
+          21.669,
+          21.928
+        ],
+        [
+          21.928,
+          22.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s7",
+      "startSec": 22.62,
+      "endSec": 23.99,
+      "speaker": "Dracula",
+      "en": "Have a blast until tomorrow!",
+      "tr": "Yarına kadar harika vakit geçirin!",
+      "wordTimings": [
+        [
+          22.62,
+          22.88
+        ],
+        [
+          22.88,
+          23.015
+        ],
+        [
+          23.015,
+          23.309
+        ],
+        [
+          23.309,
+          23.603
+        ],
+        [
+          23.603,
+          23.99
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s8",
+      "startSec": 24.18,
+      "endSec": 26.46,
+      "speaker": "Monster Guest",
+      "en": "We always look forward to coming every year, Count.",
+      "tr": "Her yıl buraya gelmeyi iple çekiyoruz Kont.",
+      "wordTimings": [
+        [
+          24.18,
+          24.337
+        ],
+        [
+          24.337,
+          24.619
+        ],
+        [
+          24.619,
+          24.843
+        ],
+        [
+          24.843,
+          25.151
+        ],
+        [
+          25.151,
+          25.308
+        ],
+        [
+          25.308,
+          25.59
+        ],
+        [
+          25.59,
+          25.844
+        ],
+        [
+          25.844,
+          26.068
+        ],
+        [
+          26.208,
+          26.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s9",
+      "startSec": 26.78,
+      "endSec": 28.48,
+      "speaker": "Monster Guest",
+      "en": "We enjoy the safety so much.",
+      "tr": "Buradaki güvenliğin tadını çok çıkarıyoruz.",
+      "wordTimings": [
+        [
+          26.78,
+          26.991
+        ],
+        [
+          26.991,
+          27.332
+        ],
+        [
+          27.332,
+          27.59
+        ],
+        [
+          27.59,
+          27.969
+        ],
+        [
+          27.969,
+          28.18
+        ],
+        [
+          28.18,
+          28.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s10",
+      "startSec": 28.72,
+      "endSec": 30.68,
+      "speaker": "Dracula",
+      "en": "Of course, that's why we built it.",
+      "tr": "Elbette, burayı zaten bunun için inşa ettik.",
+      "wordTimings": [
+        [
+          28.72,
+          28.917
+        ],
+        [
+          28.917,
+          29.27
+        ],
+        [
+          29.41,
+          29.728
+        ],
+        [
+          29.728,
+          29.969
+        ],
+        [
+          29.969,
+          30.166
+        ],
+        [
+          30.166,
+          30.484
+        ],
+        [
+          30.484,
+          30.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s11",
+      "startSec": 31.02,
+      "endSec": 32.38,
+      "speaker": "Dracula",
+      "en": "Yes, good evening. Good evening.",
+      "tr": "Evet, iyi akşamlar. İyi akşamlar.",
+      "wordTimings": [
+        [
+          31.02,
+          31.179
+        ],
+        [
+          31.319,
+          31.504
+        ],
+        [
+          31.504,
+          31.759
+        ],
+        [
+          31.939,
+          32.124
+        ],
+        [
+          32.124,
+          32.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s12",
+      "startSec": 33.06,
+      "endSec": 35.38,
+      "speaker": "Dracula",
+      "en": "Thank you, Marty. You look pale as well.",
+      "tr": "Teşekkürler Marty. Sen de pek solgun görünüyorsun.",
+      "wordTimings": [
+        [
+          33.06,
+          33.355
+        ],
+        [
+          33.355,
+          33.578
+        ],
+        [
+          33.718,
+          34.013
+        ],
+        [
+          34.193,
+          34.416
+        ],
+        [
+          34.416,
+          34.676
+        ],
+        [
+          34.676,
+          34.936
+        ],
+        [
+          34.936,
+          35.118
+        ],
+        [
+          35.118,
+          35.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s13",
+      "startSec": 36.12,
+      "endSec": 39.26,
+      "speaker": "Zombie Bellhop",
+      "en": "Drac, Drac, Drac! We have an urgent plumbing issue.",
+      "tr": "Drac, Drac, Drac! Acil bir tesisat sorunumuz var.",
+      "wordTimings": [
+        [
+          36.12,
+          36.409
+        ],
+        [
+          36.549,
+          36.838
+        ],
+        [
+          36.978,
+          37.267
+        ],
+        [
+          37.447,
+          37.649
+        ],
+        [
+          37.649,
+          37.938
+        ],
+        [
+          37.938,
+          38.14
+        ],
+        [
+          38.14,
+          38.503
+        ],
+        [
+          38.503,
+          38.934
+        ],
+        [
+          38.934,
+          39.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s14",
+      "startSec": 39.42,
+      "endSec": 39.94,
+      "speaker": "Dracula",
+      "en": "Plumbing?",
+      "tr": "Tesisat mı?",
+      "wordTimings": [
+        [
+          39.42,
+          39.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s15",
+      "startSec": 40.2,
+      "endSec": 41.5,
+      "speaker": "Dracula",
+      "en": "On it. Mr. Ghoul.",
+      "tr": "Hemen ilgileniyorum, Bay Gulyabani.",
+      "wordTimings": [
+        [
+          40.2,
+          40.414
+        ],
+        [
+          40.414,
+          40.628
+        ],
+        [
+          40.784,
+          40.998
+        ],
+        [
+          41.154,
+          41.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s16",
+      "startSec": 42.74,
+      "endSec": 44.32,
+      "speaker": "Dracula",
+      "en": "There is a clogged toilet in room 340!",
+      "tr": "340 numaralı odada tıkalı bir tuvalet var!",
+      "wordTimings": [
+        [
+          42.74,
+          42.977
+        ],
+        [
+          42.977,
+          43.124
+        ],
+        [
+          43.124,
+          43.233
+        ],
+        [
+          43.233,
+          43.521
+        ],
+        [
+          43.521,
+          43.784
+        ],
+        [
+          43.784,
+          43.931
+        ],
+        [
+          43.931,
+          44.14
+        ],
+        [
+          44.14,
+          44.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s17",
+      "startSec": 44.65,
+      "endSec": 45.17,
+      "speaker": "Dracula",
+      "en": "See ya!",
+      "tr": "Görüşürüz!",
+      "wordTimings": [
+        [
+          44.65,
+          44.936
+        ],
+        [
+          44.936,
+          45.17
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s18",
+      "startSec": 47.16,
+      "endSec": 49.58,
+      "speaker": "Dracula",
+      "en": "It's okay, we all get stomachaches Mr. Big Foot.",
+      "tr": "Sorun değil, hepimizin karnı ağrır Bay Kocaayak.",
+      "wordTimings": [
+        [
+          47.16,
+          47.366
+        ],
+        [
+          47.366,
+          47.606
+        ],
+        [
+          47.746,
+          47.914
+        ],
+        [
+          47.914,
+          48.12
+        ],
+        [
+          48.12,
+          48.326
+        ],
+        [
+          48.326,
+          48.786
+        ],
+        [
+          48.786,
+          48.954
+        ],
+        [
+          49.134,
+          49.34
+        ],
+        [
+          49.34,
+          49.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s19",
+      "startSec": 57.48,
+      "endSec": 58.92,
+      "speaker": "Wayne",
+      "en": "Hey kids, rein it in.",
+      "tr": "Hey çocuklar, biraz dizginleyin kendinizi.",
+      "wordTimings": [
+        [
+          57.48,
+          57.742
+        ],
+        [
+          57.742,
+          58.047
+        ],
+        [
+          58.187,
+          58.492
+        ],
+        [
+          58.492,
+          58.706
+        ],
+        [
+          58.706,
+          58.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s20",
+      "startSec": 59.12,
+      "endSec": 61,
+      "speaker": "Wayne",
+      "en": "You're only supposed to make Mom and Dad miserable.",
+      "tr": "Sadece annenizin ve babanızın hayatını zehir etmeniz gerekiyor.",
+      "wordTimings": [
+        [
+          59.12,
+          59.344
+        ],
+        [
+          59.344,
+          59.542
+        ],
+        [
+          59.542,
+          59.837
+        ],
+        [
+          59.837,
+          59.976
+        ],
+        [
+          59.976,
+          60.174
+        ],
+        [
+          60.174,
+          60.344
+        ],
+        [
+          60.344,
+          60.514
+        ],
+        [
+          60.514,
+          60.684
+        ],
+        [
+          60.684,
+          61
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s21",
+      "startSec": 62.48,
+      "endSec": 64.5,
+      "speaker": "Dracula",
+      "en": "Now, now, is that any way to behave?",
+      "tr": "Ama ama, bu nasıl bir davranış?",
+      "wordTimings": [
+        [
+          62.48,
+          62.69
+        ],
+        [
+          62.83,
+          63.04
+        ],
+        [
+          63.18,
+          63.352
+        ],
+        [
+          63.352,
+          63.597
+        ],
+        [
+          63.597,
+          63.807
+        ],
+        [
+          63.807,
+          64.017
+        ],
+        [
+          64.017,
+          64.189
+        ],
+        [
+          64.189,
+          64.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s22",
+      "startSec": 64.58,
+      "endSec": 66.56,
+      "speaker": "Dracula",
+      "en": "This is a hotel, not a cemetery.",
+      "tr": "Burası bir otel, mezarlık değil.",
+      "wordTimings": [
+        [
+          64.58,
+          64.876
+        ],
+        [
+          64.876,
+          65.083
+        ],
+        [
+          65.083,
+          65.237
+        ],
+        [
+          65.237,
+          65.572
+        ],
+        [
+          65.712,
+          65.966
+        ],
+        [
+          65.966,
+          66.12
+        ],
+        [
+          66.12,
+          66.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s23",
+      "startSec": 67.2,
+      "endSec": 68.64,
+      "speaker": "Wolf Pup",
+      "en": "Hi, Uncle Drac.",
+      "tr": "Merhaba Drakula Amca.",
+      "wordTimings": [
+        [
+          67.2,
+          67.522
+        ],
+        [
+          67.662,
+          68.182
+        ],
+        [
+          68.182,
+          68.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s24",
+      "startSec": 69.8,
+      "endSec": 71,
+      "speaker": "Wayne",
+      "en": "Drac, how are you?",
+      "tr": "Drac, nasılsın?",
+      "wordTimings": [
+        [
+          69.8,
+          70.097
+        ],
+        [
+          70.237,
+          70.491
+        ],
+        [
+          70.491,
+          70.745
+        ],
+        [
+          70.745,
+          71
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s25",
+      "startSec": 71.24,
+      "endSec": 72.5,
+      "speaker": "Dracula",
+      "en": "Wayne, my old friend!",
+      "tr": "Wayne, eski dostum!",
+      "wordTimings": [
+        [
+          71.24,
+          71.561
+        ],
+        [
+          71.701,
+          71.9
+        ],
+        [
+          71.9,
+          72.143
+        ],
+        [
+          72.143,
+          72.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s26",
+      "startSec": 72.64,
+      "endSec": 73.9,
+      "speaker": "Wayne",
+      "en": "Couldn't wait for this weekend.",
+      "tr": "Bu hafta sonunu iple çekiyordum.",
+      "wordTimings": [
+        [
+          72.64,
+          72.949
+        ],
+        [
+          72.949,
+          73.173
+        ],
+        [
+          73.173,
+          73.365
+        ],
+        [
+          73.365,
+          73.589
+        ],
+        [
+          73.589,
+          73.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s27",
+      "startSec": 74.1,
+      "endSec": 75.88,
+      "speaker": "Wayne",
+      "en": "Always great to be out of the shadows for a couple days.",
+      "tr": "Birkaç günlüğüne gölgelerden çıkmak her zaman harika.",
+      "wordTimings": [
+        [
+          74.1,
+          74.3
+        ],
+        [
+          74.3,
+          74.48
+        ],
+        [
+          74.48,
+          74.591
+        ],
+        [
+          74.591,
+          74.702
+        ],
+        [
+          74.702,
+          74.838
+        ],
+        [
+          74.838,
+          74.949
+        ],
+        [
+          74.949,
+          75.085
+        ],
+        [
+          75.085,
+          75.304
+        ],
+        [
+          75.304,
+          75.44
+        ],
+        [
+          75.44,
+          75.522
+        ],
+        [
+          75.522,
+          75.722
+        ],
+        [
+          75.722,
+          75.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s28",
+      "startSec": 75.96,
+      "endSec": 77.45,
+      "speaker": "Dracula",
+      "en": "The family looks beautiful.",
+      "tr": "Ailen harika görünüyor.",
+      "wordTimings": [
+        [
+          75.96,
+          76.223
+        ],
+        [
+          76.223,
+          76.609
+        ],
+        [
+          76.609,
+          76.957
+        ],
+        [
+          76.957,
+          77.45
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s29",
+      "startSec": 77.78,
+      "endSec": 79.46,
+      "speaker": "Dracula",
+      "en": "Let me just clean up their fleas.",
+      "tr": "Durun, şu pirelerini bir temizleyeyim.",
+      "wordTimings": [
+        [
+          77.78,
+          77.996
+        ],
+        [
+          77.996,
+          78.173
+        ],
+        [
+          78.173,
+          78.425
+        ],
+        [
+          78.425,
+          78.711
+        ],
+        [
+          78.711,
+          78.888
+        ],
+        [
+          78.888,
+          79.174
+        ],
+        [
+          79.174,
+          79.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s30",
+      "startSec": 79.7,
+      "endSec": 80.46,
+      "speaker": "Dracula",
+      "en": "Housekeeping!",
+      "tr": "Kat hizmetleri!",
+      "wordTimings": [
+        [
+          79.7,
+          80.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s31",
+      "startSec": 90.35,
+      "endSec": 91.95,
+      "speaker": "Monster Guest",
+      "en": "Oh, my God!",
+      "tr": "Aman Tanrım!",
+      "wordTimings": [
+        [
+          90.35,
+          90.803
+        ],
+        [
+          90.943,
+          91.396
+        ],
+        [
+          91.396,
+          91.95
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s32",
+      "startSec": 97.73,
+      "endSec": 98.53,
+      "speaker": "Dracula",
+      "en": "Frankie, my boy!",
+      "tr": "Frankie, dostum benim!",
+      "wordTimings": [
+        [
+          97.73,
+          98.04
+        ],
+        [
+          98.18,
+          98.338
+        ],
+        [
+          98.338,
+          98.53
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s33",
+      "startSec": 98.77,
+      "endSec": 99.31,
+      "speaker": "Dracula",
+      "en": "Look at you!",
+      "tr": "Şu haline bak!",
+      "wordTimings": [
+        [
+          98.77,
+          98.981
+        ],
+        [
+          98.981,
+          99.129
+        ],
+        [
+          99.129,
+          99.31
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s34",
+      "startSec": 99.51,
+      "endSec": 101.73,
+      "speaker": "Dracula",
+      "en": "Still traveling by mail, Mr. Cheapo, huh?",
+      "tr": "Hâlâ postayla mı seyahat ediyorsun, Bay Cimri, ha?",
+      "wordTimings": [
+        [
+          99.51,
+          99.785
+        ],
+        [
+          99.785,
+          100.174
+        ],
+        [
+          100.174,
+          100.344
+        ],
+        [
+          100.344,
+          100.587
+        ],
+        [
+          100.727,
+          100.897
+        ],
+        [
+          101.077,
+          101.382
+        ],
+        [
+          101.522,
+          101.73
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s35",
+      "startSec": 101.87,
+      "endSec": 102.93,
+      "speaker": "Frankenstein",
+      "en": "It's not a money thing.",
+      "tr": "Mesele para değil.",
+      "wordTimings": [
+        [
+          101.87,
+          102.072
+        ],
+        [
+          102.072,
+          102.274
+        ],
+        [
+          102.274,
+          102.396
+        ],
+        [
+          102.396,
+          102.663
+        ],
+        [
+          102.663,
+          102.93
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s36",
+      "startSec": 103.11,
+      "endSec": 104.61,
+      "speaker": "Frankenstein",
+      "en": "I have a plane-phobia, okay?",
+      "tr": "Uçak fobim var, tamam mı?",
+      "wordTimings": [
+        [
+          103.11,
+          103.255
+        ],
+        [
+          103.255,
+          103.535
+        ],
+        [
+          103.535,
+          103.68
+        ],
+        [
+          103.68,
+          104.189
+        ],
+        [
+          104.329,
+          104.61
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s37",
+      "startSec": 104.65,
+      "endSec": 107.008,
+      "speaker": "Frankenstein",
+      "en": "I mean, at any moment, those engines could catch...",
+      "tr": "Yani her an o motorlar alev alabilir...",
+      "wordTimings": [
+        [
+          104.65,
+          104.768
+        ],
+        [
+          104.768,
+          104.996
+        ],
+        [
+          105.136,
+          105.296
+        ],
+        [
+          105.296,
+          105.492
+        ],
+        [
+          105.492,
+          105.779
+        ],
+        [
+          105.919,
+          106.177
+        ],
+        [
+          106.177,
+          106.491
+        ],
+        [
+          106.491,
+          106.749
+        ],
+        [
+          106.749,
+          107.008
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s38",
+      "startSec": 107.048,
+      "endSec": 107.4,
+      "speaker": "Frankenstein",
+      "en": "Fire!",
+      "tr": "Ateş!",
+      "wordTimings": [
+        [
+          107.048,
+          107.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s39",
+      "startSec": 107.44,
+      "endSec": 107.96,
+      "speaker": "Dracula",
+      "en": "Yeah, yeah.",
+      "tr": "Evet, evet.",
+      "wordTimings": [
+        [
+          107.44,
+          107.637
+        ],
+        [
+          107.762,
+          107.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s40",
+      "startSec": 108.38,
+      "endSec": 109.32,
+      "speaker": "Dracula",
+      "en": "Fire bad.",
+      "tr": "Ateş kötü.",
+      "wordTimings": [
+        [
+          108.38,
+          108.886
+        ],
+        [
+          108.886,
+          109.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s41",
+      "startSec": 109.68,
+      "endSec": 110.58,
+      "speaker": "Dracula",
+      "en": "We know.",
+      "tr": "Biliyoruz.",
+      "wordTimings": [
+        [
+          109.68,
+          110.051
+        ],
+        [
+          110.051,
+          110.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s42",
+      "startSec": 112.3,
+      "endSec": 113.82,
+      "speaker": "Eunice",
+      "en": "Oh, this is horrible, Drac. Come on.",
+      "tr": "Ah, bu korkunç bir şey Drac. Hadi ama.",
+      "wordTimings": [
+        [
+          112.3,
+          112.423
+        ],
+        [
+          112.534,
+          112.709
+        ],
+        [
+          112.709,
+          112.832
+        ],
+        [
+          112.832,
+          113.093
+        ],
+        [
+          113.204,
+          113.379
+        ],
+        [
+          113.522,
+          113.697
+        ],
+        [
+          113.697,
+          113.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s43",
+      "startSec": 114.12,
+      "endSec": 115.88,
+      "speaker": "Eunice",
+      "en": "Does that look like Frankenstein's head?",
+      "tr": "Bu Frankenstein'ın kafasına mı benziyor?",
+      "wordTimings": [
+        [
+          114.12,
+          114.371
+        ],
+        [
+          114.371,
+          114.622
+        ],
+        [
+          114.622,
+          114.873
+        ],
+        [
+          114.873,
+          115.124
+        ],
+        [
+          115.124,
+          115.63
+        ],
+        [
+          115.63,
+          115.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s44",
+      "startSec": 116.08,
+      "endSec": 117.88,
+      "speaker": "Griffin",
+      "en": "Hey, Drac, buddy. What's going on with your cape?",
+      "tr": "Hey Drac dostum, pelerininin hâli ne böyle?",
+      "wordTimings": [
+        [
+          116.08,
+          116.211
+        ],
+        [
+          116.342,
+          116.495
+        ],
+        [
+          116.626,
+          116.799
+        ],
+        [
+          116.968,
+          117.141
+        ],
+        [
+          117.141,
+          117.314
+        ],
+        [
+          117.314,
+          117.421
+        ],
+        [
+          117.421,
+          117.574
+        ],
+        [
+          117.574,
+          117.727
+        ],
+        [
+          117.727,
+          117.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s45",
+      "startSec": 118.6,
+      "endSec": 119.12,
+      "speaker": "Dracula",
+      "en": "What other...",
+      "tr": "Ne oldu yine...",
+      "wordTimings": [
+        [
+          118.6,
+          118.844
+        ],
+        [
+          118.844,
+          119.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s46",
+      "startSec": 119.32,
+      "endSec": 119.96,
+      "speaker": "Eunice",
+      "en": "Who pinched me?",
+      "tr": "Beni kim çimdikledi?",
+      "wordTimings": [
+        [
+          119.32,
+          119.507
+        ],
+        [
+          119.507,
+          119.807
+        ],
+        [
+          119.807,
+          119.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s47",
+      "startSec": 120.65,
+      "endSec": 122.32,
+      "speaker": "Griffin",
+      "en": "Guilty. You're irresistible.",
+      "tr": "Suçluyum. Karşı konulamazsın.",
+      "wordTimings": [
+        [
+          120.65,
+          121.085
+        ],
+        [
+          121.265,
+          121.657
+        ],
+        [
+          121.657,
+          122.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s48",
+      "startSec": 122.76,
+      "endSec": 127.6,
+      "speaker": "Dracula",
+      "en": "Yes, very amusing, Griffin. Hello, great to see you.",
+      "tr": "Evet, çok komik Griffin. Merhaba, seni görmek harika.",
+      "wordTimings": [
+        [
+          122.76,
+          123.151
+        ],
+        [
+          123.291,
+          123.747
+        ],
+        [
+          123.747,
+          124.376
+        ],
+        [
+          124.516,
+          125.145
+        ],
+        [
+          125.325,
+          125.842
+        ],
+        [
+          125.982,
+          126.499
+        ],
+        [
+          126.499,
+          126.819
+        ],
+        [
+          126.819,
+          127.21
+        ],
+        [
+          127.21,
+          127.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s49",
+      "startSec": 129,
+      "endSec": 130.13,
+      "speaker": "Griffin",
+      "en": "Ah, never gets old.",
+      "tr": "Ah, bu şaka hiç eskimiyor.",
+      "wordTimings": [
+        [
+          129,
+          129.188
+        ],
+        [
+          129.328,
+          129.632
+        ],
+        [
+          129.632,
+          129.9
+        ],
+        [
+          129.9,
+          130.13
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s50",
+      "startSec": 132.72,
+      "endSec": 135.4,
+      "speaker": "Griffin",
+      "en": "Miss me. Ooh. Miss me, miss me, miss me.",
+      "tr": "Beni özledin mi? Beni özledin, özledin, özledin.",
+      "wordTimings": [
+        [
+          132.72,
+          132.986
+        ],
+        [
+          132.986,
+          133.173
+        ],
+        [
+          133.353,
+          133.581
+        ],
+        [
+          133.761,
+          134.027
+        ],
+        [
+          134.027,
+          134.214
+        ],
+        [
+          134.354,
+          134.62
+        ],
+        [
+          134.62,
+          134.807
+        ],
+        [
+          134.947,
+          135.213
+        ],
+        [
+          135.213,
+          135.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s51",
+      "startSec": 135.84,
+      "endSec": 137.67,
+      "speaker": "Dracula",
+      "en": "Okay, you win. Hold this bacon.",
+      "tr": "Tamam, sen kazandın. Şu pastırmayı tut.",
+      "wordTimings": [
+        [
+          135.84,
+          136.098
+        ],
+        [
+          136.238,
+          136.459
+        ],
+        [
+          136.459,
+          136.68
+        ],
+        [
+          136.86,
+          137.118
+        ],
+        [
+          137.118,
+          137.376
+        ],
+        [
+          137.376,
+          137.67
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s52",
+      "startSec": 138.02,
+      "endSec": 138.88,
+      "speaker": "Griffin",
+      "en": "Why am I holding bacon?",
+      "tr": "Neden pastırma tutuyorum?",
+      "wordTimings": [
+        [
+          138.02,
+          138.181
+        ],
+        [
+          138.181,
+          138.312
+        ],
+        [
+          138.312,
+          138.409
+        ],
+        [
+          138.409,
+          138.667
+        ],
+        [
+          138.667,
+          138.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s53",
+      "startSec": 139.26,
+      "endSec": 139.8,
+      "speaker": "Griffin",
+      "en": "Ah!",
+      "tr": "Ah!",
+      "wordTimings": [
+        [
+          139.26,
+          139.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s54",
+      "startSec": 140.28,
+      "endSec": 141.7,
+      "speaker": "Dracula",
+      "en": "Let's go, get them all out.",
+      "tr": "Hadi, hepsini dışarı çıkarın.",
+      "wordTimings": [
+        [
+          140.28,
+          140.523
+        ],
+        [
+          140.523,
+          140.693
+        ],
+        [
+          140.833,
+          141.041
+        ],
+        [
+          141.041,
+          141.284
+        ],
+        [
+          141.284,
+          141.492
+        ],
+        [
+          141.492,
+          141.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s55",
+      "startSec": 146.86,
+      "endSec": 149.26,
+      "speaker": "Murray",
+      "en": "Here comes the party!",
+      "tr": "İşte parti başlıyor!",
+      "wordTimings": [
+        [
+          146.86,
+          147.442
+        ],
+        [
+          147.442,
+          148.101
+        ],
+        [
+          148.101,
+          148.6
+        ],
+        [
+          148.6,
+          149.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s56",
+      "startSec": 149.59,
+      "endSec": 150.11,
+      "speaker": "Murray",
+      "en": "Ha ha ha!",
+      "tr": "Ha ha ha!",
+      "wordTimings": [
+        [
+          149.59,
+          149.763
+        ],
+        [
+          149.763,
+          149.936
+        ],
+        [
+          149.936,
+          150.11
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s57",
+      "startSec": 150.56,
+      "endSec": 151.08,
+      "speaker": "Dracula",
+      "en": "Hello, Murray!",
+      "tr": "Merhaba Murray!",
+      "wordTimings": [
+        [
+          150.56,
+          150.747
+        ],
+        [
+          150.872,
+          151.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s58",
+      "startSec": 151.92,
+      "endSec": 153,
+      "speaker": "Murray",
+      "en": "Drac, what's up, buddy?",
+      "tr": "Drac, ne haber dostum?",
+      "wordTimings": [
+        [
+          151.92,
+          152.127
+        ],
+        [
+          152.257,
+          152.491
+        ],
+        [
+          152.491,
+          152.636
+        ],
+        [
+          152.766,
+          153
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s59",
+      "startSec": 153.82,
+      "endSec": 157,
+      "speaker": "Dracula",
+      "en": "The sand, Murray, the sand! Don't bring in the sand!",
+      "tr": "Kumlar Murray, kumlar! Sakın kumları içeri getirme!",
+      "wordTimings": [
+        [
+          153.82,
+          154.061
+        ],
+        [
+          154.061,
+          154.342
+        ],
+        [
+          154.482,
+          154.836
+        ],
+        [
+          154.976,
+          155.217
+        ],
+        [
+          155.217,
+          155.498
+        ],
+        [
+          155.678,
+          155.959
+        ],
+        [
+          155.959,
+          156.278
+        ],
+        [
+          156.278,
+          156.475
+        ],
+        [
+          156.475,
+          156.716
+        ],
+        [
+          156.716,
+          157
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s60",
+      "startSec": 157.54,
+      "endSec": 158.06,
+      "speaker": "Murray",
+      "en": "Whoa!",
+      "tr": "Vay!",
+      "wordTimings": [
+        [
+          157.54,
+          158.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s61",
+      "startSec": 158.3,
+      "endSec": 158.82,
+      "speaker": "Murray",
+      "en": "Whoa!",
+      "tr": "Vay!",
+      "wordTimings": [
+        [
+          158.3,
+          158.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s62",
+      "startSec": 160.32,
+      "endSec": 161.27,
+      "speaker": "Murray",
+      "en": "Whoa! Wanda!",
+      "tr": "Vay! Wanda!",
+      "wordTimings": [
+        [
+          160.32,
+          160.681
+        ],
+        [
+          160.861,
+          161.27
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s63",
+      "startSec": 161.78,
+      "endSec": 162.32,
+      "speaker": "Murray",
+      "en": "Frank!",
+      "tr": "Frank!",
+      "wordTimings": [
+        [
+          161.78,
+          162.32
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s64",
+      "startSec": 162.76,
+      "endSec": 163.28,
+      "speaker": "Frankenstein",
+      "en": "Ah!",
+      "tr": "Ah!",
+      "wordTimings": [
+        [
+          162.76,
+          163.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s65",
+      "startSec": 165.28,
+      "endSec": 166.34,
+      "speaker": "Dracula",
+      "en": "I love this guy!",
+      "tr": "Bu adama bayılıyorum!",
+      "wordTimings": [
+        [
+          165.28,
+          165.443
+        ],
+        [
+          165.443,
+          165.757
+        ],
+        [
+          165.757,
+          166.071
+        ],
+        [
+          166.071,
+          166.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s66",
+      "startSec": 166.48,
+      "endSec": 168.34,
+      "speaker": "Dracula",
+      "en": "He's always bringing it full tilt.",
+      "tr": "Her zaman tüm enerjisiyle geliyor.",
+      "wordTimings": [
+        [
+          166.48,
+          166.733
+        ],
+        [
+          166.733,
+          167.104
+        ],
+        [
+          167.104,
+          167.544
+        ],
+        [
+          167.544,
+          167.751
+        ],
+        [
+          167.751,
+          168.046
+        ],
+        [
+          168.046,
+          168.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s67",
+      "startSec": 168.38,
+      "endSec": 169.68,
+      "speaker": "Murray",
+      "en": "You're looking skinny too.",
+      "tr": "Sen de zayıflamış görünüyorsun.",
+      "wordTimings": [
+        [
+          168.38,
+          168.698
+        ],
+        [
+          168.698,
+          169.085
+        ],
+        [
+          169.085,
+          169.439
+        ],
+        [
+          169.439,
+          169.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s68",
+      "startSec": 169.86,
+      "endSec": 171,
+      "speaker": "Murray",
+      "en": "Now that you're just a head.",
+      "tr": "Artık sadece bir kafadan ibaretsin tabii.",
+      "wordTimings": [
+        [
+          169.86,
+          170.037
+        ],
+        [
+          170.037,
+          170.244
+        ],
+        [
+          170.244,
+          170.478
+        ],
+        [
+          170.478,
+          170.685
+        ],
+        [
+          170.685,
+          170.792
+        ],
+        [
+          170.792,
+          171
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s69",
+      "startSec": 171.92,
+      "endSec": 173.6,
+      "speaker": "Frankenstein",
+      "en": "Okay. You'll pay for it.",
+      "tr": "Tamam. Bunun hesabını vereceksin.",
+      "wordTimings": [
+        [
+          171.92,
+          172.25
+        ],
+        [
+          172.43,
+          172.804
+        ],
+        [
+          172.804,
+          173.087
+        ],
+        [
+          173.087,
+          173.37
+        ],
+        [
+          173.37,
+          173.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s70",
+      "startSec": 176.2,
+      "endSec": 177,
+      "speaker": "Murray",
+      "en": "So what's up, Drac?",
+      "tr": "Eee, ne haber Drac?",
+      "wordTimings": [
+        [
+          176.2,
+          176.331
+        ],
+        [
+          176.331,
+          176.543
+        ],
+        [
+          176.543,
+          176.674
+        ],
+        [
+          176.814,
+          177
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s71",
+      "startSec": 177.16,
+      "endSec": 179.16,
+      "speaker": "Murray",
+      "en": "The hotel is looking off the hook.",
+      "tr": "Otel efsane görünüyor.",
+      "wordTimings": [
+        [
+          177.16,
+          177.413
+        ],
+        [
+          177.413,
+          177.747
+        ],
+        [
+          177.747,
+          177.954
+        ],
+        [
+          177.954,
+          178.36
+        ],
+        [
+          178.36,
+          178.613
+        ],
+        [
+          178.613,
+          178.866
+        ],
+        [
+          178.866,
+          179.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s72",
+      "startSec": 179.96,
+      "endSec": 181,
+      "speaker": "Murray",
+      "en": "Hey, guys, watch this.",
+      "tr": "Hey çocuklar, şunu izleyin.",
+      "wordTimings": [
+        [
+          179.96,
+          180.13
+        ],
+        [
+          180.255,
+          180.453
+        ],
+        [
+          180.578,
+          180.802
+        ],
+        [
+          180.802,
+          181
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s73",
+      "startSec": 184.4,
+      "endSec": 187,
+      "speaker": "Murray",
+      "en": "By the way, you were right about those directions, all good.",
+      "tr": "Bu arada verdiğin yol tarifi harikaydı, hepsi tuttu.",
+      "wordTimings": [
+        [
+          184.4,
+          184.545
+        ],
+        [
+          184.545,
+          184.722
+        ],
+        [
+          184.722,
+          184.899
+        ],
+        [
+          185.039,
+          185.216
+        ],
+        [
+          185.216,
+          185.422
+        ],
+        [
+          185.422,
+          185.656
+        ],
+        [
+          185.656,
+          185.89
+        ],
+        [
+          185.89,
+          186.124
+        ],
+        [
+          186.124,
+          186.477
+        ],
+        [
+          186.617,
+          186.794
+        ],
+        [
+          186.794,
+          187
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s74",
+      "startSec": 187.14,
+      "endSec": 191.88,
+      "speaker": "Murray",
+      "en": "Good. Yeah, I took the shortcut through the Nile and there was absolutely no traffic.",
+      "tr": "Güzel. Evet, Nil üzerinden kestirmeden geldim ve neredeyse hiç trafik yoktu.",
+      "wordTimings": [
+        [
+          187.14,
+          187.421
+        ],
+        [
+          187.601,
+          187.882
+        ],
+        [
+          188.022,
+          188.168
+        ],
+        [
+          188.168,
+          188.449
+        ],
+        [
+          188.449,
+          188.69
+        ],
+        [
+          188.69,
+          189.109
+        ],
+        [
+          189.109,
+          189.496
+        ],
+        [
+          189.496,
+          189.737
+        ],
+        [
+          189.737,
+          190.018
+        ],
+        [
+          190.018,
+          190.259
+        ],
+        [
+          190.259,
+          190.577
+        ],
+        [
+          190.577,
+          190.818
+        ],
+        [
+          190.818,
+          191.298
+        ],
+        [
+          191.298,
+          191.495
+        ],
+        [
+          191.495,
+          191.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s75",
+      "startSec": 198.56,
+      "endSec": 199.7,
+      "speaker": "Dracula",
+      "en": "You're kidding me, right?",
+      "tr": "Şaka yapıyorsun, değil mi?",
+      "wordTimings": [
+        [
+          198.56,
+          198.821
+        ],
+        [
+          198.821,
+          199.138
+        ],
+        [
+          199.138,
+          199.299
+        ],
+        [
+          199.439,
+          199.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s76",
+      "startSec": 199.88,
+      "endSec": 200.675,
+      "speaker": "Dracula",
+      "en": "In my lobby?",
+      "tr": "Benim lobimde mi?",
+      "wordTimings": [
+        [
+          199.88,
+          200.1
+        ],
+        [
+          200.1,
+          200.32
+        ],
+        [
+          200.32,
+          200.675
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s77",
+      "startSec": 200.715,
+      "endSec": 201,
+      "speaker": "Murray",
+      "en": "Exactly.",
+      "tr": "Aynen öyle.",
+      "wordTimings": [
+        [
+          200.715,
+          201
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s78",
+      "startSec": 201.04,
+      "endSec": 201.68,
+      "speaker": "Wayne",
+      "en": "They're swimming.",
+      "tr": "Yüzüyorlar resmen.",
+      "wordTimings": [
+        [
+          201.04,
+          201.333
+        ],
+        [
+          201.333,
+          201.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s79",
+      "startSec": 202.73,
+      "endSec": 203.5,
+      "speaker": "Dracula",
+      "en": "I don't want that!",
+      "tr": "Böyle bir şey istemiyorum!",
+      "wordTimings": [
+        [
+          202.73,
+          202.844
+        ],
+        [
+          202.844,
+          203.063
+        ],
+        [
+          203.063,
+          203.282
+        ],
+        [
+          203.282,
+          203.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-18-s80",
+      "startSec": 205.38,
+      "endSec": 215.84,
+      "speaker": "Dracula",
+      "en": "How was I not told about that?",
+      "tr": "Bundan nasıl haberim olmadı?",
+      "wordTimings": [
+        [
+          205.38,
+          206.821
+        ],
+        [
+          206.821,
+          208.262
+        ],
+        [
+          208.262,
+          209.134
+        ],
+        [
+          209.134,
+          210.575
+        ],
+        [
+          210.575,
+          212.255
+        ],
+        [
+          212.255,
+          214.158
+        ],
+        [
+          214.158,
+          215.84
+        ]
+      ]
+    }
+  ]
+}

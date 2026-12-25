@@ -1,0 +1,461 @@
+{
+  "id": "rm-mov-03",
+  "segments": [
+    {
+      "id": "rm-mov-03-s1",
+      "startSec": 61.37,
+      "endSec": 65.94,
+      "speaker": "Cobb",
+      "en": "Because my subconscious feels that someone else is creating this world.",
+      "tr": "Çünkü bilinçaltım bu dünyayı başka birinin yarattığını hissediyor.",
+      "wordTimings": [
+        [
+          61.37,
+          61.861
+        ],
+        [
+          61.861,
+          62.111
+        ],
+        [
+          62.111,
+          62.794
+        ],
+        [
+          62.794,
+          63.197
+        ],
+        [
+          63.197,
+          63.553
+        ],
+        [
+          63.553,
+          64.044
+        ],
+        [
+          64.044,
+          64.4
+        ],
+        [
+          64.4,
+          64.65
+        ],
+        [
+          64.65,
+          65.182
+        ],
+        [
+          65.182,
+          65.538
+        ],
+        [
+          65.538,
+          65.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-03-s2",
+      "startSec": 65.94,
+      "endSec": 70,
+      "speaker": "Cobb",
+      "en": "The more you change things, the quicker the projections start to converge on you.",
+      "tr": "İşleri ne kadar çok değiştirirsen, projeksiyonlar sana o kadar hızlı yaklaşır.",
+      "wordTimings": [
+        [
+          65.94,
+          66.164
+        ],
+        [
+          66.164,
+          66.425
+        ],
+        [
+          66.425,
+          66.649
+        ],
+        [
+          66.649,
+          66.977
+        ],
+        [
+          66.977,
+          67.305
+        ],
+        [
+          67.445,
+          67.669
+        ],
+        [
+          67.669,
+          68.028
+        ],
+        [
+          68.028,
+          68.252
+        ],
+        [
+          68.252,
+          68.726
+        ],
+        [
+          68.726,
+          69.022
+        ],
+        [
+          69.022,
+          69.205
+        ],
+        [
+          69.205,
+          69.594
+        ],
+        [
+          69.594,
+          69.777
+        ],
+        [
+          69.777,
+          70
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-03-s3",
+      "startSec": 70.56,
+      "endSec": 71.08,
+      "speaker": "Ariadne",
+      "en": "Converge?",
+      "tr": "Toplanmak mı?",
+      "wordTimings": [
+        [
+          70.56,
+          71.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-03-s4",
+      "startSec": 71.54,
+      "endSec": 73.5,
+      "speaker": "Cobb",
+      "en": "They sense the foreign nature of the dreamer.",
+      "tr": "Rüya görenin yabancı doğasını sezerler.",
+      "wordTimings": [
+        [
+          71.54,
+          71.769
+        ],
+        [
+          71.769,
+          72.028
+        ],
+        [
+          72.028,
+          72.224
+        ],
+        [
+          72.224,
+          72.539
+        ],
+        [
+          72.539,
+          72.827
+        ],
+        [
+          72.827,
+          72.987
+        ],
+        [
+          72.987,
+          73.183
+        ],
+        [
+          73.183,
+          73.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-03-s5",
+      "startSec": 73.82,
+      "endSec": 76.64,
+      "speaker": "Cobb",
+      "en": "They attack like white blood cells fighting an infection.",
+      "tr": "Enfeksiyonla savaşan akyuvarlar gibi saldırırlar.",
+      "wordTimings": [
+        [
+          73.82,
+          74.09
+        ],
+        [
+          74.09,
+          74.429
+        ],
+        [
+          74.429,
+          74.699
+        ],
+        [
+          74.699,
+          75.005
+        ],
+        [
+          75.005,
+          75.311
+        ],
+        [
+          75.311,
+          75.617
+        ],
+        [
+          75.617,
+          76.02
+        ],
+        [
+          76.02,
+          76.209
+        ],
+        [
+          76.209,
+          76.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-03-s6",
+      "startSec": 76.78,
+      "endSec": 78.22,
+      "speaker": "Ariadne",
+      "en": "You think they're gonna attack us?",
+      "tr": "Sence bize saldıracaklar mı?",
+      "wordTimings": [
+        [
+          76.78,
+          76.975
+        ],
+        [
+          76.975,
+          77.232
+        ],
+        [
+          77.232,
+          77.518
+        ],
+        [
+          77.518,
+          77.775
+        ],
+        [
+          77.775,
+          78.061
+        ],
+        [
+          78.061,
+          78.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-03-s7",
+      "startSec": 78.42,
+      "endSec": 79,
+      "speaker": "Cobb",
+      "en": "No.",
+      "tr": "Hayır.",
+      "wordTimings": [
+        [
+          78.42,
+          79
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-03-s8",
+      "startSec": 80.18,
+      "endSec": 80.94,
+      "speaker": "Cobb",
+      "en": "Just you.",
+      "tr": "Sadece sana.",
+      "wordTimings": [
+        [
+          80.18,
+          80.589
+        ],
+        [
+          80.589,
+          80.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-03-s9",
+      "startSec": 84.82,
+      "endSec": 89,
+      "speaker": "Cobb",
+      "en": "This is great, but I'm telling you, if you keep changing things like this...",
+      "tr": "Bu harika ama sana söylüyorum, her şeyi böyle değiştirmeye devam edersen...",
+      "wordTimings": [
+        [
+          84.82,
+          85.1
+        ],
+        [
+          85.1,
+          85.296
+        ],
+        [
+          85.296,
+          85.613
+        ],
+        [
+          85.753,
+          85.993
+        ],
+        [
+          85.993,
+          86.189
+        ],
+        [
+          86.189,
+          86.575
+        ],
+        [
+          86.575,
+          86.815
+        ],
+        [
+          86.955,
+          87.151
+        ],
+        [
+          87.151,
+          87.391
+        ],
+        [
+          87.391,
+          87.671
+        ],
+        [
+          87.671,
+          88.089
+        ],
+        [
+          88.089,
+          88.441
+        ],
+        [
+          88.441,
+          88.721
+        ],
+        [
+          88.721,
+          89
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-03-s10",
+      "startSec": 93.58,
+      "endSec": 96,
+      "speaker": "Ariadne",
+      "en": "Please, mind telling your subconscious to take it easy?",
+      "tr": "Lütfen, bilinçaltına biraz sakin olmasını söyler misin?",
+      "wordTimings": [
+        [
+          93.58,
+          93.868
+        ],
+        [
+          94.008,
+          94.237
+        ],
+        [
+          94.237,
+          94.553
+        ],
+        [
+          94.553,
+          94.782
+        ],
+        [
+          94.782,
+          95.221
+        ],
+        [
+          95.221,
+          95.382
+        ],
+        [
+          95.382,
+          95.611
+        ],
+        [
+          95.611,
+          95.772
+        ],
+        [
+          95.772,
+          96
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-03-s11",
+      "startSec": 96.64,
+      "endSec": 99.08,
+      "speaker": "Cobb",
+      "en": "My subconscious. Remember, I can't control it.",
+      "tr": "Benim bilinçaltım. Unutma, onu kontrol edemem.",
+      "wordTimings": [
+        [
+          96.64,
+          96.833
+        ],
+        [
+          96.833,
+          97.36
+        ],
+        [
+          97.54,
+          97.95
+        ],
+        [
+          98.09,
+          98.233
+        ],
+        [
+          98.233,
+          98.508
+        ],
+        [
+          98.508,
+          98.887
+        ],
+        [
+          98.887,
+          99.08
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-mov-03-c1",
+      "startSec": 2,
+      "endSec": 58,
+      "kind": "music",
+      "en": "[Paris street folds upward; dramatic score]",
+      "tr": "Paris caddesi yukarı katlanır; dramatik müzik"
+    },
+    {
+      "id": "rm-mov-03-c2",
+      "startSec": 100,
+      "endSec": 154,
+      "kind": "music",
+      "en": "[Projections crowd in; Ariadne builds a mirror bridge]",
+      "tr": "Projeksiyonlar yaklaşır; Ariadne aynalı köprü kurar"
+    }
+  ]
+}

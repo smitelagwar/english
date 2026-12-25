@@ -1,0 +1,3395 @@
+{
+  "id": "rm-ser-04",
+  "segments": [
+    {
+      "id": "rm-ser-04-s1",
+      "startSec": 0.22,
+      "endSec": 0.88,
+      "speaker": "Mary",
+      "en": "Say cheese!",
+      "tr": "Peynir de!",
+      "wordTimings": [
+        [
+          0.22,
+          0.488
+        ],
+        [
+          0.488,
+          0.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s2",
+      "startSec": 1.76,
+      "endSec": 2.28,
+      "speaker": "Missy",
+      "en": "Cheese.",
+      "tr": "Peynir.",
+      "wordTimings": [
+        [
+          1.76,
+          2.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s3",
+      "startSec": 4.48,
+      "endSec": 5.75,
+      "speaker": "Sheldon",
+      "en": "Now tell me what was in that letter.",
+      "tr": "Şimdi o mektupta ne yazdığını söyle.",
+      "wordTimings": [
+        [
+          4.48,
+          4.628
+        ],
+        [
+          4.628,
+          4.8
+        ],
+        [
+          4.8,
+          4.921
+        ],
+        [
+          4.921,
+          5.093
+        ],
+        [
+          5.093,
+          5.241
+        ],
+        [
+          5.241,
+          5.362
+        ],
+        [
+          5.362,
+          5.534
+        ],
+        [
+          5.534,
+          5.75
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s4",
+      "startSec": 6.24,
+      "endSec": 8.2,
+      "speaker": "Missy",
+      "en": "You're pretty cranky for a princess at a rodeo.",
+      "tr": "Rodeodaki bir prensese göre epey huysuzsun.",
+      "wordTimings": [
+        [
+          6.24,
+          6.49
+        ],
+        [
+          6.49,
+          6.768
+        ],
+        [
+          6.768,
+          7.046
+        ],
+        [
+          7.046,
+          7.235
+        ],
+        [
+          7.235,
+          7.35
+        ],
+        [
+          7.35,
+          7.68
+        ],
+        [
+          7.68,
+          7.835
+        ],
+        [
+          7.835,
+          7.95
+        ],
+        [
+          7.95,
+          8.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s5",
+      "startSec": 8.42,
+      "endSec": 8.94,
+      "speaker": "Sheldon",
+      "en": "Missy!",
+      "tr": "Missy!",
+      "wordTimings": [
+        [
+          8.42,
+          8.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s6",
+      "startSec": 9.28,
+      "endSec": 10.64,
+      "speaker": "Missy",
+      "en": "Caltech wants you to go to school there.",
+      "tr": "Caltech orada okumanı istiyor.",
+      "wordTimings": [
+        [
+          9.28,
+          9.518
+        ],
+        [
+          9.518,
+          9.714
+        ],
+        [
+          9.714,
+          9.862
+        ],
+        [
+          9.862,
+          9.983
+        ],
+        [
+          9.983,
+          10.104
+        ],
+        [
+          10.104,
+          10.225
+        ],
+        [
+          10.225,
+          10.443
+        ],
+        [
+          10.443,
+          10.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s7",
+      "startSec": 12.658,
+      "endSec": 13.158,
+      "speaker": "Sheldon",
+      "en": "Really?",
+      "tr": "Gerçekten mi?",
+      "wordTimings": [
+        [
+          12.658,
+          13.158
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s8",
+      "startSec": 13.198,
+      "endSec": 15.18,
+      "speaker": "Missy",
+      "en": "They want to talk to Mom and Dad about it.",
+      "tr": "Annem ve babamla bu konuda konuşmak istiyorlarmış.",
+      "wordTimings": [
+        [
+          13.198,
+          13.423
+        ],
+        [
+          13.423,
+          13.648
+        ],
+        [
+          13.648,
+          13.806
+        ],
+        [
+          13.806,
+          14.031
+        ],
+        [
+          14.031,
+          14.189
+        ],
+        [
+          14.189,
+          14.382
+        ],
+        [
+          14.382,
+          14.575
+        ],
+        [
+          14.575,
+          14.768
+        ],
+        [
+          14.768,
+          15.023
+        ],
+        [
+          15.023,
+          15.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s9",
+      "startSec": 17.27,
+      "endSec": 19.1,
+      "speaker": "Sheldon",
+      "en": "I can't believe she would hide that from me.",
+      "tr": "Bunu benden sakladığına inanamıyorum.",
+      "wordTimings": [
+        [
+          17.27,
+          17.381
+        ],
+        [
+          17.381,
+          17.594
+        ],
+        [
+          17.594,
+          17.888
+        ],
+        [
+          17.888,
+          18.071
+        ],
+        [
+          18.071,
+          18.312
+        ],
+        [
+          18.312,
+          18.525
+        ],
+        [
+          18.525,
+          18.738
+        ],
+        [
+          18.738,
+          18.951
+        ],
+        [
+          18.951,
+          19.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s10",
+      "startSec": 19.7,
+      "endSec": 20.22,
+      "speaker": "Missy",
+      "en": "Whatever.",
+      "tr": "Her neyse.",
+      "wordTimings": [
+        [
+          19.7,
+          20.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s11",
+      "startSec": 20.38,
+      "endSec": 21.08,
+      "speaker": "Mary",
+      "en": "Put your eyes back on.",
+      "tr": "Gözlerini tekrar yerine tak.",
+      "wordTimings": [
+        [
+          20.38,
+          20.512
+        ],
+        [
+          20.512,
+          20.666
+        ],
+        [
+          20.666,
+          20.82
+        ],
+        [
+          20.82,
+          20.974
+        ],
+        [
+          20.974,
+          21.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s12",
+      "startSec": 22.86,
+      "endSec": 23.44,
+      "speaker": "Sheldon",
+      "en": "I'm home.",
+      "tr": "Ben geldim.",
+      "wordTimings": [
+        [
+          22.86,
+          23.099
+        ],
+        [
+          23.099,
+          23.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s13",
+      "startSec": 24.66,
+      "endSec": 28.84,
+      "speaker": "Sheldon",
+      "en": "Would you care to explain this letter, which I didn't read, but legally know the contents of?",
+      "tr": "Okumadığım ama içeriğini yasal yollarla öğrendiğim bu mektubu açıklamak ister misin?",
+      "wordTimings": [
+        [
+          24.66,
+          24.914
+        ],
+        [
+          24.914,
+          25.106
+        ],
+        [
+          25.106,
+          25.33
+        ],
+        [
+          25.33,
+          25.487
+        ],
+        [
+          25.487,
+          25.796
+        ],
+        [
+          25.796,
+          26.02
+        ],
+        [
+          26.02,
+          26.302
+        ],
+        [
+          26.442,
+          26.696
+        ],
+        [
+          26.696,
+          26.812
+        ],
+        [
+          26.812,
+          27.066
+        ],
+        [
+          27.066,
+          27.29
+        ],
+        [
+          27.43,
+          27.622
+        ],
+        [
+          27.622,
+          27.931
+        ],
+        [
+          27.931,
+          28.155
+        ],
+        [
+          28.155,
+          28.347
+        ],
+        [
+          28.347,
+          28.682
+        ],
+        [
+          28.682,
+          28.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s14",
+      "startSec": 32.14,
+      "endSec": 32.66,
+      "speaker": "Mary",
+      "en": "Well...",
+      "tr": "Şey...",
+      "wordTimings": [
+        [
+          32.14,
+          32.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s15",
+      "startSec": 33.18,
+      "endSec": 35.07,
+      "speaker": "Mary",
+      "en": "What were you doing going through my nightstand?",
+      "tr": "Komodinimi karıştırırken ne işin vardı senin?",
+      "wordTimings": [
+        [
+          33.18,
+          33.392
+        ],
+        [
+          33.392,
+          33.604
+        ],
+        [
+          33.604,
+          33.786
+        ],
+        [
+          33.786,
+          34.026
+        ],
+        [
+          34.026,
+          34.266
+        ],
+        [
+          34.266,
+          34.558
+        ],
+        [
+          34.558,
+          34.707
+        ],
+        [
+          34.707,
+          35.07
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s16",
+      "startSec": 35.48,
+      "endSec": 36.68,
+      "speaker": "Sheldon",
+      "en": "You answer my question first.",
+      "tr": "Önce benim soruma cevap ver.",
+      "wordTimings": [
+        [
+          35.48,
+          35.669
+        ],
+        [
+          35.669,
+          35.946
+        ],
+        [
+          35.946,
+          36.101
+        ],
+        [
+          36.101,
+          36.43
+        ],
+        [
+          36.43,
+          36.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s17",
+      "startSec": 37.16,
+      "endSec": 39.85,
+      "speaker": "Mary",
+      "en": "I am your mother, and I don't need to answer anything.",
+      "tr": "Ben senin annenim ve hiçbir şeye cevap vermek zorunda değilim.",
+      "wordTimings": [
+        [
+          37.16,
+          37.288
+        ],
+        [
+          37.288,
+          37.461
+        ],
+        [
+          37.461,
+          37.708
+        ],
+        [
+          37.708,
+          38.019
+        ],
+        [
+          38.159,
+          38.371
+        ],
+        [
+          38.371,
+          38.499
+        ],
+        [
+          38.499,
+          38.746
+        ],
+        [
+          38.746,
+          38.993
+        ],
+        [
+          38.993,
+          39.166
+        ],
+        [
+          39.166,
+          39.477
+        ],
+        [
+          39.477,
+          39.85
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s18",
+      "startSec": 40.92,
+      "endSec": 43.48,
+      "speaker": "Sheldon",
+      "en": "How could you not tell me that Caltech wants me to go to school there?",
+      "tr": "Caltech'in beni okuluna istediğini bana nasıl söylemezsin?",
+      "wordTimings": [
+        [
+          40.92,
+          41.076
+        ],
+        [
+          41.076,
+          41.281
+        ],
+        [
+          41.281,
+          41.437
+        ],
+        [
+          41.437,
+          41.593
+        ],
+        [
+          41.593,
+          41.774
+        ],
+        [
+          41.774,
+          41.901
+        ],
+        [
+          41.901,
+          42.082
+        ],
+        [
+          42.082,
+          42.332
+        ],
+        [
+          42.332,
+          42.537
+        ],
+        [
+          42.537,
+          42.664
+        ],
+        [
+          42.664,
+          42.791
+        ],
+        [
+          42.791,
+          42.918
+        ],
+        [
+          42.918,
+          43.045
+        ],
+        [
+          43.045,
+          43.273
+        ],
+        [
+          43.273,
+          43.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s19",
+      "startSec": 43.86,
+      "endSec": 45.43,
+      "speaker": "Mary",
+      "en": "Because you're not going, so it doesn't matter.",
+      "tr": "Çünkü gitmeyeceksin, dolayısıyla bir önemi yok.",
+      "wordTimings": [
+        [
+          43.86,
+          44.094
+        ],
+        [
+          44.094,
+          44.286
+        ],
+        [
+          44.286,
+          44.432
+        ],
+        [
+          44.432,
+          44.624
+        ],
+        [
+          44.764,
+          44.883
+        ],
+        [
+          44.883,
+          45.002
+        ],
+        [
+          45.002,
+          45.216
+        ],
+        [
+          45.216,
+          45.43
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s20",
+      "startSec": 45.82,
+      "endSec": 47.08,
+      "speaker": "Sheldon",
+      "en": "So I don't get a say in this?",
+      "tr": "Yani bu konuda söz hakkım yok mu?",
+      "wordTimings": [
+        [
+          45.82,
+          45.963
+        ],
+        [
+          45.963,
+          46.069
+        ],
+        [
+          46.069,
+          46.274
+        ],
+        [
+          46.274,
+          46.45
+        ],
+        [
+          46.45,
+          46.556
+        ],
+        [
+          46.556,
+          46.732
+        ],
+        [
+          46.732,
+          46.875
+        ],
+        [
+          46.875,
+          47.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s21",
+      "startSec": 47.86,
+      "endSec": 51.96,
+      "speaker": "Mary",
+      "en": "Actually no. Which is why that letter is addressed to the parents of Sheldon Cooper.",
+      "tr": "Aslında hayır. Bu yüzden mektup \"Sheldon Cooper'ın Ebeveynlerine\" diye hitap ediyor.",
+      "wordTimings": [
+        [
+          47.86,
+          48.232
+        ],
+        [
+          48.232,
+          48.407
+        ],
+        [
+          48.587,
+          48.869
+        ],
+        [
+          48.869,
+          49.044
+        ],
+        [
+          49.044,
+          49.258
+        ],
+        [
+          49.258,
+          49.507
+        ],
+        [
+          49.507,
+          49.821
+        ],
+        [
+          49.821,
+          49.996
+        ],
+        [
+          49.996,
+          50.396
+        ],
+        [
+          50.396,
+          50.571
+        ],
+        [
+          50.571,
+          50.785
+        ],
+        [
+          50.785,
+          51.129
+        ],
+        [
+          51.129,
+          51.304
+        ],
+        [
+          51.304,
+          51.648
+        ],
+        [
+          51.648,
+          51.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s22",
+      "startSec": 52.84,
+      "endSec": 54.48,
+      "speaker": "Sheldon",
+      "en": "So Dad was okay hiding this from me?",
+      "tr": "Peki babam bunu benden saklamaya tamam mı dedi?",
+      "wordTimings": [
+        [
+          52.84,
+          52.996
+        ],
+        [
+          52.996,
+          53.187
+        ],
+        [
+          53.187,
+          53.378
+        ],
+        [
+          53.378,
+          53.6
+        ],
+        [
+          53.6,
+          53.88
+        ],
+        [
+          53.88,
+          54.102
+        ],
+        [
+          54.102,
+          54.324
+        ],
+        [
+          54.324,
+          54.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s23",
+      "startSec": 55.8,
+      "endSec": 57.02,
+      "speaker": "Mary",
+      "en": "We are done having this discussion.",
+      "tr": "Bu tartışma burada bitmiştir.",
+      "wordTimings": [
+        [
+          55.8,
+          55.931
+        ],
+        [
+          55.931,
+          56.091
+        ],
+        [
+          56.091,
+          56.278
+        ],
+        [
+          56.278,
+          56.513
+        ],
+        [
+          56.513,
+          56.7
+        ],
+        [
+          56.7,
+          57.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s24",
+      "startSec": 57.4,
+      "endSec": 57.97,
+      "speaker": "Mary",
+      "en": "Go to your room.",
+      "tr": "Odana git.",
+      "wordTimings": [
+        [
+          57.4,
+          57.517
+        ],
+        [
+          57.517,
+          57.634
+        ],
+        [
+          57.634,
+          57.802
+        ],
+        [
+          57.802,
+          57.97
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s25",
+      "startSec": 58.725,
+      "endSec": 59.893,
+      "speaker": "Sheldon",
+      "en": "Ugh!",
+      "tr": "Öf!",
+      "wordTimings": [
+        [
+          58.725,
+          59.893
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s26",
+      "startSec": 60.2,
+      "endSec": 61.38,
+      "speaker": "Mary",
+      "en": "Hey, what time does Fotomat close?",
+      "tr": "Hey, Fotomat saat kaçta kapanıyor?",
+      "wordTimings": [
+        [
+          60.2,
+          60.34
+        ],
+        [
+          60.48,
+          60.643
+        ],
+        [
+          60.643,
+          60.806
+        ],
+        [
+          60.806,
+          60.969
+        ],
+        [
+          60.969,
+          61.194
+        ],
+        [
+          61.194,
+          61.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s27",
+      "startSec": 63.3,
+      "endSec": 66.24,
+      "speaker": "Adult Sheldon",
+      "en": "I was angry at my mother and needed more information.",
+      "tr": "Anneme kızgındım ve daha fazla bilgiye ihtiyacım vardı.",
+      "wordTimings": [
+        [
+          63.3,
+          63.451
+        ],
+        [
+          63.451,
+          63.701
+        ],
+        [
+          63.701,
+          64.031
+        ],
+        [
+          64.031,
+          64.235
+        ],
+        [
+          64.235,
+          64.439
+        ],
+        [
+          64.439,
+          64.805
+        ],
+        [
+          64.805,
+          65.055
+        ],
+        [
+          65.055,
+          65.421
+        ],
+        [
+          65.421,
+          65.712
+        ],
+        [
+          65.712,
+          66.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s28",
+      "startSec": 66.76,
+      "endSec": 70.6,
+      "speaker": "Adult Sheldon",
+      "en": "While she told me to go to my room, she didn't say stay there.",
+      "tr": "Bana odama gitmemi söyledi ama orada kalmamı söylemedi.",
+      "wordTimings": [
+        [
+          66.76,
+          67.096
+        ],
+        [
+          67.096,
+          67.35
+        ],
+        [
+          67.35,
+          67.647
+        ],
+        [
+          67.647,
+          67.855
+        ],
+        [
+          67.855,
+          68.063
+        ],
+        [
+          68.063,
+          68.271
+        ],
+        [
+          68.271,
+          68.479
+        ],
+        [
+          68.479,
+          68.687
+        ],
+        [
+          68.687,
+          68.984
+        ],
+        [
+          69.124,
+          69.378
+        ],
+        [
+          69.378,
+          69.714
+        ],
+        [
+          69.714,
+          69.968
+        ],
+        [
+          69.968,
+          70.265
+        ],
+        [
+          70.265,
+          70.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s29",
+      "startSec": 72.2,
+      "endSec": 74,
+      "speaker": "Adult Sheldon",
+      "en": "Boy, howdy, I do love a loophole.",
+      "tr": "Vay be, kurallardaki boşluklara bayılıyorum.",
+      "wordTimings": [
+        [
+          72.2,
+          72.409
+        ],
+        [
+          72.549,
+          72.826
+        ],
+        [
+          72.966,
+          73.093
+        ],
+        [
+          73.093,
+          73.264
+        ],
+        [
+          73.264,
+          73.508
+        ],
+        [
+          73.508,
+          73.635
+        ],
+        [
+          73.635,
+          74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s30",
+      "startSec": 75.42,
+      "endSec": 76.48,
+      "speaker": "George",
+      "en": "All right, who's hotter?",
+      "tr": "Tamam, hangisi daha çekici?",
+      "wordTimings": [
+        [
+          75.42,
+          75.606
+        ],
+        [
+          75.606,
+          75.851
+        ],
+        [
+          75.991,
+          76.208
+        ],
+        [
+          76.208,
+          76.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s31",
+      "startSec": 77.62,
+      "endSec": 79.76,
+      "speaker": "George",
+      "en": "Cindy Crawford or Jessica Rabbit?",
+      "tr": "Cindy Crawford mı, Jessica Rabbit mi?",
+      "wordTimings": [
+        [
+          77.62,
+          78.027
+        ],
+        [
+          78.027,
+          78.563
+        ],
+        [
+          78.563,
+          78.815
+        ],
+        [
+          78.815,
+          79.31
+        ],
+        [
+          79.31,
+          79.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s32",
+      "startSec": 80.72,
+      "endSec": 82.14,
+      "speaker": "Coach Wilkins",
+      "en": "One's a person, one's a cartoon.",
+      "tr": "Biri gerçek insan, diğeri çizgi film karakteri.",
+      "wordTimings": [
+        [
+          80.72,
+          80.946
+        ],
+        [
+          80.946,
+          81.063
+        ],
+        [
+          81.063,
+          81.347
+        ],
+        [
+          81.487,
+          81.713
+        ],
+        [
+          81.713,
+          81.83
+        ],
+        [
+          81.83,
+          82.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s33",
+      "startSec": 82.46,
+      "endSec": 83.76,
+      "speaker": "Coach Wilkins",
+      "en": "And you couldn't get even one of them.",
+      "tr": "Ve senin ikisine de şansın yok.",
+      "wordTimings": [
+        [
+          82.46,
+          82.608
+        ],
+        [
+          82.608,
+          82.756
+        ],
+        [
+          82.756,
+          82.995
+        ],
+        [
+          82.995,
+          83.143
+        ],
+        [
+          83.143,
+          83.316
+        ],
+        [
+          83.316,
+          83.464
+        ],
+        [
+          83.464,
+          83.585
+        ],
+        [
+          83.585,
+          83.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s34",
+      "startSec": 83.94,
+      "endSec": 84.7,
+      "speaker": "George",
+      "en": "Now answer the question.",
+      "tr": "Şimdi soruya cevap ver.",
+      "wordTimings": [
+        [
+          83.94,
+          84.086
+        ],
+        [
+          84.086,
+          84.3
+        ],
+        [
+          84.3,
+          84.446
+        ],
+        [
+          84.446,
+          84.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s35",
+      "startSec": 85.14,
+      "endSec": 85.66,
+      "speaker": "Sheldon",
+      "en": "Dad.",
+      "tr": "Baba.",
+      "wordTimings": [
+        [
+          85.14,
+          85.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s36",
+      "startSec": 86.58,
+      "endSec": 87.78,
+      "speaker": "George",
+      "en": "What the hell are you doing here?",
+      "tr": "Senin burada ne işin var?",
+      "wordTimings": [
+        [
+          86.58,
+          86.759
+        ],
+        [
+          86.759,
+          86.912
+        ],
+        [
+          86.912,
+          87.091
+        ],
+        [
+          87.091,
+          87.244
+        ],
+        [
+          87.244,
+          87.397
+        ],
+        [
+          87.397,
+          87.6
+        ],
+        [
+          87.6,
+          87.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s37",
+      "startSec": 88.08,
+      "endSec": 89,
+      "speaker": "Sheldon",
+      "en": "I need to talk to you.",
+      "tr": "Seninle konuşmam gerek.",
+      "wordTimings": [
+        [
+          88.08,
+          88.18
+        ],
+        [
+          88.18,
+          88.373
+        ],
+        [
+          88.373,
+          88.508
+        ],
+        [
+          88.508,
+          88.701
+        ],
+        [
+          88.701,
+          88.836
+        ],
+        [
+          88.836,
+          89
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s38",
+      "startSec": 89.78,
+      "endSec": 90.78,
+      "speaker": "George",
+      "en": "How'd you even find me?",
+      "tr": "Beni nasıl buldun ki?",
+      "wordTimings": [
+        [
+          89.78,
+          89.999
+        ],
+        [
+          89.999,
+          90.187
+        ],
+        [
+          90.187,
+          90.406
+        ],
+        [
+          90.406,
+          90.625
+        ],
+        [
+          90.625,
+          90.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s39",
+      "startSec": 91.06,
+      "endSec": 92.88,
+      "speaker": "Sheldon",
+      "en": "It's not like you come home smelling like coffee.",
+      "tr": "Eve kahve kokarak gelmediğin kesin.",
+      "wordTimings": [
+        [
+          91.06,
+          91.227
+        ],
+        [
+          91.227,
+          91.394
+        ],
+        [
+          91.394,
+          91.589
+        ],
+        [
+          91.589,
+          91.756
+        ],
+        [
+          91.756,
+          91.951
+        ],
+        [
+          91.951,
+          92.146
+        ],
+        [
+          92.146,
+          92.437
+        ],
+        [
+          92.437,
+          92.632
+        ],
+        [
+          92.632,
+          92.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s40",
+      "startSec": 94.38,
+      "endSec": 95.82,
+      "speaker": "George",
+      "en": "What do you want, Sheldon?",
+      "tr": "Ne istiyorsun Sheldon?",
+      "wordTimings": [
+        [
+          94.38,
+          94.643
+        ],
+        [
+          94.643,
+          94.828
+        ],
+        [
+          94.828,
+          95.054
+        ],
+        [
+          95.054,
+          95.317
+        ],
+        [
+          95.457,
+          95.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s41",
+      "startSec": 96.24,
+      "endSec": 99.42,
+      "speaker": "Sheldon",
+      "en": "I want to know why no one told me about this recruiting letter from Caltech.",
+      "tr": "Caltech'ten gelen bu davet mektubundan bana neden kimsenin bahsetmediğini bilmek istiyorum.",
+      "wordTimings": [
+        [
+          96.24,
+          96.351
+        ],
+        [
+          96.351,
+          96.566
+        ],
+        [
+          96.566,
+          96.716
+        ],
+        [
+          96.716,
+          96.931
+        ],
+        [
+          96.931,
+          97.115
+        ],
+        [
+          97.115,
+          97.265
+        ],
+        [
+          97.265,
+          97.449
+        ],
+        [
+          97.449,
+          97.664
+        ],
+        [
+          97.664,
+          97.814
+        ],
+        [
+          97.814,
+          98.057
+        ],
+        [
+          98.057,
+          98.272
+        ],
+        [
+          98.272,
+          98.639
+        ],
+        [
+          98.639,
+          98.909
+        ],
+        [
+          98.909,
+          99.124
+        ],
+        [
+          99.124,
+          99.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s42",
+      "startSec": 100.34,
+      "endSec": 100.98,
+      "speaker": "George",
+      "en": "Let me see that.",
+      "tr": "Ver şuna bir bakayım.",
+      "wordTimings": [
+        [
+          100.34,
+          100.501
+        ],
+        [
+          100.501,
+          100.632
+        ],
+        [
+          100.632,
+          100.793
+        ],
+        [
+          100.793,
+          100.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s43",
+      "startSec": 102.6,
+      "endSec": 103.95,
+      "speaker": "George",
+      "en": "Alright, let's get me drunk.",
+      "tr": "Tamam, hadi bana bir içki daha.",
+      "wordTimings": [
+        [
+          102.6,
+          102.929
+        ],
+        [
+          103.069,
+          103.308
+        ],
+        [
+          103.308,
+          103.513
+        ],
+        [
+          103.513,
+          103.68
+        ],
+        [
+          103.68,
+          103.95
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s44",
+      "startSec": 104.54,
+      "endSec": 105.04,
+      "speaker": "Sheldon",
+      "en": "Hi, Mr. Givens.",
+      "tr": "Merhaba Bay Givens.",
+      "wordTimings": [
+        [
+          104.54,
+          104.672
+        ],
+        [
+          104.672,
+          104.804
+        ],
+        [
+          104.804,
+          105.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s45",
+      "startSec": 105.9,
+      "endSec": 106.78,
+      "speaker": "Mr. Givens",
+      "en": "Oh, come on!",
+      "tr": "Ah, hadi ama!",
+      "wordTimings": [
+        [
+          105.9,
+          106.116
+        ],
+        [
+          106.256,
+          106.564
+        ],
+        [
+          106.564,
+          106.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s46",
+      "startSec": 109.36,
+      "endSec": 110.8,
+      "speaker": "Mary",
+      "en": "Hey, what are you doing with him?",
+      "tr": "Hey, onunla ne yapıyorsun?",
+      "wordTimings": [
+        [
+          109.36,
+          109.53
+        ],
+        [
+          109.67,
+          109.868
+        ],
+        [
+          109.868,
+          110.038
+        ],
+        [
+          110.038,
+          110.208
+        ],
+        [
+          110.208,
+          110.432
+        ],
+        [
+          110.432,
+          110.63
+        ],
+        [
+          110.63,
+          110.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s47",
+      "startSec": 110.96,
+      "endSec": 112,
+      "speaker": "Mary",
+      "en": "I thought you were in your room.",
+      "tr": "Odanda olduğunu sanıyordum.",
+      "wordTimings": [
+        [
+          110.96,
+          111.044
+        ],
+        [
+          111.044,
+          111.266
+        ],
+        [
+          111.266,
+          111.404
+        ],
+        [
+          111.404,
+          111.565
+        ],
+        [
+          111.565,
+          111.678
+        ],
+        [
+          111.678,
+          111.839
+        ],
+        [
+          111.839,
+          112
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s48",
+      "startSec": 112.56,
+      "endSec": 113.98,
+      "speaker": "Sheldon",
+      "en": "Oh, don't worry, I was.",
+      "tr": "Ah, merak etme, oradaydım.",
+      "wordTimings": [
+        [
+          112.56,
+          112.75
+        ],
+        [
+          112.89,
+          113.161
+        ],
+        [
+          113.161,
+          113.468
+        ],
+        [
+          113.608,
+          113.749
+        ],
+        [
+          113.749,
+          113.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s49",
+      "startSec": 114.6,
+      "endSec": 115.57,
+      "speaker": "George",
+      "en": "I need to talk to your mother.",
+      "tr": "Annenle konuşmam gerek.",
+      "wordTimings": [
+        [
+          114.6,
+          114.682
+        ],
+        [
+          114.682,
+          114.839
+        ],
+        [
+          114.839,
+          114.949
+        ],
+        [
+          114.949,
+          115.106
+        ],
+        [
+          115.106,
+          115.216
+        ],
+        [
+          115.216,
+          115.373
+        ],
+        [
+          115.373,
+          115.57
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s50",
+      "startSec": 115.72,
+      "endSec": 116.44,
+      "speaker": "George",
+      "en": "Go back to your room.",
+      "tr": "Odana geri dön.",
+      "wordTimings": [
+        [
+          115.72,
+          115.835
+        ],
+        [
+          115.835,
+          115.999
+        ],
+        [
+          115.999,
+          116.114
+        ],
+        [
+          116.114,
+          116.278
+        ],
+        [
+          116.278,
+          116.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s51",
+      "startSec": 116.92,
+      "endSec": 117.491,
+      "speaker": "Sheldon",
+      "en": "All right.",
+      "tr": "Pekâlâ.",
+      "wordTimings": [
+        [
+          116.92,
+          117.166
+        ],
+        [
+          117.166,
+          117.491
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s52",
+      "startSec": 117.531,
+      "endSec": 118.96,
+      "speaker": "George",
+      "en": "And this time, stay there!",
+      "tr": "Ve bu sefer orada kal!",
+      "wordTimings": [
+        [
+          117.531,
+          117.753
+        ],
+        [
+          117.753,
+          118.011
+        ],
+        [
+          118.011,
+          118.269
+        ],
+        [
+          118.409,
+          118.667
+        ],
+        [
+          118.667,
+          118.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s53",
+      "startSec": 119.24,
+      "endSec": 119.76,
+      "speaker": "Sheldon",
+      "en": "Aww.",
+      "tr": "Of ya.",
+      "wordTimings": [
+        [
+          119.24,
+          119.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s54",
+      "startSec": 121.06,
+      "endSec": 121.88,
+      "speaker": "George",
+      "en": "You want to tell me about this?",
+      "tr": "Bana şunu anlatmak ister misin?",
+      "wordTimings": [
+        [
+          121.06,
+          121.17
+        ],
+        [
+          121.17,
+          121.298
+        ],
+        [
+          121.298,
+          121.388
+        ],
+        [
+          121.388,
+          121.516
+        ],
+        [
+          121.516,
+          121.606
+        ],
+        [
+          121.606,
+          121.751
+        ],
+        [
+          121.751,
+          121.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s55",
+      "startSec": 126.36,
+      "endSec": 132.74,
+      "speaker": "Mary",
+      "en": "It came a couple of weeks ago, and since there's no way he's going to California, I didn't see the point in him knowing about it.",
+      "tr": "Birkaç hafta önce geldi ve Kaliforniya'ya gitmesine imkân olmadığı için bunu bilmesinin bir anlamı olmadığını düşündüm.",
+      "wordTimings": [
+        [
+          126.36,
+          126.533
+        ],
+        [
+          126.533,
+          126.78
+        ],
+        [
+          126.78,
+          126.908
+        ],
+        [
+          126.908,
+          127.219
+        ],
+        [
+          127.219,
+          127.392
+        ],
+        [
+          127.392,
+          127.672
+        ],
+        [
+          127.672,
+          127.884
+        ],
+        [
+          128.024,
+          128.236
+        ],
+        [
+          128.236,
+          128.516
+        ],
+        [
+          128.516,
+          128.827
+        ],
+        [
+          128.827,
+          129
+        ],
+        [
+          129,
+          129.212
+        ],
+        [
+          129.212,
+          129.424
+        ],
+        [
+          129.424,
+          129.704
+        ],
+        [
+          129.704,
+          129.877
+        ],
+        [
+          129.877,
+          130.301
+        ],
+        [
+          130.441,
+          130.569
+        ],
+        [
+          130.569,
+          130.849
+        ],
+        [
+          130.849,
+          131.061
+        ],
+        [
+          131.061,
+          131.273
+        ],
+        [
+          131.273,
+          131.553
+        ],
+        [
+          131.553,
+          131.726
+        ],
+        [
+          131.726,
+          131.938
+        ],
+        [
+          131.938,
+          132.279
+        ],
+        [
+          132.279,
+          132.559
+        ],
+        [
+          132.559,
+          132.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s56",
+      "startSec": 133.74,
+      "endSec": 134.86,
+      "speaker": "George",
+      "en": "And when were you gonna tell me?",
+      "tr": "Peki bunu bana ne zaman söyleyecektin?",
+      "wordTimings": [
+        [
+          133.74,
+          133.887
+        ],
+        [
+          133.887,
+          134.058
+        ],
+        [
+          134.058,
+          134.229
+        ],
+        [
+          134.229,
+          134.376
+        ],
+        [
+          134.376,
+          134.57
+        ],
+        [
+          134.57,
+          134.741
+        ],
+        [
+          134.741,
+          134.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s57",
+      "startSec": 135.8,
+      "endSec": 136.96,
+      "speaker": "Mary",
+      "en": "What difference does it make?",
+      "tr": "Ne fark eder ki?",
+      "wordTimings": [
+        [
+          135.8,
+          136.014
+        ],
+        [
+          136.014,
+          136.381
+        ],
+        [
+          136.381,
+          136.595
+        ],
+        [
+          136.595,
+          136.745
+        ],
+        [
+          136.745,
+          136.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s58",
+      "startSec": 137.36,
+      "endSec": 140.91,
+      "speaker": "George",
+      "en": "This says to the parents of Sheldon Cooper, last I checked that was me too.",
+      "tr": "Burada \"Sheldon Cooper'ın Ebeveynlerine\" yazıyor; son baktığımda ben de onlardan biriydim.",
+      "wordTimings": [
+        [
+          137.36,
+          137.594
+        ],
+        [
+          137.594,
+          137.828
+        ],
+        [
+          137.828,
+          137.992
+        ],
+        [
+          137.992,
+          138.192
+        ],
+        [
+          138.192,
+          138.514
+        ],
+        [
+          138.514,
+          138.678
+        ],
+        [
+          138.678,
+          139
+        ],
+        [
+          139,
+          139.294
+        ],
+        [
+          139.434,
+          139.668
+        ],
+        [
+          139.668,
+          139.789
+        ],
+        [
+          139.789,
+          140.111
+        ],
+        [
+          140.111,
+          140.345
+        ],
+        [
+          140.345,
+          140.545
+        ],
+        [
+          140.545,
+          140.709
+        ],
+        [
+          140.709,
+          140.91
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s59",
+      "startSec": 141.66,
+      "endSec": 143.88,
+      "speaker": "Mary",
+      "en": "You are making a big deal out of nothing.",
+      "tr": "Hiç yoktan büyük bir mesele çıkarıyorsun.",
+      "wordTimings": [
+        [
+          141.66,
+          141.89
+        ],
+        [
+          141.89,
+          142.12
+        ],
+        [
+          142.12,
+          142.457
+        ],
+        [
+          142.457,
+          142.596
+        ],
+        [
+          142.596,
+          142.826
+        ],
+        [
+          142.826,
+          143.094
+        ],
+        [
+          143.094,
+          143.324
+        ],
+        [
+          143.324,
+          143.512
+        ],
+        [
+          143.512,
+          143.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s60",
+      "startSec": 144.7,
+      "endSec": 146.58,
+      "speaker": "George",
+      "en": "This could be a huge opportunity for him.",
+      "tr": "Bu onun için devasa bir fırsat olabilir.",
+      "wordTimings": [
+        [
+          144.7,
+          144.938
+        ],
+        [
+          144.938,
+          145.208
+        ],
+        [
+          145.208,
+          145.375
+        ],
+        [
+          145.375,
+          145.499
+        ],
+        [
+          145.499,
+          145.737
+        ],
+        [
+          145.737,
+          146.17
+        ],
+        [
+          146.17,
+          146.374
+        ],
+        [
+          146.374,
+          146.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s61",
+      "startSec": 146.64,
+      "endSec": 147.88,
+      "speaker": "George",
+      "en": "I should at least be told about it.",
+      "tr": "En azından bana haber verilmeliydi.",
+      "wordTimings": [
+        [
+          146.64,
+          146.73
+        ],
+        [
+          146.73,
+          146.948
+        ],
+        [
+          146.948,
+          147.07
+        ],
+        [
+          147.07,
+          147.267
+        ],
+        [
+          147.267,
+          147.389
+        ],
+        [
+          147.389,
+          147.563
+        ],
+        [
+          147.563,
+          147.76
+        ],
+        [
+          147.76,
+          147.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s62",
+      "startSec": 148.36,
+      "endSec": 148.88,
+      "speaker": "Mary",
+      "en": "OK.",
+      "tr": "Tamam.",
+      "wordTimings": [
+        [
+          148.36,
+          148.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s63",
+      "startSec": 149.12,
+      "endSec": 149.874,
+      "speaker": "Mary",
+      "en": "Now you know.",
+      "tr": "Artık biliyorsun.",
+      "wordTimings": [
+        [
+          149.12,
+          149.358
+        ],
+        [
+          149.358,
+          149.596
+        ],
+        [
+          149.596,
+          149.874
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s64",
+      "startSec": 149.914,
+      "endSec": 152.68,
+      "speaker": "George",
+      "en": "You think you get to make these decisions all by yourself?",
+      "tr": "Bu kararları tek başına alabileceğini mi sanıyorsun?",
+      "wordTimings": [
+        [
+          149.914,
+          150.126
+        ],
+        [
+          150.126,
+          150.406
+        ],
+        [
+          150.406,
+          150.618
+        ],
+        [
+          150.618,
+          150.83
+        ],
+        [
+          150.83,
+          151.003
+        ],
+        [
+          151.003,
+          151.25
+        ],
+        [
+          151.25,
+          151.53
+        ],
+        [
+          151.53,
+          151.926
+        ],
+        [
+          151.926,
+          152.138
+        ],
+        [
+          152.138,
+          152.311
+        ],
+        [
+          152.311,
+          152.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s65",
+      "startSec": 152.98,
+      "endSec": 154.48,
+      "speaker": "Mary",
+      "en": "In this case, yeah.",
+      "tr": "Bu durumda, evet.",
+      "wordTimings": [
+        [
+          152.98,
+          153.238
+        ],
+        [
+          153.238,
+          153.605
+        ],
+        [
+          153.605,
+          153.972
+        ],
+        [
+          154.112,
+          154.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s66",
+      "startSec": 154.88,
+      "endSec": 157,
+      "speaker": "George",
+      "en": "Well, you don't. He's not just your son.",
+      "tr": "Hayır, alamazsın. O sadece senin oğlun değil.",
+      "wordTimings": [
+        [
+          154.88,
+          155.122
+        ],
+        [
+          155.262,
+          155.47
+        ],
+        [
+          155.47,
+          155.712
+        ],
+        [
+          155.892,
+          156.1
+        ],
+        [
+          156.1,
+          156.308
+        ],
+        [
+          156.308,
+          156.55
+        ],
+        [
+          156.55,
+          156.792
+        ],
+        [
+          156.792,
+          157
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s67",
+      "startSec": 157.16,
+      "endSec": 159.04,
+      "speaker": "George",
+      "en": "He's my son too.",
+      "tr": "Benim de oğlum.",
+      "wordTimings": [
+        [
+          157.16,
+          157.653
+        ],
+        [
+          157.653,
+          158.055
+        ],
+        [
+          158.055,
+          158.548
+        ],
+        [
+          158.548,
+          159.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s68",
+      "startSec": 159.9,
+      "endSec": 165.66,
+      "speaker": "Mary",
+      "en": "He didn't feel like your son when he had chicken pox or every morning when I have to make his lunch.",
+      "tr": "Su çiçeği çıkardığında ya da her sabah beslenmesini hazırlarken pek senin oğlun gibi değildi.",
+      "wordTimings": [
+        [
+          159.9,
+          160.103
+        ],
+        [
+          160.103,
+          160.431
+        ],
+        [
+          160.431,
+          160.72
+        ],
+        [
+          160.72,
+          161.009
+        ],
+        [
+          161.009,
+          161.298
+        ],
+        [
+          161.298,
+          161.546
+        ],
+        [
+          161.546,
+          161.835
+        ],
+        [
+          161.835,
+          162.038
+        ],
+        [
+          162.038,
+          162.286
+        ],
+        [
+          162.286,
+          162.685
+        ],
+        [
+          162.685,
+          162.933
+        ],
+        [
+          162.933,
+          163.136
+        ],
+        [
+          163.136,
+          163.464
+        ],
+        [
+          163.464,
+          163.863
+        ],
+        [
+          163.863,
+          164.152
+        ],
+        [
+          164.152,
+          164.302
+        ],
+        [
+          164.302,
+          164.591
+        ],
+        [
+          164.591,
+          164.794
+        ],
+        [
+          164.794,
+          165.083
+        ],
+        [
+          165.083,
+          165.331
+        ],
+        [
+          165.331,
+          165.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s69",
+      "startSec": 165.66,
+      "endSec": 169.86,
+      "speaker": "George",
+      "en": "He felt like my son when I took him to Caltech, where he clearly impressed a lot of people.",
+      "tr": "Onu Caltech'e götürdüğümde ve orada bir sürü insanı etkilediğinde gayet benim oğlumdu.",
+      "wordTimings": [
+        [
+          165.66,
+          165.819
+        ],
+        [
+          165.819,
+          166.046
+        ],
+        [
+          166.046,
+          166.273
+        ],
+        [
+          166.273,
+          166.432
+        ],
+        [
+          166.432,
+          166.627
+        ],
+        [
+          166.627,
+          166.854
+        ],
+        [
+          166.854,
+          166.972
+        ],
+        [
+          166.972,
+          167.199
+        ],
+        [
+          167.199,
+          167.394
+        ],
+        [
+          167.394,
+          167.553
+        ],
+        [
+          167.553,
+          167.866
+        ],
+        [
+          168.006,
+          168.263
+        ],
+        [
+          168.263,
+          168.422
+        ],
+        [
+          168.422,
+          168.735
+        ],
+        [
+          168.735,
+          169.099
+        ],
+        [
+          169.099,
+          169.217
+        ],
+        [
+          169.217,
+          169.412
+        ],
+        [
+          169.412,
+          169.571
+        ],
+        [
+          169.571,
+          169.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s70",
+      "startSec": 170.36,
+      "endSec": 174.54,
+      "speaker": "Mary",
+      "en": "So, you just want to ship our baby boy off to California to live by himself?",
+      "tr": "Yani küçücük oğlumuzu tek başına yaşaması için Kaliforniya'ya mı postalamak istiyorsun?",
+      "wordTimings": [
+        [
+          170.36,
+          170.548
+        ],
+        [
+          170.688,
+          170.919
+        ],
+        [
+          170.919,
+          171.188
+        ],
+        [
+          171.188,
+          171.457
+        ],
+        [
+          171.457,
+          171.645
+        ],
+        [
+          171.645,
+          171.914
+        ],
+        [
+          171.914,
+          172.145
+        ],
+        [
+          172.145,
+          172.414
+        ],
+        [
+          172.414,
+          172.645
+        ],
+        [
+          172.645,
+          172.876
+        ],
+        [
+          172.876,
+          173.064
+        ],
+        [
+          173.064,
+          173.524
+        ],
+        [
+          173.524,
+          173.712
+        ],
+        [
+          173.712,
+          173.981
+        ],
+        [
+          173.981,
+          174.169
+        ],
+        [
+          174.169,
+          174.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s71",
+      "startSec": 174.58,
+      "endSec": 177.38,
+      "speaker": "George",
+      "en": "I want to be included in decisions about his future.",
+      "tr": "Geleceğiyle ilgili kararlara dâhil edilmek istiyorum.",
+      "wordTimings": [
+        [
+          174.58,
+          174.726
+        ],
+        [
+          174.726,
+          175.007
+        ],
+        [
+          175.007,
+          175.204
+        ],
+        [
+          175.204,
+          175.401
+        ],
+        [
+          175.401,
+          175.82
+        ],
+        [
+          175.82,
+          176.017
+        ],
+        [
+          176.017,
+          176.468
+        ],
+        [
+          176.468,
+          176.786
+        ],
+        [
+          176.786,
+          177.027
+        ],
+        [
+          177.027,
+          177.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s72",
+      "startSec": 177.64,
+      "endSec": 179.46,
+      "speaker": "George",
+      "en": "If that means California, maybe I'll go with him.",
+      "tr": "Eğer bu Kaliforniya demekse, belki ben de onunla giderim.",
+      "wordTimings": [
+        [
+          177.64,
+          177.769
+        ],
+        [
+          177.769,
+          177.954
+        ],
+        [
+          177.954,
+          178.163
+        ],
+        [
+          178.163,
+          178.479
+        ],
+        [
+          178.619,
+          178.828
+        ],
+        [
+          178.828,
+          178.986
+        ],
+        [
+          178.986,
+          179.115
+        ],
+        [
+          179.115,
+          179.3
+        ],
+        [
+          179.3,
+          179.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s73",
+      "startSec": 179.68,
+      "endSec": 181.12,
+      "speaker": "Mary",
+      "en": "He is not going anywhere.",
+      "tr": "O hiçbir yere gitmiyor.",
+      "wordTimings": [
+        [
+          179.68,
+          179.887
+        ],
+        [
+          179.887,
+          180.094
+        ],
+        [
+          180.094,
+          180.347
+        ],
+        [
+          180.347,
+          180.681
+        ],
+        [
+          180.681,
+          181.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s74",
+      "startSec": 181.58,
+      "endSec": 183.7,
+      "speaker": "Mary",
+      "en": "You can go as far away as you want.",
+      "tr": "Sen istediğin kadar uzağa gidebilirsin.",
+      "wordTimings": [
+        [
+          181.58,
+          181.821
+        ],
+        [
+          181.821,
+          182.062
+        ],
+        [
+          182.062,
+          182.259
+        ],
+        [
+          182.259,
+          182.456
+        ],
+        [
+          182.456,
+          182.697
+        ],
+        [
+          182.697,
+          182.978
+        ],
+        [
+          182.978,
+          183.175
+        ],
+        [
+          183.175,
+          183.416
+        ],
+        [
+          183.416,
+          183.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s75",
+      "startSec": 201.34,
+      "endSec": 202.18,
+      "speaker": "Missy",
+      "en": "This is weird.",
+      "tr": "Bu çok tuhaf.",
+      "wordTimings": [
+        [
+          201.34,
+          201.636
+        ],
+        [
+          201.636,
+          201.844
+        ],
+        [
+          201.844,
+          202.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s76",
+      "startSec": 203.34,
+      "endSec": 204.54,
+      "speaker": "Meemaw",
+      "en": "I think it's nice.",
+      "tr": "Bence güzel.",
+      "wordTimings": [
+        [
+          203.34,
+          203.518
+        ],
+        [
+          203.518,
+          203.905
+        ],
+        [
+          203.905,
+          204.198
+        ],
+        [
+          204.198,
+          204.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s77",
+      "startSec": 205.34,
+      "endSec": 207.02,
+      "speaker": "Meemaw",
+      "en": "We don't usually get to chat just us.",
+      "tr": "Genelde sadece ikimiz baş başa sohbet etme fırsatı bulamıyoruz.",
+      "wordTimings": [
+        [
+          205.34,
+          205.5
+        ],
+        [
+          205.5,
+          205.729
+        ],
+        [
+          205.729,
+          206.044
+        ],
+        [
+          206.044,
+          206.24
+        ],
+        [
+          206.24,
+          206.4
+        ],
+        [
+          206.4,
+          206.629
+        ],
+        [
+          206.629,
+          206.858
+        ],
+        [
+          206.858,
+          207.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s78",
+      "startSec": 208.24,
+      "endSec": 209.94,
+      "speaker": "Missy",
+      "en": "Yeah, I guess.",
+      "tr": "Evet, sanırım.",
+      "wordTimings": [
+        [
+          208.24,
+          208.828
+        ],
+        [
+          208.968,
+          209.273
+        ],
+        [
+          209.273,
+          209.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s79",
+      "startSec": 212.36,
+      "endSec": 213,
+      "speaker": "Meemaw",
+      "en": "How are things in school?",
+      "tr": "Okulda işler nasıl gidiyor?",
+      "wordTimings": [
+        [
+          212.36,
+          212.471
+        ],
+        [
+          212.471,
+          212.582
+        ],
+        [
+          212.582,
+          212.745
+        ],
+        [
+          212.745,
+          212.836
+        ],
+        [
+          212.836,
+          213
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s80",
+      "startSec": 214.9,
+      "endSec": 215.42,
+      "speaker": "Missy",
+      "en": "Fine.",
+      "tr": "İyi.",
+      "wordTimings": [
+        [
+          214.9,
+          215.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s81",
+      "startSec": 217.48,
+      "endSec": 218.78,
+      "speaker": "Meemaw",
+      "en": "Still having fun at baseball?",
+      "tr": "Beyzbolda hâlâ eğleniyor musun?",
+      "wordTimings": [
+        [
+          217.48,
+          217.751
+        ],
+        [
+          217.751,
+          218.052
+        ],
+        [
+          218.052,
+          218.257
+        ],
+        [
+          218.257,
+          218.424
+        ],
+        [
+          218.424,
+          218.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s82",
+      "startSec": 219.62,
+      "endSec": 220.36,
+      "speaker": "Missy",
+      "en": "Mm-hmm.",
+      "tr": "Hı-hı.",
+      "wordTimings": [
+        [
+          219.62,
+          220.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s83",
+      "startSec": 222.66,
+      "endSec": 224.64,
+      "speaker": "Meemaw",
+      "en": "So, any boys you like?",
+      "tr": "Peki, hoşlandığın bir erkek var mı?",
+      "wordTimings": [
+        [
+          222.66,
+          222.952
+        ],
+        [
+          223.092,
+          223.449
+        ],
+        [
+          223.449,
+          223.866
+        ],
+        [
+          223.866,
+          224.223
+        ],
+        [
+          224.223,
+          224.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s84",
+      "startSec": 226.22,
+      "endSec": 226.74,
+      "speaker": "Georgie",
+      "en": "Hey.",
+      "tr": "Selam.",
+      "wordTimings": [
+        [
+          226.22,
+          226.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s85",
+      "startSec": 226.92,
+      "endSec": 227.44,
+      "speaker": "Missy",
+      "en": "Thank God.",
+      "tr": "Çok şükür.",
+      "wordTimings": [
+        [
+          226.92,
+          227.216
+        ],
+        [
+          227.216,
+          227.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s86",
+      "startSec": 227.68,
+      "endSec": 228.45,
+      "speaker": "Meemaw",
+      "en": "Where have you been?",
+      "tr": "Neredeydin sen?",
+      "wordTimings": [
+        [
+          227.68,
+          227.899
+        ],
+        [
+          227.899,
+          228.092
+        ],
+        [
+          228.092,
+          228.257
+        ],
+        [
+          228.257,
+          228.45
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s87",
+      "startSec": 228.45,
+      "endSec": 228.78,
+      "speaker": "Georgie",
+      "en": "Hey.",
+      "tr": "Selam.",
+      "wordTimings": [
+        [
+          228.45,
+          228.78
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s88",
+      "startSec": 228.82,
+      "endSec": 230.99,
+      "speaker": "Georgie",
+      "en": "I'm trying to find a job, but no one's hiring.",
+      "tr": "İş bulmaya çalışıyorum ama kimse eleman almıyor.",
+      "wordTimings": [
+        [
+          228.82,
+          228.981
+        ],
+        [
+          228.981,
+          229.269
+        ],
+        [
+          229.269,
+          229.43
+        ],
+        [
+          229.43,
+          229.659
+        ],
+        [
+          229.659,
+          229.778
+        ],
+        [
+          229.778,
+          229.975
+        ],
+        [
+          230.115,
+          230.312
+        ],
+        [
+          230.312,
+          230.473
+        ],
+        [
+          230.473,
+          230.702
+        ],
+        [
+          230.702,
+          230.99
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s89",
+      "startSec": 231.74,
+      "endSec": 232.68,
+      "speaker": "Meemaw",
+      "en": "I'm sorry.",
+      "tr": "Üzgünüm.",
+      "wordTimings": [
+        [
+          231.74,
+          232.099
+        ],
+        [
+          232.099,
+          232.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s90",
+      "startSec": 233.24,
+      "endSec": 234.56,
+      "speaker": "Meemaw",
+      "en": "Grab a plate and sit with us.",
+      "tr": "Bir tabak al da bizimle otur.",
+      "wordTimings": [
+        [
+          233.24,
+          233.458
+        ],
+        [
+          233.458,
+          233.571
+        ],
+        [
+          233.571,
+          233.817
+        ],
+        [
+          233.817,
+          234.004
+        ],
+        [
+          234.004,
+          234.191
+        ],
+        [
+          234.191,
+          234.409
+        ],
+        [
+          234.409,
+          234.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s91",
+      "startSec": 235.26,
+      "endSec": 236.38,
+      "speaker": "Georgie",
+      "en": "I ain't hungry.",
+      "tr": "Aç değilim.",
+      "wordTimings": [
+        [
+          235.26,
+          235.469
+        ],
+        [
+          235.469,
+          235.872
+        ],
+        [
+          235.872,
+          236.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s92",
+      "startSec": 237.3,
+      "endSec": 238,
+      "speaker": "Meemaw",
+      "en": "So where were we?",
+      "tr": "Ee, nerede kalmıştık?",
+      "wordTimings": [
+        [
+          237.3,
+          237.439
+        ],
+        [
+          237.439,
+          237.663
+        ],
+        [
+          237.663,
+          237.861
+        ],
+        [
+          237.861,
+          238
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s93",
+      "startSec": 238.94,
+      "endSec": 240,
+      "speaker": "Meemaw",
+      "en": "Oh, oh, boys.",
+      "tr": "Ah, evet, erkekler.",
+      "wordTimings": [
+        [
+          238.94,
+          239.175
+        ],
+        [
+          239.302,
+          239.537
+        ],
+        [
+          239.664,
+          240
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-04-s94",
+      "startSec": 241,
+      "endSec": 242.26,
+      "speaker": "Missy",
+      "en": "Georgie, come back!",
+      "tr": "Georgie, geri gel!",
+      "wordTimings": [
+        [
+          241,
+          241.457
+        ],
+        [
+          241.597,
+          241.929
+        ],
+        [
+          241.929,
+          242.26
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-ser-04-c1",
+      "startSec": 191.649,
+      "endSec": 194.611,
+      "kind": "sfx",
+      "en": "[Insects trilling, dog barking]",
+      "tr": "Ortam sesleri"
+    }
+  ]
+}

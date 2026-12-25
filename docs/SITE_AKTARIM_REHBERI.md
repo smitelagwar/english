@@ -1,6 +1,6 @@
 # `muhendislik-site` (/ingilizce) Yapay Zekâ Entegrasyon Kılavuzu
 
-> **SON GÜNCELLEME:** `T-37` (`2026-12-22`) · **Sözlük Sürümü:** `LEXICON_DATA_REV = "2026-12-20-us-english-v6"` (`9.700` kayıt · `34.048` örnek cümle)
+> **SON GÜNCELLEME:** `T-39` (`2026-12-23`) · **Sözlük Sürümü:** `LEXICON_DATA_REV = "2026-12-20-us-english-v6"` (`9.700` kayıt · `34.048` örnek cümle) · **Gerçek Medya:** `60` tam uzunlukta ikonik YouTube sekansı (`1:21–14:07` · `259,9 dk` · `3.831` cümle · `29.276` akustik kelime · `152` sahne/tepki işareti · `44/60` sahnede konuşmacı etiketi · tembel JSON mimarisi)
 > **HEDEF SİTE:** `https://muhendislik-site.vercel.app/ingilizce` (Next.js App Router + Vercel)
 > **AMAÇ:** Bu GitHub deposunu (`smitelagwar/english`) alan **herhangi bir yapay zekâ ajanının** tek seferde, sıfır hata ve sıfır regresyonla `muhendislik-site` içindeki `/ingilizce` rotasına entegre etmesini sağlamak.
 
@@ -21,7 +21,7 @@ Bu kılavuzu sırasıyla, hiçbir adımı atlamadan uygula:
    - **#6:** `src/components/site-shell.tsx` içinde `<Toaster offset={{ top: 72 }} mobileOffset={{ top: 64 }} />` ayarla ve `/ingilizce` rotasında `DeferredCommandPalette`'i devre dışı bırak.
    - **#7:** `public/ingilizce-pwa.webmanifest` ve `/ingilizce/page.tsx` meta açıklamalarını `9.452` → `9.700` kayıt olarak güncelle.
    - **#8:** `welcome-stack-reveal.tsx` metalik kart görsellerini (`src/assets/images/card_metal_*.jpg`) kopyala (Next.js `StaticImageData` ve Vite `string` her ikisi de `resolveStaticAssetSrc` ile doğrudan çalışır).
-4. **Zorunlu doğrulama kapılarının tamamını geçir** (Bölüm 5): `159` birim testi + Next.js TypeScript + ESLint + üretim derlemesi + canlı tarayıcı kontrolü.
+4. **Zorunlu doğrulama kapılarının tamamını geçir** (Bölüm 5): `161` birim testi + Next.js TypeScript + ESLint + üretim derlemesi + canlı tarayıcı kontrolü.
 
 ---
 
@@ -39,11 +39,12 @@ Bu depodaki tüm uygulama modülleri Next.js App Router uyumludur:
 | Kaynak (Bu Depo) | Hedef (`muhendislik-site`) | Adet / Boyut | Not |
 | :--- | :--- | :--- | :--- |
 | `src/components/ingilizce/*` | `src/components/ingilizce/*` | **58 dosya** | Tamamını senkronize et. (Portal özel adaptörünü ayrı wrapper dosyasında tut; Bölüm 3.4.) |
-| `src/lib/ingilizce/*` | `src/lib/ingilizce/*` | **108 dosya** | Tamamını senkronize et. Eğer `muhendislik-site` özel `piper-worker-client.ts` / `piper.worker.ts` kullanıyorsa `speech.ts` bağlantısını Bölüm 3.3'e göre koru. |
-| `tests/ingilizce/*` | `tests/ingilizce/*` | **15 dosya (`159` test)** | Tüm regresyon testlerini aktar. |
+| `src/lib/ingilizce/*` | `src/lib/ingilizce/*` | **105 dosya** | Tamamını senkronize et. Eski `real-media-clips-*.ts` dosyaları varsa **sil** (yerine hafif `real-media-catalog.ts` + `real-media-loader.ts` geldi). Eğer `muhendislik-site` özel `piper-worker-client.ts` / `piper.worker.ts` kullanıyorsa `speech.ts` bağlantısını Bölüm 3.3'e göre koru. |
+| `tests/ingilizce/*` | `tests/ingilizce/*` | **15 dosya (`161` test)** | Tüm regresyon testlerini aktar. |
 | `src/lib/utils.ts` | `src/lib/utils.ts` | 1 dosya | `cn(...)` (`clsx` + `tailwind-merge`) zaten varsa uyumluluğu doğrula. |
 | `src/assets/images/card_metal_*.jpg` | `src/assets/images/card_metal_*.jpg` | **3 dosya** | `card_metal_platinum_1797077594412.jpg`, `card_metal_champagne_1797077594634.jpg`, `card_metal_obsidian_1797077591908.jpg` (veya çevrimdışı SW için `public/ingilizce/assets/` altına da kopyala). |
 | `public/data/ingilizce-lexicon.v1.json` | `public/data/ingilizce-lexicon.v1.json` | **1 dosya (`8,59 MB`)** | `9.700` kelime · `34.048` cümle (`rev=2026-12-20-us-english-v6`). |
+| `public/data/real-media/clips/*.json` | `public/data/real-media/clips/*.json` | **60 JSON** | Gerçek Medya tembel yüklemeli tam uzunlukta sekans dosyaları (`real-media-loader.ts` `/data/real-media/clips/<id>.json` yolundan çeker). |
 | `public/piper-wasm/*` | `public/piper-wasm/*` | **5 dosya** | `ort-wasm-simd-threaded.mjs`, `ort-wasm-simd-threaded.wasm`, `piper_phonemize.mjs`, `piper_phonemize.wasm`, `piper_phonemize.data`. |
 | `public/voice-samples/*` | `public/voice-samples/*` | **9 MP3** | `en_US-{lessac,ryan,hfc_female,joe}-medium.mp3`, `en_GB-{alba,alan}-medium.mp3`, `tr_TR-{dfki,fahrettin,fettah}-medium.mp3`. |
 | `public/fonts/*` | `public/fonts/*` | **7 WOFF2** | `IBM-Plex-Sans-{Regular,Medium,SemiBold,Bold}.woff2`, `IBM-Plex-Mono-{Regular,Medium,Bold}.woff2` (Next.js `next/font/google` kullanıyorsa veya yerel font yüklüyorsa çakışmayı kontrol et). |
@@ -104,7 +105,7 @@ Bu başlık, tarayıcı düzeyinde `navigator.mediaDevices.getUserMedia({ audio:
 - `/ingilizce` ve `/ingilizce/:path*` rotaları için `Permissions-Policy` başlığını **`camera=(), microphone=(self), geolocation=()`** olarak ayarla. (Uygulama açılışta asla mikrofon istemez; yalnızca kullanıcı kayıt düğmesine bastığında ister.)
 - **`Referrer-Policy`:** Mevcut `strict-origin-when-cross-origin` başlığını **koru** (YouTube Gömülü Oynatıcı `Error 153` hatasını önler).
 - **`Cross-Origin-Embedder-Policy` / `Cross-Origin-Opener-Policy`:** `/ingilizce` üzerinde `COEP: require-corp` **AÇMA** — aksi hâlde YouTube `iframe` (`www.youtube.com`) ve kapak görselleri (`i.ytimg.com`) tarayıcı tarafından engellenir! (`local-neural-tts.ts` zaten `self.crossOriginIsolated` kontrolü ile tek iş parçacıklı WASM moduna güvenle düşer.)
-- **CSP (eğer projede ileride eklenirse):** YouTube Gerçek Medya (`108` sahne) için aşağıdakilere izin verilmelidir:
+- **CSP (eğer projede ileride eklenirse):** YouTube Gerçek Medya (`60` tam uzunlukta sekans) için aşağıdakilere izin verilmelidir:
   - `script-src`: `https://www.youtube.com https://s.ytimg.com`
   - `frame-src`: `https://www.youtube.com https://www.youtube-nocookie.com`
   - `img-src`: `https://i.ytimg.com`
@@ -114,15 +115,15 @@ Bu başlık, tarayıcı düzeyinde `navigator.mediaDevices.getUserMedia({ audio:
   - `/piper-wasm/:path*.mjs` → `Content-Type: text/javascript; charset=utf-8`, `Cache-Control: public, max-age=31536000, immutable`
   - `/piper-wasm/:path*.data` → `Content-Type: application/octet-stream`, `Cache-Control: public, max-age=31536000, immutable`
   - `/voice-samples/:path*.mp3` → `Content-Type: audio/mpeg`, `Cache-Control: public, max-age=31536000, immutable`
-  - **Auth Middleware İstisnası:** `middleware.ts` oturum yönlendirmesinin (307 → `/giris`) `/piper-wasm/*`, `/voice-samples/*`, `/data/ingilizce-lexicon.v1.json`, `/fonts/*`, `/ingilizce-sw.js`, `/ingilizce-pwa.webmanifest` dosyalarını HTML giriş sayfasına çevirmediğinden emin ol (aksi hâlde WASM/JSON önbelleği zehirlenir!).
+  - **Auth Middleware İstisnası:** `middleware.ts` oturum yönlendirmesinin (307 → `/giris`) `/piper-wasm/*`, `/voice-samples/*`, `/data/ingilizce-lexicon.v1.json`, **`/data/real-media/clips/*`**, `/fonts/*`, `/ingilizce-sw.js`, `/ingilizce-pwa.webmanifest` dosyalarını HTML giriş sayfasına çevirmediğinden emin ol (aksi hâlde WASM/JSON önbelleği zehirlenir!).
 
-### 3.2. KRİTİK: Service Worker (`public/ingilizce-sw.js`) Önbellek Sürüm Artışı
+### 3.2. KRİTİK: Service Worker (`public/ingilizce-sw.js`) Önbellek Sürüm Artışı & Gerçek Medya Klipleri
 
-Canlı sitedeki `public/ingilizce-sw.js` hâlâ `LEXICON_CACHE = "ingilizce-lexicon-v1"` kullanıyor. Yeni sözlük `9.700` kelime / `34.048` cümle içerdiği için mevcut kullanıcıların eski `9.452` kelimelik sözlükte takılı kalmaması gerekir:
+Canlı sitedeki `public/ingilizce-sw.js` hâlâ `LEXICON_CACHE = "ingilizce-lexicon-v1"` kullanıyor. Yeni sözlük `9.700` kelime / `34.048` cümle içerdiği ve Gerçek Medya `60` adet tembel JSON sekansına geçtiği için:
 
 1. `LEXICON_CACHE` sabitini **`"ingilizce-lexicon-v2"`** yap (`KEEP_CACHES` içine ekle ki `activate` olayı eski `"ingilizce-lexicon-v1"` önbelleğini otomatik silsin).
 2. `PAGE_CACHE` ve `ASSET_CACHE` sürümlerini birer artır (`ingilizce-pages-v2`, `ingilizce-app-assets-v2`) ki yeni JS/CSS yığınları ve `9.700` kelimelik meta etiketleri anında tazelensin.
-3. Kural #5 (`ASSET_CACHE`) içine **`url.pathname.startsWith("/ingilizce/assets/")`** ekle (metalik kart dokuları çevrimdışı çalışsın).
+3. Kural #5 (`ASSET_CACHE`) içine **`url.pathname.startsWith("/ingilizce/assets/")`** ekle (metalik kart dokuları çevrimdışı çalışsın) ve `/data/real-media/clips/*.json` istekleri için **`ingilizce-real-media-clips-v1`** `CacheFirst` önbellek kuralı ekle (`KEEP_CACHES` listesine dâhil et).
 4. **Dış kaynak geçiş kuralını koru:** `if (url.origin !== self.location.origin) return;` satırı **kesinlikle korunmalıdır** — böylece YouTube video akışları (`youtube.com`, `googlevideo.com`, `i.ytimg.com`) ve Hugging Face model indirmeleri SW tarafından asla yakalanmaz.
 5. `public/ingilizce-pwa.webmanifest` içindeki açıklamayı güncelle: `"9.452 kayıtlık..."` → `"9.700 kayıtlık..."`.
 
@@ -237,7 +238,7 @@ export function IngilizcePortalClient({ initialSearch }: { initialSearch?: strin
 
 ### 3.7. `/ingilizce/page.tsx` Meta Verisi & `searchParams`
 
-- Metadata açıklamasını `9.700` kayıt olarak güncelle (`"9.700 kayıtlık Amerikan İngilizcesi kelime kartları, 30 ünite gramer, 108 gerçek YouTube sahnesi ve çevrimdışı seslendirme stüdyosu."`).
+- Metadata açıklamasını `9.700` kayıt olarak güncelle (`"9.700 kayıtlık Amerikan İngilizcesi kelime kartları, 30 ünite gramer, 60 tam uzunlukta gerçek YouTube sekansı ve çevrimdışı seslendirme stüdyosu."`).
 - Next.js 15/16 `searchParams` (Promise) parametresini okuyup `initialSearch` prop'u olarak `IngilizcePortalClient`'a geçir (ör. `?autostart=1`, `?deck=B1`, `?mode=grammar&unit=u01` derin bağlantılarının SSR/CSR uyumlu çalışması için).
 
 ### 3.8. Kalıcı Kullanıcı İlerleme Anahtarları (Geriye Dönük Uyumluluk)
@@ -246,7 +247,7 @@ Aşağıdaki tarayıcı depolama anahtarları **asla değiştirilmemeli veya sil
 
 - **IndexedDB:** `ingilizce-studyo-v1` (store: `kv`, key: `snapshot`)
 - **OPFS:** `piper/` dizini (indirilen `.onnx` + `.onnx.json` ses modelleri)
-- **Cache Storage:** `ingilizce-tts-audio-v4`, `piper-wasm-runtime-v2`, `ingilizce-whisper-stt-v1`, `ingilizce-lexicon-v2` (SW)
+- **Cache Storage:** `ingilizce-tts-audio-v4`, `piper-wasm-runtime-v2`, `ingilizce-whisper-stt-v1`, `ingilizce-lexicon-v2` (SW), `ingilizce-real-media-clips-v1` (SW)
 - **`localStorage` (16 anahtar):**
   - `ingilizce-studyo-v1:snapshot`, `ingilizce-theme-v1`, `ingilizce-studyo-v1:gesture-hint-seen`
   - `ingilizce-grammar-v1:progress`, `ingilizce-grammar-lab-v1:store`, `ingilizce:interactive-labs:v1`
@@ -257,16 +258,16 @@ Aşağıdaki tarayıcı depolama anahtarları **asla değiştirilmemeli veya sil
 
 ---
 
-## 4. `T-18` → `T-37` Arasında Eklenen Büyük Modüller Özeti
+## 4. `T-18` → `T-39` Arasında Eklenen Büyük Modüller Özeti
 
 Canlı site en son `T-18` öncesi (`9.452` kelime) sürümündedir. Bu aktarımla gelen tüm yeni yetenekler:
 
 - **Sözlük Genişletmesi:** `9.452` → **`9.700` kayıt**, `34.048` ABD İngilizcesi odaklı örnek cümle (`LEXICON_DATA_REV = 2026-12-20-us-english-v6`)
 - **Anasayfa (`HomeHubView`):** `12` eşit ağırlıklı modül kartı (desteler, gramer, interaktif lablar, dinleme, diyalog, gerçek medya, hızlı konuşma, minimal çift, ne dersin?, ABD okuma, sesli test, sözlük)
-- **Gerçek Medya · YouTube (`RealMediaStudioView` + `RealMediaFullscreenOverlays`):**
-  - `108` gerçek film/dizi/animasyon/konuşma sahnesi · `9.948` akustik hizalı kelime
+- **Gerçek Medya · YouTube (`RealMediaStudioView` + `RealMediaFullscreenOverlays` + `real-media-loader.ts`):**
+  - `60` kesintisiz tam uzunlukta ikonik film/dizi/animasyon/belgesel/konuşma sekansı (**`1:21`–`14:07`**, toplam **`259,9 dk`**, **`3.831` cümle**, **`29.276` akustik hizalı kelime**, **`152` sinema tepki/sahne işareti**, **`44/60` sahnede karakter konuşmacı etiketi**), sahne bazlı tembel JSON (`public/data/real-media/clips/*.json`) + Workbox `CacheFirst` + adaptif `<= 24` scrubber + kaldığın saniyeden devam + oynatma anında sessizlik temizliği (`resolveSubtitleDisplayState`)
   - Tek-sayfa kaydırmasız (0 sayfa scroll) sinematik düzen, video üzerinde sıfır YouTube tuşu/filigranı (tek tık oynat/duraklat + bitince yeniden oynat)
-  - Dikey videoda tam ekran tuşu + YouTube tarzı tam ekran deneyimi (yalnızca İngilizce + milisaniye aktif kelime vurgusu + `⋯` ayar menüsü + tam metin + satır içi çevrimdışı Türkçe sözlük)
+  - Dikey videoda tam ekran tuşu + YouTube tarzı tam ekran deneyimi (yalnızca İngilizce + milisaniye aktif kelime vurgusu + konuşmacı etiketi + tepki işaretleri + `⋯` ayar menüsü + tam metin + satır içi çevrimdışı Türkçe sözlük)
   - Çevrimdışı TTS yedeği
 - **Diyalog Stüdyosu (`DialogueStudioView` + `DialogueShadowRecorder` + `DialogueVoiceSheet`):** `30` ABD senaryosu + `30` B Planı varyantı + çift konuşmacı seslendirme + mikrofonlu gölgeleme telaffuz puanlayıcı
 - **Akıcılık Stüdyosu (4 Yeni Modül):** `48` Hızlı Konuşma (`ConnectedSpeechView`), `48` Minimal Çift (`MinimalPairsView`), `50` Ne Dersin? (`QuickResponseView`), `24` ABD Okuma (`GradedReadingsView`)
@@ -281,7 +282,7 @@ Entegrasyon ancak aşağıdaki **tüm kapılar 0 hata ile geçtiğinde** tamamla
 
 ### 5.1. Otomatik Komut Kapıları
 ```bash
-# 1) Tüm İngilizce modül birim testleri (15 dosya, 159 test — 0 hata)
+# 1) Tüm İngilizce modül birim testleri (15 dosya, 161 test — 0 hata)
 npx --yes tsx --test tests/ingilizce/*.test.ts
 
 # 2) Next.js TypeScript tip kontrolü (0 hata)
@@ -301,11 +302,11 @@ npm run build
 ### 5.2. Canlı Tarayıcı & Güvenlik Kontrolleri (`http://localhost:3000/ingilizce`)
 1. **HTTP Başlık Doğrulaması:**
    - `/ingilizce` yanıtında `permissions-policy` içinde `microphone=(self)` olduğunu ve `referrer-policy: strict-origin-when-cross-origin` olduğunu doğrula.
-   - `/piper-wasm/piper_phonemize.wasm` → `200`, `application/wasm`; `/data/ingilizce-lexicon.v1.json` → `200`, `9700` kayıt; `/voice-samples/en_US-lessac-medium.mp3` → `200`, `audio/mpeg`.
+   - `/piper-wasm/piper_phonemize.wasm` → `200`, `application/wasm`; `/data/ingilizce-lexicon.v1.json` → `200`, `9700` kayıt; `/data/real-media/clips/rm-talk-jobs.json` → `200`, `application/json`; `/voice-samples/en_US-lessac-medium.mp3` → `200`, `audio/mpeg`.
 2. **Anasayfa & Karşılama:**
    - `/ingilizce` açılışta karşılama ekranını açar; `?autostart=1` doğrudan `12` modüllü Anasayfa'ya girer; `0` konsol/hydration hatası.
 3. **Gerçek Medya · YouTube (Masaüstü `1440×900` + Mobil `390×844`):**
-   - `108` sahne listelenir; bir sahne açıldığında sayfa dışı kaydırma yoktur (`scrollHeight <= clientHeight`).
+   - `60` tam uzunlukta sekans listelenir (`1:21`–`14:07`); bir sahne açıldığında `/data/real-media/clips/<id>.json` tembel yüklenir ve sayfa dışı kaydırma yoktur (`scrollHeight <= clientHeight`).
    - Dikey videodaki tam ekran tuşu tam ekranı açar; `⋯` menüsü, tam metin ve satır içi Türkçe sözlük sorunsuz çalışır.
 4. **Diyalog & Sesli Gramer Refleksi:**
    - Diyalog Stüdyosu'nda `30` senaryo + `B Planı` + gölgeleme kaydedici açılır (`Permissions-Policy` engeli olmadan).

@@ -29,7 +29,7 @@ import {
   QUICK_RESPONSE_CARDS,
   createEmptyQuickResponseProgress,
 } from "../../src/lib/ingilizce/quick-response";
-import { REAL_MEDIA_CLIPS } from "../../src/lib/ingilizce/real-media-clips";
+import { REAL_MEDIA_CATALOG } from "../../src/lib/ingilizce/real-media-clips";
 import { createEmptyRealMediaProgress } from "../../src/lib/ingilizce/real-media-engine";
 import { DECK_IDS } from "../../src/lib/ingilizce/types";
 
@@ -80,7 +80,7 @@ test("buildHomeFeatureSummaries returns 12 clean, honest summaries for a fresh u
     assert.equal(item.hasProgress, false);
   }
 
-  assert.equal(items[0].meta, "108 YouTube kesiti · Sesli kitap");
+  assert.equal(items[0].meta, "59 tam sahne · Film & dizi");
   assert.equal(items[1].meta, "30 ABD diyalogu · A1–C2");
   assert.equal(items[2].meta, "48 ABD kalıbı · Kulak çözümü");
   assert.equal(items[3].meta, "48 çift · 12 ses");
@@ -179,7 +179,7 @@ test("buildHomeFeatureSummaries reflects live progress and due SRS mistakes accu
   };
 
   const realMediaProgress = createEmptyRealMediaProgress();
-  realMediaProgress.records[REAL_MEDIA_CLIPS[0].id] = {
+  realMediaProgress.records[REAL_MEDIA_CATALOG[0].id] = {
     completed: true,
     playCount: 1,
     lastPositionSec: 46,
@@ -211,7 +211,7 @@ test("buildHomeFeatureSummaries reflects live progress and due SRS mistakes accu
 
   assert.equal(byId["real-media"].tone, "teal");
   assert.equal(byId["real-media"].hasProgress, true);
-  assert.equal(byId["real-media"].meta, "1/108 dinlendi · YouTube");
+  assert.equal(byId["real-media"].meta, "1/59 dinlendi · YouTube");
 
   assert.equal(byId["dialogue-studio"].tone, "teal");
   assert.equal(byId["dialogue-studio"].hasProgress, true);

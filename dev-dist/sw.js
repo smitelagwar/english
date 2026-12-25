@@ -67,7 +67,7 @@ if (!self.define) {
     });
   };
 }
-define(['./workbox-5d155c7a'], (function (workbox) { 'use strict';
+define(['./workbox-53feb3a3'], (function (workbox) { 'use strict';
 
   self.skipWaiting();
   workbox.clientsClaim();
@@ -78,7 +78,7 @@ define(['./workbox-5d155c7a'], (function (workbox) { 'use strict';
    */
   workbox.precacheAndRoute([{
     "url": "/index.html",
-    "revision": "0.tfmvmnfn1jg"
+    "revision": "0.kuptd5n1t68"
   }], {});
   workbox.cleanupOutdatedCaches();
   workbox.registerRoute(new workbox.NavigationRoute(workbox.createHandlerBoundToURL("/index.html"), {
@@ -89,6 +89,15 @@ define(['./workbox-5d155c7a'], (function (workbox) { 'use strict';
     "cacheName": "ingilizce-lexicon-v1",
     plugins: [new workbox.ExpirationPlugin({
       maxEntries: 4,
+      maxAgeSeconds: 31536000
+    }), new workbox.CacheableResponsePlugin({
+      statuses: [0, 200]
+    })]
+  }), 'GET');
+  workbox.registerRoute(/\/data\/real-media\/clips\/.*\.json(\?.*)?$/i, new workbox.StaleWhileRevalidate({
+    "cacheName": "ingilizce-real-media-clips-v3",
+    plugins: [new workbox.ExpirationPlugin({
+      maxEntries: 160,
       maxAgeSeconds: 31536000
     }), new workbox.CacheableResponsePlugin({
       statuses: [0, 200]

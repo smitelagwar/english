@@ -1,0 +1,2123 @@
+{
+  "id": "rm-mov-18",
+  "segments": [
+    {
+      "id": "rm-mov-18-s1",
+      "startSec": 0.56,
+      "endSec": 7.96,
+      "speaker": "CAPCOM",
+      "en": "Well, between Jack's back taxes and the Fred Haise show, I'd say that was a pretty successful broadcast.",
+      "tr": "Jack'in ödenmemiş vergileri ve Fred Haise şovu arasında oldukça başarılı bir yayın oldu diyebilirim.",
+      "wordTimings": [
+        [
+          0.56,
+          0.935
+        ],
+        [
+          1.075,
+          1.591
+        ],
+        [
+          1.591,
+          2.015
+        ],
+        [
+          2.015,
+          2.39
+        ],
+        [
+          2.39,
+          2.814
+        ],
+        [
+          2.814,
+          3.135
+        ],
+        [
+          3.135,
+          3.456
+        ],
+        [
+          3.456,
+          3.831
+        ],
+        [
+          3.831,
+          4.255
+        ],
+        [
+          4.255,
+          4.63
+        ],
+        [
+          4.77,
+          5.033
+        ],
+        [
+          5.033,
+          5.354
+        ],
+        [
+          5.354,
+          5.729
+        ],
+        [
+          5.729,
+          6.05
+        ],
+        [
+          6.05,
+          6.245
+        ],
+        [
+          6.245,
+          6.716
+        ],
+        [
+          6.716,
+          7.357
+        ],
+        [
+          7.357,
+          7.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s2",
+      "startSec": 8.32,
+      "endSec": 9.39,
+      "speaker": "Jim Lovell",
+      "en": "Thanks for the show, huh?",
+      "tr": "Şov için teşekkürler, ha?",
+      "wordTimings": [
+        [
+          8.32,
+          8.562
+        ],
+        [
+          8.562,
+          8.727
+        ],
+        [
+          8.727,
+          8.892
+        ],
+        [
+          8.892,
+          9.085
+        ],
+        [
+          9.225,
+          9.39
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s3",
+      "startSec": 10.24,
+      "endSec": 11.36,
+      "speaker": "Jim Lovell",
+      "en": "Thank you very much, Houston.",
+      "tr": "Çok teşekkürler, Houston.",
+      "wordTimings": [
+        [
+          10.24,
+          10.447
+        ],
+        [
+          10.447,
+          10.604
+        ],
+        [
+          10.604,
+          10.787
+        ],
+        [
+          10.787,
+          10.97
+        ],
+        [
+          11.11,
+          11.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s4",
+      "startSec": 12,
+      "endSec": 14.1,
+      "speaker": "CAPCOM",
+      "en": "We got a couple of housekeeping procedures for you.",
+      "tr": "Sizin için birkaç rutin kontrol işlemimiz var.",
+      "wordTimings": [
+        [
+          12,
+          12.157
+        ],
+        [
+          12.157,
+          12.349
+        ],
+        [
+          12.349,
+          12.465
+        ],
+        [
+          12.465,
+          12.747
+        ],
+        [
+          12.747,
+          12.904
+        ],
+        [
+          12.904,
+          13.333
+        ],
+        [
+          13.333,
+          13.716
+        ],
+        [
+          13.716,
+          13.908
+        ],
+        [
+          13.908,
+          14.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s5",
+      "startSec": 14.24,
+      "endSec": 17.34,
+      "speaker": "CAPCOM",
+      "en": "We'd like you to roll right to 060.",
+      "tr": "Sağa 060 dereceye dönmenizi istiyoruz.",
+      "wordTimings": [
+        [
+          14.24,
+          14.614
+        ],
+        [
+          14.614,
+          15.05
+        ],
+        [
+          15.05,
+          15.424
+        ],
+        [
+          15.424,
+          15.73
+        ],
+        [
+          15.73,
+          16.166
+        ],
+        [
+          16.166,
+          16.66
+        ],
+        [
+          16.66,
+          16.966
+        ],
+        [
+          16.966,
+          17.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s6",
+      "startSec": 17.66,
+      "endSec": 18.46,
+      "speaker": "Jim Lovell",
+      "en": "And roll right?",
+      "tr": "Sağa mı yatacağız?",
+      "wordTimings": [
+        [
+          17.66,
+          17.889
+        ],
+        [
+          17.889,
+          18.157
+        ],
+        [
+          18.157,
+          18.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s7",
+      "startSec": 19.02,
+      "endSec": 21.12,
+      "speaker": "Jim Lovell",
+      "en": "Roger, that rolling right, 060.",
+      "tr": "Anlaşıldı, sağa 060'a dönüyoruz.",
+      "wordTimings": [
+        [
+          19.02,
+          19.395
+        ],
+        [
+          19.535,
+          19.866
+        ],
+        [
+          19.866,
+          20.322
+        ],
+        [
+          20.322,
+          20.697
+        ],
+        [
+          20.837,
+          21.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s8",
+      "startSec": 27.22,
+      "endSec": 31.62,
+      "speaker": "CAPCOM",
+      "en": "Then if you could give your oxygen tanks a stir.",
+      "tr": "Sonra da oksijen tanklarınızı karıştırabilirseniz...",
+      "wordTimings": [
+        [
+          27.22,
+          27.678
+        ],
+        [
+          27.678,
+          27.999
+        ],
+        [
+          27.999,
+          28.392
+        ],
+        [
+          28.392,
+          28.911
+        ],
+        [
+          28.911,
+          29.369
+        ],
+        [
+          29.369,
+          29.827
+        ],
+        [
+          29.827,
+          30.404
+        ],
+        [
+          30.404,
+          30.923
+        ],
+        [
+          30.923,
+          31.161
+        ],
+        [
+          31.161,
+          31.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s9",
+      "startSec": 31.66,
+      "endSec": 32.54,
+      "speaker": "Jack Swigert",
+      "en": "Roger that.",
+      "tr": "Anlaşıldı.",
+      "wordTimings": [
+        [
+          31.66,
+          32.127
+        ],
+        [
+          32.127,
+          32.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s10",
+      "startSec": 66.36,
+      "endSec": 68.04,
+      "speaker": "Jack Swigert",
+      "en": "Hey, we've got a problem here.",
+      "tr": "Hey, burada bir sorunumuz var.",
+      "wordTimings": [
+        [
+          66.36,
+          66.595
+        ],
+        [
+          66.735,
+          67.009
+        ],
+        [
+          67.009,
+          67.244
+        ],
+        [
+          67.244,
+          67.386
+        ],
+        [
+          67.386,
+          67.764
+        ],
+        [
+          67.764,
+          68.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s11",
+      "startSec": 70.02,
+      "endSec": 70.58,
+      "speaker": "Fred Haise",
+      "en": "What did you do?",
+      "tr": "Ne yaptın?",
+      "wordTimings": [
+        [
+          70.02,
+          70.184
+        ],
+        [
+          70.184,
+          70.325
+        ],
+        [
+          70.325,
+          70.466
+        ],
+        [
+          70.466,
+          70.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s12",
+      "startSec": 70.92,
+      "endSec": 71.88,
+      "speaker": "Jack Swigert",
+      "en": "Nothing. I stirred the tanks.",
+      "tr": "Hiçbir şey. Sadece tankları karıştırdım.",
+      "wordTimings": [
+        [
+          70.92,
+          71.124
+        ],
+        [
+          71.304,
+          71.381
+        ],
+        [
+          71.381,
+          71.585
+        ],
+        [
+          71.585,
+          71.712
+        ],
+        [
+          71.712,
+          71.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s13",
+      "startSec": 72.24,
+      "endSec": 72.8,
+      "speaker": "Jim Lovell",
+      "en": "Whoa!",
+      "tr": "Vay!",
+      "wordTimings": [
+        [
+          72.24,
+          72.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s14",
+      "startSec": 74.1,
+      "endSec": 74.64,
+      "speaker": "Jim Lovell",
+      "en": "Hey!",
+      "tr": "Hey!",
+      "wordTimings": [
+        [
+          74.1,
+          74.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s15",
+      "startSec": 77.74,
+      "endSec": 78.66,
+      "speaker": "CAPCOM",
+      "en": "This is Houston.",
+      "tr": "Burası Houston.",
+      "wordTimings": [
+        [
+          77.74,
+          78.039
+        ],
+        [
+          78.039,
+          78.248
+        ],
+        [
+          78.248,
+          78.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s16",
+      "startSec": 79.32,
+      "endSec": 80.08,
+      "speaker": "CAPCOM",
+      "en": "Say again, please.",
+      "tr": "Tekrar eder misiniz lütfen?",
+      "wordTimings": [
+        [
+          79.32,
+          79.484
+        ],
+        [
+          79.484,
+          79.7
+        ],
+        [
+          79.84,
+          80.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s17",
+      "startSec": 80.6,
+      "endSec": 81.9,
+      "speaker": "Jim Lovell",
+      "en": "Houston, we have a problem.",
+      "tr": "Houston, bir sorunumuz var.",
+      "wordTimings": [
+        [
+          80.6,
+          80.921
+        ],
+        [
+          81.061,
+          81.224
+        ],
+        [
+          81.224,
+          81.457
+        ],
+        [
+          81.457,
+          81.578
+        ],
+        [
+          81.578,
+          81.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s18",
+      "startSec": 83.7,
+      "endSec": 85.84,
+      "speaker": "Jim Lovell",
+      "en": "We have a Main Bus B undervolt.",
+      "tr": "Ana Hat B'de düşük voltaj var.",
+      "wordTimings": [
+        [
+          83.7,
+          83.942
+        ],
+        [
+          83.942,
+          84.287
+        ],
+        [
+          84.287,
+          84.466
+        ],
+        [
+          84.466,
+          84.811
+        ],
+        [
+          84.811,
+          85.107
+        ],
+        [
+          85.107,
+          85.286
+        ],
+        [
+          85.286,
+          85.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s19",
+      "startSec": 86.4,
+      "endSec": 88.04,
+      "speaker": "Jim Lovell",
+      "en": "We've got a lot of thrusters firing, excuse me.",
+      "tr": "Bir sürü itici ateşleniyor, pardon.",
+      "wordTimings": [
+        [
+          86.4,
+          86.571
+        ],
+        [
+          86.571,
+          86.718
+        ],
+        [
+          86.718,
+          86.807
+        ],
+        [
+          86.807,
+          86.954
+        ],
+        [
+          86.954,
+          87.074
+        ],
+        [
+          87.074,
+          87.349
+        ],
+        [
+          87.349,
+          87.565
+        ],
+        [
+          87.705,
+          87.921
+        ],
+        [
+          87.921,
+          88.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s20",
+      "startSec": 88.04,
+      "endSec": 88.6,
+      "speaker": "Jack Swigert",
+      "en": "What's going on here, Houston?",
+      "tr": "Neler oluyor burada, Houston?",
+      "wordTimings": [
+        [
+          88.04,
+          88.159
+        ],
+        [
+          88.159,
+          88.278
+        ],
+        [
+          88.278,
+          88.351
+        ],
+        [
+          88.351,
+          88.456
+        ],
+        [
+          88.456,
+          88.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s21",
+      "startSec": 88.9,
+      "endSec": 90.04,
+      "speaker": "Jack Swigert",
+      "en": "We just went offline.",
+      "tr": "Az önce çevrimdışı olduk.",
+      "wordTimings": [
+        [
+          88.9,
+          89.096
+        ],
+        [
+          89.096,
+          89.376
+        ],
+        [
+          89.376,
+          89.656
+        ],
+        [
+          89.656,
+          90.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s22",
+      "startSec": 90.62,
+      "endSec": 92.24,
+      "speaker": "Jim Lovell",
+      "en": "There's another master alarm, Houston.",
+      "tr": "Bir ana alarm daha çalıyor, Houston.",
+      "wordTimings": [
+        [
+          90.62,
+          90.911
+        ],
+        [
+          90.911,
+          91.229
+        ],
+        [
+          91.229,
+          91.52
+        ],
+        [
+          91.52,
+          91.782
+        ],
+        [
+          91.922,
+          92.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s23",
+      "startSec": 92.66,
+      "endSec": 93.2,
+      "speaker": "Jack Swigert",
+      "en": "I'm checking the quad.",
+      "tr": "Dörtlü sistemi kontrol ediyorum.",
+      "wordTimings": [
+        [
+          92.66,
+          92.753
+        ],
+        [
+          92.753,
+          92.952
+        ],
+        [
+          92.952,
+          93.066
+        ],
+        [
+          93.066,
+          93.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s24",
+      "startSec": 93.48,
+      "endSec": 94.54,
+      "speaker": "Jack Swigert",
+      "en": "Christ, there is no re-press, though.",
+      "tr": "Lanet olsun, yeniden basınçlandırma da yok.",
+      "wordTimings": [
+        [
+          93.48,
+          93.644
+        ],
+        [
+          93.754,
+          93.902
+        ],
+        [
+          93.902,
+          93.994
+        ],
+        [
+          93.994,
+          94.086
+        ],
+        [
+          94.086,
+          94.266
+        ],
+        [
+          94.376,
+          94.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s25",
+      "startSec": 94.74,
+      "endSec": 95.34,
+      "speaker": "Jack Swigert",
+      "en": "Maybe it's in quad, sir.",
+      "tr": "Belki dörtlü ünitededir, efendim.",
+      "wordTimings": [
+        [
+          94.74,
+          94.889
+        ],
+        [
+          94.889,
+          95.002
+        ],
+        [
+          95.002,
+          95.094
+        ],
+        [
+          95.094,
+          95.226
+        ],
+        [
+          95.226,
+          95.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s26",
+      "startSec": 95.44,
+      "endSec": 96.46,
+      "speaker": "Jim Lovell",
+      "en": "We've got a computer restart.",
+      "tr": "Bilgisayar yeniden başladı.",
+      "wordTimings": [
+        [
+          95.44,
+          95.634
+        ],
+        [
+          95.634,
+          95.801
+        ],
+        [
+          95.801,
+          95.902
+        ],
+        [
+          95.902,
+          96.192
+        ],
+        [
+          96.192,
+          96.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s27",
+      "startSec": 96.76,
+      "endSec": 97.48,
+      "speaker": "Jack Swigert",
+      "en": "I'm going to reconfigure the RCS.",
+      "tr": "Tepki kontrol sistemini yeniden yapılandıracağım.",
+      "wordTimings": [
+        [
+          96.76,
+          96.843
+        ],
+        [
+          96.843,
+          96.977
+        ],
+        [
+          96.977,
+          97.06
+        ],
+        [
+          97.06,
+          97.276
+        ],
+        [
+          97.276,
+          97.378
+        ],
+        [
+          97.378,
+          97.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s28",
+      "startSec": 98,
+      "endSec": 99.14,
+      "speaker": "Jim Lovell",
+      "en": "We've got a pretty big flare.",
+      "tr": "Oldukça büyük bir parlama oldu.",
+      "wordTimings": [
+        [
+          98,
+          98.203
+        ],
+        [
+          98.203,
+          98.377
+        ],
+        [
+          98.377,
+          98.482
+        ],
+        [
+          98.482,
+          98.737
+        ],
+        [
+          98.737,
+          98.911
+        ],
+        [
+          98.911,
+          99.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s29",
+      "startSec": 99.38,
+      "endSec": 99.92,
+      "speaker": "Jim Lovell",
+      "en": "It doesn't make any sense...",
+      "tr": "Hiçbir anlamı yok...",
+      "wordTimings": [
+        [
+          99.38,
+          99.456
+        ],
+        [
+          99.456,
+          99.593
+        ],
+        [
+          99.593,
+          99.702
+        ],
+        [
+          99.702,
+          99.796
+        ],
+        [
+          99.796,
+          99.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s30",
+      "startSec": 100.29,
+      "endSec": 102.29,
+      "speaker": "Jim Lovell",
+      "en": "Multiple caution and warning, Houston.",
+      "tr": "Birden fazla uyarı ve ikaz ışığı yanıyor, Houston.",
+      "wordTimings": [
+        [
+          100.29,
+          100.718
+        ],
+        [
+          100.718,
+          101.113
+        ],
+        [
+          101.113,
+          101.359
+        ],
+        [
+          101.359,
+          101.754
+        ],
+        [
+          101.894,
+          102.29
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s31",
+      "startSec": 102.33,
+      "endSec": 103.77,
+      "speaker": "Jim Lovell",
+      "en": "We've got to reset and restart.",
+      "tr": "Sıfırlayıp yeniden başlatmamız gerek.",
+      "wordTimings": [
+        [
+          102.33,
+          102.573
+        ],
+        [
+          102.573,
+          102.781
+        ],
+        [
+          102.781,
+          102.951
+        ],
+        [
+          102.951,
+          103.226
+        ],
+        [
+          103.226,
+          103.434
+        ],
+        [
+          103.434,
+          103.77
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s32",
+      "startSec": 103.99,
+      "endSec": 105.77,
+      "speaker": "Jack Swigert",
+      "en": "All right, I'm going to SPS.",
+      "tr": "Tamam, SPS'ye geçiyorum.",
+      "wordTimings": [
+        [
+          103.99,
+          104.251
+        ],
+        [
+          104.251,
+          104.596
+        ],
+        [
+          104.736,
+          104.95
+        ],
+        [
+          104.95,
+          105.295
+        ],
+        [
+          105.295,
+          105.509
+        ],
+        [
+          105.509,
+          105.77
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s33",
+      "startSec": 108.49,
+      "endSec": 109.17,
+      "speaker": "Fred Haise",
+      "en": "Jesus.",
+      "tr": "Aman Tanrım.",
+      "wordTimings": [
+        [
+          108.49,
+          109.17
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s34",
+      "startSec": 109.72,
+      "endSec": 111.3,
+      "speaker": "Mission Control",
+      "en": "Flight, their heart rates are skyrocketing.",
+      "tr": "Uçuş Direktörü, kalp atış hızları fırladı.",
+      "wordTimings": [
+        [
+          109.72,
+          109.964
+        ],
+        [
+          110.104,
+          110.323
+        ],
+        [
+          110.323,
+          110.542
+        ],
+        [
+          110.542,
+          110.761
+        ],
+        [
+          110.761,
+          110.927
+        ],
+        [
+          110.927,
+          111.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s35",
+      "startSec": 111.5,
+      "endSec": 113.1,
+      "speaker": "Mission Control",
+      "en": "EECOM, what's your data telling you?",
+      "tr": "EECOM, verilerin sana ne söylüyor?",
+      "wordTimings": [
+        [
+          111.5,
+          111.754
+        ],
+        [
+          111.894,
+          112.148
+        ],
+        [
+          112.148,
+          112.373
+        ],
+        [
+          112.373,
+          112.598
+        ],
+        [
+          112.598,
+          112.907
+        ],
+        [
+          112.907,
+          113.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s36",
+      "startSec": 113.38,
+      "endSec": 115.1,
+      "speaker": "Mission Control",
+      "en": "O2 tank 2, not reading at all.",
+      "tr": "2 numaralı oksijen tankı hiç okunmuyor.",
+      "wordTimings": [
+        [
+          113.38,
+          113.564
+        ],
+        [
+          113.564,
+          113.827
+        ],
+        [
+          113.827,
+          113.963
+        ],
+        [
+          114.103,
+          114.328
+        ],
+        [
+          114.328,
+          114.69
+        ],
+        [
+          114.69,
+          114.874
+        ],
+        [
+          114.874,
+          115.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s37",
+      "startSec": 115.36,
+      "endSec": 118.9,
+      "speaker": "Mission Control",
+      "en": "Tank 1 is at 725 psi and falling.",
+      "tr": "1 numaralı tank 725 psi'da ve düşüyor.",
+      "wordTimings": [
+        [
+          115.36,
+          115.875
+        ],
+        [
+          115.875,
+          116.142
+        ],
+        [
+          116.142,
+          116.503
+        ],
+        [
+          116.503,
+          116.864
+        ],
+        [
+          116.864,
+          117.306
+        ],
+        [
+          117.306,
+          117.748
+        ],
+        [
+          117.748,
+          118.19
+        ],
+        [
+          118.19,
+          118.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s38",
+      "startSec": 119.24,
+      "endSec": 123.76,
+      "speaker": "Mission Control",
+      "en": "Fuel cells 1 and 3 are... oh boy, what's going on here?",
+      "tr": "1 ve 3 numaralı yakıt hücreleri... aman Allah'ım, neler oluyor burada?",
+      "wordTimings": [
+        [
+          119.24,
+          119.643
+        ],
+        [
+          119.643,
+          120.1
+        ],
+        [
+          120.1,
+          120.309
+        ],
+        [
+          120.309,
+          120.655
+        ],
+        [
+          120.655,
+          120.864
+        ],
+        [
+          120.864,
+          121.21
+        ],
+        [
+          121.39,
+          121.673
+        ],
+        [
+          121.673,
+          122.019
+        ],
+        [
+          122.159,
+          122.616
+        ],
+        [
+          122.616,
+          123.073
+        ],
+        [
+          123.073,
+          123.356
+        ],
+        [
+          123.356,
+          123.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s39",
+      "startSec": 124,
+      "endSec": 124.88,
+      "speaker": "Mission Control",
+      "en": "Flight, let me get back to you.",
+      "tr": "Uçuş, birazdan geri döneceğim.",
+      "wordTimings": [
+        [
+          124,
+          124.178
+        ],
+        [
+          124.178,
+          124.299
+        ],
+        [
+          124.299,
+          124.398
+        ],
+        [
+          124.398,
+          124.519
+        ],
+        [
+          124.519,
+          124.66
+        ],
+        [
+          124.66,
+          124.759
+        ],
+        [
+          124.759,
+          124.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s40",
+      "startSec": 125.14,
+      "endSec": 126.56,
+      "speaker": "Mission Control",
+      "en": "Flight, GNC.",
+      "tr": "Uçuş, GNC burada.",
+      "wordTimings": [
+        [
+          125.14,
+          125.901
+        ],
+        [
+          126.041,
+          126.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s41",
+      "startSec": 128.29,
+      "endSec": 128.77,
+      "speaker": "Mission Control",
+      "en": "Flight, they're all over the place.",
+      "tr": "Uçuş, araç her yöne yalpalıyor.",
+      "wordTimings": [
+        [
+          128.29,
+          128.385
+        ],
+        [
+          128.385,
+          128.48
+        ],
+        [
+          128.48,
+          128.545
+        ],
+        [
+          128.545,
+          128.62
+        ],
+        [
+          128.62,
+          128.685
+        ],
+        [
+          128.685,
+          128.77
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s42",
+      "startSec": 128.78,
+      "endSec": 129.86,
+      "speaker": "Mission Control",
+      "en": "They keep coming close to gimbal lock.",
+      "tr": "Sürekli gimbal kilidine yaklaşıyorlar.",
+      "wordTimings": [
+        [
+          128.78,
+          128.927
+        ],
+        [
+          128.927,
+          129.074
+        ],
+        [
+          129.074,
+          129.259
+        ],
+        [
+          129.259,
+          129.425
+        ],
+        [
+          129.425,
+          129.528
+        ],
+        [
+          129.528,
+          129.713
+        ],
+        [
+          129.713,
+          129.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s43",
+      "startSec": 129.87,
+      "endSec": 130.95,
+      "speaker": "Mission Control",
+      "en": "I keep losing radio signal.",
+      "tr": "Telsiz sinyalini sürekli kaybediyorum.",
+      "wordTimings": [
+        [
+          129.87,
+          129.978
+        ],
+        [
+          129.978,
+          130.187
+        ],
+        [
+          130.187,
+          130.45
+        ],
+        [
+          130.45,
+          130.687
+        ],
+        [
+          130.687,
+          130.95
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s44",
+      "startSec": 131.22,
+      "endSec": 131.88,
+      "speaker": "Mission Control",
+      "en": "Flight, they're in trouble.",
+      "tr": "Uçuş Direktörü, başları dertte.",
+      "wordTimings": [
+        [
+          131.22,
+          131.373
+        ],
+        [
+          131.473,
+          131.626
+        ],
+        [
+          131.626,
+          131.711
+        ],
+        [
+          131.711,
+          131.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s45",
+      "startSec": 132.18,
+      "endSec": 133.62,
+      "speaker": "Mission Control",
+      "en": "Tell them they're going to have to do it manually.",
+      "tr": "Onlara bunu elle yapmak zorunda kalacaklarını söyle.",
+      "wordTimings": [
+        [
+          132.18,
+          132.329
+        ],
+        [
+          132.329,
+          132.478
+        ],
+        [
+          132.478,
+          132.665
+        ],
+        [
+          132.665,
+          132.833
+        ],
+        [
+          132.833,
+          132.937
+        ],
+        [
+          132.937,
+          133.086
+        ],
+        [
+          133.086,
+          133.19
+        ],
+        [
+          133.19,
+          133.294
+        ],
+        [
+          133.294,
+          133.398
+        ],
+        [
+          133.398,
+          133.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s46",
+      "startSec": 134.18,
+      "endSec": 135,
+      "speaker": "Gene Kranz",
+      "en": "One at a time, people.",
+      "tr": "Sırayla konuşun arkadaşlar.",
+      "wordTimings": [
+        [
+          134.18,
+          134.318
+        ],
+        [
+          134.318,
+          134.431
+        ],
+        [
+          134.431,
+          134.515
+        ],
+        [
+          134.515,
+          134.676
+        ],
+        [
+          134.796,
+          135
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s47",
+      "startSec": 135.26,
+      "endSec": 136,
+      "speaker": "Gene Kranz",
+      "en": "One at a time.",
+      "tr": "Sırayla.",
+      "wordTimings": [
+        [
+          135.26,
+          135.466
+        ],
+        [
+          135.466,
+          135.635
+        ],
+        [
+          135.635,
+          135.76
+        ],
+        [
+          135.76,
+          136
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s48",
+      "startSec": 136.24,
+      "endSec": 136.92,
+      "speaker": "Gene Kranz",
+      "en": "One at a time.",
+      "tr": "Sırayla.",
+      "wordTimings": [
+        [
+          136.24,
+          136.429
+        ],
+        [
+          136.429,
+          136.584
+        ],
+        [
+          136.584,
+          136.699
+        ],
+        [
+          136.699,
+          136.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s49",
+      "startSec": 137.3,
+      "endSec": 145,
+      "speaker": "Gene Kranz",
+      "en": "EECOM, could this be instrumentation?",
+      "tr": "EECOM, bu sadece gösterge arızası olabilir mi?",
+      "wordTimings": [
+        [
+          137.3,
+          138.874
+        ],
+        [
+          139.014,
+          140.588
+        ],
+        [
+          140.588,
+          141.977
+        ],
+        [
+          141.977,
+          142.951
+        ],
+        [
+          142.951,
+          145
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s50",
+      "startSec": 145.92,
+      "endSec": 146.92,
+      "speaker": "Jack Swigert",
+      "en": "Let's get that hatch buttoned.",
+      "tr": "Şu kapağı hemen kapatalım.",
+      "wordTimings": [
+        [
+          145.92,
+          146.102
+        ],
+        [
+          146.102,
+          146.258
+        ],
+        [
+          146.258,
+          146.44
+        ],
+        [
+          146.44,
+          146.647
+        ],
+        [
+          146.647,
+          146.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s51",
+      "startSec": 147.06,
+      "endSec": 148.12,
+      "speaker": "Jack Swigert",
+      "en": "Tell them we're closing the hatch immediately.",
+      "tr": "Kapağı derhal kapattığımızı söyle.",
+      "wordTimings": [
+        [
+          147.06,
+          147.19
+        ],
+        [
+          147.19,
+          147.32
+        ],
+        [
+          147.32,
+          147.45
+        ],
+        [
+          147.45,
+          147.628
+        ],
+        [
+          147.628,
+          147.739
+        ],
+        [
+          147.739,
+          147.886
+        ],
+        [
+          147.886,
+          148.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s52",
+      "startSec": 148.16,
+      "endSec": 150.36,
+      "speaker": "Jack Swigert",
+      "en": "Yep, the tunnel's really torquing with all this movement.",
+      "tr": "Evet, tüm bu sarsıntı yüzünden tünel ciddi şekilde bükülüyor.",
+      "wordTimings": [
+        [
+          148.16,
+          148.333
+        ],
+        [
+          148.473,
+          148.646
+        ],
+        [
+          148.646,
+          148.924
+        ],
+        [
+          148.924,
+          149.178
+        ],
+        [
+          149.178,
+          149.48
+        ],
+        [
+          149.48,
+          149.682
+        ],
+        [
+          149.682,
+          149.855
+        ],
+        [
+          149.855,
+          150.057
+        ],
+        [
+          150.057,
+          150.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s53",
+      "startSec": 152.58,
+      "endSec": 155.58,
+      "speaker": "Jim Lovell",
+      "en": "Houston, we got a pretty large bang there, associated with a master alarm.",
+      "tr": "Houston, ana alarmla birlikte oldukça büyük bir patlama sesi duyduk.",
+      "wordTimings": [
+        [
+          152.58,
+          152.856
+        ],
+        [
+          152.996,
+          153.136
+        ],
+        [
+          153.136,
+          153.308
+        ],
+        [
+          153.308,
+          153.412
+        ],
+        [
+          153.412,
+          153.664
+        ],
+        [
+          153.664,
+          153.891
+        ],
+        [
+          153.891,
+          154.091
+        ],
+        [
+          154.091,
+          154.318
+        ],
+        [
+          154.458,
+          154.8
+        ],
+        [
+          154.8,
+          155
+        ],
+        [
+          155,
+          155.104
+        ],
+        [
+          155.104,
+          155.356
+        ],
+        [
+          155.356,
+          155.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s54",
+      "startSec": 156.36,
+      "endSec": 157.58,
+      "speaker": "Jack Swigert",
+      "en": "Shit, it's Main Bus A.",
+      "tr": "Kahretsin, şimdi de Ana Hat A.",
+      "wordTimings": [
+        [
+          156.36,
+          156.615
+        ],
+        [
+          156.755,
+          156.974
+        ],
+        [
+          156.974,
+          157.229
+        ],
+        [
+          157.229,
+          157.448
+        ],
+        [
+          157.448,
+          157.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s55",
+      "startSec": 158.02,
+      "endSec": 159,
+      "speaker": "Jack Swigert",
+      "en": "It's a B undervolt.",
+      "tr": "B hattında düşük voltaj.",
+      "wordTimings": [
+        [
+          158.02,
+          158.26
+        ],
+        [
+          158.26,
+          158.405
+        ],
+        [
+          158.405,
+          158.55
+        ],
+        [
+          158.55,
+          159
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s56",
+      "startSec": 159.6,
+      "endSec": 161.98,
+      "speaker": "Jim Lovell",
+      "en": "Houston, we have a main bus A undervolt now, too.",
+      "tr": "Houston, artık ana hat A'da da düşük voltaj var.",
+      "wordTimings": [
+        [
+          159.6,
+          159.911
+        ],
+        [
+          160.051,
+          160.209
+        ],
+        [
+          160.209,
+          160.435
+        ],
+        [
+          160.435,
+          160.552
+        ],
+        [
+          160.552,
+          160.778
+        ],
+        [
+          160.778,
+          160.972
+        ],
+        [
+          160.972,
+          161.089
+        ],
+        [
+          161.089,
+          161.451
+        ],
+        [
+          161.451,
+          161.645
+        ],
+        [
+          161.785,
+          161.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s57",
+      "startSec": 163.08,
+      "endSec": 164.56,
+      "speaker": "Jim Lovell",
+      "en": "It's reading 25 and a half.",
+      "tr": "25 buçuk okuyor.",
+      "wordTimings": [
+        [
+          163.08,
+          163.319
+        ],
+        [
+          163.319,
+          163.703
+        ],
+        [
+          163.703,
+          163.898
+        ],
+        [
+          163.898,
+          164.137
+        ],
+        [
+          164.137,
+          164.282
+        ],
+        [
+          164.282,
+          164.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s58",
+      "startSec": 164.74,
+      "endSec": 167.04,
+      "speaker": "Jim Lovell",
+      "en": "Main Bus B is reading zip right now.",
+      "tr": "Ana Hat B şu an sıfır gösteriyor.",
+      "wordTimings": [
+        [
+          164.74,
+          165.055
+        ],
+        [
+          165.055,
+          165.325
+        ],
+        [
+          165.325,
+          165.489
+        ],
+        [
+          165.489,
+          165.71
+        ],
+        [
+          165.71,
+          166.144
+        ],
+        [
+          166.144,
+          166.414
+        ],
+        [
+          166.414,
+          166.771
+        ],
+        [
+          166.771,
+          167.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s59",
+      "startSec": 167.2,
+      "endSec": 168.98,
+      "speaker": "Jim Lovell",
+      "en": "We got a wicked shimmy up here.",
+      "tr": "Yukarıda korkunç bir titreme var.",
+      "wordTimings": [
+        [
+          167.2,
+          167.398
+        ],
+        [
+          167.398,
+          167.64
+        ],
+        [
+          167.64,
+          167.787
+        ],
+        [
+          167.787,
+          168.143
+        ],
+        [
+          168.143,
+          168.499
+        ],
+        [
+          168.499,
+          168.697
+        ],
+        [
+          168.697,
+          168.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s60",
+      "startSec": 169.36,
+      "endSec": 169.88,
+      "speaker": "Mission Control",
+      "en": "Look, I'm GNC.",
+      "tr": "Bakın, ben GNC sorumlusu.",
+      "wordTimings": [
+        [
+          169.36,
+          169.524
+        ],
+        [
+          169.624,
+          169.739
+        ],
+        [
+          169.739,
+          169.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s61",
+      "startSec": 170.2,
+      "endSec": 172.08,
+      "speaker": "Mission Control",
+      "en": "These guys are talking about bangs and shimmies up there.",
+      "tr": "Yukarıda patlamalardan ve şiddetli titremelerden bahsediyorlar.",
+      "wordTimings": [
+        [
+          170.2,
+          170.397
+        ],
+        [
+          170.397,
+          170.571
+        ],
+        [
+          170.571,
+          170.72
+        ],
+        [
+          170.72,
+          170.959
+        ],
+        [
+          170.959,
+          171.156
+        ],
+        [
+          171.156,
+          171.353
+        ],
+        [
+          171.353,
+          171.502
+        ],
+        [
+          171.502,
+          171.761
+        ],
+        [
+          171.761,
+          171.883
+        ],
+        [
+          171.883,
+          172.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-18-s62",
+      "startSec": 172.2,
+      "endSec": 173.5,
+      "speaker": "Mission Control",
+      "en": "It doesn't sound like instrumentation to me.",
+      "tr": "Bu bana hiç gösterge hatası gibi gelmiyor.",
+      "wordTimings": [
+        [
+          172.2,
+          172.318
+        ],
+        [
+          172.318,
+          172.53
+        ],
+        [
+          172.53,
+          172.721
+        ],
+        [
+          172.721,
+          172.89
+        ],
+        [
+          172.89,
+          173.263
+        ],
+        [
+          173.263,
+          173.381
+        ],
+        [
+          173.381,
+          173.5
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-mov-18-c1",
+      "startSec": 34,
+      "endSec": 57.5,
+      "kind": "sfx",
+      "en": "[Swigert flips the cryo-stir switches in quiet cabin]",
+      "tr": "Swigert sessiz kabinde oksijen karıştırma anahtarlarını çevirir"
+    },
+    {
+      "id": "rm-mov-18-c2",
+      "startSec": 58,
+      "endSec": 65.5,
+      "kind": "sfx",
+      "en": "[Violent explosion rocks Apollo 13; master alarm blares]",
+      "tr": "Şiddetli patlama Apollo 13'ü sarsar; ana alarm öter"
+    }
+  ]
+}

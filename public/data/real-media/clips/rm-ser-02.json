@@ -1,0 +1,3091 @@
+{
+  "id": "rm-ser-02",
+  "segments": [
+    {
+      "id": "rm-ser-02-s1",
+      "startSec": 0.94,
+      "endSec": 1.6,
+      "speaker": "Ross",
+      "en": "Hey guys!",
+      "tr": "Selam millet!",
+      "wordTimings": [
+        [
+          0.94,
+          1.245
+        ],
+        [
+          1.245,
+          1.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s2",
+      "startSec": 2.04,
+      "endSec": 2.52,
+      "speaker": "Chandler",
+      "en": "Hey!",
+      "tr": "Selam!",
+      "wordTimings": [
+        [
+          2.04,
+          2.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s3",
+      "startSec": 2.56,
+      "endSec": 3.52,
+      "speaker": "Ross",
+      "en": "What's up?",
+      "tr": "Ne haber?",
+      "wordTimings": [
+        [
+          2.56,
+          3.153
+        ],
+        [
+          3.153,
+          3.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s4",
+      "startSec": 6.77,
+      "endSec": 7.41,
+      "speaker": "Ross",
+      "en": "You know...",
+      "tr": "Bilirsiniz işte...",
+      "wordTimings": [
+        [
+          6.77,
+          7.065
+        ],
+        [
+          7.065,
+          7.41
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s5",
+      "startSec": 8.42,
+      "endSec": 9.16,
+      "speaker": "Monica",
+      "en": "Oh my god!",
+      "tr": "Aman Tanrım!",
+      "wordTimings": [
+        [
+          8.42,
+          8.65
+        ],
+        [
+          8.65,
+          8.88
+        ],
+        [
+          8.88,
+          9.16
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s6",
+      "startSec": 11.08,
+      "endSec": 12.2,
+      "speaker": "Chandler",
+      "en": "What happened to your teeth?",
+      "tr": "Dişlerine ne oldu?",
+      "wordTimings": [
+        [
+          11.08,
+          11.29
+        ],
+        [
+          11.29,
+          11.604
+        ],
+        [
+          11.604,
+          11.751
+        ],
+        [
+          11.751,
+          11.961
+        ],
+        [
+          11.961,
+          12.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s7",
+      "startSec": 12.66,
+      "endSec": 13.88,
+      "speaker": "Ross",
+      "en": "I whitened them.",
+      "tr": "Beyazlattım.",
+      "wordTimings": [
+        [
+          12.66,
+          12.87
+        ],
+        [
+          12.87,
+          13.475
+        ],
+        [
+          13.475,
+          13.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s8",
+      "startSec": 16.74,
+      "endSec": 17.26,
+      "speaker": "Monica",
+      "en": "Really?",
+      "tr": "Gerçekten mi?",
+      "wordTimings": [
+        [
+          16.74,
+          17.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s9",
+      "startSec": 19,
+      "endSec": 19.88,
+      "speaker": "Ross",
+      "en": "What do you think?",
+      "tr": "Ne düşünüyorsunuz?",
+      "wordTimings": [
+        [
+          19,
+          19.238
+        ],
+        [
+          19.238,
+          19.405
+        ],
+        [
+          19.405,
+          19.609
+        ],
+        [
+          19.609,
+          19.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s10",
+      "startSec": 20.8,
+      "endSec": 22.82,
+      "speaker": "Chandler",
+      "en": "I think I shouldn't look directly at them.",
+      "tr": "Doğrudan onlara bakmamam gerektiğini düşünüyorum.",
+      "wordTimings": [
+        [
+          20.8,
+          20.933
+        ],
+        [
+          20.933,
+          21.224
+        ],
+        [
+          21.224,
+          21.357
+        ],
+        [
+          21.357,
+          21.741
+        ],
+        [
+          21.741,
+          21.998
+        ],
+        [
+          21.998,
+          22.382
+        ],
+        [
+          22.382,
+          22.562
+        ],
+        [
+          22.562,
+          22.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s11",
+      "startSec": 24.12,
+      "endSec": 25.44,
+      "speaker": "Ross",
+      "en": "Come on, seriously.",
+      "tr": "Hadi ama, cidden.",
+      "wordTimings": [
+        [
+          24.12,
+          24.477
+        ],
+        [
+          24.477,
+          24.727
+        ],
+        [
+          24.867,
+          25.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s12",
+      "startSec": 27.543,
+      "endSec": 28.043,
+      "speaker": "Ross",
+      "en": "What?",
+      "tr": "Ne?",
+      "wordTimings": [
+        [
+          27.543,
+          28.043
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s13",
+      "startSec": 28.083,
+      "endSec": 29.9,
+      "speaker": "Monica",
+      "en": "They're really, really, really white.",
+      "tr": "Gerçekten, gerçekten, gerçekten çok beyazlar.",
+      "wordTimings": [
+        [
+          28.083,
+          28.397
+        ],
+        [
+          28.397,
+          28.711
+        ],
+        [
+          28.851,
+          29.165
+        ],
+        [
+          29.305,
+          29.619
+        ],
+        [
+          29.619,
+          29.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s14",
+      "startSec": 30.36,
+      "endSec": 31.85,
+      "speaker": "Chandler",
+      "en": "Yeah, what was wrong with your old...",
+      "tr": "Evet, eskilerinin nesi vardı...",
+      "wordTimings": [
+        [
+          30.36,
+          30.557
+        ],
+        [
+          30.697,
+          30.894
+        ],
+        [
+          30.894,
+          31.063
+        ],
+        [
+          31.063,
+          31.286
+        ],
+        [
+          31.286,
+          31.483
+        ],
+        [
+          31.483,
+          31.68
+        ],
+        [
+          31.68,
+          31.85
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s15",
+      "startSec": 32.82,
+      "endSec": 33.54,
+      "speaker": "Chandler",
+      "en": "Human teeth?",
+      "tr": "İnsan dişlerinin?",
+      "wordTimings": [
+        [
+          32.82,
+          33.18
+        ],
+        [
+          33.18,
+          33.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s16",
+      "startSec": 35.5,
+      "endSec": 38.53,
+      "speaker": "Ross",
+      "en": "I did leave the gel on a little longer than it said to.",
+      "tr": "Jeli üzerinde yazdığından biraz daha uzun süre bıraktım.",
+      "wordTimings": [
+        [
+          35.5,
+          35.638
+        ],
+        [
+          35.638,
+          35.867
+        ],
+        [
+          35.867,
+          36.169
+        ],
+        [
+          36.169,
+          36.398
+        ],
+        [
+          36.398,
+          36.627
+        ],
+        [
+          36.627,
+          36.814
+        ],
+        [
+          36.814,
+          36.952
+        ],
+        [
+          36.952,
+          37.288
+        ],
+        [
+          37.288,
+          37.624
+        ],
+        [
+          37.624,
+          37.891
+        ],
+        [
+          37.891,
+          38.078
+        ],
+        [
+          38.078,
+          38.345
+        ],
+        [
+          38.345,
+          38.53
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s17",
+      "startSec": 39.34,
+      "endSec": 39.99,
+      "speaker": "Monica",
+      "en": "How much longer?",
+      "tr": "Ne kadar daha uzun?",
+      "wordTimings": [
+        [
+          39.34,
+          39.519
+        ],
+        [
+          39.519,
+          39.728
+        ],
+        [
+          39.728,
+          39.99
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s18",
+      "startSec": 40.5,
+      "endSec": 41.2,
+      "speaker": "Ross",
+      "en": "A day.",
+      "tr": "Bir gün.",
+      "wordTimings": [
+        [
+          40.5,
+          40.764
+        ],
+        [
+          40.764,
+          41.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s19",
+      "startSec": 43.46,
+      "endSec": 45.38,
+      "speaker": "Monica",
+      "en": "Plus, you know that tonight is your date with Hillary.",
+      "tr": "Üstelik bu akşam Hillary ile buluşman var.",
+      "wordTimings": [
+        [
+          43.46,
+          43.633
+        ],
+        [
+          43.773,
+          43.921
+        ],
+        [
+          43.921,
+          44.094
+        ],
+        [
+          44.094,
+          44.267
+        ],
+        [
+          44.267,
+          44.505
+        ],
+        [
+          44.505,
+          44.626
+        ],
+        [
+          44.626,
+          44.799
+        ],
+        [
+          44.799,
+          44.972
+        ],
+        [
+          44.972,
+          45.145
+        ],
+        [
+          45.145,
+          45.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s20",
+      "startSec": 45.64,
+      "endSec": 47.13,
+      "speaker": "Ross",
+      "en": "I know, that's why I did it.",
+      "tr": "Biliyorum, tam da o yüzden yaptım.",
+      "wordTimings": [
+        [
+          45.64,
+          45.765
+        ],
+        [
+          45.765,
+          46.007
+        ],
+        [
+          46.147,
+          46.421
+        ],
+        [
+          46.421,
+          46.628
+        ],
+        [
+          46.628,
+          46.753
+        ],
+        [
+          46.753,
+          46.96
+        ],
+        [
+          46.96,
+          47.13
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s21",
+      "startSec": 47.46,
+      "endSec": 48.82,
+      "speaker": "Ross",
+      "en": "Come on, are they really that bad?",
+      "tr": "Hadi ama, gerçekten o kadar kötü mü?",
+      "wordTimings": [
+        [
+          47.46,
+          47.643
+        ],
+        [
+          47.643,
+          47.771
+        ],
+        [
+          47.911,
+          48.068
+        ],
+        [
+          48.068,
+          48.251
+        ],
+        [
+          48.251,
+          48.481
+        ],
+        [
+          48.481,
+          48.664
+        ],
+        [
+          48.664,
+          48.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s22",
+      "startSec": 52.12,
+      "endSec": 52.82,
+      "speaker": "Monica",
+      "en": "You'll be fine.",
+      "tr": "İyi olacaksın.",
+      "wordTimings": [
+        [
+          52.12,
+          52.4
+        ],
+        [
+          52.4,
+          52.573
+        ],
+        [
+          52.573,
+          52.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s23",
+      "startSec": 53.2,
+      "endSec": 54.18,
+      "speaker": "Chandler",
+      "en": "Hillary's blind, right?",
+      "tr": "Hillary kör değil mi?",
+      "wordTimings": [
+        [
+          53.2,
+          53.534
+        ],
+        [
+          53.534,
+          53.787
+        ],
+        [
+          53.927,
+          54.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s24",
+      "startSec": 56.08,
+      "endSec": 57.04,
+      "speaker": "Monica",
+      "en": "She will be after tonight.",
+      "tr": "Bu akşamdan sonra olacak.",
+      "wordTimings": [
+        [
+          56.08,
+          56.242
+        ],
+        [
+          56.242,
+          56.431
+        ],
+        [
+          56.431,
+          56.564
+        ],
+        [
+          56.564,
+          56.779
+        ],
+        [
+          56.779,
+          57.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s25",
+      "startSec": 60.46,
+      "endSec": 61.26,
+      "speaker": "Ross",
+      "en": "Oh, hey, Phoebe!",
+      "tr": "Ah, selam Phoebe!",
+      "wordTimings": [
+        [
+          60.46,
+          60.611
+        ],
+        [
+          60.707,
+          60.892
+        ],
+        [
+          60.988,
+          61.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s26",
+      "startSec": 61.38,
+      "endSec": 62.36,
+      "speaker": "Ross",
+      "en": "Phoebe, do you notice anything?",
+      "tr": "Phoebe, bir değişiklik fark ediyor musun?",
+      "wordTimings": [
+        [
+          61.38,
+          61.57
+        ],
+        [
+          61.71,
+          61.816
+        ],
+        [
+          61.816,
+          61.945
+        ],
+        [
+          61.945,
+          62.135
+        ],
+        [
+          62.135,
+          62.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s27",
+      "startSec": 62.86,
+      "endSec": 63.38,
+      "speaker": "Phoebe",
+      "en": "Yeah, your teeth!",
+      "tr": "Evet, dişlerin!",
+      "wordTimings": [
+        [
+          62.86,
+          62.994
+        ],
+        [
+          63.094,
+          63.228
+        ],
+        [
+          63.228,
+          63.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s28",
+      "startSec": 63.56,
+      "endSec": 64.76,
+      "speaker": "Phoebe",
+      "en": "Yes, I saw them from outside.",
+      "tr": "Evet, dışarıdan bile gördüm.",
+      "wordTimings": [
+        [
+          63.56,
+          63.722
+        ],
+        [
+          63.862,
+          63.96
+        ],
+        [
+          63.96,
+          64.122
+        ],
+        [
+          64.122,
+          64.311
+        ],
+        [
+          64.311,
+          64.5
+        ],
+        [
+          64.5,
+          64.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s29",
+      "startSec": 69.375,
+      "endSec": 72.755,
+      "speaker": "Rachel",
+      "en": "Okay, maybe this will make your teeth look less white.",
+      "tr": "Tamam, belki bu dişlerinin biraz daha az beyaz görünmesini sağlar.",
+      "wordTimings": [
+        [
+          69.375,
+          69.687
+        ],
+        [
+          69.827,
+          70.18
+        ],
+        [
+          70.18,
+          70.492
+        ],
+        [
+          70.492,
+          70.804
+        ],
+        [
+          70.804,
+          71.116
+        ],
+        [
+          71.116,
+          71.428
+        ],
+        [
+          71.428,
+          71.781
+        ],
+        [
+          71.781,
+          72.093
+        ],
+        [
+          72.093,
+          72.405
+        ],
+        [
+          72.405,
+          72.755
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s30",
+      "startSec": 76.675,
+      "endSec": 77.195,
+      "speaker": "Rachel",
+      "en": "Nope.",
+      "tr": "Hayır, olmadı.",
+      "wordTimings": [
+        [
+          76.675,
+          77.195
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s31",
+      "startSec": 78.3,
+      "endSec": 84.74,
+      "speaker": "Rachel",
+      "en": "Okay, so our colors that don't work are blue, yellow, green, red, black, white, orange, and purple.",
+      "tr": "Tamam; uymayan renkler mavi, sarı, yeşil, kırmızı, siyah, beyaz, turuncu ve mor.",
+      "wordTimings": [
+        [
+          78.3,
+          78.603
+        ],
+        [
+          78.743,
+          78.955
+        ],
+        [
+          78.955,
+          79.215
+        ],
+        [
+          79.215,
+          79.596
+        ],
+        [
+          79.596,
+          79.899
+        ],
+        [
+          79.899,
+          80.202
+        ],
+        [
+          80.202,
+          80.505
+        ],
+        [
+          80.505,
+          80.765
+        ],
+        [
+          80.765,
+          81.068
+        ],
+        [
+          81.208,
+          81.589
+        ],
+        [
+          81.729,
+          82.072
+        ],
+        [
+          82.212,
+          82.472
+        ],
+        [
+          82.612,
+          82.955
+        ],
+        [
+          83.095,
+          83.438
+        ],
+        [
+          83.578,
+          83.959
+        ],
+        [
+          84.099,
+          84.359
+        ],
+        [
+          84.359,
+          84.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s32",
+      "startSec": 86.59,
+      "endSec": 87.42,
+      "speaker": "Ross",
+      "en": "I don't know what I'm gonna do.",
+      "tr": "Ne yapacağımı bilmiyorum.",
+      "wordTimings": [
+        [
+          86.59,
+          86.661
+        ],
+        [
+          86.661,
+          86.798
+        ],
+        [
+          86.798,
+          86.935
+        ],
+        [
+          86.935,
+          87.072
+        ],
+        [
+          87.072,
+          87.168
+        ],
+        [
+          87.168,
+          87.323
+        ],
+        [
+          87.323,
+          87.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s33",
+      "startSec": 87.63,
+      "endSec": 89,
+      "speaker": "Ross",
+      "en": "The date starts in like an hour.",
+      "tr": "Buluşma bir saat içinde başlıyor.",
+      "wordTimings": [
+        [
+          87.63,
+          87.81
+        ],
+        [
+          87.81,
+          88.02
+        ],
+        [
+          88.02,
+          88.284
+        ],
+        [
+          88.284,
+          88.431
+        ],
+        [
+          88.431,
+          88.641
+        ],
+        [
+          88.641,
+          88.788
+        ],
+        [
+          88.788,
+          89
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s34",
+      "startSec": 90.56,
+      "endSec": 91.08,
+      "speaker": "Rachel",
+      "en": "Hey, Ross.",
+      "tr": "Hey, Ross.",
+      "wordTimings": [
+        [
+          90.56,
+          90.742
+        ],
+        [
+          90.867,
+          91.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s35",
+      "startSec": 91.62,
+      "endSec": 95.26,
+      "speaker": "Rachel",
+      "en": "Maybe if your skin were darker, your teeth wouldn't look so bright.",
+      "tr": "Belki tenin biraz daha koyu olsa dişlerin bu kadar parlamazdı.",
+      "wordTimings": [
+        [
+          91.62,
+          91.936
+        ],
+        [
+          91.936,
+          92.131
+        ],
+        [
+          92.131,
+          92.41
+        ],
+        [
+          92.41,
+          92.689
+        ],
+        [
+          92.689,
+          92.968
+        ],
+        [
+          92.968,
+          93.319
+        ],
+        [
+          93.459,
+          93.738
+        ],
+        [
+          93.738,
+          94.054
+        ],
+        [
+          94.054,
+          94.438
+        ],
+        [
+          94.438,
+          94.717
+        ],
+        [
+          94.717,
+          94.912
+        ],
+        [
+          94.912,
+          95.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s36",
+      "startSec": 95.6,
+      "endSec": 97.88,
+      "speaker": "Ross",
+      "en": "Oh, great. So all I need to do is get some new skin.",
+      "tr": "Ah, harika. Yani tek yapmam gereken yeni bir ten bulmak.",
+      "wordTimings": [
+        [
+          95.6,
+          95.728
+        ],
+        [
+          95.868,
+          96.075
+        ],
+        [
+          96.255,
+          96.383
+        ],
+        [
+          96.383,
+          96.54
+        ],
+        [
+          96.54,
+          96.635
+        ],
+        [
+          96.635,
+          96.818
+        ],
+        [
+          96.818,
+          96.946
+        ],
+        [
+          96.946,
+          97.074
+        ],
+        [
+          97.074,
+          97.202
+        ],
+        [
+          97.202,
+          97.359
+        ],
+        [
+          97.359,
+          97.542
+        ],
+        [
+          97.542,
+          97.699
+        ],
+        [
+          97.699,
+          97.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s37",
+      "startSec": 100.34,
+      "endSec": 103.42,
+      "speaker": "Rachel",
+      "en": "I'm just saying we can put just a little bit of makeup on you.",
+      "tr": "Sadece yüzüne birazcık makyaj yapabileceğimizi söylüyorum.",
+      "wordTimings": [
+        [
+          100.34,
+          100.512
+        ],
+        [
+          100.512,
+          100.758
+        ],
+        [
+          100.758,
+          101.067
+        ],
+        [
+          101.067,
+          101.239
+        ],
+        [
+          101.239,
+          101.45
+        ],
+        [
+          101.45,
+          101.661
+        ],
+        [
+          101.661,
+          101.907
+        ],
+        [
+          101.907,
+          102.035
+        ],
+        [
+          102.035,
+          102.344
+        ],
+        [
+          102.344,
+          102.555
+        ],
+        [
+          102.555,
+          102.727
+        ],
+        [
+          102.727,
+          103.036
+        ],
+        [
+          103.036,
+          103.208
+        ],
+        [
+          103.208,
+          103.42
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s38",
+      "startSec": 103.62,
+      "endSec": 104.43,
+      "speaker": "Ross",
+      "en": "Oh, whoa, whoa.",
+      "tr": "Hop, dur bakalım.",
+      "wordTimings": [
+        [
+          103.62,
+          103.78
+        ],
+        [
+          103.877,
+          104.105
+        ],
+        [
+          104.202,
+          104.43
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s39",
+      "startSec": 105.06,
+      "endSec": 106.84,
+      "speaker": "Ross",
+      "en": "We're not 13 anymore.",
+      "tr": "Artık 13 yaşında değiliz.",
+      "wordTimings": [
+        [
+          105.06,
+          105.512
+        ],
+        [
+          105.512,
+          105.9
+        ],
+        [
+          105.9,
+          106.217
+        ],
+        [
+          106.217,
+          106.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s40",
+      "startSec": 107.8,
+      "endSec": 108.82,
+      "speaker": "Rachel",
+      "en": "Oh.",
+      "tr": "Ah.",
+      "wordTimings": [
+        [
+          107.8,
+          108.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s41",
+      "startSec": 109.6,
+      "endSec": 112.2,
+      "speaker": "Rachel",
+      "en": "Ross, this is the only thing left that has a shot at working.",
+      "tr": "Ross, işe yarama ihtimali kalan tek şey bu.",
+      "wordTimings": [
+        [
+          109.6,
+          109.803
+        ],
+        [
+          109.943,
+          110.146
+        ],
+        [
+          110.146,
+          110.288
+        ],
+        [
+          110.288,
+          110.462
+        ],
+        [
+          110.462,
+          110.665
+        ],
+        [
+          110.665,
+          110.894
+        ],
+        [
+          110.894,
+          111.097
+        ],
+        [
+          111.097,
+          111.3
+        ],
+        [
+          111.3,
+          111.474
+        ],
+        [
+          111.474,
+          111.579
+        ],
+        [
+          111.579,
+          111.782
+        ],
+        [
+          111.782,
+          111.924
+        ],
+        [
+          111.924,
+          112.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s42",
+      "startSec": 112.6,
+      "endSec": 114.28,
+      "speaker": "Ross",
+      "en": "Won't she notice I have makeup on?",
+      "tr": "Makyaj yaptığımı fark etmez mi?",
+      "wordTimings": [
+        [
+          112.6,
+          112.855
+        ],
+        [
+          112.855,
+          113.073
+        ],
+        [
+          113.073,
+          113.394
+        ],
+        [
+          113.394,
+          113.526
+        ],
+        [
+          113.526,
+          113.781
+        ],
+        [
+          113.781,
+          114.102
+        ],
+        [
+          114.102,
+          114.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s43",
+      "startSec": 114.66,
+      "endSec": 116.76,
+      "speaker": "Rachel",
+      "en": "Please, half the guys out there have makeup on.",
+      "tr": "Lütfen, dışarıdaki erkeklerin yarısı makyaj yapıyor.",
+      "wordTimings": [
+        [
+          114.66,
+          114.932
+        ],
+        [
+          115.072,
+          115.288
+        ],
+        [
+          115.288,
+          115.473
+        ],
+        [
+          115.473,
+          115.689
+        ],
+        [
+          115.689,
+          115.874
+        ],
+        [
+          115.874,
+          116.119
+        ],
+        [
+          116.119,
+          116.335
+        ],
+        [
+          116.335,
+          116.607
+        ],
+        [
+          116.607,
+          116.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s44",
+      "startSec": 117.3,
+      "endSec": 117.82,
+      "speaker": "Ross",
+      "en": "What?",
+      "tr": "Ne?",
+      "wordTimings": [
+        [
+          117.3,
+          117.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s45",
+      "startSec": 119.4,
+      "endSec": 120.36,
+      "speaker": "Rachel",
+      "en": "Half the people!",
+      "tr": "İnsanların yarısı demek istedim!",
+      "wordTimings": [
+        [
+          119.4,
+          119.708
+        ],
+        [
+          119.708,
+          119.972
+        ],
+        [
+          119.972,
+          120.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s46",
+      "startSec": 120.48,
+      "endSec": 122.19,
+      "speaker": "Rachel",
+      "en": "I mean, I'll just try it and see.",
+      "tr": "Yani sadece bir deneyip bakalım.",
+      "wordTimings": [
+        [
+          120.48,
+          120.603
+        ],
+        [
+          120.603,
+          120.839
+        ],
+        [
+          120.979,
+          121.181
+        ],
+        [
+          121.181,
+          121.417
+        ],
+        [
+          121.417,
+          121.619
+        ],
+        [
+          121.619,
+          121.784
+        ],
+        [
+          121.784,
+          121.986
+        ],
+        [
+          121.986,
+          122.19
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s47",
+      "startSec": 122.44,
+      "endSec": 124.36,
+      "speaker": "Ross",
+      "en": "No, I am not putting on makeup.",
+      "tr": "Hayır, makyaj falan yapmayacağım.",
+      "wordTimings": [
+        [
+          122.44,
+          122.644
+        ],
+        [
+          122.784,
+          122.935
+        ],
+        [
+          122.935,
+          123.139
+        ],
+        [
+          123.139,
+          123.389
+        ],
+        [
+          123.389,
+          123.79
+        ],
+        [
+          123.79,
+          123.994
+        ],
+        [
+          123.994,
+          124.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s48",
+      "startSec": 125.62,
+      "endSec": 126.14,
+      "speaker": "Phoebe",
+      "en": "Hello.",
+      "tr": "Merhaba.",
+      "wordTimings": [
+        [
+          125.62,
+          126.14
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s49",
+      "startSec": 126.32,
+      "endSec": 128.84,
+      "speaker": "Phoebe",
+      "en": "Okay, Ross, could you put up some of these flyers for me?",
+      "tr": "Tamam Ross, benim için şu el ilanlarını asar mısın?",
+      "wordTimings": [
+        [
+          126.32,
+          126.52
+        ],
+        [
+          126.66,
+          126.86
+        ],
+        [
+          127,
+          127.227
+        ],
+        [
+          127.227,
+          127.399
+        ],
+        [
+          127.399,
+          127.571
+        ],
+        [
+          127.571,
+          127.711
+        ],
+        [
+          127.711,
+          127.911
+        ],
+        [
+          127.911,
+          128.051
+        ],
+        [
+          128.051,
+          128.278
+        ],
+        [
+          128.278,
+          128.53
+        ],
+        [
+          128.53,
+          128.702
+        ],
+        [
+          128.702,
+          128.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s50",
+      "startSec": 129.96,
+      "endSec": 131.02,
+      "speaker": "Phoebe",
+      "en": "No! Demon! Demon!",
+      "tr": "Hayır! İblis! İblis!",
+      "wordTimings": [
+        [
+          129.96,
+          130.15
+        ],
+        [
+          130.277,
+          130.585
+        ],
+        [
+          130.712,
+          131.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s51",
+      "startSec": 138.84,
+      "endSec": 141,
+      "speaker": "Hillary",
+      "en": "And after that, what could I do except become a chef?",
+      "tr": "Ve ondan sonra aşçı olmaktan başka ne yapabilirdim ki?",
+      "wordTimings": [
+        [
+          138.84,
+          139.007
+        ],
+        [
+          139.007,
+          139.227
+        ],
+        [
+          139.227,
+          139.422
+        ],
+        [
+          139.562,
+          139.757
+        ],
+        [
+          139.757,
+          139.977
+        ],
+        [
+          139.977,
+          140.078
+        ],
+        [
+          140.078,
+          140.214
+        ],
+        [
+          140.214,
+          140.459
+        ],
+        [
+          140.459,
+          140.704
+        ],
+        [
+          140.704,
+          140.805
+        ],
+        [
+          140.805,
+          141
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s52",
+      "startSec": 141.94,
+      "endSec": 142.66,
+      "speaker": "Ross",
+      "en": "Mm-hmm.",
+      "tr": "Hı-hı.",
+      "wordTimings": [
+        [
+          141.94,
+          142.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s53",
+      "startSec": 143.56,
+      "endSec": 145.82,
+      "speaker": "Hillary",
+      "en": "And someday soon I hope to open my own restaurant.",
+      "tr": "Ve yakında kendi restoranımı açmayı umuyorum.",
+      "wordTimings": [
+        [
+          143.56,
+          143.759
+        ],
+        [
+          143.759,
+          144.079
+        ],
+        [
+          144.079,
+          144.311
+        ],
+        [
+          144.311,
+          144.432
+        ],
+        [
+          144.432,
+          144.664
+        ],
+        [
+          144.664,
+          144.827
+        ],
+        [
+          144.827,
+          145.059
+        ],
+        [
+          145.059,
+          145.222
+        ],
+        [
+          145.222,
+          145.421
+        ],
+        [
+          145.421,
+          145.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s54",
+      "startSec": 146.22,
+      "endSec": 146.84,
+      "speaker": "Ross",
+      "en": "Mm.",
+      "tr": "Hım.",
+      "wordTimings": [
+        [
+          146.22,
+          146.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s55",
+      "startSec": 148.98,
+      "endSec": 151.23,
+      "speaker": "Hillary",
+      "en": "You know, you're a really great listener.",
+      "tr": "Biliyor musun, gerçekten harika bir dinleyicisin.",
+      "wordTimings": [
+        [
+          148.98,
+          149.225
+        ],
+        [
+          149.225,
+          149.51
+        ],
+        [
+          149.65,
+          149.973
+        ],
+        [
+          149.973,
+          150.121
+        ],
+        [
+          150.121,
+          150.48
+        ],
+        [
+          150.48,
+          150.803
+        ],
+        [
+          150.803,
+          151.23
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s56",
+      "startSec": 151.52,
+      "endSec": 153.8,
+      "speaker": "Hillary",
+      "en": "Most guys I go out with, they just talk and talk.",
+      "tr": "Çıktığım çoğu erkek sadece konuşur da konuşur.",
+      "wordTimings": [
+        [
+          151.52,
+          151.735
+        ],
+        [
+          151.735,
+          151.95
+        ],
+        [
+          151.95,
+          152.062
+        ],
+        [
+          152.062,
+          152.213
+        ],
+        [
+          152.213,
+          152.398
+        ],
+        [
+          152.398,
+          152.613
+        ],
+        [
+          152.753,
+          152.968
+        ],
+        [
+          152.968,
+          153.183
+        ],
+        [
+          153.183,
+          153.398
+        ],
+        [
+          153.398,
+          153.583
+        ],
+        [
+          153.583,
+          153.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s57",
+      "startSec": 154.12,
+      "endSec": 155.28,
+      "speaker": "Ross",
+      "en": "Mm-hmm.",
+      "tr": "Hı-hı.",
+      "wordTimings": [
+        [
+          154.12,
+          155.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s58",
+      "startSec": 157.32,
+      "endSec": 159.38,
+      "speaker": "Hillary",
+      "en": "After a while, it's just like, shut your mouth, you know?",
+      "tr": "Bir süre sonra insanın \"kapa çeneni\" diyesi geliyor, anlarsın ya?",
+      "wordTimings": [
+        [
+          157.32,
+          157.495
+        ],
+        [
+          157.495,
+          157.575
+        ],
+        [
+          157.575,
+          157.75
+        ],
+        [
+          157.89,
+          158.022
+        ],
+        [
+          158.022,
+          158.176
+        ],
+        [
+          158.176,
+          158.33
+        ],
+        [
+          158.47,
+          158.624
+        ],
+        [
+          158.624,
+          158.778
+        ],
+        [
+          158.778,
+          158.953
+        ],
+        [
+          159.093,
+          159.225
+        ],
+        [
+          159.225,
+          159.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s59",
+      "startSec": 159.88,
+      "endSec": 161.73,
+      "speaker": "Ross",
+      "en": "Mm-hmm.",
+      "tr": "Hı-hı.",
+      "wordTimings": [
+        [
+          159.88,
+          161.73
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s60",
+      "startSec": 162.68,
+      "endSec": 164.18,
+      "speaker": "Hillary",
+      "en": "I've probably been talking too much.",
+      "tr": "Muhtemelen çok fazla konuştum.",
+      "wordTimings": [
+        [
+          162.68,
+          162.875
+        ],
+        [
+          162.875,
+          163.215
+        ],
+        [
+          163.215,
+          163.443
+        ],
+        [
+          163.443,
+          163.757
+        ],
+        [
+          163.757,
+          163.952
+        ],
+        [
+          163.952,
+          164.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s61",
+      "startSec": 164.32,
+      "endSec": 165.7,
+      "speaker": "Hillary",
+      "en": "Why don't we talk about you a little bit?",
+      "tr": "Neden biraz da senden bahsetmiyoruz?",
+      "wordTimings": [
+        [
+          164.32,
+          164.465
+        ],
+        [
+          164.465,
+          164.634
+        ],
+        [
+          164.634,
+          164.752
+        ],
+        [
+          164.752,
+          164.921
+        ],
+        [
+          164.921,
+          165.112
+        ],
+        [
+          165.112,
+          165.257
+        ],
+        [
+          165.257,
+          165.345
+        ],
+        [
+          165.345,
+          165.557
+        ],
+        [
+          165.557,
+          165.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s62",
+      "startSec": 165.96,
+      "endSec": 166.6,
+      "speaker": "Ross",
+      "en": "Mmm.",
+      "tr": "Hımm.",
+      "wordTimings": [
+        [
+          165.96,
+          166.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s63",
+      "startSec": 168.58,
+      "endSec": 169.62,
+      "speaker": "Hillary",
+      "en": "Come on, I want to know.",
+      "tr": "Hadi ama, bilmek istiyorum.",
+      "wordTimings": [
+        [
+          168.58,
+          168.763
+        ],
+        [
+          168.763,
+          168.891
+        ],
+        [
+          169.031,
+          169.126
+        ],
+        [
+          169.126,
+          169.309
+        ],
+        [
+          169.309,
+          169.437
+        ],
+        [
+          169.437,
+          169.62
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s64",
+      "startSec": 170,
+      "endSec": 171,
+      "speaker": "Ross",
+      "en": "Mmm.",
+      "tr": "Hımm.",
+      "wordTimings": [
+        [
+          170,
+          171
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s65",
+      "startSec": 174.12,
+      "endSec": 174.64,
+      "speaker": "Ross",
+      "en": "Okay.",
+      "tr": "Tamam.",
+      "wordTimings": [
+        [
+          174.12,
+          174.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s66",
+      "startSec": 174.92,
+      "endSec": 176.58,
+      "speaker": "Ross",
+      "en": "I am from Long Island.",
+      "tr": "Long Island'lıyım.",
+      "wordTimings": [
+        [
+          174.92,
+          175.112
+        ],
+        [
+          175.112,
+          175.372
+        ],
+        [
+          175.372,
+          175.743
+        ],
+        [
+          175.743,
+          176.114
+        ],
+        [
+          176.114,
+          176.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s67",
+      "startSec": 176.88,
+      "endSec": 178.74,
+      "speaker": "Ross",
+      "en": "I came to the city for college.",
+      "tr": "Üniversite için şehre geldim.",
+      "wordTimings": [
+        [
+          176.88,
+          177.033
+        ],
+        [
+          177.033,
+          177.328
+        ],
+        [
+          177.328,
+          177.534
+        ],
+        [
+          177.534,
+          177.787
+        ],
+        [
+          177.787,
+          178.082
+        ],
+        [
+          178.082,
+          178.335
+        ],
+        [
+          178.335,
+          178.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s68",
+      "startSec": 180.56,
+      "endSec": 186.04,
+      "speaker": "Ross",
+      "en": "I have a five-year-old son, and in my spare time I like to read spy novels.",
+      "tr": "Beş yaşında bir oğlum var ve boş zamanlarımda casus romanları okumayı severim.",
+      "wordTimings": [
+        [
+          180.56,
+          180.752
+        ],
+        [
+          180.752,
+          181.122
+        ],
+        [
+          181.122,
+          181.314
+        ],
+        [
+          181.314,
+          181.986
+        ],
+        [
+          181.986,
+          182.303
+        ],
+        [
+          182.443,
+          182.76
+        ],
+        [
+          182.76,
+          183.019
+        ],
+        [
+          183.019,
+          183.278
+        ],
+        [
+          183.278,
+          183.697
+        ],
+        [
+          183.697,
+          184.067
+        ],
+        [
+          184.067,
+          184.259
+        ],
+        [
+          184.259,
+          184.629
+        ],
+        [
+          184.629,
+          184.888
+        ],
+        [
+          184.888,
+          185.258
+        ],
+        [
+          185.258,
+          185.575
+        ],
+        [
+          185.575,
+          186.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s69",
+      "startSec": 186.57,
+      "endSec": 187.7,
+      "speaker": "Ross",
+      "en": "But let's talk more about you.",
+      "tr": "Ama biraz daha senden konuşalım.",
+      "wordTimings": [
+        [
+          186.57,
+          186.736
+        ],
+        [
+          186.736,
+          186.929
+        ],
+        [
+          186.929,
+          187.122
+        ],
+        [
+          187.122,
+          187.315
+        ],
+        [
+          187.315,
+          187.534
+        ],
+        [
+          187.534,
+          187.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s70",
+      "startSec": 188.18,
+      "endSec": 188.7,
+      "speaker": "Ross",
+      "en": "Mm.",
+      "tr": "Hım.",
+      "wordTimings": [
+        [
+          188.18,
+          188.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s71",
+      "startSec": 190.2,
+      "endSec": 194.06,
+      "speaker": "Hillary",
+      "en": "I've had a really good time tonight.",
+      "tr": "Bu akşam gerçekten çok güzel vakit geçirdim.",
+      "wordTimings": [
+        [
+          190.2,
+          190.682
+        ],
+        [
+          190.682,
+          191.164
+        ],
+        [
+          191.164,
+          191.456
+        ],
+        [
+          191.456,
+          192.163
+        ],
+        [
+          192.163,
+          192.725
+        ],
+        [
+          192.725,
+          193.287
+        ],
+        [
+          193.287,
+          194.06
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s72",
+      "startSec": 194.52,
+      "endSec": 195.04,
+      "speaker": "Ross",
+      "en": "Mm.",
+      "tr": "Hım.",
+      "wordTimings": [
+        [
+          194.52,
+          195.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s73",
+      "startSec": 195.14,
+      "endSec": 198.02,
+      "speaker": "Hillary",
+      "en": "You know, I rarely connect with someone this much on the first date.",
+      "tr": "Biliyor musun, ilk buluşmada biriyle nadiren bu kadar iyi anlaşırım.",
+      "wordTimings": [
+        [
+          195.14,
+          195.32
+        ],
+        [
+          195.32,
+          195.529
+        ],
+        [
+          195.669,
+          195.778
+        ],
+        [
+          195.778,
+          196.042
+        ],
+        [
+          196.042,
+          196.331
+        ],
+        [
+          196.331,
+          196.54
+        ],
+        [
+          196.54,
+          196.829
+        ],
+        [
+          196.829,
+          197.038
+        ],
+        [
+          197.038,
+          197.247
+        ],
+        [
+          197.247,
+          197.394
+        ],
+        [
+          197.394,
+          197.574
+        ],
+        [
+          197.574,
+          197.811
+        ],
+        [
+          197.811,
+          198.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s74",
+      "startSec": 198.34,
+      "endSec": 199.02,
+      "speaker": "Ross",
+      "en": "Mm-hmm.",
+      "tr": "Hı-hı.",
+      "wordTimings": [
+        [
+          198.34,
+          199.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s75",
+      "startSec": 199.48,
+      "endSec": 200,
+      "speaker": "Ross",
+      "en": "Mm-hmm.",
+      "tr": "Hı-hı.",
+      "wordTimings": [
+        [
+          199.48,
+          200
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s76",
+      "startSec": 201.14,
+      "endSec": 201.76,
+      "speaker": "Ross",
+      "en": "Me neither.",
+      "tr": "Ben de öyle.",
+      "wordTimings": [
+        [
+          201.14,
+          201.349
+        ],
+        [
+          201.349,
+          201.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s77",
+      "startSec": 204.26,
+      "endSec": 206.4,
+      "speaker": "Ross",
+      "en": "I've had a really good time too, you know?",
+      "tr": "Ben de gerçekten çok iyi vakit geçirdim, biliyor musun?",
+      "wordTimings": [
+        [
+          204.26,
+          204.469
+        ],
+        [
+          204.469,
+          204.678
+        ],
+        [
+          204.678,
+          204.805
+        ],
+        [
+          204.805,
+          205.112
+        ],
+        [
+          205.112,
+          205.356
+        ],
+        [
+          205.356,
+          205.6
+        ],
+        [
+          205.6,
+          205.809
+        ],
+        [
+          205.949,
+          206.158
+        ],
+        [
+          206.158,
+          206.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s78",
+      "startSec": 209.19,
+      "endSec": 210.4,
+      "speaker": "Hillary",
+      "en": "Are you going to eat that bread?",
+      "tr": "O ekmeği yemeyecek misin?",
+      "wordTimings": [
+        [
+          209.19,
+          209.349
+        ],
+        [
+          209.349,
+          209.508
+        ],
+        [
+          209.508,
+          209.718
+        ],
+        [
+          209.718,
+          209.848
+        ],
+        [
+          209.848,
+          210.007
+        ],
+        [
+          210.007,
+          210.192
+        ],
+        [
+          210.192,
+          210.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s79",
+      "startSec": 212.28,
+      "endSec": 213.99,
+      "speaker": "Ross",
+      "en": "I just like the smell.",
+      "tr": "Sadece kokusunu seviyorum.",
+      "wordTimings": [
+        [
+          212.28,
+          212.477
+        ],
+        [
+          212.477,
+          212.856
+        ],
+        [
+          212.856,
+          213.235
+        ],
+        [
+          213.235,
+          213.56
+        ],
+        [
+          213.56,
+          213.99
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s80",
+      "startSec": 215.7,
+      "endSec": 216.46,
+      "speaker": "Ross",
+      "en": "Mmm.",
+      "tr": "Hımm.",
+      "wordTimings": [
+        [
+          215.7,
+          216.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s81",
+      "startSec": 218.02,
+      "endSec": 218.9,
+      "speaker": "Hillary",
+      "en": "You make me laugh.",
+      "tr": "Beni güldürüyorsun.",
+      "wordTimings": [
+        [
+          218.02,
+          218.224
+        ],
+        [
+          218.224,
+          218.462
+        ],
+        [
+          218.462,
+          218.629
+        ],
+        [
+          218.629,
+          218.9
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s82",
+      "startSec": 219.46,
+      "endSec": 219.98,
+      "speaker": "Ross",
+      "en": "Mmm.",
+      "tr": "Hımm.",
+      "wordTimings": [
+        [
+          219.46,
+          219.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s83",
+      "startSec": 221.6,
+      "endSec": 223,
+      "speaker": "Hillary",
+      "en": "Would you like to move over to the couch?",
+      "tr": "Koltukta oturmak ister misin?",
+      "wordTimings": [
+        [
+          221.6,
+          221.789
+        ],
+        [
+          221.789,
+          221.932
+        ],
+        [
+          221.932,
+          222.099
+        ],
+        [
+          222.099,
+          222.216
+        ],
+        [
+          222.216,
+          222.383
+        ],
+        [
+          222.383,
+          222.55
+        ],
+        [
+          222.55,
+          222.667
+        ],
+        [
+          222.667,
+          222.81
+        ],
+        [
+          222.81,
+          223
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s84",
+      "startSec": 224.12,
+      "endSec": 224.86,
+      "speaker": "Ross",
+      "en": "Mmm-hmm.",
+      "tr": "Hı-hı.",
+      "wordTimings": [
+        [
+          224.12,
+          224.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s85",
+      "startSec": 229.74,
+      "endSec": 231.94,
+      "speaker": "Hillary",
+      "en": "Maybe I'll just turn down the lights a little.",
+      "tr": "Belki ışıkları biraz kısarım.",
+      "wordTimings": [
+        [
+          229.74,
+          230.021
+        ],
+        [
+          230.021,
+          230.233
+        ],
+        [
+          230.233,
+          230.481
+        ],
+        [
+          230.481,
+          230.729
+        ],
+        [
+          230.729,
+          230.977
+        ],
+        [
+          230.977,
+          231.189
+        ],
+        [
+          231.189,
+          231.501
+        ],
+        [
+          231.501,
+          231.63
+        ],
+        [
+          231.63,
+          231.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s86",
+      "startSec": 233.04,
+      "endSec": 234.02,
+      "speaker": "Ross",
+      "en": "How about all the way?",
+      "tr": "Tamamen kapatsak nasıl olur?",
+      "wordTimings": [
+        [
+          233.04,
+          233.224
+        ],
+        [
+          233.224,
+          233.467
+        ],
+        [
+          233.467,
+          233.651
+        ],
+        [
+          233.651,
+          233.835
+        ],
+        [
+          233.835,
+          234.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s87",
+      "startSec": 244.02,
+      "endSec": 245.3,
+      "speaker": "Ross",
+      "en": "Wow, cool poster.",
+      "tr": "Vay, havalı poster.",
+      "wordTimings": [
+        [
+          244.02,
+          244.334
+        ],
+        [
+          244.474,
+          244.84
+        ],
+        [
+          244.84,
+          245.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s88",
+      "startSec": 245.92,
+      "endSec": 249.04,
+      "speaker": "Ross",
+      "en": "Or should I say groovy poster?",
+      "tr": "Ya da \"harika poster\" mi demeliyim?",
+      "wordTimings": [
+        [
+          245.92,
+          246.294
+        ],
+        [
+          246.294,
+          246.965
+        ],
+        [
+          246.965,
+          247.242
+        ],
+        [
+          247.242,
+          247.699
+        ],
+        [
+          247.699,
+          248.37
+        ],
+        [
+          248.37,
+          249.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s89",
+      "startSec": 251.28,
+      "endSec": 254.4,
+      "speaker": "Ross",
+      "en": "So, uh, where were we?",
+      "tr": "Eee, nerede kalmıştık?",
+      "wordTimings": [
+        [
+          251.28,
+          251.75
+        ],
+        [
+          251.89,
+          252.36
+        ],
+        [
+          252.5,
+          253.26
+        ],
+        [
+          253.26,
+          253.931
+        ],
+        [
+          253.931,
+          254.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s90",
+      "startSec": 260.02,
+      "endSec": 261.46,
+      "speaker": "Hillary",
+      "en": "Are those your teeth?",
+      "tr": "Onlar senin dişlerin mi?!",
+      "wordTimings": [
+        [
+          260.02,
+          260.32
+        ],
+        [
+          260.32,
+          260.716
+        ],
+        [
+          260.716,
+          261.065
+        ],
+        [
+          261.065,
+          261.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s91",
+      "startSec": 264.94,
+      "endSec": 266.71,
+      "speaker": "Ross",
+      "en": "Oh, you can see them, huh?",
+      "tr": "Ah, görebiliyorsun demek?",
+      "wordTimings": [
+        [
+          264.94,
+          265.144
+        ],
+        [
+          265.284,
+          265.533
+        ],
+        [
+          265.533,
+          265.782
+        ],
+        [
+          265.782,
+          266.031
+        ],
+        [
+          266.031,
+          266.321
+        ],
+        [
+          266.461,
+          266.71
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s92",
+      "startSec": 267.76,
+      "endSec": 269.56,
+      "speaker": "Hillary",
+      "en": "Yes, they're insanely white.",
+      "tr": "Evet, akıl almaz derecede beyazlar!",
+      "wordTimings": [
+        [
+          267.76,
+          268.06
+        ],
+        [
+          268.2,
+          268.641
+        ],
+        [
+          268.641,
+          269.164
+        ],
+        [
+          269.164,
+          269.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s93",
+      "startSec": 269.82,
+      "endSec": 273.59,
+      "speaker": "Ross",
+      "en": "I did that for you.",
+      "tr": "Bunu senin için yaptım.",
+      "wordTimings": [
+        [
+          269.82,
+          270.298
+        ],
+        [
+          270.298,
+          271.088
+        ],
+        [
+          271.088,
+          272.009
+        ],
+        [
+          272.009,
+          272.799
+        ],
+        [
+          272.799,
+          273.59
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s94",
+      "startSec": 274.76,
+      "endSec": 276.22,
+      "speaker": "Hillary",
+      "en": "What's the matter with you?",
+      "tr": "Senin sorunun ne?!",
+      "wordTimings": [
+        [
+          274.76,
+          275.084
+        ],
+        [
+          275.084,
+          275.329
+        ],
+        [
+          275.329,
+          275.689
+        ],
+        [
+          275.689,
+          275.975
+        ],
+        [
+          275.975,
+          276.22
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s95",
+      "startSec": 276.94,
+      "endSec": 277.88,
+      "speaker": "Ross",
+      "en": "What's the matter with me?",
+      "tr": "Benim sorunum neymiş?!",
+      "wordTimings": [
+        [
+          276.94,
+          277.155
+        ],
+        [
+          277.155,
+          277.318
+        ],
+        [
+          277.318,
+          277.557
+        ],
+        [
+          277.557,
+          277.747
+        ],
+        [
+          277.747,
+          277.88
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s96",
+      "startSec": 278,
+      "endSec": 279,
+      "speaker": "Ross",
+      "en": "You've got a black light.",
+      "tr": "Evinde mor ışık var!",
+      "wordTimings": [
+        [
+          278,
+          278.237
+        ],
+        [
+          278.237,
+          278.417
+        ],
+        [
+          278.417,
+          278.526
+        ],
+        [
+          278.526,
+          278.763
+        ],
+        [
+          278.763,
+          279
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s97",
+      "startSec": 279.34,
+      "endSec": 279.86,
+      "speaker": "Ross",
+      "en": "It's 1999.",
+      "tr": "1999 yılındayız!",
+      "wordTimings": [
+        [
+          279.34,
+          279.58
+        ],
+        [
+          279.58,
+          279.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-ser-02-s98",
+      "startSec": 280.4,
+      "endSec": 281.06,
+      "speaker": "Phoebe",
+      "en": "Demon!",
+      "tr": "İblis!",
+      "wordTimings": [
+        [
+          280.4,
+          281.06
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-ser-02-c1",
+      "startSec": 67.57,
+      "endSec": 69.215,
+      "kind": "music",
+      "en": "[Music]",
+      "tr": "Müzik"
+    },
+    {
+      "id": "rm-ser-02-c2",
+      "startSec": 131.5,
+      "endSec": 138.2,
+      "kind": "reaction",
+      "en": "[Dinner table chatter; Ross hides his glowing teeth]",
+      "tr": "Akşam yemeği sohbeti; Ross parlayan dişlerini saklar"
+    },
+    {
+      "id": "rm-ser-02-c3",
+      "startSec": 225.02,
+      "endSec": 227.04,
+      "kind": "music",
+      "en": "[Music]",
+      "tr": "Müzik"
+    },
+    {
+      "id": "rm-ser-02-c4",
+      "startSec": 234.5,
+      "endSec": 243.5,
+      "kind": "reaction",
+      "en": "[Black light clicks on; studio audience bursts into laughter]",
+      "tr": "Mor ışık açılır; stüdyo kahkahalara boğulur"
+    },
+    {
+      "id": "rm-ser-02-c5",
+      "startSec": 255,
+      "endSec": 259.5,
+      "kind": "reaction",
+      "en": "[Audience screams with laughter at Ross's neon teeth]",
+      "tr": "Ross'un neon gibi parlayan dişlerine kahkahalar yükselir"
+    },
+    {
+      "id": "rm-ser-02-c6",
+      "startSec": 284.54,
+      "endSec": 291.459,
+      "kind": "music",
+      "en": "[Music]",
+      "tr": "Müzik"
+    }
+  ]
+}

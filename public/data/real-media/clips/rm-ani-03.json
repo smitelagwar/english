@@ -1,0 +1,1653 @@
+{
+  "id": "rm-ani-03",
+  "segments": [
+    {
+      "id": "rm-ani-03-s1",
+      "startSec": 0.68,
+      "endSec": 1.66,
+      "speaker": "Miles Morales",
+      "en": "Where are those claws?",
+      "tr": "O pençeler de neyin nesi?",
+      "wordTimings": [
+        [
+          0.68,
+          0.941
+        ],
+        [
+          0.941,
+          1.138
+        ],
+        [
+          1.138,
+          1.399
+        ],
+        [
+          1.399,
+          1.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s2",
+      "startSec": 1.96,
+      "endSec": 4,
+      "speaker": "Miles Morales",
+      "en": "Dude, are you sure you're even Spider-Man?",
+      "tr": "Dostum, sen gerçekten Örümcek-Adam olduğuna emin misin?",
+      "wordTimings": [
+        [
+          1.96,
+          2.215
+        ],
+        [
+          2.355,
+          2.574
+        ],
+        [
+          2.574,
+          2.793
+        ],
+        [
+          2.793,
+          3.048
+        ],
+        [
+          3.048,
+          3.337
+        ],
+        [
+          3.337,
+          3.592
+        ],
+        [
+          3.592,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s3",
+      "startSec": 4.98,
+      "endSec": 5.68,
+      "speaker": "Miguel O'Hara",
+      "en": "Are you?",
+      "tr": "Peki ya sen?",
+      "wordTimings": [
+        [
+          4.98,
+          5.33
+        ],
+        [
+          5.33,
+          5.68
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s4",
+      "startSec": 6.18,
+      "endSec": 7.34,
+      "speaker": "Miguel O'Hara",
+      "en": "Who do you think you are?",
+      "tr": "Sen kendini kim sanıyorsun?",
+      "wordTimings": [
+        [
+          6.18,
+          6.369
+        ],
+        [
+          6.369,
+          6.523
+        ],
+        [
+          6.523,
+          6.712
+        ],
+        [
+          6.712,
+          6.962
+        ],
+        [
+          6.962,
+          7.151
+        ],
+        [
+          7.151,
+          7.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s5",
+      "startSec": 7.74,
+      "endSec": 8.26,
+      "speaker": "Miles Morales",
+      "en": "Really?",
+      "tr": "Gerçekten mi?",
+      "wordTimings": [
+        [
+          7.74,
+          8.26
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s6",
+      "startSec": 11.52,
+      "endSec": 13.96,
+      "speaker": "Miles Morales",
+      "en": "My name is Miles Morales.",
+      "tr": "Benim adım Miles Morales.",
+      "wordTimings": [
+        [
+          11.52,
+          11.868
+        ],
+        [
+          11.868,
+          12.365
+        ],
+        [
+          12.365,
+          12.713
+        ],
+        [
+          12.713,
+          13.276
+        ],
+        [
+          13.276,
+          13.96
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s7",
+      "startSec": 20.12,
+      "endSec": 22.02,
+      "speaker": "Miles Morales",
+      "en": "I was bitten by a radioactive spider.",
+      "tr": "Radyoaktif bir örümcek tarafından ısırıldım.",
+      "wordTimings": [
+        [
+          20.12,
+          20.262
+        ],
+        [
+          20.262,
+          20.497
+        ],
+        [
+          20.497,
+          20.842
+        ],
+        [
+          20.842,
+          21.034
+        ],
+        [
+          21.034,
+          21.176
+        ],
+        [
+          21.176,
+          21.674
+        ],
+        [
+          21.674,
+          22.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s8",
+      "startSec": 24.6,
+      "endSec": 27.04,
+      "speaker": "Miles Morales",
+      "en": "I'm pretty sure you know the rest.",
+      "tr": "Gerisini zaten bildiğine oldukça eminim.",
+      "wordTimings": [
+        [
+          24.6,
+          24.856
+        ],
+        [
+          24.856,
+          25.316
+        ],
+        [
+          25.316,
+          25.682
+        ],
+        [
+          25.682,
+          25.996
+        ],
+        [
+          25.996,
+          26.362
+        ],
+        [
+          26.362,
+          26.676
+        ],
+        [
+          26.676,
+          27.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s9",
+      "startSec": 36.62,
+      "endSec": 37.4,
+      "speaker": "Miles Morales",
+      "en": "What's up, man?",
+      "tr": "Ne oluyor dostum?",
+      "wordTimings": [
+        [
+          36.62,
+          36.889
+        ],
+        [
+          36.889,
+          37.056
+        ],
+        [
+          37.196,
+          37.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s10",
+      "startSec": 39.67,
+      "endSec": 40.65,
+      "speaker": "Miles Morales",
+      "en": "We don't get it!",
+      "tr": "Anlamıyoruz!",
+      "wordTimings": [
+        [
+          39.67,
+          39.881
+        ],
+        [
+          39.881,
+          40.182
+        ],
+        [
+          40.182,
+          40.44
+        ],
+        [
+          40.44,
+          40.65
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s11",
+      "startSec": 40.92,
+      "endSec": 41.44,
+      "speaker": "Miguel O'Hara",
+      "en": "You're not going anywhere.",
+      "tr": "Hiçbir yere gitmiyorsun.",
+      "wordTimings": [
+        [
+          40.92,
+          41.048
+        ],
+        [
+          41.048,
+          41.145
+        ],
+        [
+          41.145,
+          41.273
+        ],
+        [
+          41.273,
+          41.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s12",
+      "startSec": 42.32,
+      "endSec": 47.219,
+      "speaker": "Miles Morales",
+      "en": "If you let me go home...",
+      "tr": "Eğer eve gitmeme izin verirsen...",
+      "wordTimings": [
+        [
+          42.32,
+          43.033
+        ],
+        [
+          43.033,
+          43.905
+        ],
+        [
+          43.905,
+          44.777
+        ],
+        [
+          44.777,
+          45.49
+        ],
+        [
+          45.49,
+          46.203
+        ],
+        [
+          46.203,
+          47.219
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s13",
+      "startSec": 47.259,
+      "endSec": 48.076,
+      "speaker": "Miguel O'Hara",
+      "en": "Stop!",
+      "tr": "Dur!",
+      "wordTimings": [
+        [
+          47.259,
+          48.076
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s14",
+      "startSec": 50.9,
+      "endSec": 53,
+      "speaker": "Miguel O'Hara",
+      "en": "Everywhere you go, you're an anomaly!",
+      "tr": "Gittiğin her yerde bir anomalisin!",
+      "wordTimings": [
+        [
+          50.9,
+          51.418
+        ],
+        [
+          51.418,
+          51.677
+        ],
+        [
+          51.677,
+          51.889
+        ],
+        [
+          52.029,
+          52.372
+        ],
+        [
+          52.372,
+          52.584
+        ],
+        [
+          52.584,
+          53
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s15",
+      "startSec": 53.79,
+      "endSec": 55.25,
+      "speaker": "Miles Morales",
+      "en": "Yeah.",
+      "tr": "Evet.",
+      "wordTimings": [
+        [
+          53.79,
+          55.25
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s16",
+      "startSec": 60.9,
+      "endSec": 63,
+      "speaker": "Miguel O'Hara",
+      "en": "You're the original anomaly!",
+      "tr": "Sen asıl anomalisin!",
+      "wordTimings": [
+        [
+          60.9,
+          61.389
+        ],
+        [
+          61.389,
+          61.759
+        ],
+        [
+          61.759,
+          62.404
+        ],
+        [
+          62.404,
+          63
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s17",
+      "startSec": 67.44,
+      "endSec": 67.95,
+      "speaker": "Gwen Stacy",
+      "en": "Miles!",
+      "tr": "Miles!",
+      "wordTimings": [
+        [
+          67.44,
+          67.95
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s18",
+      "startSec": 68.88,
+      "endSec": 72.84,
+      "speaker": "Miguel O'Hara",
+      "en": "The spider that gave you your powers wasn't from your dimension.",
+      "tr": "Sana güçlerini veren örümcek senin boyutundan değildi.",
+      "wordTimings": [
+        [
+          68.88,
+          69.164
+        ],
+        [
+          69.164,
+          69.58
+        ],
+        [
+          69.58,
+          69.911
+        ],
+        [
+          69.911,
+          70.242
+        ],
+        [
+          70.242,
+          70.526
+        ],
+        [
+          70.526,
+          70.857
+        ],
+        [
+          70.857,
+          71.273
+        ],
+        [
+          71.273,
+          71.648
+        ],
+        [
+          71.648,
+          71.979
+        ],
+        [
+          71.979,
+          72.31
+        ],
+        [
+          72.31,
+          72.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s19",
+      "startSec": 74.62,
+      "endSec": 76.36,
+      "speaker": "Miguel O'Hara",
+      "en": "It was never supposed to bite you!",
+      "tr": "Seni asla ısırmaması gerekiyordu!",
+      "wordTimings": [
+        [
+          74.62,
+          74.801
+        ],
+        [
+          74.801,
+          75.022
+        ],
+        [
+          75.022,
+          75.314
+        ],
+        [
+          75.314,
+          75.699
+        ],
+        [
+          75.699,
+          75.88
+        ],
+        [
+          75.88,
+          76.138
+        ],
+        [
+          76.138,
+          76.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s20",
+      "startSec": 77.452,
+      "endSec": 77.952,
+      "speaker": "Gwen Stacy",
+      "en": "Miguel!",
+      "tr": "Miguel!",
+      "wordTimings": [
+        [
+          77.452,
+          77.952
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s21",
+      "startSec": 77.992,
+      "endSec": 82.66,
+      "speaker": "Miguel O'Hara",
+      "en": "There's a world out there with no Spider-Man to protect them because it bit you instead.",
+      "tr": "Dışarıda seni ısırdığı için onu koruyacak Örümcek-Adam'ı olmayan bir dünya var.",
+      "wordTimings": [
+        [
+          77.992,
+          78.349
+        ],
+        [
+          78.349,
+          78.496
+        ],
+        [
+          78.496,
+          78.817
+        ],
+        [
+          78.817,
+          79.06
+        ],
+        [
+          79.06,
+          79.381
+        ],
+        [
+          79.381,
+          79.665
+        ],
+        [
+          79.665,
+          79.864
+        ],
+        [
+          79.864,
+          80.319
+        ],
+        [
+          80.319,
+          80.518
+        ],
+        [
+          80.518,
+          80.909
+        ],
+        [
+          80.909,
+          81.193
+        ],
+        [
+          81.193,
+          81.584
+        ],
+        [
+          81.584,
+          81.783
+        ],
+        [
+          81.783,
+          82.026
+        ],
+        [
+          82.026,
+          82.269
+        ],
+        [
+          82.269,
+          82.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s22",
+      "startSec": 82.66,
+      "endSec": 85.58,
+      "speaker": "Miguel O'Hara",
+      "en": "No! You're not supposed to be Spider-Man!",
+      "tr": "Hayır! Senin Örümcek-Adam olmaman gerekiyordu!",
+      "wordTimings": [
+        [
+          82.66,
+          82.927
+        ],
+        [
+          83.107,
+          83.539
+        ],
+        [
+          83.539,
+          83.866
+        ],
+        [
+          83.866,
+          84.435
+        ],
+        [
+          84.435,
+          84.702
+        ],
+        [
+          84.702,
+          84.969
+        ],
+        [
+          84.969,
+          85.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s23",
+      "startSec": 85.84,
+      "endSec": 87.24,
+      "speaker": "Miles Morales",
+      "en": "You're right. I'm Spider-Man.",
+      "tr": "Haklısın. Ben Örümcek-Adam'ım.",
+      "wordTimings": [
+        [
+          85.84,
+          86.142
+        ],
+        [
+          86.142,
+          86.444
+        ],
+        [
+          86.624,
+          86.811
+        ],
+        [
+          86.811,
+          87.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s24",
+      "startSec": 87.42,
+      "endSec": 88.84,
+      "speaker": "Miguel O'Hara",
+      "en": "You're a mistake. Ah!",
+      "tr": "Sen bir hatasın. Ah!",
+      "wordTimings": [
+        [
+          87.42,
+          87.797
+        ],
+        [
+          87.797,
+          87.97
+        ],
+        [
+          87.97,
+          88.428
+        ],
+        [
+          88.608,
+          88.84
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s25",
+      "startSec": 90.96,
+      "endSec": 94.28,
+      "speaker": "Miguel O'Hara",
+      "en": "If you hadn't been bitten, your Peter Parker would have lived.",
+      "tr": "Eğer sen ısırılmasaydın, kendi Peter Parker'ın yaşayacaktı.",
+      "wordTimings": [
+        [
+          90.96,
+          91.152
+        ],
+        [
+          91.152,
+          91.387
+        ],
+        [
+          91.387,
+          91.697
+        ],
+        [
+          91.697,
+          91.971
+        ],
+        [
+          91.971,
+          92.316
+        ],
+        [
+          92.456,
+          92.73
+        ],
+        [
+          92.73,
+          93.04
+        ],
+        [
+          93.04,
+          93.385
+        ],
+        [
+          93.385,
+          93.695
+        ],
+        [
+          93.695,
+          93.969
+        ],
+        [
+          93.969,
+          94.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s26",
+      "startSec": 94.78,
+      "endSec": 97,
+      "speaker": "Miguel O'Hara",
+      "en": "Instead, he died, saving you.",
+      "tr": "Bunun yerine seni kurtarırken öldü.",
+      "wordTimings": [
+        [
+          94.78,
+          95.295
+        ],
+        [
+          95.435,
+          95.697
+        ],
+        [
+          95.697,
+          96.07
+        ],
+        [
+          96.21,
+          96.68
+        ],
+        [
+          96.68,
+          97
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s27",
+      "startSec": 98.04,
+      "endSec": 100.46,
+      "speaker": "Miguel O'Hara",
+      "en": "He would have stopped the collider before it ever went off.",
+      "tr": "Çarpıştırıcı çalışmadan önce onu durduracaktı.",
+      "wordTimings": [
+        [
+          98.04,
+          98.189
+        ],
+        [
+          98.189,
+          98.43
+        ],
+        [
+          98.43,
+          98.643
+        ],
+        [
+          98.643,
+          98.936
+        ],
+        [
+          98.936,
+          99.118
+        ],
+        [
+          99.118,
+          99.435
+        ],
+        [
+          99.435,
+          99.703
+        ],
+        [
+          99.703,
+          99.852
+        ],
+        [
+          99.852,
+          100.065
+        ],
+        [
+          100.065,
+          100.278
+        ],
+        [
+          100.278,
+          100.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s28",
+      "startSec": 100.8,
+      "endSec": 104.4,
+      "speaker": "Miguel O'Hara",
+      "en": "The Spot wouldn't exist, and none of this would have happened.",
+      "tr": "Spot hiç var olmayacaktı ve bunların hiçbiri yaşanmayacaktı.",
+      "wordTimings": [
+        [
+          100.8,
+          101.057
+        ],
+        [
+          101.057,
+          101.357
+        ],
+        [
+          101.357,
+          101.77
+        ],
+        [
+          101.77,
+          102.109
+        ],
+        [
+          102.249,
+          102.506
+        ],
+        [
+          102.506,
+          102.806
+        ],
+        [
+          102.806,
+          103.016
+        ],
+        [
+          103.016,
+          103.316
+        ],
+        [
+          103.316,
+          103.655
+        ],
+        [
+          103.655,
+          103.955
+        ],
+        [
+          103.955,
+          104.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s29",
+      "startSec": 104.86,
+      "endSec": 109.98,
+      "speaker": "Miguel O'Hara",
+      "en": "Ah! And all this time, I have been the only one holding it all together.",
+      "tr": "Ah! Ve bunca zamandır her şeyi bir arada tutan tek kişi bendim.",
+      "wordTimings": [
+        [
+          104.86,
+          105.099
+        ],
+        [
+          105.279,
+          105.571
+        ],
+        [
+          105.571,
+          105.863
+        ],
+        [
+          105.863,
+          106.204
+        ],
+        [
+          106.204,
+          106.545
+        ],
+        [
+          106.685,
+          106.862
+        ],
+        [
+          106.862,
+          107.203
+        ],
+        [
+          107.203,
+          107.544
+        ],
+        [
+          107.544,
+          107.836
+        ],
+        [
+          107.836,
+          108.177
+        ],
+        [
+          108.177,
+          108.469
+        ],
+        [
+          108.469,
+          108.939
+        ],
+        [
+          108.939,
+          109.178
+        ],
+        [
+          109.178,
+          109.47
+        ],
+        [
+          109.47,
+          109.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s30",
+      "startSec": 111.03,
+      "endSec": 112.095,
+      "speaker": "Miguel O'Hara",
+      "en": "But yeah, go easy on it!",
+      "tr": "Ama tabii, sen keyfine bak!",
+      "wordTimings": [
+        [
+          111.03,
+          111.19
+        ],
+        [
+          111.19,
+          111.376
+        ],
+        [
+          111.516,
+          111.647
+        ],
+        [
+          111.647,
+          111.833
+        ],
+        [
+          111.833,
+          111.964
+        ],
+        [
+          111.964,
+          112.095
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s31",
+      "startSec": 112.105,
+      "endSec": 113.625,
+      "speaker": "Miguel O'Hara",
+      "en": "You don't belong here.",
+      "tr": "Sen buraya ait değilsin.",
+      "wordTimings": [
+        [
+          112.105,
+          112.422
+        ],
+        [
+          112.422,
+          112.791
+        ],
+        [
+          112.791,
+          113.256
+        ],
+        [
+          113.256,
+          113.625
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s32",
+      "startSec": 113.88,
+      "endSec": 115.37,
+      "speaker": "Miguel O'Hara",
+      "en": "You never did. I don't have...",
+      "tr": "Hiçbir zaman olmadın. Ben...",
+      "wordTimings": [
+        [
+          113.88,
+          114.089
+        ],
+        [
+          114.089,
+          114.365
+        ],
+        [
+          114.365,
+          114.574
+        ],
+        [
+          114.754,
+          114.881
+        ],
+        [
+          114.881,
+          115.125
+        ],
+        [
+          115.125,
+          115.37
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s33",
+      "startSec": 115.94,
+      "endSec": 116.46,
+      "speaker": "Miles Morales",
+      "en": "We...",
+      "tr": "Biz...",
+      "wordTimings": [
+        [
+          115.94,
+          116.46
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s34",
+      "startSec": 116.6,
+      "endSec": 117.2,
+      "speaker": "Gwen Stacy",
+      "en": "Miguel, enough!",
+      "tr": "Miguel, yeter artık!",
+      "wordTimings": [
+        [
+          116.6,
+          116.83
+        ],
+        [
+          116.97,
+          117.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s35",
+      "startSec": 117.72,
+      "endSec": 119.08,
+      "speaker": "Gwen Stacy",
+      "en": "This isn't what we talked about!",
+      "tr": "Konuştuğumuz şey bu değildi!",
+      "wordTimings": [
+        [
+          117.72,
+          117.943
+        ],
+        [
+          117.943,
+          118.166
+        ],
+        [
+          118.166,
+          118.389
+        ],
+        [
+          118.389,
+          118.545
+        ],
+        [
+          118.545,
+          118.826
+        ],
+        [
+          118.826,
+          119.08
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s36",
+      "startSec": 120.54,
+      "endSec": 122.02,
+      "speaker": "Miles Morales",
+      "en": "You talked about this?",
+      "tr": "Bunu aranızda konuştunuz mu?",
+      "wordTimings": [
+        [
+          120.54,
+          120.839
+        ],
+        [
+          120.839,
+          121.277
+        ],
+        [
+          121.277,
+          121.672
+        ],
+        [
+          121.672,
+          122.02
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s37",
+      "startSec": 123.58,
+      "endSec": 124.2,
+      "speaker": "Miles Morales",
+      "en": "You knew?",
+      "tr": "Biliyor muydun?",
+      "wordTimings": [
+        [
+          123.58,
+          123.866
+        ],
+        [
+          123.866,
+          124.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s38",
+      "startSec": 126.31,
+      "endSec": 126.82,
+      "speaker": "Peter B. Parker",
+      "en": "Shh!",
+      "tr": "Şşt!",
+      "wordTimings": [
+        [
+          126.31,
+          126.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s39",
+      "startSec": 126.86,
+      "endSec": 128.534,
+      "speaker": "Miles Morales",
+      "en": "You all knew?",
+      "tr": "Hepiniz biliyor muydunuz?",
+      "wordTimings": [
+        [
+          126.86,
+          127.389
+        ],
+        [
+          127.389,
+          127.918
+        ],
+        [
+          127.918,
+          128.534
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s40",
+      "startSec": 128.574,
+      "endSec": 132.48,
+      "speaker": "Gwen Stacy",
+      "en": "I didn't know how to tell you.",
+      "tr": "Sana nasıl söyleyeceğimi bilemedim.",
+      "wordTimings": [
+        [
+          128.574,
+          128.908
+        ],
+        [
+          128.908,
+          129.637
+        ],
+        [
+          129.637,
+          130.281
+        ],
+        [
+          130.281,
+          130.833
+        ],
+        [
+          130.833,
+          131.284
+        ],
+        [
+          131.284,
+          131.928
+        ],
+        [
+          131.928,
+          132.48
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s41",
+      "startSec": 134.92,
+      "endSec": 136.44,
+      "speaker": "Miles Morales",
+      "en": "That's why you never came to see me.",
+      "tr": "Beni hiç görmeye gelmemenin sebebi buydu.",
+      "wordTimings": [
+        [
+          134.92,
+          135.158
+        ],
+        [
+          135.158,
+          135.338
+        ],
+        [
+          135.338,
+          135.518
+        ],
+        [
+          135.518,
+          135.756
+        ],
+        [
+          135.756,
+          135.966
+        ],
+        [
+          135.966,
+          136.113
+        ],
+        [
+          136.113,
+          136.293
+        ],
+        [
+          136.293,
+          136.44
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s42",
+      "startSec": 140.62,
+      "endSec": 141.843,
+      "speaker": "Peter B. Parker",
+      "en": "Miles...",
+      "tr": "Miles...",
+      "wordTimings": [
+        [
+          140.62,
+          141.843
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s43",
+      "startSec": 141.883,
+      "endSec": 148,
+      "speaker": "Miguel O'Hara",
+      "en": "That's exactly what you are.",
+      "tr": "Sen tam olarak osun.",
+      "wordTimings": [
+        [
+          141.883,
+          143.209
+        ],
+        [
+          143.209,
+          144.822
+        ],
+        [
+          144.822,
+          145.993
+        ],
+        [
+          145.993,
+          146.997
+        ],
+        [
+          146.997,
+          148
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s44",
+      "startSec": 148.36,
+      "endSec": 149.38,
+      "speaker": "Miguel O'Hara",
+      "en": "You're just a kid.",
+      "tr": "Sen sadece bir çocuksun.",
+      "wordTimings": [
+        [
+          148.36,
+          148.689
+        ],
+        [
+          148.689,
+          148.98
+        ],
+        [
+          148.98,
+          149.131
+        ],
+        [
+          149.131,
+          149.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s45",
+      "startSec": 149.64,
+      "endSec": 153,
+      "speaker": "Miguel O'Hara",
+      "en": "He has no idea what he's doing!",
+      "tr": "Ne yaptığından haberi bile yok!",
+      "wordTimings": [
+        [
+          149.64,
+          150.017
+        ],
+        [
+          150.017,
+          150.478
+        ],
+        [
+          150.478,
+          150.855
+        ],
+        [
+          150.855,
+          151.393
+        ],
+        [
+          151.393,
+          151.931
+        ],
+        [
+          151.931,
+          152.392
+        ],
+        [
+          152.392,
+          153
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s46",
+      "startSec": 159,
+      "endSec": 162.52,
+      "speaker": "Miles Morales",
+      "en": "Yeah, well, I did lure hundreds of Spider-People away from HQ.",
+      "tr": "Öyle mi, peki yüzlerce Örümcek İnsanı karargâhtan nasıl uzaklaştırdım?",
+      "wordTimings": [
+        [
+          159,
+          159.29
+        ],
+        [
+          159.43,
+          159.72
+        ],
+        [
+          159.86,
+          160.01
+        ],
+        [
+          160.01,
+          160.258
+        ],
+        [
+          160.258,
+          160.548
+        ],
+        [
+          160.548,
+          160.98
+        ],
+        [
+          160.98,
+          161.183
+        ],
+        [
+          161.183,
+          161.738
+        ],
+        [
+          161.738,
+          162.028
+        ],
+        [
+          162.028,
+          162.318
+        ],
+        [
+          162.318,
+          162.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s47",
+      "startSec": 170.08,
+      "endSec": 171.76,
+      "speaker": "Miguel O'Hara",
+      "en": "I guess you got it all planned out.",
+      "tr": "Sanırım her şeyi planlamışsın.",
+      "wordTimings": [
+        [
+          170.08,
+          170.202
+        ],
+        [
+          170.202,
+          170.468
+        ],
+        [
+          170.468,
+          170.669
+        ],
+        [
+          170.669,
+          170.87
+        ],
+        [
+          170.87,
+          171.034
+        ],
+        [
+          171.034,
+          171.235
+        ],
+        [
+          171.235,
+          171.558
+        ],
+        [
+          171.558,
+          171.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s48",
+      "startSec": 173.58,
+      "endSec": 175.66,
+      "speaker": "Miles Morales",
+      "en": "And I'm about to do this.",
+      "tr": "Ve şimdi şunu yapmak üzereyim.",
+      "wordTimings": [
+        [
+          173.58,
+          173.93
+        ],
+        [
+          173.93,
+          174.216
+        ],
+        [
+          174.216,
+          174.679
+        ],
+        [
+          174.679,
+          174.965
+        ],
+        [
+          174.965,
+          175.251
+        ],
+        [
+          175.251,
+          175.66
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s49",
+      "startSec": 181.28,
+      "endSec": 185,
+      "speaker": "Miles Morales",
+      "en": "Everyone keeps telling me how my story is supposed to go.",
+      "tr": "Herkes hikâyemin nasıl gitmesi gerektiğini söyleyip duruyor.",
+      "wordTimings": [
+        [
+          181.28,
+          181.785
+        ],
+        [
+          181.785,
+          182.168
+        ],
+        [
+          182.168,
+          182.634
+        ],
+        [
+          182.634,
+          182.871
+        ],
+        [
+          182.871,
+          183.161
+        ],
+        [
+          183.161,
+          183.398
+        ],
+        [
+          183.398,
+          183.781
+        ],
+        [
+          183.781,
+          184.018
+        ],
+        [
+          184.018,
+          184.523
+        ],
+        [
+          184.523,
+          184.76
+        ],
+        [
+          184.76,
+          185
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s50",
+      "startSec": 186.2,
+      "endSec": 186.76,
+      "speaker": "Miles Morales",
+      "en": "Nah.",
+      "tr": "Yok ya.",
+      "wordTimings": [
+        [
+          186.2,
+          186.76
+        ]
+      ]
+    },
+    {
+      "id": "rm-ani-03-s51",
+      "startSec": 187.46,
+      "endSec": 188.78,
+      "speaker": "Miles Morales",
+      "en": "I'm gonna do my own thing.",
+      "tr": "Ben kendi yolumu çizeceğim.",
+      "wordTimings": [
+        [
+          187.46,
+          187.637
+        ],
+        [
+          187.637,
+          187.923
+        ],
+        [
+          187.923,
+          188.1
+        ],
+        [
+          188.1,
+          188.277
+        ],
+        [
+          188.277,
+          188.494
+        ],
+        [
+          188.494,
+          188.78
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-ani-03-c1",
+      "startSec": 27.5,
+      "endSec": 36,
+      "kind": "music",
+      "en": "[Tense standoff atop the rushing train]",
+      "tr": "Hızla giden trenin tepesinde gergin yüzleşme"
+    }
+  ]
+}

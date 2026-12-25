@@ -1,0 +1,2651 @@
+{
+  "id": "rm-mov-19",
+  "segments": [
+    {
+      "id": "rm-mov-19-s1",
+      "startSec": 0.26,
+      "endSec": 1.842,
+      "speaker": "Steve Wozniak",
+      "en": "Just acknowledge the top guys.",
+      "tr": "Sadece en iyi adamlara haklarını ver.",
+      "wordTimings": [
+        [
+          0.26,
+          0.546
+        ],
+        [
+          0.546,
+          1.065
+        ],
+        [
+          1.065,
+          1.31
+        ],
+        [
+          1.31,
+          1.555
+        ],
+        [
+          1.555,
+          1.842
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s2",
+      "startSec": 1.882,
+      "endSec": 3.464,
+      "speaker": "Steve Jobs",
+      "en": "Have a mimosa and relax.",
+      "tr": "Bir mimoza iç ve rahatla.",
+      "wordTimings": [
+        [
+          1.882,
+          2.214
+        ],
+        [
+          2.214,
+          2.386
+        ],
+        [
+          2.386,
+          2.803
+        ],
+        [
+          2.803,
+          3.088
+        ],
+        [
+          3.088,
+          3.464
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s3",
+      "startSec": 3.504,
+      "endSec": 7.3,
+      "speaker": "Steve Wozniak",
+      "en": "You will not put me off right now, Steve! The top guys...",
+      "tr": "Beni şu an geçiştiremezsin Steve! En iyi adamlar...",
+      "wordTimings": [
+        [
+          3.504,
+          3.776
+        ],
+        [
+          3.776,
+          4.093
+        ],
+        [
+          4.093,
+          4.365
+        ],
+        [
+          4.365,
+          4.637
+        ],
+        [
+          4.637,
+          4.859
+        ],
+        [
+          4.859,
+          5.131
+        ],
+        [
+          5.131,
+          5.49
+        ],
+        [
+          5.49,
+          5.762
+        ],
+        [
+          5.902,
+          6.261
+        ],
+        [
+          6.441,
+          6.713
+        ],
+        [
+          6.713,
+          6.985
+        ],
+        [
+          6.985,
+          7.3
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s4",
+      "startSec": 7.3,
+      "endSec": 13.1,
+      "speaker": "Steve Jobs",
+      "en": "There are no top guys, all right? On the Apple II team, there are no top guys. There are B players.",
+      "tr": "Apple II ekibinde en iyi adamlar diye bir şey yok, tamam mı? Sadece B sınıfı oyuncular var.",
+      "wordTimings": [
+        [
+          7.3,
+          7.602
+        ],
+        [
+          7.602,
+          7.83
+        ],
+        [
+          7.83,
+          8.017
+        ],
+        [
+          8.017,
+          8.245
+        ],
+        [
+          8.245,
+          8.511
+        ],
+        [
+          8.651,
+          8.879
+        ],
+        [
+          8.879,
+          9.181
+        ],
+        [
+          9.361,
+          9.548
+        ],
+        [
+          9.548,
+          9.776
+        ],
+        [
+          9.776,
+          10.078
+        ],
+        [
+          10.078,
+          10.265
+        ],
+        [
+          10.265,
+          10.531
+        ],
+        [
+          10.671,
+          10.973
+        ],
+        [
+          10.973,
+          11.201
+        ],
+        [
+          11.201,
+          11.388
+        ],
+        [
+          11.388,
+          11.616
+        ],
+        [
+          11.616,
+          11.882
+        ],
+        [
+          12.062,
+          12.364
+        ],
+        [
+          12.364,
+          12.592
+        ],
+        [
+          12.592,
+          12.73
+        ],
+        [
+          12.73,
+          13.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s5",
+      "startSec": 13.1,
+      "endSec": 17.876,
+      "speaker": "Steve Jobs",
+      "en": "And B players discourage the A players, and I want A players at Apple.",
+      "tr": "Ve B sınıfı oyuncular A sınıfı oyuncuların hevesini kırar; ben Apple'da A sınıfı oyuncular istiyorum.",
+      "wordTimings": [
+        [
+          13.1,
+          13.398
+        ],
+        [
+          13.398,
+          13.579
+        ],
+        [
+          13.579,
+          14.058
+        ],
+        [
+          14.058,
+          14.653
+        ],
+        [
+          14.653,
+          14.951
+        ],
+        [
+          14.951,
+          15.132
+        ],
+        [
+          15.132,
+          15.611
+        ],
+        [
+          15.751,
+          16.049
+        ],
+        [
+          16.049,
+          16.23
+        ],
+        [
+          16.23,
+          16.578
+        ],
+        [
+          16.578,
+          16.759
+        ],
+        [
+          16.759,
+          17.238
+        ],
+        [
+          17.238,
+          17.482
+        ],
+        [
+          17.482,
+          17.876
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s6",
+      "startSec": 17.916,
+      "endSec": 19.28,
+      "speaker": "Steve Wozniak",
+      "en": "They're not B players!",
+      "tr": "Onlar B sınıfı oyuncular değil!",
+      "wordTimings": [
+        [
+          17.916,
+          18.344
+        ],
+        [
+          18.344,
+          18.635
+        ],
+        [
+          18.635,
+          18.811
+        ],
+        [
+          18.811,
+          19.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s7",
+      "startSec": 19.28,
+      "endSec": 26.34,
+      "speaker": "Steve Jobs",
+      "en": "We are just about 90 days from insolvency, in part because somebody thought the Newton wasn't a box of garbage.",
+      "tr": "İflas etmemize yaklaşık 90 gün kaldı, kısmen birileri Newton'ın çöp kutusu olmadığını sandığı için.",
+      "wordTimings": [
+        [
+          19.28,
+          19.514
+        ],
+        [
+          19.514,
+          19.8
+        ],
+        [
+          19.8,
+          20.133
+        ],
+        [
+          20.133,
+          20.511
+        ],
+        [
+          20.511,
+          20.745
+        ],
+        [
+          20.745,
+          21.078
+        ],
+        [
+          21.078,
+          21.411
+        ],
+        [
+          21.411,
+          21.982
+        ],
+        [
+          22.122,
+          22.356
+        ],
+        [
+          22.356,
+          22.689
+        ],
+        [
+          22.689,
+          23.148
+        ],
+        [
+          23.148,
+          23.646
+        ],
+        [
+          23.646,
+          24.105
+        ],
+        [
+          24.105,
+          24.391
+        ],
+        [
+          24.391,
+          24.81
+        ],
+        [
+          24.81,
+          25.188
+        ],
+        [
+          25.188,
+          25.361
+        ],
+        [
+          25.361,
+          25.647
+        ],
+        [
+          25.647,
+          25.881
+        ],
+        [
+          25.881,
+          26.34
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s8",
+      "startSec": 26.58,
+      "endSec": 27.64,
+      "speaker": "Steve Wozniak",
+      "en": "Could you let me finish?",
+      "tr": "Sözümü bitirmeme izin verir misin?",
+      "wordTimings": [
+        [
+          26.58,
+          26.83
+        ],
+        [
+          26.83,
+          27.019
+        ],
+        [
+          27.019,
+          27.208
+        ],
+        [
+          27.208,
+          27.363
+        ],
+        [
+          27.363,
+          27.64
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s9",
+      "startSec": 27.74,
+      "endSec": 30.86,
+      "speaker": "Steve Jobs",
+      "en": "I'm talking about the little box of garbage you guys designed and shipped.",
+      "tr": "Sizin tasarlayıp piyasaya sürdüğünüz o küçük çöp kutusundan bahsediyorum.",
+      "wordTimings": [
+        [
+          27.74,
+          27.898
+        ],
+        [
+          27.898,
+          28.208
+        ],
+        [
+          28.208,
+          28.463
+        ],
+        [
+          28.463,
+          28.656
+        ],
+        [
+          28.656,
+          28.939
+        ],
+        [
+          28.939,
+          29.132
+        ],
+        [
+          29.132,
+          29.29
+        ],
+        [
+          29.29,
+          29.6
+        ],
+        [
+          29.6,
+          29.793
+        ],
+        [
+          29.793,
+          30.018
+        ],
+        [
+          30.018,
+          30.354
+        ],
+        [
+          30.354,
+          30.547
+        ],
+        [
+          30.547,
+          30.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s10",
+      "startSec": 30.9,
+      "endSec": 32.82,
+      "speaker": "Steve Wozniak",
+      "en": "While I was talking about the Apple II...",
+      "tr": "Bense Apple II'den söz ediyordum...",
+      "wordTimings": [
+        [
+          30.9,
+          31.182
+        ],
+        [
+          31.182,
+          31.311
+        ],
+        [
+          31.311,
+          31.525
+        ],
+        [
+          31.525,
+          31.868
+        ],
+        [
+          31.868,
+          32.15
+        ],
+        [
+          32.15,
+          32.364
+        ],
+        [
+          32.364,
+          32.646
+        ],
+        [
+          32.646,
+          32.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s11",
+      "startSec": 32.82,
+      "endSec": 38.36,
+      "speaker": "Steve Wozniak",
+      "en": "Which is not just a crucial part of this company's history, it is a crucial part of the history of personal computing.",
+      "tr": "Ki Apple II sadece bu şirketin tarihinin değil, kişisel bilgisayar tarihinin de en kritik parçasıdır.",
+      "wordTimings": [
+        [
+          32.82,
+          33.096
+        ],
+        [
+          33.096,
+          33.267
+        ],
+        [
+          33.267,
+          33.476
+        ],
+        [
+          33.476,
+          33.719
+        ],
+        [
+          33.719,
+          33.845
+        ],
+        [
+          33.845,
+          34.18
+        ],
+        [
+          34.18,
+          34.423
+        ],
+        [
+          34.423,
+          34.594
+        ],
+        [
+          34.594,
+          34.837
+        ],
+        [
+          34.837,
+          35.2
+        ],
+        [
+          35.2,
+          35.535
+        ],
+        [
+          35.675,
+          35.846
+        ],
+        [
+          35.846,
+          36.017
+        ],
+        [
+          36.017,
+          36.143
+        ],
+        [
+          36.143,
+          36.478
+        ],
+        [
+          36.478,
+          36.721
+        ],
+        [
+          36.721,
+          36.892
+        ],
+        [
+          36.892,
+          37.101
+        ],
+        [
+          37.101,
+          37.436
+        ],
+        [
+          37.436,
+          37.607
+        ],
+        [
+          37.607,
+          37.97
+        ],
+        [
+          37.97,
+          38.36
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s12",
+      "startSec": 38.36,
+      "endSec": 42.173,
+      "speaker": "Steve Wozniak",
+      "en": "The least you could do, if you're going to downsize these people...",
+      "tr": "Bu insanları işten çıkaracaksan en azından yapabileceğin şey...",
+      "wordTimings": [
+        [
+          38.36,
+          38.617
+        ],
+        [
+          38.617,
+          38.957
+        ],
+        [
+          38.957,
+          39.214
+        ],
+        [
+          39.214,
+          39.554
+        ],
+        [
+          39.554,
+          39.764
+        ],
+        [
+          39.904,
+          40.114
+        ],
+        [
+          40.114,
+          40.454
+        ],
+        [
+          40.454,
+          40.794
+        ],
+        [
+          40.794,
+          41.004
+        ],
+        [
+          41.004,
+          41.452
+        ],
+        [
+          41.452,
+          41.792
+        ],
+        [
+          41.792,
+          42.173
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s13",
+      "startSec": 42.213,
+      "endSec": 44.12,
+      "speaker": "Steve Jobs",
+      "en": "They're gonna live in the biggest...",
+      "tr": "En büyük evlerde yaşayacaklar...",
+      "wordTimings": [
+        [
+          42.213,
+          42.592
+        ],
+        [
+          42.592,
+          42.933
+        ],
+        [
+          42.933,
+          43.234
+        ],
+        [
+          43.234,
+          43.445
+        ],
+        [
+          43.445,
+          43.703
+        ],
+        [
+          43.703,
+          44.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s14",
+      "startSec": 44.12,
+      "endSec": 45.58,
+      "speaker": "Steve Jobs",
+      "en": "Houses of anyone on the unemployment line.",
+      "tr": "İşsizlik kuyruğundaki herkesin sahip olabileceği en büyük evlerde.",
+      "wordTimings": [
+        [
+          44.12,
+          44.359
+        ],
+        [
+          44.359,
+          44.492
+        ],
+        [
+          44.492,
+          44.731
+        ],
+        [
+          44.731,
+          44.864
+        ],
+        [
+          44.864,
+          45.027
+        ],
+        [
+          45.027,
+          45.391
+        ],
+        [
+          45.391,
+          45.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s15",
+      "startSec": 45.92,
+      "endSec": 46.98,
+      "speaker": "Steve Wozniak",
+      "en": "Is to acknowledge them.",
+      "tr": "Onların hakkını teslim etmek.",
+      "wordTimings": [
+        [
+          45.92,
+          46.096
+        ],
+        [
+          46.096,
+          46.272
+        ],
+        [
+          46.272,
+          46.728
+        ],
+        [
+          46.728,
+          46.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s16",
+      "startSec": 47.26,
+      "endSec": 50.1,
+      "speaker": "Steve Wozniak",
+      "en": "Acknowledge them and the Apple II during this launch.",
+      "tr": "Bu lansmanda onları ve Apple II'yi takdir et.",
+      "wordTimings": [
+        [
+          47.26,
+          47.782
+        ],
+        [
+          47.782,
+          48.069
+        ],
+        [
+          48.069,
+          48.315
+        ],
+        [
+          48.315,
+          48.561
+        ],
+        [
+          48.561,
+          48.887
+        ],
+        [
+          48.887,
+          49.088
+        ],
+        [
+          49.088,
+          49.45
+        ],
+        [
+          49.45,
+          49.737
+        ],
+        [
+          49.737,
+          50.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s17",
+      "startSec": 50.34,
+      "endSec": 51.82,
+      "speaker": "Steve Jobs",
+      "en": "This is a new animal.",
+      "tr": "Bu bambaşka bir ürün.",
+      "wordTimings": [
+        [
+          50.34,
+          50.681
+        ],
+        [
+          50.681,
+          50.92
+        ],
+        [
+          50.92,
+          51.097
+        ],
+        [
+          51.097,
+          51.39
+        ],
+        [
+          51.39,
+          51.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s18",
+      "startSec": 51.96,
+      "endSec": 53.92,
+      "speaker": "Steve Wozniak",
+      "en": "This whole place was built by the Apple II.",
+      "tr": "Bütün bu yer Apple II sayesinde kuruldu.",
+      "wordTimings": [
+        [
+          51.96,
+          52.187
+        ],
+        [
+          52.187,
+          52.444
+        ],
+        [
+          52.444,
+          52.701
+        ],
+        [
+          52.701,
+          52.895
+        ],
+        [
+          52.895,
+          53.152
+        ],
+        [
+          53.152,
+          53.311
+        ],
+        [
+          53.311,
+          53.505
+        ],
+        [
+          53.505,
+          53.762
+        ],
+        [
+          53.762,
+          53.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s19",
+      "startSec": 54.24,
+      "endSec": 55.58,
+      "speaker": "Steve Wozniak",
+      "en": "You were built by the Apple II.",
+      "tr": "Sen Apple II sayesinde varsın.",
+      "wordTimings": [
+        [
+          54.24,
+          54.42
+        ],
+        [
+          54.42,
+          54.63
+        ],
+        [
+          54.63,
+          54.868
+        ],
+        [
+          54.868,
+          55.015
+        ],
+        [
+          55.015,
+          55.195
+        ],
+        [
+          55.195,
+          55.433
+        ],
+        [
+          55.433,
+          55.58
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s20",
+      "startSec": 55.68,
+      "endSec": 63.82,
+      "speaker": "Steve Jobs",
+      "en": "As a matter of fact, I was destroyed by the Apple II, and its open system so that hackers and hobbyists could build AM radios or something.",
+      "tr": "Aslına bakarsan Apple II beni mahvetti; açık sistemi sırf bilgisayar meraklıları amatör radyo falan yapsın diye yapılmıştı.",
+      "wordTimings": [
+        [
+          55.68,
+          55.887
+        ],
+        [
+          55.887,
+          56.04
+        ],
+        [
+          56.04,
+          56.412
+        ],
+        [
+          56.412,
+          56.619
+        ],
+        [
+          56.619,
+          56.915
+        ],
+        [
+          57.055,
+          57.208
+        ],
+        [
+          57.208,
+          57.461
+        ],
+        [
+          57.461,
+          57.935
+        ],
+        [
+          57.935,
+          58.142
+        ],
+        [
+          58.142,
+          58.395
+        ],
+        [
+          58.395,
+          58.73
+        ],
+        [
+          58.73,
+          58.937
+        ],
+        [
+          59.077,
+          59.33
+        ],
+        [
+          59.33,
+          59.583
+        ],
+        [
+          59.583,
+          59.879
+        ],
+        [
+          59.879,
+          60.251
+        ],
+        [
+          60.251,
+          60.458
+        ],
+        [
+          60.458,
+          60.754
+        ],
+        [
+          60.754,
+          61.161
+        ],
+        [
+          61.161,
+          61.414
+        ],
+        [
+          61.414,
+          61.888
+        ],
+        [
+          61.888,
+          62.223
+        ],
+        [
+          62.223,
+          62.558
+        ],
+        [
+          62.558,
+          62.765
+        ],
+        [
+          62.765,
+          63.137
+        ],
+        [
+          63.137,
+          63.344
+        ],
+        [
+          63.344,
+          63.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s21",
+      "startSec": 64.12,
+      "endSec": 70,
+      "speaker": "Steve Jobs",
+      "en": "And then it nearly destroyed Apple when you spent all your money on it and developed a grand total of no new products.",
+      "tr": "Ve sonra tüm paranızı ona harcayıp tek bir yeni ürün bile geliştiremeyince neredeyse Apple'ı batırıyordu.",
+      "wordTimings": [
+        [
+          64.12,
+          64.34
+        ],
+        [
+          64.34,
+          64.596
+        ],
+        [
+          64.596,
+          64.776
+        ],
+        [
+          64.776,
+          65.099
+        ],
+        [
+          65.099,
+          65.51
+        ],
+        [
+          65.51,
+          65.8
+        ],
+        [
+          65.8,
+          66.056
+        ],
+        [
+          66.056,
+          66.276
+        ],
+        [
+          66.276,
+          66.566
+        ],
+        [
+          66.566,
+          66.786
+        ],
+        [
+          66.786,
+          67.042
+        ],
+        [
+          67.042,
+          67.332
+        ],
+        [
+          67.332,
+          67.512
+        ],
+        [
+          67.512,
+          67.692
+        ],
+        [
+          67.692,
+          67.912
+        ],
+        [
+          67.912,
+          68.323
+        ],
+        [
+          68.323,
+          68.456
+        ],
+        [
+          68.456,
+          68.746
+        ],
+        [
+          68.746,
+          69.036
+        ],
+        [
+          69.036,
+          69.216
+        ],
+        [
+          69.216,
+          69.396
+        ],
+        [
+          69.396,
+          69.616
+        ],
+        [
+          69.616,
+          70
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s22",
+      "startSec": 71.44,
+      "endSec": 72.94,
+      "speaker": "Steve Wozniak",
+      "en": "The Newton. The little box of garbage.",
+      "tr": "Newton. O küçük çöp kutusu.",
+      "wordTimings": [
+        [
+          71.44,
+          71.598
+        ],
+        [
+          71.598,
+          71.83
+        ],
+        [
+          72.01,
+          72.168
+        ],
+        [
+          72.168,
+          72.4
+        ],
+        [
+          72.4,
+          72.558
+        ],
+        [
+          72.558,
+          72.687
+        ],
+        [
+          72.687,
+          72.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s23",
+      "startSec": 73.16,
+      "endSec": 74.4,
+      "speaker": "Steve Jobs",
+      "en": "You guys came up with the Newton.",
+      "tr": "Newton'ı siz çıkardınız.",
+      "wordTimings": [
+        [
+          73.16,
+          73.319
+        ],
+        [
+          73.319,
+          73.505
+        ],
+        [
+          73.505,
+          73.691
+        ],
+        [
+          73.691,
+          73.821
+        ],
+        [
+          73.821,
+          74.007
+        ],
+        [
+          74.007,
+          74.166
+        ],
+        [
+          74.166,
+          74.4
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s24",
+      "startSec": 74.62,
+      "endSec": 76.28,
+      "speaker": "Steve Jobs",
+      "en": "You really want people to know that?",
+      "tr": "İnsanların bunu bilmesini gerçekten istiyor musun?",
+      "wordTimings": [
+        [
+          74.62,
+          74.821
+        ],
+        [
+          74.821,
+          75.116
+        ],
+        [
+          75.116,
+          75.351
+        ],
+        [
+          75.351,
+          75.646
+        ],
+        [
+          75.646,
+          75.81
+        ],
+        [
+          75.81,
+          76.045
+        ],
+        [
+          76.045,
+          76.28
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s25",
+      "startSec": 79.24,
+      "endSec": 80.1,
+      "speaker": "Steve Jobs",
+      "en": "This is a product launch.",
+      "tr": "Bu bir ürün lansmanı.",
+      "wordTimings": [
+        [
+          79.24,
+          79.417
+        ],
+        [
+          79.417,
+          79.541
+        ],
+        [
+          79.541,
+          79.633
+        ],
+        [
+          79.633,
+          79.877
+        ],
+        [
+          79.877,
+          80.1
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s26",
+      "startSec": 80.94,
+      "endSec": 81.8,
+      "speaker": "Steve Jobs",
+      "en": "Not a luncheon.",
+      "tr": "Öğle yemeği daveti değil.",
+      "wordTimings": [
+        [
+          80.94,
+          81.197
+        ],
+        [
+          81.197,
+          81.353
+        ],
+        [
+          81.353,
+          81.8
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s27",
+      "startSec": 82.62,
+      "endSec": 85.412,
+      "speaker": "Steve Jobs",
+      "en": "And the last thing I want to do is connect the iMac to...",
+      "tr": "Ve yapmak isteyeceğim son şey iMac'i...",
+      "wordTimings": [
+        [
+          82.62,
+          82.83
+        ],
+        [
+          82.83,
+          83.04
+        ],
+        [
+          83.04,
+          83.285
+        ],
+        [
+          83.285,
+          83.562
+        ],
+        [
+          83.562,
+          83.689
+        ],
+        [
+          83.689,
+          83.934
+        ],
+        [
+          83.934,
+          84.106
+        ],
+        [
+          84.106,
+          84.278
+        ],
+        [
+          84.278,
+          84.45
+        ],
+        [
+          84.45,
+          84.787
+        ],
+        [
+          84.787,
+          84.997
+        ],
+        [
+          84.997,
+          85.242
+        ],
+        [
+          85.242,
+          85.412
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s28",
+      "startSec": 85.452,
+      "endSec": 87.6,
+      "speaker": "Steve Wozniak",
+      "en": "The only successful product that this company has ever made.",
+      "tr": "Bu şirketin şimdiye dek yaptığı tek başarılı ürüne bağlamak!",
+      "wordTimings": [
+        [
+          85.452,
+          85.617
+        ],
+        [
+          85.617,
+          85.809
+        ],
+        [
+          85.809,
+          86.138
+        ],
+        [
+          86.138,
+          86.403
+        ],
+        [
+          86.403,
+          86.595
+        ],
+        [
+          86.595,
+          86.787
+        ],
+        [
+          86.787,
+          87.052
+        ],
+        [
+          87.052,
+          87.217
+        ],
+        [
+          87.217,
+          87.409
+        ],
+        [
+          87.409,
+          87.6
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s29",
+      "startSec": 87.6,
+      "endSec": 90.74,
+      "speaker": "Steve Wozniak",
+      "en": "I'm sorry to be blunt, but that happens to be the truth.",
+      "tr": "Açık sözlü olduğum için üzgünüm ama gerçek bu.",
+      "wordTimings": [
+        [
+          87.6,
+          87.791
+        ],
+        [
+          87.791,
+          88.1
+        ],
+        [
+          88.1,
+          88.291
+        ],
+        [
+          88.291,
+          88.482
+        ],
+        [
+          88.482,
+          88.791
+        ],
+        [
+          88.931,
+          89.165
+        ],
+        [
+          89.165,
+          89.438
+        ],
+        [
+          89.438,
+          89.814
+        ],
+        [
+          89.814,
+          90.005
+        ],
+        [
+          90.005,
+          90.196
+        ],
+        [
+          90.196,
+          90.43
+        ],
+        [
+          90.43,
+          90.74
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s30",
+      "startSec": 91.16,
+      "endSec": 92.24,
+      "speaker": "Steve Wozniak",
+      "en": "The Lisa was a failure.",
+      "tr": "Lisa başarısız oldu.",
+      "wordTimings": [
+        [
+          91.16,
+          91.361
+        ],
+        [
+          91.361,
+          91.595
+        ],
+        [
+          91.595,
+          91.796
+        ],
+        [
+          91.796,
+          91.918
+        ],
+        [
+          91.918,
+          92.24
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s31",
+      "startSec": 92.54,
+      "endSec": 94,
+      "speaker": "Steve Wozniak",
+      "en": "The Macintosh was a failure.",
+      "tr": "Macintosh başarısız oldu.",
+      "wordTimings": [
+        [
+          92.54,
+          92.78
+        ],
+        [
+          92.78,
+          93.229
+        ],
+        [
+          93.229,
+          93.469
+        ],
+        [
+          93.469,
+          93.614
+        ],
+        [
+          93.614,
+          94
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s32",
+      "startSec": 95.24,
+      "endSec": 100.86,
+      "speaker": "Steve Wozniak",
+      "en": "I don't like talking like this, but I am tired of being Ringo when I know I was John.",
+      "tr": "Böyle konuşmayı sevmiyorum ama ben John olduğumu bilirken Ringo gibi davranılmasından bıktım.",
+      "wordTimings": [
+        [
+          95.24,
+          95.408
+        ],
+        [
+          95.408,
+          95.731
+        ],
+        [
+          95.731,
+          96.054
+        ],
+        [
+          96.054,
+          96.499
+        ],
+        [
+          96.499,
+          96.822
+        ],
+        [
+          96.822,
+          97.145
+        ],
+        [
+          97.285,
+          97.562
+        ],
+        [
+          97.562,
+          97.73
+        ],
+        [
+          97.73,
+          97.956
+        ],
+        [
+          97.956,
+          98.322
+        ],
+        [
+          98.322,
+          98.548
+        ],
+        [
+          98.548,
+          98.914
+        ],
+        [
+          98.914,
+          99.28
+        ],
+        [
+          99.28,
+          99.603
+        ],
+        [
+          99.603,
+          99.771
+        ],
+        [
+          99.771,
+          100.094
+        ],
+        [
+          100.094,
+          100.262
+        ],
+        [
+          100.262,
+          100.539
+        ],
+        [
+          100.539,
+          100.86
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s33",
+      "startSec": 102.3,
+      "endSec": 103.216,
+      "speaker": "Steve Jobs",
+      "en": "Everybody loves Ringo.",
+      "tr": "Herkes Ringo'yu sever.",
+      "wordTimings": [
+        [
+          102.3,
+          102.68
+        ],
+        [
+          102.68,
+          102.948
+        ],
+        [
+          102.948,
+          103.216
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s34",
+      "startSec": 103.256,
+      "endSec": 105.7,
+      "speaker": "Steve Wozniak",
+      "en": "And I'm tired of being patronized by you.",
+      "tr": "Ben de senin tarafından küçümsenmekten bıktım.",
+      "wordTimings": [
+        [
+          103.256,
+          103.525
+        ],
+        [
+          103.525,
+          103.745
+        ],
+        [
+          103.745,
+          104.1
+        ],
+        [
+          104.1,
+          104.32
+        ],
+        [
+          104.32,
+          104.675
+        ],
+        [
+          104.675,
+          105.212
+        ],
+        [
+          105.212,
+          105.432
+        ],
+        [
+          105.432,
+          105.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s35",
+      "startSec": 108.24,
+      "endSec": 110.82,
+      "speaker": "Steve Jobs",
+      "en": "You think John became John by winning a raffle, Woz?",
+      "tr": "John'un çekiliş kazanarak John olduğunu mu sanıyorsun, Woz?",
+      "wordTimings": [
+        [
+          108.24,
+          108.45
+        ],
+        [
+          108.45,
+          108.727
+        ],
+        [
+          108.727,
+          108.972
+        ],
+        [
+          108.972,
+          109.28
+        ],
+        [
+          109.28,
+          109.525
+        ],
+        [
+          109.525,
+          109.697
+        ],
+        [
+          109.697,
+          110.034
+        ],
+        [
+          110.034,
+          110.161
+        ],
+        [
+          110.161,
+          110.469
+        ],
+        [
+          110.609,
+          110.82
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s36",
+      "startSec": 110.9,
+      "endSec": 114.5,
+      "speaker": "Steve Jobs",
+      "en": "You think he tricked somebody or hit George Harrison over the head?",
+      "tr": "Sence birini kandırarak ya da George Harrison'ın kafasına vurarak mı oldu?",
+      "wordTimings": [
+        [
+          110.9,
+          111.143
+        ],
+        [
+          111.143,
+          111.463
+        ],
+        [
+          111.463,
+          111.661
+        ],
+        [
+          111.661,
+          112.051
+        ],
+        [
+          112.051,
+          112.473
+        ],
+        [
+          112.473,
+          112.671
+        ],
+        [
+          112.671,
+          112.914
+        ],
+        [
+          112.914,
+          113.27
+        ],
+        [
+          113.27,
+          113.692
+        ],
+        [
+          113.692,
+          113.975
+        ],
+        [
+          113.975,
+          114.218
+        ],
+        [
+          114.218,
+          114.5
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s37",
+      "startSec": 114.76,
+      "endSec": 116.56,
+      "speaker": "Steve Jobs",
+      "en": "He was John because he was John.",
+      "tr": "O John'du çünkü öyleydi.",
+      "wordTimings": [
+        [
+          114.76,
+          114.954
+        ],
+        [
+          114.954,
+          115.192
+        ],
+        [
+          115.192,
+          115.469
+        ],
+        [
+          115.469,
+          115.851
+        ],
+        [
+          115.851,
+          116.045
+        ],
+        [
+          116.045,
+          116.283
+        ],
+        [
+          116.283,
+          116.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s38",
+      "startSec": 116.64,
+      "endSec": 119.38,
+      "speaker": "Steve Wozniak",
+      "en": "He was John because he wrote Ticket to Ride.",
+      "tr": "O John'du çünkü \"Ticket to Ride\"ı yazdı.",
+      "wordTimings": [
+        [
+          116.64,
+          116.86
+        ],
+        [
+          116.86,
+          117.129
+        ],
+        [
+          117.129,
+          117.443
+        ],
+        [
+          117.443,
+          117.876
+        ],
+        [
+          117.876,
+          118.096
+        ],
+        [
+          118.096,
+          118.452
+        ],
+        [
+          118.452,
+          118.847
+        ],
+        [
+          118.847,
+          119.067
+        ],
+        [
+          119.067,
+          119.38
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s39",
+      "startSec": 119.62,
+      "endSec": 121,
+      "speaker": "Steve Wozniak",
+      "en": "And I wrote the Apple II.",
+      "tr": "Ve ben de Apple II'yi yazdım.",
+      "wordTimings": [
+        [
+          119.62,
+          119.848
+        ],
+        [
+          119.848,
+          119.986
+        ],
+        [
+          119.986,
+          120.287
+        ],
+        [
+          120.287,
+          120.515
+        ],
+        [
+          120.515,
+          120.816
+        ],
+        [
+          120.816,
+          121
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s40",
+      "startSec": 121.36,
+      "endSec": 122.33,
+      "speaker": "Steve Wozniak",
+      "en": "Everybody knows I built the Apple II.",
+      "tr": "Apple II'yi benim yaptığımı herkes biliyor.",
+      "wordTimings": [
+        [
+          121.36,
+          121.58
+        ],
+        [
+          121.58,
+          121.735
+        ],
+        [
+          121.735,
+          121.806
+        ],
+        [
+          121.806,
+          121.961
+        ],
+        [
+          121.961,
+          122.078
+        ],
+        [
+          122.078,
+          122.233
+        ],
+        [
+          122.233,
+          122.33
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s41",
+      "startSec": 122.54,
+      "endSec": 123.2,
+      "speaker": "Steve Jobs",
+      "en": "Nobody knows.",
+      "tr": "Kimse bilmiyor.",
+      "wordTimings": [
+        [
+          122.54,
+          122.887
+        ],
+        [
+          122.887,
+          123.2
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s42",
+      "startSec": 127.2,
+      "endSec": 130.52,
+      "speaker": "Steve Jobs",
+      "en": "You made a beautiful board, which by the way, you're willing to give out for free.",
+      "tr": "Harika bir devre kartı yaptın, ki bunu da bedavaya dağıtmaya hazırdın.",
+      "wordTimings": [
+        [
+          127.2,
+          127.367
+        ],
+        [
+          127.367,
+          127.562
+        ],
+        [
+          127.562,
+          127.663
+        ],
+        [
+          127.663,
+          127.976
+        ],
+        [
+          127.976,
+          128.197
+        ],
+        [
+          128.337,
+          128.558
+        ],
+        [
+          128.558,
+          128.695
+        ],
+        [
+          128.695,
+          128.862
+        ],
+        [
+          128.862,
+          129.029
+        ],
+        [
+          129.169,
+          129.39
+        ],
+        [
+          129.39,
+          129.659
+        ],
+        [
+          129.659,
+          129.796
+        ],
+        [
+          129.796,
+          129.991
+        ],
+        [
+          129.991,
+          130.158
+        ],
+        [
+          130.158,
+          130.325
+        ],
+        [
+          130.325,
+          130.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s43",
+      "startSec": 130.68,
+      "endSec": 132.12,
+      "speaker": "Steve Jobs",
+      "en": "So don't tell me how you built Apple.",
+      "tr": "O yüzden bana Apple'ı nasıl kurduğunu anlatma.",
+      "wordTimings": [
+        [
+          130.68,
+          130.817
+        ],
+        [
+          130.817,
+          131.012
+        ],
+        [
+          131.012,
+          131.207
+        ],
+        [
+          131.207,
+          131.344
+        ],
+        [
+          131.344,
+          131.511
+        ],
+        [
+          131.511,
+          131.678
+        ],
+        [
+          131.678,
+          131.899
+        ],
+        [
+          131.899,
+          132.12
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s44",
+      "startSec": 133.06,
+      "endSec": 135.56,
+      "speaker": "Steve Jobs",
+      "en": "If it weren't for me, you'd be teaching AP at Homestead High School.",
+      "tr": "Ben olmasaydım Homestead Lisesi'nde ders veriyor olurdun.",
+      "wordTimings": [
+        [
+          133.06,
+          133.19
+        ],
+        [
+          133.19,
+          133.32
+        ],
+        [
+          133.32,
+          133.554
+        ],
+        [
+          133.554,
+          133.714
+        ],
+        [
+          133.714,
+          133.844
+        ],
+        [
+          133.984,
+          134.17
+        ],
+        [
+          134.17,
+          134.3
+        ],
+        [
+          134.3,
+          134.578
+        ],
+        [
+          134.578,
+          134.708
+        ],
+        [
+          134.708,
+          134.838
+        ],
+        [
+          134.838,
+          135.137
+        ],
+        [
+          135.137,
+          135.323
+        ],
+        [
+          135.323,
+          135.56
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s45",
+      "startSec": 135.56,
+      "endSec": 138.54,
+      "speaker": "Steve Wozniak",
+      "en": "These people live and die by your praise.",
+      "tr": "Bu insanlar senin tek bir övgün için yaşıyor.",
+      "wordTimings": [
+        [
+          135.56,
+          135.979
+        ],
+        [
+          135.979,
+          136.444
+        ],
+        [
+          136.444,
+          136.814
+        ],
+        [
+          136.814,
+          137.131
+        ],
+        [
+          137.131,
+          137.448
+        ],
+        [
+          137.448,
+          137.707
+        ],
+        [
+          137.707,
+          138.077
+        ],
+        [
+          138.077,
+          138.54
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s46",
+      "startSec": 138.8,
+      "endSec": 139.52,
+      "speaker": "Steve Wozniak",
+      "en": "So here's your chance.",
+      "tr": "İşte sana fırsat.",
+      "wordTimings": [
+        [
+          138.8,
+          138.923
+        ],
+        [
+          138.923,
+          139.122
+        ],
+        [
+          139.122,
+          139.298
+        ],
+        [
+          139.298,
+          139.52
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s47",
+      "startSec": 139.96,
+      "endSec": 144.04,
+      "speaker": "Steve Wozniak",
+      "en": "Acknowledge that something good happened that you weren't in the room for.",
+      "tr": "Senin odada olmadığın bir yerde de iyi bir şey yapıldığını kabul et.",
+      "wordTimings": [
+        [
+          139.96,
+          140.511
+        ],
+        [
+          140.511,
+          140.814
+        ],
+        [
+          140.814,
+          141.301
+        ],
+        [
+          141.301,
+          141.604
+        ],
+        [
+          141.604,
+          142.057
+        ],
+        [
+          142.057,
+          142.36
+        ],
+        [
+          142.36,
+          142.62
+        ],
+        [
+          142.62,
+          143.002
+        ],
+        [
+          143.002,
+          143.215
+        ],
+        [
+          143.215,
+          143.475
+        ],
+        [
+          143.475,
+          143.778
+        ],
+        [
+          143.778,
+          144.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s48",
+      "startSec": 148.18,
+      "endSec": 148.7,
+      "speaker": "Steve Jobs",
+      "en": "No.",
+      "tr": "Hayır.",
+      "wordTimings": [
+        [
+          148.18,
+          148.7
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s49",
+      "startSec": 149.24,
+      "endSec": 150.72,
+      "speaker": "Steve Wozniak",
+      "en": "Steve, do it.",
+      "tr": "Steve, yap şunu.",
+      "wordTimings": [
+        [
+          149.24,
+          149.839
+        ],
+        [
+          149.979,
+          150.35
+        ],
+        [
+          150.35,
+          150.72
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s50",
+      "startSec": 152.44,
+      "endSec": 153.94,
+      "speaker": "Steve Wozniak",
+      "en": "It's right.",
+      "tr": "Doğru olan bu.",
+      "wordTimings": [
+        [
+          152.44,
+          153.086
+        ],
+        [
+          153.086,
+          153.94
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s51",
+      "startSec": 156.58,
+      "endSec": 158.433,
+      "speaker": "Steve Jobs",
+      "en": "Sorry, but no.",
+      "tr": "Üzgünüm ama hayır.",
+      "wordTimings": [
+        [
+          156.58,
+          157.301
+        ],
+        [
+          157.441,
+          157.987
+        ],
+        [
+          157.987,
+          158.433
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s52",
+      "startSec": 158.473,
+      "endSec": 162.18,
+      "speaker": "Steve Wozniak",
+      "en": "Let me put it another way.",
+      "tr": "Başka türlü söyleyeyim.",
+      "wordTimings": [
+        [
+          158.473,
+          159.067
+        ],
+        [
+          159.067,
+          159.552
+        ],
+        [
+          159.552,
+          160.146
+        ],
+        [
+          160.146,
+          160.631
+        ],
+        [
+          160.631,
+          161.585
+        ],
+        [
+          161.585,
+          162.18
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s53",
+      "startSec": 163.54,
+      "endSec": 169.04,
+      "speaker": "Steve Wozniak",
+      "en": "I don't think there's a man who's done more to advance the democratization that comes with personal computing than I have.",
+      "tr": "Kişisel bilgisayarların demokratikleşmesine benden daha fazla katkı sağlamış bir insan olduğunu sanmıyorum.",
+      "wordTimings": [
+        [
+          163.54,
+          163.669
+        ],
+        [
+          163.669,
+          163.917
+        ],
+        [
+          163.917,
+          164.198
+        ],
+        [
+          164.198,
+          164.51
+        ],
+        [
+          164.51,
+          164.639
+        ],
+        [
+          164.639,
+          164.852
+        ],
+        [
+          164.852,
+          165.1
+        ],
+        [
+          165.1,
+          165.348
+        ],
+        [
+          165.348,
+          165.596
+        ],
+        [
+          165.596,
+          165.77
+        ],
+        [
+          165.77,
+          166.112
+        ],
+        [
+          166.112,
+          166.325
+        ],
+        [
+          166.325,
+          166.873
+        ],
+        [
+          166.873,
+          167.121
+        ],
+        [
+          167.121,
+          167.402
+        ],
+        [
+          167.402,
+          167.65
+        ],
+        [
+          167.65,
+          168.02
+        ],
+        [
+          168.02,
+          168.418
+        ],
+        [
+          168.418,
+          168.666
+        ],
+        [
+          168.666,
+          168.795
+        ],
+        [
+          168.795,
+          169.04
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s54",
+      "startSec": 170.18,
+      "endSec": 171.98,
+      "speaker": "Steve Wozniak",
+      "en": "But you've never had any respect for me.",
+      "tr": "Ama bana hiç saygı duymadın.",
+      "wordTimings": [
+        [
+          170.18,
+          170.379
+        ],
+        [
+          170.379,
+          170.641
+        ],
+        [
+          170.641,
+          170.903
+        ],
+        [
+          170.903,
+          171.102
+        ],
+        [
+          171.102,
+          171.301
+        ],
+        [
+          171.301,
+          171.62
+        ],
+        [
+          171.62,
+          171.819
+        ],
+        [
+          171.819,
+          171.98
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s55",
+      "startSec": 172.1,
+      "endSec": 172.92,
+      "speaker": "Steve Wozniak",
+      "en": "Now, why is that?",
+      "tr": "Peki bunun sebebi ne?",
+      "wordTimings": [
+        [
+          172.1,
+          172.271
+        ],
+        [
+          172.411,
+          172.582
+        ],
+        [
+          172.582,
+          172.722
+        ],
+        [
+          172.722,
+          172.92
+        ]
+      ]
+    },
+    {
+      "id": "rm-mov-19-s56",
+      "startSec": 174.6,
+      "endSec": 177.92,
+      "speaker": "Steve Jobs",
+      "en": "I'd at least consider the possibility that it's because you've never had any for me.",
+      "tr": "En azından bunun senin bana hiç saygı duymamandan kaynaklanabileceğini bir düşün.",
+      "wordTimings": [
+        [
+          174.6,
+          174.75
+        ],
+        [
+          174.75,
+          174.9
+        ],
+        [
+          174.9,
+          175.143
+        ],
+        [
+          175.143,
+          175.463
+        ],
+        [
+          175.463,
+          175.647
+        ],
+        [
+          175.647,
+          176.037
+        ],
+        [
+          176.037,
+          176.252
+        ],
+        [
+          176.252,
+          176.436
+        ],
+        [
+          176.436,
+          176.732
+        ],
+        [
+          176.732,
+          176.975
+        ],
+        [
+          176.975,
+          177.218
+        ],
+        [
+          177.218,
+          177.402
+        ],
+        [
+          177.402,
+          177.586
+        ],
+        [
+          177.586,
+          177.77
+        ],
+        [
+          177.77,
+          177.92
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "rm-mov-19-c1",
+      "startSec": 179,
+      "endSec": 198.5,
+      "kind": "music",
+      "en": "[Heavy silence; Wozniak walks away as launch music swells]",
+      "tr": "Ağır sessizlik; lansman müziği yükselirken Wozniak uzaklaşır"
+    }
+  ]
+}
