@@ -389,7 +389,7 @@ const FocusedCinemaSubtitle = memo(function FocusedCinemaSubtitle({
             />
           </div>
         ) : (
-          <p className="select-text">
+          <p className="select-none [-webkit-touch-callout:none]">
             {tokens.map((tok, tIdx) => {
               if (!tok.isWord) {
                 return <span key={`${segment.id}-p-${tIdx}`}>{tok.raw}</span>;
@@ -413,7 +413,7 @@ const FocusedCinemaSubtitle = memo(function FocusedCinemaSubtitle({
                   }
                   onClick={() => onSeekToWord(index, tok.wordIndex)}
                   className={cn(
-                    "inline cursor-pointer rounded-md -mx-[1.5px] px-[2px] font-sans font-medium hover:bg-teal-500/12 hover:text-teal-800 focus-visible:outline-2 focus-visible:outline-ring dark:hover:bg-teal-400/15 dark:hover:text-teal-200",
+                    "inline cursor-pointer select-none [-webkit-touch-callout:none] rounded-md -mx-[1.5px] px-[2px] font-sans font-medium hover:bg-teal-500/12 hover:text-teal-800 focus-visible:outline-2 focus-visible:outline-ring dark:hover:bg-teal-400/15 dark:hover:text-teal-200",
                     isSpoken
                       ? "bg-teal-600/20 font-semibold text-teal-900 dark:bg-teal-400/25 dark:text-teal-100"
                       : isPassed
@@ -549,7 +549,7 @@ const FullscreenCinemaCaption = memo(function FullscreenCinemaCaption({
           ) : null}
           <p
             className={cn(
-              "pointer-events-auto max-w-[min(92vw,800px)] rounded-lg bg-black/82 px-3.5 py-1.5 text-center font-sans font-medium tracking-[-0.01em] text-white shadow-[0_6px_24px_rgba(0,0,0,0.45)] [text-shadow:0_1px_2px_rgba(0,0,0,0.92)] sm:px-5 sm:py-2",
+              "pointer-events-auto select-none [-webkit-touch-callout:none] max-w-[min(92vw,800px)] rounded-lg bg-black/82 px-3.5 py-1.5 text-center font-sans font-medium tracking-[-0.01em] text-white shadow-[0_6px_24px_rgba(0,0,0,0.45)] [text-shadow:0_1px_2px_rgba(0,0,0,0.92)] sm:px-5 sm:py-2",
               largeFont
                 ? "text-[clamp(16.5px,3vw,30px)] leading-[1.36]"
                 : "text-[clamp(14.5px,2.45vw,25px)] leading-[1.36]"
@@ -579,11 +579,11 @@ const FullscreenCinemaCaption = memo(function FullscreenCinemaCaption({
                     }
                   }}
                   className={cn(
-                    "inline cursor-pointer transition-none focus-visible:outline-2 focus-visible:outline-teal-300 touch-manipulation",
+                    "inline cursor-pointer select-none [-webkit-touch-callout:none] transition-none focus-visible:outline-2 focus-visible:outline-teal-300 touch-manipulation",
                     !wordHighlightEnabled
                       ? "text-white hover:text-teal-200"
                       : wordState === "active"
-                        ? "rounded-[5px] bg-teal-400 px-[4px] -mx-[2px] font-semibold text-zinc-950 [text-shadow:none]"
+                        ? "rounded-[5px] bg-teal-400 px-[4px] -mx-[4px] text-zinc-950 [text-shadow:none]"
                         : wordState === "passed"
                           ? "text-white/58 hover:text-white"
                           : "text-white hover:text-teal-200"

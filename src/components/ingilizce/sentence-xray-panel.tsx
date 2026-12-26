@@ -479,7 +479,7 @@ export const SentenceXrayPanel = memo(function SentenceXrayPanel({
             {/* İngilizce tam cümle */}
             <p
               data-testid="xray-en-sentence"
-              className="text-[17.5px] font-medium leading-[1.7] text-foreground sm:text-[19.5px]"
+              className="select-none [-webkit-touch-callout:none] text-[17.5px] font-medium leading-[1.7] text-foreground sm:text-[19.5px]"
             >
               {analysis.blocks.map((block, idx) => {
                 const toneStyle = TONE_STYLES[block.tone];
@@ -509,7 +509,7 @@ export const SentenceXrayPanel = memo(function SentenceXrayPanel({
                         }
                       }}
                       className={cn(
-                        "inline cursor-pointer rounded-md px-1 -mx-1 py-0.5 text-left underline decoration-[2.5px] underline-offset-[5px] transition-[background-color,color,opacity] duration-150 touch-manipulation focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                        "inline cursor-pointer select-none [-webkit-touch-callout:none] rounded-md px-1 -mx-1 py-0.5 text-left underline decoration-[2.5px] underline-offset-[5px] transition-[background-color,color,opacity] duration-150 touch-manipulation focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
                         isActive
                           ? toneStyle.highlightActive
                           : toneStyle.underlineIdle,
@@ -527,7 +527,7 @@ export const SentenceXrayPanel = memo(function SentenceXrayPanel({
             {analysis.turkishSentence ? (
               <p
                 data-testid="xray-tr-sentence"
-                className="mt-3.5 border-t border-border/50 pt-3.5 text-[15px] leading-[1.7] text-foreground/82 sm:text-[16px]"
+                className="mt-3.5 select-none [-webkit-touch-callout:none] border-t border-border/50 pt-3.5 text-[15px] leading-[1.7] text-foreground/82 sm:text-[16px]"
               >
                 {analysis.turkishSegments.map((seg, segIdx) => {
                   if (seg.blockIndex === null) {
@@ -573,7 +573,7 @@ export const SentenceXrayPanel = memo(function SentenceXrayPanel({
                         }
                       }}
                       className={cn(
-                        "inline cursor-pointer rounded-md px-0.5 -mx-0.5 py-0.5 text-left underline decoration-[2px] underline-offset-[5px] transition-[background-color,color,opacity] duration-150 touch-manipulation focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                        "inline cursor-pointer select-none [-webkit-touch-callout:none] rounded-md px-0.5 -mx-0.5 py-0.5 text-left underline decoration-[2px] underline-offset-[5px] transition-[background-color,color,opacity] duration-150 touch-manipulation focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
                         isActive
                           ? toneStyle.highlightActive
                           : toneStyle.underlineIdle,

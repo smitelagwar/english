@@ -641,5 +641,58 @@ test("ensureTerminalPunctuation never appends a duplicate period after closing q
   }
 });
 
+test("lowercaseEnglishClauseStart lowercases plural agent nouns (Taxpayers), prefixed/hyphenated words, and keeps proper nouns/codes intact", () => {
+  const index = getWeakContextCorpusIndex(realBundle);
+  const { lemmaToItemIds } = index;
+
+  assert.equal(
+    lowercaseEnglishClauseStart("Taxpayers grew frustrated by the convoluted rebate form.", lemmaToItemIds),
+    "taxpayers grew frustrated by the convoluted rebate form"
+  );
+  assert.equal(
+    lowercaseEnglishClauseStart("Auditors remained mystified by the receipts.", lemmaToItemIds),
+    "auditors remained mystified by the receipts"
+  );
+  assert.equal(
+    lowercaseEnglishClauseStart("Commuters made their displeasure clear.", lemmaToItemIds),
+    "commuters made their displeasure clear"
+  );
+  assert.equal(
+    lowercaseEnglishClauseStart("Pre-exam nerves made her hands tremble.", lemmaToItemIds),
+    "pre-exam nerves made her hands tremble"
+  );
+  assert.equal(
+    lowercaseEnglishClauseStart("Unread newsletters accumulate quickly.", lemmaToItemIds),
+    "unread newsletters accumulate quickly"
+  );
+  assert.equal(
+    lowercaseEnglishClauseStart("Look! Gray smoke is rising.", lemmaToItemIds),
+    "look! Gray smoke is rising"
+  );
+
+  // Özel isimler, zamir "I", kısaltmalar ve seviye kodları korunmalı
+  assert.equal(
+    lowercaseEnglishClauseStart("B1 marks the intermediate stage.", lemmaToItemIds),
+    "B1 marks the intermediate stage"
+  );
+  assert.equal(
+    lowercaseEnglishClauseStart("Boston commuters loved the new train.", lemmaToItemIds),
+    "Boston commuters loved the new train"
+  );
+  assert.equal(
+    lowercaseEnglishClauseStart("Thompson arrived early.", lemmaToItemIds),
+    "Thompson arrived early"
+  );
+  assert.equal(
+    lowercaseEnglishClauseStart("Mr. Rogers greeted the students.", lemmaToItemIds),
+    "Mr. Rogers greeted the students"
+  );
+  assert.equal(
+    lowercaseEnglishClauseStart("I want to check the updates.", lemmaToItemIds),
+    "I want to check the updates"
+  );
+});
+
+
 
 

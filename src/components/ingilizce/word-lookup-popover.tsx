@@ -731,6 +731,13 @@ export function WordLookupProvider({
       ) {
         return;
       }
+      if (target.closest('[data-range-surface="true"]')) {
+        try {
+          window.getSelection()?.removeAllRanges();
+        } catch {
+          // Tarayıcı ortamında güvenli yoksay
+        }
+      }
       closeLookup();
     };
 
@@ -1703,11 +1710,11 @@ export const InteractiveSentence = memo(function InteractiveSentence({
     const isStart = !activeRangeInfo.set.has(wordIndex - 1);
     const isEnd = !activeRangeInfo.set.has(wordIndex + 1);
     return cn(
-      "bg-amber-500/24 text-amber-950 no-underline py-[1px] dark:bg-amber-400/26 dark:text-amber-100",
-      isStart && isEnd && "rounded-[6px] px-[3px] -mx-[1px] ring-1 ring-amber-500/55 dark:ring-amber-400/65",
-      isStart && !isEnd && "rounded-l-[6px] rounded-r-none pl-[3px] -ml-[2px] pr-[1px] mr-0",
-      !isStart && isEnd && "rounded-r-[6px] rounded-l-none pr-[3px] -mr-[2px] pl-[1px] ml-0",
-      !isStart && !isEnd && "rounded-none px-[1px] mx-0"
+      "bg-amber-500/24 text-amber-950 no-underline py-[1px] -my-[1px] dark:bg-amber-400/26 dark:text-amber-100",
+      isStart && isEnd && "rounded-[6px] px-[3px] -mx-[3px] ring-1 ring-amber-500/55 dark:ring-amber-400/65",
+      isStart && !isEnd && "rounded-l-[6px] rounded-r-none pl-[3px] -ml-[3px] pr-0 mr-0",
+      !isStart && isEnd && "rounded-r-[6px] rounded-l-none pr-[3px] -mr-[3px] pl-0 ml-0",
+      !isStart && !isEnd && "rounded-none px-0 mx-0"
     );
   };
 
@@ -1831,7 +1838,10 @@ export const InteractiveSentence = memo(function InteractiveSentence({
     <span
       data-range-surface="true"
       onPointerDown={handleSurfacePointerDown}
-      className={cn(isRangeLocked && "select-none touch-none")}
+      className={cn(
+        "select-none [-webkit-touch-callout:none]",
+        isRangeLocked && "touch-none"
+      )}
     >
       {segments.map((seg, segIdx) => {
         if (seg.kind === "rangeGroup") {
@@ -1842,7 +1852,7 @@ export const InteractiveSentence = memo(function InteractiveSentence({
               data-range-live={liveRange ? "true" : undefined}
               data-selection-tone="target"
               className={cn(
-                "inline rounded-[6px] px-[3px] -mx-[1px] py-[0.5px] font-medium no-underline transition-[background-color,color,box-shadow] duration-150 [box-decoration-break:clone]",
+                "inline select-none rounded-[6px] px-[3px] -mx-[3px] py-[0.5px] -my-[0.5px] no-underline transition-[background-color,color,box-shadow] duration-150 [box-decoration-break:clone]",
                 SELECTION_TONE_CLASS.target,
                 liveRange &&
                   "ring-[1.5px] ring-amber-500/80 shadow-[0_0_0_2px_rgba(245,158,11,0.16)] dark:ring-amber-400/85"
@@ -2288,7 +2298,9 @@ export const InteractiveSentence = memo(function InteractiveSentence({
                 "opacity-48",
               isSelected &&
                 cn(
-                  "px-[3px] -mx-[1px] py-[0.5px]",
+                  onlyColorTargets && token.isHighlighted
+                    ? undefined
+                    : "px-[3px] -mx-[3px] py-[0.5px] -my-[0.5px]",
                   SELECTION_TONE_CLASS[selectionTone]
                 ),
               isWordInRange && getRangeEdgeClass(token.wordIndex)
@@ -2652,7 +2664,10 @@ export const AlignedTurkishSentence = memo(function AlignedTurkishSentence({
     <span
       data-range-surface="true"
       onPointerDown={handleSurfacePointerDown}
-      className={cn(isRangeLocked && "select-none touch-none")}
+      className={cn(
+        "select-none [-webkit-touch-callout:none]",
+        isRangeLocked && "touch-none"
+      )}
     >
       {segments.map((seg, segIdx) => {
         if (seg.kind === "highlighted-group") {
@@ -2663,7 +2678,7 @@ export const AlignedTurkishSentence = memo(function AlignedTurkishSentence({
               data-range-live={liveRange ? "true" : undefined}
               data-tr-tone={toneAttr}
               className={cn(
-                "inline rounded-[6px] px-[3px] -mx-[1px] py-[0.5px] font-medium transition-[background-color,color,box-shadow] duration-150 [box-decoration-break:clone]",
+                "inline select-none rounded-[6px] px-[3px] -mx-[3px] py-[0.5px] -my-[0.5px] transition-[background-color,color,box-shadow] duration-150 [box-decoration-break:clone]",
                 toneClass,
                 liveRange &&
                   "ring-[1.5px] ring-amber-500/80 shadow-[0_0_0_2px_rgba(245,158,11,0.16)] dark:ring-amber-400/85"

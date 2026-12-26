@@ -1473,11 +1473,14 @@ function stripTrailingPeriod(text: string): string {
 }
 
 const COMMON_EN_DERIVATIONAL_SUFFIX_RE =
-  /(?:ive|al|als|ic|ics|ous|ful|less|able|ible|tions?|sions?|ments?|ness|ity|ities|ists?|isms?|ants?|ents?|ships?|hoods?|ary|ory|ery|ate|ify|ize|ise|ings?|ed|ly)$/i;
+  /(?:ive|al|als|ic|ics|ous|ful|less|ables?|ibles?|tions?|sions?|ments?|ness|ity|ities|ists?|isms?|ants?|ents?|ships?|hoods?|ary|ory|ery|ate|ify|ize|ise|ings?|ed|ly|ers|ors|arians?)$/i;
+
+const COMMON_EN_PREFIX_RE =
+  /^(?:un|re|pre|non|sub|anti|over|under|out|mis|ultra|multi|semi|inter|super|micro|macro|auto|co)(.+)$/i;
 
 /**
  * Bir İngilizce yan cümleyi bağlaç sonrasına eklerken ilk harfi akıllıca küçültür;
- * "I", "I'm", kısaltmalar (NASA, CEO) ve özel isimleri (Boston, Sarah, Mark, Monday) ASLA küçültmez.
+ * "I", "I'm", kısaltmalar (NASA, CEO, B1) ve özel isimleri (Boston, Sarah, Mark, Monday) ASLA küçültmez.
  */
 export function lowercaseEnglishClauseStart(
   clauseWithOrWithoutPeriod: string,
@@ -1487,14 +1490,17 @@ export function lowercaseEnglishClauseStart(
   if (!s) return s;
 
   const firstSpace = s.search(/[\s,]/);
-  const firstWord = firstSpace === -1 ? s : s.slice(0, firstSpace);
+  const rawFirstWord = firstSpace === -1 ? s : s.slice(0, firstSpace);
+  const firstWord = rawFirstWord.replace(/[?!:;]+$/, "");
+  if (!firstWord) return s;
 
   // "I", "I'm", "I've", "I'll", "I'd"
   if (firstWord === "I" || /^I['’]/.test(firstWord)) return s;
 
-  // Tamamı büyük kısaltma (NASA, US, UK, AI, TV) veya ünvan (Mr., Dr.)
+  // Tamamı büyük kısaltma (NASA, US, UK, AI, TV), seviye/kod (B1, C2) veya ünvan (Mr., Dr.)
   if (
     /^[A-Z]{2,}$/.test(firstWord) ||
+    /\d/.test(firstWord) ||
     /^(?:Mr|Mrs|Ms|Dr|Prof)\.$/.test(firstWord)
   ) {
     return s;
@@ -1506,19 +1512,35 @@ export function lowercaseEnglishClauseStart(
   // İkinci karakter büyükse (ör. iPhone, McDonald's) koru
   if (firstWord.length > 1 && /[A-Z]/.test(firstWord[1])) return s;
 
-  // Tireli bileşik kelimeler (ör. "Human-rights", "Long-term", "Small-scale"): ilk parçaya bak
-  const firstPart = cleanLower.includes("-")
-    ? cleanLower.split("-")[0]
-    : cleanLower;
+  // Tireli bileşik kelimeler (ör. "Human-rights", "Pre-exam", "Sixteenth-century")
+  const hyphenParts = cleanLower.includes("-") ? cleanLower.split("-") : [cleanLower];
+  const firstPart = hyphenParts[0];
+  const secondPart = hyphenParts.length > 1 ? hyphenParts[1] : "";
   if (PROPER_NOUN_STARTERS.has(firstPart)) return s;
+
+  const hasLexiconMatch = (token: string): boolean =>
+    token.length >= 2 &&
+    getTokenBaseCandidates(token).some((cand) => lemmaToItemIds.has(cand));
+
+  // Standart İngilizce önekli sözlük kelimesi (ör. "Unread", "Reuse", "Restart", "Ultrasound")
+  const prefixMatch = firstPart.match(COMMON_EN_PREFIX_RE);
+  const hasPrefixedLexiconMatch = Boolean(
+    prefixMatch &&
+      prefixMatch[1].length >= 3 &&
+      !PROPER_NOUN_STARTERS.has(prefixMatch[1]) &&
+      hasLexiconMatch(prefixMatch[1])
+  );
 
   // Genel İngilizce işlev kelimesi, 9.700 kelimelik sözlük veya tipik İngilizce türetim eki varsa küçült
   const isKnownCommon =
     FUNCTION_WORDS.has(cleanLower) ||
     FUNCTION_WORDS.has(firstPart) ||
-    getTokenBaseCandidates(cleanLower).some((cand) => lemmaToItemIds.has(cand)) ||
-    (firstPart !== cleanLower &&
-      getTokenBaseCandidates(firstPart).some((cand) => lemmaToItemIds.has(cand))) ||
+    hasLexiconMatch(cleanLower) ||
+    (firstPart !== cleanLower && hasLexiconMatch(firstPart)) ||
+    (secondPart.length >= 3 &&
+      !PROPER_NOUN_STARTERS.has(secondPart) &&
+      hasLexiconMatch(secondPart)) ||
+    hasPrefixedLexiconMatch ||
     (firstPart.length >= 6 && COMMON_EN_DERIVATIONAL_SUFFIX_RE.test(firstPart));
 
   if (!isKnownCommon) {

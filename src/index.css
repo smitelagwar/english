@@ -673,3 +673,12 @@ button,
     transform: scaleX(0);
   }
 }
+
+/* Etkileşimli kelime/aralık cümle yüzeylerinde boşluk ve noktalama üzerinde yerel mavi seçim çubuklarını engelle */
+[data-range-surface="true"],
+[data-range-surface="true"] * {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+

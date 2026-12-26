@@ -1,14 +1,14 @@
 # Proje Durum Özeti (`docs/STATUS.md`)
 
-> **Son Güncelleme:** 2026-12-25  
-> **Genel Sağlık:** Yeşil — `T-52` (`Bağlam Yazıları`: Yalnızca Bilinmeyen Kelime Vurgusu & Sakin Editoryal Okuyucu Tasarımı — `onlyColorTargets` ile normal kelimelerde sıfır gökkuşağı renk karmaşası, yalnızca bilinmeyen kelimelerde sıcak amber vurgusu, `Lute v3`/`LinguaReader`/`Read Frog` ergonomisiyle varsayılan kapalı açılır `Bağlaç notları`, tekil kelime hoparlörlü çeviri sözlüğü ve tırnak sonrası `design.'.` çift nokta düzeltmesi) tamamlandı; **`177/177` birim testi**, `tsc --noEmit`, `vite build` ve 2 turlu canlı Headless Chromium (`1440×900` + `390×844` mobil) sıfır hatayla geçti.
+> **Son Güncelleme:** 2026-12-26  
+> **Genel Sağlık:** Yeşil — `T-54` (Kelime Seçiminde Sıfır Satır Kayması — `InteractiveSentence`, `AlignedTurkishSentence`, çok kelimeli aralık markörleri ve `FullscreenCinemaCaption` aktif vurgularında net `0 px` yatay/dikey padding & sıfır `font-weight` sıçraması) tamamlandı; **`178/178` birim testi**, `tsc --noEmit`, `vite build` ve canlı Headless Chromium (`390×844` mobil: `8/8` satır sonu kelimesinde `maxPHeightDelta: 0`, `0` hata) sıfır hatayla geçti.
 
 ---
 
 ## 1. Güncel Durum ve Tamamlanan Son İş
 
-- **Son Tamamlanan Talimat:** `T-52` — **`Bağlam Yazıları`: Yalnızca Bilinmeyen Kelime Vurgusu & Sakin Editoryal Okuyucu Tasarımı**: `InteractiveSentence` içine eklenen `onlyColorTargets` moduyla metindeki tüm normal kelimeler sakin nötr mürekkep tonunda (`nonTargetWithTone: 0`, `nonTargetRainbow: 0`) kalırken **yalnızca kullanıcının bilmediği hedef kelimeler** sıcak amber vurgusuyla öne çıkar; `weak-context-studio-view.tsx` kitap sakinliğinde `max-w-[780px]` okuma kartına, sessiz hover cümle hoparlörlerine, varsayılan kapalı açılır `Bağlaç notları` çekmecesine, tekil kelime telaffuzlu anlam listesine ve monokrom+amber renk birliğine geçirildi; `weak-context-engine.ts` tırnak sonrası çift nokta (`design.'.`) hatası giderildi.
-- **Önceki Büyük Kilometre Taşları:** `T-48`–`T-51` (`Bağlam Yazıları` 108 gerçek hayat US English senaryosu / 12 kategori × 9, 648 cümle + 216 hikâye, 1–6 cümlelik çoklu-bilinmeyen motoru), `T-46`–`T-47` (`Gerçek Medya` 5 fazlı kök-neden çözümü & kusursuzluk denetimi, 59 doğrulanmış Kohort A sahne), 2 turlu senkron/veri/yaşam-döngüsü adli denetimi (`T-44`–`T-45`), 5 fazlı `Gerçek Medya` 30/30 sistemik hata sıfırlaması (`T-42`), sinema sınıfı altyazı sistemi (`T-39`), kesintisiz tam uzunlukta ikonik sekans & tembel sahne JSON mimarisi (`T-38`), `muhendislik-site` (`/ingilizce`) yapay zekâ aktarım hazırlığı (`T-37`), tam ekran sinema ekosistemi (`T-33`–`T-36`), tekrarsız US English cümle çeşitliliği & 34.048 sözlük cümlesi (`T-27`), öğretmen gözüyle derin akıcılık denetimi & 9.700 kartlık ABD sözlüğü (`T-26`), 5 yeni ABD Akıcılık Stüdyosu (`T-25`), Diyalog Stüdyosu (`T-23`–`T-24`), Gramer Mimari Yenilemesi (`T-20`), giriş ekranı 3 halkalı canlı obsidyen spiral (`T-16`–`T-17`), Keep-Alive GPU geçiş mimarisi (`T-08`–`T-10`).
+- **Son Tamamlanan Talimat:** `T-54` — **Kelime Seçiminde Sıfır Satır Kayması (`0 px` Layout Shift Düzeltmesi)**: `word-lookup-popover.tsx` içindeki tekil kelime seçimi (`isSelected`), aralık seçimi (`rangeGroup`, `getRangeEdgeClass`), Türkçe hizalı seçim (`AlignedTurkishSentence`) ve `real-media-studio-view.tsx` `FullscreenCinemaCaption` vurgularındaki pozitif `+2..+4 px` yatay / `+1 px` dikey genişleme ile `font-weight` sıçramaları kaldırılarak tüm tıklamalarda net **`0 px`** yerleşim koruması (`H-32`) sağlandı.
+- **Önceki Büyük Kilometre Taşları:** `T-53` (boşluk/noktalama mavi seçim çubukları kök düzeltmesi & çoğul ad büyük harf düzeltmesi), `T-52` (`Bağlam Yazıları` yalnızca bilinmeyen kelime vurgusu & sakin editoryal okuyucu), `T-48`–`T-51` (`Bağlam Yazıları` 108 gerçek hayat US English senaryosu / 12 kategori × 9, 648 cümle + 216 hikâye, 1–6 cümlelik çoklu-bilinmeyen motoru), `T-46`–`T-47` (`Gerçek Medya` 5 fazlı kök-neden çözümü & kusursuzluk denetimi, 59 doğrulanmış Kohort A sahne), 2 turlu senkron/veri/yaşam-döngüsü adli denetimi (`T-44`–`T-45`), 5 fazlı `Gerçek Medya` 30/30 sistemik hata sıfırlaması (`T-42`), sinema sınıfı altyazı sistemi (`T-39`), kesintisiz tam uzunlukta ikonik sekans & tembel sahne JSON mimarisi (`T-38`), `muhendislik-site` (`/ingilizce`) yapay zekâ aktarım hazırlığı (`T-37`), tam ekran sinema ekosistemi (`T-33`–`T-36`), tekrarsız US English cümle çeşitliliği & 34.048 sözlük cümlesi (`T-27`), öğretmen gözüyle derin akıcılık denetimi & 9.700 kartlık ABD sözlüğü (`T-26`), 5 yeni ABD Akıcılık Stüdyosu (`T-25`), Diyalog Stüdyosu (`T-23`–`T-24`), Gramer Mimari Yenilemesi (`T-20`), giriş ekranı 3 halkalı canlı obsidyen spiral (`T-16`–`T-17`), Keep-Alive GPU geçiş mimarisi (`T-08`–`T-10`).
 
 ---
 
@@ -32,12 +32,12 @@
 
 ---
 
-## 3. Son Gerçek Derleme, Lint ve Test Çıktıları (2026-12-25 · `T-52`)
+## 3. Son Gerçek Derleme, Lint ve Test Çıktıları (2026-12-26 · `T-53`)
 
 - **Birim Testleri (`npx --yes tsx --test tests/ingilizce/*.test.ts` — 16 test dosyası):**
-  - Sonuç: **177/177 test geçti** (`14 suite`, `fail 0`, `skipped 0`), yeni tırnak sonrası çift nokta (`design.'.`) regresyon testi dâhil.
-- **Canlı Headless Chromium (`T-52`, 2 tur görsel denetim & doğrulama):**
-  - Masaüstü `1440×900` ve Mobil `390×844`: `nonTargetWithTone: 0`, `nonTargetRainbow: 0`, `targetCount: 3`, `dupQuotePeriod: false`, `connectorsVisibleInitially: false`, `connectorsVisibleAfterClick: true`, `trVisible: true`, `lookupOpened: true`, `overflowX: 0`, `selects: 0`, `searchInputs: 0`, `visibleBlurCount: 0`, `0` konsol/uyarı hatası.
+  - Sonuç: **178/178 test geçti** (`14 suite`, `fail 0`, `skipped 0`), yeni `lowercaseEnglishClauseStart` (`Taxpayers`/`Auditors`/`Commuters`/`Pre-exam`/`Unread`/`Look!` + özel ad/`B1` koruması) regresyon testi dâhil.
+- **Canlı Headless Chromium (`T-53`, `390×844` koyu & açık mobil):**
+  - Kelime tıklama → yan boşluğa tek tık, çift tık ve mikro sürükleme → `selectionText: ""`, `surfaceCount: 3`, `nonNoneSurfaces: 0`, `spaceSpanCount: 59`, `nonNoneSpans: 0`, çok kelimeli 2B aralık sürükleme (`"is a brief"`) çalışıyor, `AlignedTurkishSentence` boşluk çift tık `selectionText: ""`, `0` konsol/uyarı hatası.
 - **Tip Denetimi (`npm run lint` / `tsc --noEmit`):** Sıfır hata.
 - **Üretim Derlemesi (`npm run build` / `vite build`):** Başarılı.
 

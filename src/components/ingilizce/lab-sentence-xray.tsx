@@ -359,7 +359,7 @@ export const LabSentenceXray = memo(function LabSentenceXray({
                   >
                     <p
                       data-testid="xray-sentence-text"
-                      className="text-[19px] leading-[1.78] font-medium tracking-[-0.015em] text-foreground sm:text-[21px]"
+                      className="select-none [-webkit-touch-callout:none] text-[19px] leading-[1.78] font-medium tracking-[-0.015em] text-foreground sm:text-[21px]"
                     >
                       {activeItem.segments.map((seg, idx) => {
                         const meta = XRAY_ROLE_META[seg.role];
@@ -394,7 +394,7 @@ export const LabSentenceXray = memo(function LabSentenceXray({
                               aria-pressed={isSelected}
                               onClick={() => handleSelectSegment(seg.id)}
                               className={cn(
-                                "inline rounded-lg border px-1.5 py-0.5 text-left transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+                                "inline select-none [-webkit-touch-callout:none] rounded-lg border px-1.5 py-0.5 text-left transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
                                 !visibleInLayer
                                   ? "border-transparent bg-transparent text-muted-foreground/42 line-through decoration-muted-foreground/40"
                                   : mode === "quiz"

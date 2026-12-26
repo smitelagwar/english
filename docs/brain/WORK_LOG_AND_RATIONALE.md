@@ -4,6 +4,51 @@
 
 ---
 
+## 2026-12-26 · `T-54` — Kelime Seçiminde Sıfır Satır Kayması (`0 px` Yatay & Dikey Layout Shift Düzeltmesi)
+
+- **Ne istendi?**
+  - Kullanıcının öncesi/sonrası ekran görüntüleriyle (`resim_6456be08.png`, `resim_baa7a06b.png`) bildirdiği, bir kelimeye (ör. satır sonundaki `hour`) tıklayınca kelimenin alt satıra düşüp tüm paragrafı aşağı kaydırması hatasının düzeltilmesi.
+- **Neden istendi?**
+  - Normal durumda `px-[2px] -mx-[2px]` (net `0 px`) olan kelime `<button>` öğesine seçili durumda `px-[3px] -mx-[1px] py-[0.5px]` (net `+4 px` yatay, `+1 px` dikey) uygulanıyordu; satır kenarına yakın herhangi bir kelime seçildiğinde `+4 px` genişleyerek bir alt satıra taşıyordu. Aynı genişleme/ağırlık artışı çok kelimeli aralık markörlerinde, Türkçe hizalı markörlerde ve tam ekran sinema altyazısında da bulunuyordu.
+- **Ne yapıldı?**
+  - **`src/components/ingilizce/word-lookup-popover.tsx`:**
+    - Tekil kelime `isSelected` sınıfı `px-[3px] -mx-[3px] py-[0.5px] -my-[0.5px]` (net `0 px` yatay ve dikey) yapıldı; `onlyColorTargets` hedef kelimelerinde mevcut `TARGET_ONLY_HIGHLIGHT_CLASS` ölçüleri (`mx-[1px] px-[5px] py-[1px]`) seçilince ezilmeyecek şekilde korundu.
+    - Çok kelimeli aralık `<mark data-en-range-mark>`, `getRangeEdgeClass` ve `AlignedTurkishSentence` `<mark data-tr-aligned>` sınıfları net `0 px` (`-mx-[3px]`, `-my-[0.5px]`/`-my-[1px]`) ve `font-weight` değişimsiz hâle getirildi.
+  - **`src/components/ingilizce/real-media-studio-view.tsx`:**
+    - `FullscreenCinemaCaption` aktif kelime vurgusu `px-[4px] -mx-[4px]` yapılarak ve `font-semibold` ağırlık sıçraması kaldırılarak satır içi karaoke kayması engellendi.
+- **Nasıl doğrulandı?**
+  - **Canlı Headless Chromium (`http://localhost:3000`, `playwright-cli`, `390×844` açık mobil — 2 tur ölçüm & görsel karşılaştırma):**
+    - 1. turda `+1 px` dikey `py-[0.5px]` artışı yakalanıp `-my-[0.5px]` eklendi.
+    - 2. turda `8/8` satır sonu kelimesinde (`practice`, `a`, `just`, `smells`, `small`, `decades`, `later`, `the`) tıklama sonrası **`maxPHeightDelta: 0`** (sıfır satır kayması, sıfır paragraf büyümesi), `rangePHeightDelta: 0` ve `0` konsol hatası doğrulandı; öncesi/sonrası ekran görüntüleri incelenip `.playwright-cli` temizlendi.
+  - **Final Derleme & Tip Denetimi:** `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) birlikte sıfır hata ile geçti.
+
+---
+
+## 2026-12-26 · `T-53` — Etkileşimli Cümlelerde Boşluk/Noktalama Mavi Seçim Çubukları Kök Düzeltmesi, Uygulama Geneli Tarama & Çoğul Ad Büyük Harf Düzeltmesi
+
+- **Ne istendi?**
+  - Kullanıcının paylaştığı mobil ekran görüntüsünde (`resim_f940ca0d.png`) `updates` kelimesini seçip hemen yanındaki boşluğa tıklayınca tüm cümledeki boşluk ve noktalama işaretlerinin mavi dikey çubuklarla (`Across|major|US|networks|, ...`) seçilmesi hatasının düzeltilmesi ve uygulama genelinde benzer tüm hataların araştırılıp çözülmesi.
+- **Neden istendi?**
+  - Tıklanabilir satır-içi `<button>` kelime/blok dizilerinde butonlar `select-none` taşırken aralarındaki boşluk/noktalama `<span>` düğümleri seçilebilir (`user-select: text`) kaldığında, tarayıcının yerel seçimi yalnızca boşluk ve noktalama işaretlerini mavi çubuklarla boyayarak okuma ve sözlük deneyimini ciddi biçimde bozuyordu; ayrıca aynı ekran görüntüsünün altındaki `Nonetheless, Taxpayers grew frustrated...` cümlesinde bağlaç sonrası ortak çoğul adın büyük harfle kalması doğallığı zedeliyordu.
+- **Ne yapıldı?**
+  - **1. Ana Kök Neden Düzeltmesi (`word-lookup-popover.tsx`, `use-sentence-range-drag.ts`, `src/index.css`):**
+    - `InteractiveSentence` ve `AlignedTurkishSentence` içindeki `<span data-range-surface="true">` kapsayıcılarına ve `<mark>` aralık/hizalama sarmalayıcılarına kalıcı `select-none [-webkit-touch-callout:none]` eklendi (önceden yalnızca `isRangeLocked` iken uygulanıyordu).
+    - `src/index.css` içine `[data-range-surface="true"], [data-range-surface="true"] * { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }` CSS kilidi eklendi.
+    - `use-sentence-range-drag.ts` (`handleSurfacePointerDown` ve `beginSessionOnWord`) içine fare boşluk basışında `event.preventDefault()` ve `window.getSelection()?.removeAllRanges()` temizliği; `WordLookupProvider` dış-tıklama kapatma dinleyicisine range yüzeyi içi artık seçim temizliği eklendi.
+  - **2. Uygulama Geneli Benzer Hata Taraması & 4 Ek Yüzey Düzeltmesi:**
+    - `src/components/ingilizce/` tamamı satır-içi `<button>` + boşluk `<span>` desenleri için tarandı; aynı tuzağı taşıyan **`FocusedCinemaSubtitle`** (`real-media-studio-view.tsx`, `<p className="select-text">` → `select-none [-webkit-touch-callout:none]`), **`FullscreenCinemaCaption`** (`real-media-studio-view.tsx`), **`SentenceXrayPanel`** (`sentence-xray-panel.tsx`, `xray-en-sentence` & `xray-tr-sentence`) ve **`LabSentenceXray`** (`lab-sentence-xray.tsx`, `xray-sentence-text`) bileşenlerinin tamamı `select-none [-webkit-touch-callout:none]` ile güvenceye alındı.
+  - **3. Ekran Görüntüsünde Yakalanan Bağlaç Sonrası Büyük Harf Düzeltmesi (`weak-context-engine.ts`, `weak-context-engine.test.ts`):**
+    - 34.048 sözlük cümlesi tarandı: `-ers`/`-ors` ile biten `53/53` ilk kelimenin tamamının (`Taxpayers`, `Auditors`, `Commuters`, `Protesters`, `Homeowners` vb.) ortak çoğul ad olduğu (`0` özel ad) doğrulandı.
+    - `lowercaseEnglishClauseStart` güncellenerek çoğul `-ers`/`-ors`/`-arians`/`-ables`/`-ibles` ortak adları, ünlem/soru ekli başlangıçlar (`Look!`, `Really?`), tireli ikinci parçalar (`Pre-exam`, `Sixteenth-century`) ve standart önekli sözlük kelimeleri (`Unread`, `Reuse`, `Ultrasound`) küçük harfe çevrildi; `I`, `NASA`, `B1`/`C2`, `Mr.` ve tüm özel adlar (`Boston`, `Thompson`, `Sarah`, `Mr. Rogers` vb.) %100 korundu ve kalıcı regresyon testi eklendi.
+- **Nasıl doğrulandı?**
+  - **Tam Birim Test Paketi (`npx --yes tsx --test tests/ingilizce/*.test.ts`):** **178/178 test geçti** (`14 suite`, `fail 0`, `skipped 0`).
+  - **Canlı Headless Chromium (`http://localhost:3000`, `playwright-cli`, `390×844` koyu & açık mobil):**
+    - Kelime tıklama (sözlük açıldı) → hemen yanındaki boşluğa tek tık, çift tık ve mikro sürükleme → `selectionText: ""`, `surfaceCount: 3`, `nonNoneSurfaces: 0`, `spaceSpanCount: 59`, `nonNoneSpans: 0`, sıfır mavi seçim çubuğu.
+    - Çok kelimeli 2B sürükle-seç (`"is a brief"`) sorunsuz çalıştı; Türkçe çeviri açılıp `AlignedTurkishSentence` boşluğuna çift tıklandı (`selectionText: ""`); `0` konsol/uyarı hatası; `.playwright-cli` temizlendi.
+  - **Final Derleme & Tip Denetimi:** `compile_applet` (`vite build`) ve `lint_applet` (`tsc --noEmit`) son düzenlemeden sonra birlikte sıfır hata ile geçti.
+
+---
+
 ## 2026-12-25 · `T-52` — `Bağlam Yazıları`: Yalnızca Bilinmeyen Kelime Vurgusu & Sakin Editoryal Okuyucu Tasarımı
 
 - **Ne istendi?**

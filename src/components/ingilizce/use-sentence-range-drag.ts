@@ -241,6 +241,9 @@ export function useSentenceRangeDrag({
         }
       };
 
+      // Cümle yüzeyine her basışta olası artık yerel tarayıcı seçimini anında temizle
+      clearBrowserTextSelection();
+
       const ensureFreshLines = (s: ActiveDragSession): VisualTextLine[] => {
         if (s.lines.length > 0) return s.lines;
         const measured = measureScopeTokenBoxes(
@@ -626,6 +629,15 @@ export function useSentenceRangeDrag({
       const target = event.target as Element | null;
       if (target?.closest(`[${optionsRef.current.tokenAttr}]`)) {
         return;
+      }
+      // Kelime dışındaki boşluk/noktalama alanına basıldığında yerel mavi seçim çubuklarını engelle
+      if (event.pointerType === "mouse") {
+        event.preventDefault();
+      }
+      try {
+        window.getSelection()?.removeAllRanges();
+      } catch {
+        // Tarayıcı izin vermezse sessiz geç
       }
       const { boxes, elementsByIndex } = measureScopeTokenBoxes(
         optionsRef.current.scopeKey,
